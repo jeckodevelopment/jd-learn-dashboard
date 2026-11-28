@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-11-28T20:07:37.788956+00:00",
+  "generatedAt": "2026-11-28T20:41:48.184587+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "79d42e57c4364481478974069a7df8ebc31e43a6",
-  "progress": 66.17,
-  "developmentProgress": 66.17,
+  "sourceCommit": "3a84e38e7f7c0ee111d0b08a2a97e72b3bcc014d",
+  "progress": 66.41,
+  "developmentProgress": 66.41,
   "manualAcceptanceProgress": 4.67,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -105,10 +105,10 @@
       "label": "Privacy, sicurezza e compatibilità",
       "requirements": 51,
       "weight_percent": 23.83,
-      "development_evidence_floor_percent": 50.75,
+      "development_evidence_floor_percent": 51.73,
       "manual_acceptance_coverage_percent": 0,
       "manual_fully_accepted_percent": 0,
-      "missing_criteria": 3,
+      "missing_criteria": 1,
       "unverifiable_criteria": 95,
       "unassessed_criteria": 0
     },
@@ -135,6 +135,25 @@
     "p1": 0
   },
   "prs": [
+    {
+      "number": 1116,
+      "title": "SEC-P5: risk review tracciabile e gate delle mitigazioni",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1116",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-11-28T20:41:25Z",
+      "mergedAt": "2026-11-28T20:41:23Z",
+      "labels": [
+        "P0"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "fecdc931d72f87abf4b75148de8cff1dc10eaef6",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46187233754"
+      }
+    },
     {
       "number": 1115,
       "title": "docs(CORE-16): registra copertura checkout dei percorsi",
@@ -285,9 +304,9 @@
       "milestone": "1.0.0",
       "headSha": "1bd84da7e7725528f682ee9c0b1e2ef0f5fd36bd",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46161661855"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1651,25 +1670,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1036,
-      "title": "fix(SECDEV-02): native public content events, teacher fields and Finder language",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1036",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-11-25T15:33:38Z",
-      "mergedAt": "2026-11-25T15:33:36Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "3a918233ca3b83a5c8145f94277b3e9d54a12692",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [],
@@ -1701,8 +1701,8 @@
   },
   "package": {
     "name": "JD-Learn-0.64.22-dev",
-    "createdAt": "2026-11-28T20:00:41Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46183685098/artifacts/15278662901"
+    "createdAt": "2026-11-28T20:40:45Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46187233754/artifacts/15280680161"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
