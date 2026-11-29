@@ -2436,8 +2436,8 @@
     "state": "Parziale",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "397;399;401;486",
-    "todo": "Lezioni pianificate #397, cambi didattici post-migrazione #399 e responsabili richieste #401 implementati. Restano copertura e collaudo manuale completi, inclusi test prestazionali ed eventi limite.",
+    "prs": "397;399;401;486;1121",
+    "todo": "Nessun gap runtime accertato nella notifica post-migrazione descritta da PR #399; resta copertura automatica parziale e collaudo manuale completo, inclusi SMTP, prestazioni, ACL revocati ed eventi limite.",
     "tests": "Collaudo Joomla/SMTP: responsabili multipli, docente non autorizzato, ACL revocati, pending→approved, template personalizzati, preferenze ed esecuzioni Scheduler ripetute.",
     "criteria": "Notificare facoltativamente agli iscritti interessati nuove lezioni o modifiche didattiche significative, mai un salvataggio editoriale ordinario."
   },
