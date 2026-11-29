@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-11-29T13:36:25.526342+00:00",
+  "generatedAt": "2026-11-29T14:14:40.661468+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "3ba667b7283007c8227cdd87177945bd7f656e97",
-  "progress": 66.52,
-  "developmentProgress": 66.52,
+  "sourceCommit": "9846dfce4d972cccc1bc2e7bcbb616412ee6d8c8",
+  "progress": 66.59,
+  "developmentProgress": 66.59,
   "manualAcceptanceProgress": 4.67,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -21,11 +21,11 @@
       "label": "Catalogo, frontend e navigazione",
       "requirements": 23,
       "weight_percent": 10.75,
-      "development_evidence_floor_percent": 84.12,
+      "development_evidence_floor_percent": 84.74,
       "manual_acceptance_coverage_percent": 13.04,
-      "manual_fully_accepted_percent": 0,
+      "manual_fully_accepted_percent": 0.0,
       "missing_criteria": 0,
-      "unverifiable_criteria": 11,
+      "unverifiable_criteria": 10,
       "unassessed_criteria": 0
     },
     {
@@ -34,8 +34,8 @@
       "requirements": 20,
       "weight_percent": 9.35,
       "development_evidence_floor_percent": 80.33,
-      "manual_acceptance_coverage_percent": 0,
-      "manual_fully_accepted_percent": 0,
+      "manual_acceptance_coverage_percent": 0.0,
+      "manual_fully_accepted_percent": 0.0,
       "missing_criteria": 0,
       "unverifiable_criteria": 13,
       "unassessed_criteria": 0
@@ -45,9 +45,9 @@
       "label": "Iscrizioni, lezioni e progressi",
       "requirements": 19,
       "weight_percent": 8.88,
-      "development_evidence_floor_percent": 75,
+      "development_evidence_floor_percent": 75.0,
       "manual_acceptance_coverage_percent": 5.26,
-      "manual_fully_accepted_percent": 0,
+      "manual_fully_accepted_percent": 0.0,
       "missing_criteria": 0,
       "unverifiable_criteria": 15,
       "unassessed_criteria": 0
@@ -58,8 +58,8 @@
       "requirements": 18,
       "weight_percent": 8.41,
       "development_evidence_floor_percent": 71.2,
-      "manual_acceptance_coverage_percent": 0,
-      "manual_fully_accepted_percent": 0,
+      "manual_acceptance_coverage_percent": 0.0,
+      "manual_fully_accepted_percent": 0.0,
       "missing_criteria": 0,
       "unverifiable_criteria": 20,
       "unassessed_criteria": 0
@@ -71,7 +71,7 @@
       "weight_percent": 7.94,
       "development_evidence_floor_percent": 70.59,
       "manual_acceptance_coverage_percent": 17.65,
-      "manual_fully_accepted_percent": 0,
+      "manual_fully_accepted_percent": 0.0,
       "missing_criteria": 0,
       "unverifiable_criteria": 14,
       "unassessed_criteria": 0
@@ -83,7 +83,7 @@
       "weight_percent": 6.07,
       "development_evidence_floor_percent": 71.15,
       "manual_acceptance_coverage_percent": 15.38,
-      "manual_fully_accepted_percent": 0,
+      "manual_fully_accepted_percent": 0.0,
       "missing_criteria": 0,
       "unverifiable_criteria": 10,
       "unassessed_criteria": 0
@@ -95,7 +95,7 @@
       "weight_percent": 17.76,
       "development_evidence_floor_percent": 63.82,
       "manual_acceptance_coverage_percent": 2.63,
-      "manual_fully_accepted_percent": 0,
+      "manual_fully_accepted_percent": 0.0,
       "missing_criteria": 0,
       "unverifiable_criteria": 30,
       "unassessed_criteria": 0
@@ -106,8 +106,8 @@
       "requirements": 51,
       "weight_percent": 23.83,
       "development_evidence_floor_percent": 51.73,
-      "manual_acceptance_coverage_percent": 0,
-      "manual_fully_accepted_percent": 0,
+      "manual_acceptance_coverage_percent": 0.0,
+      "manual_fully_accepted_percent": 0.0,
       "missing_criteria": 1,
       "unverifiable_criteria": 95,
       "unassessed_criteria": 0
@@ -118,8 +118,8 @@
       "requirements": 15,
       "weight_percent": 7.01,
       "development_evidence_floor_percent": 53.33,
-      "manual_acceptance_coverage_percent": 0,
-      "manual_fully_accepted_percent": 0,
+      "manual_acceptance_coverage_percent": 0.0,
+      "manual_fully_accepted_percent": 0.0,
       "missing_criteria": 5,
       "unverifiable_criteria": 24,
       "unassessed_criteria": 0
@@ -135,6 +135,26 @@
     "p1": 0
   },
   "prs": [
+    {
+      "number": 1132,
+      "title": "SCR-06: reconcile classroom implementation evidence",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1132",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-11-29T14:14:17Z",
+      "mergedAt": "2026-11-29T14:14:14Z",
+      "labels": [
+        "documentation",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "93d41affe86c0e31d83ae63c43df6f6c4f9221a4",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46271563557"
+      }
+    },
     {
       "number": 1131,
       "title": "CORE-11: prepare authorised lesson Editor fields",
@@ -1653,25 +1673,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "1cf1946997f5e81f055fd9d51637cbc23d9571a2",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1052,
-      "title": "test(SECDEV-02): resolve statically joined Joomla locale keys",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1052",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-11-26T00:34:41Z",
-      "mergedAt": "2026-11-26T00:34:39Z",
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "9b6a0ac2fc537b0474f251541d29f677cec9a72f",
       "ci": {
         "status": "unknown",
         "conclusion": null,

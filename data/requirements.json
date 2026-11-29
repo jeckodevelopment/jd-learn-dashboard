@@ -1392,8 +1392,8 @@
     "scope": "1.0.0",
     "manual": "Non eseguita",
     "prs": "132;187;190;1061;1062",
-    "todo": "Trascrizione audio implementata da PR #451; completare l’accettazione Joomla. La PR #1061 aggiunge al completamento HTML un indicatore di salvataggio in corso e blocco doppio invio con ripristino BFCache; La PR #1062 realizza la regola video manuale esplicita nella bozza e nella pubblicazione e nell'aula; i video tracciati restano a soglia obbligatoria e i video manuali non creano sessioni di telemetria di completamento. Restano da collaudare la UX completa e i provider/consensi reali.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-43; AC-44; AC-89; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Trascrizione audio; accettazione Joomla per le navigazioni, stati e UX mobile completa.",
+    "todo": "La copertura aula di SCR-06/criterion_01 è documentata come implementata. La regola di completamento video e la sua matrice completa restano non verificabili (SCR-06/criterion_04); collaudo UX Joomla e verifica dei provider/consensi reali restano pendenti.",
+    "tests": "Eseguire e registrare AC-43, AC-44 e AC-89 secondo docs/QA_TESTBOOK.md. Verificare esperienza aula completa, stati di navigazione e feedback; completare la matrice provider/consensi reali senza modificare il dato implementativo.",
     "criteria": "Aula.  Indice moduli/lezioni, titolo, contenuto, materiali, avanzamento, precedente/successiva e indicatore salvataggio. Aprire una lezione non la completa; per testi/documenti/audio, pulsante Segna come completata. Per video richiesti il pulsante non sostituisce la soglia, salvo scelta editoriale esplicita di regola manuale. In sequenziale, clic su attività bloccata mostra prerequisito e link all'attività da completare. La ripresa preferisce l'ultima attività iniziata ancora disponibile, altrimenti la prima obbligatoria non completata; nessun reindirizzamento a contenuto revocato"
   },
   {
