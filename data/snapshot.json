@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generatedAt": "2026-11-29T02:29:08.742195+00:00",
+  "generatedAt": "2026-11-29T02:58:38.201924+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
   "sourceCommit": "d03a6cd9155295121fe224335748fa5bb3a1522f",
   "progress": 66.41,
@@ -129,12 +129,31 @@
   "progressBasis": "Criterion-based evidence floor with equal weight per in-scope requirement; unverifiable and unassessed criteria count as zero. Manual acceptance is calculated independently from REQUIREMENTS_STATUS.csv.",
   "counts": {
     "requirements": 249,
-    "prOpen": 0,
+    "prOpen": 1,
     "issuesOpen": 0,
     "p0": 0,
     "p1": 0
   },
   "prs": [
+    {
+      "number": 1125,
+      "title": "VID-06 distinguish runtime video provider failures",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1125",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-11-29T02:58:16Z",
+      "mergedAt": null,
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "1fc038b1427cf870790575ce19e90eef33cf6cfa",
+      "ci": {
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46218203454"
+      }
+    },
     {
       "number": 1124,
       "title": "VID-04: diagnostica e configurazione Cloudflare Stream",
@@ -227,9 +246,9 @@
       "milestone": "1.0.0",
       "headSha": "8f70adfd7382b38470844fd1400adce06dcf3012",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46210124675"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
