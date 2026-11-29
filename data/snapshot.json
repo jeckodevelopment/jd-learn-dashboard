@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-11-29T21:19:12.107334+00:00",
+  "generatedAt": "2026-11-29T22:07:10.927971+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "abfbf9c08d2772abaa20314ca52f712f6d3e12c9",
+  "sourceCommit": "963f42d9ed2b15283bc7232aab38dd1ef71572b1",
   "progress": 66.75,
   "developmentProgress": 66.75,
   "manualAcceptanceProgress": 4.67,
@@ -129,12 +129,50 @@
   "progressBasis": "Criterion-based evidence floor with equal weight per in-scope requirement; unverifiable and unassessed criteria count as zero. Manual acceptance is calculated independently from REQUIREMENTS_STATUS.csv.",
   "counts": {
     "requirements": 249,
-    "prOpen": 0,
+    "prOpen": 1,
     "issuesOpen": 0,
     "p0": 0,
     "p1": 0
   },
   "prs": [
+    {
+      "number": 1138,
+      "title": "EDGE-03: proposta prerequisiti per lezioni e quiz",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1138",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-11-29T21:47:27Z",
+      "mergedAt": null,
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "cadc5b66b3bded770793c2d010c9baebd9334dda",
+      "ci": {
+        "status": "completed",
+        "conclusion": "failure",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46314109008"
+      }
+    },
+    {
+      "number": 1137,
+      "title": "Fix classroom routing: inherit existing Joomla learning menu context",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1137",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-11-29T22:06:56Z",
+      "mergedAt": "2026-11-29T22:06:53Z",
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "5f509a7222074e6dd5414b9807f3e38edf8c5976",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46315210512"
+      }
+    },
     {
       "number": 1136,
       "title": "CORE-20: isolate native teacher and pathway filters",
@@ -227,9 +265,9 @@
       "milestone": "1.0.0",
       "headSha": "93d41affe86c0e31d83ae63c43df6f6c4f9221a4",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46271563557"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -246,9 +284,9 @@
       "milestone": "1.0.0",
       "headSha": "94173415006f7bce3566e314eb27684a7036b3d4",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46267688593"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1660,25 +1698,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1057,
-      "title": "test(SECDEV-02): auditable CORE reuse signoff and implementation closeout ledger",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1057",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-11-26T09:30:23Z",
-      "mergedAt": "2026-11-26T09:30:20Z",
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "39e282a0e7af5962f90589c9f0d34d3b871af979",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [],
@@ -1710,8 +1729,8 @@
   },
   "package": {
     "name": "JD-Learn-0.64.22-dev",
-    "createdAt": "2026-11-29T21:17:25Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46310864822/artifacts/15330515074"
+    "createdAt": "2026-11-29T22:06:15Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46315210512/artifacts/15331233195"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
