@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-11-29T12:34:11.982293+00:00",
+  "generatedAt": "2026-11-29T13:02:29.247122+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "56126ab8e559ff00110b0e98a82f1e273e28a0db",
-  "progress": 66.41,
-  "developmentProgress": 66.41,
+  "sourceCommit": "ca8233b4d29a0f58654e0be06879151f5932d2e3",
+  "progress": 66.52,
+  "developmentProgress": 66.52,
   "manualAcceptanceProgress": 4.67,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -23,7 +23,7 @@
       "weight_percent": 10.75,
       "development_evidence_floor_percent": 84.12,
       "manual_acceptance_coverage_percent": 13.04,
-      "manual_fully_accepted_percent": 0.0,
+      "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
       "unverifiable_criteria": 11,
       "unassessed_criteria": 0
@@ -34,8 +34,8 @@
       "requirements": 20,
       "weight_percent": 9.35,
       "development_evidence_floor_percent": 80.33,
-      "manual_acceptance_coverage_percent": 0.0,
-      "manual_fully_accepted_percent": 0.0,
+      "manual_acceptance_coverage_percent": 0,
+      "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
       "unverifiable_criteria": 13,
       "unassessed_criteria": 0
@@ -45,9 +45,9 @@
       "label": "Iscrizioni, lezioni e progressi",
       "requirements": 19,
       "weight_percent": 8.88,
-      "development_evidence_floor_percent": 75.0,
+      "development_evidence_floor_percent": 75,
       "manual_acceptance_coverage_percent": 5.26,
-      "manual_fully_accepted_percent": 0.0,
+      "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
       "unverifiable_criteria": 15,
       "unassessed_criteria": 0
@@ -58,8 +58,8 @@
       "requirements": 18,
       "weight_percent": 8.41,
       "development_evidence_floor_percent": 71.2,
-      "manual_acceptance_coverage_percent": 0.0,
-      "manual_fully_accepted_percent": 0.0,
+      "manual_acceptance_coverage_percent": 0,
+      "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
       "unverifiable_criteria": 20,
       "unassessed_criteria": 0
@@ -71,7 +71,7 @@
       "weight_percent": 7.94,
       "development_evidence_floor_percent": 70.59,
       "manual_acceptance_coverage_percent": 17.65,
-      "manual_fully_accepted_percent": 0.0,
+      "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
       "unverifiable_criteria": 14,
       "unassessed_criteria": 0
@@ -83,7 +83,7 @@
       "weight_percent": 6.07,
       "development_evidence_floor_percent": 71.15,
       "manual_acceptance_coverage_percent": 15.38,
-      "manual_fully_accepted_percent": 0.0,
+      "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
       "unverifiable_criteria": 10,
       "unassessed_criteria": 0
@@ -95,7 +95,7 @@
       "weight_percent": 17.76,
       "development_evidence_floor_percent": 63.82,
       "manual_acceptance_coverage_percent": 2.63,
-      "manual_fully_accepted_percent": 0.0,
+      "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
       "unverifiable_criteria": 30,
       "unassessed_criteria": 0
@@ -106,8 +106,8 @@
       "requirements": 51,
       "weight_percent": 23.83,
       "development_evidence_floor_percent": 51.73,
-      "manual_acceptance_coverage_percent": 0.0,
-      "manual_fully_accepted_percent": 0.0,
+      "manual_acceptance_coverage_percent": 0,
+      "manual_fully_accepted_percent": 0,
       "missing_criteria": 1,
       "unverifiable_criteria": 95,
       "unassessed_criteria": 0
@@ -117,10 +117,10 @@
       "label": "Packaging, documentazione e reporting",
       "requirements": 15,
       "weight_percent": 7.01,
-      "development_evidence_floor_percent": 51.67,
-      "manual_acceptance_coverage_percent": 0.0,
-      "manual_fully_accepted_percent": 0.0,
-      "missing_criteria": 6,
+      "development_evidence_floor_percent": 53.33,
+      "manual_acceptance_coverage_percent": 0,
+      "manual_fully_accepted_percent": 0,
+      "missing_criteria": 5,
       "unverifiable_criteria": 24,
       "unassessed_criteria": 0
     }
@@ -135,6 +135,26 @@
     "p1": 0
   },
   "prs": [
+    {
+      "number": 1130,
+      "title": "docs: reconcile DOC-03 illustration criterion and progress audit",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1130",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-11-29T13:02:09Z",
+      "mergedAt": "2026-11-29T13:02:07Z",
+      "labels": [
+        "documentation",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "12936e600075b8f70dd79a70211c5261c1992c12",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46265161556"
+      }
+    },
     {
       "number": 1129,
       "title": "docs: close out CORE-11 editor field integration",
@@ -1652,25 +1672,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "257dfa19e63a9c91d8390ee457fc12582fc276bf",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1050,
-      "title": "test(SECDEV-02): teacher bulk input boundary and atomic rejection matrix",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1050",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-11-26T00:03:45Z",
-      "mergedAt": "2026-11-26T00:03:43Z",
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "e96b10d0e83cc0eb6afa42bd72ecf6a1f662a715",
       "ci": {
         "status": "unknown",
         "conclusion": null,
