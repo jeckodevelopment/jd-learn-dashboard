@@ -1410,12 +1410,12 @@
   {
     "id": "SCR-08",
     "area": "SCR",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
     "prs": "198;1063",
-    "todo": "PR #1063 introduce l'alternativa didattica esplicita con riferimento interno allo stesso programma e controllo di accesso e disponibilità. Il player mantiene policy e consenso indipendenti. Da collaudare CMP e provider reali.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-30; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): CMP/basi/configurazione del gestore e provider/browser reali; nessuna attestazione di conformità legale complessiva.",
+    "todo": "Nessuno per l’alternativa formativa interna esplicita. Restano i collaudi manuali di AC-30, CMP, provider e browser reali.",
+    "tests": "Eseguire e registrare AC-30 su Joomla con alternative configurate e non configurate, policy di consenso, revoca CMP e provider reali. Verificare che le lezioni non autorizzate, programmate o bloccate non siano divulgate e che l’alternativa non completi il video.",
     "criteria": "Contenuto esterno bloccato.  Placeholder locale con provider, motivo e azione disponibile (preferenze di consenso, riprova o assistenza). Nessun poster/SDK remoto prima delle condizioni configurate. Un link esterno alternativo non deve aggirare una scelta di consenso o un controllo di accesso; l'alternativa formativa va configurata esplicitamente"
   },
   {

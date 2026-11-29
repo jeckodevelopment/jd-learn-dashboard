@@ -1,8 +1,32 @@
 {
   "schema": 1,
   "baselineAt": "2026-11-17T22:28:02.217447+00:00",
-  "generatedAt": "2026-11-29T14:14:40.661468+00:00",
+  "generatedAt": "2026-11-29T14:34:46.048505+00:00",
   "events": [
+    {
+      "type": "requirement_changed",
+      "at": "2026-11-29T14:34:46.048505+00:00",
+      "commit": "e19827217329f4bcc4da14f63028f9b699d5d2de",
+      "id": "SCR-08",
+      "from": "Parziale",
+      "to": "Completata"
+    },
+    {
+      "type": "pr_merged",
+      "at": "2026-11-29T14:34:16Z",
+      "commit": "e19827217329f4bcc4da14f63028f9b699d5d2de",
+      "number": 1133,
+      "title": "SCR-08: reconcile internal alternative implementation evidence",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1133"
+    },
+    {
+      "type": "estimate_changed",
+      "at": "2026-11-29T14:34:46.048505+00:00",
+      "commit": "e19827217329f4bcc4da14f63028f9b699d5d2de",
+      "from": 66.59,
+      "to": 66.68,
+      "asOf": "2026-11-28"
+    },
     {
       "type": "pr_merged",
       "at": "2026-11-29T14:14:14Z",
@@ -1578,30 +1602,6 @@
       "number": 960,
       "title": "docs(LCM-04): chiusura implementativa con contratto FK esterne verificato",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/960"
-    },
-    {
-      "type": "estimate_changed",
-      "at": "2026-11-22T21:00:27.366336+00:00",
-      "commit": "047986bc8a58f93eff431009f02b1229b81566a4",
-      "from": 62.74,
-      "to": 62.86,
-      "asOf": "2026-11-20"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-11-22T20:47:15Z",
-      "commit": "f86864702d6c31f7d5709712050181779b678645",
-      "number": 959,
-      "title": "docs(LCM-04): record merge and CI evidence for PR 958",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/959"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-11-22T20:45:07Z",
-      "commit": "2f652b787b461e9385d352d477a87fee7e04d7e4",
-      "number": 958,
-      "title": "fix(LCM-04): protect teacher deletion against external foreign keys",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/958"
     }
   ]
 }
