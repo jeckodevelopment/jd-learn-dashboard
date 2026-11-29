@@ -203,8 +203,8 @@
     "state": "Parziale",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "198;533;535",
-    "todo": "Completare configurazioni/integrazione CMP e distinzione degli errori non coperti; caricamento condizionato già presente.",
+    "prs": "198;533;535;1125",
+    "todo": "Mappature allowlist e messaggi distinti per i codici documentati sono implementati e coperti da SDK simulati. Restano la verifica delle risposte dei provider/browser reali e l’integrazione con la CMP effettiva.",
     "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-30; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Confrontare la singola descrizione baseline: sottotitoli/trascrizioni/velocità, firma locale Stream, cache/diagnostica/configurazioni complete, sostituzioni/versionamento e SDK/browser reali restano parziali.",
     "criteria": "Privacy e disponibilità.  Non caricare iframe, SDK, poster remoti o richieste al provider prima delle condizioni di caricamento configurate dal sito. Gestire consenso non disponibile/rifiutato, video eliminato, embed disabilitato, errore rete e restrizione di dominio con messaggi distinti. Nessun errore attribuisce un completamento automatico. La compatibilità con il gestore consensi adottato dal sito e l'eventuale alternativa didattica sono da definire"
   },
