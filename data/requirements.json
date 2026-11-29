@@ -1468,7 +1468,7 @@
     "state": "Parziale",
     "scope": "Misto",
     "manual": "Parziale",
-    "prs": "60;65;68;104;120;122;138;162;169;183;192;202;365;388;391",
+    "prs": "60;65;68;104;120;122;138;162;169;183;192;202;365;388;391;1138",
     "todo": "Chiudere i criteri core di preflight, campi/snapshot e UI non coperti. Docenti AC-130, banca AC-131, preview media e toolbar già implementati.",
     "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-53; AC-86; AC-119; AC-120; AC-121; AC-126; AC-127; AC-130; AC-131; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Regole avanzate/Attestato, campi lezione e snapshot didattici campi corso, anteprima studente interattiva, collaudo Joomla della preview livelli e workflow revisione/archivio, controlli avanzati errori/avvisi, esito CI del candidato e collaudo complessivo M01/AC-126/127. Menu e ingresso diretto implementati nella0.40; dashboard rivista nella0.41.8; resta il collaudo completo della navigazione/ACL. R-06: collaudo completo su SDK/browser/account reali, live e configurazioni restanti; flusso ordinario implementato e verificato nella CI0.39. Rifare la vista docenti secondo convenzioni Joomla (AC-130); separare lista e form banca domande e offrire crea/duplica/elimina rispettando ACL, dipendenze e storico (AC-131). AC-133: collaudare conteggi e link nel perimetro ACL, filtro combinato e traduzione titolo secondo issue #117.",
     "criteria": "Editor corsi/programma e UX amministrativa AC-129–134."
@@ -1699,8 +1699,8 @@
     "state": "Parziale",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "138;141;143;183;187",
-    "todo": "Verificare la corrispondenza puntuale della proposta/conferma della catena e di tutte le validazioni di raggiungibilità; meccanismi runtime già implementati.",
+    "prs": "138;141;143;183;187;1138",
+    "todo": "Proposta e conferma implementate nella candidata #1138 per lezioni e quiz; promozione del criterio subordinata alla CI. Verifiche di raggiungibilità già implementate.",
     "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-43; AC-79; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): PR #138 (0.41.36-dev) integrata; PR #141 / 0.41.37-dev integra le finestre assolute; CI 4/4 superata, collaudo Joomla pendente. Il rilascio relativo e il controllo di raggiungibilità in ammissione sono integrati in 0.41.38-dev / PR #143; CI 4/4, collaudo Joomla pendente.",
     "criteria": "Sequenza e rilascio delle lezioni.  In modalità sequenziale usare dipendenze dichiarate; alla creazione proporre la precedente attività obbligatoria come prerequisito. L'autore conferma la catena e il sistema impedisce cicli. In modalità libera sono comunque possibili prerequisiti espliciti, segnalati nella scheda. Una lezione futura obbligatoria resta nel denominatore del progresso e non permette completamenti anticipati. Scadenze di corso e lezioni non possono rendere irraggiungibile un requisito: validazione bloccante prima della pubblicazione"
   },
