@@ -161,7 +161,7 @@
     "manual": "Non eseguita",
     "prs": "138;198;456;460;537",
     "todo": "Trascrizione editoriale locale e versionata per le lezioni video implementata dalla PR #456; restano collaudo reale delle tracce/caption, preferenze e quattro provider.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-80; AC-95; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Confrontare la singola descrizione baseline: sottotitoli/trascrizioni/velocità, firma locale Stream, cache/diagnostica/configurazioni complete, sostituzioni/versionamento e SDK/browser reali restano parziali. R-06: collaudo completo su SDK/browser/account reali, live e configurazioni restanti; flusso ordinario implementato nella0.39 e in verifica.; Trascrizione video: salvataggio/riapertura, aula autorizzata, IT/EN, filtro HTML, vuoto, cambio tipo, isolamento tra lezioni/versioni, assenza per non autorizzati e nessun effetto su tracking; docs/QA_TESTBOOK.md.",
+    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-80; AC-95; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Confrontare la singola descrizione baseline: sottotitoli/trascrizioni/velocità, firma locale Stream, protezioni remote verificate e SDK/browser reali restano parziali; la diagnostica locale dei parametri e i limiti configurabili sono coperti, senza introdurre cache dei dati di protezione. R-06: collaudo completo su SDK/browser/account reali, live e configurazioni restanti; flusso ordinario implementato nella0.39 e in verifica.; Trascrizione video: salvataggio/riapertura, aula autorizzata, IT/EN, filtro HTML, vuoto, cambio tipo, isolamento tra lezioni/versioni, assenza per non autorizzati e nessun effetto su tracking; docs/QA_TESTBOOK.md.",
     "criteria": "Editor.  Campi: provider, URL/ID video, titolo, poster locale, trascrizione, eventuali sottotitoli, regola e soglia di completamento. Anteprima e verifica della configurazione; durata letta dal player o dalle API quando disponibile, altrimenti inserita come valore dichiarato. Niente credenziali per singola lezione o codice embed arbitrario come modalità normale. L'importazione automatica di metadati è limitata agli endpoint ufficiali e non deve trasformarsi in un recupero server di URL arbitrari"
   },
   {
@@ -181,9 +181,9 @@
     "state": "Parziale",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "198",
-    "todo": "Completare cache/diagnostica e configurazioni di protezione Stream non ancora coperte; token server e rinnovo autorizzato già presenti.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-28; AC-29; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Confrontare la singola descrizione baseline: sottotitoli/trascrizioni/velocità, firma locale Stream, cache/diagnostica/configurazioni complete, sostituzioni/versionamento e SDK/browser reali restano parziali.",
+    "prs": "198;1124",
+    "todo": "Diagnostica locale read-only dei parametri Stream; rimozione delle opzioni inattive e timeout coerente con il runtime. Nessuna cache metadati per rivalidare signed URL e origini prima del token. Verifica remota dell'account e del player reale restano da collaudare.",
+    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-28; AC-29; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Confrontare la singola descrizione baseline: sottotitoli/trascrizioni/velocità, firma locale Stream, protezioni remote verificate, sostituzioni/versionamento e SDK/browser reali restano parziali; la diagnostica locale dei parametri è coperta.",
     "criteria": "Token Cloudflare.  Per i video riservati verificare sul server identità, livello di accesso corrente, disponibilità del corso e ulteriori vincoli didattici prima di rilasciare un token. Richiedere signed URLs sul contenuto, impostare durata limitata e rinnovo autorizzato, non abilitare il download salvo scelta esplicita. Nessuna chiave API o chiave di firma nel browser, nei contenuti o nei log. La restrizione di dominio è complementare, non sostituisce il controllo utente. Anche poster e altre risorse esterne devono rispettare la configurazione di riservatezza e consenso"
   },
   {
