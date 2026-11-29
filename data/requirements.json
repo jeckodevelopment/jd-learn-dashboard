@@ -1388,12 +1388,12 @@
   {
     "id": "SCR-06",
     "area": "SCR",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
     "prs": "132;187;190;1061;1062",
-    "todo": "La copertura aula di SCR-06/criterion_01 è documentata come implementata. La regola di completamento video e la sua matrice completa restano non verificabili (SCR-06/criterion_04); collaudo UX Joomla e verifica dei provider/consensi reali restano pendenti.",
-    "tests": "Eseguire e registrare AC-43, AC-44 e AC-89 secondo docs/QA_TESTBOOK.md. Verificare esperienza aula completa, stati di navigazione e feedback; completare la matrice provider/consensi reali senza modificare il dato implementativo.",
+    "todo": "Nessuno nel perimetro software SCR-06: la soglia video predefinita e l’eccezione manuale esplicita sono implementate e coperte da test Joomla. Collaudo manuale/provider reale resta separato.",
+    "tests": "Eseguire e registrare AC-43, AC-44 e AC-89 secondo docs/QA_TESTBOOK.md. Verificare esperienza aula completa, stati di navigazione e feedback, e configurazioni reali di provider/CMP.",
     "criteria": "Aula.  Indice moduli/lezioni, titolo, contenuto, materiali, avanzamento, precedente/successiva e indicatore salvataggio. Aprire una lezione non la completa; per testi/documenti/audio, pulsante Segna come completata. Per video richiesti il pulsante non sostituisce la soglia, salvo scelta editoriale esplicita di regola manuale. In sequenziale, clic su attività bloccata mostra prerequisito e link all'attività da completare. La ripresa preferisce l'ultima attività iniziata ancora disponibile, altrimenti la prima obbligatoria non completata; nessun reindirizzamento a contenuto revocato"
   },
   {

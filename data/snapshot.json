@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-11-29T14:34:46.048505+00:00",
+  "generatedAt": "2026-11-29T19:06:43.630009+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "e19827217329f4bcc4da14f63028f9b699d5d2de",
-  "progress": 66.68,
-  "developmentProgress": 66.68,
+  "sourceCommit": "4e1a534a6b0a1e24f9dcc006437324a82f2081b4",
+  "progress": 66.75,
+  "developmentProgress": 66.75,
   "manualAcceptanceProgress": 4.67,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -21,11 +21,11 @@
       "label": "Catalogo, frontend e navigazione",
       "requirements": 23,
       "weight_percent": 10.75,
-      "development_evidence_floor_percent": 85.61,
+      "development_evidence_floor_percent": 86.23,
       "manual_acceptance_coverage_percent": 13.04,
       "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
-      "unverifiable_criteria": 9,
+      "unverifiable_criteria": 8,
       "unassessed_criteria": 0
     },
     {
@@ -135,6 +135,25 @@
     "p1": 0
   },
   "prs": [
+    {
+      "number": 1134,
+      "title": "SCR-06: verify manual completion for required video lessons",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1134",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-11-29T19:06:14Z",
+      "mergedAt": "2026-11-29T19:06:12Z",
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "bd16ccaf894223afc09f8abcf9f1b44358b3437d",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46297896144"
+      }
+    },
     {
       "number": 1133,
       "title": "SCR-08: reconcile internal alternative implementation evidence",
@@ -249,9 +268,9 @@
       "milestone": "1.0.0",
       "headSha": "f335c1e74be4a4b3410047c2ca2dc6cfcbcbfb75",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46261446221"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -268,9 +287,9 @@
       "milestone": "1.0.0",
       "headSha": "a839902b707ed3cf84cb9f830d77e53efc30607e",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46258990780"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1660,25 +1679,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1054,
-      "title": "test(SECDEV-02): editorial route decoding and lifecycle transition boundaries",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1054",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-11-26T00:54:37Z",
-      "mergedAt": "2026-11-26T00:54:35Z",
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "2b449222a9a60c15db1e74ddd0baa2d58c075eb2",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [],
@@ -1710,8 +1710,8 @@
   },
   "package": {
     "name": "JD-Learn-0.64.22-dev",
-    "createdAt": "2026-11-29T13:35:32Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46267688593/artifacts/15312822995"
+    "createdAt": "2026-11-29T19:01:15Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46297896096/artifacts/15324609617"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
