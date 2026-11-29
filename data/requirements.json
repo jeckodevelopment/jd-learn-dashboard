@@ -918,8 +918,8 @@
     "state": "Parziale",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "183;1036;1104;1106;1109;1118;1127",
-    "todo": "Lezioni non bloccate dell’aula autorizzata ora passano da onContentPrepare dopo filtro iniziale e prima del rendering; resta da coprire la matrice completa degli altri contesti editoriali. La PR #1127 copre corpo e trascrizioni audio/video nell'aula; restano gli altri contesti authoring richiesti da CORE-11.",
+    "prs": "183;1036;1104;1106;1109;1118;1127;1128",
+    "todo": "La PR #1127 integra corpo e trascrizioni delle lezioni in aula; la PR #1128 estende i campi Editor pubblici di corso/docente. Restano gli altri contesti authoring richiesti da CORE-11 e la verifica completa di plugin/filtri.",
     "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core AC-66 e verificare plugin installati, ruoli/editor differenti, markup consentito e pulizia di script/iframe. Le lezioni bloccate per calendario/prerequisiti non devono attivare il dispatch; l’output deve restare nell’allowlist.",
     "criteria": "Editor e content plugin; Editor selezionato in Joomla; applicare gli eventi di preparazione contenuto nei contesti documentati, rispettando filtri e autorizzazioni"
   },
