@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generatedAt": "2026-11-29T19:06:43.630009+00:00",
+  "generatedAt": "2026-11-29T20:24:36.010856+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
   "sourceCommit": "4e1a534a6b0a1e24f9dcc006437324a82f2081b4",
   "progress": 66.75,
@@ -129,12 +129,31 @@
   "progressBasis": "Criterion-based evidence floor with equal weight per in-scope requirement; unverifiable and unassessed criteria count as zero. Manual acceptance is calculated independently from REQUIREMENTS_STATUS.csv.",
   "counts": {
     "requirements": 249,
-    "prOpen": 0,
+    "prOpen": 1,
     "issuesOpen": 0,
     "p0": 0,
     "p1": 0
   },
   "prs": [
+    {
+      "number": 1135,
+      "title": "CORE-11: cover category and public lesson preview",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1135",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-11-29T20:22:17Z",
+      "mergedAt": null,
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "2c970d7d18be72f5ff87a66428a45d0d4022d1b4",
+      "ci": {
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46306125525"
+      }
+    },
     {
       "number": 1134,
       "title": "SCR-06: verify manual completion for required video lessons",
@@ -248,9 +267,9 @@
       "milestone": "1.0.0",
       "headSha": "0e85611a1b63edde00eac4de45ecc803df7c7db7",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46262788221"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
