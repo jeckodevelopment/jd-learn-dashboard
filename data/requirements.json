@@ -918,8 +918,8 @@
     "state": "Parziale",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "183;1036;1104;1106;1109;1118;1127;1128;1131",
-    "todo": "La tranche implementa i campi Editor delle lezioni autorizzate in aula. Restano da coprire gli altri flussi authoring e da collaudare l'intero contesto Joomla; criterio CORE-11/content_events non promosso.",
+    "prs": "183;1036;1104;1106;1109;1118;1127;1128;1131;1148",
+    "todo": "La copertura include i campi Editor in aula e la preview pubblica delle lezioni, verificata con dispatch content plugin, sanitizzazione e rifiuto prima dell'evento se la preview non è disponibile. Restano gli altri flussi authoring e il collaudo manuale; criterio CORE-11/content_events non promosso.",
     "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core AC-66 e verificare plugin installati, ruoli/editor differenti, markup consentito e pulizia di script/iframe. Le lezioni bloccate per calendario/prerequisiti non devono attivare il dispatch; l’output deve restare nell’allowlist.",
     "criteria": "Editor e content plugin; Editor selezionato in Joomla; applicare gli eventi di preparazione contenuto nei contesti documentati, rispettando filtri e autorizzazioni"
   },

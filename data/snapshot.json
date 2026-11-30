@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-11-30T17:39:11.814063+00:00",
+  "generatedAt": "2026-11-30T18:48:35.640373+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "e1c22db2a057e839117aaf06653d031c474f97f1",
+  "sourceCommit": "d9c97746aa8635168fc3f16bae430a1ae96a247e",
   "progress": 66.75,
   "developmentProgress": 66.75,
   "manualAcceptanceProgress": 4.67,
@@ -129,12 +129,48 @@
   "progressBasis": "Criterion-based evidence floor with equal weight per in-scope requirement; unverifiable and unassessed criteria count as zero. Manual acceptance is calculated independently from REQUIREMENTS_STATUS.csv.",
   "counts": {
     "requirements": 249,
-    "prOpen": 0,
+    "prOpen": 1,
     "issuesOpen": 0,
     "p0": 0,
     "p1": 0
   },
   "prs": [
+    {
+      "number": 1149,
+      "title": "fix(i18n): remove Joomla references from learner access messages",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1149",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-11-30T18:40:48Z",
+      "mergedAt": null,
+      "labels": [],
+      "milestone": null,
+      "headSha": "90547233679a4377657ca2f88778a323d7417663",
+      "ci": {
+        "status": "completed",
+        "conclusion": "failure",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46486944254"
+      }
+    },
+    {
+      "number": 1148,
+      "title": "CORE-11: test public lesson preview content events",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1148",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-11-30T18:48:10Z",
+      "mergedAt": "2026-11-30T18:48:08Z",
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "4cfd300ba2e30458eaf27bb09c74df1bdfdb2ade",
+      "ci": {
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46488264019"
+      }
+    },
     {
       "number": 1147,
       "title": "DOC-09: complete troubleshooting guides and FAQ IT/EN",
@@ -244,9 +280,9 @@
       "milestone": "1.0.0",
       "headSha": "d28970a179dd3441e2d7909d629f14ad9ac3e01d",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46368200742"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1661,25 +1697,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1068,
-      "title": "fix(CORE-06): reject malformed quoted Joomla language values",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1068",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-11-26T18:26:55Z",
-      "mergedAt": "2026-11-26T18:26:53Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "75f45b9edb2e555809d30ad8cc2680a916e2bc00",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [],
@@ -1711,8 +1728,8 @@
   },
   "package": {
     "name": "JD-Learn-0.64.22-dev",
-    "createdAt": "2026-11-30T17:38:11Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46474325666/artifacts/15403494726"
+    "createdAt": "2026-11-30T18:47:03Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46487169144/artifacts/15410432218"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
