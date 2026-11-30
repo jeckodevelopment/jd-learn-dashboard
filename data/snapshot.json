@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-11-30T21:55:34.434306+00:00",
+  "generatedAt": "2026-11-30T22:13:58.623522+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "2363bba61349e3f83ef7318333698d8ebb78acdd",
+  "sourceCommit": "af8c0a2c3d0194f0a119e219c8cd24e316da0b09",
   "progress": 66.75,
   "developmentProgress": 66.75,
   "manualAcceptanceProgress": 4.67,
@@ -129,12 +129,50 @@
   "progressBasis": "Criterion-based evidence floor with equal weight per in-scope requirement; unverifiable and unassessed criteria count as zero. Manual acceptance is calculated independently from REQUIREMENTS_STATUS.csv.",
   "counts": {
     "requirements": 249,
-    "prOpen": 1,
+    "prOpen": 3,
     "issuesOpen": 0,
     "p0": 0,
     "p1": 0
   },
   "prs": [
+    {
+      "number": 1159,
+      "title": "Accoda la consegna del Quiz durante il salvataggio",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1159",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-11-30T22:09:12Z",
+      "mergedAt": null,
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "0863ff784550272ee06a27eb070705e31279e649",
+      "ci": {
+        "status": "completed",
+        "conclusion": "failure",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46524146561"
+      }
+    },
+    {
+      "number": 1160,
+      "title": "Fix CORE-13 secondary frontend menu context and quiz SEF round trips",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1160",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-11-30T22:07:33Z",
+      "mergedAt": null,
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "4d203222a2101c5409bc0b2b2fcec4117c5805b5",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46523868581"
+      }
+    },
     {
       "number": 1156,
       "title": "CORE-13: preserve Joomla menu context across quiz and secondary frontend views",
@@ -152,6 +190,25 @@
         "status": "completed",
         "conclusion": "failure",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46517001841"
+      }
+    },
+    {
+      "number": 1158,
+      "title": "Implement CORE-16 pathway custom field history",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1158",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-11-30T22:13:29Z",
+      "mergedAt": "2026-11-30T22:13:26Z",
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "7ee10427ca6e7d418e7ff2ca1437c2312f30cd4d",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46523857688"
       }
     },
     {
@@ -282,9 +339,9 @@
       "milestone": "1.0.0",
       "headSha": "9edc6aeef0a4c7aa06c7a62caafc7f5be87f27c9",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46492191342"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -301,9 +358,9 @@
       "milestone": "1.0.0",
       "headSha": "4cfd300ba2e30458eaf27bb09c74df1bdfdb2ade",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46488264019"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1677,26 +1734,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1076,
-      "title": "test(SEC-P5): protect negative end-to-end release coverage",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1076",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-11-26T22:16:45Z",
-      "mergedAt": "2026-11-26T22:16:43Z",
-      "labels": [
-        "documentation",
-        "P0"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "5d88478ad16ef6a6c21ff06de945111c708d3865",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [],
@@ -1728,8 +1765,8 @@
   },
   "package": {
     "name": "JD-Learn-0.64.22-dev",
-    "createdAt": "2026-11-30T21:54:42Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46520807324/artifacts/15426494152"
+    "createdAt": "2026-11-30T22:12:52Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46523857688/artifacts/15429365846"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
