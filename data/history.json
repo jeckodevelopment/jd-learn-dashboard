@@ -1,8 +1,32 @@
 {
   "schema": 1,
   "baselineAt": "2026-11-17T22:28:02.217447+00:00",
-  "generatedAt": "2026-11-30T22:32:49.455952+00:00",
+  "generatedAt": "2026-11-30T23:12:52.323571+00:00",
   "events": [
+    {
+      "type": "requirement_changed",
+      "at": "2026-11-30T23:12:52.323571+00:00",
+      "commit": "32ae628d404bcc52f79488d0836a8a686552a19d",
+      "id": "CORE-16",
+      "from": "Parziale",
+      "to": "Completata"
+    },
+    {
+      "type": "pr_merged",
+      "at": "2026-11-30T23:12:30Z",
+      "commit": "32ae628d404bcc52f79488d0836a8a686552a19d",
+      "number": 1162,
+      "title": "Complete CORE-16 editorial history coverage",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1162"
+    },
+    {
+      "type": "estimate_changed",
+      "at": "2026-11-30T23:12:52.323571+00:00",
+      "commit": "32ae628d404bcc52f79488d0836a8a686552a19d",
+      "from": 66.75,
+      "to": 66.99,
+      "asOf": "2026-11-28"
+    },
     {
       "type": "pr_merged",
       "at": "2026-11-30T22:32:20Z",
@@ -1578,30 +1602,6 @@
       "number": 982,
       "title": "test(SECDEV-02): audit PSR-12 reale su tutti i PHP con PHP_CodeSniffer",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/982"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-11-23T10:03:49Z",
-      "commit": "b4863d0f56ce5be1b65f5b0dfe9add940cd9c764",
-      "number": 981,
-      "title": "fix(SECDEV-02): localizzare e risolvere il debito PHP PSR-4 residuo",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/981"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-11-23T09:48:46Z",
-      "commit": "89be030c011440e53551db3016a2b0f54cb7815f",
-      "number": 980,
-      "title": "test(SECDEV-02): inventario PHP PSR-4 completo e blocco regressioni di stile",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/980"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-11-23T09:28:55Z",
-      "commit": "5ed0c3cf880017197f3cc3c9fa85cf844330f70a",
-      "number": 979,
-      "title": "test(SECDEV-02): impedire reintroduzione di API legacy Joomla 6",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/979"
     }
   ]
 }

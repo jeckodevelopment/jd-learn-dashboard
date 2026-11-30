@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-11-30T22:32:49.455952+00:00",
+  "generatedAt": "2026-11-30T23:12:52.323571+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "b1cab4515a3c41ab4729f0d4bb08826d39a90f7c",
-  "progress": 66.75,
-  "developmentProgress": 66.75,
+  "sourceCommit": "32ae628d404bcc52f79488d0836a8a686552a19d",
+  "progress": 66.99,
+  "developmentProgress": 66.99,
   "manualAcceptanceProgress": 4.67,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -13,7 +13,7 @@
     "requirements_passed": 0,
     "requirements_failed": 0,
     "coverage_percent": 4.67,
-    "fully_accepted_percent": 0.0
+    "fully_accepted_percent": 0
   },
   "macroareas": [
     {
@@ -23,7 +23,7 @@
       "weight_percent": 10.75,
       "development_evidence_floor_percent": 86.23,
       "manual_acceptance_coverage_percent": 13.04,
-      "manual_fully_accepted_percent": 0.0,
+      "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
       "unverifiable_criteria": 8,
       "unassessed_criteria": 0
@@ -34,8 +34,8 @@
       "requirements": 20,
       "weight_percent": 9.35,
       "development_evidence_floor_percent": 80.33,
-      "manual_acceptance_coverage_percent": 0.0,
-      "manual_fully_accepted_percent": 0.0,
+      "manual_acceptance_coverage_percent": 0,
+      "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
       "unverifiable_criteria": 13,
       "unassessed_criteria": 0
@@ -45,9 +45,9 @@
       "label": "Iscrizioni, lezioni e progressi",
       "requirements": 19,
       "weight_percent": 8.88,
-      "development_evidence_floor_percent": 75.0,
+      "development_evidence_floor_percent": 75,
       "manual_acceptance_coverage_percent": 5.26,
-      "manual_fully_accepted_percent": 0.0,
+      "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
       "unverifiable_criteria": 15,
       "unassessed_criteria": 0
@@ -58,8 +58,8 @@
       "requirements": 18,
       "weight_percent": 8.41,
       "development_evidence_floor_percent": 71.2,
-      "manual_acceptance_coverage_percent": 0.0,
-      "manual_fully_accepted_percent": 0.0,
+      "manual_acceptance_coverage_percent": 0,
+      "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
       "unverifiable_criteria": 20,
       "unassessed_criteria": 0
@@ -71,7 +71,7 @@
       "weight_percent": 7.94,
       "development_evidence_floor_percent": 70.59,
       "manual_acceptance_coverage_percent": 17.65,
-      "manual_fully_accepted_percent": 0.0,
+      "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
       "unverifiable_criteria": 14,
       "unassessed_criteria": 0
@@ -83,7 +83,7 @@
       "weight_percent": 6.07,
       "development_evidence_floor_percent": 71.15,
       "manual_acceptance_coverage_percent": 15.38,
-      "manual_fully_accepted_percent": 0.0,
+      "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
       "unverifiable_criteria": 10,
       "unassessed_criteria": 0
@@ -93,11 +93,11 @@
       "label": "Joomla, ACL e configurazione",
       "requirements": 38,
       "weight_percent": 17.76,
-      "development_evidence_floor_percent": 63.82,
+      "development_evidence_floor_percent": 65.13,
       "manual_acceptance_coverage_percent": 2.63,
-      "manual_fully_accepted_percent": 0.0,
+      "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
-      "unverifiable_criteria": 30,
+      "unverifiable_criteria": 29,
       "unassessed_criteria": 0
     },
     {
@@ -106,8 +106,8 @@
       "requirements": 51,
       "weight_percent": 23.83,
       "development_evidence_floor_percent": 51.73,
-      "manual_acceptance_coverage_percent": 0.0,
-      "manual_fully_accepted_percent": 0.0,
+      "manual_acceptance_coverage_percent": 0,
+      "manual_fully_accepted_percent": 0,
       "missing_criteria": 1,
       "unverifiable_criteria": 95,
       "unassessed_criteria": 0
@@ -118,8 +118,8 @@
       "requirements": 15,
       "weight_percent": 7.01,
       "development_evidence_floor_percent": 53.33,
-      "manual_acceptance_coverage_percent": 0.0,
-      "manual_fully_accepted_percent": 0.0,
+      "manual_acceptance_coverage_percent": 0,
+      "manual_fully_accepted_percent": 0,
       "missing_criteria": 5,
       "unverifiable_criteria": 24,
       "unassessed_criteria": 0
@@ -129,31 +129,12 @@
   "progressBasis": "Criterion-based evidence floor with equal weight per in-scope requirement; unverifiable and unassessed criteria count as zero. Manual acceptance is calculated independently from REQUIREMENTS_STATUS.csv.",
   "counts": {
     "requirements": 249,
-    "prOpen": 2,
-    "issuesOpen": 0,
-    "p0": 0,
+    "prOpen": 1,
+    "issuesOpen": 1,
+    "p0": 1,
     "p1": 0
   },
   "prs": [
-    {
-      "number": 1161,
-      "title": "Complete CORE-16 pathway history field coverage",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1161",
-      "status": "open",
-      "draft": false,
-      "updated": "2026-11-30T22:31:24Z",
-      "mergedAt": null,
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "2985a4c59488aaaa8660b724e1f2474299906103",
-      "ci": {
-        "status": "completed",
-        "conclusion": "failure",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46527941375"
-      }
-    },
     {
       "number": 1156,
       "title": "CORE-13: preserve Joomla menu context across quiz and secondary frontend views",
@@ -168,9 +149,47 @@
       "milestone": "1.0.0",
       "headSha": "090fa5d7ff928281f74ed61bfef21ee9db8eb3b1",
       "ci": {
-        "status": "completed",
-        "conclusion": "failure",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46517001841"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "number": 1162,
+      "title": "Complete CORE-16 editorial history coverage",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1162",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-11-30T23:12:33Z",
+      "mergedAt": "2026-11-30T23:12:30Z",
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "438ca58d3fad39dfc0d24611d8ca4d52e83f1508",
+      "ci": {
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46534481007"
+      }
+    },
+    {
+      "number": 1161,
+      "title": "Complete CORE-16 pathway history field coverage",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1161",
+      "status": "closed",
+      "draft": false,
+      "updated": "2026-11-30T23:11:28Z",
+      "mergedAt": null,
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "1b6ea175f46088823cde6a924eb2867f2efa975c",
+      "ci": {
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -244,9 +263,9 @@
       "milestone": "1.0.0",
       "headSha": "931f1838f3cbc024138486123f103376b0246d2c",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46520807324"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -263,9 +282,9 @@
       "milestone": "1.0.0",
       "headSha": "628df827937fe2c2820f89bc2e46c53f757632e2",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46515111840"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1675,47 +1694,21 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1080,
-      "title": "fix(MAIL-G): advance manager notice batches past queued requests",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1080",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-11-26T23:45:27Z",
-      "mergedAt": "2026-11-26T23:45:25Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "442e3d051a26d0273f41ff9014cc710e4c9ceb4f",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1079,
-      "title": "test(CORE-03): verify entitlement revocation across learner contexts",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1079",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-11-26T23:26:42Z",
-      "mergedAt": "2026-11-26T23:26:39Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "333db71648f625d03e75e268cba1e13dbfb99a0a",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
-  "issues": [],
+  "issues": [
+    {
+      "number": 1163,
+      "title": "[P0] La consegna del tentativo quiz non funziona",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1163",
+      "priority": "P0",
+      "labels": [
+        "P0"
+      ],
+      "updated": "2026-11-30T22:50:37Z",
+      "milestone": null
+    }
+  ],
   "manualQa": {
     "schema": 1,
     "updatedAt": "2026-11-17",
@@ -1744,8 +1737,8 @@
   },
   "package": {
     "name": "JD-Learn-0.64.22-dev",
-    "createdAt": "2026-11-30T22:31:36Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46527168447/artifacts/15430692230"
+    "createdAt": "2026-11-30T23:11:50Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46533603834/artifacts/15433193947"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

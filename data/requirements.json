@@ -970,12 +970,12 @@
   {
     "id": "CORE-16",
     "area": "CORE",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "183;192;1083;1084;1091;1102;1103;1113",
-    "todo": "PR #1113 adds CI coverage for pathway Content History restoring ordered course links and native tags without changing course states. Remaining work: checkout concurrency and restore combinations across all core entities; recovery of the teaching programme in a new draft is already present.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-23; AC-71; AC-119; AC-125; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Confronto/ripristino tramite UI core in tutte le combinazioni e collaudi AC-23/71/119/125 completi.",
+    "prs": "183;192;1083;1084;1091;1102;1103;1113;1162",
+    "todo": "Nessuno; il requisito è coperto da implementazione e regressioni automatiche per corsi, docenti e percorsi.",
+    "tests": "Eseguire e registrare AC-23; AC-71; AC-119; AC-125 secondo docs/QA_TESTBOOK.md. La CI automatica non attesta l'accettazione sull'installazione Joomla reale.",
     "criteria": "Content History e blocco modifica;  Storico editoriale Joomla su corsi, profili docente e altre entità editoriali supportate, con confronto e ripristino autorizzati e check-in/check-out contro sovrascritture concorrenti. Un corso pubblicato rimane modificabile con i normali comandi. Il ripristino editoriale conserva stato, versione didattica attiva, iscrizioni e risultati; il recupero di una struttura didattica differente prepara una nuova versione di lavoro, senza mutare la versione assegnata agli iscritti."
   },
   {
