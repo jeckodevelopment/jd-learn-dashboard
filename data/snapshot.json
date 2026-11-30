@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-11-30T22:13:58.623522+00:00",
+  "generatedAt": "2026-11-30T22:28:00.356594+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "af8c0a2c3d0194f0a119e219c8cd24e316da0b09",
+  "sourceCommit": "14d4c7a16f079bb3b9589924e4026ac8de3bc92e",
   "progress": 66.75,
   "developmentProgress": 66.75,
   "manualAcceptanceProgress": 4.67,
@@ -136,41 +136,41 @@
   },
   "prs": [
     {
+      "number": 1161,
+      "title": "Complete CORE-16 pathway history field coverage",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1161",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-11-30T22:27:30Z",
+      "mergedAt": null,
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "2772c3469e35f1fc64f89d9895e7b192d50a9ddc",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46527295949"
+      }
+    },
+    {
       "number": 1159,
       "title": "Accoda la consegna del Quiz durante il salvataggio",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1159",
       "status": "open",
       "draft": false,
-      "updated": "2026-11-30T22:09:12Z",
+      "updated": "2026-11-30T22:26:46Z",
       "mergedAt": null,
       "labels": [
         "P1"
       ],
       "milestone": "1.0.0",
-      "headSha": "0863ff784550272ee06a27eb070705e31279e649",
+      "headSha": "179298857641905b0db751f61dc2825e0ff4d604",
       "ci": {
-        "status": "completed",
-        "conclusion": "failure",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46524146561"
-      }
-    },
-    {
-      "number": 1160,
-      "title": "Fix CORE-13 secondary frontend menu context and quiz SEF round trips",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1160",
-      "status": "open",
-      "draft": false,
-      "updated": "2026-11-30T22:07:33Z",
-      "mergedAt": null,
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "4d203222a2101c5409bc0b2b2fcec4117c5805b5",
-      "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46523868581"
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46527168447"
       }
     },
     {
@@ -190,6 +190,25 @@
         "status": "completed",
         "conclusion": "failure",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46517001841"
+      }
+    },
+    {
+      "number": 1160,
+      "title": "Fix CORE-13 secondary frontend menu context and quiz SEF round trips",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1160",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-11-30T22:27:31Z",
+      "mergedAt": "2026-11-30T22:27:29Z",
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "83bec2e9ae8142b30fb9b908780d541c127676f5",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46526156935"
       }
     },
     {
@@ -301,9 +320,9 @@
       "milestone": "1.0.0",
       "headSha": "fcccd5f794672f9144d097403f8770c9d7b4559e",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46503055280"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -320,9 +339,9 @@
       "milestone": "1.0.0",
       "headSha": "f2aeb80366e73d4793507ebf1818196f6e6cc488",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46493865782"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1714,26 +1733,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1077,
-      "title": "docs(SEC-P5): reconcile E2E implementation and progress",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1077",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-11-26T22:31:04Z",
-      "mergedAt": "2026-11-26T22:31:02Z",
-      "labels": [
-        "documentation",
-        "P0"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "a9826eda70e8a760e5d70653ab42242cec8ff8ee",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [],
@@ -1765,8 +1764,8 @@
   },
   "package": {
     "name": "JD-Learn-0.64.22-dev",
-    "createdAt": "2026-11-30T22:12:52Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46523857688/artifacts/15429365846"
+    "createdAt": "2026-11-30T22:27:05Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46526156867/artifacts/15430266690"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
