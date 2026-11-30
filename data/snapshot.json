@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-11-30T19:17:23.364788+00:00",
+  "generatedAt": "2026-11-30T19:27:08.008631+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "768f4e99615cbc40646755a5a3ffa61cd7c6c914",
+  "sourceCommit": "25b0e819b9552497acf37e7298a408e1a589f787",
   "progress": 66.75,
   "developmentProgress": 66.75,
   "manualAcceptanceProgress": 4.67,
@@ -130,18 +130,37 @@
   "counts": {
     "requirements": 249,
     "prOpen": 2,
-    "issuesOpen": 1,
-    "p0": 1,
+    "issuesOpen": 0,
+    "p0": 0,
     "p1": 0
   },
   "prs": [
+    {
+      "number": 1153,
+      "title": "CORE-11: cover public course and teacher view events",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1153",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-11-30T19:21:17Z",
+      "mergedAt": null,
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "9f2589b2c2950f3e75ccdce13171a7455e0fcd0e",
+      "ci": {
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
     {
       "number": 1150,
       "title": "CORE-11: cover public course and teacher view events",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1150",
       "status": "open",
       "draft": false,
-      "updated": "2026-11-30T19:17:14Z",
+      "updated": "2026-11-30T19:19:22Z",
       "mergedAt": null,
       "labels": [
         "P1"
@@ -158,19 +177,19 @@
       "number": 1152,
       "title": "Fix editable pathway category and ACL-safe category changes",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1152",
-      "status": "open",
+      "status": "merged",
       "draft": false,
-      "updated": "2026-11-30T19:16:22Z",
-      "mergedAt": null,
+      "updated": "2026-11-30T19:26:47Z",
+      "mergedAt": "2026-11-30T19:26:45Z",
       "labels": [
         "P0"
       ],
       "milestone": "1.0.0",
-      "headSha": "724a297b0b37efedde870d5beb158d475fe5a53f",
+      "headSha": "f2aeb80366e73d4793507ebf1818196f6e6cc488",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46493399664"
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46493865782"
       }
     },
     {
@@ -1699,40 +1718,9 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1070,
-      "title": "fix(CORE-13): reject repeated separators in Joomla SEO route aliases",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1070",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-11-26T18:56:16Z",
-      "mergedAt": "2026-11-26T18:56:13Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "5538514c27bedc57232fc27e297abfaeda04d329",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
-  "issues": [
-    {
-      "number": 1151,
-      "title": "Bug: learning path category is locked and saving an existing path fails",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1151",
-      "priority": "P0",
-      "labels": [
-        "P0"
-      ],
-      "updated": "2026-11-30T19:10:15Z",
-      "milestone": "1.0.0"
-    }
-  ],
+  "issues": [],
   "manualQa": {
     "schema": 1,
     "updatedAt": "2026-11-17",
@@ -1761,8 +1749,8 @@
   },
   "package": {
     "name": "JD-Learn-0.64.22-dev",
-    "createdAt": "2026-11-30T19:15:26Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46492191342/artifacts/15411468972"
+    "createdAt": "2026-11-30T19:24:15Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46493865560/artifacts/15413169133"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
