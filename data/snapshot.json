@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-11-30T21:11:34.116753+00:00",
+  "generatedAt": "2026-11-30T21:23:34.852609+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "0c0d99a9f72ac04e6e35ae6800fa4ac80a2d7892",
+  "sourceCommit": "a16e916a81774e1a9a05aa60f6c7ba52e5234ccb",
   "progress": 66.75,
   "developmentProgress": 66.75,
   "manualAcceptanceProgress": 4.67,
@@ -129,12 +129,50 @@
   "progressBasis": "Criterion-based evidence floor with equal weight per in-scope requirement; unverifiable and unassessed criteria count as zero. Manual acceptance is calculated independently from REQUIREMENTS_STATUS.csv.",
   "counts": {
     "requirements": 249,
-    "prOpen": 0,
+    "prOpen": 1,
     "issuesOpen": 0,
     "p0": 0,
     "p1": 0
   },
   "prs": [
+    {
+      "number": 1156,
+      "title": "CORE-13: preserve Joomla menu context across quiz and secondary frontend views",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1156",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-11-30T21:23:03Z",
+      "mergedAt": null,
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "6e8e40809cf19c97f2d8b571f219346c8d9a152b",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46516168767"
+      }
+    },
+    {
+      "number": 1155,
+      "title": "Fix CORE-13 quiz menu context",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1155",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-11-30T21:23:15Z",
+      "mergedAt": "2026-11-30T21:23:13Z",
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "628df827937fe2c2820f89bc2e46c53f757632e2",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46515111840"
+      }
+    },
     {
       "number": 1154,
       "title": "DOC-06: chiarisce gli override delle notifiche nel corso",
@@ -1660,26 +1698,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1074,
-      "title": "feat(DOC-10): bind release candidate notes to changelog",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1074",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-11-26T21:42:54Z",
-      "mergedAt": "2026-11-26T21:42:52Z",
-      "labels": [
-        "documentation",
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "9a5e5f6a4e850995e58f32c261a51f56557e0ad4",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [],
@@ -1711,8 +1729,8 @@
   },
   "package": {
     "name": "JD-Learn-0.64.22-dev",
-    "createdAt": "2026-11-30T21:10:29Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46512921809/artifacts/15422079610"
+    "createdAt": "2026-11-30T21:22:23Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46515111840/artifacts/15424327381"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
