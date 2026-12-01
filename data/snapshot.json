@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-01T20:11:04.200969+00:00",
+  "generatedAt": "2026-12-01T20:52:40.646305+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
   "sourceCommit": "0edb3b7b28b597591c69a2fb7ade0b016e354aaa",
   "progress": 66.99,
@@ -129,12 +129,31 @@
   "progressBasis": "Criterion-based evidence floor with equal weight per in-scope requirement; unverifiable and unassessed criteria count as zero. Manual acceptance is calculated independently from REQUIREMENTS_STATUS.csv.",
   "counts": {
     "requirements": 249,
-    "prOpen": 0,
-    "issuesOpen": 1,
-    "p0": 1,
+    "prOpen": 1,
+    "issuesOpen": 0,
+    "p0": 0,
     "p1": 0
   },
   "prs": [
+    {
+      "number": 1172,
+      "title": "Fix CORE-13 preserve originating Joomla menu for derived frontend views",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1172",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-12-01T20:35:12Z",
+      "mergedAt": null,
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "4c37451426714ae4f90bdff129fa6a5113e57b68",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46739381573"
+      }
+    },
     {
       "number": 1171,
       "title": "Support public previews for document lessons (ISC-04)",
@@ -1676,19 +1695,7 @@
       }
     }
   ],
-  "issues": [
-    {
-      "number": 1163,
-      "title": "[P0] La consegna del tentativo quiz non funziona",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1163",
-      "priority": "P0",
-      "labels": [
-        "P0"
-      ],
-      "updated": "2026-11-30T22:50:37Z",
-      "milestone": null
-    }
-  ],
+  "issues": [],
   "manualQa": {
     "schema": 1,
     "updatedAt": "2026-11-17",
@@ -1717,8 +1724,8 @@
   },
   "package": {
     "name": "JD-Learn-0.64.26-dev",
-    "createdAt": "2026-12-01T20:10:11Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46733323208/artifacts/15535790863"
+    "createdAt": "2026-12-01T20:40:23Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46739381573/artifacts/15539235401"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
