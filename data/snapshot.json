@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-02T18:27:07.183303+00:00",
+  "generatedAt": "2026-12-02T19:29:01.100467+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "45cc26849bc35cb1ab85221742960c438a258b1b",
+  "sourceCommit": "97f8e46ef196d5764e117bd962b806f8db4aacf6",
   "progress": 66.99,
   "developmentProgress": 66.99,
   "manualAcceptanceProgress": 4.67,
@@ -129,31 +129,12 @@
   "progressBasis": "Criterion-based evidence floor with equal weight per in-scope requirement; unverifiable and unassessed criteria count as zero. Manual acceptance is calculated independently from REQUIREMENTS_STATUS.csv.",
   "counts": {
     "requirements": 249,
-    "prOpen": 2,
+    "prOpen": 1,
     "issuesOpen": 1,
     "p0": 0,
     "p1": 1
   },
   "prs": [
-    {
-      "number": 1197,
-      "title": "CORE-20: complete native pathway lifecycle state filters",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1197",
-      "status": "open",
-      "draft": false,
-      "updated": "2026-12-02T18:17:30Z",
-      "mergedAt": null,
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "e5767d8ef28a1c3b2327476d188aee2faa34bb9c",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
     {
       "number": 1195,
       "title": "docs: record CORE-20 question bank merge evidence",
@@ -172,6 +153,25 @@
         "status": "completed",
         "conclusion": "failure",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46929698322"
+      }
+    },
+    {
+      "number": 1197,
+      "title": "CORE-20: complete native pathway lifecycle state filters",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1197",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-02T19:22:16Z",
+      "mergedAt": "2026-12-02T19:22:13Z",
+      "labels": [
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "487c9441d411db7fd2df68d0769949f0ad53e3b1",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46947269655"
       }
     },
     {
@@ -344,9 +344,9 @@
       "milestone": "1.0.0",
       "headSha": "7f378265496eccf250e9edacda7e9eb49587e979",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46896746278"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1693,25 +1693,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1113,
-      "title": "test(CORE-16): verify pathway Content History restore",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1113",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-11-28T18:11:18Z",
-      "mergedAt": "2026-11-28T18:11:15Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "c9260925c5894a0aa5c7ca4f0aaf5bc2d73e9a38",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1754,9 +1735,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.64.36-dev",
-    "createdAt": "2026-12-02T18:00:05Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46934982651/artifacts/15635687954"
+    "name": "JD-Learn-0.64.37-dev",
+    "createdAt": "2026-12-02T19:19:14Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46946282528/artifacts/15644130157"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
