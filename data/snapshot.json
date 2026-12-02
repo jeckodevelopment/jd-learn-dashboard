@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-02T21:43:20.991421+00:00",
+  "generatedAt": "2026-12-02T21:56:20.485439+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "abc832fae116da55a4a38b2084c9b295fc07db80",
-  "progress": 67.05,
-  "developmentProgress": 67.05,
+  "sourceCommit": "9dbb2a242cbaa1e89bb8c1ebe1c343c34e569f24",
+  "progress": 67.1,
+  "developmentProgress": 67.1,
   "manualAcceptanceProgress": 4.67,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -105,11 +105,11 @@
       "label": "Privacy, sicurezza e compatibilità",
       "requirements": 51,
       "weight_percent": 23.83,
-      "development_evidence_floor_percent": 52.01,
+      "development_evidence_floor_percent": 52.23,
       "manual_acceptance_coverage_percent": 0,
       "manual_fully_accepted_percent": 0,
       "missing_criteria": 1,
-      "unverifiable_criteria": 94,
+      "unverifiable_criteria": 93,
       "unassessed_criteria": 0
     },
     {
@@ -153,6 +153,25 @@
         "status": "completed",
         "conclusion": "failure",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46929698322"
+      }
+    },
+    {
+      "number": 1203,
+      "title": "EDGE-12: bound Stream tokens to the lesson teaching deadline",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1203",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-02T21:55:54Z",
+      "mergedAt": "2026-12-02T21:55:51Z",
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "c2889f30c50c27dd77c109aafe98440a20be7b40",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46978381469"
       }
     },
     {
@@ -1672,26 +1691,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1119,
-      "title": "docs: record merged CORE-11 classroom preparation",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1119",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-11-28T22:12:57Z",
-      "mergedAt": "2026-11-28T22:12:54Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "62df7e82478c9c134fbc29cf741efd54b22347ab",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1734,9 +1733,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.64.42-dev",
-    "createdAt": "2026-12-02T21:39:02Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46975711971/artifacts/15656183402"
+    "name": "JD-Learn-0.64.43-dev",
+    "createdAt": "2026-12-02T21:54:05Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46978381469/artifacts/15660470867"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
