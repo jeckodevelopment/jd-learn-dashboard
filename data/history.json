@@ -1,8 +1,16 @@
 {
   "schema": 1,
   "baselineAt": "2026-11-17T22:28:02.217447+00:00",
-  "generatedAt": "2026-12-02T22:50:42.301262+00:00",
+  "generatedAt": "2026-12-02T23:03:30.945154+00:00",
   "events": [
+    {
+      "type": "pr_merged",
+      "at": "2026-12-02T23:03:00Z",
+      "commit": "115e6794b7dea9432dbe7b6015dac2138668e97c",
+      "number": 1207,
+      "title": "CERT-02 / CERT-04: serialize certificate issuance and make replay idempotent",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1207"
+    },
     {
       "type": "pr_merged",
       "at": "2026-12-02T22:50:09Z",
@@ -1594,14 +1602,6 @@
       "number": 1028,
       "title": "refactor(SECDEV-02): eliminate final 27 PSR-12 findings with native Joomla contracts preserved",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1028"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-11-25T08:55:47Z",
-      "commit": "f12e7c5207650b449e72749a73cf3f86bfc8006a",
-      "number": 1027,
-      "title": "refactor(SECDEV-02): reduce PSR-12 findings 102 to 27 with zero regressions",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1027"
     }
   ]
 }
