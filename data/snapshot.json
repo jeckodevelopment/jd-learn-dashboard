@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-02T16:44:33.840482+00:00",
+  "generatedAt": "2026-12-02T18:27:07.183303+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "61a4d55e33d8a9b5f1a601b56aaf387a799f466d",
+  "sourceCommit": "45cc26849bc35cb1ab85221742960c438a258b1b",
   "progress": 66.99,
   "developmentProgress": 66.99,
   "manualAcceptanceProgress": 4.67,
@@ -129,12 +129,31 @@
   "progressBasis": "Criterion-based evidence floor with equal weight per in-scope requirement; unverifiable and unassessed criteria count as zero. Manual acceptance is calculated independently from REQUIREMENTS_STATUS.csv.",
   "counts": {
     "requirements": 249,
-    "prOpen": 1,
+    "prOpen": 2,
     "issuesOpen": 1,
     "p0": 0,
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1197,
+      "title": "CORE-20: complete native pathway lifecycle state filters",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1197",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-12-02T18:17:30Z",
+      "mergedAt": null,
+      "labels": [
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "e5767d8ef28a1c3b2327476d188aee2faa34bb9c",
+      "ci": {
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
     {
       "number": 1195,
       "title": "docs: record CORE-20 question bank merge evidence",
@@ -150,9 +169,28 @@
       "milestone": "1.0.0",
       "headSha": "a032807ee7bba5c3a69135b041fef4abce3aa181",
       "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
+        "status": "completed",
+        "conclusion": "failure",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46929698322"
+      }
+    },
+    {
+      "number": 1196,
+      "title": "fix(admin): normalize communications audit pagination (CORE-20)",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1196",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-02T18:18:38Z",
+      "mergedAt": "2026-12-02T18:18:35Z",
+      "labels": [
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "8a10e273bd1087cb825acf6f8d10713038b0bde1",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46934982651"
       }
     },
     {
@@ -325,9 +363,9 @@
       "milestone": "1.0.0",
       "headSha": "3dce9604c28c98fc92e88cda1dc3b0c4f8c7d649",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46894874235"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1674,26 +1712,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1112,
-      "title": "docs(CORE-10): registra copertura campi e build #1111",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1112",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-11-28T17:41:22Z",
-      "mergedAt": "2026-11-28T17:41:19Z",
-      "labels": [
-        "documentation",
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "6f77280b2dcfddeafb090253398fbe5367bb47ab",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1736,9 +1754,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.64.35-dev",
-    "createdAt": "2026-12-02T16:39:54Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46924911592/artifacts/15632506886"
+    "name": "JD-Learn-0.64.36-dev",
+    "createdAt": "2026-12-02T18:00:05Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46934982651/artifacts/15635687954"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
