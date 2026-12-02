@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-02T21:00:36.896263+00:00",
+  "generatedAt": "2026-12-02T21:26:41.870420+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "14cea88ff49dd3c60b48f6018ff79d064e555ed0",
-  "progress": 66.99,
-  "developmentProgress": 66.99,
+  "sourceCommit": "24dc9b410ffe5f0e12c6f12459d3b2184e8d7d71",
+  "progress": 67.05,
+  "developmentProgress": 67.05,
   "manualAcceptanceProgress": 4.67,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -105,11 +105,11 @@
       "label": "Privacy, sicurezza e compatibilità",
       "requirements": 51,
       "weight_percent": 23.83,
-      "development_evidence_floor_percent": 51.73,
+      "development_evidence_floor_percent": 52.01,
       "manual_acceptance_coverage_percent": 0,
       "manual_fully_accepted_percent": 0,
       "missing_criteria": 1,
-      "unverifiable_criteria": 95,
+      "unverifiable_criteria": 94,
       "unassessed_criteria": 0
     },
     {
@@ -153,6 +153,25 @@
         "status": "completed",
         "conclusion": "failure",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46929698322"
+      }
+    },
+    {
+      "number": 1201,
+      "title": "EDGE-03: preserve explicit prerequisite selections and reconcile implementation",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1201",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-02T21:26:14Z",
+      "mergedAt": "2026-12-02T21:26:12Z",
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "0aae7189eb9f3c8aefc096ff3c85815e6bf94fbd",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46971989815"
       }
     },
     {
@@ -303,9 +322,9 @@
       "milestone": "1.0.0",
       "headSha": "dc4de554f7a8429edae2044d8d76802d3b59160b",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46913303821"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1673,25 +1692,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1117,
-      "title": "CORE-16: guard concurrent history restore for courses and teachers",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1117",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-11-28T21:38:06Z",
-      "mergedAt": "2026-11-28T21:38:04Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "1c89b2681398e4070f09746b3120fd1f3ffad7be",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1734,9 +1734,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.64.40-dev",
-    "createdAt": "2026-12-02T20:57:34Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46968159891/artifacts/15652702982"
+    "name": "JD-Learn-0.64.41-dev",
+    "createdAt": "2026-12-02T21:18:55Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46971989815/artifacts/15655601421"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
