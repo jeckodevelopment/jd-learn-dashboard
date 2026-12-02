@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-02T15:31:49.163437+00:00",
+  "generatedAt": "2026-12-02T16:42:14.655539+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "ff1fe2e9abfc3a5af99b0be1ac3914216a12a843",
+  "sourceCommit": "61a4d55e33d8a9b5f1a601b56aaf387a799f466d",
   "progress": 66.99,
   "developmentProgress": 66.99,
   "manualAcceptanceProgress": 4.67,
@@ -129,12 +129,51 @@
   "progressBasis": "Criterion-based evidence floor with equal weight per in-scope requirement; unverifiable and unassessed criteria count as zero. Manual acceptance is calculated independently from REQUIREMENTS_STATUS.csv.",
   "counts": {
     "requirements": 249,
-    "prOpen": 0,
+    "prOpen": 1,
     "issuesOpen": 1,
     "p0": 0,
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1195,
+      "title": "docs: record CORE-20 question bank merge evidence",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1195",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-02T16:40:41Z",
+      "mergedAt": null,
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "a032807ee7bba5c3a69135b041fef4abce3aa181",
+      "ci": {
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "number": 1194,
+      "title": "fix(admin): normalize question bank pagination",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1194",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-02T16:35:17Z",
+      "mergedAt": "2026-12-02T16:35:14Z",
+      "labels": [
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "6df1655ece15aeca06d47aace3f511ed946cca20",
+      "ci": {
+        "status": "completed",
+        "conclusion": "cancelled",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46924911592"
+      }
+    },
     {
       "number": 1193,
       "title": "docs: record CORE-20 certificate pagination merge",
@@ -305,9 +344,9 @@
       "milestone": "1.0.0",
       "headSha": "6ad7a89dd467a17d006cbefbd5895d0a34b4d5d8",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46892019078"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -325,9 +364,9 @@
       "milestone": "1.0.0",
       "headSha": "583836129cc1ed11bcc86a4c482b13b1be0025b3",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46875996604"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -344,9 +383,9 @@
       "milestone": "1.0.0",
       "headSha": "acac642dbc4edc82f8431b0485678ca93d93094b",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46874235454"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1655,25 +1694,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1111,
-      "title": "fix(CORE-10): applica i viewing level ai campi docente",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1111",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-11-28T17:18:50Z",
-      "mergedAt": "2026-11-28T17:18:48Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "e30333f7f8ae6263895874b861d4ea0bde93541c",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1716,9 +1736,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.64.34-dev",
-    "createdAt": "2026-12-02T15:25:09Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46913303821/artifacts/15622698119"
+    "name": "JD-Learn-0.64.35-dev",
+    "createdAt": "2026-12-02T16:39:54Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46924911592/artifacts/15632506886"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
