@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-02T07:28:23.364695+00:00",
+  "generatedAt": "2026-12-02T09:24:36.943458+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "499750420d0eb52c30af7693100746c872f871e9",
+  "sourceCommit": "8410f1cd2c2fcabca70d62325b6cfab19f3dd936",
   "progress": 66.99,
   "developmentProgress": 66.99,
   "manualAcceptanceProgress": 4.67,
@@ -129,12 +129,50 @@
   "progressBasis": "Criterion-based evidence floor with equal weight per in-scope requirement; unverifiable and unassessed criteria count as zero. Manual acceptance is calculated independently from REQUIREMENTS_STATUS.csv.",
   "counts": {
     "requirements": 249,
-    "prOpen": 0,
+    "prOpen": 1,
     "issuesOpen": 1,
     "p0": 0,
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1178,
+      "title": "Fix missing component diagnostics quickicon in Atum",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1178",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-12-02T09:15:33Z",
+      "mergedAt": null,
+      "labels": [
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "83a1452edd1ca5c69b386ceef5ab0aee948614b6",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46849192495"
+      }
+    },
+    {
+      "number": 1177,
+      "title": "Validate keyed menu identity in JD Learn routing (CORE-13)",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1177",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-02T09:24:11Z",
+      "mergedAt": "2026-12-02T09:24:08Z",
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "4ff2985ddccd3f7e6ef80fdcededbeb4ffd19a37",
+      "ci": {
+        "status": "completed",
+        "conclusion": "failure",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46850605754"
+      }
+    },
     {
       "number": 1176,
       "title": "Preserve repeatable fields in Content History (CORE-10)",
@@ -1654,26 +1692,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1094,
-      "title": "docs(STU-01): record merged implementation evidence",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1094",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-11-27T20:13:39Z",
-      "mergedAt": "2026-11-27T20:13:36Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "c838d415cd972c7411c8e403350c0bbe6c8d3b5e",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1716,9 +1734,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.64.27-dev",
-    "createdAt": "2026-12-02T07:26:31Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46831817596/artifacts/15580423750"
+    "name": "JD-Learn-0.64.28-dev",
+    "createdAt": "2026-12-02T09:22:47Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46849334604/artifacts/15588132842"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
