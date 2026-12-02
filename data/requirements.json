@@ -2326,7 +2326,7 @@
     "state": "Parziale",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "300;556;557;559;568;1207;1208",
+    "prs": "300;556;557;559;568;1207;1208;1209",
     "todo": "Completare il requisito e i relativi test manuali secondo docs/CERTIFICATES_1.0.0.md. Verificare recupero puntuale eligible_missing, timbro storico, transazione, idempotenza e audit in Joomla.",
     "tests": "Eseguire test CI e accettazione manuale Joomla; nessuna accettazione dichiarata. Collaudare azione Recupera attestato mancante con e senza privilegi, CSRF, template, override e doppio invio.",
     "criteria": "Emissione automatica di un attestato solo dopo il completamento effettivo e persistito di un corso in modalità apprendimento, secondo le regole di completamento core. Mai su salvataggio editoriale, anteprima, corso non completato o sola consultazione."
@@ -2348,7 +2348,7 @@
     "state": "Parziale",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "300;568;1207;1208",
+    "prs": "300;568;1207;1208;1209",
     "todo": "Completare il requisito e i relativi test manuali secondo docs/CERTIFICATES_1.0.0.md. Verificare recupero puntuale eligible_missing, timbro storico, transazione, idempotenza e audit in Joomla.",
     "tests": "Eseguire test CI e accettazione manuale Joomla; nessuna accettazione dichiarata. Collaudare azione Recupera attestato mancante con e senza privilegi, CSRF, template, override e doppio invio.",
     "criteria": "Codice univoco, stabile, non riutilizzato; emissione idempotente anche per eventi/richieste concorrenti. Persistenza di identità corso, studente, versione didattica e data, senza rigenerazioni spurie."
