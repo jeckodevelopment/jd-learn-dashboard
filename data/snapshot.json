@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-03T22:11:54.961791+00:00",
+  "generatedAt": "2026-12-03T22:31:02.801211+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "d3a31b20acce012c2e3f94ee5ce4b311b9d14600",
+  "sourceCommit": "e88796e659f18325a1321f0e3896ed090276284e",
   "progress": 67.76,
   "developmentProgress": 67.76,
   "manualAcceptanceProgress": 4.67,
@@ -136,22 +136,80 @@
   },
   "prs": [
     {
-      "number": 1222,
-      "title": "CORE-06: resolve native editorial workflow labels in runtime catalogs",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1222",
+      "number": 1230,
+      "title": "CERT-H: persist and resume bounded certificate recovery jobs",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1230",
       "status": "open",
       "draft": false,
-      "updated": "2026-12-03T20:47:02Z",
+      "updated": "2026-12-03T22:27:49Z",
       "mergedAt": null,
       "labels": [
         "P1"
       ],
       "milestone": "1.0.0",
-      "headSha": "08b441e6ed0c5bc42271394b8a8369f4415cfd4f",
+      "headSha": "f2c156ecd41c2b47ff4bbb5ae40d161e598660de",
+      "ci": {
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47217609964"
+      }
+    },
+    {
+      "number": 1222,
+      "title": "CORE-06: resolve native editorial workflow labels in runtime catalogs",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1222",
+      "status": "closed",
+      "draft": false,
+      "updated": "2026-12-03T22:30:47Z",
+      "mergedAt": null,
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "7b3fa46e01a82bf8526edb0e4f54d207864baaa9",
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47199623433"
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47216845186"
+      }
+    },
+    {
+      "number": 1229,
+      "title": "CORE-06: localize editorial workflow runtime labels",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1229",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-03T22:30:39Z",
+      "mergedAt": "2026-12-03T22:30:37Z",
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "133a1f0a670651f29b44e9e68f7489e90a73a036",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47216804009"
+      }
+    },
+    {
+      "number": 1195,
+      "title": "docs: record CORE-20 question bank merge evidence",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1195",
+      "status": "closed",
+      "draft": true,
+      "updated": "2026-12-03T22:16:08Z",
+      "mergedAt": null,
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "a032807ee7bba5c3a69135b041fef4abce3aa181",
+      "ci": {
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -477,26 +535,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "fe92aabdf4256c61cf6b84e0f5be514537c0067e",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1195,
-      "title": "docs: record CORE-20 question bank merge evidence",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1195",
-      "status": "closed",
-      "draft": true,
-      "updated": "2026-12-03T15:29:52Z",
-      "mergedAt": null,
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "a032807ee7bba5c3a69135b041fef4abce3aa181",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -1650,44 +1688,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1146,
-      "title": "Revert site-specific frontend polish from JD Learn core",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1146",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-11-30T17:18:34Z",
-      "mergedAt": "2026-11-30T17:17:10Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "643f365e21077958216842165183d8f9a0fc862b",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1145,
-      "title": "Frontend: polish course category and classroom states",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1145",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-11-30T17:00:33Z",
-      "mergedAt": "2026-11-30T17:00:11Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "e49623c1efaa1920a0e358d692480b6aa940c46f",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1731,8 +1731,8 @@
   },
   "package": {
     "name": "JD-Learn-0.67.0-dev",
-    "createdAt": "2026-12-03T22:06:24Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47212922619/artifacts/15777513812"
+    "createdAt": "2026-12-03T22:30:43Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47216845120/artifacts/15781050059"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
