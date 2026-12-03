@@ -2392,9 +2392,9 @@
     "state": "Parziale",
     "scope": "1.0.0",
     "manual": "Parziale",
-    "prs": "302;304;473;477;490;563;565;566;1218;1221;1223;1228",
-    "todo": "Nuovi criteri approvati nella PR #1219: selective_bulk_recovery; full_bulk_regeneration; key_change_recovery. Verifica e implementazione residue secondo CERT-E/F/G/H/I; CERT-E verificato automaticamente; collaudo Joomla pendente.",
-    "tests": "Eseguire restore coordinato di database, directory privata e secret Joomla su installazione disposable; verificare identità, snapshot, seriale, audit e download. Nuovi criteri approvati nella PR #1219: selective_bulk_recovery; full_bulk_regeneration; key_change_recovery. Verifica e implementazione residue secondo CERT-E/F/G/H/I; CERT-E verificato automaticamente; collaudo Joomla pendente.",
+    "prs": "302;304;473;477;490;563;565;566;1218;1221;1223;1228;1232",
+    "todo": "Nuovi criteri approvati nella PR #1219: selective_bulk_recovery; full_bulk_regeneration; key_change_recovery. Verifica e implementazione residue secondo CERT-E/F/G/H/I; CERT-E verificato automaticamente; collaudo Joomla pendente. PR #1232 copre soltanto il motore persistito; restano interfaccia di preview/conferma, stato paginato, ACL/CSRF e regressioni di revoca/concorrenza. CERT-H resta incompleto.",
+    "tests": "Eseguire restore coordinato di database, directory privata e secret Joomla su installazione disposable; verificare identità, snapshot, seriale, audit e download. Nuovi criteri approvati nella PR #1219: selective_bulk_recovery; full_bulk_regeneration; key_change_recovery. Verifica e implementazione residue secondo CERT-E/F/G/H/I; CERT-E verificato automaticamente; collaudo Joomla pendente. Per CERT-H completare la seconda tranche amministrativa e collaudare preview obsoleta, admission idempotente, ACL fresca, CSRF, retry/ripresa, audit e revoca durante job.",
     "criteria": "Lifecycle affidabile: upgrade non elimina attestati; rigenerazione del PDF, se necessaria per problemi tecnici, non muta codice o dati certificati; audit minimo ed error handling con protezione dei dati. Definire e collaudare backup/ripristino."
   },
   {
