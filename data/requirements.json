@@ -2371,8 +2371,8 @@
     "scope": "1.0.0",
     "manual": "Non eseguita",
     "prs": "304;475;479;481;549;568;1228",
-    "todo": "Nessuno; elenco, dettaglio, download protetto e ACL sono implementati. Verificare recupero puntuale eligible_missing, timbro storico, transazione, idempotenza e audit in Joomla. Nuovi criteri approvati nella PR #1219: integrity_diagnostics. Verifica e implementazione residue secondo CERT-E/F/G/H/I; CI del candidato CERT-E pendente.",
-    "tests": "Eseguire e registrare gli scenari manuali CERT-C sul sito Joomla di prova. Collaudare azione Recupera attestato mancante con e senza privilegi, CSRF, template, override e doppio invio. Nuovi criteri approvati nella PR #1219: integrity_diagnostics. Verifica e implementazione residue secondo CERT-E/F/G/H/I; CI del candidato CERT-E pendente.",
+    "todo": "Il criterio CERT-06/integrity_diagnostics è implementato. Resta non verificabile la matrice completa di ACL/ruoli e casi limite su installazione Joomla reale. Il recupero massivo selettivo e la rigenerazione massiva esplicita appartengono a CERT-08 e restano distinti.",
+    "tests": "Eseguire sul sito Joomla di prova i casi QA di CERT-06: autorizzazione per ruolo, accesso negato senza permesso/CSRF, stati PDF integro/mancante/alterato/non autenticabile/storage non disponibile, limite di 10 elementi e recupero puntuale senza nuova emissione. Registrare build ed esito; non dichiarare il collaudo manuale superato dalla CI.",
     "criteria": "Vista amministrativa per ricerca, consultazione e download degli attestati emessi, con ACL coerenti con Joomla e limitazione dei dati visibili."
   },
   {

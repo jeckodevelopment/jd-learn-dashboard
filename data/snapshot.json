@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-03T22:31:02.801211+00:00",
+  "generatedAt": "2026-12-03T22:41:41.800445+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "e88796e659f18325a1321f0e3896ed090276284e",
-  "progress": 67.76,
-  "developmentProgress": 67.76,
+  "sourceCommit": "0bd3de7cd65515c30e1d2b40a6176a9cb392d006",
+  "progress": 67.92,
+  "developmentProgress": 67.92,
   "manualAcceptanceProgress": 4.67,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -69,10 +69,10 @@
       "label": "Materiali, quiz e attestati",
       "requirements": 17,
       "weight_percent": 7.94,
-      "development_evidence_floor_percent": 78.85,
+      "development_evidence_floor_percent": 80.81,
       "manual_acceptance_coverage_percent": 17.65,
       "manual_fully_accepted_percent": 0,
-      "missing_criteria": 3,
+      "missing_criteria": 2,
       "unverifiable_criteria": 10,
       "unassessed_criteria": 0
     },
@@ -149,9 +149,48 @@
       "milestone": "1.0.0",
       "headSha": "f2c156ecd41c2b47ff4bbb5ae40d161e598660de",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
+        "status": "completed",
+        "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47217609964"
+      }
+    },
+    {
+      "number": 1231,
+      "title": "docs: close CERT-G integrity diagnostic criterion",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1231",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-03T22:41:21Z",
+      "mergedAt": "2026-12-03T22:41:18Z",
+      "labels": [
+        "documentation",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "d8afa138df6b0840b341b48c71b7491cd3b5d250",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47219702273"
+      }
+    },
+    {
+      "number": 1229,
+      "title": "CORE-06: localize editorial workflow runtime labels",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1229",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-03T22:31:12Z",
+      "mergedAt": "2026-12-03T22:30:37Z",
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "133a1f0a670651f29b44e9e68f7489e90a73a036",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47218223529"
       }
     },
     {
@@ -171,25 +210,6 @@
         "status": "completed",
         "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47216845186"
-      }
-    },
-    {
-      "number": 1229,
-      "title": "CORE-06: localize editorial workflow runtime labels",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1229",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-03T22:30:39Z",
-      "mergedAt": "2026-12-03T22:30:37Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "133a1f0a670651f29b44e9e68f7489e90a73a036",
-      "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47216804009"
       }
     },
     {
@@ -1669,25 +1689,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1147,
-      "title": "DOC-09: complete troubleshooting guides and FAQ IT/EN",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1147",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-11-30T17:38:49Z",
-      "mergedAt": "2026-11-30T17:38:46Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "f1b9436dac1d51ac31ec90cdaa35c70944b17221",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1730,9 +1731,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.67.0-dev",
-    "createdAt": "2026-12-03T22:30:43Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47216845120/artifacts/15781050059"
+    "name": "JD-Learn-0.67.1-dev",
+    "createdAt": "2026-12-03T22:36:10Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47218223529/artifacts/15781870533"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
