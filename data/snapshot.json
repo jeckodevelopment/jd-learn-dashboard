@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-03T23:01:19.940434+00:00",
+  "generatedAt": "2026-12-03T23:52:32.519348+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "d8d936592d8c681418d52df3a83105f030c77b53",
+  "sourceCommit": "bdc1839d4af739aed5b069a24ddb78dfb4f2793c",
   "progress": 67.92,
   "developmentProgress": 67.92,
   "manualAcceptanceProgress": 4.67,
@@ -129,19 +129,38 @@
   "progressBasis": "Criterion-based evidence floor with equal weight per in-scope requirement; unverifiable and unassessed criteria count as zero. Manual acceptance is calculated independently from REQUIREMENTS_STATUS.csv.",
   "counts": {
     "requirements": 249,
-    "prOpen": 1,
+    "prOpen": 0,
     "issuesOpen": 1,
     "p0": 0,
     "p1": 1
   },
   "prs": [
     {
+      "number": 1233,
+      "title": "CERT-H: add guarded bulk recovery operations",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1233",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-03T23:52:07Z",
+      "mergedAt": "2026-12-03T23:52:05Z",
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "39a2d8aedb620a02d092dad5a8127e9d11d97d09",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47230042004"
+      }
+    },
+    {
       "number": 1230,
       "title": "CERT-H: persist and resume bounded certificate recovery jobs",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1230",
-      "status": "open",
+      "status": "closed",
       "draft": false,
-      "updated": "2026-12-03T22:27:49Z",
+      "updated": "2026-12-03T23:01:26Z",
       "mergedAt": null,
       "labels": [
         "P1"
@@ -305,9 +324,9 @@
       "milestone": "1.0.0",
       "headSha": "592bcf9071ffa40ee3791885a40104c38495dae5",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47210837532"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -324,9 +343,9 @@
       "milestone": "1.0.0",
       "headSha": "34d10e73ac4df7ed46e2e515ae941284a8da1c71",
       "ci": {
-        "status": "completed",
-        "conclusion": "failure",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47208345486"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -344,9 +363,9 @@
       "milestone": "1.0.0",
       "headSha": "cfd6347c7c00365c458824736ea22afb84f4ed87",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47205133724"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1651,44 +1670,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1152,
-      "title": "Fix editable pathway category and ACL-safe category changes",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1152",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-11-30T19:26:47Z",
-      "mergedAt": "2026-11-30T19:26:45Z",
-      "labels": [
-        "P0"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "f2aeb80366e73d4793507ebf1818196f6e6cc488",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1149,
-      "title": "fix(i18n): remove Joomla references from learner access messages",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1149",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-11-30T19:17:01Z",
-      "mergedAt": "2026-11-30T19:16:57Z",
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "9edc6aeef0a4c7aa06c7a62caafc7f5be87f27c9",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1731,9 +1712,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.68.0-dev",
-    "createdAt": "2026-12-03T22:59:35Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47222239326/artifacts/15783120865"
+    "name": "JD-Learn-0.69.0-dev",
+    "createdAt": "2026-12-03T23:51:09Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47230042004/artifacts/15786342303"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
