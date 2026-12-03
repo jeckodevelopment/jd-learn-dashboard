@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-03T15:15:06.583015+00:00",
+  "generatedAt": "2026-12-03T16:11:54.384768+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "4ff37dc206f4df15316f5ff7d2a5ddd358ccda1e",
+  "sourceCommit": "aaeb2025005f7bdb853e074ac84471ecff7d635c",
   "progress": 67.1,
   "developmentProgress": 67.1,
   "manualAcceptanceProgress": 4.67,
@@ -129,19 +129,38 @@
   "progressBasis": "Criterion-based evidence floor with equal weight per in-scope requirement; unverifiable and unassessed criteria count as zero. Manual acceptance is calculated independently from REQUIREMENTS_STATUS.csv.",
   "counts": {
     "requirements": 249,
-    "prOpen": 1,
+    "prOpen": 0,
     "issuesOpen": 1,
     "p0": 0,
     "p1": 1
   },
   "prs": [
     {
+      "number": 1211,
+      "title": "CERT-02 / CERT-04: verify concurrent text completion and protect immutable replay",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1211",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-03T16:11:27Z",
+      "mergedAt": "2026-12-03T16:11:24Z",
+      "labels": [
+        "P0"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "fe92aabdf4256c61cf6b84e0f5be514537c0067e",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47140333043"
+      }
+    },
+    {
       "number": 1195,
       "title": "docs: record CORE-20 question bank merge evidence",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1195",
-      "status": "open",
+      "status": "closed",
       "draft": true,
-      "updated": "2026-12-02T16:40:41Z",
+      "updated": "2026-12-03T15:29:52Z",
       "mergedAt": null,
       "labels": [
         "documentation",
@@ -340,9 +359,9 @@
       "milestone": "1.0.0",
       "headSha": "0aae7189eb9f3c8aefc096ff3c85815e6bf94fbd",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46971989815"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1649,45 +1668,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1128,
-      "title": "CORE-11: prepare public rich editor fields",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1128",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-11-29T12:27:28Z",
-      "mergedAt": "2026-11-29T12:27:27Z",
-      "labels": [
-        "documentation",
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "f335c1e74be4a4b3410047c2ca2dc6cfcbcbfb75",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1127,
-      "title": "CORE-11: prepare classroom audio and video transcripts",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1127",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-11-29T11:59:37Z",
-      "mergedAt": "2026-11-29T11:59:35Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "a839902b707ed3cf84cb9f830d77e53efc30607e",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1730,9 +1710,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.64.50-dev",
-    "createdAt": "2026-12-03T15:12:39Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47134795948/artifacts/15739257552"
+    "name": "JD-Learn-0.64.51-dev",
+    "createdAt": "2026-12-03T15:41:14Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47140333043/artifacts/15744063576"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
