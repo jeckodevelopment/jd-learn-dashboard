@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-03T20:47:46.660733+00:00",
+  "generatedAt": "2026-12-03T21:15:38.493277+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "7a2b31c36f3e4690119d349e026fdb76cb774e2c",
+  "sourceCommit": "36a1412c52e63a4ec5a707b287df87430e185f42",
   "progress": 67.34,
   "developmentProgress": 67.34,
   "manualAcceptanceProgress": 4.67,
@@ -129,12 +129,51 @@
   "progressBasis": "Criterion-based evidence floor with equal weight per in-scope requirement; unverifiable and unassessed criteria count as zero. Manual acceptance is calculated independently from REQUIREMENTS_STATUS.csv.",
   "counts": {
     "requirements": 249,
-    "prOpen": 1,
+    "prOpen": 3,
     "issuesOpen": 1,
     "p0": 0,
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1225,
+      "title": "docs: reconcile CERT-03 verification evidence",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1225",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-12-03T21:13:10Z",
+      "mergedAt": null,
+      "labels": [
+        "documentation",
+        "P0"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "41743bca4d86cec05d468cd6edfd969c85478e1e",
+      "ci": {
+        "status": "completed",
+        "conclusion": "failure",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47204274739"
+      }
+    },
+    {
+      "number": 1223,
+      "title": "CERT-F: preserve immutable historical certificate logos",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1223",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-12-03T21:11:35Z",
+      "mergedAt": null,
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "059f8c5bdbc662dbf795d436f03372516978858a",
+      "ci": {
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47203991959"
+      }
+    },
     {
       "number": 1222,
       "title": "CORE-06: resolve native editorial workflow labels in runtime catalogs",
@@ -149,9 +188,29 @@
       "milestone": "1.0.0",
       "headSha": "08b441e6ed0c5bc42271394b8a8369f4415cfd4f",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
+        "status": "completed",
+        "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47199623433"
+      }
+    },
+    {
+      "number": 1224,
+      "title": "DOC-04: document cryptographic storage format and recovery limits",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1224",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-03T21:15:08Z",
+      "mergedAt": "2026-12-03T21:15:05Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "7d383013709459ebd2596f6db3c35a4124243ba1",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47203984366"
       }
     },
     {
@@ -264,9 +323,9 @@
       "milestone": "1.0.0",
       "headSha": "99e425e0acb506d3b7a4bc6f25b2c22fd02b5c22",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47184580483"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1666,25 +1725,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1139,
-      "title": "Expose public Joomla contact photos for teachers",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1139",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-11-29T23:28:53Z",
-      "mergedAt": "2026-11-29T23:28:51Z",
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "5e77c6fa05f8688e69d075279c23b58c7fec3317",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1727,9 +1767,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.65.0-dev",
-    "createdAt": "2026-12-03T20:44:57Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47198324529/artifacts/15771827227"
+    "name": "JD-Learn-0.64.56-dev",
+    "createdAt": "2026-12-03T20:53:27Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47199623433/artifacts/15772966948"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
