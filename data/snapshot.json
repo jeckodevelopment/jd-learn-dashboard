@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-03T20:04:10.988638+00:00",
+  "generatedAt": "2026-12-03T20:28:53.180806+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "24e1042df1d3092e9e72938acffd529254f7731f",
-  "progress": 67.57,
-  "developmentProgress": 67.57,
+  "sourceCommit": "ea3e08740077ee25e8410ff7337baeed24da1bf2",
+  "progress": 67.73,
+  "developmentProgress": 67.73,
   "manualAcceptanceProgress": 4.67,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -69,11 +69,11 @@
       "label": "Materiali, quiz e attestati",
       "requirements": 17,
       "weight_percent": 7.94,
-      "development_evidence_floor_percent": 76.47,
+      "development_evidence_floor_percent": 78.43,
       "manual_acceptance_coverage_percent": 17.65,
       "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
-      "unverifiable_criteria": 12,
+      "unverifiable_criteria": 11,
       "unassessed_criteria": 0
     },
     {
@@ -129,48 +129,67 @@
   "progressBasis": "Criterion-based evidence floor with equal weight per in-scope requirement; unverifiable and unassessed criteria count as zero. Manual acceptance is calculated independently from REQUIREMENTS_STATUS.csv.",
   "counts": {
     "requirements": 249,
-    "prOpen": 2,
+    "prOpen": 1,
     "issuesOpen": 1,
     "p0": 0,
     "p1": 1
   },
   "prs": [
     {
+      "number": 1221,
+      "title": "CERT-E: isolate certificate PDFs in dedicated protected storage",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1221",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-03T20:27:20Z",
+      "mergedAt": null,
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "4ea578dc0f289e88db01b965993eeb4e089f7b52",
+      "ci": {
+        "status": "completed",
+        "conclusion": "failure",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47196122070"
+      }
+    },
+    {
       "number": 1220,
       "title": "CERT-03: verify localized certificate layout",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1220",
-      "status": "open",
+      "status": "merged",
       "draft": false,
-      "updated": "2026-12-03T20:02:45Z",
-      "mergedAt": null,
+      "updated": "2026-12-03T20:28:48Z",
+      "mergedAt": "2026-12-03T20:28:47Z",
       "labels": [
         "P0"
       ],
       "milestone": "1.0.0",
-      "headSha": "701e5ea9ed4682c08a82ebee22d6b13ad8cce9a9",
+      "headSha": "5bfd2635de903dd648f322d932f5fb824b522748",
       "ci": {
         "status": "completed",
-        "conclusion": "failure",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47191653102"
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47192725402"
       }
     },
     {
       "number": 1218,
       "title": "CERT-08: preserve certificate audit and identity through backup restore",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1218",
-      "status": "open",
+      "status": "merged",
       "draft": false,
-      "updated": "2026-12-03T19:58:43Z",
-      "mergedAt": null,
+      "updated": "2026-12-03T20:28:32Z",
+      "mergedAt": "2026-12-03T20:28:29Z",
       "labels": [
         "P1"
       ],
       "milestone": "1.0.0",
-      "headSha": "750fb94dd808b2bb36d42adf05971e808a8a3235",
+      "headSha": "2396185b609dd90e1adcd4e1ee332bd7f1cfcfbc",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47190907995"
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47192726930"
       }
     },
     {
@@ -245,9 +264,9 @@
       "milestone": "1.0.0",
       "headSha": "e47645d7c1576c40c85b727899d80c8c785ffca9",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47165659067"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1666,44 +1685,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1137,
-      "title": "Fix classroom routing: inherit existing Joomla learning menu context",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1137",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-11-29T22:06:56Z",
-      "mergedAt": "2026-11-29T22:06:53Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "5f509a7222074e6dd5414b9807f3e38edf8c5976",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1136,
-      "title": "CORE-20: isolate native teacher and pathway filters",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1136",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-11-29T21:18:52Z",
-      "mergedAt": "2026-11-29T21:18:49Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "48cee57ce332173ecd6f08d50dd9d5ded72345a8",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1747,8 +1728,8 @@
   },
   "package": {
     "name": "JD-Learn-0.64.55-dev",
-    "createdAt": "2026-12-03T19:59:48Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47189921560/artifacts/15767427927"
+    "createdAt": "2026-12-03T20:13:48Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47192725357/artifacts/15769615309"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

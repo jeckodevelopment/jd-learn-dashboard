@@ -2337,7 +2337,7 @@
     "state": "Parziale",
     "scope": "1.0.0",
     "manual": "Parziale",
-    "prs": "302;473;561;563;565;566;1215;1216;1217",
+    "prs": "302;473;561;563;565;566;1215;1216;1217;1220",
     "todo": "Completato test operativo di download PDF con logo PNG sul sito Joomla; residui: modello/localizzazione completi, logo trasparente e altri formati raster, evidenza stato ready e immutabilità codice, test negativi e HTML/HEAD.",
     "tests": "Confermare in backend passaggio a Pronto, aprire PDF e verificare logo, dati e seriale; testare JPEG/GIF/WebP/AVIF dove supportati e localizzazione.",
     "criteria": "Generazione PDF con template standard personalizzabile da amministratore: logo, intestazione, nome studente, titolo corso, data di completamento e codice attestato. Escape dei contenuti e layout utilizzabile in IT/EN."
@@ -2389,12 +2389,12 @@
   {
     "id": "CERT-08",
     "area": "CERT",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "1.0.0",
     "manual": "Parziale",
-    "prs": "302;304;473;477;490;563;565;566",
-    "todo": "Il recupero del PDF esistente pending_render con logo PNG è riuscito nel collaudo segnalato; da verificare stato ready, snapshot/seriale immutati, audit, rigenerazione amministrativa, fault injection e backup/ripristino.",
-    "tests": "Verificare stato Pronto e snapshot invariato dopo download, esercitare rigenerazione amministrativa e backup/ripristino.",
+    "prs": "302;304;473;477;490;563;565;566;1218",
+    "todo": "Nessuno: la fixture AUT-04 verifica il backup e il ripristino del database, del PDF cifrato, dell’identità e dell’audit. Resta pendente l’accettazione manuale sul sito Joomla reale.",
+    "tests": "Eseguire restore coordinato di database, directory privata e secret Joomla su installazione disposable; verificare identità, snapshot, seriale, audit e download.",
     "criteria": "Lifecycle affidabile: upgrade non elimina attestati; rigenerazione del PDF, se necessaria per problemi tecnici, non muta codice o dati certificati; audit minimo ed error handling con protezione dei dati. Definire e collaudare backup/ripristino."
   },
   {
