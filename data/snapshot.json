@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-03T18:01:59.620630+00:00",
+  "generatedAt": "2026-12-03T18:45:18.417672+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
   "sourceCommit": "4953f832d185c876b016b415a649e75d1d789f42",
   "progress": 67.57,
@@ -129,12 +129,31 @@
   "progressBasis": "Criterion-based evidence floor with equal weight per in-scope requirement; unverifiable and unassessed criteria count as zero. Manual acceptance is calculated independently from REQUIREMENTS_STATUS.csv.",
   "counts": {
     "requirements": 249,
-    "prOpen": 0,
+    "prOpen": 1,
     "issuesOpen": 1,
     "p0": 0,
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1216,
+      "title": "CERT-03: verify native certificate HTTP download contract",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1216",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-12-03T18:39:00Z",
+      "mergedAt": null,
+      "labels": [
+        "P0"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "726e07b5ad34608d0421c93eb6642fbb4ad85d18",
+      "ci": {
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47176194792"
+      }
+    },
     {
       "number": 1215,
       "title": "CERT-03: fail closed on protected PDF download errors",
@@ -303,9 +322,9 @@
       "milestone": "1.0.0",
       "headSha": "6a6a0e197f65e3c6fcd27d057db8f4dbaa53a80c",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46995047773"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
