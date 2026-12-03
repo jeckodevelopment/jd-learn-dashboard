@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-03T17:08:54.730102+00:00",
+  "generatedAt": "2026-12-03T17:19:37.532870+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "efd2fc9f7323a8ec9e601123035e66806e5f5f93",
-  "progress": 67.1,
-  "developmentProgress": 67.1,
+  "sourceCommit": "4b5c781163fc5a5b2dae8eb6cc40c5ad1102f9b2",
+  "progress": 67.57,
+  "developmentProgress": 67.57,
   "manualAcceptanceProgress": 4.67,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -69,11 +69,11 @@
       "label": "Materiali, quiz e attestati",
       "requirements": 17,
       "weight_percent": 7.94,
-      "development_evidence_floor_percent": 70.59,
+      "development_evidence_floor_percent": 76.47,
       "manual_acceptance_coverage_percent": 17.65,
       "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
-      "unverifiable_criteria": 14,
+      "unverifiable_criteria": 12,
       "unassessed_criteria": 0
     },
     {
@@ -125,7 +125,7 @@
       "unassessed_criteria": 0
     }
   ],
-  "progressAsOf": "2026-12-02",
+  "progressAsOf": "2026-12-03",
   "progressBasis": "Criterion-based evidence floor with equal weight per in-scope requirement; unverifiable and unassessed criteria count as zero. Manual acceptance is calculated independently from REQUIREMENTS_STATUS.csv.",
   "counts": {
     "requirements": 249,
@@ -135,6 +135,26 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1214,
+      "title": "CERT-02 / CERT-04: reconcile verified implementation and close core requirements",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1214",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-03T17:19:12Z",
+      "mergedAt": "2026-12-03T17:19:09Z",
+      "labels": [
+        "documentation",
+        "P0"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "4e31d81147a3feef63e6f4dfcdd272eab4317741",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47160660728"
+      }
+    },
     {
       "number": 1213,
       "title": "CERT-02 / CERT-04: issue certificates for eligible completed migration targets",
@@ -302,9 +322,9 @@
       "milestone": "1.0.0",
       "headSha": "6a750cfe00158ef1309c4a40fd397db3afa993e6",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46985786400"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -321,9 +341,9 @@
       "milestone": "1.0.0",
       "headSha": "998475bc86e91314dd6b02ff4dfcdaaa3391213d",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46982765364"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1642,25 +1662,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "93d41affe86c0e31d83ae63c43df6f6c4f9221a4",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1131,
-      "title": "CORE-11: prepare authorised lesson Editor fields",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1131",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-11-29T13:36:06Z",
-      "mergedAt": "2026-11-29T13:36:04Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "94173415006f7bce3566e314eb27684a7036b3d4",
       "ci": {
         "status": "unknown",
         "conclusion": null,
