@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-03T18:45:18.417672+00:00",
+  "generatedAt": "2026-12-03T19:31:52.445086+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "4953f832d185c876b016b415a649e75d1d789f42",
+  "sourceCommit": "252452e5531c0cb7241b127ea6e1528d6890dcf3",
   "progress": 67.57,
   "developmentProgress": 67.57,
   "manualAcceptanceProgress": 4.67,
@@ -129,7 +129,7 @@
   "progressBasis": "Criterion-based evidence floor with equal weight per in-scope requirement; unverifiable and unassessed criteria count as zero. Manual acceptance is calculated independently from REQUIREMENTS_STATUS.csv.",
   "counts": {
     "requirements": 249,
-    "prOpen": 1,
+    "prOpen": 0,
     "issuesOpen": 1,
     "p0": 0,
     "p1": 1
@@ -139,19 +139,19 @@
       "number": 1216,
       "title": "CERT-03: verify native certificate HTTP download contract",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1216",
-      "status": "open",
+      "status": "merged",
       "draft": false,
-      "updated": "2026-12-03T18:39:00Z",
-      "mergedAt": null,
+      "updated": "2026-12-03T19:31:29Z",
+      "mergedAt": "2026-12-03T19:31:26Z",
       "labels": [
         "P0"
       ],
       "milestone": "1.0.0",
-      "headSha": "726e07b5ad34608d0421c93eb6642fbb4ad85d18",
+      "headSha": "99e425e0acb506d3b7a4bc6f25b2c22fd02b5c22",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47176194792"
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47184580483"
       }
     },
     {
@@ -284,9 +284,9 @@
       "milestone": "1.0.0",
       "headSha": "8a68d65bbe3a0298575861bcb29ff899c9b8e8a9",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47134795948"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -303,9 +303,9 @@
       "milestone": "1.0.0",
       "headSha": "e1d42b9de0427b8d2fbc5cbfcc26aa0309d7b126",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/46996891716"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1665,26 +1665,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1133,
-      "title": "SCR-08: reconcile internal alternative implementation evidence",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1133",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-11-29T14:34:19Z",
-      "mergedAt": "2026-11-29T14:34:16Z",
-      "labels": [
-        "documentation",
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "741dc4a03e86b2eb5add57c9d5d5bd6dce8e7c87",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1727,9 +1707,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.64.54-dev",
-    "createdAt": "2026-12-03T17:50:16Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47165659067/artifacts/15756681039"
+    "name": "JD-Learn-0.64.55-dev",
+    "createdAt": "2026-12-03T19:30:36Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47184580483/artifacts/15766000413"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
