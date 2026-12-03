@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-03T20:29:17.872459+00:00",
+  "generatedAt": "2026-12-03T20:47:46.660733+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "ea3e08740077ee25e8410ff7337baeed24da1bf2",
-  "progress": 67.73,
-  "developmentProgress": 67.73,
+  "sourceCommit": "7a2b31c36f3e4690119d349e026fdb76cb774e2c",
+  "progress": 67.34,
+  "developmentProgress": 67.34,
   "manualAcceptanceProgress": 4.67,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -69,11 +69,11 @@
       "label": "Materiali, quiz e attestati",
       "requirements": 17,
       "weight_percent": 7.94,
-      "development_evidence_floor_percent": 78.43,
+      "development_evidence_floor_percent": 73.6,
       "manual_acceptance_coverage_percent": 17.65,
       "manual_fully_accepted_percent": 0,
-      "missing_criteria": 0,
-      "unverifiable_criteria": 11,
+      "missing_criteria": 4,
+      "unverifiable_criteria": 13,
       "unassessed_criteria": 0
     },
     {
@@ -136,22 +136,41 @@
   },
   "prs": [
     {
-      "number": 1221,
-      "title": "CERT-E: isolate certificate PDFs in dedicated protected storage",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1221",
+      "number": 1222,
+      "title": "CORE-06: resolve native editorial workflow labels in runtime catalogs",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1222",
       "status": "open",
-      "draft": true,
-      "updated": "2026-12-03T20:27:20Z",
+      "draft": false,
+      "updated": "2026-12-03T20:47:02Z",
       "mergedAt": null,
       "labels": [
         "P1"
       ],
       "milestone": "1.0.0",
-      "headSha": "4ea578dc0f289e88db01b965993eeb4e089f7b52",
+      "headSha": "08b441e6ed0c5bc42271394b8a8369f4415cfd4f",
+      "ci": {
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47199623433"
+      }
+    },
+    {
+      "number": 1221,
+      "title": "CERT-E: isolate certificate PDFs in dedicated protected storage",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1221",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-03T20:47:23Z",
+      "mergedAt": "2026-12-03T20:47:20Z",
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "b6fbb17790b3162f62eb9e5fbe400df9741934de",
       "ci": {
         "status": "completed",
-        "conclusion": "failure",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47196122070"
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47198324529"
       }
     },
     {
@@ -1666,25 +1685,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1138,
-      "title": "EDGE-03: proposta prerequisiti per lezioni e quiz",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1138",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-11-29T22:58:53Z",
-      "mergedAt": "2026-11-29T22:58:50Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "d0584732a65cc450fa8d0da648ba726607ef3442",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1727,9 +1727,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.64.55-dev",
-    "createdAt": "2026-12-03T20:13:48Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47192725357/artifacts/15769615309"
+    "name": "JD-Learn-0.65.0-dev",
+    "createdAt": "2026-12-03T20:44:57Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47198324529/artifacts/15771827227"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
