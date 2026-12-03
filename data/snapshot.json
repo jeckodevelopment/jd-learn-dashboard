@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-03T21:15:38.493277+00:00",
+  "generatedAt": "2026-12-03T21:24:18.120688+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "36a1412c52e63a4ec5a707b287df87430e185f42",
-  "progress": 67.34,
-  "developmentProgress": 67.34,
+  "sourceCommit": "c959323387a3b7963639692d6d878b13662fbe91",
+  "progress": 67.58,
+  "developmentProgress": 67.58,
   "manualAcceptanceProgress": 4.67,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -69,11 +69,11 @@
       "label": "Materiali, quiz e attestati",
       "requirements": 17,
       "weight_percent": 7.94,
-      "development_evidence_floor_percent": 73.6,
+      "development_evidence_floor_percent": 76.54,
       "manual_acceptance_coverage_percent": 17.65,
       "manual_fully_accepted_percent": 0,
       "missing_criteria": 4,
-      "unverifiable_criteria": 13,
+      "unverifiable_criteria": 11,
       "unassessed_criteria": 0
     },
     {
@@ -129,49 +129,29 @@
   "progressBasis": "Criterion-based evidence floor with equal weight per in-scope requirement; unverifiable and unassessed criteria count as zero. Manual acceptance is calculated independently from REQUIREMENTS_STATUS.csv.",
   "counts": {
     "requirements": 249,
-    "prOpen": 3,
+    "prOpen": 2,
     "issuesOpen": 1,
     "p0": 0,
     "p1": 1
   },
   "prs": [
     {
-      "number": 1225,
-      "title": "docs: reconcile CERT-03 verification evidence",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1225",
-      "status": "open",
-      "draft": false,
-      "updated": "2026-12-03T21:13:10Z",
-      "mergedAt": null,
-      "labels": [
-        "documentation",
-        "P0"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "41743bca4d86cec05d468cd6edfd969c85478e1e",
-      "ci": {
-        "status": "completed",
-        "conclusion": "failure",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47204274739"
-      }
-    },
-    {
       "number": 1223,
       "title": "CERT-F: preserve immutable historical certificate logos",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1223",
       "status": "open",
       "draft": false,
-      "updated": "2026-12-03T21:11:35Z",
+      "updated": "2026-12-03T21:19:48Z",
       "mergedAt": null,
       "labels": [
         "P1"
       ],
       "milestone": "1.0.0",
-      "headSha": "059f8c5bdbc662dbf795d436f03372516978858a",
+      "headSha": "254445f65af02a8d0bd07b70f3019aff537983aa",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47203991959"
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47205468076"
       }
     },
     {
@@ -191,6 +171,26 @@
         "status": "completed",
         "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47199623433"
+      }
+    },
+    {
+      "number": 1225,
+      "title": "docs: reconcile CERT-03 verification evidence",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1225",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-03T21:23:54Z",
+      "mergedAt": "2026-12-03T21:23:51Z",
+      "labels": [
+        "documentation",
+        "P0"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "cfd6347c7c00365c458824736ea22afb84f4ed87",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47205133724"
       }
     },
     {
@@ -1701,25 +1701,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "b4af9ef826d0f40f0f342f3288583bef4e813cc6",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1140,
-      "title": "Show teacher portraits on course listings",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1140",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-11-30T06:22:41Z",
-      "mergedAt": "2026-11-30T06:20:27Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "7df44c6bbbb70d375e6480e2c5dfc75323cf7faa",
       "ci": {
         "status": "unknown",
         "conclusion": null,
