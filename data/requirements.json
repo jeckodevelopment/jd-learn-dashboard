@@ -2334,12 +2334,12 @@
   {
     "id": "CERT-03",
     "area": "CERT",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "1.0.0",
     "manual": "Parziale",
     "prs": "302;473;561;563;565;566;1215;1216;1217;1220;1221;1223",
-    "todo": "Completato test operativo di download PDF con logo PNG sul sito Joomla; residui: modello/localizzazione completi, logo trasparente e altri formati raster, evidenza stato ready e immutabilità codice, test negativi e HTML/HEAD. Nuovi criteri approvati nella PR #1219: historical_logo. Verifica e implementazione residue secondo CERT-E/F/G/H/I; CI del candidato CERT-E pendente. CERT-F candidato: acquisire CI e collaudo separato.",
-    "tests": "Confermare in backend passaggio a Pronto, aprire PDF e verificare logo, dati e seriale; testare JPEG/GIF/WebP/AVIF dove supportati e localizzazione. Nuovi criteri approvati nella PR #1219: historical_logo. Verifica e implementazione residue secondo CERT-E/F/G/H/I; CI del candidato CERT-E pendente. CERT-F candidato: acquisire CI e collaudo separato.",
+    "todo": "Nessuno nel perimetro software CERT-03: i criteri pdf, visual_locales, error_headers e historical_logo sono implementati con test e CI. Il collaudo manuale e l'accettazione sul sito restano separati.",
+    "tests": "Completare i casi Joomla in docs/QA_TESTBOOK.md: PDF e layout A4 in IT/EN, sostituzione/rimozione e integrità del logo storico, GET/HEAD/Range/If-Range e risposte negative. Non dichiarare accettazione completa prima di registrare l'esito.",
     "criteria": "Generazione PDF con template standard personalizzabile da amministratore: logo, intestazione, nome studente, titolo corso, data di completamento e codice attestato. Escape dei contenuti e layout utilizzabile in IT/EN."
   },
   {

@@ -1,8 +1,32 @@
 {
   "schema": 1,
   "baselineAt": "2026-11-17T22:28:02.217447+00:00",
-  "generatedAt": "2026-12-03T21:36:30.181150+00:00",
+  "generatedAt": "2026-12-03T21:51:36.711226+00:00",
   "events": [
+    {
+      "type": "requirement_changed",
+      "at": "2026-12-03T21:51:36.711226+00:00",
+      "commit": "aa090cba93c782015c5bb181df9d06511a7f85d0",
+      "id": "CERT-03",
+      "from": "Parziale",
+      "to": "Completata"
+    },
+    {
+      "type": "pr_merged",
+      "at": "2026-12-03T21:51:11Z",
+      "commit": "aa090cba93c782015c5bb181df9d06511a7f85d0",
+      "number": 1227,
+      "title": "docs: close CERT-03 software evidence",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1227"
+    },
+    {
+      "type": "estimate_changed",
+      "at": "2026-12-03T21:51:36.711226+00:00",
+      "commit": "aa090cba93c782015c5bb181df9d06511a7f85d0",
+      "from": 67.41,
+      "to": 67.76,
+      "asOf": "2026-12-03"
+    },
     {
       "type": "pr_merged",
       "at": "2026-12-03T21:36:05Z",
@@ -1578,30 +1602,6 @@
       "number": 1059,
       "title": "test(SECDEV-02): signed engineering coverage for 17 CORE residuals",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1059"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-11-26T10:28:39Z",
-      "commit": "d4b82ff68c53c979f7f36e2d3ab861b07ad0886b",
-      "number": 1058,
-      "title": "test(SECDEV-02, CORE-22): enforce Joomla package/core boundary",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1058"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-11-26T09:30:20Z",
-      "commit": "d4b82ff68c53c979f7f36e2d3ab861b07ad0886b",
-      "number": 1057,
-      "title": "test(SECDEV-02): auditable CORE reuse signoff and implementation closeout ledger",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1057"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-11-26T08:46:57Z",
-      "commit": "d4b82ff68c53c979f7f36e2d3ab861b07ad0886b",
-      "number": 1056,
-      "title": "test(SECDEV-02): joint taxonomy ACL revocation and multilingual menu routing matrix",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1056"
     }
   ]
 }

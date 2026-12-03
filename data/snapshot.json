@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-03T21:36:30.181150+00:00",
+  "generatedAt": "2026-12-03T21:51:36.711226+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "80e2160f5680e76d0e4802cb14e4f38e19b0004a",
-  "progress": 67.41,
-  "developmentProgress": 67.41,
+  "sourceCommit": "aa090cba93c782015c5bb181df9d06511a7f85d0",
+  "progress": 67.76,
+  "developmentProgress": 67.76,
   "manualAcceptanceProgress": 4.67,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -69,11 +69,11 @@
       "label": "Materiali, quiz e attestati",
       "requirements": 17,
       "weight_percent": 7.94,
-      "development_evidence_floor_percent": 74.44,
+      "development_evidence_floor_percent": 78.85,
       "manual_acceptance_coverage_percent": 17.65,
       "manual_fully_accepted_percent": 0,
       "missing_criteria": 3,
-      "unverifiable_criteria": 13,
+      "unverifiable_criteria": 10,
       "unassessed_criteria": 0
     },
     {
@@ -129,12 +129,31 @@
   "progressBasis": "Criterion-based evidence floor with equal weight per in-scope requirement; unverifiable and unassessed criteria count as zero. Manual acceptance is calculated independently from REQUIREMENTS_STATUS.csv.",
   "counts": {
     "requirements": 249,
-    "prOpen": 1,
+    "prOpen": 2,
     "issuesOpen": 1,
     "p0": 0,
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1226,
+      "title": "CERT-G: diagnose certificate integrity and reuse individual recovery",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1226",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-12-03T21:49:36Z",
+      "mergedAt": null,
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "1ce502828b7a5fd6fa122436142e29b1ef9708e0",
+      "ci": {
+        "status": "completed",
+        "conclusion": "failure",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47210806896"
+      }
+    },
     {
       "number": 1222,
       "title": "CORE-06: resolve native editorial workflow labels in runtime catalogs",
@@ -152,6 +171,26 @@
         "status": "completed",
         "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47199623433"
+      }
+    },
+    {
+      "number": 1227,
+      "title": "docs: close CERT-03 software evidence",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1227",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-03T21:51:14Z",
+      "mergedAt": "2026-12-03T21:51:11Z",
+      "labels": [
+        "documentation",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "592bcf9071ffa40ee3791885a40104c38495dae5",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47210837532"
       }
     },
     {
@@ -246,9 +285,9 @@
       "milestone": "1.0.0",
       "headSha": "5bfd2635de903dd648f322d932f5fb824b522748",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47192725402"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -285,9 +324,9 @@
       "milestone": "1.0.0",
       "headSha": "4d54f58a2a2153a5a4ec7d8425dd257d9df6e7da",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47191164278"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -304,9 +343,9 @@
       "milestone": "1.0.0",
       "headSha": "567f83d9bba4b240b02b47b7fb66804f4cd33712",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47189921561"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1662,25 +1701,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "d27086016bc471b4332a3a176feef8257521309f",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1142,
-      "title": "Use contact portrait on teacher profile",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1142",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-11-30T06:49:18Z",
-      "mergedAt": "2026-11-30T06:49:15Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "d28970a179dd3441e2d7909d629f14ad9ac3e01d",
       "ci": {
         "status": "unknown",
         "conclusion": null,
