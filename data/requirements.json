@@ -2337,9 +2337,9 @@
     "state": "Parziale",
     "scope": "1.0.0",
     "manual": "Parziale",
-    "prs": "302;473;561;563;565;566;1215;1216;1217;1220;1221",
-    "todo": "Resta un criterio software: CERT-03/historical_logo. Gli altri tre criteri hanno sorgente, fixture e CI integrate; non equivalgono ad accettazione visuale Joomla.",
-    "tests": "Collaudo Joomla manuale AC-87: verificare stato Pronto, PDF in IT/EN, dati e seriale, logo PNG/JPEG e altri formati dove supportati; controllare visualmente il layout A4 e provare HEAD/GET, Range, ID non validi e POST. Registrare separatamente l’esito; completare anche CERT-03/historical_logo con propria prova CI.",
+    "prs": "302;473;561;563;565;566;1215;1216;1217;1220;1221;1223",
+    "todo": "Completato test operativo di download PDF con logo PNG sul sito Joomla; residui: modello/localizzazione completi, logo trasparente e altri formati raster, evidenza stato ready e immutabilità codice, test negativi e HTML/HEAD. Nuovi criteri approvati nella PR #1219: historical_logo. Verifica e implementazione residue secondo CERT-E/F/G/H/I; CI del candidato CERT-E pendente. CERT-F candidato: acquisire CI e collaudo separato.",
+    "tests": "Confermare in backend passaggio a Pronto, aprire PDF e verificare logo, dati e seriale; testare JPEG/GIF/WebP/AVIF dove supportati e localizzazione. Nuovi criteri approvati nella PR #1219: historical_logo. Verifica e implementazione residue secondo CERT-E/F/G/H/I; CI del candidato CERT-E pendente. CERT-F candidato: acquisire CI e collaudo separato.",
     "criteria": "Generazione PDF con template standard personalizzabile da amministratore: logo, intestazione, nome studente, titolo corso, data di completamento e codice attestato. Escape dei contenuti e layout utilizzabile in IT/EN."
   },
   {
@@ -2392,9 +2392,9 @@
     "state": "Parziale",
     "scope": "1.0.0",
     "manual": "Parziale",
-    "prs": "302;304;473;477;490;563;565;566;1218;1221",
-    "todo": "Nuovi criteri approvati nella PR #1219: dedicated_storage; selective_bulk_recovery; full_bulk_regeneration; key_change_recovery. Verifica e implementazione residue secondo CERT-E/F/G/H/I; CI del candidato CERT-E pendente.",
-    "tests": "Eseguire restore coordinato di database, directory privata e secret Joomla su installazione disposable; verificare identità, snapshot, seriale, audit e download. Nuovi criteri approvati nella PR #1219: dedicated_storage; selective_bulk_recovery; full_bulk_regeneration; key_change_recovery. Verifica e implementazione residue secondo CERT-E/F/G/H/I; CI del candidato CERT-E pendente.",
+    "prs": "302;304;473;477;490;563;565;566;1218;1221;1223",
+    "todo": "Nuovi criteri approvati nella PR #1219: selective_bulk_recovery; full_bulk_regeneration; key_change_recovery. Verifica e implementazione residue secondo CERT-E/F/G/H/I; CERT-E verificato automaticamente; collaudo Joomla pendente.",
+    "tests": "Eseguire restore coordinato di database, directory privata e secret Joomla su installazione disposable; verificare identità, snapshot, seriale, audit e download. Nuovi criteri approvati nella PR #1219: selective_bulk_recovery; full_bulk_regeneration; key_change_recovery. Verifica e implementazione residue secondo CERT-E/F/G/H/I; CERT-E verificato automaticamente; collaudo Joomla pendente.",
     "criteria": "Lifecycle affidabile: upgrade non elimina attestati; rigenerazione del PDF, se necessaria per problemi tecnici, non muta codice o dati certificati; audit minimo ed error handling con protezione dei dati. Definire e collaudare backup/ripristino."
   },
   {

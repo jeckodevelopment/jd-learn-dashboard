@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-03T21:24:18.120688+00:00",
+  "generatedAt": "2026-12-03T21:36:30.181150+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "c959323387a3b7963639692d6d878b13662fbe91",
-  "progress": 67.58,
-  "developmentProgress": 67.58,
+  "sourceCommit": "80e2160f5680e76d0e4802cb14e4f38e19b0004a",
+  "progress": 67.41,
+  "developmentProgress": 67.41,
   "manualAcceptanceProgress": 4.67,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -69,11 +69,11 @@
       "label": "Materiali, quiz e attestati",
       "requirements": 17,
       "weight_percent": 7.94,
-      "development_evidence_floor_percent": 76.54,
+      "development_evidence_floor_percent": 74.44,
       "manual_acceptance_coverage_percent": 17.65,
       "manual_fully_accepted_percent": 0,
-      "missing_criteria": 4,
-      "unverifiable_criteria": 11,
+      "missing_criteria": 3,
+      "unverifiable_criteria": 13,
       "unassessed_criteria": 0
     },
     {
@@ -129,31 +129,12 @@
   "progressBasis": "Criterion-based evidence floor with equal weight per in-scope requirement; unverifiable and unassessed criteria count as zero. Manual acceptance is calculated independently from REQUIREMENTS_STATUS.csv.",
   "counts": {
     "requirements": 249,
-    "prOpen": 2,
+    "prOpen": 1,
     "issuesOpen": 1,
     "p0": 0,
     "p1": 1
   },
   "prs": [
-    {
-      "number": 1223,
-      "title": "CERT-F: preserve immutable historical certificate logos",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1223",
-      "status": "open",
-      "draft": false,
-      "updated": "2026-12-03T21:19:48Z",
-      "mergedAt": null,
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "254445f65af02a8d0bd07b70f3019aff537983aa",
-      "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47205468076"
-      }
-    },
     {
       "number": 1222,
       "title": "CORE-06: resolve native editorial workflow labels in runtime catalogs",
@@ -171,6 +152,25 @@
         "status": "completed",
         "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47199623433"
+      }
+    },
+    {
+      "number": 1223,
+      "title": "CERT-F: preserve immutable historical certificate logos",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1223",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-03T21:36:08Z",
+      "mergedAt": "2026-12-03T21:36:05Z",
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "34d10e73ac4df7ed46e2e515ae941284a8da1c71",
+      "ci": {
+        "status": "completed",
+        "conclusion": "failure",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47208345486"
       }
     },
     {
@@ -1686,26 +1686,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1141,
-      "title": "Record teacher portrait CI closeout",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1141",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-11-30T06:27:01Z",
-      "mergedAt": "2026-11-30T06:26:33Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "b4af9ef826d0f40f0f342f3288583bef4e813cc6",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1748,9 +1728,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.64.56-dev",
-    "createdAt": "2026-12-03T20:53:27Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47199623433/artifacts/15772966948"
+    "name": "JD-Learn-0.66.0-dev",
+    "createdAt": "2026-12-03T21:34:53Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47207037875/artifacts/15776521468"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
