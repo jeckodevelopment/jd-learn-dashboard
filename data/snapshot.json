@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-03T21:51:36.711226+00:00",
+  "generatedAt": "2026-12-03T22:11:54.961791+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "aa090cba93c782015c5bb181df9d06511a7f85d0",
+  "sourceCommit": "d3a31b20acce012c2e3f94ee5ce4b311b9d14600",
   "progress": 67.76,
   "developmentProgress": 67.76,
   "manualAcceptanceProgress": 4.67,
@@ -129,31 +129,12 @@
   "progressBasis": "Criterion-based evidence floor with equal weight per in-scope requirement; unverifiable and unassessed criteria count as zero. Manual acceptance is calculated independently from REQUIREMENTS_STATUS.csv.",
   "counts": {
     "requirements": 249,
-    "prOpen": 2,
+    "prOpen": 1,
     "issuesOpen": 1,
     "p0": 0,
     "p1": 1
   },
   "prs": [
-    {
-      "number": 1226,
-      "title": "CERT-G: diagnose certificate integrity and reuse individual recovery",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1226",
-      "status": "open",
-      "draft": false,
-      "updated": "2026-12-03T21:49:36Z",
-      "mergedAt": null,
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "1ce502828b7a5fd6fa122436142e29b1ef9708e0",
-      "ci": {
-        "status": "completed",
-        "conclusion": "failure",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47210806896"
-      }
-    },
     {
       "number": 1222,
       "title": "CORE-06: resolve native editorial workflow labels in runtime catalogs",
@@ -171,6 +152,45 @@
         "status": "completed",
         "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47199623433"
+      }
+    },
+    {
+      "number": 1228,
+      "title": "CERT-G: diagnose certificate integrity and reuse individual recovery",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1228",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-03T22:11:18Z",
+      "mergedAt": "2026-12-03T22:11:15Z",
+      "labels": [
+        "enhancement",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "3a02f96acc3a1d55a00dea713f34be54f1040f4a",
+      "ci": {
+        "status": "completed",
+        "conclusion": "failure",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47214687821"
+      }
+    },
+    {
+      "number": 1226,
+      "title": "CERT-G: diagnose certificate integrity and reuse individual recovery",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1226",
+      "status": "closed",
+      "draft": false,
+      "updated": "2026-12-03T22:00:58Z",
+      "mergedAt": null,
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "de6280dd1bf3294cf455424fb67786d05ea8579f",
+      "ci": {
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -266,9 +286,9 @@
       "milestone": "1.0.0",
       "headSha": "b6fbb17790b3162f62eb9e5fbe400df9741934de",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47198324529"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -304,9 +324,9 @@
       "milestone": "1.0.0",
       "headSha": "2396185b609dd90e1adcd4e1ee332bd7f1cfcfbc",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47192726930"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1668,44 +1688,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1144,
-      "title": "Expose lesson counts in the public course catalogue",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1144",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-11-30T10:07:51Z",
-      "mergedAt": "2026-11-30T10:07:48Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "c1e8c47de436f901b6bd40ab1374cc59cd0c3fd2",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1143,
-      "title": "DOC-09: add troubleshooting guide",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1143",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-11-30T07:55:44Z",
-      "mergedAt": "2026-11-30T07:55:42Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "d27086016bc471b4332a3a176feef8257521309f",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1748,9 +1730,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.66.0-dev",
-    "createdAt": "2026-12-03T21:34:53Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47207037875/artifacts/15776521468"
+    "name": "JD-Learn-0.67.0-dev",
+    "createdAt": "2026-12-03T22:06:24Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47212922619/artifacts/15777513812"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
