@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-03T19:31:52.445086+00:00",
+  "generatedAt": "2026-12-03T20:00:30.751930+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "252452e5531c0cb7241b127ea6e1528d6890dcf3",
+  "sourceCommit": "1299eeb242f3f4ccb661ba0f3969096e9ef7b3b0",
   "progress": 67.57,
   "developmentProgress": 67.57,
   "manualAcceptanceProgress": 4.67,
@@ -129,12 +129,70 @@
   "progressBasis": "Criterion-based evidence floor with equal weight per in-scope requirement; unverifiable and unassessed criteria count as zero. Manual acceptance is calculated independently from REQUIREMENTS_STATUS.csv.",
   "counts": {
     "requirements": 249,
-    "prOpen": 0,
+    "prOpen": 2,
     "issuesOpen": 1,
     "p0": 0,
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1219,
+      "title": "docs: formalize certificate storage and disaster recovery for 1.0.0",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1219",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-12-03T20:00:09Z",
+      "mergedAt": null,
+      "labels": [
+        "documentation",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "4d54f58a2a2153a5a4ec7d8425dd257d9df6e7da",
+      "ci": {
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47191164278"
+      }
+    },
+    {
+      "number": 1218,
+      "title": "CERT-08: preserve certificate audit and identity through backup restore",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1218",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-12-03T19:58:43Z",
+      "mergedAt": null,
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "750fb94dd808b2bb36d42adf05971e808a8a3235",
+      "ci": {
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47190907995"
+      }
+    },
+    {
+      "number": 1217,
+      "title": "CERT-03: complete protected download error headers",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1217",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-03T20:00:08Z",
+      "mergedAt": "2026-12-03T20:00:05Z",
+      "labels": [
+        "P0"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "567f83d9bba4b240b02b47b7fb66804f4cd33712",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47189921561"
+      }
+    },
     {
       "number": 1216,
       "title": "CERT-03: verify native certificate HTTP download contract",
@@ -207,9 +265,9 @@
       "milestone": "1.0.0",
       "headSha": "435f77f1555e7a10cf230cfbf2440e16cee51c41",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47157156579"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -226,9 +284,9 @@
       "milestone": "1.0.0",
       "headSha": "fb974ea16358ed74293799fada6e59764d04b711",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47153979947"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -245,9 +303,9 @@
       "milestone": "1.0.0",
       "headSha": "fe92aabdf4256c61cf6b84e0f5be514537c0067e",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47140333043"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1646,25 +1704,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1134,
-      "title": "SCR-06: verify manual completion for required video lessons",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1134",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-11-29T19:06:14Z",
-      "mergedAt": "2026-11-29T19:06:12Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "bd16ccaf894223afc09f8abcf9f1b44358b3437d",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1708,8 +1747,8 @@
   },
   "package": {
     "name": "JD-Learn-0.64.55-dev",
-    "createdAt": "2026-12-03T19:30:36Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47184580483/artifacts/15766000413"
+    "createdAt": "2026-12-03T19:59:48Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47189921560/artifacts/15767427927"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
