@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-04T15:47:57.273431+00:00",
+  "generatedAt": "2026-12-04T18:56:23.400769+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
   "sourceCommit": "8b1c7e952f1bc922f152b50f2d8a13b0a0a5abf4",
   "progress": 68.05,
@@ -129,12 +129,31 @@
   "progressBasis": "Criterion-based evidence floor with equal weight per in-scope requirement; unverifiable and unassessed criteria count as zero. Manual acceptance is calculated independently from REQUIREMENTS_STATUS.csv.",
   "counts": {
     "requirements": 249,
-    "prOpen": 0,
+    "prOpen": 1,
     "issuesOpen": 1,
     "p0": 0,
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1238,
+      "title": "CERT-06: extend certificate administration ACL regressions",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1238",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-12-04T18:19:43Z",
+      "mergedAt": null,
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "64f13220354a020c3672760be7cd42495c72e073",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47396540903"
+      }
+    },
     {
       "number": 1237,
       "title": "CERT-I: fix recovery job detail and cover diagnostics HTTP",
@@ -303,9 +322,9 @@
       "milestone": "1.0.0",
       "headSha": "133a1f0a670651f29b44e9e68f7489e90a73a036",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47218223529"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1714,8 +1733,8 @@
   },
   "package": {
     "name": "JD-Learn-0.69.0-dev",
-    "createdAt": "2026-12-04T15:46:56Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47367408587/artifacts/15859166052"
+    "createdAt": "2026-12-04T18:26:08Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47396540903/artifacts/15876121533"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
