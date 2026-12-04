@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-03T23:52:32.519348+00:00",
+  "generatedAt": "2026-12-04T00:17:50.953629+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "bdc1839d4af739aed5b069a24ddb78dfb4f2793c",
-  "progress": 67.92,
-  "developmentProgress": 67.92,
+  "sourceCommit": "b1b7b35cd6f9f9918ae60ca1e8db414ed70e95a5",
+  "progress": 68.05,
+  "developmentProgress": 68.05,
   "manualAcceptanceProgress": 4.67,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -69,10 +69,10 @@
       "label": "Materiali, quiz e attestati",
       "requirements": 17,
       "weight_percent": 7.94,
-      "development_evidence_floor_percent": 80.81,
+      "development_evidence_floor_percent": 82.49,
       "manual_acceptance_coverage_percent": 17.65,
       "manual_fully_accepted_percent": 0,
-      "missing_criteria": 2,
+      "missing_criteria": 0,
       "unverifiable_criteria": 10,
       "unassessed_criteria": 0
     },
@@ -135,6 +135,26 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1234,
+      "title": "CERT-H: reconcile bulk recovery criteria and progress",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1234",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-04T00:17:19Z",
+      "mergedAt": "2026-12-04T00:17:17Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "a73e6e57b89c8db7fcae489b81165b2cd96080a9",
+      "ci": {
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47234974742"
+      }
+    },
     {
       "number": 1233,
       "title": "CERT-H: add guarded bulk recovery operations",
@@ -285,9 +305,9 @@
       "milestone": "1.0.0",
       "headSha": "3a02f96acc3a1d55a00dea713f34be54f1040f4a",
       "ci": {
-        "status": "completed",
-        "conclusion": "failure",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47214687821"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1646,25 +1666,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "9f2589b2c2950f3e75ccdce13171a7455e0fcd0e",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1150,
-      "title": "CORE-11: cover public course and teacher view events",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1150",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-11-30T20:15:46Z",
-      "mergedAt": "2026-11-30T20:15:43Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "fcccd5f794672f9144d097403f8770c9d7b4559e",
       "ci": {
         "status": "unknown",
         "conclusion": null,

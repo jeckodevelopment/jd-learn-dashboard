@@ -1,8 +1,24 @@
 {
   "schema": 1,
   "baselineAt": "2026-11-17T22:28:02.217447+00:00",
-  "generatedAt": "2026-12-03T23:52:32.519348+00:00",
+  "generatedAt": "2026-12-04T00:17:50.953629+00:00",
   "events": [
+    {
+      "type": "pr_merged",
+      "at": "2026-12-04T00:17:17Z",
+      "commit": "b1b7b35cd6f9f9918ae60ca1e8db414ed70e95a5",
+      "number": 1234,
+      "title": "CERT-H: reconcile bulk recovery criteria and progress",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1234"
+    },
+    {
+      "type": "estimate_changed",
+      "at": "2026-12-04T00:17:50.953629+00:00",
+      "commit": "b1b7b35cd6f9f9918ae60ca1e8db414ed70e95a5",
+      "from": 67.92,
+      "to": 68.05,
+      "asOf": "2026-12-03"
+    },
     {
       "type": "pr_merged",
       "at": "2026-12-03T23:52:05Z",
@@ -1586,22 +1602,6 @@
       "number": 1067,
       "title": "fix(CORE-07): isolate catalog list and category choices by Joomla context",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1067"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-11-26T16:33:33Z",
-      "commit": "d4b82ff68c53c979f7f36e2d3ab861b07ad0886b",
-      "number": 1066,
-      "title": "fix(CORE-03): isolate category list cache by Joomla identity and language",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1066"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-11-26T15:30:22Z",
-      "commit": "d4b82ff68c53c979f7f36e2d3ab861b07ad0886b",
-      "number": 1065,
-      "title": "fix(CORE-01): fail closed on malformed category parent routes",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1065"
     }
   ]
 }
