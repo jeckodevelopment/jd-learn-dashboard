@@ -1,8 +1,32 @@
 {
   "schema": 1,
   "baselineAt": "2026-11-17T22:28:02.217447+00:00",
-  "generatedAt": "2026-12-04T21:10:41.767570+00:00",
+  "generatedAt": "2026-12-04T21:14:18.589064+00:00",
   "events": [
+    {
+      "type": "requirement_changed",
+      "at": "2026-12-04T21:14:18.589064+00:00",
+      "commit": "e0e7bd08b7b073a032c368360bd4eefad1026469",
+      "id": "CORE-23",
+      "from": "Parziale",
+      "to": "Completata"
+    },
+    {
+      "type": "pr_merged",
+      "at": "2026-12-04T21:13:56Z",
+      "commit": "e0e7bd08b7b073a032c368360bd4eefad1026469",
+      "number": 1244,
+      "title": "CORE-23: reconcile public Joomla event contract evidence",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1244"
+    },
+    {
+      "type": "estimate_changed",
+      "at": "2026-12-04T21:14:18.589064+00:00",
+      "commit": "e0e7bd08b7b073a032c368360bd4eefad1026469",
+      "from": 68.27,
+      "to": 68.51,
+      "asOf": "2026-12-03"
+    },
     {
       "type": "pr_merged",
       "at": "2026-12-04T21:10:21Z",
@@ -1577,30 +1601,6 @@
       "commit": "4e47ac9c8622821775ae0601d88c008db1aea52a",
       "from": 64.58,
       "to": 64.81,
-      "asOf": "2026-11-20"
-    },
-    {
-      "type": "requirement_changed",
-      "at": "2026-11-26T22:31:26.955345+00:00",
-      "commit": "0b5f8b680e19b71ab3225f28e39635c95a2707b1",
-      "id": "SEC-P5",
-      "from": "Non iniziata",
-      "to": "Parziale"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-11-26T22:31:02Z",
-      "commit": "0b5f8b680e19b71ab3225f28e39635c95a2707b1",
-      "number": 1077,
-      "title": "docs(SEC-P5): reconcile E2E implementation and progress",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1077"
-    },
-    {
-      "type": "estimate_changed",
-      "at": "2026-11-26T22:31:26.955345+00:00",
-      "commit": "0b5f8b680e19b71ab3225f28e39635c95a2707b1",
-      "from": 64.46,
-      "to": 64.58,
       "asOf": "2026-11-20"
     }
   ]

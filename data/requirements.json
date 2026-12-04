@@ -1047,12 +1047,12 @@
   {
     "id": "CORE-23",
     "area": "CORE",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "Misto",
     "manual": "Non eseguita",
     "prs": "1;177;183;1243",
-    "todo": "Completare eventi/contratti core non coperti; registro dinamico e loader già implementati. Quinto plugin e nuovi provider sono fase 2.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-77; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): R-02: flussi pubblicazione/fruizione/editor ora dinamici e loader JS convenzionale (0.41.15-dev); manca prova end-to-end di un quinto plugin Joomla installabile senza patch. Altri eventi LMS generali pendenti.",
+    "todo": "Nessuno nel perimetro core; registry e contratto pubblico workflow implementati. Quinto plugin e nuovi provider sono fase 2.",
+    "tests": "Eseguire AC-77 sul sito Joomla con plugin terzo fidato e ruoli effettivi. La CI disposable non costituisce accettazione manuale.",
     "criteria": "Criteri baseline applicabili ai flussi core definiti in RELEASE_SCOPE_MATRIX.md."
   },
   {
