@@ -2389,12 +2389,12 @@
   {
     "id": "CERT-08",
     "area": "CERT",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "1.0.0",
     "manual": "Parziale",
-    "prs": "302;304;473;477;490;563;565;566;1218;1221;1223;1228;1232;1233;1234;1237",
-    "todo": "Resta key_change_recovery, con risorse grafiche storiche e prova di cambio del secret nei lotti CERT-F/I. Il flusso CERT-H bulk è implementato; collaudo Joomla manuale pendente.",
-    "tests": "Su installazione Joomla disposable verificare preview scaduta/obsoleta, ACL/CSRF, admission idempotente, avanzamento e ripresa Scheduler, revoca durante il job, audit e invarianti di seriale/asset. Il cambio del secret con risorse storiche resta da verificare secondo CERT-F/I.",
+    "prs": "302;304;473;477;490;563;565;566;1218;1221;1223;1228;1232;1233;1234;1237;1235;1236",
+    "todo": "Nessuno: 7/7 criteri implemented.",
+    "tests": "Collaudo Joomla reale di backup e ripristino coordinati, cambio secret, ACL/CSRF, Scheduler e risorse storiche; registrare esiti e build.",
     "criteria": "Lifecycle affidabile: upgrade non elimina attestati; rigenerazione del PDF, se necessaria per problemi tecnici, non muta codice o dati certificati; audit minimo ed error handling con protezione dei dati. Definire e collaudare backup/ripristino."
   },
   {

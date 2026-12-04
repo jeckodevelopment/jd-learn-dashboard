@@ -1,8 +1,32 @@
 {
   "schema": 1,
   "baselineAt": "2026-11-17T22:28:02.217447+00:00",
-  "generatedAt": "2026-12-04T19:13:36.234387+00:00",
+  "generatedAt": "2026-12-04T19:50:19.361310+00:00",
   "events": [
+    {
+      "type": "requirement_changed",
+      "at": "2026-12-04T19:50:19.361310+00:00",
+      "commit": "f01cfee396dd9aecfd3f3f0cde1d28c4291997bd",
+      "id": "CERT-08",
+      "from": "Parziale",
+      "to": "Completata"
+    },
+    {
+      "type": "pr_merged",
+      "at": "2026-12-04T19:49:47Z",
+      "commit": "f01cfee396dd9aecfd3f3f0cde1d28c4291997bd",
+      "number": 1239,
+      "title": "CERT-08: reconcile verified key-change recovery and close CERT-I software",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1239"
+    },
+    {
+      "type": "estimate_changed",
+      "at": "2026-12-04T19:50:19.361310+00:00",
+      "commit": "f01cfee396dd9aecfd3f3f0cde1d28c4291997bd",
+      "from": 68.05,
+      "to": 68.12,
+      "asOf": "2026-12-03"
+    },
     {
       "type": "pr_merged",
       "at": "2026-12-04T19:13:12Z",
@@ -1578,30 +1602,6 @@
       "number": 1073,
       "title": "test(CORE-10): restore teacher fields from Content History",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1073"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-11-26T20:58:14Z",
-      "commit": "b83175d317217e01764733bd424bdf7782f1f24e",
-      "number": 1072,
-      "title": "fix(MAIL-05): complete native email preference inheritance matrix",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1072"
-    },
-    {
-      "type": "estimate_changed",
-      "at": "2026-11-26T20:58:41.000918+00:00",
-      "commit": "b83175d317217e01764733bd424bdf7782f1f24e",
-      "from": 63.76,
-      "to": 63.99,
-      "asOf": "2026-11-20"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-11-26T19:39:02Z",
-      "commit": "1f3ff121aec2096f470f9b2eb5d0c0f079bc2116",
-      "number": 1071,
-      "title": "fix(CORE-19): guard all mail skipped transitions by active sending claim",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1071"
     }
   ]
 }

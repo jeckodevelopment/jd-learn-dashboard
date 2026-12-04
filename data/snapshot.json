@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-04T19:13:36.234387+00:00",
+  "generatedAt": "2026-12-04T19:50:19.361310+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "d4e0f1922b847569d8182b45c95c58d9a515887b",
-  "progress": 68.05,
-  "developmentProgress": 68.05,
+  "sourceCommit": "f01cfee396dd9aecfd3f3f0cde1d28c4291997bd",
+  "progress": 68.12,
+  "developmentProgress": 68.12,
   "manualAcceptanceProgress": 4.67,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -69,11 +69,11 @@
       "label": "Materiali, quiz e attestati",
       "requirements": 17,
       "weight_percent": 7.94,
-      "development_evidence_floor_percent": 82.49,
+      "development_evidence_floor_percent": 83.33,
       "manual_acceptance_coverage_percent": 17.65,
       "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
-      "unverifiable_criteria": 10,
+      "unverifiable_criteria": 9,
       "unassessed_criteria": 0
     },
     {
@@ -135,6 +135,26 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1239,
+      "title": "CERT-08: reconcile verified key-change recovery and close CERT-I software",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1239",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-04T19:49:51Z",
+      "mergedAt": "2026-12-04T19:49:47Z",
+      "labels": [
+        "documentation",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "70e8e8a582a144eb6f3d60acfd268e8083308edd",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47406949393"
+      }
+    },
     {
       "number": 1238,
       "title": "CERT-06: extend certificate administration ACL regressions",
@@ -303,9 +323,9 @@
       "milestone": "1.0.0",
       "headSha": "d8afa138df6b0840b341b48c71b7491cd3b5d250",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47220098020"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1647,25 +1667,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "83bec2e9ae8142b30fb9b908780d541c127676f5",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1158,
-      "title": "Implement CORE-16 pathway custom field history",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1158",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-11-30T22:13:29Z",
-      "mergedAt": "2026-11-30T22:13:26Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "7ee10427ca6e7d418e7ff2ca1437c2312f30cd4d",
       "ci": {
         "status": "unknown",
         "conclusion": null,
