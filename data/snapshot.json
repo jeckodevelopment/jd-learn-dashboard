@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-04T23:29:27.120201+00:00",
+  "generatedAt": "2026-12-04T23:51:32.543257+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "8a3de5beaf0e07d6429ae7fb465dca36fc76ea5a",
-  "progress": 68.9,
-  "developmentProgress": 68.9,
+  "sourceCommit": "a2bf127a4e257abe57695dd4bd35ad674811ba41",
+  "progress": 69.13,
+  "developmentProgress": 69.13,
   "manualAcceptanceProgress": 4.67,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -93,11 +93,11 @@
       "label": "Joomla, ACL e configurazione",
       "requirements": 38,
       "weight_percent": 17.76,
-      "development_evidence_floor_percent": 67.76,
+      "development_evidence_floor_percent": 69.08,
       "manual_acceptance_coverage_percent": 2.63,
       "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
-      "unverifiable_criteria": 27,
+      "unverifiable_criteria": 26,
       "unassessed_criteria": 0
     },
     {
@@ -135,6 +135,26 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1254,
+      "title": "CORE-13: reconcile completed implementation and routing evidence",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1254",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-04T23:51:16Z",
+      "mergedAt": "2026-12-04T23:51:13Z",
+      "labels": [
+        "documentation",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "4492e7bf1557a00ef0ff28dd125889272c8e3af7",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47448591319"
+      }
+    },
     {
       "number": 1253,
       "title": "CORE-13: distinguish native teacher layouts and preserve language associations",
@@ -402,9 +422,9 @@
       "milestone": "1.0.0",
       "headSha": "8d9f444c96506f292a7d57eea46e0a06868f37d3",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47420693622"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1660,25 +1680,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1173,
-      "title": "Align JD Learn administrator dashboard with native Atum quick icons",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1173",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-01T22:05:18Z",
-      "mergedAt": "2026-12-01T22:05:15Z",
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "ec2f0417aa57a656397b0d6ddae971946a49bc4a",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1722,8 +1723,8 @@
   },
   "package": {
     "name": "JD-Learn-0.70.3-dev",
-    "createdAt": "2026-12-04T23:26:52Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47445918785/artifacts/15900237637"
+    "createdAt": "2026-12-04T23:46:47Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47448591319/artifacts/15902455094"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

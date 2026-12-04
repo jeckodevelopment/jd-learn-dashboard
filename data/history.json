@@ -1,8 +1,32 @@
 {
   "schema": 1,
   "baselineAt": "2026-11-17T22:28:02.217447+00:00",
-  "generatedAt": "2026-12-04T23:29:27.120201+00:00",
+  "generatedAt": "2026-12-04T23:51:32.543257+00:00",
   "events": [
+    {
+      "type": "requirement_changed",
+      "at": "2026-12-04T23:51:32.543257+00:00",
+      "commit": "a2bf127a4e257abe57695dd4bd35ad674811ba41",
+      "id": "CORE-13",
+      "from": "Parziale",
+      "to": "Completata"
+    },
+    {
+      "type": "pr_merged",
+      "at": "2026-12-04T23:51:13Z",
+      "commit": "a2bf127a4e257abe57695dd4bd35ad674811ba41",
+      "number": 1254,
+      "title": "CORE-13: reconcile completed implementation and routing evidence",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1254"
+    },
+    {
+      "type": "estimate_changed",
+      "at": "2026-12-04T23:51:32.543257+00:00",
+      "commit": "a2bf127a4e257abe57695dd4bd35ad674811ba41",
+      "from": 68.9,
+      "to": 69.13,
+      "asOf": "2026-12-03"
+    },
     {
       "type": "pr_merged",
       "at": "2026-12-04T23:28:52Z",
@@ -1578,30 +1602,6 @@
       "number": 1089,
       "title": "feat(CORE-20): sort enrollment roster columns",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1089"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-11-27T14:08:32Z",
-      "commit": "a1ef391ff617c4daeadb78bed6b345b7f2149dca",
-      "number": 1088,
-      "title": "feat(CORE-20): add native pathway list search and filters",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1088"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-11-27T13:27:26Z",
-      "commit": "0480400a7961e975be946979c498718d23e15334",
-      "number": 1087,
-      "title": "CORE-20: rendi ricercabili i selettori dei corsi",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1087"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-11-27T11:53:29Z",
-      "commit": "44482f77a8fdb98e3b7425da3fe99a1182a46357",
-      "number": 1086,
-      "title": "CORE-10: scope lesson custom fields by language",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1086"
     }
   ]
 }
