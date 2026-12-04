@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-04T20:06:08.981193+00:00",
+  "generatedAt": "2026-12-04T20:11:11.121846+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "314eea942eb92d3d52940953a6e3ccb1479a6a21",
-  "progress": 68.12,
-  "developmentProgress": 68.12,
+  "sourceCommit": "cd5b6bc341a62e4e65c3c71fb420d492b6ffb774",
+  "progress": 68.27,
+  "developmentProgress": 68.27,
   "manualAcceptanceProgress": 4.67,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -69,11 +69,11 @@
       "label": "Materiali, quiz e attestati",
       "requirements": 17,
       "weight_percent": 7.94,
-      "development_evidence_floor_percent": 83.33,
+      "development_evidence_floor_percent": 85.29,
       "manual_acceptance_coverage_percent": 17.65,
       "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
-      "unverifiable_criteria": 9,
+      "unverifiable_criteria": 8,
       "unassessed_criteria": 0
     },
     {
@@ -135,6 +135,26 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1241,
+      "title": "CERT-06: reconcile verified certificate administration ACL",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1241",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-04T20:10:48Z",
+      "mergedAt": "2026-12-04T20:10:46Z",
+      "labels": [
+        "documentation",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "e31c34c0d57f2fdbff343a0dce85790e81516ac3",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47415443377"
+      }
+    },
     {
       "number": 1240,
       "title": "CERT-06: verify independent administrator permissions and revocation",
@@ -322,9 +342,9 @@
       "milestone": "1.0.0",
       "headSha": "32278ebef98f81b3302bdba8a4401a32b0bdc4d5",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47222239326"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1648,25 +1668,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "1b6ea175f46088823cde6a924eb2867f2efa975c",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1159,
-      "title": "Accoda la consegna del Quiz durante il salvataggio",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1159",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-11-30T22:32:23Z",
-      "mergedAt": "2026-11-30T22:32:20Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "179298857641905b0db751f61dc2825e0ff4d604",
       "ci": {
         "status": "unknown",
         "conclusion": null,

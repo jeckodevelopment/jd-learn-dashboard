@@ -2367,11 +2367,11 @@
   {
     "id": "CERT-06",
     "area": "CERT",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "304;475;479;481;549;568;1228;1237",
-    "todo": "Il criterio CERT-06/integrity_diagnostics è implementato. Resta non verificabile la matrice completa di ACL/ruoli e casi limite su installazione Joomla reale. Il recupero massivo selettivo e la rigenerazione massiva esplicita appartengono a CERT-08 e restano distinti.",
+    "prs": "304;475;479;481;549;568;1228;1237;1238;1240",
+    "todo": "Nessuno: 3/3 criteri implemented.",
     "tests": "Eseguire sul sito Joomla di prova i casi QA di CERT-06: autorizzazione per ruolo, accesso negato senza permesso/CSRF, stati PDF integro/mancante/alterato/non autenticabile/storage non disponibile, limite di 10 elementi e recupero puntuale senza nuova emissione. Registrare build ed esito; non dichiarare il collaudo manuale superato dalla CI.",
     "criteria": "Vista amministrativa per ricerca, consultazione e download degli attestati emessi, con ACL coerenti con Joomla e limitazione dei dati visibili."
   },
