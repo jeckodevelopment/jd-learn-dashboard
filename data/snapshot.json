@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-04T21:14:18.589064+00:00",
+  "generatedAt": "2026-12-04T21:24:54.026440+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "e0e7bd08b7b073a032c368360bd4eefad1026469",
-  "progress": 68.51,
-  "developmentProgress": 68.51,
+  "sourceCommit": "7d23209d85b58bb6af775f322d2bfe2d8963ea17",
+  "progress": 68.66,
+  "developmentProgress": 68.66,
   "manualAcceptanceProgress": 4.67,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -13,7 +13,7 @@
     "requirements_passed": 0,
     "requirements_failed": 0,
     "coverage_percent": 4.67,
-    "fully_accepted_percent": 0
+    "fully_accepted_percent": 0.0
   },
   "macroareas": [
     {
@@ -23,7 +23,7 @@
       "weight_percent": 10.75,
       "development_evidence_floor_percent": 86.23,
       "manual_acceptance_coverage_percent": 13.04,
-      "manual_fully_accepted_percent": 0,
+      "manual_fully_accepted_percent": 0.0,
       "missing_criteria": 0,
       "unverifiable_criteria": 8,
       "unassessed_criteria": 0
@@ -34,8 +34,8 @@
       "requirements": 20,
       "weight_percent": 9.35,
       "development_evidence_floor_percent": 80.33,
-      "manual_acceptance_coverage_percent": 0,
-      "manual_fully_accepted_percent": 0,
+      "manual_acceptance_coverage_percent": 0.0,
+      "manual_fully_accepted_percent": 0.0,
       "missing_criteria": 0,
       "unverifiable_criteria": 13,
       "unassessed_criteria": 0
@@ -45,9 +45,9 @@
       "label": "Iscrizioni, lezioni e progressi",
       "requirements": 19,
       "weight_percent": 8.88,
-      "development_evidence_floor_percent": 75,
+      "development_evidence_floor_percent": 75.0,
       "manual_acceptance_coverage_percent": 5.26,
-      "manual_fully_accepted_percent": 0,
+      "manual_fully_accepted_percent": 0.0,
       "missing_criteria": 0,
       "unverifiable_criteria": 15,
       "unassessed_criteria": 0
@@ -58,8 +58,8 @@
       "requirements": 18,
       "weight_percent": 8.41,
       "development_evidence_floor_percent": 71.2,
-      "manual_acceptance_coverage_percent": 0,
-      "manual_fully_accepted_percent": 0,
+      "manual_acceptance_coverage_percent": 0.0,
+      "manual_fully_accepted_percent": 0.0,
       "missing_criteria": 0,
       "unverifiable_criteria": 20,
       "unassessed_criteria": 0
@@ -71,7 +71,7 @@
       "weight_percent": 7.94,
       "development_evidence_floor_percent": 85.29,
       "manual_acceptance_coverage_percent": 17.65,
-      "manual_fully_accepted_percent": 0,
+      "manual_fully_accepted_percent": 0.0,
       "missing_criteria": 0,
       "unverifiable_criteria": 8,
       "unassessed_criteria": 0
@@ -83,7 +83,7 @@
       "weight_percent": 6.07,
       "development_evidence_floor_percent": 71.15,
       "manual_acceptance_coverage_percent": 15.38,
-      "manual_fully_accepted_percent": 0,
+      "manual_fully_accepted_percent": 0.0,
       "missing_criteria": 0,
       "unverifiable_criteria": 10,
       "unassessed_criteria": 0
@@ -95,7 +95,7 @@
       "weight_percent": 17.76,
       "development_evidence_floor_percent": 66.45,
       "manual_acceptance_coverage_percent": 2.63,
-      "manual_fully_accepted_percent": 0,
+      "manual_fully_accepted_percent": 0.0,
       "missing_criteria": 0,
       "unverifiable_criteria": 28,
       "unassessed_criteria": 0
@@ -105,10 +105,10 @@
       "label": "Privacy, sicurezza e compatibilità",
       "requirements": 51,
       "weight_percent": 23.83,
-      "development_evidence_floor_percent": 52.23,
-      "manual_acceptance_coverage_percent": 0,
-      "manual_fully_accepted_percent": 0,
-      "missing_criteria": 1,
+      "development_evidence_floor_percent": 52.88,
+      "manual_acceptance_coverage_percent": 0.0,
+      "manual_fully_accepted_percent": 0.0,
+      "missing_criteria": 0,
       "unverifiable_criteria": 93,
       "unassessed_criteria": 0
     },
@@ -118,8 +118,8 @@
       "requirements": 15,
       "weight_percent": 7.01,
       "development_evidence_floor_percent": 53.33,
-      "manual_acceptance_coverage_percent": 0,
-      "manual_fully_accepted_percent": 0,
+      "manual_acceptance_coverage_percent": 0.0,
+      "manual_fully_accepted_percent": 0.0,
       "missing_criteria": 5,
       "unverifiable_criteria": 24,
       "unassessed_criteria": 0
@@ -129,12 +129,51 @@
   "progressBasis": "Criterion-based evidence floor with equal weight per in-scope requirement; unverifiable and unassessed criteria count as zero. Manual acceptance is calculated independently from REQUIREMENTS_STATUS.csv.",
   "counts": {
     "requirements": 249,
-    "prOpen": 0,
+    "prOpen": 1,
     "issuesOpen": 1,
     "p0": 0,
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1246,
+      "title": "CORE-19: native scheduler retry and replay regressions",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1246",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-12-04T21:24:26Z",
+      "mergedAt": null,
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "446f6fe74f07d2fbdc7f9e10be7ceece5b9a7c87",
+      "ci": {
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47428322039"
+      }
+    },
+    {
+      "number": 1247,
+      "title": "docs(http-06): reconcile verified core edge acceptance registry (PR #…",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1247",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-04T21:24:22Z",
+      "mergedAt": "2026-12-04T21:24:20Z",
+      "labels": [
+        "documentation",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "d6c0889e2dc250fc61207cd665660525400c14a8",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47427928189"
+      }
+    },
     {
       "number": 1244,
       "title": "CORE-23: reconcile public Joomla event contract evidence",
@@ -381,9 +420,9 @@
       "milestone": "1.0.0",
       "headSha": "39a2d8aedb620a02d092dad5a8127e9d11d97d09",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47230042004"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1650,25 +1689,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "a9f26dc03d484e92564164ebdf4e4bdeae3a0398",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1165,
-      "title": "CORE-13: cover teacher language associations across SEF routes",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1165",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-01T07:15:08Z",
-      "mergedAt": "2026-12-01T07:15:06Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "bdfaf1929c9f941178894537e501d1d86f6a3bb7",
       "ci": {
         "status": "unknown",
         "conclusion": null,
