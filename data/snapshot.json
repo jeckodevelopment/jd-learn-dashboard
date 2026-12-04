@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-04T20:47:47.137227+00:00",
+  "generatedAt": "2026-12-04T21:10:41.767570+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "e3c0e8a36ae14949eccd8d58eecce13b8d2a9500",
+  "sourceCommit": "eb97e89766af0e318bc533389884bc4d5b2d91f9",
   "progress": 68.27,
   "developmentProgress": 68.27,
   "manualAcceptanceProgress": 4.67,
@@ -129,12 +129,51 @@
   "progressBasis": "Criterion-based evidence floor with equal weight per in-scope requirement; unverifiable and unassessed criteria count as zero. Manual acceptance is calculated independently from REQUIREMENTS_STATUS.csv.",
   "counts": {
     "requirements": 249,
-    "prOpen": 0,
+    "prOpen": 1,
     "issuesOpen": 1,
     "p0": 0,
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1244,
+      "title": "CORE-23: reconcile public Joomla event contract evidence",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1244",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-12-04T21:06:12Z",
+      "mergedAt": null,
+      "labels": [
+        "documentation",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "4ad46136a1cc99f0c61d5f40ee6f91de39cca95b",
+      "ci": {
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47425263724"
+      }
+    },
+    {
+      "number": 1245,
+      "title": "HTTP-06: add machine-verifiable core edge acceptance registry and CI …",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1245",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-04T21:10:23Z",
+      "mergedAt": "2026-12-04T21:10:21Z",
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "63d62105d4f606ac7117af669fa8aa7f673d0fe1",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47424857586"
+      }
+    },
     {
       "number": 1243,
       "title": "CORE-23: public versioned Joomla course transition event contract",
@@ -1654,25 +1693,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1156,
-      "title": "CORE-13: preserve Joomla menu context across quiz and secondary frontend views",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1156",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-11-30T23:24:05Z",
-      "mergedAt": "2026-11-30T23:24:02Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "39bc4a3903d7d08cc3ef96bb1f58518bd11a1ed6",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1716,8 +1736,8 @@
   },
   "package": {
     "name": "JD-Learn-0.70.0-dev",
-    "createdAt": "2026-12-04T20:45:18Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47420693489/artifacts/15887405808"
+    "createdAt": "2026-12-04T21:09:01Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47424857586/artifacts/15891245327"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
