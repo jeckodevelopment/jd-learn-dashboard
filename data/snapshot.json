@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-05T18:55:05.757420+00:00",
+  "generatedAt": "2026-12-05T19:48:56.267305+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "af8659f1eb06a8df26da4d824a803f1fd020f750",
-  "progress": 75.82,
-  "developmentProgress": 75.82,
+  "sourceCommit": "f69c159282c20f41754ee16625e32d5cc42ac1ce",
+  "progress": 76.52,
+  "developmentProgress": 76.52,
   "manualAcceptanceProgress": 4.67,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -45,11 +45,11 @@
       "label": "Iscrizioni, lezioni e progressi",
       "requirements": 19,
       "weight_percent": 8.88,
-      "development_evidence_floor_percent": 75,
+      "development_evidence_floor_percent": 82.89,
       "manual_acceptance_coverage_percent": 5.26,
       "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
-      "unverifiable_criteria": 15,
+      "unverifiable_criteria": 9,
       "unassessed_criteria": 0
     },
     {
@@ -136,6 +136,25 @@
   },
   "prs": [
     {
+      "number": 1275,
+      "title": "STA-01/02/03 — scadenze UTC, finestre quiz e cause di accesso",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1275",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-05T19:48:38Z",
+      "mergedAt": "2026-12-05T19:48:35Z",
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "15b29d1e0c5e41cbcdd9ed67a83313d1fa9ea6eb",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47561005299"
+      }
+    },
+    {
       "number": 1274,
       "title": "MAT-05 — riconciliazione definitiva della consegna PHP protetta",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1274",
@@ -190,9 +209,9 @@
       "milestone": "1.0.0",
       "headSha": "ca3ff960150a507a66e5e119e61f11c806175068",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47550620267"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -210,9 +229,9 @@
       "milestone": "1.0.0",
       "headSha": "4e04058f165691a84f971a7cbc0b3cb464f0c8a7",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47548506267"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -230,9 +249,9 @@
       "milestone": "1.0.0",
       "headSha": "49365e3fd7cdb85d8f309a57dadec6db1398d184",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47541301469"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1664,25 +1683,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1196,
-      "title": "fix(admin): normalize communications audit pagination (CORE-20)",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1196",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-02T18:18:38Z",
-      "mergedAt": "2026-12-02T18:18:35Z",
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "8a10e273bd1087cb825acf6f8d10713038b0bde1",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1725,9 +1725,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.70.16-dev",
-    "createdAt": "2026-12-05T18:48:31Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47555239058/artifacts/15948280458"
+    "name": "JD-Learn-0.70.17-dev",
+    "createdAt": "2026-12-05T19:48:16Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47561005299/artifacts/15950670197"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
