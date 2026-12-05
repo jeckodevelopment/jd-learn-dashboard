@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-05T12:09:22.781661+00:00",
+  "generatedAt": "2026-12-05T12:51:24.394525+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "e1d79082e41cfbae27325623d106fede3c701a30",
-  "progress": 72.71,
-  "developmentProgress": 72.71,
+  "sourceCommit": "ffdb424f3b5541aed24db71834670e19d04dcf85",
+  "progress": 72.78,
+  "developmentProgress": 72.78,
   "manualAcceptanceProgress": 4.67,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -105,11 +105,11 @@
       "label": "Privacy, sicurezza e compatibilità",
       "requirements": 51,
       "weight_percent": 23.83,
-      "development_evidence_floor_percent": 63.34,
+      "development_evidence_floor_percent": 63.62,
       "manual_acceptance_coverage_percent": 0,
       "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
-      "unverifiable_criteria": 73,
+      "unverifiable_criteria": 72,
       "unassessed_criteria": 0
     },
     {
@@ -135,6 +135,25 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1264,
+      "title": "EDGE-01/02: chiusura implementativa catena accesso e anteprime",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1264",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-05T12:51:00Z",
+      "mergedAt": "2026-12-05T12:50:58Z",
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "8a85933ca581f76ec8c27f0fde9eab96867387e5",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47521290337"
+      }
+    },
     {
       "number": 1263,
       "title": "SIC-01/02: chiusura implementativa sicurezza e upload 1.0.0",
@@ -247,9 +266,9 @@
       "milestone": "1.0.0",
       "headSha": "ea2c135efb944d2ecffcc0d873c726f8d332820c",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47464814369"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1663,26 +1682,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1184,
-      "title": "Record merged MAT-01 implementation evidence",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1184",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-02T11:57:21Z",
-      "mergedAt": "2026-12-02T11:57:18Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "583836129cc1ed11bcc86a4c482b13b1be0025b3",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1725,9 +1724,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.70.7-dev",
-    "createdAt": "2026-12-05T12:05:39Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47517294723/artifacts/15930864644"
+    "name": "JD-Learn-0.70.8-dev",
+    "createdAt": "2026-12-05T12:50:32Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47521290337/artifacts/15932912962"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

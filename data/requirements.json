@@ -1674,23 +1674,23 @@
   {
     "id": "EDGE-01",
     "area": "EDGE",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "187;693",
-    "todo": "Chiudere gli ulteriori vincoli/anteprime baseline non coperti; catena corrente, percorsi e prerequisiti già presenti.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-60; AC-61; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Prerequisiti/sequenze, restrizioni aggiuntive di lezione, anteprime e percorsi non ancora implementati; configurazioni non supportate chiuse.",
+    "prs": "187;693;1264",
+    "todo": "Nessuno nel perimetro software candidato; subordinato a CI completa.",
+    "tests": "AC-60/61 su ruoli e livelli reali, antenati, finestre, prerequisiti e URL diretti, account bloccato e attestato.",
     "criteria": "Catena di accesso.  Verificare disponibilità di corso/versione, stato e accesso delle categorie applicabili, account, livello del corso, iscrizione didattica e prerequisiti. Il livello della scheda riguarda soltanto la presentazione promozionale. Le categorie limitano la visibilità secondo le proprie regole e non concedono mai accesso alle lezioni. L'implementazione deve verificare esplicitamente le categorie ascendenti: il viewing access level non va confuso con l'ereditarietà dei permessi di modifica. Una voce di menu nascosta non protegge una risorsa; un URL diretto applica gli stessi controlli del servizio. Un account Joomla bloccato non scarica attestati tramite vecchi collegamenti"
   },
   {
     "id": "EDGE-02",
     "area": "EDGE",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "270;272",
-    "todo": "Anteprima anonima implementata per il sottoinsieme Testo; video, audio, documenti, quiz e materiali di lezione restano privati. La selezione autonoma dei materiali corso è separata.",
-    "tests": "Collaudare consultazione video senza durata/telemetria e anteprima anonima Testo secondo docs/QA_TESTBOOK.md; verificare diniego per contenuti non selezionati, finestre temporali e assenza di iscrizioni/progressi/tentativi. Materiali corso seguono la propria selezione; gli altri tipi di lezione restano esclusi.",
+    "prs": "270;272;1264",
+    "todo": "Nessuno nel perimetro software candidato; subordinato a CI completa.",
+    "tests": "AC-78 anteprime Testo/Documento esplicite, allegati, consultazione iscritta, assenza di credito/attestati e tracking video; audio/video/quiz esclusi dall’anteprima anonima.",
     "criteria": "Anteprima e consultazione.  Anteprime pubbliche solo per lezioni marcate e corso configurato; consentono la visualizzazione ma non iscrizioni anonime, tentativi valutativi o attestati. I materiali hanno una scelta autonoma di pubblicabilità: non diventano pubblici per associazione alla lezione. Guardare un'anteprima senza avviare il corso non riconosce automaticamente frequenza personale. Corso consultabile senza attività obbligatorie: progresso non applicabile e nessun attestato; la modalità va dichiarata, altrimenti la pubblicazione senza obblighi è rifiutata"
   },
   {
