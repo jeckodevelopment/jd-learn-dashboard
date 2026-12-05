@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-05T02:26:26.738797+00:00",
+  "generatedAt": "2026-12-05T02:42:57.226461+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "41453d42f42b3d423287881ecc2d7cc0343bc235",
-  "progress": 71.47,
-  "developmentProgress": 71.47,
+  "sourceCommit": "cf47e92bdf714da6d6cad84108fa456cabd6c1d9",
+  "progress": 71.62,
+  "developmentProgress": 71.62,
   "manualAcceptanceProgress": 4.67,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -57,11 +57,11 @@
       "label": "Provider e fruizione video",
       "requirements": 18,
       "weight_percent": 8.41,
-      "development_evidence_floor_percent": 71.2,
+      "development_evidence_floor_percent": 73.06,
       "manual_acceptance_coverage_percent": 0,
       "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
-      "unverifiable_criteria": 20,
+      "unverifiable_criteria": 18,
       "unassessed_criteria": 0
     },
     {
@@ -135,6 +135,26 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1260,
+      "title": "PBASE-03: close provider documentation and maintenance contract",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1260",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-05T02:42:36Z",
+      "mergedAt": "2026-12-05T02:42:34Z",
+      "labels": [
+        "documentation",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "0034dc288348e7ccb716963ce3e80d9857a00c79",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47468388770"
+      }
+    },
     {
       "number": 1259,
       "title": "JOO-02: reconcile implementation against complete template CI",
@@ -269,9 +289,9 @@
       "milestone": "1.0.0",
       "headSha": "2c9eb93482bd62c5a04bb9f6f32831020aa3919a",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47445919208"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1663,25 +1683,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1180,
-      "title": "Preserve singleton multiple fields in Content History",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1180",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-02T10:32:45Z",
-      "mergedAt": "2026-12-02T10:32:42Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "4a4cbbefa377903b47c77b58a58234f1a5bdf5cd",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1725,8 +1726,8 @@
   },
   "package": {
     "name": "JD-Learn-0.70.5-dev",
-    "createdAt": "2026-12-05T02:23:35Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47466683868/artifacts/15909318675"
+    "createdAt": "2026-12-05T02:40:31Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47468388770/artifacts/15909659251"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

@@ -1,8 +1,32 @@
 {
   "schema": 1,
   "baselineAt": "2026-11-17T22:28:02.217447+00:00",
-  "generatedAt": "2026-12-05T02:26:26.738797+00:00",
+  "generatedAt": "2026-12-05T02:42:57.226461+00:00",
   "events": [
+    {
+      "type": "requirement_changed",
+      "at": "2026-12-05T02:42:57.226461+00:00",
+      "commit": "cf47e92bdf714da6d6cad84108fa456cabd6c1d9",
+      "id": "PBASE-03",
+      "from": "Parziale",
+      "to": "Completata"
+    },
+    {
+      "type": "pr_merged",
+      "at": "2026-12-05T02:42:34Z",
+      "commit": "cf47e92bdf714da6d6cad84108fa456cabd6c1d9",
+      "number": 1260,
+      "title": "PBASE-03: close provider documentation and maintenance contract",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1260"
+    },
+    {
+      "type": "estimate_changed",
+      "at": "2026-12-05T02:42:57.226461+00:00",
+      "commit": "cf47e92bdf714da6d6cad84108fa456cabd6c1d9",
+      "from": 71.47,
+      "to": 71.62,
+      "asOf": "2026-12-03"
+    },
     {
       "type": "requirement_changed",
       "at": "2026-12-05T02:26:26.738797+00:00",
@@ -1578,30 +1602,6 @@
       "number": 1101,
       "title": "test(CORE-04): verify delegated teacher profile edits",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1101"
-    },
-    {
-      "type": "estimate_changed",
-      "at": "2026-11-27T23:17:46.714430+00:00",
-      "commit": "720a971be02e64394b3bf851dafa2e977ae69fe2",
-      "from": 65.78,
-      "to": 65.94,
-      "asOf": "2026-11-27T13:22:00Z"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-11-27T22:37:35Z",
-      "commit": "f0fa25644496724d3798ea746b98bec9e3308f72",
-      "number": 1100,
-      "title": "docs(CORE-14): record merged CI and package evidence",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1100"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-11-27T22:27:36Z",
-      "commit": "9f1a88dc59ab3ec0b3f7329cb08458e2e5345c2a",
-      "number": 1099,
-      "title": "test(CORE-14): verify native Finder index events",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1099"
     }
   ]
 }
