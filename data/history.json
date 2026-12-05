@@ -1,8 +1,48 @@
 {
   "schema": 1,
   "baselineAt": "2026-11-17T22:28:02.217447+00:00",
-  "generatedAt": "2026-12-05T23:04:53.338457+00:00",
+  "generatedAt": "2026-12-05T23:47:16.764312+00:00",
   "events": [
+    {
+      "type": "requirement_changed",
+      "at": "2026-12-05T23:47:16.764312+00:00",
+      "commit": "a59712481c92e29b3b3529a4dff51a889d50104e",
+      "id": "UI-01",
+      "from": "Parziale",
+      "to": "Completata"
+    },
+    {
+      "type": "requirement_changed",
+      "at": "2026-12-05T23:47:16.764312+00:00",
+      "commit": "a59712481c92e29b3b3529a4dff51a889d50104e",
+      "id": "UI-02",
+      "from": "Parziale",
+      "to": "Completata"
+    },
+    {
+      "type": "requirement_changed",
+      "at": "2026-12-05T23:47:16.764312+00:00",
+      "commit": "a59712481c92e29b3b3529a4dff51a889d50104e",
+      "id": "UI-03",
+      "from": "Parziale",
+      "to": "Completata"
+    },
+    {
+      "type": "pr_merged",
+      "at": "2026-12-05T23:46:47Z",
+      "commit": "a59712481c92e29b3b3529a4dff51a889d50104e",
+      "number": 1283,
+      "title": "fix(ui): complete frontend DOM and CSS customization contracts (UI-01/02/03)",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1283"
+    },
+    {
+      "type": "estimate_changed",
+      "at": "2026-12-05T23:47:16.764312+00:00",
+      "commit": "a59712481c92e29b3b3529a4dff51a889d50104e",
+      "from": 78.27,
+      "to": 78.74,
+      "asOf": "2026-12-03"
+    },
     {
       "type": "requirement_changed",
       "at": "2026-12-05T23:04:53.338457+00:00",
@@ -1562,46 +1602,6 @@
       "number": 1190,
       "title": "CORE-20: clamp stale pagination in enrollment roster",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1190"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-12-02T14:33:22Z",
-      "commit": "3ace860ecfbcb923a29ad87a6bb4e000df9949f5",
-      "number": 1189,
-      "title": "Record CORE-20 merge and verified 0.64.32 package",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1189"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-12-02T14:28:59Z",
-      "commit": "dc78faac5d398cab2ef2c0209e89d0823fcd3130",
-      "number": 1188,
-      "title": "CORE-20: clamp stale pagination in teacher and pathway lists",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1188"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-12-02T13:57:20Z",
-      "commit": "1ce9dc237fc070b762ca8e058ecc3e94647b2be8",
-      "number": 1187,
-      "title": "Record CORE-20 merge and verified 0.64.31 package evidence",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1187"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-12-02T13:52:09Z",
-      "commit": "cd306c1e150d59b2bf803e3fc9e9a28afde79a0b",
-      "number": 1186,
-      "title": "Release 0.64.31-dev with CORE-20 pagination fix",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1186"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-12-02T13:35:56Z",
-      "commit": "77331169b9f3885f559d0e08bf4f38000834578a",
-      "number": 1185,
-      "title": "CORE-20: clamp course administration pagination",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1185"
     }
   ]
 }

@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-05T23:04:53.338457+00:00",
+  "generatedAt": "2026-12-05T23:47:16.764312+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "f16217684e53f5c96870e12590fca31271a80e15",
-  "progress": 78.27,
-  "developmentProgress": 78.27,
+  "sourceCommit": "a59712481c92e29b3b3529a4dff51a889d50104e",
+  "progress": 78.74,
+  "developmentProgress": 78.74,
   "manualAcceptanceProgress": 4.67,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -21,11 +21,11 @@
       "label": "Catalogo, frontend e navigazione",
       "requirements": 23,
       "weight_percent": 10.75,
-      "development_evidence_floor_percent": 89.13,
+      "development_evidence_floor_percent": 93.48,
       "manual_acceptance_coverage_percent": 13.04,
       "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
-      "unverifiable_criteria": 5,
+      "unverifiable_criteria": 3,
       "unassessed_criteria": 0
     },
     {
@@ -136,12 +136,32 @@
   },
   "prs": [
     {
+      "number": 1283,
+      "title": "fix(ui): complete frontend DOM and CSS customization contracts (UI-01/02/03)",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1283",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-05T23:46:50Z",
+      "mergedAt": "2026-12-05T23:46:47Z",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "011810bcbb5a31d13d985f7ae9305e407ba8ba50",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47583533349"
+      }
+    },
+    {
       "number": 1282,
       "title": "STU-01/02/03/05 — chiusura implementativa area discente, aula e preferenze",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1282",
       "status": "merged",
       "draft": false,
-      "updated": "2026-12-05T23:04:33Z",
+      "updated": "2026-12-05T23:05:12Z",
       "mergedAt": "2026-12-05T23:04:31Z",
       "labels": [
         "P1"
@@ -151,7 +171,7 @@
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47579626880"
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47580479812"
       }
     },
     {
@@ -263,9 +283,9 @@
       "milestone": "1.0.0",
       "headSha": "fa8fd57f9a85c171b47e68abdc759a6e8dbdbc33",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47565576257"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1664,25 +1684,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1204,
-      "title": "EDGE-12: reject wildcard Stream origins and malformed playback metadata",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1204",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-02T22:10:35Z",
-      "mergedAt": "2026-12-02T22:10:33Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "e0ce5dbc9963358280801f4418cf0b06d877f811",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1725,9 +1726,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.70.18-dev",
-    "createdAt": "2026-12-05T23:03:55Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47579626880/artifacts/15958560368"
+    "name": "JD-Learn-0.71.0-dev",
+    "createdAt": "2026-12-05T23:44:24Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47583533339/artifacts/15959457684"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
