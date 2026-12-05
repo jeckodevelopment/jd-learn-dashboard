@@ -233,23 +233,23 @@
   {
     "id": "ISC-01",
     "area": "ISC",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "Misto",
     "manual": "Parziale",
-    "prs": "70;143;187;449;452;457",
-    "todo": "Nessuna lacuna concreta individuata nell’avvio e ammissione singola; mantenere Parziale fino al riscontro puntuale di tutti i criteri core.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-40; AC-55; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Collaudo manuale Joomla per R-03; CSV, approvazioni ed edizioni aggiuntive.",
+    "prs": "70;143;187;449;452;457;1276",
+    "todo": "Nessuno nel perimetro software 1.0.0; verifiche automatiche e collaudo manuale distinti.",
+    "tests": "AC-40/55: collaudare solo ammissione singola, ACL, conferma, capienza/replay e richieste pendenti; mantenere gli esiti parziali già registrati. Import CSV fuori perimetro. Vedere docs/QA_TESTBOOK.md.",
     "criteria": "Inizia automatico e ammissione manuale singola con controllo livello Joomla."
   },
   {
     "id": "ISC-02",
     "area": "ISC",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "Misto",
     "manual": "Non eseguita",
-    "prs": "18",
-    "todo": "Nessuna lacuna concreta individuata in sospensione/riattivazione con conservazione progressi; ricognizione puntuale dei criteri core ancora da completare.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-11; AC-51; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Richieste/approvazioni/rifiuti, annullamenti, nuove edizioni e gestione completa degli stati ancora mancanti.",
+    "prs": "18;1276",
+    "todo": "Nessuno nel perimetro software 1.0.0; verifiche automatiche e collaudo manuale distinti.",
+    "tests": "AC-11/51: collaudare sospensione/riattivazione, cancellazione singola, conclusione distinta e scadenza. Vedere docs/QA_TESTBOOK.md. Nessun esito manuale attribuito.",
     "criteria": "Stato attiva/sospesa, riattivazione e accesso corrente."
   },
   {
@@ -266,12 +266,12 @@
   {
     "id": "ISC-04",
     "area": "ISC",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "136;187;484;486;1171",
-    "todo": "Anteprime anonime implementate per lezioni Testo e Documento esplicitamente selezionate; Audio e Video restano esclusi; verificare accesso; disponibilità e accettazione Joomla.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-02; AC-60; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Sequenziamento automatico/rilascio temporale e collaudo dei prerequisiti espliciti PR #136 / 0.41.35-dev, CI superata e collaudo Joomla pendente, restrizioni aggiuntive di lezione, anteprime e percorsi non ancora implementati; configurazioni non supportate chiuse.",
+    "prs": "136;187;484;486;1171;1276",
+    "todo": "Nessuno nel perimetro software 1.0.0; verifiche automatiche e collaudo manuale distinti.",
+    "tests": "AC-02/60: collaudare account, livello, lingua, parent, prerequisiti, finestra, anteprima Testo/Documento e assenza di effetti. Vedere docs/QA_TESTBOOK.md. Nessun esito manuale attribuito.",
     "criteria": "Precedenza.  Per fruire di una lezione servono account abilitato, corso/versione disponibile, visibilità autorizzata, iscrizione valida quando richiesta e prerequisiti soddisfatti. Un'anteprima pubblica costituisce un'eccezione esplicita per la sola consultazione; non produce attestati anonimi"
   },
   {

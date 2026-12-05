@@ -1,8 +1,48 @@
 {
   "schema": 1,
   "baselineAt": "2026-11-17T22:28:02.217447+00:00",
-  "generatedAt": "2026-12-05T19:48:56.267305+00:00",
+  "generatedAt": "2026-12-05T20:27:49.963095+00:00",
   "events": [
+    {
+      "type": "requirement_changed",
+      "at": "2026-12-05T20:27:49.963095+00:00",
+      "commit": "f8b0b4ccb8b8a6cfdffdfa7819adeb74fe659be4",
+      "id": "ISC-01",
+      "from": "Parziale",
+      "to": "Completata"
+    },
+    {
+      "type": "requirement_changed",
+      "at": "2026-12-05T20:27:49.963095+00:00",
+      "commit": "f8b0b4ccb8b8a6cfdffdfa7819adeb74fe659be4",
+      "id": "ISC-02",
+      "from": "Parziale",
+      "to": "Completata"
+    },
+    {
+      "type": "requirement_changed",
+      "at": "2026-12-05T20:27:49.963095+00:00",
+      "commit": "f8b0b4ccb8b8a6cfdffdfa7819adeb74fe659be4",
+      "id": "ISC-04",
+      "from": "Parziale",
+      "to": "Completata"
+    },
+    {
+      "type": "pr_merged",
+      "at": "2026-12-05T20:27:29Z",
+      "commit": "f8b0b4ccb8b8a6cfdffdfa7819adeb74fe659be4",
+      "number": 1276,
+      "title": "ISC-01, ISC-02, ISC-04 — chiusura implementativa iscrizioni e accesso",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1276"
+    },
+    {
+      "type": "estimate_changed",
+      "at": "2026-12-05T20:27:49.963095+00:00",
+      "commit": "f8b0b4ccb8b8a6cfdffdfa7819adeb74fe659be4",
+      "from": 76.52,
+      "to": 76.64,
+      "asOf": "2026-12-03"
+    },
     {
       "type": "requirement_changed",
       "at": "2026-12-05T19:48:56.267305+00:00",
@@ -1562,46 +1602,6 @@
       "number": 1158,
       "title": "Implement CORE-16 pathway custom field history",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1158"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-11-30T21:55:13Z",
-      "commit": "2363bba61349e3f83ef7318333698d8ebb78acdd",
-      "number": 1157,
-      "title": "Fix CORE-10 restoration of empty custom fields",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1157"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-11-30T21:23:13Z",
-      "commit": "a16e916a81774e1a9a05aa60f6c7ba52e5234ccb",
-      "number": 1155,
-      "title": "Fix CORE-13 quiz menu context",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1155"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-11-30T21:11:01Z",
-      "commit": "0c0d99a9f72ac04e6e35ae6800fa4ac80a2d7892",
-      "number": 1154,
-      "title": "DOC-06: chiarisce gli override delle notifiche nel corso",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1154"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-11-30T20:15:43Z",
-      "commit": "c92cb04f84b0196b7a5d809e8e09c4219580c036",
-      "number": 1150,
-      "title": "CORE-11: cover public course and teacher view events",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1150"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-11-30T19:26:45Z",
-      "commit": "25b0e819b9552497acf37e7298a408e1a589f787",
-      "number": 1152,
-      "title": "Fix editable pathway category and ACL-safe category changes",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1152"
     }
   ]
 }
