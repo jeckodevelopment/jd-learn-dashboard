@@ -1,8 +1,48 @@
 {
   "schema": 1,
   "baselineAt": "2026-11-17T22:28:02.217447+00:00",
-  "generatedAt": "2026-12-05T21:35:13.729612+00:00",
+  "generatedAt": "2026-12-05T21:51:04.754218+00:00",
   "events": [
+    {
+      "type": "requirement_changed",
+      "at": "2026-12-05T21:51:04.754218+00:00",
+      "commit": "02ed386018cc0a09fe6e9b180c01445425c9525e",
+      "id": "SCR-01",
+      "from": "Parziale",
+      "to": "Completata"
+    },
+    {
+      "type": "requirement_changed",
+      "at": "2026-12-05T21:51:04.754218+00:00",
+      "commit": "02ed386018cc0a09fe6e9b180c01445425c9525e",
+      "id": "SCR-02",
+      "from": "Parziale",
+      "to": "Completata"
+    },
+    {
+      "type": "requirement_changed",
+      "at": "2026-12-05T21:51:04.754218+00:00",
+      "commit": "02ed386018cc0a09fe6e9b180c01445425c9525e",
+      "id": "SCR-03",
+      "from": "Parziale",
+      "to": "Completata"
+    },
+    {
+      "type": "pr_merged",
+      "at": "2026-12-05T21:50:39Z",
+      "commit": "02ed386018cc0a09fe6e9b180c01445425c9525e",
+      "number": 1279,
+      "title": "SCR-01/02/03 — chiusura implementativa catalogo, categorie e scheda corso",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1279"
+    },
+    {
+      "type": "estimate_changed",
+      "at": "2026-12-05T21:51:04.754218+00:00",
+      "commit": "02ed386018cc0a09fe6e9b180c01445425c9525e",
+      "from": 77.42,
+      "to": 77.61,
+      "asOf": "2026-12-03"
+    },
     {
       "type": "requirement_changed",
       "at": "2026-12-05T21:35:13.729612+00:00",
@@ -1562,46 +1602,6 @@
       "number": 1171,
       "title": "Support public previews for document lessons (ISC-04)",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1171"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-12-01T09:51:53Z",
-      "commit": "3ea9f4d88017ef48d266785a661ea1b44eb4cdaf",
-      "number": 1170,
-      "title": "Fix CORE-06 administrator menu translations",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1170"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-12-01T09:15:54Z",
-      "commit": "9bcdaad4c0526e4f0bbff59531ba8c326bcac730",
-      "number": 1169,
-      "title": "Release: bump JD Learn to 0.64.24 after CORE-13 fix",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1169"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-12-01T09:05:39Z",
-      "commit": "a9ee7b7078460dba9c3394f2e94a465a5827d03e",
-      "number": 1168,
-      "title": "CORE-13: preserve teacher and taxonomy menu context",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1168"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-12-01T08:23:08Z",
-      "commit": "638ba4df08133f50d1c5a9976ab64ccbeae0b61f",
-      "number": 1167,
-      "title": "Release: bump JD Learn to 0.64.23 after CORE-20 fix",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1167"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-12-01T08:06:46Z",
-      "commit": "a4d024ad1e050324b65507e37b699441ec58cef3",
-      "number": 1166,
-      "title": "CORE-20: use Joomla languages in question bank filter",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1166"
     }
   ]
 }

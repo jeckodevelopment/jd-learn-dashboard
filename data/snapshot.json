@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-05T21:35:13.729612+00:00",
+  "generatedAt": "2026-12-05T21:51:04.754218+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "9100d72fd3b20b2cc156f340015b5d707a68a7a2",
-  "progress": 77.42,
-  "developmentProgress": 77.42,
+  "sourceCommit": "02ed386018cc0a09fe6e9b180c01445425c9525e",
+  "progress": 77.61,
+  "developmentProgress": 77.61,
   "manualAcceptanceProgress": 4.67,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -21,11 +21,11 @@
       "label": "Catalogo, frontend e navigazione",
       "requirements": 23,
       "weight_percent": 10.75,
-      "development_evidence_floor_percent": 86.23,
+      "development_evidence_floor_percent": 88.04,
       "manual_acceptance_coverage_percent": 13.04,
       "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
-      "unverifiable_criteria": 8,
+      "unverifiable_criteria": 6,
       "unassessed_criteria": 0
     },
     {
@@ -136,12 +136,31 @@
   },
   "prs": [
     {
+      "number": 1279,
+      "title": "SCR-01/02/03 — chiusura implementativa catalogo, categorie e scheda corso",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1279",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-05T21:50:41Z",
+      "mergedAt": "2026-12-05T21:50:39Z",
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "577a3fe072929aa0dd6cd9444d95e6192dfd4b0a",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47572831811"
+      }
+    },
+    {
       "number": 1278,
       "title": "PRO-04/05/06 — chiusura implementativa progressi e concorrenza",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1278",
       "status": "merged",
       "draft": false,
-      "updated": "2026-12-05T21:34:55Z",
+      "updated": "2026-12-05T21:35:11Z",
       "mergedAt": "2026-12-05T21:34:53Z",
       "labels": [
         "P1"
@@ -151,7 +170,7 @@
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47571388181"
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47572028803"
       }
     },
     {
@@ -1664,25 +1683,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1200,
-      "title": "CORE-01 / CORE-20: align native administrator category hierarchy filters",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1200",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-02T21:00:09Z",
-      "mergedAt": "2026-12-02T21:00:06Z",
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "2e0d4fde4a98dfb3198d48131e7f9d0d76d81d80",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1726,8 +1726,8 @@
   },
   "package": {
     "name": "JD-Learn-0.70.18-dev",
-    "createdAt": "2026-12-05T21:34:23Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47571388152/artifacts/15954262754"
+    "createdAt": "2026-12-05T21:49:22Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47572831811/artifacts/15955265890"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
