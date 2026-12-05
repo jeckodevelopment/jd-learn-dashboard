@@ -2117,7 +2117,7 @@
     "state": "Parziale",
     "scope": "Misto",
     "manual": "Non eseguita",
-    "prs": "93",
+    "prs": "93;1256",
     "todo": "Completare Finder e i servizi/trasporti core non coperti; Privacy già presente. Notifiche/report avanzati/attestati/import e Web Services esterni differiti.",
     "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-104; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Servizi mancanti (privacy/Finder/notifiche/report/attestati/import), trasporti e UI completi; stile PSR-12/analisi statica e patch corrente non certificati. Web Services esterni differiti.",
     "criteria": "Criteri baseline applicabili ai flussi core definiti in RELEASE_SCOPE_MATRIX.md."
@@ -2128,7 +2128,7 @@
     "state": "Parziale",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "93",
+    "prs": "93;1256",
     "todo": "Completare Finder e i servizi/trasporti core non coperti; Privacy già presente. Notifiche/report avanzati/attestati/import e Web Services esterni differiti.",
     "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-104; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Servizi mancanti (privacy/Finder/notifiche/report/attestati/import), trasporti e UI completi; stile PSR-12/analisi statica e patch corrente non certificati. Web Services esterni differiti.",
     "criteria": "Trasporto Joomla.  Nel rilascio 1 le azioni browser usano controller MVC site/backend del componente, con task dichiarati e formato JSON o raw. API REST per applicazioni esterne restano differite e si integreranno nei Web Services core. Il catalogo delle azioni non introduce gateway pagamento, servizi account paralleli o un cron pubblico"
@@ -2139,7 +2139,7 @@
     "state": "Parziale",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "93;1255",
+    "prs": "93;1255;1256",
     "todo": "Completare Finder e i servizi/trasporti core non coperti; Privacy già presente. Notifiche/report avanzati/attestati/import e Web Services esterni differiti.",
     "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-104; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Servizi mancanti (privacy/Finder/notifiche/report/attestati/import), trasporti e UI completi; stile PSR-12/analisi statica e patch corrente non certificati. Web Services esterni differiti.",
     "criteria": "Metodi e policy.  GET per letture, POST per azioni/mutazioni nel trasporto MVC, sessione Joomla, permessi backend e CSRF su POST. Tutti gli endpoint controllano oggetto e accesso correnti; GET non modifica voti, iscrizioni o completamenti. Errori con stato HTTP, codice applicativo e correlazione senza informazioni riservate. Dati personali e token non in cache condivisa"
@@ -2150,7 +2150,7 @@
     "state": "Parziale",
     "scope": "Misto",
     "manual": "Non eseguita",
-    "prs": "13",
+    "prs": "13;1256",
     "todo": "Completare contratti/revisioni/idempotenza dei flussi core non coperti; avvio e salvataggi video/audio già presenti. Quiz, attestati e batch avanzati differiti.",
     "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-105; AC-106; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Tutti i DTO/eventi pianificati, attestati/import/job ed esecuzione completa multidispositivo/rete reale.",
     "criteria": "Criteri baseline applicabili ai flussi core definiti in RELEASE_SCOPE_MATRIX.md."
@@ -2161,7 +2161,7 @@
     "state": "Parziale",
     "scope": "Misto",
     "manual": "Non eseguita",
-    "prs": "93;1255",
+    "prs": "93;1255;1256",
     "todo": "Completare Finder e i servizi/trasporti core non coperti; Privacy già presente. Notifiche/report avanzati/attestati/import e Web Services esterni differiti.",
     "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-108; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Servizi mancanti (privacy/Finder/notifiche/report/attestati/import), trasporti e UI completi; stile PSR-12/analisi statica e patch corrente non certificati. Web Services esterni differiti.",
     "criteria": "Criteri baseline applicabili ai flussi core definiti in RELEASE_SCOPE_MATRIX.md."
@@ -2172,7 +2172,7 @@
     "state": "Parziale",
     "scope": "Misto",
     "manual": "Non eseguita",
-    "prs": "831;1245",
+    "prs": "831;1245;1256",
     "todo": "Completare tracciabilità sistematica trasversale di tutti gli endpoint effettivi per criterio 01 (HTTP-06/criterion_01); collaudo manuale Joomla e prove su altri ruoli/oggetti.",
     "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-104; AC-93; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Allineamento endpoint per tutte le funzioni ancora da implementare; il catalogo progettuale non è elenco di API già disponibili.",
     "criteria": "Criteri baseline applicabili ai flussi core definiti in RELEASE_SCOPE_MATRIX.md."
