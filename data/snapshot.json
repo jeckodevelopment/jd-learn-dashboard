@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-05T00:57:52.749596+00:00",
+  "generatedAt": "2026-12-05T01:43:25.537015+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "e39bb19fcd982871352918f71bca0623f6ae829a",
-  "progress": 69.13,
-  "developmentProgress": 69.13,
+  "sourceCommit": "1ef370fbc1c6a03e46a5e4386d5b0ebef8f9505e",
+  "progress": 71.23,
+  "developmentProgress": 71.23,
   "manualAcceptanceProgress": 4.67,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -105,11 +105,11 @@
       "label": "Privacy, sicurezza e compatibilità",
       "requirements": 51,
       "weight_percent": 23.83,
-      "development_evidence_floor_percent": 52.88,
+      "development_evidence_floor_percent": 61.7,
       "manual_acceptance_coverage_percent": 0,
       "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
-      "unverifiable_criteria": 93,
+      "unverifiable_criteria": 76,
       "unassessed_criteria": 0
     },
     {
@@ -135,6 +135,26 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1257,
+      "title": "HTTP-01–06: reconcile all 22 implementation criteria",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1257",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-05T01:43:04Z",
+      "mergedAt": "2026-12-05T01:43:02Z",
+      "labels": [
+        "documentation",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "750da0d52b3de187a56bdfae82653b47e937f181",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47462308829"
+      }
+    },
     {
       "number": 1256,
       "title": "HTTP-01–06: unified MVC contract closure and HTTP regression matrix",
@@ -270,9 +290,9 @@
       "milestone": "1.0.0",
       "headSha": "462a94582925825d9a14c8f93525722fa2b84bef",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47432869793"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -289,9 +309,9 @@
       "milestone": "1.0.0",
       "headSha": "a031ffd8f7d75373a06dd1dd0049e491bd3b6742",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47430969522"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1662,25 +1682,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1177,
-      "title": "Validate keyed menu identity in JD Learn routing (CORE-13)",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1177",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-02T09:24:11Z",
-      "mergedAt": "2026-12-02T09:24:08Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "4ff2985ddccd3f7e6ef80fdcededbeb4ffd19a37",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1724,8 +1725,8 @@
   },
   "package": {
     "name": "JD-Learn-0.70.5-dev",
-    "createdAt": "2026-12-05T00:52:56Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47456759168/artifacts/15905620739"
+    "createdAt": "2026-12-05T01:40:35Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47462308829/artifacts/15907127290"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

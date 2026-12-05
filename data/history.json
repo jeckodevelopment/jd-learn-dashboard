@@ -1,8 +1,72 @@
 {
   "schema": 1,
   "baselineAt": "2026-11-17T22:28:02.217447+00:00",
-  "generatedAt": "2026-12-05T00:57:52.749596+00:00",
+  "generatedAt": "2026-12-05T01:43:25.537015+00:00",
   "events": [
+    {
+      "type": "requirement_changed",
+      "at": "2026-12-05T01:43:25.537015+00:00",
+      "commit": "1ef370fbc1c6a03e46a5e4386d5b0ebef8f9505e",
+      "id": "HTTP-01",
+      "from": "Parziale",
+      "to": "Completata"
+    },
+    {
+      "type": "requirement_changed",
+      "at": "2026-12-05T01:43:25.537015+00:00",
+      "commit": "1ef370fbc1c6a03e46a5e4386d5b0ebef8f9505e",
+      "id": "HTTP-02",
+      "from": "Parziale",
+      "to": "Completata"
+    },
+    {
+      "type": "requirement_changed",
+      "at": "2026-12-05T01:43:25.537015+00:00",
+      "commit": "1ef370fbc1c6a03e46a5e4386d5b0ebef8f9505e",
+      "id": "HTTP-03",
+      "from": "Parziale",
+      "to": "Completata"
+    },
+    {
+      "type": "requirement_changed",
+      "at": "2026-12-05T01:43:25.537015+00:00",
+      "commit": "1ef370fbc1c6a03e46a5e4386d5b0ebef8f9505e",
+      "id": "HTTP-04",
+      "from": "Parziale",
+      "to": "Completata"
+    },
+    {
+      "type": "requirement_changed",
+      "at": "2026-12-05T01:43:25.537015+00:00",
+      "commit": "1ef370fbc1c6a03e46a5e4386d5b0ebef8f9505e",
+      "id": "HTTP-05",
+      "from": "Parziale",
+      "to": "Completata"
+    },
+    {
+      "type": "requirement_changed",
+      "at": "2026-12-05T01:43:25.537015+00:00",
+      "commit": "1ef370fbc1c6a03e46a5e4386d5b0ebef8f9505e",
+      "id": "HTTP-06",
+      "from": "Parziale",
+      "to": "Completata"
+    },
+    {
+      "type": "pr_merged",
+      "at": "2026-12-05T01:43:02Z",
+      "commit": "1ef370fbc1c6a03e46a5e4386d5b0ebef8f9505e",
+      "number": 1257,
+      "title": "HTTP-01–06: reconcile all 22 implementation criteria",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1257"
+    },
+    {
+      "type": "estimate_changed",
+      "at": "2026-12-05T01:43:25.537015+00:00",
+      "commit": "1ef370fbc1c6a03e46a5e4386d5b0ebef8f9505e",
+      "from": 69.13,
+      "to": 71.23,
+      "asOf": "2026-12-03"
+    },
     {
       "type": "pr_merged",
       "at": "2026-12-05T00:57:31Z",
@@ -1538,70 +1602,6 @@
       "from": 65.32,
       "to": 65.55,
       "asOf": "2026-11-27T13:22:00Z"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-11-27T21:21:22Z",
-      "commit": "8fc2658599fbc9cc8d2309585f072cee94170bbd",
-      "number": 1096,
-      "title": "docs(CORE-04): record merged ACL increment and CI evidence",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1096"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-11-27T21:13:44Z",
-      "commit": "ab4b9adccd3c12e3cf49e6f876b841e25a5c5248",
-      "number": 1095,
-      "title": "fix(CORE-04): honor teacher edit-own in bulk lifecycle",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1095"
-    },
-    {
-      "type": "estimate_changed",
-      "at": "2026-11-27T21:14:08.117113+00:00",
-      "commit": "ab4b9adccd3c12e3cf49e6f876b841e25a5c5248",
-      "from": 65.16,
-      "to": 65.32,
-      "asOf": "2026-11-27T13:22:00Z"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-11-27T20:13:36Z",
-      "commit": "b931169341cc68f1de28333eec42c0cc517b1a2f",
-      "number": 1094,
-      "title": "docs(STU-01): record merged implementation evidence",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1094"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-11-27T20:06:06Z",
-      "commit": "9514c86381b90ce3e0b6d84f16bbf1433c49140c",
-      "number": 1093,
-      "title": "test(STU-01): close block diagnosis coverage",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1093"
-    },
-    {
-      "type": "estimate_changed",
-      "at": "2026-11-27T20:06:25.849881+00:00",
-      "commit": "9514c86381b90ce3e0b6d84f16bbf1433c49140c",
-      "from": 65.04,
-      "to": 65.16,
-      "asOf": "2026-11-27T13:22:00Z"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-11-27T18:41:16Z",
-      "commit": "cb2d13c9cffec9524e57a407204ef1e3e44f2991",
-      "number": 1092,
-      "title": "docs: record CORE-16 merge and CI evidence",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1092"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-11-27T18:33:29Z",
-      "commit": "23ea8730abe9fe0c1dee9ccf125025977322d181",
-      "number": 1091,
-      "title": "Fix CORE-16 teacher tag history and restore",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1091"
     }
   ]
 }
