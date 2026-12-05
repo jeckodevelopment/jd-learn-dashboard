@@ -1,8 +1,40 @@
 {
   "schema": 1,
   "baselineAt": "2026-11-17T22:28:02.217447+00:00",
-  "generatedAt": "2026-12-05T20:27:49.963095+00:00",
+  "generatedAt": "2026-12-05T20:55:37.610863+00:00",
   "events": [
+    {
+      "type": "requirement_changed",
+      "at": "2026-12-05T20:55:37.610863+00:00",
+      "commit": "1a700a17db7269882b65e04f5ca75dca784d4d0b",
+      "id": "ISC-05",
+      "from": "Parziale",
+      "to": "Completata"
+    },
+    {
+      "type": "requirement_changed",
+      "at": "2026-12-05T20:55:37.610863+00:00",
+      "commit": "1a700a17db7269882b65e04f5ca75dca784d4d0b",
+      "id": "ISC-08",
+      "from": "Parziale",
+      "to": "Completata"
+    },
+    {
+      "type": "pr_merged",
+      "at": "2026-12-05T20:55:13Z",
+      "commit": "1a700a17db7269882b65e04f5ca75dca784d4d0b",
+      "number": 1277,
+      "title": "ISC-05/08 — chiusura implementativa rinnovo accesso e livelli Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1277"
+    },
+    {
+      "type": "estimate_changed",
+      "at": "2026-12-05T20:55:37.610863+00:00",
+      "commit": "1a700a17db7269882b65e04f5ca75dca784d4d0b",
+      "from": 76.64,
+      "to": 76.79,
+      "asOf": "2026-12-03"
+    },
     {
       "type": "requirement_changed",
       "at": "2026-12-05T20:27:49.963095+00:00",
@@ -1570,38 +1602,6 @@
       "number": 1162,
       "title": "Complete CORE-16 editorial history coverage",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1162"
-    },
-    {
-      "type": "estimate_changed",
-      "at": "2026-11-30T23:12:52.323571+00:00",
-      "commit": "32ae628d404bcc52f79488d0836a8a686552a19d",
-      "from": 66.75,
-      "to": 66.99,
-      "asOf": "2026-11-28"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-11-30T22:32:20Z",
-      "commit": "b1cab4515a3c41ab4729f0d4bb08826d39a90f7c",
-      "number": 1159,
-      "title": "Accoda la consegna del Quiz durante il salvataggio",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1159"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-11-30T22:27:29Z",
-      "commit": "14d4c7a16f079bb3b9589924e4026ac8de3bc92e",
-      "number": 1160,
-      "title": "Fix CORE-13 secondary frontend menu context and quiz SEF round trips",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1160"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-11-30T22:13:26Z",
-      "commit": "af8c0a2c3d0194f0a119e219c8cd24e316da0b09",
-      "number": 1158,
-      "title": "Implement CORE-16 pathway custom field history",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1158"
     }
   ]
 }
