@@ -321,34 +321,34 @@
   {
     "id": "STU-01",
     "area": "STU",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "Misto",
     "manual": "Non eseguita",
-    "prs": "138;185;502;508;510;514;736;1085",
-    "todo": "Attestati e attività di correzione/ripetizione quiz restano fuori dal sottoinsieme core; motivo e prossima azione del blocco sono coperti dalla matrice automatica core.",
-    "tests": "Eseguire e registrare AC-03/AC-26; provare ogni motivo e suggerimento in IT/EN, CTA disponibile solo con accesso, revoca/ripristino nella stessa sessione. Vedere docs/QA_TESTBOOK.md. Limiti: attestati e attività dettagliate da correggere/ripetere sono fuori dal sottoinsieme core.",
+    "prs": "138;185;502;508;510;514;736;1085;1282",
+    "todo": "Nessuno nel perimetro approvato 1.0.0.",
+    "tests": "AC-03/26: account senza corsi, non iniziati, in corso e completati; tutti i motivi di blocco e azioni IT/EN, revoca/ripristino nella stessa sessione. Attestati e attività dettagliate di correzione/ripetizione fuori da questo sottoinsieme.",
     "criteria": "Area personale, stato/avanzamento e ripresa autorizzata dei corsi core."
   },
   {
     "id": "STU-02",
     "area": "STU",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "185;187;190",
-    "todo": "Completare uniformità di navigazione e stati per tutte le attività incluse; indice mobile già implementato da #190.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-16; AC-32; AC-90; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Finestre assolute, prerequisiti e sequenziamento implementati; restano accettazione Joomla, tutte le navigazioni/stati e UX mobile completa.",
+    "prs": "185;187;190;1282",
+    "todo": "Nessuno nel perimetro approvato 1.0.0.",
+    "tests": "AC-16/32/90: provare aula testo/audio/documento/video, moduli e lezioni, navigazione e materiali, stati e blocchi; viewport e template Joomla reali, tastiera, zoom e indice mobile.",
     "criteria": "Aula.  Contenuto centrale, indice di moduli e lezioni, stato delle attività, navigazione precedente/successiva e materiali contestuali. Su smartphone l'indice è apribile senza sottrarre spazio costante al contenuto; su PC si evita di costringere a scorrere l'intera pagina per cambiare lezione"
   },
   {
     "id": "STU-03",
     "area": "STU",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "185;187;280;287;504;506",
-    "todo": "PR #280 protegge la ripresa video tra sessioni concorrenti; PR #287 aggiunge gli stati localizzati di salvataggio/conferma al player video. Restano l’uniformità sugli altri flussi core e il collaudo multi-browser.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-03; AC-52; AC-91; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Collaudo Joomla reale della ripresa su più dispositivi/browser, UI completa, senza promessa offline.",
+    "prs": "185;187;280;287;504;506;1282",
+    "todo": "Nessuno nel perimetro approvato 1.0.0.",
+    "tests": "AC-03/52/91: dispositivi e sessioni Joomla reali, conferma, salvataggio in corso, errore rete, retry, ripresa e conflitti; storico conservato.",
     "criteria": "Persistenza.  Progressi associati all'account, ripresa su altro dispositivo e messaggi chiari su salvataggio riuscito, in corso o fallito. Nessuna modalità offline promessa nella prima release"
   },
   {
@@ -365,12 +365,12 @@
   {
     "id": "STU-05",
     "area": "STU",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "Misto",
     "manual": "Non eseguita",
-    "prs": "258;276",
-    "todo": "Nessuna ulteriore lacuna di preferenza lingua identificata nel contratto corrente; l’elenco e il cambio esplicito tracce restano disponibili soltanto dove l’adapter le espone. Segnalibri/appunti esclusi.",
-    "tests": "Accettazione sul sito Joomla con provider/account/browser reali secondo docs/QA_TESTBOOK.md: persistenza locale, lingua non disponibile, controlli nativi YouTube/Cloudflare, consenso, preview senza progressi e telemetria/completamento invariati.",
+    "prs": "258;276;1282",
+    "todo": "Nessuno nel perimetro approvato 1.0.0.",
+    "tests": "AC-91/93: quattro provider e account reali, velocità e sottotitoli quando esposti, nuova lezione, altro browser con preferenze locali, storage negato, tracce indisponibili, consenso e anteprima senza progressi. Segnalibri e appunti esclusi.",
     "criteria": "Lingua e velocità quando supportate dai player."
   },
   {

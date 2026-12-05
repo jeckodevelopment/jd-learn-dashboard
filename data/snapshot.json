@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-05T22:39:44.783077+00:00",
+  "generatedAt": "2026-12-05T23:04:53.338457+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "20d24038e646395026d036857d6fd36d5b617482",
-  "progress": 77.73,
-  "developmentProgress": 77.73,
+  "sourceCommit": "f16217684e53f5c96870e12590fca31271a80e15",
+  "progress": 78.27,
+  "developmentProgress": 78.27,
   "manualAcceptanceProgress": 4.67,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -45,11 +45,11 @@
       "label": "Iscrizioni, lezioni e progressi",
       "requirements": 19,
       "weight_percent": 8.88,
-      "development_evidence_floor_percent": 85.96,
+      "development_evidence_floor_percent": 92.11,
       "manual_acceptance_coverage_percent": 5.26,
       "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
-      "unverifiable_criteria": 7,
+      "unverifiable_criteria": 4,
       "unassessed_criteria": 0
     },
     {
@@ -136,12 +136,31 @@
   },
   "prs": [
     {
+      "number": 1282,
+      "title": "STU-01/02/03/05 — chiusura implementativa area discente, aula e preferenze",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1282",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-05T23:04:33Z",
+      "mergedAt": "2026-12-05T23:04:31Z",
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "d67c4fb343dc82f6d0feb9a74bb4a546ef7ac594",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47579626880"
+      }
+    },
+    {
       "number": 1281,
       "title": "SCR-15 — chiusura implementativa operazioni sensibili sulle iscrizioni",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1281",
       "status": "merged",
       "draft": false,
-      "updated": "2026-12-05T22:39:27Z",
+      "updated": "2026-12-05T22:39:46Z",
       "mergedAt": "2026-12-05T22:39:25Z",
       "labels": [
         "P1"
@@ -151,7 +170,7 @@
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47577410437"
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47578148310"
       }
     },
     {
@@ -1664,25 +1683,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1203,
-      "title": "EDGE-12: bound Stream tokens to the lesson teaching deadline",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1203",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-02T21:55:54Z",
-      "mergedAt": "2026-12-02T21:55:51Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "c2889f30c50c27dd77c109aafe98440a20be7b40",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1726,8 +1726,8 @@
   },
   "package": {
     "name": "JD-Learn-0.70.18-dev",
-    "createdAt": "2026-12-05T22:37:26Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47577410437/artifacts/15957590814"
+    "createdAt": "2026-12-05T23:03:55Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47579626880/artifacts/15958560368"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
