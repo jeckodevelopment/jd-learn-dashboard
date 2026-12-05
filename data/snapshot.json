@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-05T02:42:57.226461+00:00",
+  "generatedAt": "2026-12-05T03:27:03.628902+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "cf47e92bdf714da6d6cad84108fa456cabd6c1d9",
-  "progress": 71.62,
-  "developmentProgress": 71.62,
+  "sourceCommit": "d0dd3ebb1599431dd64a1a141af7a66b51439047",
+  "progress": 71.97,
+  "developmentProgress": 71.97,
   "manualAcceptanceProgress": 4.67,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -57,11 +57,11 @@
       "label": "Provider e fruizione video",
       "requirements": 18,
       "weight_percent": 8.41,
-      "development_evidence_floor_percent": 73.06,
+      "development_evidence_floor_percent": 77.22,
       "manual_acceptance_coverage_percent": 0,
       "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
-      "unverifiable_criteria": 18,
+      "unverifiable_criteria": 15,
       "unassessed_criteria": 0
     },
     {
@@ -135,6 +135,26 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1261,
+      "title": "PBASE-04: close bundled provider lifecycle and test coverage",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1261",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-05T03:26:38Z",
+      "mergedAt": "2026-12-05T03:26:35Z",
+      "labels": [
+        "documentation",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "06fe676ce093194609c5b5cd5fc46f5f2043c0f2",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47472485010"
+      }
+    },
     {
       "number": 1260,
       "title": "PBASE-03: close provider documentation and maintenance contract",
@@ -249,9 +269,9 @@
       "milestone": "1.0.0",
       "headSha": "32fe5f84c0c8a7eeea8978796b38dcf2cb10b58d",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47450902773"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -269,9 +289,9 @@
       "milestone": "1.0.0",
       "headSha": "4492e7bf1557a00ef0ff28dd125889272c8e3af7",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47448591319"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1663,26 +1683,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1181,
-      "title": "Record verified CORE-10 merge evidence",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1181",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-02T10:45:28Z",
-      "mergedAt": "2026-12-02T10:45:25Z",
-      "labels": [
-        "documentation",
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "0ea78e02f4a2c1d57b1bded0bc0794e272cb68b4",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1726,8 +1726,8 @@
   },
   "package": {
     "name": "JD-Learn-0.70.5-dev",
-    "createdAt": "2026-12-05T02:40:31Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47468388770/artifacts/15909659251"
+    "createdAt": "2026-12-05T03:25:26Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47472485010/artifacts/15912113472"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

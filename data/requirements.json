@@ -2301,12 +2301,12 @@
   {
     "id": "PBASE-04",
     "area": "PBASE",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "202",
-    "todo": "Matrice completa dei40scenari provider, SDK/browser/provider reali e tutte le configurazioni/override ancora da collaudare.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-109; AC-117; AC-118; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Matrice completa dei40scenari provider, SDK/browser/provider reali e tutte le configurazioni/override ancora da collaudare.",
+    "prs": "202;1261",
+    "todo": "Nessuno nel perimetro implementativo PBASE-04; eventuali difetti di collaudo saranno tracciati separatamente.",
+    "tests": "Eseguire e registrare AC-109; AC-117; AC-118 e i 40 scenari secondo docs/PBASE04_COVERAGE.csv e docs/QA_TESTBOOK.md. Account, servizi remoti, CMP/CSP, browser, codec, override, backup e carico reale non certificati da CI.",
     "criteria": "Collaudo completo.  La matrice dedicata Matrice_collaudo_plugin_video_1.0.csv copre contratto comune e quattro provider. Verificare incluso/attivo/configurato come stati diversi, dipendenze compatibili e update che preserva stato, segreti esterni, riferimenti, dati e override. Nessuna cancellazione remota di video all'installazione/disinstallazione"
   },
   {
