@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-05T02:08:07.042440+00:00",
+  "generatedAt": "2026-12-05T02:26:26.738797+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "13ca8d5eec02c560e2abe59502250c5940e5536e",
-  "progress": 71.23,
-  "developmentProgress": 71.23,
+  "sourceCommit": "41453d42f42b3d423287881ecc2d7cc0343bc235",
+  "progress": 71.47,
+  "developmentProgress": 71.47,
   "manualAcceptanceProgress": 4.67,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -93,11 +93,11 @@
       "label": "Joomla, ACL e configurazione",
       "requirements": 38,
       "weight_percent": 17.76,
-      "development_evidence_floor_percent": 69.08,
+      "development_evidence_floor_percent": 70.39,
       "manual_acceptance_coverage_percent": 2.63,
       "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
-      "unverifiable_criteria": 26,
+      "unverifiable_criteria": 25,
       "unassessed_criteria": 0
     },
     {
@@ -135,6 +135,26 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1259,
+      "title": "JOO-02: reconcile implementation against complete template CI",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1259",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-05T02:25:59Z",
+      "mergedAt": "2026-12-05T02:25:57Z",
+      "labels": [
+        "documentation",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "a124873701dfaaac5fd1d51593d82bd643df259b",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47466683868"
+      }
+    },
     {
       "number": 1258,
       "title": "JOO-02: native Joomla template and responsive integration verification",
@@ -269,9 +289,9 @@
       "milestone": "1.0.0",
       "headSha": "b86414731b94bfb89c0e251c983fae83c4fe6fcb",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47442198938"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1662,26 +1682,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1179,
-      "title": "Record final CORE-13 verification evidence",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1179",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-02T09:32:01Z",
-      "mergedAt": "2026-12-02T09:31:59Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "4ab132e4a6265b812b12d7816c4087486c5fcbe5",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1725,8 +1725,8 @@
   },
   "package": {
     "name": "JD-Learn-0.70.5-dev",
-    "createdAt": "2026-12-05T02:06:18Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47464814369/artifacts/15909830522"
+    "createdAt": "2026-12-05T02:23:35Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47466683868/artifacts/15909318675"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

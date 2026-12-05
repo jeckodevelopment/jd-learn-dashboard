@@ -761,12 +761,12 @@
   {
     "id": "JOO-02",
     "area": "JOO",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
     "prs": "177;190;403;1258",
-    "todo": "PR #1258 candidata: prove di template, override, stile essenziale e responsive; verificare la CI prima della riconciliazione.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-21; AC-32; AC-34; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Tutte le viste/classi/variabili della baseline, modalità stile essenziale, due personalizzazioni indipendenti e browser/accessibilità completi. Collaudo manuale Joomla IT/EN, checkout, ruoli, anteprima non inviante e viewport mobile/desktop; CI verde non equivale ad accettazione.",
+    "todo": "Nessuno nel perimetro implementativo JOO-02; eventuali difetti di collaudo saranno tracciati.",
+    "tests": "Eseguire AC-21; AC-32; AC-34 e FE12-04/05/08: tutte le viste con i template reali, viewport e zoom 200%, tastiera, accessibilità, IT/EN, ACL, override e moduli. La prova Chromium copre il catalogo in tre viewport con due template; non certifica tutte le personalizzazioni.",
     "criteria": "Frontend con layout sovrascrivibili, ID pubblici stabili e CSS circoscritto al componente, come specificato in 17.3. Funzionamento verificato con template standard e template personalizzato; palette, tipografia, spaziature e presentazione configurabili senza alterare le regole didattiche. Nessuna dipendenza obbligatoria da un template o marchio"
   },
   {
