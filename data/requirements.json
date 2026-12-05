@@ -2062,9 +2062,9 @@
     "state": "Parziale",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "86;136;202;465",
-    "todo": "Anteprima pubblica esplicita per allegati dell’ambito corso integrata in 0.41.75-dev: solo versione corrente, catalogo visibile, file pronto/pubblicato e finestra attiva. L’anteprima pubblica degli allegati di lezione resta fuori da questo incremento; prerequisiti/finestre già implementati.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-101; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Prerequisiti espliciti PR #136 / 0.41.35-dev, CI superata e collaudo Joomla pendente da collaudare. Confrontare ogni descrizione baseline: preview/metadati ulteriori, offload, riuso/scansioni reali, cleanup/purga e ciclo versioni completo restano parziali.",
+    "prs": "86;136;202;465;1272",
+    "todo": "Anteprime pubbliche esplicite di corso e lezioni Testo/Documento già distribuite; 3/3 criteri software documentati. PR #1272 estende le regressioni di accesso; riconciliazione conclusiva subordinata alla CI.",
+    "tests": "AC-101: collaudare sul sito Joomla i ruoli, revoca catalogo/livello di accesso, prerequisiti e scambio ID tra ambiti anche con HEAD/Range; docs/QA_TESTBOOK.md. CI #1272 candidata non ancora verificata.",
     "criteria": "Controlli di accesso.  Materiali generali subordinati al corso/versione, account, livello Joomla e iscrizione attiva; materiali della lezione anche alla sua disponibilita e ai prerequisiti. Pubblicabilita in anteprima soltanto esplicita, senza apertura implicita della libreria. Download rivalida ogni volta l'oggetto proprietario; nessun accesso mediante ID manipolato o path dal client"
   },
   {
@@ -2073,9 +2073,9 @@
     "state": "Parziale",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "86;181;202;219",
-    "todo": "La consegna tramite Nginx introdotta dalla PR #219 è stata rimossa dalla PR #221; il percorso integrato usa PHP protetto ed è compatibile con Apache/LiteSpeed. Resta il collaudo Joomla. Nessun provider object storage aggiunto al perimetro.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-101; docs/QA_TESTBOOK.md.",
+    "prs": "86;181;202;219;1272",
+    "todo": "Consegna PHP protetta compatibile con Apache/LiteSpeed; dipendenza Nginx rimossa intenzionalmente da #221. Due criteri software documentati; il criterio file grandi su hosting reali resta non verificabile in CI. PR #1272 estende le regressioni multiblocco, HEAD/Range e inline; nessun nuovo provider.",
+    "tests": "AC-101: verificare su hosting Apache/LiteSpeed i limiti e trasferimenti reali, Range/If-Range, PDF/immagini, integrità, header e storage protetto; docs/QA_TESTBOOK.md. CI #1272 candidata non ancora verificata; nessuna prova di delega web server/storage.",
     "criteria": "Consegna.  Storage protetto e download controllato, MIME/Content-Disposition corretti, nosniff e cache non pubblica. Consegna di file grandi delegabile al web server/storage dopo autorizzazione. Anteprima PDF/immagini opzionale, non lettore universale per tutti i formati. Copie gia scaricate dall'utente non revocabili dal LMS"
   },
   {
