@@ -1718,12 +1718,12 @@
   {
     "id": "EDGE-05",
     "area": "EDGE",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "13",
-    "todo": "Conservare i controlli di revoca sui tentativi esistenti; nuove funzionalità quiz differite, nessuna eliminazione delle garanzie di sicurezza.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-59; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Collaudo completo browser/dispositivi/provider, scadenze/notifiche e integrazione esterna; token già emessi non revocabili istantaneamente.",
+    "prs": "13;1265",
+    "todo": "Nessuno nel perimetro software candidato; subordinato a CI completa.",
+    "tests": "AC-59: revoca livello/account durante tentativo con/senza timer e risposte immutate, conservazione risposte e grace didattica distinta; ripristino e ricaricamento.",
     "criteria": "Revoca durante quiz.  Alla perdita del livello o al blocco account, interrompere salvataggi/consegne e mostrare accesso non disponibile. Le risposte già confermate restano. Se il tentativo ha timer, la scadenza originale chiude e valuta le risposte salvate; senza timer il tentativo rimane aperto ma non utilizzabile fino al ripristino dell'accesso o annullamento autorizzato. Il browser non accumula risposte da consegnare dopo la revoca. La sola scadenza didattica può consentire di concludere un tentativo già iniziato entro il limite originario, come annunciato prima dell'avvio. Si distinguono quindi scadenza didattica e perdita dell'autorizzazione Joomla"
   },
   {
@@ -1751,12 +1751,12 @@
   {
     "id": "EDGE-08",
     "area": "EDGE",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "13",
-    "todo": "Completare contratti/revisioni/idempotenza dei flussi core non coperti; avvio e salvataggi video/audio già presenti. Quiz, attestati e batch avanzati differiti.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-81; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Tutti i DTO/eventi pianificati, attestati/import/job ed esecuzione completa multidispositivo/rete reale.",
+    "prs": "13;1265",
+    "todo": "Nessuno nel perimetro software candidato; subordinato a CI completa.",
+    "tests": "AC-81: due dispositivi, interruzione rete e ripristino, CAS/replay, unione video e ultima posizione valida; nessuna garanzia dati non confermati dopo crash o prova di presenza.",
     "criteria": "Concorrenza e disconnessione.  Una sola attività di quiz attiva per la stessa iscrizione/quiz, anche da più dispositivi. Aggiornamenti portano una revisione; una revisione obsoleta riceve conflitto e non sovrascrive una risposta più recente. Per il progresso video unire gli intervalli già fruiti; la ripresa usa l'ultima posizione confermata della sessione valida, non il massimo tempo mai raggiunto, per permettere ripassi. Identificativi di evento unici e validazione del tempo plausibile impediscono conteggi duplicati o salti attribuiti come visione. Gli eventi client restano una stima, non una prova di identità o presenza"
   },
   {

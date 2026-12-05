@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-05T12:51:24.394525+00:00",
+  "generatedAt": "2026-12-05T13:08:10.522438+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "ffdb424f3b5541aed24db71834670e19d04dcf85",
-  "progress": 72.78,
-  "developmentProgress": 72.78,
+  "sourceCommit": "4b5ef6cf289e817c7246de37d66f1933e9e78755",
+  "progress": 72.84,
+  "developmentProgress": 72.84,
   "manualAcceptanceProgress": 4.67,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -105,11 +105,11 @@
       "label": "Privacy, sicurezza e compatibilità",
       "requirements": 51,
       "weight_percent": 23.83,
-      "development_evidence_floor_percent": 63.62,
+      "development_evidence_floor_percent": 63.86,
       "manual_acceptance_coverage_percent": 0,
       "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
-      "unverifiable_criteria": 72,
+      "unverifiable_criteria": 71,
       "unassessed_criteria": 0
     },
     {
@@ -135,6 +135,25 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1265,
+      "title": "EDGE-05/08: chiusura implementativa revoca quiz e concorrenza",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1265",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-05T13:07:41Z",
+      "mergedAt": "2026-12-05T13:07:38Z",
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "13b8462e9b5ff2c9d84f276efbfcedbcc35b7c64",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47522609556"
+      }
+    },
     {
       "number": 1264,
       "title": "EDGE-01/02: chiusura implementativa catena accesso e anteprime",
@@ -247,9 +266,9 @@
       "milestone": "1.0.0",
       "headSha": "a124873701dfaaac5fd1d51593d82bd643df259b",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47466683868"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1663,25 +1682,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1185,
-      "title": "CORE-20: clamp course administration pagination",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1185",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-02T13:35:58Z",
-      "mergedAt": "2026-12-02T13:35:56Z",
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "6ad7a89dd467a17d006cbefbd5895d0a34b4d5d8",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1724,9 +1724,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.70.8-dev",
-    "createdAt": "2026-12-05T12:50:32Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47521290337/artifacts/15932912962"
+    "name": "JD-Learn-0.70.9-dev",
+    "createdAt": "2026-12-05T13:06:59Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47522609556/artifacts/15934185702"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
