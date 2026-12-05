@@ -684,23 +684,23 @@
   {
     "id": "SIC-01",
     "area": "SIC",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "187",
-    "todo": "Estendere validazioni e autorizzazioni alle azioni core ancora mancanti; revisione indipendente e prove della matrice ruoli restano verifiche.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-02; AC-49; AC-95; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Copertura completa delle azioni ancora mancanti, revisione sicurezza indipendente e test di tutti i ruoli/oggetti; nessuna certificazione ASVS.",
+    "prs": "187;1263",
+    "todo": "Nessuno nel perimetro software core candidato; subordinato a CI completa.",
+    "tests": "AC-02/49/95, matrice ruolo/oggetto sul sito, revisione indipendente e pen test SEC-P5; nessuna certificazione ASVS.",
     "criteria": "Account e autenticazione Joomla, privilegi minimi, protezione CSRF, validazione e sanificazione contenuti, query parametrizzate e controllo accessi per ogni oggetto. Verificare espressamente richieste con identificativi di altri utenti"
   },
   {
     "id": "SIC-02",
     "area": "SIC",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "202",
-    "todo": "Completare le configurazioni di storage/scanner e le chiamate esterne core non coperte; pulizia orfani già presente.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-67; AC-95; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Scanner/provider reali, tutti gli scenari di storage/hosting, pulizia e collaudo sicurezza complessivo.",
+    "prs": "202;1263",
+    "todo": "Nessuno nel perimetro software core candidato; subordinato a CI completa.",
+    "tests": "AC-67/95, configurazione hosting, scanner reale, webserver, audit storage legacy e pen test SEC-P5.",
     "criteria": "Upload con limiti di formato, dimensione, nome e MIME, conservazione non eseguibile e accesso controllato; scansione se prevista dall'ambiente. Import di pacchetti futuri in ambiente confinato, con protezione da percorsi malevoli e script non attendibili"
   },
   {

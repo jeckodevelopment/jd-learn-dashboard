@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-05T11:45:09.860136+00:00",
+  "generatedAt": "2026-12-05T12:09:22.781661+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "6df61e1cb7e6b631008065885b3678795c759966",
-  "progress": 72.32,
-  "developmentProgress": 72.32,
+  "sourceCommit": "e1d79082e41cfbae27325623d106fede3c701a30",
+  "progress": 72.71,
+  "developmentProgress": 72.71,
   "manualAcceptanceProgress": 4.67,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -105,11 +105,11 @@
       "label": "Privacy, sicurezza e compatibilità",
       "requirements": 51,
       "weight_percent": 23.83,
-      "development_evidence_floor_percent": 61.7,
+      "development_evidence_floor_percent": 63.34,
       "manual_acceptance_coverage_percent": 0,
       "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
-      "unverifiable_criteria": 76,
+      "unverifiable_criteria": 73,
       "unassessed_criteria": 0
     },
     {
@@ -135,6 +135,25 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1263,
+      "title": "SIC-01/02: chiusura implementativa sicurezza e upload 1.0.0",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1263",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-05T12:08:55Z",
+      "mergedAt": "2026-12-05T12:08:53Z",
+      "labels": [
+        "P0"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "18dec0f33178cc6838693fb294636a9c40b99bda",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47517294723"
+      }
+    },
     {
       "number": 1262,
       "title": "NOT-01/02: chiusura implementativa notifiche e outbox 1.0.0",
@@ -248,9 +267,9 @@
       "milestone": "1.0.0",
       "headSha": "750da0d52b3de187a56bdfae82653b47e937f181",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47462308829"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1664,25 +1683,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1183,
-      "title": "Clamp material pagination to the last available page",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1183",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-02T11:51:15Z",
-      "mergedAt": "2026-12-02T11:51:12Z",
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "acac642dbc4edc82f8431b0485678ca93d93094b",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1725,9 +1725,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.70.6-dev",
-    "createdAt": "2026-12-05T11:44:08Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47515427432/artifacts/15930776913"
+    "name": "JD-Learn-0.70.7-dev",
+    "createdAt": "2026-12-05T12:05:39Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47517294723/artifacts/15930864644"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
