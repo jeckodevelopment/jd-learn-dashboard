@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-05T15:37:27.123386+00:00",
+  "generatedAt": "2026-12-05T16:30:30.205127+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "8727270ec8874ef4870c8a14fa8a863bee4b0300",
-  "progress": 73.83,
-  "developmentProgress": 73.83,
+  "sourceCommit": "2d74044833e7aeed927c99167b6e3e22ca55dde7",
+  "progress": 74.89,
+  "developmentProgress": 74.89,
   "manualAcceptanceProgress": 4.67,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -33,11 +33,11 @@
       "label": "Corsi, versioni e pubblicazione",
       "requirements": 20,
       "weight_percent": 9.35,
-      "development_evidence_floor_percent": 80.33,
+      "development_evidence_floor_percent": 91.67,
       "manual_acceptance_coverage_percent": 0,
       "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
-      "unverifiable_criteria": 13,
+      "unverifiable_criteria": 5,
       "unassessed_criteria": 0
     },
     {
@@ -136,6 +136,26 @@
   },
   "prs": [
     {
+      "number": 1270,
+      "title": "LIFE-02/03/09 e LES-01–04: chiusura del perimetro implementativo",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1270",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-05T16:30:07Z",
+      "mergedAt": "2026-12-05T16:30:00Z",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "49365e3fd7cdb85d8f309a57dadec6db1398d184",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47541301469"
+      }
+    },
+    {
       "number": 1269,
       "title": "LIFE-02/03/09: ricollocazione ACL e protezione lifecycle privacy",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1269",
@@ -206,9 +226,9 @@
       "milestone": "1.0.0",
       "headSha": "0412e426a26ad0b7c585be7711c1d7e9f4b76a77",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47524744681"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -225,9 +245,9 @@
       "milestone": "1.0.0",
       "headSha": "13b8462e9b5ff2c9d84f276efbfcedbcc35b7c64",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47522609556"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1661,25 +1681,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1190,
-      "title": "CORE-20: clamp stale pagination in enrollment roster",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1190",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-02T14:54:50Z",
-      "mergedAt": "2026-12-02T14:54:47Z",
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "5a9ce26bd656f479ebba84dfad326c4d025a3b26",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1722,9 +1723,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.70.13-dev",
-    "createdAt": "2026-12-05T15:35:04Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47536514287/artifacts/15939851123"
+    "name": "JD-Learn-0.70.14-dev",
+    "createdAt": "2026-12-05T16:24:58Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47541301469/artifacts/15941866177"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
