@@ -651,23 +651,23 @@
   {
     "id": "NOT-01",
     "area": "NOT",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "288;291;295;297;299;313;344;361;366;367;397;399;401;464;643;1080",
-    "todo": "Completare notifiche di modifiche didattiche significative e avvisi ai responsabili; nuove lezioni da pianificazione coperte parzialmente da #397. Restano collaudi/altre rifiniture MAIL-H. Resta avviso ai responsabili delle richieste e collaudo email Joomla/SMTP; MAIL-03 integrazione #399 ancora da accettare. MAIL-G notifiche ai responsabili #401 implementate; PR #464 aggiunge i produttori di contesto email; restano QA sul sito e scenari limite.",
-    "tests": "Collaudare ciascun evento e preferenza su Joomla; per MAIL-04 eseguire test di soglia, idempotenza, override, account/stato completamento e SMTP dal testbook.; Eseguire il task su Joomla con più richieste pending del limite; controllare più run, un solo evento per coppia richiesta/responsabile, revoca del responsabile, chiusura richiesta, preferenze per corso e consegna SMTP reale. Stato manuale: In attesa.",
+    "prs": "288;291;295;297;299;313;344;361;366;367;397;399;401;464;643;1080;1262",
+    "todo": "Nessuno nel perimetro software core; 4/4 criteri implementati nella candidata #1262, subordinati alla CI completa.",
+    "tests": "Collaudo dei template IT/EN, tutti gli eventi e preferenze, SMTP e cron reali; AC-57/92 e MAIL-04.",
     "criteria": "NOT-01 core: template operativi Joomla e consegna idempotente; MAIL-04: promemoria facoltativo prima della scadenza, soglia 1–30 giorni (default 3), default disabilitato, override per corso, solo iscritti attivi non completati, Scheduler/outbox e rivalidazione all’invio."
   },
   {
     "id": "NOT-02",
     "area": "NOT",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "291;297;313;327;332;338",
-    "todo": "Riconciliare la retention completa e gli eventi residui; il registro di audit e la riconciliazione sending stale (#332) sono già implementati. Completamento non dimostrato finché non sono verificati i singoli criteri e i test Joomla/SMTP.",
-    "tests": "Verificare SMTP non disponibile, retry/backoff, deduplica, stato terminale, privacy/retention, invio batch e attività Joomla nel sito di prova. La CI valida schema/install/upgrade ma non invio SMTP end-to-end.",
+    "prs": "291;297;313;327;332;338;1262",
+    "todo": "Nessuno nel perimetro software core; 4/4 criteri implementati nella candidata #1262, subordinati alla CI completa.",
+    "tests": "Collaudo AC-13/57: SMTP indisponibile, quiz/completamento e attestato indipendenti, retry, deduplica, riconciliazione degli invii incerti, ACL e policy retention del titolare.",
     "criteria": "Rilascio 1"
   },
   {

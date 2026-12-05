@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-05T10:32:02.925209+00:00",
+  "generatedAt": "2026-12-05T11:45:09.860136+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "d0dd3ebb1599431dd64a1a141af7a66b51439047",
-  "progress": 71.97,
-  "developmentProgress": 71.97,
+  "sourceCommit": "6df61e1cb7e6b631008065885b3678795c759966",
+  "progress": 72.32,
+  "developmentProgress": 72.32,
   "manualAcceptanceProgress": 4.67,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -81,11 +81,11 @@
       "label": "Email e notifiche",
       "requirements": 13,
       "weight_percent": 6.07,
-      "development_evidence_floor_percent": 71.15,
+      "development_evidence_floor_percent": 76.92,
       "manual_acceptance_coverage_percent": 15.38,
       "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
-      "unverifiable_criteria": 10,
+      "unverifiable_criteria": 7,
       "unassessed_criteria": 0
     },
     {
@@ -135,6 +135,25 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1262,
+      "title": "NOT-01/02: chiusura implementativa notifiche e outbox 1.0.0",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1262",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-05T11:44:53Z",
+      "mergedAt": "2026-12-05T11:44:50Z",
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "685285e17c356cd9959e9d8a95da50c58d5ba49a",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47515427432"
+      }
+    },
     {
       "number": 1261,
       "title": "PBASE-04: close bundled provider lifecycle and test coverage",
@@ -249,9 +268,9 @@
       "milestone": "1.0.0",
       "headSha": "3473aeecc28fa8e3d41cd3de0246ee0ba39101d6",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47456759240"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1664,25 +1683,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1182,
-      "title": "Guard CORE-13 personal menu context in HTTP tests",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1182",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-02T11:25:57Z",
-      "mergedAt": "2026-12-02T11:25:54Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "a638c1017f8a8bba8fd5f4fc723e3c54d25d6854",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1725,9 +1725,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.70.5-dev",
-    "createdAt": "2026-12-05T03:25:26Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47472485010/artifacts/15912113472"
+    "name": "JD-Learn-0.70.6-dev",
+    "createdAt": "2026-12-05T11:44:08Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47515427432/artifacts/15930776913"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
