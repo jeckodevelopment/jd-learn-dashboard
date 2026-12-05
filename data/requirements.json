@@ -2070,13 +2070,13 @@
   {
     "id": "MAT-05",
     "area": "MAT",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "86;181;202;219;1272;1273",
-    "todo": "Delega autorizzata della consegna dei file grandi a web server/storage: non distribuita dopo rimozione Nginx (#221). Nessun cambiamento di baseline senza approvazione.",
+    "prs": "86;181;202;219;1272;1273;1274",
+    "todo": "Nessuno nel perimetro software 1.0.0; consegna PHP protetta approvata, collaudo ambientale separato.",
     "tests": "AC-101: collaudare hosting Apache/LiteSpeed, limiti e trasferimenti, Range/If-Range, PDF/immagini, integrità, header e storage protetto. Vedere docs/QA_TESTBOOK.md. Nessun esito manuale attribuito.",
-    "criteria": "Consegna.  Storage protetto e download controllato, MIME/Content-Disposition corretti, nosniff e cache non pubblica. Consegna di file grandi delegabile al web server/storage dopo autorizzazione. Anteprima PDF/immagini opzionale, non lettore universale per tutti i formati. Copie gia scaricate dall'utente non revocabili dal LMS"
+    "criteria": "Consegna.  Storage protetto e download controllato, MIME/Content-Disposition corretti, nosniff e cache non pubblica. Consegna di file grandi tramite streaming PHP protetto a blocchi dopo autorizzazione, con HEAD e Range/If-Range; nessuna dipendenza da Nginx o delega a web server/storage richiesta per la 1.0.0. Anteprima PDF/immagini opzionale, non lettore universale per tutti i formati. Copie gia scaricate dall'utente non revocabili dal LMS"
   },
   {
     "id": "MAT-06",

@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-05T18:33:27.058832+00:00",
+  "generatedAt": "2026-12-05T18:49:10.712330+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "b888cdcb0cf500453e3eeab71cc891bf3afa0725",
-  "progress": 75.66,
-  "developmentProgress": 75.66,
+  "sourceCommit": "af8659f1eb06a8df26da4d824a803f1fd020f750",
+  "progress": 75.82,
+  "developmentProgress": 75.82,
   "manualAcceptanceProgress": 4.67,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -69,10 +69,10 @@
       "label": "Materiali, quiz e attestati",
       "requirements": 17,
       "weight_percent": 7.94,
-      "development_evidence_floor_percent": 95.1,
+      "development_evidence_floor_percent": 97.06,
       "manual_acceptance_coverage_percent": 17.65,
       "manual_fully_accepted_percent": 0,
-      "missing_criteria": 1,
+      "missing_criteria": 0,
       "unverifiable_criteria": 1,
       "unassessed_criteria": 0
     },
@@ -136,12 +136,32 @@
   },
   "prs": [
     {
+      "number": 1274,
+      "title": "MAT-05 — riconciliazione definitiva della consegna PHP protetta",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1274",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-05T18:48:51Z",
+      "mergedAt": "2026-12-05T18:48:48Z",
+      "labels": [
+        "documentation",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "f9b0d6a1e1dba18c9c5f70d20f7e2ef8293f8173",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47555239058"
+      }
+    },
+    {
       "number": 1273,
       "title": "MAT-06/07/08 — chiusura ciclo materiali e riconciliazione MAT-01–05",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1273",
       "status": "merged",
       "draft": false,
-      "updated": "2026-12-05T18:33:01Z",
+      "updated": "2026-12-05T18:33:42Z",
       "mergedAt": "2026-12-05T18:32:59Z",
       "labels": [
         "bug",
@@ -1663,25 +1683,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1194,
-      "title": "fix(admin): normalize question bank pagination",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1194",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-02T16:35:17Z",
-      "mergedAt": "2026-12-02T16:35:14Z",
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "6df1655ece15aeca06d47aace3f511ed946cca20",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1725,8 +1726,8 @@
   },
   "package": {
     "name": "JD-Learn-0.70.16-dev",
-    "createdAt": "2026-12-05T18:32:21Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47553739920/artifacts/15946609917"
+    "createdAt": "2026-12-05T18:48:31Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47555239058/artifacts/15948280458"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

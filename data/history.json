@@ -1,8 +1,32 @@
 {
   "schema": 1,
   "baselineAt": "2026-11-17T22:28:02.217447+00:00",
-  "generatedAt": "2026-12-05T18:33:27.058832+00:00",
+  "generatedAt": "2026-12-05T18:49:10.712330+00:00",
   "events": [
+    {
+      "type": "requirement_changed",
+      "at": "2026-12-05T18:49:10.712330+00:00",
+      "commit": "af8659f1eb06a8df26da4d824a803f1fd020f750",
+      "id": "MAT-05",
+      "from": "Parziale",
+      "to": "Completata"
+    },
+    {
+      "type": "pr_merged",
+      "at": "2026-12-05T18:48:48Z",
+      "commit": "af8659f1eb06a8df26da4d824a803f1fd020f750",
+      "number": 1274,
+      "title": "MAT-05 — riconciliazione definitiva della consegna PHP protetta",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1274"
+    },
+    {
+      "type": "estimate_changed",
+      "at": "2026-12-05T18:49:10.712330+00:00",
+      "commit": "af8659f1eb06a8df26da4d824a803f1fd020f750",
+      "from": 75.66,
+      "to": 75.82,
+      "asOf": "2026-12-03"
+    },
     {
       "type": "requirement_changed",
       "at": "2026-12-05T18:33:27.058832+00:00",
@@ -1578,30 +1602,6 @@
       "number": 1146,
       "title": "Revert site-specific frontend polish from JD Learn core",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1146"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-11-30T17:00:11Z",
-      "commit": "f0e3b6ed2ba8612d118a31cc7aadd8bfc78a0747",
-      "number": 1145,
-      "title": "Frontend: polish course category and classroom states",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1145"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-11-30T10:07:48Z",
-      "commit": "1f5272a78522c3e352fa9a03542c6d15e2546d25",
-      "number": 1144,
-      "title": "Expose lesson counts in the public course catalogue",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1144"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-11-30T07:55:42Z",
-      "commit": "a5572b8bb128e381c6c2f7a6aeef134b0a47a70b",
-      "number": 1143,
-      "title": "DOC-09: add troubleshooting guide",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1143"
     }
   ]
 }
