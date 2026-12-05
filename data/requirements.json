@@ -2029,9 +2029,9 @@
     "state": "Parziale",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "86;202;1183",
-    "todo": "PR #1183 integrata (0.64.30-dev): paginazione fuori intervallo ricondotta all’ultima pagina valida per gestione amministrativa, aula e anteprima pubblica; regressioni HTTP superate in CI. Restano la ricognizione dei layout non coperti e l’accettazione manuale. Completare paginazione e gestione dei due ambiti nei layout non coperti.",
-    "tests": "Eseguire e registrare sul sito Joomla i percorsi di associazione corso/lezione, paginazione e layout ancora coperti parzialmente: AC-100; docs/QA_TESTBOOK.md.",
+    "prs": "86;202;1183;1271",
+    "todo": "Candidato #1271: residui software affrontati; chiusura subordinata alla CI completa e riconciliazione. Le verifiche ambientali non equivalgono a residui software.",
+    "tests": "Eseguire e registrare sul sito Joomla i percorsi di associazione corso/lezione, paginazione e layout ancora coperti parzialmente: AC-100; docs/QA_TESTBOOK.md. Collaudo PR #1271: più pagine, cambio versione, soglie PHP/proxy reali e scanner secondo ambito.",
     "criteria": "Due ambiti.  Ogni versione di corso puo avere materiali generali e ogni lezione materiali propri, senza limite funzionale di un solo allegato. Nell'aula mostrare gruppi separati Materiali del corso e Materiali della lezione; nella scheda corso regione #jlms-course-materials. Liste paginate e limiti di upload reali configurati"
   },
   {
@@ -2040,9 +2040,9 @@
     "state": "Parziale",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "86;202;465",
-    "todo": "Anteprima pubblica esplicita per i soli allegati dell’ambito corso; aggiornamento metadata/flag avviene in bozza e per collegamento.",
-    "tests": "Eseguire AC-100 e AC-103 sul sito Joomla, controllando metadati, ordinamento, stato e pubblicabilità per i materiali nei diversi layout; docs/QA_TESTBOOK.md.",
+    "prs": "86;202;465;1271",
+    "todo": "Candidato #1271: residui software affrontati; chiusura subordinata alla CI completa e riconciliazione. Le verifiche ambientali non equivalgono a residui software.",
+    "tests": "Eseguire AC-100 e AC-103 sul sito Joomla, controllando metadati, ordinamento, stato e pubblicabilità per i materiali nei diversi layout; docs/QA_TESTBOOK.md. Collaudo PR #1271: più pagine, cambio versione, soglie PHP/proxy reali e scanner secondo ambito.",
     "criteria": "Campi.  Materiale con ID, ambito/proprietario, titolo obbligatorio, descrizione, asset/revisione, nome file sanificato, formato/MIME, dimensione, ordine, stato, date e pubblicabilita esplicita. Il proprietario e il corso sono ricavati e validati dal server. File in staging non visibili nel frontend"
   },
   {
@@ -2051,9 +2051,9 @@
     "state": "Parziale",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "86;202;229",
-    "todo": "Completare la documentazione e la verifica dei limiti effettivi per i diversi hosting; la scansione ClamAV reale via socket e il fail-closed sono provati in CI dalla PR #229. Accettazione del server Joomla reale pendente.",
-    "tests": "Eseguire AC-103 sul sito Joomla con socket ClamAV pulito, infetto (EICAR in ambiente usa-e-getta) e indisponibile; verificare che solo l'esito clean renda fruibile/pubblicabile il file; docs/QA_TESTBOOK.md.",
+    "prs": "86;202;229;1271",
+    "todo": "Candidato #1271: residui software affrontati; chiusura subordinata alla CI completa e riconciliazione. Le verifiche ambientali non equivalgono a residui software.",
+    "tests": "Eseguire AC-103 sul sito Joomla con socket ClamAV pulito, infetto (EICAR in ambiente usa-e-getta) e indisponibile; verificare che solo l'esito clean renda fruibile/pubblicabile il file; docs/QA_TESTBOOK.md. Collaudo PR #1271: più pagine, cambio versione, soglie PHP/proxy reali e scanner secondo ambito.",
     "criteria": "Formati.  PDF, documenti, fogli di calcolo, presentazioni, immagini, TXT/CSV e ZIP ammessi da allowlist. Default pdf/docx/xlsx/pptx/odt/ods/odp/txt/csv/jpg/jpeg/png/webp/zip, massimo 20 MiB per allegato entro il limite dell'hosting. Niente eseguibili, HTML/SVG attivi o estrazione automatica di archivi. Controllare contenuto/MIME, estensione, dimensione e permessi, con scansione se configurata"
   },
   {
