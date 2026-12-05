@@ -1377,12 +1377,12 @@
   {
     "id": "SCR-05",
     "area": "SCR",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "Misto",
     "manual": "Non eseguita",
     "prs": "138;667",
-    "todo": "Completare uniformità dei messaggi di blocco e della UI core; attestati e attività quiz differiti.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-26; AC-47; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Attestati, attività dettagliate da correggere/ripetere e completamento della UI.",
+    "todo": "Nessuno nel perimetro software approvato 1.0.0: 5/5 criteri implemented. Collaudo Joomla separato.",
+    "tests": "AC-26/47: provare storico, filtri, paginazione, revoca e ripristino, azioni Riprendi/Rivedi e collegamento al catalogo vuoto con ACL e SEF/non-SEF. Nessun esito manuale attribuito.",
     "criteria": "Area personale e ripresa dei corsi core."
   },
   {
@@ -1399,12 +1399,12 @@
   {
     "id": "SCR-07",
     "area": "SCR",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
     "prs": "13;177;691",
-    "todo": "Completare uniformità dei messaggi uscita/rete nei flussi core; retry avvio/audio già presenti.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-52; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Uniformità per tutte le attività, messaggi uscita/rete e verifica reale del browser.",
+    "todo": "Nessuno nel perimetro software approvato 1.0.0: 6/6 criteri implemented. Collaudo Joomla separato.",
+    "tests": "AC-52: interrompere la rete durante salvataggio quiz e video, verificare errore, retry e conferma, conflitti e avviso di uscita per dati non confermati. Nessun esito manuale attribuito.",
     "criteria": "Errori di salvataggio.  Mostrare Salvataggio…, Salvato alle…, Salvataggio non riuscito. Conservare temporaneamente in memoria le modifiche non confermate, riprovare con limiti e segnalare il rischio di perdita uscendo. Non mostrare come persistenti dati che il server non ha accettato; non conservare risposte o credenziali in archivi pubblici del browser. Gli intervalli di salvataggio sono quelli PERF-05: l'ultimo segmento non confermato può dover essere rivisto dopo un arresto improvviso"
   },
   {
@@ -1465,12 +1465,12 @@
   {
     "id": "SCR-13",
     "area": "SCR",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "Misto",
     "manual": "Parziale",
     "prs": "60;65;68;104;120;122;138;162;169;183;192;202;365;388;391;1138",
-    "todo": "Chiudere i criteri core di preflight, campi/snapshot e UI non coperti. Docenti AC-130, banca AC-131, preview media e toolbar già implementati.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-53; AC-86; AC-119; AC-120; AC-121; AC-126; AC-127; AC-130; AC-131; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Regole avanzate/Attestato, campi lezione e snapshot didattici campi corso, anteprima studente interattiva, collaudo Joomla della preview livelli e workflow revisione/archivio, controlli avanzati errori/avvisi, esito CI del candidato e collaudo complessivo M01/AC-126/127. Menu e ingresso diretto implementati nella0.40; dashboard rivista nella0.41.8; resta il collaudo completo della navigazione/ACL. R-06: collaudo completo su SDK/browser/account reali, live e configurazioni restanti; flusso ordinario implementato e verificato nella CI0.39. Rifare la vista docenti secondo convenzioni Joomla (AC-130); separare lista e form banca domande e offrire crea/duplica/elimina rispettando ACL, dipendenze e storico (AC-131). AC-133: collaudare conteggi e link nel perimetro ACL, filtro combinato e traduzione titolo secondo issue #117.",
+    "todo": "Nessuno nel perimetro software approvato 1.0.0: 4/4 criteri implemented. Collaudo Joomla separato.",
+    "tests": "AC-53/86/119–121/126–127/129–134: collaudare editor e programma, ruoli ammessi/esclusi, campi, preflight, aggiornamento storico, navigazione Joomla, docenti, banca domande e Opzioni, IT/EN, desktop/mobile e tastiera. Collaudo preesistente invariato.",
     "criteria": "Editor corsi/programma e UX amministrativa AC-129–134."
   },
   {

@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-05T21:51:04.754218+00:00",
+  "generatedAt": "2026-12-05T22:25:09.964132+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "02ed386018cc0a09fe6e9b180c01445425c9525e",
-  "progress": 77.61,
-  "developmentProgress": 77.61,
+  "sourceCommit": "d30d21ddd1eda043c52ef66fa33a06bab114bbc5",
+  "progress": 77.73,
+  "developmentProgress": 77.73,
   "manualAcceptanceProgress": 4.67,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -21,11 +21,11 @@
       "label": "Catalogo, frontend e navigazione",
       "requirements": 23,
       "weight_percent": 10.75,
-      "development_evidence_floor_percent": 88.04,
+      "development_evidence_floor_percent": 89.13,
       "manual_acceptance_coverage_percent": 13.04,
       "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
-      "unverifiable_criteria": 6,
+      "unverifiable_criteria": 5,
       "unassessed_criteria": 0
     },
     {
@@ -136,12 +136,31 @@
   },
   "prs": [
     {
+      "number": 1280,
+      "title": "SCR-05/07/13 — chiusura implementativa area personale, salvataggio ed editor",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1280",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-05T22:25:06Z",
+      "mergedAt": "2026-12-05T22:24:45Z",
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "f701780d98516068bddd49dd80dac266cc0adcff",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47576128116"
+      }
+    },
+    {
       "number": 1279,
       "title": "SCR-01/02/03 — chiusura implementativa catalogo, categorie e scheda corso",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1279",
       "status": "merged",
       "draft": false,
-      "updated": "2026-12-05T21:50:41Z",
+      "updated": "2026-12-05T21:51:03Z",
       "mergedAt": "2026-12-05T21:50:39Z",
       "labels": [
         "P1"
@@ -151,7 +170,7 @@
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47572831811"
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47573503093"
       }
     },
     {
@@ -225,9 +244,9 @@
       "milestone": "1.0.0",
       "headSha": "15b29d1e0c5e41cbcdd9ed67a83313d1fa9ea6eb",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47561790799"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1664,25 +1683,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1201,
-      "title": "EDGE-03: preserve explicit prerequisite selections and reconcile implementation",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1201",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-02T21:26:14Z",
-      "mergedAt": "2026-12-02T21:26:12Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "0aae7189eb9f3c8aefc096ff3c85815e6bf94fbd",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1726,8 +1726,8 @@
   },
   "package": {
     "name": "JD-Learn-0.70.18-dev",
-    "createdAt": "2026-12-05T21:49:22Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47572831811/artifacts/15955265890"
+    "createdAt": "2026-12-05T22:24:03Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47576128116/artifacts/15956990135"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

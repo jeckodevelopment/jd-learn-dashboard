@@ -1,8 +1,48 @@
 {
   "schema": 1,
   "baselineAt": "2026-11-17T22:28:02.217447+00:00",
-  "generatedAt": "2026-12-05T21:51:04.754218+00:00",
+  "generatedAt": "2026-12-05T22:25:09.964132+00:00",
   "events": [
+    {
+      "type": "requirement_changed",
+      "at": "2026-12-05T22:25:09.964132+00:00",
+      "commit": "d30d21ddd1eda043c52ef66fa33a06bab114bbc5",
+      "id": "SCR-05",
+      "from": "Parziale",
+      "to": "Completata"
+    },
+    {
+      "type": "requirement_changed",
+      "at": "2026-12-05T22:25:09.964132+00:00",
+      "commit": "d30d21ddd1eda043c52ef66fa33a06bab114bbc5",
+      "id": "SCR-07",
+      "from": "Parziale",
+      "to": "Completata"
+    },
+    {
+      "type": "requirement_changed",
+      "at": "2026-12-05T22:25:09.964132+00:00",
+      "commit": "d30d21ddd1eda043c52ef66fa33a06bab114bbc5",
+      "id": "SCR-13",
+      "from": "Parziale",
+      "to": "Completata"
+    },
+    {
+      "type": "pr_merged",
+      "at": "2026-12-05T22:24:45Z",
+      "commit": "d30d21ddd1eda043c52ef66fa33a06bab114bbc5",
+      "number": 1280,
+      "title": "SCR-05/07/13 — chiusura implementativa area personale, salvataggio ed editor",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1280"
+    },
+    {
+      "type": "estimate_changed",
+      "at": "2026-12-05T22:25:09.964132+00:00",
+      "commit": "d30d21ddd1eda043c52ef66fa33a06bab114bbc5",
+      "from": 77.61,
+      "to": 77.73,
+      "asOf": "2026-12-03"
+    },
     {
       "type": "requirement_changed",
       "at": "2026-12-05T21:51:04.754218+00:00",
@@ -1562,46 +1602,6 @@
       "number": 1177,
       "title": "Validate keyed menu identity in JD Learn routing (CORE-13)",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1177"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-12-02T07:27:50Z",
-      "commit": "499750420d0eb52c30af7693100746c872f871e9",
-      "number": 1176,
-      "title": "Preserve repeatable fields in Content History (CORE-10)",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1176"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-12-02T00:10:26Z",
-      "commit": "eff3a601da05fe77081815ebafd9959a69df5972",
-      "number": 1175,
-      "title": "Refine administrator component diagnostics and native toolbar navigation",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1175"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-12-01T22:05:15Z",
-      "commit": "d1115986d8c70e2e2e16efe2fa96f6e5358f94b1",
-      "number": 1173,
-      "title": "Align JD Learn administrator dashboard with native Atum quick icons",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1173"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-12-01T21:11:28Z",
-      "commit": "28b09a553ebcdbb9ae221adbadb6ad77c84dda82",
-      "number": 1172,
-      "title": "Fix CORE-13 preserve originating Joomla menu for derived frontend views",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1172"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-12-01T20:10:33Z",
-      "commit": "0edb3b7b28b597591c69a2fb7ade0b016e354aaa",
-      "number": 1171,
-      "title": "Support public previews for document lessons (ISC-04)",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1171"
     }
   ]
 }
