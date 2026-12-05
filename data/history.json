@@ -1,8 +1,24 @@
 {
   "schema": 1,
   "baselineAt": "2026-11-17T22:28:02.217447+00:00",
-  "generatedAt": "2026-12-05T22:25:09.964132+00:00",
+  "generatedAt": "2026-12-05T22:39:44.783077+00:00",
   "events": [
+    {
+      "type": "requirement_changed",
+      "at": "2026-12-05T22:39:44.783077+00:00",
+      "commit": "20d24038e646395026d036857d6fd36d5b617482",
+      "id": "SCR-15",
+      "from": "Parziale",
+      "to": "Completata"
+    },
+    {
+      "type": "pr_merged",
+      "at": "2026-12-05T22:39:25Z",
+      "commit": "20d24038e646395026d036857d6fd36d5b617482",
+      "number": 1281,
+      "title": "SCR-15 — chiusura implementativa operazioni sensibili sulle iscrizioni",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1281"
+    },
     {
       "type": "requirement_changed",
       "at": "2026-12-05T22:25:09.964132+00:00",
@@ -1586,22 +1602,6 @@
       "number": 1179,
       "title": "Record final CORE-13 verification evidence",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1179"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-12-02T09:25:55Z",
-      "commit": "0606771553fb0f61be5a83b81789c0a22273b679",
-      "number": 1178,
-      "title": "Fix missing component diagnostics quickicon in Atum",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1178"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-12-02T09:24:08Z",
-      "commit": "8410f1cd2c2fcabca70d62325b6cfab19f3dd936",
-      "number": 1177,
-      "title": "Validate keyed menu identity in JD Learn routing (CORE-13)",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1177"
     }
   ]
 }
