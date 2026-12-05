@@ -1523,7 +1523,7 @@
     "state": "Parziale",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "",
+    "prs": "1269",
     "todo": "Ricollocazione esplicita dei riferimenti di categoria e conservazione degli storici implementate dalla PR #225; restano i requisiti di associazione multilingua/lifecycle che dovessero emergere dai collaudi. Pagine docente già disponibili, non da reimplementare.",
     "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-54; AC-121; AC-125; aggiungere la prova di ricollocazione categoria PR #225 in docs/QA_TESTBOOK.md. Limiti della precedente evidenza: verificare associazioni multilingua/lifecycle completi.",
     "criteria": "Categoria e docenti.  Non consentire la cancellazione definitiva di una categoria con corsi senza scelta esplicita di ricollocazione, né lasciare riferimenti orfani. Il docente si gestisce tramite profilo e associazione ai corsi, senza tassonomia docente visibile. Rimuoverlo dalla visualizzazione pubblica non cancella lezioni, risultati o storico; le assegnazioni operative e il nome già presente in attestati storici sono gestiti separatamente."
@@ -1534,7 +1534,7 @@
     "state": "Parziale",
     "scope": "Misto",
     "manual": "Non eseguita",
-    "prs": "143",
+    "prs": "143;1269",
     "todo": "Completare anonimizzazione e policy sugli account core; trasferimenti di identità fuori perimetro, nessun collegamento per sola email.",
     "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-54; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Cancellazione/anonimizzazione account e attestati, trasferimenti identità e prove lifecycle complete.",
     "criteria": "Criteri baseline applicabili ai flussi core definiti in RELEASE_SCOPE_MATRIX.md."
@@ -1600,7 +1600,7 @@
     "state": "Parziale",
     "scope": "Misto",
     "manual": "Non eseguita",
-    "prs": "102",
+    "prs": "102;1269",
     "todo": "Completare la politica e la gestione delle dipendenze/residui privacy dei flussi inclusi; plugin già presente.",
     "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-63; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Realizzare e verificare i criteri della descrizione baseline; nessuna copertura dedotta da funzioni vicine.",
     "criteria": "Criteri baseline applicabili ai flussi core definiti in RELEASE_SCOPE_MATRIX.md."
