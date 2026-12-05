@@ -1762,12 +1762,12 @@
   {
     "id": "EDGE-09",
     "area": "EDGE",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "70;162;187",
-    "todo": "Completare gestione cestino/ripristino e dipendenze; ritiro catalogo e sospensione erogazione già implementati separatamente.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-82; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Collaudo Joomla reale; gestione cestino/dipendenze e criteri baseline residui.",
+    "prs": "70;162;187;1266",
+    "todo": "Nessuno nel perimetro core; collaudo Joomla e integrazioni terze separati.",
+    "tests": "Collaudo Joomla AC-82; integrazioni terze e dipendenze non dichiarate fuori dal perimetro core.",
     "criteria": "Corsi ritirati.  Due azioni distinte: Chiudi nuove iscrizioni mantiene l'aula agli iscritti aventi diritto; Sospendi erogazione blocca l'aula anche agli iscritti. Entrambe richiedono motivo e riepilogo. Per una sospensione di erogazione il quiz segue EDGE-05 come blocco di fruizione; uno già concluso resta storico. Il ritiro dal catalogo e il termine della pubblicazione della scheda non sostituiscono queste scelte. Ripristino dal cestino in bozza e controllo di tutte le dipendenze. Versioni storiche non vengono eliminate automaticamente quando si pubblica la successiva"
   },
   {
@@ -1784,12 +1784,12 @@
   {
     "id": "EDGE-11",
     "area": "EDGE",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "65;183;192;266",
-    "todo": "Completare soltanto i criteri di versione/migrazione non coperti. Ripristino dei campi tramite Content History (PR #268), snapshot corso/lezione e conservazione della versione assegnata sono implementati.",
-    "tests": "Collaudare in Joomla Content History, ripristino campo e programma, nuova versione/snapshot e preservazione delle iscrizioni; registrare i casi migrazione/equivalenze previsti da AC-71/119/120/125. Non resta da implementare il ripristino Content History.",
+    "prs": "65;183;192;266;1266",
+    "todo": "Nessuno nel perimetro core; collaudo Joomla e integrazioni terze separati.",
+    "tests": "Collaudo Joomla AC-71/119/120/125, configurazioni reali di routing e indicizzazione.",
     "criteria": "Versioni e revisioni native.  Ogni iscrizione conserva una versione didattica; le revisioni editoriali sono gestite da Joomla Content History. Salvare o ripristinare titolo, presentazione e profilo docente aggiorna i dati correnti secondo ACL, senza cambiare la versione attiva o i risultati assegnati. Ripristinare una struttura con requisiti diversi prepara una nuova versione in bozza. I valori custom pertinenti alla fruizione sono acquisiti nello snapshot di pubblicazione; definizioni e campi decorativi correnti rimangono nel core. Categoria, livelli e disponibilità sono controllati correntemente, senza concedere diritti storici. Gli URL storici rimangono autorizzati e non indicizzabili autonomamente."
   },
   {

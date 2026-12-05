@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-05T13:08:10.522438+00:00",
+  "generatedAt": "2026-12-05T13:30:52.257823+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "4b5ef6cf289e817c7246de37d66f1933e9e78755",
-  "progress": 72.84,
-  "developmentProgress": 72.84,
+  "sourceCommit": "af6ea55134ec17baabe00529d2269360b1b41a0a",
+  "progress": 73.1,
+  "developmentProgress": 73.1,
   "manualAcceptanceProgress": 4.67,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -105,11 +105,11 @@
       "label": "Privacy, sicurezza e compatibilità",
       "requirements": 51,
       "weight_percent": 23.83,
-      "development_evidence_floor_percent": 63.86,
+      "development_evidence_floor_percent": 64.95,
       "manual_acceptance_coverage_percent": 0,
       "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
-      "unverifiable_criteria": 71,
+      "unverifiable_criteria": 66,
       "unassessed_criteria": 0
     },
     {
@@ -135,6 +135,25 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1266,
+      "title": "EDGE-09 / EDGE-11 — chiusura implementativa 1.0.0",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1266",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-05T13:30:27Z",
+      "mergedAt": "2026-12-05T13:30:25Z",
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "0412e426a26ad0b7c585be7711c1d7e9f4b76a77",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47524744681"
+      }
+    },
     {
       "number": 1265,
       "title": "EDGE-05/08: chiusura implementativa revoca quiz e concorrenza",
@@ -246,9 +265,9 @@
       "milestone": "1.0.0",
       "headSha": "0034dc288348e7ccb716963ce3e80d9857a00c79",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47468388770"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1663,25 +1682,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1186,
-      "title": "Release 0.64.31-dev with CORE-20 pagination fix",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1186",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-02T13:52:11Z",
-      "mergedAt": "2026-12-02T13:52:09Z",
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "3dce9604c28c98fc92e88cda1dc3b0c4f8c7d649",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1724,9 +1724,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.70.9-dev",
-    "createdAt": "2026-12-05T13:06:59Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47522609556/artifacts/15934185702"
+    "name": "JD-Learn-0.70.10-dev",
+    "createdAt": "2026-12-05T13:28:48Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47524744681/artifacts/15934244140"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

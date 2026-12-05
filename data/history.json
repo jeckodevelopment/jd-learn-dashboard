@@ -1,8 +1,40 @@
 {
   "schema": 1,
   "baselineAt": "2026-11-17T22:28:02.217447+00:00",
-  "generatedAt": "2026-12-05T13:08:10.522438+00:00",
+  "generatedAt": "2026-12-05T13:30:52.257823+00:00",
   "events": [
+    {
+      "type": "requirement_changed",
+      "at": "2026-12-05T13:30:52.257823+00:00",
+      "commit": "af6ea55134ec17baabe00529d2269360b1b41a0a",
+      "id": "EDGE-09",
+      "from": "Parziale",
+      "to": "Completata"
+    },
+    {
+      "type": "requirement_changed",
+      "at": "2026-12-05T13:30:52.257823+00:00",
+      "commit": "af6ea55134ec17baabe00529d2269360b1b41a0a",
+      "id": "EDGE-11",
+      "from": "Parziale",
+      "to": "Completata"
+    },
+    {
+      "type": "pr_merged",
+      "at": "2026-12-05T13:30:25Z",
+      "commit": "af6ea55134ec17baabe00529d2269360b1b41a0a",
+      "number": 1266,
+      "title": "EDGE-09 / EDGE-11 — chiusura implementativa 1.0.0",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1266"
+    },
+    {
+      "type": "estimate_changed",
+      "at": "2026-12-05T13:30:52.257823+00:00",
+      "commit": "af6ea55134ec17baabe00529d2269360b1b41a0a",
+      "from": 72.84,
+      "to": 73.1,
+      "asOf": "2026-12-03"
+    },
     {
       "type": "requirement_changed",
       "at": "2026-12-05T13:08:10.522438+00:00",
@@ -1570,38 +1602,6 @@
       "number": 1122,
       "title": "docs: record merged MAIL-03 coverage increment",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1122"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-11-29T01:58:51Z",
-      "commit": "68252d96da70a4fff38ec60a8d7b89c8bff29aae",
-      "number": 1121,
-      "title": "test(MAIL-03): cover migrated course update notice queue",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1121"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-11-29T01:18:43Z",
-      "commit": "75309db280a72186b43446637ab6485061ebdc20",
-      "number": 1120,
-      "title": "R-06: report unavailable video duration metadata",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1120"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-11-28T22:12:54Z",
-      "commit": "56267a90acc0b07231ddbc88d59a74b20087cdc5",
-      "number": 1119,
-      "title": "docs: record merged CORE-11 classroom preparation",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1119"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-11-28T22:05:01Z",
-      "commit": "fc5b9e816ade10437c51fd3f301e0976297f05fb",
-      "number": 1118,
-      "title": "CORE-11: prepare authorised classroom lesson content",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1118"
     }
   ]
 }
