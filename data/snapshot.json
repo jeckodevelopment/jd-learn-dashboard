@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-05T18:07:52.616264+00:00",
+  "generatedAt": "2026-12-05T18:33:27.058832+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "a521d7dcd5e396208fb73d949c3b5007d3449e7b",
-  "progress": 75,
-  "developmentProgress": 75,
+  "sourceCommit": "b888cdcb0cf500453e3eeab71cc891bf3afa0725",
+  "progress": 75.66,
+  "developmentProgress": 75.66,
   "manualAcceptanceProgress": 4.67,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -69,11 +69,11 @@
       "label": "Materiali, quiz e attestati",
       "requirements": 17,
       "weight_percent": 7.94,
-      "development_evidence_floor_percent": 86.76,
+      "development_evidence_floor_percent": 95.1,
       "manual_acceptance_coverage_percent": 17.65,
       "manual_fully_accepted_percent": 0,
-      "missing_criteria": 0,
-      "unverifiable_criteria": 7,
+      "missing_criteria": 1,
+      "unverifiable_criteria": 1,
       "unassessed_criteria": 0
     },
     {
@@ -136,12 +136,32 @@
   },
   "prs": [
     {
+      "number": 1273,
+      "title": "MAT-06/07/08 — chiusura ciclo materiali e riconciliazione MAT-01–05",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1273",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-05T18:33:01Z",
+      "mergedAt": "2026-12-05T18:32:59Z",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "420298bffc740ad120aa1899585305ac9367e7e6",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47553739920"
+      }
+    },
+    {
       "number": 1272,
       "title": "MAT-04/05 — riconciliazione accesso e consegna protetta dei materiali",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1272",
       "status": "merged",
       "draft": false,
-      "updated": "2026-12-05T18:07:25Z",
+      "updated": "2026-12-05T18:08:15Z",
       "mergedAt": "2026-12-05T18:07:23Z",
       "labels": [
         "documentation",
@@ -209,9 +229,9 @@
       "milestone": "1.0.0",
       "headSha": "baa20d97c67d53b87e156db3c4dfe10da270c010",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47536514287"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1662,26 +1682,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1193,
-      "title": "docs: record CORE-20 certificate pagination merge",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1193",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-02T15:31:23Z",
-      "mergedAt": "2026-12-02T15:31:20Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "20bedc3a7024b924e1c189a9765a68a5f44849e3",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1724,9 +1724,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.70.15-dev",
-    "createdAt": "2026-12-05T18:01:42Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47550620267/artifacts/15945847531"
+    "name": "JD-Learn-0.70.16-dev",
+    "createdAt": "2026-12-05T18:32:21Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47553739920/artifacts/15946609917"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
