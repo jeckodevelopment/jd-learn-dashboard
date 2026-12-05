@@ -115,8 +115,8 @@
     "state": "Parziale",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "183;891;938;939;943;947;948;1060",
-    "todo": "Nessun difetto di codice confermato nel perimetro dei contesti editoriali distribuiti dopo la PR #1060; plugin terzi e provider e hosting reale restano verifica separata.",
+    "prs": "183;891;938;939;943;947;948;1060;1268",
+    "todo": "Nessun residuo software identificato dopo PR #1268 nel perimetro editoriale distribuito; plugin di terze parti e prove browser reali restano verifica.",
     "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-66; AC-95; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Provider terzi generici, tutti i contesti/autori/plugin contenuto e prove browser/provider reali.",
     "criteria": "Consentire solo provider e incorporamenti autorizzati; niente script o iframe arbitrari per autori non autorizzati. I collegamenti esterni non devono ricevere credenziali del sito"
   },
@@ -126,8 +126,8 @@
     "state": "Parziale",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "202;865;940;945",
-    "todo": "Completare lifecycle/conservazione e configurazioni di storage non ancora coperte.",
+    "prs": "202;865;940;945;1268",
+    "todo": "Nessun residuo software identificato dopo PR #1268 nel perimetro storage distribuito; topologie hosting/proxy e configurazioni reali restano verifica.",
     "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-02; AC-67; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Tutti gli scenari di consegna/storage, prove su hosting reale e ciclo di conservazione; protezione non impedisce copie autorizzate.",
     "criteria": "I file riservati sono consegnati tramite controllo autorizzativo o URL temporanei. Un MP4 collocato in una cartella pubblica resta accessibile a chi ne conosce l'URL. La protezione dall'accesso diretto non impedisce registrazione dello schermo o copia da parte di un utente autorizzato"
   },
@@ -137,8 +137,8 @@
     "state": "Parziale",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "",
-    "todo": "Nessun nuovo servizio di transcodifica, CDN o libreria remota richiesto; dimensionamento e configurazione sono verifiche operative.",
+    "prs": "1268",
+    "todo": "Nessun nuovo servizio applicativo richiesto; limiti MP4 verificati automaticamente sul perimetro software. Dimensionamento storage/CDN reale resta verifica operativa.",
     "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-36; AC-91; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Verifica operativa del dimensionamento e della configurazione del gestore; nessuna capacità prestazionale certificata.",
     "criteria": "Il servizio LMS non include transcodifica o distribuzione video illimitata. Hosting video esterno o storage/CDN sono integrazioni da scegliere secondo volumi e riservatezza"
   },
