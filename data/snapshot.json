@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-05T13:30:52.257823+00:00",
+  "generatedAt": "2026-12-05T14:23:18.887074+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "af6ea55134ec17baabe00529d2269360b1b41a0a",
-  "progress": 73.1,
-  "developmentProgress": 73.1,
+  "sourceCommit": "f048838eacbc122bc48bf39dd6e9797491ad0379",
+  "progress": 73.83,
+  "developmentProgress": 73.83,
   "manualAcceptanceProgress": 4.67,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -105,11 +105,11 @@
       "label": "Privacy, sicurezza e compatibilità",
       "requirements": 51,
       "weight_percent": 23.83,
-      "development_evidence_floor_percent": 64.95,
+      "development_evidence_floor_percent": 68.02,
       "manual_acceptance_coverage_percent": 0,
       "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
-      "unverifiable_criteria": 66,
+      "unverifiable_criteria": 55,
       "unassessed_criteria": 0
     },
     {
@@ -135,6 +135,25 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1267,
+      "title": "EDGE-12 / EDGE-13 / EDGE-14 — chiusura implementativa 1.0.0",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1267",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-05T14:22:58Z",
+      "mergedAt": "2026-12-05T14:22:56Z",
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "36e9ccd40524a9dbd0162560abed8e0efc13636e",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47529508572"
+      }
+    },
     {
       "number": 1266,
       "title": "EDGE-09 / EDGE-11 — chiusura implementativa 1.0.0",
@@ -245,9 +264,9 @@
       "milestone": "1.0.0",
       "headSha": "06fe676ce093194609c5b5cd5fc46f5f2043c0f2",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47472485010"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1662,26 +1681,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1187,
-      "title": "Record CORE-20 merge and verified 0.64.31 package evidence",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1187",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-02T13:57:23Z",
-      "mergedAt": "2026-12-02T13:57:20Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "7f378265496eccf250e9edacda7e9eb49587e979",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1724,9 +1723,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.70.10-dev",
-    "createdAt": "2026-12-05T13:28:48Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47524744681/artifacts/15934244140"
+    "name": "JD-Learn-0.70.11-dev",
+    "createdAt": "2026-12-05T14:22:32Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47529508572/artifacts/15936827946"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
