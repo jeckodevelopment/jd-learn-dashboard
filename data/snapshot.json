@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-06T17:47:28.855202+00:00",
+  "generatedAt": "2026-12-06T17:47:55.953611+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "bda2ceeb686d22b9c409cb7aae24453722653968",
+  "sourceCommit": "968232d89910d8f2626b1331af14bd17d9d5fe09",
   "progress": 82.17,
   "developmentProgress": 82.17,
   "manualAcceptanceProgress": 4.67,
@@ -93,11 +93,11 @@
       "label": "Joomla, ACL e configurazione",
       "requirements": 38,
       "weight_percent": 17.76,
-      "development_evidence_floor_percent": 78.29,
+      "development_evidence_floor_percent": 80.92,
       "manual_acceptance_coverage_percent": 2.63,
       "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
-      "unverifiable_criteria": 19,
+      "unverifiable_criteria": 17,
       "unassessed_criteria": 0
     },
     {
@@ -129,7 +129,7 @@
   "progressBasis": "Criterion-based evidence floor with equal weight per in-scope requirement; unverifiable and unassessed criteria count as zero. Manual acceptance is calculated independently from REQUIREMENTS_STATUS.csv.",
   "counts": {
     "requirements": 249,
-    "prOpen": 1,
+    "prOpen": 0,
     "issuesOpen": 1,
     "p0": 0,
     "p1": 1
@@ -139,10 +139,10 @@
       "number": 1296,
       "title": "Complete CFG-05 and CFG-06 release completeness reconciliation",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1296",
-      "status": "open",
+      "status": "merged",
       "draft": false,
-      "updated": "2026-12-06T17:39:22Z",
-      "mergedAt": null,
+      "updated": "2026-12-06T17:47:31Z",
+      "mergedAt": "2026-12-06T17:47:29Z",
       "labels": [
         "P1"
       ],
@@ -1682,25 +1682,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "4d54f58a2a2153a5a4ec7d8425dd257d9df6e7da",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1217,
-      "title": "CERT-03: complete protected download error headers",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1217",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-03T20:00:08Z",
-      "mergedAt": "2026-12-03T20:00:05Z",
-      "labels": [
-        "P0"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "567f83d9bba4b240b02b47b7fb66804f4cd33712",
       "ci": {
         "status": "unknown",
         "conclusion": null,
