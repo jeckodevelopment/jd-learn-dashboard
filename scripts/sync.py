@@ -4,13 +4,14 @@ import csv
 import datetime as dt
 import io
 import json
+import math
 import os
 from pathlib import Path
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
 BASE = "https://api.github.com/repos/jeckodevelopment/jd_learn"
-RAW = "https://raw.githubusercontent.com/jeckodevelopment/jd_learn/main"
+RAW = "https://raw.githubusercontent.com/jeckodevelopment/jd_learn"
 OUT = Path(__file__).resolve().parents[1] / "data"
 
 def get(url):
@@ -81,11 +82,50 @@ def release_progress_events(old_snapshot, old_rows, new_snapshot, new_rows):
                        "asOf": new_snapshot.get("progressAsOf")})
     return events
 
+def validate_macroareas(requirements, progress):
+    scopes = {"1.0.0", "Misto", "Fase 2"}
+    if any(row["scope"] not in scopes for row in requirements):
+        raise RuntimeError("Unknown canonical requirement scope")
+    ids = {row["id"] for row in requirements}
+    if "" in ids or len(ids) != len(requirements):
+        raise RuntimeError("Empty or duplicate canonical requirement ID")
+    expected = sum(row["scope"] in {"1.0.0", "Misto"} for row in requirements)
+    areas = progress.get("macroareas")
+    if not expected or not isinstance(areas, list) or not areas:
+        raise RuntimeError("Missing canonical macroarea reconciliation")
+    seen, count, weighted = set(), 0, 0
+    for area in areas:
+        if not isinstance(area, dict):
+            raise RuntimeError("Invalid macroarea entry")
+        key = area.get("id")
+        total = area.get("requirements")
+        percent = area.get("development_evidence_floor_percent")
+        if (not isinstance(key, str) or not key or key in seen
+                or type(total) is not int or total < 0
+                or type(percent) not in (int, float) or not 0 <= percent <= 100):
+            raise RuntimeError("Invalid or duplicate macroarea entry")
+        seen.add(key)
+        count += total
+        weighted += total * percent
+    if count != expected:
+        raise RuntimeError(f"Macroarea count {count} differs from {expected} in-scope CSV requirements")
+    canonical = progress.get("development_evidence_floor_percent")
+    # Areas and global totals are independently rounded to two decimals.
+    if (type(canonical) not in (int, float) or not 0 <= canonical <= 100
+            or not math.isclose(weighted / count, canonical, rel_tol=0, abs_tol=0.010001)):
+        raise RuntimeError("Weighted macroarea progress disagrees with canonical progress")
+    return areas
+
+
 def main():
-    rows = list(csv.DictReader(io.StringIO(get(RAW + "/docs/REQUIREMENTS_STATUS.csv"))))
+    source_commit = api("/commits/main").get("sha")
+    if not isinstance(source_commit, str) or len(source_commit) != 40:
+        raise RuntimeError("Missing canonical source commit")
+    raw = RAW + "/" + source_commit
+    rows = list(csv.DictReader(io.StringIO(get(raw + "/docs/REQUIREMENTS_STATUS.csv"))))
     if not rows or "Requisito" not in rows[0] or "Stato implementazione" not in rows[0]:
         raise RuntimeError("Missing canonical requirement columns")
-    evidence = json.loads(get(RAW + "/docs/IMPLEMENTATION_EVIDENCE.json"))
+    evidence = json.loads(get(raw + "/docs/IMPLEMENTATION_EVIDENCE.json"))
     requirements = [{
         "id": r.get("Requisito", "").strip(),
         "area": r.get("Requisito", "").split("-", 1)[0],
@@ -99,7 +139,7 @@ def main():
     } for r in rows]
     if any(not r["id"] for r in requirements):
         raise RuntimeError("Empty requirement ID")
-    qa = json.loads(get(RAW + "/docs/MANUAL_QA_EVIDENCE.json"))
+    qa = json.loads(get(raw + "/docs/MANUAL_QA_EVIDENCE.json"))
     if qa.get("schema") != 1 or not isinstance(qa.get("cases"), list):
         raise RuntimeError("Unsupported manual QA evidence registry")
     known_ids = {r["id"] for r in requirements}
@@ -165,10 +205,9 @@ def main():
     packages = [a for a in artifacts if a.get("name", "").startswith("JD-Learn-") and not a.get("expired")]
     packages.sort(key=lambda a: a.get("created_at", ""), reverse=True)
     latest = packages[0] if packages else None
-    reconciliation = json.loads(get(RAW + "/docs/REQUIREMENTS_RECONCILIATION.json"))
-    macroareas = (reconciliation.get("implementation_progress") or {}).get("macroareas") or []
-    if len(macroareas) != 9 or sum(int(a["requirements"]) for a in macroareas) != 214:
-        raise RuntimeError("Invalid or incomplete macroarea reconciliation")
+    reconciliation = json.loads(get(raw + "/docs/REQUIREMENTS_RECONCILIATION.json"))
+    reconciliation_progress = reconciliation.get("implementation_progress") or {}
+    macroareas = validate_macroareas(requirements, reconciliation_progress)
     estimate = evidence.get("current_implementation_estimate") or {}
     progress = estimate.get("development_evidence_floor_percent", estimate.get("percent"))
     manual_progress = estimate.get("manual_acceptance_coverage_percent")
@@ -177,13 +216,15 @@ def main():
     for label, value in (("development", progress), ("manual acceptance", manual_progress)):
         if not isinstance(value, (int, float)) or not 0 <= value <= 100:
             raise RuntimeError("Missing or invalid " + label + " progress evidence")
+    if progress != reconciliation_progress["development_evidence_floor_percent"]:
+        raise RuntimeError("Implementation evidence disagrees with canonical reconciliation")
     if not isinstance(manual_acceptance, dict):
         raise RuntimeError("Missing manual acceptance summary")
     snapshot = {
         "schema": 2,
         "generatedAt": dt.datetime.now(dt.timezone.utc).isoformat(),
         "source": "https://github.com/jeckodevelopment/jd_learn",
-        "sourceCommit": api("/commits/main").get("sha"),
+        "sourceCommit": source_commit,
         "progress": progress,  # Backward-compatible alias for development progress.
         "developmentProgress": progress,
         "manualAcceptanceProgress": manual_progress,
