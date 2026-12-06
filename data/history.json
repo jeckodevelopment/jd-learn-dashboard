@@ -1,8 +1,40 @@
 {
   "schema": 1,
   "baselineAt": "2026-11-17T22:28:02.217447+00:00",
-  "generatedAt": "2026-12-06T20:06:02.923955+00:00",
+  "generatedAt": "2026-12-06T21:47:40.596147+00:00",
   "events": [
+    {
+      "type": "requirement_changed",
+      "at": "2026-12-06T21:47:40.596147+00:00",
+      "commit": "7d6a9e29cd92e6b43e7815729207aab23bcb4ce2",
+      "id": "CORE-05",
+      "from": "Parziale",
+      "to": "Completata"
+    },
+    {
+      "type": "requirement_changed",
+      "at": "2026-12-06T21:47:40.596147+00:00",
+      "commit": "7d6a9e29cd92e6b43e7815729207aab23bcb4ce2",
+      "id": "CORE-06",
+      "from": "Parziale",
+      "to": "Completata"
+    },
+    {
+      "type": "pr_merged",
+      "at": "2026-12-06T21:47:17Z",
+      "commit": "7d6a9e29cd92e6b43e7815729207aab23bcb4ce2",
+      "number": 1311,
+      "title": "fix(CORE-04/05/06): final implementation and evidence reconciliation",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1311"
+    },
+    {
+      "type": "estimate_changed",
+      "at": "2026-12-06T21:47:40.596147+00:00",
+      "commit": "7d6a9e29cd92e6b43e7815729207aab23bcb4ce2",
+      "from": 83.1,
+      "to": 83.57,
+      "asOf": "2026-12-03"
+    },
     {
       "type": "pr_merged",
       "at": "2026-12-06T20:05:41Z",
@@ -1569,38 +1601,6 @@
       "commit": "cd5b6bc341a62e4e65c3c71fb420d492b6ffb774",
       "from": 68.12,
       "to": 68.27,
-      "asOf": "2026-12-03"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-12-04T20:05:44Z",
-      "commit": "314eea942eb92d3d52940953a6e3ccb1479a6a21",
-      "number": 1240,
-      "title": "CERT-06: verify independent administrator permissions and revocation",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1240"
-    },
-    {
-      "type": "requirement_changed",
-      "at": "2026-12-04T19:50:19.361310+00:00",
-      "commit": "f01cfee396dd9aecfd3f3f0cde1d28c4291997bd",
-      "id": "CERT-08",
-      "from": "Parziale",
-      "to": "Completata"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-12-04T19:49:47Z",
-      "commit": "f01cfee396dd9aecfd3f3f0cde1d28c4291997bd",
-      "number": 1239,
-      "title": "CERT-08: reconcile verified key-change recovery and close CERT-I software",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1239"
-    },
-    {
-      "type": "estimate_changed",
-      "at": "2026-12-04T19:50:19.361310+00:00",
-      "commit": "f01cfee396dd9aecfd3f3f0cde1d28c4291997bd",
-      "from": 68.05,
-      "to": 68.12,
       "asOf": "2026-12-03"
     }
   ]

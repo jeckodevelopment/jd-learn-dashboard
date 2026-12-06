@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-06T20:06:02.923955+00:00",
+  "generatedAt": "2026-12-06T21:47:40.596147+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "cba89221e6bb130784c93077a732c51d6d2f81d5",
-  "progress": 83.1,
-  "developmentProgress": 83.1,
+  "sourceCommit": "7d6a9e29cd92e6b43e7815729207aab23bcb4ce2",
+  "progress": 83.57,
+  "developmentProgress": 83.57,
   "manualAcceptanceProgress": 4.67,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -93,11 +93,11 @@
       "label": "Joomla, ACL e configurazione",
       "requirements": 38,
       "weight_percent": 17.76,
-      "development_evidence_floor_percent": 83.55,
+      "development_evidence_floor_percent": 86.18,
       "manual_acceptance_coverage_percent": 2.63,
       "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
-      "unverifiable_criteria": 15,
+      "unverifiable_criteria": 13,
       "unassessed_criteria": 0
     },
     {
@@ -129,29 +129,68 @@
   "progressBasis": "Criterion-based evidence floor with equal weight per in-scope requirement; unverifiable and unassessed criteria count as zero. Manual acceptance is calculated independently from REQUIREMENTS_STATUS.csv.",
   "counts": {
     "requirements": 249,
-    "prOpen": 1,
+    "prOpen": 2,
     "issuesOpen": 1,
     "p0": 0,
     "p1": 1
   },
   "prs": [
     {
-      "number": 1311,
-      "title": "fix(CORE-04/05/06): final implementation and evidence reconciliation",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1311",
+      "number": 1313,
+      "title": "docs(UI-08–UI-27): introduce approved frontend redesign into stable baseline",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1313",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-12-06T21:47:37Z",
+      "mergedAt": null,
+      "labels": [
+        "documentation",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "848f9b3131c687f362b0f12f4e20e5cc6f264166",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47701172433"
+      }
+    },
+    {
+      "number": 1312,
+      "title": "Visual-01: design system condiviso per il frontend nativo",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1312",
       "status": "open",
       "draft": true,
-      "updated": "2026-12-06T20:04:56Z",
+      "updated": "2026-12-06T20:20:42Z",
       "mergedAt": null,
       "labels": [
         "P1"
       ],
       "milestone": "1.0.0",
-      "headSha": "45c74422ce3ea2a834a24dfaac8f646a26db14c7",
+      "headSha": "9d5f3b556115389845a1fd5978eb881e798b4898",
       "ci": {
         "status": "completed",
         "conclusion": "failure",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47695367191"
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47697048615"
+      }
+    },
+    {
+      "number": 1311,
+      "title": "fix(CORE-04/05/06): final implementation and evidence reconciliation",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1311",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-06T21:47:20Z",
+      "mergedAt": "2026-12-06T21:47:17Z",
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "6af557fa339d6b8d85896536709bad3dc3ed57d7",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47705216794"
       }
     },
     {
@@ -226,9 +265,9 @@
       "milestone": "1.0.0",
       "headSha": "8b9074e42352414e5680b318fb3df772b9ff560d",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47692085255"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -245,9 +284,9 @@
       "milestone": "1.0.0",
       "headSha": "1dd98db261e73ea1b2ea87465758087b3e566270",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47690209992"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1685,25 +1724,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1223,
-      "title": "CERT-F: preserve immutable historical certificate logos",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1223",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-03T21:36:08Z",
-      "mergedAt": "2026-12-03T21:36:05Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "34d10e73ac4df7ed46e2e515ae941284a8da1c71",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1746,9 +1766,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.73.9-dev",
-    "createdAt": "2026-12-06T20:04:13Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47694514150/artifacts/16006786890"
+    "name": "JD-Learn-0.73.10-dev",
+    "createdAt": "2026-12-06T21:46:15Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47705216794/artifacts/16010253794"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
