@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-06T15:19:23.288349+00:00",
+  "generatedAt": "2026-12-06T15:49:18.338452+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "9c04696ef2dd5ee9f43bd3f2476ec7c1f02b1c64",
-  "progress": 80.84,
-  "developmentProgress": 80.84,
+  "sourceCommit": "e5c9900ceedadfeb9adb0617baec2a51fd0d0cc1",
+  "progress": 81.23,
+  "developmentProgress": 81.23,
   "manualAcceptanceProgress": 4.67,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -81,11 +81,11 @@
       "label": "Email e notifiche",
       "requirements": 13,
       "weight_percent": 6.07,
-      "development_evidence_floor_percent": 89.74,
+      "development_evidence_floor_percent": 96.15,
       "manual_acceptance_coverage_percent": 15.38,
       "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
-      "unverifiable_criteria": 3,
+      "unverifiable_criteria": 1,
       "unassessed_criteria": 0
     },
     {
@@ -135,6 +135,25 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1293,
+      "title": "fix(mail): chiusura implementativa MAIL-07, MAIL-09 e MAIL-10",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1293",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-06T15:49:03Z",
+      "mergedAt": "2026-12-06T15:49:00Z",
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "f89c23e98e01bef807865a660d67d59c30912d8f",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47668483570"
+      }
+    },
     {
       "number": 1292,
       "title": "fix(mail): chiusura implementativa MAIL-04, MAIL-05 e MAIL-06",
@@ -247,9 +266,9 @@
       "milestone": "1.0.0",
       "headSha": "77624f143566dc5263b478a6f603dbe612bdc576",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47648096958"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1668,26 +1687,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1214,
-      "title": "CERT-02 / CERT-04: reconcile verified implementation and close core requirements",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1214",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-03T17:19:12Z",
-      "mergedAt": "2026-12-03T17:19:09Z",
-      "labels": [
-        "documentation",
-        "P0"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "4e31d81147a3feef63e6f4dfcdd272eab4317741",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1730,9 +1729,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.73.2-dev",
-    "createdAt": "2026-12-06T15:18:30Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47665374219/artifacts/15995120769"
+    "name": "JD-Learn-0.73.3-dev",
+    "createdAt": "2026-12-06T15:48:31Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47668483570/artifacts/15996146640"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

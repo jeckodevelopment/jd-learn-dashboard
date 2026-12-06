@@ -2477,12 +2477,12 @@
   {
     "id": "MAIL-07",
     "area": "MAIL",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "313;415;429;439;440;442",
-    "todo": "Ricognizione puntuale ancora necessaria per distinguere incrementi implementati e residui; nessuna completezza attribuita in assenza di evidenze specifiche.",
-    "tests": "Verificare flussi e permessi con Joomla 6.2, SMTP reale, upgrade e scenari negativi; registrare ogni esito nel testbook.",
+    "prs": "313;415;429;439;440;442;1293",
+    "todo": "Nessuno nel perimetro software; candidato da validare in CI.",
+    "tests": "Provare docente assegnato/non assegnato, profilo non pubblicato e revoca permessi, corso estraneo, selezione sottoinsieme e indirizzi non visibili.",
     "criteria": "ACL Joomla per amministratore o docente autorizzato al solo corso assegnato, filtro destinatari server-side e nessuna esposizione di altri corsi/indirizzi."
   },
   {
@@ -2499,23 +2499,23 @@
   {
     "id": "MAIL-09",
     "area": "MAIL",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "291;313;327;332;338;397;399;401;410;424;427;435;437;486",
-    "todo": "Ricognizione puntuale ancora necessaria per distinguere incrementi implementati e residui; nessuna completezza attribuita in assenza di evidenze specifiche.",
-    "tests": "Verificare flussi e permessi con Joomla 6.2, SMTP reale, upgrade e scenari negativi; registrare ogni esito nel testbook. Collaudare template Joomla personalizzati HTML/plain, escaping e regressioni preview su sito di prova; CI non equivale ad accettazione.",
+    "prs": "291;313;327;332;338;397;399;401;410;424;427;435;437;486;1293",
+    "todo": "Nessuno nel perimetro software; candidato da validare in CI.",
+    "tests": "Provare SMTP reale con rifiuto prima dell’accettazione, backoff, successo, errore terminale, crash e riconciliazione previa verifica esterna; cron reale, nessun invio HTTP monolitico.",
     "criteria": "Outbox persistente e Scheduler, batch, retry limitato/backoff, idempotenza per evento/destinatario e non rollback del fatto didattico per errori SMTP."
   },
   {
     "id": "MAIL-10",
     "area": "MAIL",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "1.0.0",
     "manual": "Parziale",
-    "prs": "313;332;338;410;413;418;427;432;435;437;439;440;442;444;474",
-    "todo": "Ricognizione puntuale ancora necessaria per distinguere incrementi implementati e residui; nessuna completezza attribuita in assenza di evidenze specifiche.",
-    "tests": "Verificare flussi e permessi con Joomla 6.2, SMTP reale, upgrade e scenari negativi; registrare ogni esito nel testbook. Collaudare template Joomla personalizzati HTML/plain, escaping e regressioni preview su sito di prova; CI non equivale ad accettazione.",
+    "prs": "313;332;338;410;413;418;427;432;435;437;439;440;442;444;474;1293",
+    "todo": "Nessuno nel perimetro software; candidato da validare in CI.",
+    "tests": "Verificare filtri e permessi Joomla, configurare retention del titolare, esiti terminali/recenti e invii incerti, note e dati destinatario redatti, backup/SMTP e privacy reali.",
     "criteria": "Audit minimo autore/corso/evento/esito/timestamp/tentativi, retention e privacy senza tracking di aperture/click; errori visibili ai soli autorizzati."
   },
   {
