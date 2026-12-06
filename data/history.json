@@ -1,8 +1,40 @@
 {
   "schema": 1,
   "baselineAt": "2026-11-17T22:28:02.217447+00:00",
-  "generatedAt": "2026-12-06T12:49:42.327744+00:00",
+  "generatedAt": "2026-12-06T13:57:59.844144+00:00",
   "events": [
+    {
+      "type": "requirement_changed",
+      "at": "2026-12-06T13:57:59.844144+00:00",
+      "commit": "60b070c0d02df8117a25d4927250e0be11d28fab",
+      "id": "VID-07",
+      "from": "Parziale",
+      "to": "Completata"
+    },
+    {
+      "type": "requirement_changed",
+      "at": "2026-12-06T13:57:59.844144+00:00",
+      "commit": "60b070c0d02df8117a25d4927250e0be11d28fab",
+      "id": "VID-08",
+      "from": "Parziale",
+      "to": "Completata"
+    },
+    {
+      "type": "pr_merged",
+      "at": "2026-12-06T13:57:33Z",
+      "commit": "60b070c0d02df8117a25d4927250e0be11d28fab",
+      "number": 1289,
+      "title": "VID-07/08: chiusura implementativa e riconciliazione",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1289"
+    },
+    {
+      "type": "estimate_changed",
+      "at": "2026-12-06T13:57:59.844144+00:00",
+      "commit": "60b070c0d02df8117a25d4927250e0be11d28fab",
+      "from": 79.91,
+      "to": 80.06,
+      "asOf": "2026-12-03"
+    },
     {
       "type": "requirement_changed",
       "at": "2026-12-06T12:49:42.327744+00:00",
@@ -1570,38 +1602,6 @@
       "number": 1213,
       "title": "CERT-02 / CERT-04: issue certificates for eligible completed migration targets",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1213"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-12-03T16:51:16Z",
-      "commit": "cc2ecbb891626fa62139167a15320dbd67a82ae8",
-      "number": 1212,
-      "title": "CERT-02 / CERT-04: verify atomic issuance from quiz review",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1212"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-12-03T16:11:24Z",
-      "commit": "aaeb2025005f7bdb853e074ac84471ecff7d635c",
-      "number": 1211,
-      "title": "CERT-02 / CERT-04: verify concurrent text completion and protect immutable replay",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1211"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-12-03T15:14:27Z",
-      "commit": "4ff37dc206f4df15316f5ff7d2a5ddd358ccda1e",
-      "number": 1210,
-      "title": "CERT-02 / CERT-04: unify video issuance gates and verify completion replay",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1210"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-12-02T23:48:31Z",
-      "commit": "7e57676982eb6724e10508afbd51a38e23d0b4e0",
-      "number": 1209,
-      "title": "CERT-02 / CERT-04: align recovery eligibility and verify graded quiz issuance",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1209"
     }
   ]
 }

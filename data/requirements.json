@@ -211,23 +211,23 @@
   {
     "id": "VID-07",
     "area": "VID",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "",
-    "todo": "Nessun nuovo servizio di transcodifica, CDN o libreria remota richiesto; dimensionamento e configurazione sono verifiche operative.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-27; AC-93; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Upload remoto/selettore della libreria non sono obblighi del rilascio1; verificare configurazione e uso reale dei provider.",
+    "prs": "1289",
+    "todo": "Nessuno nel software del rilascio 1; nessuna nuova API di upload, libreria remota o gestione portale è richiesta.",
+    "tests": "AC-27/93: creare e amministrare un video nel portale provider, collegare ID/URL consentito, validare metadati/pubblicazione/riproduzione; provare i permessi minimi Cloudflare con account reale. Vedere docs/QA_TESTBOOK.md.",
     "criteria": "Gestione della libreria.  Nel primo rilascio caricare e amministrare i video nei portali dei provider, poi collegarli dal LMS. Upload diretto da Joomla, selettore remoto dell'intera libreria e sincronizzazione editoriale sono evoluzioni fuori dal rilascio 1, non implicite nel supporto del player. Gli accessi API necessari alla firma Cloudflare restano comunque nel primo rilascio"
   },
   {
     "id": "VID-08",
     "area": "VID",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "198;226",
-    "todo": "Completare tutte le equivalenze/sostituzioni delle risorse non coperte dal versionamento attuale.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-31; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Confrontare la singola descrizione baseline: sottotitoli/trascrizioni/velocità, firma locale Stream, cache/diagnostica/configurazioni complete, sostituzioni/versionamento e SDK/browser reali restano parziali.",
+    "prs": "1289",
+    "todo": "Nessuno; la matrice delle identità/equivalenze e la regressione di rifiuto delle sessioni obsolete sono documentate in docs/VIDEO.md.",
+    "tests": "AC-31: verificare su Joomla/provider reali ripresa dello stesso video, sostituzione remota e MP4, immutabilità della versione degli iscritti esistenti, nuova iscrizione senza trasferimento automatico e sola migrazione AUT-04 esplicita. Vedere docs/QA_TESTBOOK.md.",
     "criteria": "Sostituzione del video.  Posizione e intervalli fruiti sono associati all'identità/versione della risorsa. La sostituzione sostanziale del video segue AUT-04, con nuova versione o equivalenza esplicita; un semplice cambio di URL non deve applicare percentuali del vecchio video a un contenuto diverso"
   },
   {

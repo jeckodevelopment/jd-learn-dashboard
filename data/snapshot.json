@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-06T12:49:42.327744+00:00",
+  "generatedAt": "2026-12-06T13:57:59.844144+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "2b061f2d9dd7d2bd2305050accfa179f8100588a",
-  "progress": 79.91,
-  "developmentProgress": 79.91,
+  "sourceCommit": "60b070c0d02df8117a25d4927250e0be11d28fab",
+  "progress": 80.06,
+  "developmentProgress": 80.06,
   "manualAcceptanceProgress": 4.67,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -57,11 +57,11 @@
       "label": "Provider e fruizione video",
       "requirements": 18,
       "weight_percent": 8.41,
-      "development_evidence_floor_percent": 77.22,
+      "development_evidence_floor_percent": 79.07,
       "manual_acceptance_coverage_percent": 0.0,
       "manual_fully_accepted_percent": 0.0,
       "missing_criteria": 0,
-      "unverifiable_criteria": 15,
+      "unverifiable_criteria": 14,
       "unassessed_criteria": 0
     },
     {
@@ -135,6 +135,26 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1289,
+      "title": "VID-07/08: chiusura implementativa e riconciliazione",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1289",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-06T13:57:36Z",
+      "mergedAt": "2026-12-06T13:57:33Z",
+      "labels": [
+        "documentation",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "05aa0102e28a21b1ef25a0f6e0b118b01d91b409",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47657283951"
+      }
+    },
     {
       "number": 1288,
       "title": "VID-04/05/06: chiusura implementativa e riconciliazione",
@@ -227,9 +247,9 @@
       "milestone": "1.0.0",
       "headSha": "a25fb03519ff4e4124ad3c9ba2b58435ec3eedf8",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47588406005"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1667,25 +1687,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1210,
-      "title": "CERT-02 / CERT-04: unify video issuance gates and verify completion replay",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1210",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-03T15:14:30Z",
-      "mergedAt": "2026-12-03T15:14:27Z",
-      "labels": [
-        "P0"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "8a68d65bbe3a0298575861bcb29ff899c9b8e8a9",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1729,8 +1730,8 @@
   },
   "package": {
     "name": "JD-Learn-0.73.0-dev",
-    "createdAt": "2026-12-06T12:46:55Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47650672051/artifacts/15988701144"
+    "createdAt": "2026-12-06T13:56:04Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47657283951/artifacts/15991156888"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
