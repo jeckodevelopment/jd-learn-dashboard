@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-06T16:25:34.016318+00:00",
+  "generatedAt": "2026-12-06T17:20:08.840251+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "d294fc39d9d4eb158914345adb78c429a2952837",
-  "progress": 81.23,
-  "developmentProgress": 81.23,
+  "sourceCommit": "bda2ceeb686d22b9c409cb7aae24453722653968",
+  "progress": 82.17,
+  "developmentProgress": 82.17,
   "manualAcceptanceProgress": 4.67,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -93,11 +93,11 @@
       "label": "Joomla, ACL e configurazione",
       "requirements": 38,
       "weight_percent": 17.76,
-      "development_evidence_floor_percent": 73.03,
+      "development_evidence_floor_percent": 78.29,
       "manual_acceptance_coverage_percent": 2.63,
       "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
-      "unverifiable_criteria": 23,
+      "unverifiable_criteria": 19,
       "unassessed_criteria": 0
     },
     {
@@ -136,12 +136,31 @@
   },
   "prs": [
     {
+      "number": 1295,
+      "title": "Complete CFG-01–04 configuration, snapshots, errors and manuals",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1295",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-06T17:19:43Z",
+      "mergedAt": "2026-12-06T17:19:41Z",
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "bdde6feb41cb660d4b193fc3e9f083468bf1f4f8",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47677534896"
+      }
+    },
+    {
       "number": 1294,
       "title": "docs: CFG-04 — manuali offline e procedura di ripristino",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1294",
       "status": "merged",
       "draft": false,
-      "updated": "2026-12-06T16:25:10Z",
+      "updated": "2026-12-06T16:25:46Z",
       "mergedAt": "2026-12-06T16:25:08Z",
       "labels": [
         "P1"
@@ -226,9 +245,9 @@
       "milestone": "1.0.0",
       "headSha": "005b575d6e65efdd19d0c585ae16e1e6df4ac2ed",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47659875880"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1668,25 +1687,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1216,
-      "title": "CERT-03: verify native certificate HTTP download contract",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1216",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-03T19:31:29Z",
-      "mergedAt": "2026-12-03T19:31:26Z",
-      "labels": [
-        "P0"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "99e425e0acb506d3b7a4bc6f25b2c22fd02b5c22",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1729,9 +1729,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.73.3-dev",
-    "createdAt": "2026-12-06T16:24:35Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47672098896/artifacts/15996838671"
+    "name": "JD-Learn-0.73.4-dev",
+    "createdAt": "2026-12-06T17:17:51Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47677534896/artifacts/16000080467"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
