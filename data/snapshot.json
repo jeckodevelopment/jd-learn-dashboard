@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-06T17:47:55.953611+00:00",
+  "generatedAt": "2026-12-06T18:30:51.133677+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "968232d89910d8f2626b1331af14bd17d9d5fe09",
-  "progress": 82.17,
-  "developmentProgress": 82.17,
+  "sourceCommit": "694cf5d5cb51ba8ce76fce5fb6cdb59fbb5e8e33",
+  "progress": 83.1,
+  "developmentProgress": 83.1,
   "manualAcceptanceProgress": 4.67,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -93,11 +93,11 @@
       "label": "Joomla, ACL e configurazione",
       "requirements": 38,
       "weight_percent": 17.76,
-      "development_evidence_floor_percent": 80.92,
+      "development_evidence_floor_percent": 83.55,
       "manual_acceptance_coverage_percent": 2.63,
       "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
-      "unverifiable_criteria": 17,
+      "unverifiable_criteria": 15,
       "unassessed_criteria": 0
     },
     {
@@ -136,12 +136,31 @@
   },
   "prs": [
     {
+      "number": 1297,
+      "title": "Complete CORE-01, CORE-02 and CORE-03 native Joomla integration",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1297",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-06T18:30:30Z",
+      "mergedAt": "2026-12-06T18:30:28Z",
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "7a1019b7c6ccb66a7caff80a83f750917249f9bc",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47684946312"
+      }
+    },
+    {
       "number": 1296,
       "title": "Complete CFG-05 and CFG-06 release completeness reconciliation",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1296",
       "status": "merged",
       "draft": false,
-      "updated": "2026-12-06T17:47:31Z",
+      "updated": "2026-12-06T17:48:11Z",
       "mergedAt": "2026-12-06T17:47:29Z",
       "labels": [
         "P1"
@@ -225,9 +244,9 @@
       "milestone": "1.0.0",
       "headSha": "ccf9ab6366941ff397d384455d72601b5d64e4ec",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47665374219"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -244,9 +263,9 @@
       "milestone": "1.0.0",
       "headSha": "e1ecde30fc06312845adab588a31c13c1527cb86",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47662627042"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1667,26 +1686,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1219,
-      "title": "docs: formalize certificate storage and disaster recovery for 1.0.0",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1219",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-03T20:03:49Z",
-      "mergedAt": "2026-12-03T20:03:46Z",
-      "labels": [
-        "documentation",
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "4d54f58a2a2153a5a4ec7d8425dd257d9df6e7da",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1729,9 +1728,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.73.4-dev",
-    "createdAt": "2026-12-06T17:46:02Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47680432050/artifacts/16000093965"
+    "name": "JD-Learn-0.73.5-dev",
+    "createdAt": "2026-12-06T18:28:58Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47684946312/artifacts/16003046444"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
