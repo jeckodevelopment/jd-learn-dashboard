@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-06T14:53:34.825902+00:00",
+  "generatedAt": "2026-12-06T15:19:23.288349+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "a9ecc93e079e3e637671724cd1c1d121c030efc3",
-  "progress": 80.61,
-  "developmentProgress": 80.61,
+  "sourceCommit": "9c04696ef2dd5ee9f43bd3f2476ec7c1f02b1c64",
+  "progress": 80.84,
+  "developmentProgress": 80.84,
   "manualAcceptanceProgress": 4.67,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -81,11 +81,11 @@
       "label": "Email e notifiche",
       "requirements": 13,
       "weight_percent": 6.07,
-      "development_evidence_floor_percent": 85.9,
+      "development_evidence_floor_percent": 89.74,
       "manual_acceptance_coverage_percent": 15.38,
       "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
-      "unverifiable_criteria": 4,
+      "unverifiable_criteria": 3,
       "unassessed_criteria": 0
     },
     {
@@ -136,12 +136,31 @@
   },
   "prs": [
     {
+      "number": 1292,
+      "title": "fix(mail): chiusura implementativa MAIL-04, MAIL-05 e MAIL-06",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1292",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-06T15:19:02Z",
+      "mergedAt": "2026-12-06T15:18:59Z",
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "ccf9ab6366941ff397d384455d72601b5d64e4ec",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47665374219"
+      }
+    },
+    {
       "number": 1291,
       "title": "fix(mail): chiusura implementativa MAIL-01, MAIL-02 e MAIL-03",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1291",
       "status": "merged",
       "draft": false,
-      "updated": "2026-12-06T14:53:10Z",
+      "updated": "2026-12-06T14:53:50Z",
       "mergedAt": "2026-12-06T14:53:08Z",
       "labels": [
         "P1"
@@ -1669,25 +1688,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1213,
-      "title": "CERT-02 / CERT-04: issue certificates for eligible completed migration targets",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1213",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-03T17:08:28Z",
-      "mergedAt": "2026-12-03T17:08:25Z",
-      "labels": [
-        "P0"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "435f77f1555e7a10cf230cfbf2440e16cee51c41",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1730,9 +1730,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.73.1-dev",
-    "createdAt": "2026-12-06T14:49:53Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47662627042/artifacts/15993755583"
+    "name": "JD-Learn-0.73.2-dev",
+    "createdAt": "2026-12-06T15:18:30Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47665374219/artifacts/15995120769"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
