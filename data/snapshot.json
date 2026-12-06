@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-06T00:53:58.962747+00:00",
+  "generatedAt": "2026-12-06T01:20:43.135821+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "41aedddcfe40056c3ed1b64e88e8c9c74cee30f4",
-  "progress": 79.44,
-  "developmentProgress": 79.44,
+  "sourceCommit": "c9a370583ce2744815a0e10be4ba69ecb736bac7",
+  "progress": 79.91,
+  "developmentProgress": 79.91,
   "manualAcceptanceProgress": 4.67,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -93,11 +93,11 @@
       "label": "Joomla, ACL e configurazione",
       "requirements": 38,
       "weight_percent": 17.76,
-      "development_evidence_floor_percent": 70.39,
+      "development_evidence_floor_percent": 73.03,
       "manual_acceptance_coverage_percent": 2.63,
       "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
-      "unverifiable_criteria": 25,
+      "unverifiable_criteria": 23,
       "unassessed_criteria": 0
     },
     {
@@ -136,6 +136,25 @@
   },
   "prs": [
     {
+      "number": 1286,
+      "title": "JOO-01/03/05: complete package, recovery and scale implementation",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1286",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-06T01:20:36Z",
+      "mergedAt": "2026-12-06T01:20:19Z",
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "728363efd05c4bb025509b12e16d6a4dc78f244c",
+      "ci": {
+        "status": "queued",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47592590188"
+      }
+    },
+    {
       "number": 1285,
       "title": "CERT-01 / CERT-05: reconcile completed core implementation",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1285",
@@ -150,8 +169,8 @@
       "milestone": "1.0.0",
       "headSha": "26855bc3704669d11faf10012494ae0dde2ef6a5",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
+        "status": "completed",
+        "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47589851914"
       }
     },
@@ -208,9 +227,9 @@
       "milestone": "1.0.0",
       "headSha": "d67c4fb343dc82f6d0feb9a74bb4a546ef7ac594",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47580479812"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -227,9 +246,9 @@
       "milestone": "1.0.0",
       "headSha": "5cd00d1d5eb9b5c330b3f2de6d9186b74d4f5984",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47578148310"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1666,25 +1685,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1207,
-      "title": "CERT-02 / CERT-04: serialize certificate issuance and make replay idempotent",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1207",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-02T23:03:02Z",
-      "mergedAt": "2026-12-02T23:03:00Z",
-      "labels": [
-        "P0"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "e5305af5d0a822b04a604df8df8752bb5b31aa0d",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1728,8 +1728,8 @@
   },
   "package": {
     "name": "JD-Learn-0.72.0-dev",
-    "createdAt": "2026-12-06T00:48:37Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47589163131/artifacts/15962470645"
+    "createdAt": "2026-12-06T01:19:15Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47591886279/artifacts/15962449295"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

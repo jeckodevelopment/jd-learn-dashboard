@@ -1,8 +1,48 @@
 {
   "schema": 1,
   "baselineAt": "2026-11-17T22:28:02.217447+00:00",
-  "generatedAt": "2026-12-06T00:53:58.962747+00:00",
+  "generatedAt": "2026-12-06T01:20:43.135821+00:00",
   "events": [
+    {
+      "type": "requirement_changed",
+      "at": "2026-12-06T01:20:43.135821+00:00",
+      "commit": "c9a370583ce2744815a0e10be4ba69ecb736bac7",
+      "id": "JOO-01",
+      "from": "Parziale",
+      "to": "Completata"
+    },
+    {
+      "type": "requirement_changed",
+      "at": "2026-12-06T01:20:43.135821+00:00",
+      "commit": "c9a370583ce2744815a0e10be4ba69ecb736bac7",
+      "id": "JOO-03",
+      "from": "Parziale",
+      "to": "Completata"
+    },
+    {
+      "type": "requirement_changed",
+      "at": "2026-12-06T01:20:43.135821+00:00",
+      "commit": "c9a370583ce2744815a0e10be4ba69ecb736bac7",
+      "id": "JOO-05",
+      "from": "Parziale",
+      "to": "Completata"
+    },
+    {
+      "type": "pr_merged",
+      "at": "2026-12-06T01:20:19Z",
+      "commit": "c9a370583ce2744815a0e10be4ba69ecb736bac7",
+      "number": 1286,
+      "title": "JOO-01/03/05: complete package, recovery and scale implementation",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1286"
+    },
+    {
+      "type": "estimate_changed",
+      "at": "2026-12-06T01:20:43.135821+00:00",
+      "commit": "c9a370583ce2744815a0e10be4ba69ecb736bac7",
+      "from": 79.44,
+      "to": 79.91,
+      "asOf": "2026-12-03"
+    },
     {
       "type": "requirement_changed",
       "at": "2026-12-06T00:49:59.366703+00:00",
@@ -1562,46 +1602,6 @@
       "number": 1202,
       "title": "EDGE-12: show configured Stream token lifetime and renewal in diagnostics",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1202"
-    },
-    {
-      "type": "requirement_changed",
-      "at": "2026-12-02T21:26:41.870420+00:00",
-      "commit": "24dc9b410ffe5f0e12c6f12459d3b2184e8d7d71",
-      "id": "EDGE-03",
-      "from": "Parziale",
-      "to": "Completata"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-12-02T21:26:12Z",
-      "commit": "24dc9b410ffe5f0e12c6f12459d3b2184e8d7d71",
-      "number": 1201,
-      "title": "EDGE-03: preserve explicit prerequisite selections and reconcile implementation",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1201"
-    },
-    {
-      "type": "estimate_changed",
-      "at": "2026-12-02T21:26:41.870420+00:00",
-      "commit": "24dc9b410ffe5f0e12c6f12459d3b2184e8d7d71",
-      "from": 66.99,
-      "to": 67.05,
-      "asOf": "2026-12-02"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-12-02T21:00:06Z",
-      "commit": "14cea88ff49dd3c60b48f6018ff79d064e555ed0",
-      "number": 1200,
-      "title": "CORE-01 / CORE-20: align native administrator category hierarchy filters",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1200"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-12-02T20:45:52Z",
-      "commit": "77bed22aaeed051b87029f5dc60db091ae92db0f",
-      "number": 1199,
-      "title": "CORE-20: display and sort native teacher category and access metadata",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1199"
     }
   ]
 }

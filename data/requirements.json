@@ -750,12 +750,12 @@
   {
     "id": "JOO-01",
     "area": "JOO",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "1;110;128;203;236;243;249;734",
-    "todo": "Completare update server/firma e istruzioni di manutenzione/recovery per il core; installazione/upgrade già implementati.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-14; AC-76; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Update server/firma, backup-ripristino verificato, matrice completa su patch corrente e documentazione finale di tutti i moduli.",
+    "prs": "1;110;128;203;236;243;249;734;1286",
+    "todo": "Nessuno nel perimetro approvato (3/3 criteri implemented).",
+    "tests": "AC-14; AC-76: installazione, upgrade tramite update server, compatibilità, configurazione HTTPS/FTPS e restore del sito reale; nessuna accettazione promossa.",
     "criteria": "Pacchetto installabile contenente componente principale, estensioni necessarie e moduli di visualizzazione opzionali. Usare utenti, ACL, editor, lingue, menu, routing e aggiornamenti Joomla; nessuna modifica al core. Nome tecnico e marchio da definire"
   },
   {
@@ -772,12 +772,12 @@
   {
     "id": "JOO-03",
     "area": "JOO",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "1;110;128;203",
-    "todo": "Completare update server/firma e istruzioni di manutenzione/recovery per il core; installazione/upgrade già implementati.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-14; AC-76; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Update server/firma, backup-ripristino verificato, matrice completa su patch corrente e documentazione finale di tutti i moduli.",
+    "prs": "1;110;128;203;1286",
+    "todo": "Nessuno nel perimetro 1.0.0 (2/2 criteri implemented); restore reale resta collaudo.",
+    "tests": "AC-14; AC-76: ripristino coerente DB/files/configurazione, reinstallazione, dati storici, storage e ACL su ambiente isolato; accettazione non eseguita.",
     "criteria": "Installazione pulita, aggiornamenti del database preservando i dati, preflight dei requisiti, backup e procedura di ripristino verificata. La disinstallazione deve dichiarare chiaramente se conserva i dati; cancellazione definitiva separata e intenzionale"
   },
   {
@@ -794,12 +794,12 @@
   {
     "id": "JOO-05",
     "area": "JOO",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "138;143",
-    "todo": "Completare piani/query e dataset dei flussi core; report avanzati differiti. Benchmark è verifica, non funzione attestata.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-36; AC-37; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Piani/query e dataset prestazionali reali; report/job completi; nessuna prova300/500 o capacità di hosting certificata.",
+    "prs": "138;143;1286",
+    "todo": "Nessuno nel perimetro software core JOO-05 (2/2 criteri implemented). I requisiti PERF individuali e le misure ambientali restano indipendenti.",
+    "tests": "AC-36; AC-37 e sezione 17.4: profilo 300/500 attivi, mix, p95, errori, query/cache e isolamento su ambiente dichiarato; nessun benchmark reale attestato.",
     "criteria": "Prestazioni: dimensionamento per centinaia di studenti simultanei, elenchi paginati, report indicizzati, elaborazioni lunghe in background e video separati dal traffico applicativo. I dati personali non entrano in cache pubbliche. Applicare requisiti e profilo di collaudo della sezione 17.4; nessuna capacità garantita senza prova sull'ambiente di riferimento dichiarato"
   },
   {
