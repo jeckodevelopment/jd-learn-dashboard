@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-06T22:56:36.756899+00:00",
+  "generatedAt": "2026-12-06T23:50:15.322377+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "4c9d768707cbc02719f519aa7e884354996b9fdf",
-  "progress": 76.77,
-  "developmentProgress": 76.77,
+  "sourceCommit": "4cc91b49f8cb4539104be73d2cc5887ddca41735",
+  "progress": 76.85,
+  "developmentProgress": 76.85,
   "manualAcceptanceProgress": 4.27,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -13,7 +13,7 @@
     "requirements_passed": 0,
     "requirements_failed": 0,
     "coverage_percent": 4.27,
-    "fully_accepted_percent": 0.0
+    "fully_accepted_percent": 0
   },
   "macroareas": [
     {
@@ -21,11 +21,11 @@
       "label": "Catalogo, frontend e navigazione",
       "requirements": 43,
       "weight_percent": 18.38,
-      "development_evidence_floor_percent": 55.35,
+      "development_evidence_floor_percent": 55.81,
       "manual_acceptance_coverage_percent": 6.98,
-      "manual_fully_accepted_percent": 0.0,
+      "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
-      "unverifiable_criteria": 1,
+      "unverifiable_criteria": 0,
       "unassessed_criteria": 64
     },
     {
@@ -34,8 +34,8 @@
       "requirements": 20,
       "weight_percent": 8.55,
       "development_evidence_floor_percent": 98.33,
-      "manual_acceptance_coverage_percent": 0.0,
-      "manual_fully_accepted_percent": 0.0,
+      "manual_acceptance_coverage_percent": 0,
+      "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
       "unverifiable_criteria": 1,
       "unassessed_criteria": 0
@@ -47,7 +47,7 @@
       "weight_percent": 8.12,
       "development_evidence_floor_percent": 92.11,
       "manual_acceptance_coverage_percent": 5.26,
-      "manual_fully_accepted_percent": 0.0,
+      "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
       "unverifiable_criteria": 4,
       "unassessed_criteria": 0
@@ -58,8 +58,8 @@
       "requirements": 18,
       "weight_percent": 7.69,
       "development_evidence_floor_percent": 79.07,
-      "manual_acceptance_coverage_percent": 0.0,
-      "manual_fully_accepted_percent": 0.0,
+      "manual_acceptance_coverage_percent": 0,
+      "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
       "unverifiable_criteria": 14,
       "unassessed_criteria": 0
@@ -71,7 +71,7 @@
       "weight_percent": 7.26,
       "development_evidence_floor_percent": 97.06,
       "manual_acceptance_coverage_percent": 17.65,
-      "manual_fully_accepted_percent": 0.0,
+      "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
       "unverifiable_criteria": 1,
       "unassessed_criteria": 0
@@ -83,7 +83,7 @@
       "weight_percent": 5.56,
       "development_evidence_floor_percent": 96.15,
       "manual_acceptance_coverage_percent": 15.38,
-      "manual_fully_accepted_percent": 0.0,
+      "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
       "unverifiable_criteria": 1,
       "unassessed_criteria": 0
@@ -95,7 +95,7 @@
       "weight_percent": 16.24,
       "development_evidence_floor_percent": 86.18,
       "manual_acceptance_coverage_percent": 2.63,
-      "manual_fully_accepted_percent": 0.0,
+      "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
       "unverifiable_criteria": 13,
       "unassessed_criteria": 0
@@ -106,8 +106,8 @@
       "requirements": 51,
       "weight_percent": 21.79,
       "development_evidence_floor_percent": 68.02,
-      "manual_acceptance_coverage_percent": 0.0,
-      "manual_fully_accepted_percent": 0.0,
+      "manual_acceptance_coverage_percent": 0,
+      "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
       "unverifiable_criteria": 55,
       "unassessed_criteria": 0
@@ -118,8 +118,8 @@
       "requirements": 15,
       "weight_percent": 6.41,
       "development_evidence_floor_percent": 53.33,
-      "manual_acceptance_coverage_percent": 0.0,
-      "manual_fully_accepted_percent": 0.0,
+      "manual_acceptance_coverage_percent": 0,
+      "manual_fully_accepted_percent": 0,
       "missing_criteria": 5,
       "unverifiable_criteria": 24,
       "unassessed_criteria": 0
@@ -135,6 +135,25 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1314,
+      "title": "fix(UI-08): adotta gli indicatori di stato nelle viste native",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1314",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-06T23:49:46Z",
+      "mergedAt": "2026-12-06T23:49:44Z",
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "d04af6245430896116b707e43e8219eddad15507",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47717883845"
+      }
+    },
     {
       "number": 1312,
       "title": "Visual-01: design system condiviso per il frontend nativo",
@@ -207,9 +226,9 @@
       "milestone": "1.0.0",
       "headSha": "b98584142f57a1dc47e47d796bcd8049eb65b058",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47694514150"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -227,9 +246,9 @@
       "milestone": "1.0.0",
       "headSha": "3567c00e276f3d0f615edbfdbbf2043f0d5c6f49",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47694547017"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -246,9 +265,9 @@
       "milestone": "1.0.0",
       "headSha": "75b105c041d00c99fd7660634784c6d5443b3888",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47693296270"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1665,26 +1684,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1228,
-      "title": "CERT-G: diagnose certificate integrity and reuse individual recovery",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1228",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-03T22:11:18Z",
-      "mergedAt": "2026-12-03T22:11:15Z",
-      "labels": [
-        "enhancement",
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "3a02f96acc3a1d55a00dea713f34be54f1040f4a",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1727,9 +1726,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.73.11-dev",
-    "createdAt": "2026-12-06T22:04:21Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47707019951/artifacts/16011349904"
+    "name": "JD-Learn-0.73.12-dev",
+    "createdAt": "2026-12-06T23:48:50Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47717883845/artifacts/16015583518"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

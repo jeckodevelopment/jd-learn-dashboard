@@ -1,8 +1,32 @@
 {
   "schema": 1,
   "baselineAt": "2026-11-17T22:28:02.217447+00:00",
-  "generatedAt": "2026-12-06T22:56:36.756899+00:00",
+  "generatedAt": "2026-12-06T23:50:15.322377+00:00",
   "events": [
+    {
+      "type": "requirement_changed",
+      "at": "2026-12-06T23:50:15.322377+00:00",
+      "commit": "4cc91b49f8cb4539104be73d2cc5887ddca41735",
+      "id": "UI-08",
+      "from": "Parziale",
+      "to": "Completata"
+    },
+    {
+      "type": "pr_merged",
+      "at": "2026-12-06T23:49:44Z",
+      "commit": "4cc91b49f8cb4539104be73d2cc5887ddca41735",
+      "number": 1314,
+      "title": "fix(UI-08): adotta gli indicatori di stato nelle viste native",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1314"
+    },
+    {
+      "type": "estimate_changed",
+      "at": "2026-12-06T23:50:15.322377+00:00",
+      "commit": "4cc91b49f8cb4539104be73d2cc5887ddca41735",
+      "from": 76.77,
+      "to": 76.85,
+      "asOf": "2026-12-03"
+    },
     {
       "type": "requirement_added",
       "at": "2026-12-06T22:56:36.756899+00:00",
@@ -1558,30 +1582,6 @@
       "id": "HTTP-06",
       "from": "Parziale",
       "to": "Completata"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-12-05T01:43:02Z",
-      "commit": "1ef370fbc1c6a03e46a5e4386d5b0ebef8f9505e",
-      "number": 1257,
-      "title": "HTTP-01–06: reconcile all 22 implementation criteria",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1257"
-    },
-    {
-      "type": "estimate_changed",
-      "at": "2026-12-05T01:43:25.537015+00:00",
-      "commit": "1ef370fbc1c6a03e46a5e4386d5b0ebef8f9505e",
-      "from": 69.13,
-      "to": 71.23,
-      "asOf": "2026-12-03"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-12-05T00:57:31Z",
-      "commit": "e39bb19fcd982871352918f71bca0623f6ae829a",
-      "number": 1256,
-      "title": "HTTP-01–06: unified MVC contract closure and HTTP regression matrix",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1256"
     }
   ]
 }
