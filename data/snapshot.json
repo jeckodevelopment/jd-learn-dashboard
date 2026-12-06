@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-06T19:14:40.203467+00:00",
+  "generatedAt": "2026-12-06T19:40:57.482460+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "e00e1c92dcc89061d3ce922572a4d648f426f4fa",
+  "sourceCommit": "87e944e7bc4836c416dc89324fd9ddd27a6dd320",
   "progress": 83.1,
   "developmentProgress": 83.1,
   "manualAcceptanceProgress": 4.67,
@@ -129,8 +129,8 @@
   "progressBasis": "Criterion-based evidence floor with equal weight per in-scope requirement; unverifiable and unassessed criteria count as zero. Manual acceptance is calculated independently from REQUIREMENTS_STATUS.csv.",
   "counts": {
     "requirements": 249,
-    "prOpen": 1,
-    "issuesOpen": 5,
+    "prOpen": 2,
+    "issuesOpen": 2,
     "p0": 0,
     "p1": 1
   },
@@ -140,18 +140,56 @@
       "title": "feat(CORE-04/05/06): complete native ACL, template and language integration",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1306",
       "status": "open",
-      "draft": true,
-      "updated": "2026-12-06T19:14:04Z",
+      "draft": false,
+      "updated": "2026-12-06T19:39:37Z",
       "mergedAt": null,
       "labels": [
         "P1"
       ],
       "milestone": "1.0.0",
-      "headSha": "1c3d51097ca2db74b6d9e936a70a42778a9bc0d3",
+      "headSha": "47bb7466a5028adb05adaa104aa196e278ca065f",
       "ci": {
         "status": "in_progress",
         "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47690171809"
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47692800138"
+      }
+    },
+    {
+      "number": 1309,
+      "title": "P2: guida la prima configurazione delle attività pianificate",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1309",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-06T19:31:41Z",
+      "mergedAt": null,
+      "labels": [
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "3b7c0420bee3f1dc51b294b79b0a312fbdd43d37",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47691996994"
+      }
+    },
+    {
+      "number": 1308,
+      "title": "P2: migliora la leggibilità e i pannelli della Diagnostica",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1308",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-06T19:40:38Z",
+      "mergedAt": "2026-12-06T19:40:36Z",
+      "labels": [
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "8b9074e42352414e5680b318fb3df772b9ff560d",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47692085255"
       }
     },
     {
@@ -168,8 +206,8 @@
       "milestone": "1.0.0",
       "headSha": "1dd98db261e73ea1b2ea87465758087b3e566270",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
+        "status": "completed",
+        "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47690209992"
       }
     },
@@ -206,9 +244,9 @@
       "milestone": "1.0.0",
       "headSha": "41ce24b999120472ffa7fb96549586dc6fd7e6c9",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47680432050"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -225,9 +263,9 @@
       "milestone": "1.0.0",
       "headSha": "bdde6feb41cb660d4b193fc3e9f083468bf1f4f8",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47677534896"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1686,37 +1724,9 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1220,
-      "title": "CERT-03: verify localized certificate layout",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1220",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-03T20:28:50Z",
-      "mergedAt": "2026-12-03T20:28:47Z",
-      "labels": [
-        "P0"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "5bfd2635de903dd648f322d932f5fb824b522748",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
-    {
-      "number": 1305,
-      "title": "Diagnostica: rendere evidente l’accordion delle verifiche e mostrare l’esito di ogni controllo",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1305",
-      "priority": "Non assegnata",
-      "labels": [],
-      "updated": "2026-12-06T18:50:01Z",
-      "milestone": null
-    },
     {
       "number": 1304,
       "title": "Attività pianificate: guidare la prima configurazione di JD Learn",
@@ -1724,24 +1734,6 @@
       "priority": "Non assegnata",
       "labels": [],
       "updated": "2026-12-06T18:50:00Z",
-      "milestone": null
-    },
-    {
-      "number": 1303,
-      "title": "Diagnostica: rendere richiudibile il recupero massivo degli attestati e allineare i campi",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1303",
-      "priority": "Non assegnata",
-      "labels": [],
-      "updated": "2026-12-06T18:50:00Z",
-      "milestone": null
-    },
-    {
-      "number": 1301,
-      "title": "Diagnostica: rendere leggibili le procedure sicure per operazioni critiche",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1301",
-      "priority": "Non assegnata",
-      "labels": [],
-      "updated": "2026-12-06T18:49:58Z",
       "milestone": null
     },
     {
@@ -1783,9 +1775,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.73.6-dev",
-    "createdAt": "2026-12-06T19:13:56Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47689351849/artifacts/16003499676"
+    "name": "JD-Learn-0.73.7-dev",
+    "createdAt": "2026-12-06T19:39:44Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47692085255/artifacts/16005892000"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
