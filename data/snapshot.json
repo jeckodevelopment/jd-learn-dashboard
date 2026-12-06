@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-06T19:59:16.978608+00:00",
+  "generatedAt": "2026-12-06T20:06:02.923955+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "ff08e4a87b6caf51df7b964c9d7a6d110c2e9dfc",
+  "sourceCommit": "cba89221e6bb130784c93077a732c51d6d2f81d5",
   "progress": 83.1,
   "developmentProgress": 83.1,
   "manualAcceptanceProgress": 4.67,
@@ -129,8 +129,8 @@
   "progressBasis": "Criterion-based evidence floor with equal weight per in-scope requirement; unverifiable and unassessed criteria count as zero. Manual acceptance is calculated independently from REQUIREMENTS_STATUS.csv.",
   "counts": {
     "requirements": 249,
-    "prOpen": 2,
-    "issuesOpen": 2,
+    "prOpen": 1,
+    "issuesOpen": 1,
     "p0": 0,
     "p1": 1
   },
@@ -141,35 +141,35 @@
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1311",
       "status": "open",
       "draft": true,
-      "updated": "2026-12-06T19:59:03Z",
+      "updated": "2026-12-06T20:04:56Z",
       "mergedAt": null,
       "labels": [
         "P1"
       ],
       "milestone": "1.0.0",
-      "headSha": "793efe322540941cea790a165eb163b756b6a743",
+      "headSha": "45c74422ce3ea2a834a24dfaac8f646a26db14c7",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47694738818"
+        "status": "completed",
+        "conclusion": "failure",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47695367191"
       }
     },
     {
       "number": 1309,
       "title": "P2: guida la prima configurazione delle attività pianificate",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1309",
-      "status": "open",
+      "status": "merged",
       "draft": false,
-      "updated": "2026-12-06T19:56:42Z",
-      "mergedAt": null,
+      "updated": "2026-12-06T20:05:44Z",
+      "mergedAt": "2026-12-06T20:05:41Z",
       "labels": [
         "P2"
       ],
       "milestone": "1.0.0",
       "headSha": "b98584142f57a1dc47e47d796bcd8049eb65b058",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
+        "status": "completed",
+        "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47694514150"
       }
     },
@@ -264,9 +264,9 @@
       "milestone": "1.0.0",
       "headSha": "7a1019b7c6ccb66a7caff80a83f750917249f9bc",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47684946312"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1704,38 +1704,9 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1225,
-      "title": "docs: reconcile CERT-03 verification evidence",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1225",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-03T21:23:54Z",
-      "mergedAt": "2026-12-03T21:23:51Z",
-      "labels": [
-        "documentation",
-        "P0"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "cfd6347c7c00365c458824736ea22afb84f4ed87",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
-    {
-      "number": 1304,
-      "title": "Attività pianificate: guidare la prima configurazione di JD Learn",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1304",
-      "priority": "Non assegnata",
-      "labels": [],
-      "updated": "2026-12-06T18:50:00Z",
-      "milestone": null
-    },
     {
       "number": 1174,
       "title": "[P1] CORE-13: My courses loses originating Joomla menu context from learning dashboard",
@@ -1775,9 +1746,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.73.8-dev",
-    "createdAt": "2026-12-06T19:54:12Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47693510511/artifacts/16006885009"
+    "name": "JD-Learn-0.73.9-dev",
+    "createdAt": "2026-12-06T20:04:13Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47694514150/artifacts/16006786890"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
