@@ -1,8 +1,48 @@
 {
   "schema": 1,
   "baselineAt": "2026-11-17T22:28:02.217447+00:00",
-  "generatedAt": "2026-12-06T14:16:40.554879+00:00",
+  "generatedAt": "2026-12-06T14:53:34.825902+00:00",
   "events": [
+    {
+      "type": "requirement_changed",
+      "at": "2026-12-06T14:53:34.825902+00:00",
+      "commit": "a9ecc93e079e3e637671724cd1c1d121c030efc3",
+      "id": "MAIL-01",
+      "from": "Parziale",
+      "to": "Completata"
+    },
+    {
+      "type": "requirement_changed",
+      "at": "2026-12-06T14:53:34.825902+00:00",
+      "commit": "a9ecc93e079e3e637671724cd1c1d121c030efc3",
+      "id": "MAIL-02",
+      "from": "Parziale",
+      "to": "Completata"
+    },
+    {
+      "type": "requirement_changed",
+      "at": "2026-12-06T14:53:34.825902+00:00",
+      "commit": "a9ecc93e079e3e637671724cd1c1d121c030efc3",
+      "id": "MAIL-03",
+      "from": "Parziale",
+      "to": "Completata"
+    },
+    {
+      "type": "pr_merged",
+      "at": "2026-12-06T14:53:08Z",
+      "commit": "a9ecc93e079e3e637671724cd1c1d121c030efc3",
+      "number": 1291,
+      "title": "fix(mail): chiusura implementativa MAIL-01, MAIL-02 e MAIL-03",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1291"
+    },
+    {
+      "type": "estimate_changed",
+      "at": "2026-12-06T14:53:34.825902+00:00",
+      "commit": "a9ecc93e079e3e637671724cd1c1d121c030efc3",
+      "from": 80.06,
+      "to": 80.61,
+      "asOf": "2026-12-03"
+    },
     {
       "type": "pr_merged",
       "at": "2026-12-06T14:16:18Z",
@@ -1562,46 +1602,6 @@
       "number": 1216,
       "title": "CERT-03: verify native certificate HTTP download contract",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1216"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-12-03T18:01:26Z",
-      "commit": "4953f832d185c876b016b415a649e75d1d789f42",
-      "number": 1215,
-      "title": "CERT-03: fail closed on protected PDF download errors",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1215"
-    },
-    {
-      "type": "requirement_changed",
-      "at": "2026-12-03T17:19:37.532870+00:00",
-      "commit": "4b5c781163fc5a5b2dae8eb6cc40c5ad1102f9b2",
-      "id": "CERT-02",
-      "from": "Parziale",
-      "to": "Completata"
-    },
-    {
-      "type": "requirement_changed",
-      "at": "2026-12-03T17:19:37.532870+00:00",
-      "commit": "4b5c781163fc5a5b2dae8eb6cc40c5ad1102f9b2",
-      "id": "CERT-04",
-      "from": "Parziale",
-      "to": "Completata"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-12-03T17:19:09Z",
-      "commit": "4b5c781163fc5a5b2dae8eb6cc40c5ad1102f9b2",
-      "number": 1214,
-      "title": "CERT-02 / CERT-04: reconcile verified implementation and close core requirements",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1214"
-    },
-    {
-      "type": "estimate_changed",
-      "at": "2026-12-03T17:19:37.532870+00:00",
-      "commit": "4b5c781163fc5a5b2dae8eb6cc40c5ad1102f9b2",
-      "from": 67.1,
-      "to": 67.57,
-      "asOf": "2026-12-03"
     }
   ]
 }

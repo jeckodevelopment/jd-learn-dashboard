@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-06T14:16:40.554879+00:00",
+  "generatedAt": "2026-12-06T14:53:34.825902+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "34559b04b7bbf5988c3817a8648d1d3ab4308b5b",
-  "progress": 80.06,
-  "developmentProgress": 80.06,
+  "sourceCommit": "a9ecc93e079e3e637671724cd1c1d121c030efc3",
+  "progress": 80.61,
+  "developmentProgress": 80.61,
   "manualAcceptanceProgress": 4.67,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -81,11 +81,11 @@
       "label": "Email e notifiche",
       "requirements": 13,
       "weight_percent": 6.07,
-      "development_evidence_floor_percent": 76.92,
+      "development_evidence_floor_percent": 85.9,
       "manual_acceptance_coverage_percent": 15.38,
       "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
-      "unverifiable_criteria": 7,
+      "unverifiable_criteria": 4,
       "unassessed_criteria": 0
     },
     {
@@ -136,6 +136,25 @@
   },
   "prs": [
     {
+      "number": 1291,
+      "title": "fix(mail): chiusura implementativa MAIL-01, MAIL-02 e MAIL-03",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1291",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-06T14:53:10Z",
+      "mergedAt": "2026-12-06T14:53:08Z",
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "e1ecde30fc06312845adab588a31c13c1527cb86",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47662627042"
+      }
+    },
+    {
       "number": 1290,
       "title": "Docs: reconcile VID-07/08 CI and package evidence",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1290",
@@ -150,9 +169,9 @@
       "milestone": "1.0.0",
       "headSha": "005b575d6e65efdd19d0c585ae16e1e6df4ac2ed",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47659818613"
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47659875880"
       }
     },
     {
@@ -228,9 +247,9 @@
       "milestone": "1.0.0",
       "headSha": "728363efd05c4bb025509b12e16d6a4dc78f244c",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47592590188"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1669,25 +1688,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1212,
-      "title": "CERT-02 / CERT-04: verify atomic issuance from quiz review",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1212",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-03T16:51:19Z",
-      "mergedAt": "2026-12-03T16:51:16Z",
-      "labels": [
-        "P0"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "fb974ea16358ed74293799fada6e59764d04b711",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1730,9 +1730,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.73.0-dev",
-    "createdAt": "2026-12-06T14:14:09Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47659063379/artifacts/15992016944"
+    "name": "JD-Learn-0.73.1-dev",
+    "createdAt": "2026-12-06T14:49:53Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47662627042/artifacts/15993755583"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
