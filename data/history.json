@@ -1,8 +1,24 @@
 {
   "schema": 1,
   "baselineAt": "2026-11-17T22:28:02.217447+00:00",
-  "generatedAt": "2026-12-06T19:40:57.482460+00:00",
+  "generatedAt": "2026-12-06T19:54:50.360963+00:00",
   "events": [
+    {
+      "type": "requirement_changed",
+      "at": "2026-12-06T19:54:50.360963+00:00",
+      "commit": "ad32b2d0e338eb984287f4a9faf8d2afb3609a51",
+      "id": "CORE-04",
+      "from": "Parziale",
+      "to": "Completata"
+    },
+    {
+      "type": "pr_merged",
+      "at": "2026-12-06T19:54:30Z",
+      "commit": "ad32b2d0e338eb984287f4a9faf8d2afb3609a51",
+      "number": 1306,
+      "title": "feat(CORE-04/05/06): complete native ACL, template and language integration",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1306"
+    },
     {
       "type": "pr_merged",
       "at": "2026-12-06T19:40:36Z",
@@ -1586,22 +1602,6 @@
       "number": 1237,
       "title": "CERT-I: fix recovery job detail and cover diagnostics HTTP",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1237"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-12-04T14:51:52Z",
-      "commit": "c910e853fe25e28f044a98654ffef893777adbf5",
-      "number": 1236,
-      "title": "CERT-I: verify historical resource failure and coordinated restore",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1236"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-12-04T13:47:27Z",
-      "commit": "78380d4f8ac9b5f79f8788f54eebe4f1432fe63d",
-      "number": 1235,
-      "title": "CERT-I: verify recovery after Joomla secret change",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1235"
     }
   ]
 }
