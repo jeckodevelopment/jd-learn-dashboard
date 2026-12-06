@@ -1,8 +1,32 @@
 {
   "schema": 1,
   "baselineAt": "2026-11-17T22:28:02.217447+00:00",
-  "generatedAt": "2026-12-06T00:33:47.097119+00:00",
+  "generatedAt": "2026-12-06T00:49:59.366703+00:00",
   "events": [
+    {
+      "type": "requirement_changed",
+      "at": "2026-12-06T00:49:59.366703+00:00",
+      "commit": "41aedddcfe40056c3ed1b64e88e8c9c74cee30f4",
+      "id": "CERT-01",
+      "from": "Parziale",
+      "to": "Completata"
+    },
+    {
+      "type": "requirement_changed",
+      "at": "2026-12-06T00:49:59.366703+00:00",
+      "commit": "41aedddcfe40056c3ed1b64e88e8c9c74cee30f4",
+      "id": "CERT-05",
+      "from": "Parziale",
+      "to": "Completata"
+    },
+    {
+      "type": "pr_merged",
+      "at": "2026-12-06T00:49:33Z",
+      "commit": "41aedddcfe40056c3ed1b64e88e8c9c74cee30f4",
+      "number": 1285,
+      "title": "CERT-01 / CERT-05: reconcile completed core implementation",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1285"
+    },
     {
       "type": "requirement_changed",
       "at": "2026-12-06T00:33:47.097119+00:00",
@@ -1578,30 +1602,6 @@
       "number": 1199,
       "title": "CORE-20: display and sort native teacher category and access metadata",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1199"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-12-02T20:23:46Z",
-      "commit": "ed0d05da0a1150b3069cf194a25de02e143ac08b",
-      "number": 1198,
-      "title": "CORE-20: add native category and access filters to teacher administration",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1198"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-12-02T19:22:13Z",
-      "commit": "97f8e46ef196d5764e117bd962b806f8db4aacf6",
-      "number": 1197,
-      "title": "CORE-20: complete native pathway lifecycle state filters",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1197"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-12-02T18:18:35Z",
-      "commit": "45cc26849bc35cb1ab85221742960c438a258b1b",
-      "number": 1196,
-      "title": "fix(admin): normalize communications audit pagination (CORE-20)",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1196"
     }
   ]
 }
