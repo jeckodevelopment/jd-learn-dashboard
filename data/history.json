@@ -1,8 +1,32 @@
 {
   "schema": 1,
   "baselineAt": "2026-11-17T22:28:02.217447+00:00",
-  "generatedAt": "2026-12-07T02:05:48.167077+00:00",
+  "generatedAt": "2026-12-07T02:49:35.239245+00:00",
   "events": [
+    {
+      "type": "requirement_changed",
+      "at": "2026-12-07T02:49:35.239245+00:00",
+      "commit": "5d5fd9ce8111c8178fbdbdc3f9d07f6effa5eaa6",
+      "id": "UI-17",
+      "from": "Non iniziata",
+      "to": "Completata"
+    },
+    {
+      "type": "pr_merged",
+      "at": "2026-12-07T02:49:12Z",
+      "commit": "5d5fd9ce8111c8178fbdbdc3f9d07f6effa5eaa6",
+      "number": 1318,
+      "title": "Visual-05: complete native quiz presentation and UI-17 reconciliation",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1318"
+    },
+    {
+      "type": "estimate_changed",
+      "at": "2026-12-07T02:49:35.239245+00:00",
+      "commit": "5d5fd9ce8111c8178fbdbdc3f9d07f6effa5eaa6",
+      "from": 80.27,
+      "to": 80.7,
+      "asOf": "2026-12-03"
+    },
     {
       "type": "requirement_changed",
       "at": "2026-12-07T02:05:48.167077+00:00",
@@ -1558,30 +1582,6 @@
       "number": 1262,
       "title": "NOT-01/02: chiusura implementativa notifiche e outbox 1.0.0",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1262"
-    },
-    {
-      "type": "estimate_changed",
-      "at": "2026-12-05T11:45:09.860136+00:00",
-      "commit": "6df61e1cb7e6b631008065885b3678795c759966",
-      "from": 71.97,
-      "to": 72.32,
-      "asOf": "2026-12-03"
-    },
-    {
-      "type": "requirement_changed",
-      "at": "2026-12-05T03:27:03.628902+00:00",
-      "commit": "d0dd3ebb1599431dd64a1a141af7a66b51439047",
-      "id": "PBASE-04",
-      "from": "Parziale",
-      "to": "Completata"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-12-05T03:26:35Z",
-      "commit": "d0dd3ebb1599431dd64a1a141af7a66b51439047",
-      "number": 1261,
-      "title": "PBASE-04: close bundled provider lifecycle and test coverage",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1261"
     }
   ]
 }
