@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-07T16:21:46.827879+00:00",
+  "generatedAt": "2026-12-07T16:41:25.149686+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "0e0af8faa0a32c16642a23f21ec35770e3cbaee5",
-  "progress": 84.55,
-  "developmentProgress": 84.55,
+  "sourceCommit": "cd31e4d84d581a99c866701d4e26d67b7ffcbe5f",
+  "progress": 84.97,
+  "developmentProgress": 84.97,
   "manualAcceptanceProgress": 4.27,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -21,12 +21,12 @@
       "label": "Catalogo, frontend e navigazione",
       "requirements": 43,
       "weight_percent": 18.38,
-      "development_evidence_floor_percent": 97.67,
+      "development_evidence_floor_percent": 100,
       "manual_acceptance_coverage_percent": 6.98,
       "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
-      "unassessed_criteria": 4
+      "unassessed_criteria": 0
     },
     {
       "id": "authoring",
@@ -136,12 +136,31 @@
   },
   "prs": [
     {
+      "number": 1322,
+      "title": "Visual-09: responsive, accessibilità e regressioni frontend UI-27",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1322",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-07T16:40:58Z",
+      "mergedAt": "2026-12-07T16:40:56Z",
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "353f22575ca60d3da5840c70a6acab154033b3f9",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47867654683"
+      }
+    },
+    {
       "number": 1321,
       "title": "Visual-08: revoca consenso e consolidamento frontend UI-25–UI-26",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1321",
       "status": "merged",
       "draft": false,
-      "updated": "2026-12-07T16:21:24Z",
+      "updated": "2026-12-07T16:22:00Z",
       "mergedAt": "2026-12-07T16:21:21Z",
       "labels": [
         "P1"
@@ -151,7 +170,7 @@
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47863792927"
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47865540424"
       }
     },
     {
@@ -225,9 +244,9 @@
       "milestone": "1.0.0",
       "headSha": "08ab23c3e8bdcc2a215ffe3db5afd64b1c11a289",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47732342638"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1662,25 +1681,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1236,
-      "title": "CERT-I: verify historical resource failure and coordinated restore",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1236",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-04T14:51:54Z",
-      "mergedAt": "2026-12-04T14:51:52Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "a4cbb8794fa8b3fef0b4116277e4bb31e57589da",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1723,9 +1723,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.73.19-dev",
-    "createdAt": "2026-12-07T16:19:43Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47863792927/artifacts/16077824902"
+    "name": "JD-Learn-0.73.20-dev",
+    "createdAt": "2026-12-07T16:39:41Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47867654683/artifacts/16081988624"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
