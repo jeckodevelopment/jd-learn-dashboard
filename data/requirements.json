@@ -992,12 +992,12 @@
   {
     "id": "CORE-18",
     "area": "CORE",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
     "prs": "288;291;295;297;299;300;307;313;315;317;319;321;323;325;327;332;338;349;350;354;355;356;357;358;360;361;366;367;373;376;364;375;395;397;399;401;424;474;545;548;551;555;1040;1041",
-    "todo": "Completare gli eventi e le preferenze approvati ancora non collegati; eseguire la verifica SMTP/upgrade della redazione errori e completare retention/audit secondo MAIL-10. Le richieste pending sono aggiunte dalla PR #366, ma approvazione/rifiuto con promozione a iscrizione e relative notifiche sono implementati e integrati in #367; restano verifiche manuali, altri eventi MAIL-G/H, retention e audit generale. MAIL-G primo incremento docente (#376) integrato, collaudo SMTP pendente; restano notifiche nuova lezione, aggiornamenti didattici, avvisi ai responsabili e prova SMTP. Nuove lezioni pianificate: primo incremento #397; restano modifiche didattiche significative e avvisi ai responsabili. Resta avviso ai responsabili delle richieste e collaudo email Joomla/SMTP; MAIL-03 integrazione #399 ancora da accettare. MAIL-G notifiche ai responsabili #401 implementate; restano QA sul sito e scenari limite.",
-    "tests": "Collaudare su Joomla/SMTP il dispatch, errori e retry; verificare migrazione di righe legacy, assenza di dettagli nell’output audit, ACL, upgrade e conservazione delle righe e degli stati. Riprovare installazione Joomla 6.2.0 sull'ambiente utente dopo #373 con template esistenti e dati conservati. Verificare su Joomla 6.2.0 notifica docente e SMTP, revoca account e preferenze; l'installazione della precedente 0.56.20-dev è stata confermata dall'utente.",
+    "todo": "Nessuno nel perimetro software approvato 1.0.0. Gli eventi e le preferenze MAIL approvati sono collegati; il trasporto SMTP reale, i modelli personalizzati e le policy operative sono collaudo separato.",
+    "tests": "Collaudare su Joomla/SMTP il dispatch degli eventi approvati, modelli personalizzati IT/EN, errori e retry, preferenze, migrazione di template legacy, ACL e audit; verificare Scheduler/cron e policy di retention del sito. AC-13/24/57 in attesa.",
     "criteria": "Posta e Mail Templates; Mailer e configurazione SMTP Joomla; template LMS registrati nel sistema Mail Templates, traducibili e con variabili documentate"
   },
   {
@@ -1025,23 +1025,23 @@
   {
     "id": "CORE-21",
     "area": "CORE",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
     "prs": "93;190;1032;1038;1043;1064",
-    "todo": "Completare cache metadati e invalidazione multilivello dei flussi core non coperti.",
-    "tests": "Collaudo manuale Joomla non eseguito; testare proxy/CDN, reverse proxy e separazione tra sessioni su hosting reale. Resta distinta l'implementazione della cache metadata/invalidation multilivello non coperta.",
+    "todo": "Nessuno nel perimetro software approvato 1.0.0.",
+    "tests": "Collaudare sul Joomla di destinazione con proxy/CDN e reverse proxy effettivi, guest e due account; verificare header private/no-store, noindex e assenza di contenuti incrociati. AC-38/75 in attesa.",
     "criteria": "Asset, cache e sessione; Web Asset Manager, sessione/token e caching Joomla; cache privata o disabilitata sulle viste personali"
   },
   {
     "id": "CORE-22",
     "area": "CORE",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
     "prs": "1;110;128;203;236;243;249",
-    "todo": "Update server e pipeline implementati; restano test updater Joomla, upgrade dati persistenti, recovery, firma non dichiarata implementata.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-14; AC-76; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Update server/firma, backup-ripristino verificato, matrice completa su patch corrente e documentazione finale di tutti i moduli.",
+    "todo": "Nessuno nel perimetro software approvato 1.0.0. Package, manifest, update server, pipeline release e procedure di recovery sono presenti; l’esecuzione di upgrade/restore su hosting reale è accettazione manuale.",
+    "tests": "Eseguire e registrare AC-14/76 su Joomla candidato: rilevamento e upgrade nativo dell’intero package con dati/configurazioni/plug-in persistenti, casi di feed/ZIP non disponibili o incompatibili, backup e ripristino in ambiente isolato. Collaudo update server e recovery su hosting variabili ancora in attesa.",
     "criteria": "Installazione e aggiornamenti; Manifest, update server, gestione dipendenze e migrazioni supportate; messaggi post-installazione dove necessari"
   },
   {

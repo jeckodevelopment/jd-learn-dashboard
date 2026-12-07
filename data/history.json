@@ -1,8 +1,48 @@
 {
   "schema": 1,
   "baselineAt": "2026-11-17T22:28:02.217447+00:00",
-  "generatedAt": "2026-12-07T21:43:53.799099+00:00",
+  "generatedAt": "2026-12-07T22:48:07.477180+00:00",
   "events": [
+    {
+      "type": "requirement_changed",
+      "at": "2026-12-07T22:48:07.477180+00:00",
+      "commit": "896052d7447c1f262a03b745c13c11fd9ac06ce7",
+      "id": "CORE-18",
+      "from": "Parziale",
+      "to": "Completata"
+    },
+    {
+      "type": "requirement_changed",
+      "at": "2026-12-07T22:48:07.477180+00:00",
+      "commit": "896052d7447c1f262a03b745c13c11fd9ac06ce7",
+      "id": "CORE-21",
+      "from": "Parziale",
+      "to": "Completata"
+    },
+    {
+      "type": "requirement_changed",
+      "at": "2026-12-07T22:48:07.477180+00:00",
+      "commit": "896052d7447c1f262a03b745c13c11fd9ac06ce7",
+      "id": "CORE-22",
+      "from": "Parziale",
+      "to": "Completata"
+    },
+    {
+      "type": "pr_merged",
+      "at": "2026-12-07T22:47:44Z",
+      "commit": "896052d7447c1f262a03b745c13c11fd9ac06ce7",
+      "number": 1328,
+      "title": "CORE-18/21/22: close implementation status separately from manual QA",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1328"
+    },
+    {
+      "type": "estimate_changed",
+      "at": "2026-12-07T22:48:07.477180+00:00",
+      "commit": "896052d7447c1f262a03b745c13c11fd9ac06ce7",
+      "from": 86.26,
+      "to": 86.68,
+      "asOf": "2026-12-03"
+    },
     {
       "type": "requirement_changed",
       "at": "2026-12-07T21:26:06.260294+00:00",
@@ -1542,46 +1582,6 @@
       "id": "MAT-08",
       "from": "Parziale",
       "to": "Completata"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-12-05T18:32:59Z",
-      "commit": "b888cdcb0cf500453e3eeab71cc891bf3afa0725",
-      "number": 1273,
-      "title": "MAT-06/07/08 — chiusura ciclo materiali e riconciliazione MAT-01–05",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1273"
-    },
-    {
-      "type": "estimate_changed",
-      "at": "2026-12-05T18:33:27.058832+00:00",
-      "commit": "b888cdcb0cf500453e3eeab71cc891bf3afa0725",
-      "from": 75,
-      "to": 75.66,
-      "asOf": "2026-12-03"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-12-05T18:07:23Z",
-      "commit": "a521d7dcd5e396208fb73d949c3b5007d3449e7b",
-      "number": 1272,
-      "title": "MAT-04/05 — riconciliazione accesso e consegna protetta dei materiali",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1272"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-12-05T17:40:55Z",
-      "commit": "801d42eb56c5abe6e03032e293dba483aec1780c",
-      "number": 1271,
-      "title": "MAT-01/02/03 — completamento ciclo materiali",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1271"
-    },
-    {
-      "type": "estimate_changed",
-      "at": "2026-12-05T17:41:13.314070+00:00",
-      "commit": "801d42eb56c5abe6e03032e293dba483aec1780c",
-      "from": 74.89,
-      "to": 75,
-      "asOf": "2026-12-03"
     }
   ]
 }

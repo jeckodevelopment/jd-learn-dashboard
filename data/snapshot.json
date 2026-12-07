@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-07T21:43:53.799099+00:00",
+  "generatedAt": "2026-12-07T22:48:07.477180+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "6d582b3ef5b3781e49ac43810fc228c868097a25",
-  "progress": 86.26,
-  "developmentProgress": 86.26,
+  "sourceCommit": "896052d7447c1f262a03b745c13c11fd9ac06ce7",
+  "progress": 86.68,
+  "developmentProgress": 86.68,
   "manualAcceptanceProgress": 4.27,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -13,7 +13,7 @@
     "requirements_passed": 0,
     "requirements_failed": 0,
     "coverage_percent": 4.27,
-    "fully_accepted_percent": 0.0
+    "fully_accepted_percent": 0
   },
   "macroareas": [
     {
@@ -21,9 +21,9 @@
       "label": "Catalogo, frontend e navigazione",
       "requirements": 43,
       "weight_percent": 18.38,
-      "development_evidence_floor_percent": 100.0,
+      "development_evidence_floor_percent": 100,
       "manual_acceptance_coverage_percent": 6.98,
-      "manual_fully_accepted_percent": 0.0,
+      "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -34,8 +34,8 @@
       "requirements": 20,
       "weight_percent": 8.55,
       "development_evidence_floor_percent": 98.33,
-      "manual_acceptance_coverage_percent": 0.0,
-      "manual_fully_accepted_percent": 0.0,
+      "manual_acceptance_coverage_percent": 0,
+      "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
       "unverifiable_criteria": 1,
       "unassessed_criteria": 0
@@ -47,7 +47,7 @@
       "weight_percent": 8.12,
       "development_evidence_floor_percent": 92.11,
       "manual_acceptance_coverage_percent": 5.26,
-      "manual_fully_accepted_percent": 0.0,
+      "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
       "unverifiable_criteria": 4,
       "unassessed_criteria": 0
@@ -58,8 +58,8 @@
       "requirements": 18,
       "weight_percent": 7.69,
       "development_evidence_floor_percent": 79.07,
-      "manual_acceptance_coverage_percent": 0.0,
-      "manual_fully_accepted_percent": 0.0,
+      "manual_acceptance_coverage_percent": 0,
+      "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
       "unverifiable_criteria": 14,
       "unassessed_criteria": 0
@@ -71,7 +71,7 @@
       "weight_percent": 7.26,
       "development_evidence_floor_percent": 97.06,
       "manual_acceptance_coverage_percent": 17.65,
-      "manual_fully_accepted_percent": 0.0,
+      "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
       "unverifiable_criteria": 1,
       "unassessed_criteria": 0
@@ -83,7 +83,7 @@
       "weight_percent": 5.56,
       "development_evidence_floor_percent": 96.15,
       "manual_acceptance_coverage_percent": 15.38,
-      "manual_fully_accepted_percent": 0.0,
+      "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
       "unverifiable_criteria": 1,
       "unassessed_criteria": 0
@@ -93,11 +93,11 @@
       "label": "Joomla, ACL e configurazione",
       "requirements": 38,
       "weight_percent": 16.24,
-      "development_evidence_floor_percent": 94.08,
+      "development_evidence_floor_percent": 96.71,
       "manual_acceptance_coverage_percent": 2.63,
-      "manual_fully_accepted_percent": 0.0,
+      "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
-      "unverifiable_criteria": 7,
+      "unverifiable_criteria": 5,
       "unassessed_criteria": 0
     },
     {
@@ -106,8 +106,8 @@
       "requirements": 51,
       "weight_percent": 21.79,
       "development_evidence_floor_percent": 68.02,
-      "manual_acceptance_coverage_percent": 0.0,
-      "manual_fully_accepted_percent": 0.0,
+      "manual_acceptance_coverage_percent": 0,
+      "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
       "unverifiable_criteria": 55,
       "unassessed_criteria": 0
@@ -118,8 +118,8 @@
       "requirements": 15,
       "weight_percent": 6.41,
       "development_evidence_floor_percent": 53.33,
-      "manual_acceptance_coverage_percent": 0.0,
-      "manual_fully_accepted_percent": 0.0,
+      "manual_acceptance_coverage_percent": 0,
+      "manual_fully_accepted_percent": 0,
       "missing_criteria": 5,
       "unverifiable_criteria": 24,
       "unassessed_criteria": 0
@@ -135,6 +135,26 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1328,
+      "title": "CORE-18/21/22: close implementation status separately from manual QA",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1328",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-07T22:47:47Z",
+      "mergedAt": "2026-12-07T22:47:44Z",
+      "labels": [
+        "documentation",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "7e056df400ac71f8279cf305684eb309b7e1d61f",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47936400156"
+      }
+    },
     {
       "number": 1327,
       "title": "CORE-18/20/21/12: riconciliazione software e chiusura CORE-20",
@@ -1660,25 +1680,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1243,
-      "title": "CORE-23: public versioned Joomla course transition event contract",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1243",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-04T20:47:31Z",
-      "mergedAt": "2026-12-04T20:47:28Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "8d9f444c96506f292a7d57eea46e0a06868f37d3",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1722,8 +1723,8 @@
   },
   "package": {
     "name": "JD-Learn-0.73.21-dev",
-    "createdAt": "2026-12-07T21:24:52Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47921075143/artifacts/16105727091"
+    "createdAt": "2026-12-07T22:46:25Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47936400149/artifacts/16111143569"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
