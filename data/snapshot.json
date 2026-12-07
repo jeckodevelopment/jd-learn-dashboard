@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-07T16:41:25.149686+00:00",
+  "generatedAt": "2026-12-07T17:28:24.883923+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "cd31e4d84d581a99c866701d4e26d67b7ffcbe5f",
-  "progress": 84.97,
-  "developmentProgress": 84.97,
+  "sourceCommit": "69c0d910d0693a1bd2104966a9eea1247f826fc6",
+  "progress": 85.4,
+  "developmentProgress": 85.4,
   "manualAcceptanceProgress": 4.27,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -93,11 +93,11 @@
       "label": "Joomla, ACL e configurazione",
       "requirements": 38,
       "weight_percent": 16.24,
-      "development_evidence_floor_percent": 86.18,
+      "development_evidence_floor_percent": 88.82,
       "manual_acceptance_coverage_percent": 2.63,
       "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
-      "unverifiable_criteria": 13,
+      "unverifiable_criteria": 11,
       "unassessed_criteria": 0
     },
     {
@@ -136,12 +136,31 @@
   },
   "prs": [
     {
+      "number": 1323,
+      "title": "CORE-07/08: completamento multilingua e privacy Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1323",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-07T17:28:02Z",
+      "mergedAt": "2026-12-07T17:27:59Z",
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "e683bcf96af653aa82da28e2e25157fafc91759d",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47876753076"
+      }
+    },
+    {
       "number": 1322,
       "title": "Visual-09: responsive, accessibilità e regressioni frontend UI-27",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1322",
       "status": "merged",
       "draft": false,
-      "updated": "2026-12-07T16:40:58Z",
+      "updated": "2026-12-07T16:41:49Z",
       "mergedAt": "2026-12-07T16:40:56Z",
       "labels": [
         "P1"
@@ -151,7 +170,7 @@
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47867654683"
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47869650665"
       }
     },
     {
@@ -225,9 +244,9 @@
       "milestone": "1.0.0",
       "headSha": "e3962117b4cb5e34b8a8107b66d535130bea0dfb",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47737241039"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1662,25 +1681,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1237,
-      "title": "CERT-I: fix recovery job detail and cover diagnostics HTTP",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1237",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-04T15:47:29Z",
-      "mergedAt": "2026-12-04T15:47:27Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "784d45bc40c98cb0e3b4e4e48fd5123af834a2a6",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1723,9 +1723,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.73.20-dev",
-    "createdAt": "2026-12-07T16:39:41Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47867654683/artifacts/16081988624"
+    "name": "JD-Learn-0.73.21-dev",
+    "createdAt": "2026-12-07T17:22:40Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47876753076/artifacts/16085192801"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
