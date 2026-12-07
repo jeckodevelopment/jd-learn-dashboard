@@ -1,8 +1,40 @@
 {
   "schema": 1,
   "baselineAt": "2026-11-17T22:28:02.217447+00:00",
-  "generatedAt": "2026-12-07T17:28:24.883923+00:00",
+  "generatedAt": "2026-12-07T18:12:56.258062+00:00",
   "events": [
+    {
+      "type": "requirement_changed",
+      "at": "2026-12-07T18:12:56.258062+00:00",
+      "commit": "d4d5457b5f58be81d17b3ed38452a1c4e2842a54",
+      "id": "CORE-10",
+      "from": "Parziale",
+      "to": "Completata"
+    },
+    {
+      "type": "requirement_changed",
+      "at": "2026-12-07T18:12:56.258062+00:00",
+      "commit": "d4d5457b5f58be81d17b3ed38452a1c4e2842a54",
+      "id": "CORE-11",
+      "from": "Parziale",
+      "to": "Completata"
+    },
+    {
+      "type": "pr_merged",
+      "at": "2026-12-07T18:12:28Z",
+      "commit": "d4d5457b5f58be81d17b3ed38452a1c4e2842a54",
+      "number": 1324,
+      "title": "CORE-10/11: close native fields and content event coverage",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1324"
+    },
+    {
+      "type": "estimate_changed",
+      "at": "2026-12-07T18:12:56.258062+00:00",
+      "commit": "d4d5457b5f58be81d17b3ed38452a1c4e2842a54",
+      "from": 85.4,
+      "to": 85.61,
+      "asOf": "2026-12-03"
+    },
     {
       "type": "requirement_changed",
       "at": "2026-12-07T17:28:24.883923+00:00",
@@ -1550,38 +1582,6 @@
       "from": 73.83,
       "to": 74.89,
       "asOf": "2026-12-03"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-12-05T15:37:03Z",
-      "commit": "8727270ec8874ef4870c8a14fa8a863bee4b0300",
-      "number": 1269,
-      "title": "LIFE-02/03/09: ricollocazione ACL e protezione lifecycle privacy",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1269"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-12-05T14:57:05Z",
-      "commit": "7373c12ca31bda310dd00648458fceb27f230178",
-      "number": 1268,
-      "title": "LES-02/03/04: chiusura implementativa sicurezza link e storage",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1268"
-    },
-    {
-      "type": "requirement_changed",
-      "at": "2026-12-05T14:23:18.887074+00:00",
-      "commit": "f048838eacbc122bc48bf39dd6e9797491ad0379",
-      "id": "EDGE-12",
-      "from": "Parziale",
-      "to": "Completata"
-    },
-    {
-      "type": "requirement_changed",
-      "at": "2026-12-05T14:23:18.887074+00:00",
-      "commit": "f048838eacbc122bc48bf39dd6e9797491ad0379",
-      "id": "EDGE-13",
-      "from": "Parziale",
-      "to": "Completata"
     }
   ]
 }

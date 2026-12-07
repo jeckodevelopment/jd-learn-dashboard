@@ -904,23 +904,23 @@
   {
     "id": "CORE-10",
     "area": "CORE",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "60;65;93;104;169;183;192;266;378;1036;1069;1073;1086;1111;1157;1176;1180",
-    "todo": "Content History conserva e ripristina i valori ripetibili su più righe e mantiene la forma array per i campi configurati come multipli anche con un solo valore. Restano da verificare altri tipi e contesti; gruppi e lingue; autorizzazioni ACL; collaudo Joomla. I campi lezione restano nello snapshot didattico immutabile.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-19; AC-65; AC-122; AC-123; AC-129; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Campi lezione e snapshot didattici pertinenti; ripristino completo dei valori tramite Content History; tutti i tipi/gruppi/lingue/ACL e collaudo completo AC-65/122/123. Contesto e resa editoriale corso già implementati; nuovi controlli0.41 superati nella CI standard42400903346. Collaudare issue #99: voce sidebar, filtro nativo corso/docente/lezione, assenza dei vecchi link nelle liste e accesso negato senza core.manage su com_fields. Restano copertura completa degli altri tipi/plugin e ripristino Content History. Verificare in Joomla che modifiche editoriali successive non riscrivano la versione assegnata e che una nuova pubblicazione acquisisca i valori aggiornati (docs/QA_TESTBOOK.md). Verificare manualmente lo snapshot dei campi corso, il suo aggiornamento solo alla nuova pubblicazione e la conservazione della versione/progressi assegnati; Content History resta residuo. Collaudo Joomla docente da registrare: profilo neutro IT/EN, campi Public/Registered, visibilità per visitatore e utente registrato; la CI non equivale all’accettazione manuale.",
+    "prs": "60;65;93;104;169;183;192;266;378;1036;1069;1073;1086;1111;1157;1176;1180;1324",
+    "todo": "Nessuno: nessun residuo software nel perimetro nativo CORE-10 1.0.0. La gestione dei valori usa i form/plugin/layout Joomla e rispetta permessi, lingua, livello di accesso e snapshot didattico. Restano solo verifiche sul sito reale; non si presume l’accettazione di ogni plugin di terze parti.",
+    "tests": "Eseguire e registrare AC-19; AC-65; AC-122; AC-123; AC-129 secondo docs/QA_TESTBOOK.md: gruppi, ruoli/editor, lingue IT/EN, campi Public/Registered, accesso nativo com_fields, pubblicazione/snapshot e ripristino Content History per corso/docente/percorso. Nessun esito manuale è stato attribuito.",
     "criteria": "Campi personalizzati / com_fields;  Campi e gruppi di campi nativi per corsi, lezioni e profili docente, con lingua, accesso, permessi e resa nei layout; categorie solo nei contesti pertinenti. La segreteria può configurare campi di presentazione, email pubblica, riferimenti e altri dati senza codice o schema proprietario. Docente e segreteria modificano i valori secondo le ACL Joomla; l’email dell’account non viene pubblicata automaticamente. Dalle aree backend di corsi e lezioni è disponibile l’accesso alla vista nativa com_fields del contesto corretto."
   },
   {
     "id": "CORE-11",
     "area": "CORE",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "183;1036;1104;1106;1109;1118;1127;1128;1131;1148;1150",
-    "todo": "La copertura include i campi Editor in aula e la preview pubblica delle lezioni, verificata con dispatch content plugin, sanitizzazione e rifiuto prima dell'evento se la preview non è disponibile. Restano gli altri flussi authoring e il collaudo manuale; criterio CORE-11/content_events non promosso.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core AC-66 e verificare plugin installati, ruoli/editor differenti, markup consentito e pulizia di script/iframe. Le lezioni bloccate per calendario/prerequisiti non devono attivare il dispatch; l’output deve restare nell’allowlist.",
+    "prs": "183;1036;1104;1106;1109;1118;1127;1128;1131;1148;1150;1324",
+    "todo": "Nessuno: nessun contesto software documentato CORE-11 resta escluso dalla matrice 1.0.0. L’accettazione manuale di AC-66 con plugin content reali e ruoli/installazioni Joomla differenti resta distinta.",
+    "tests": "Eseguire e registrare AC-66 su Joomla con plugin content installati: markup sicuro e attivo, corso/docente/categoria/percorso, preview non disponibile, iscritti e lezioni bloccate da prerequisiti/calendario. Verificare che nessun dato dello studente venga passato ai plugin. Accettazione manuale in attesa.",
     "criteria": "Editor e content plugin; Editor selezionato in Joomla; applicare gli eventi di preparazione contenuto nei contesti documentati, rispettando filtri e autorizzazioni"
   },
   {
