@@ -926,12 +926,12 @@
   {
     "id": "CORE-12",
     "area": "CORE",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "",
-    "todo": "Completare configurazioni/provider Media pertinenti non coperti; selezione pubblica e storage riservato restano distinti.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-02; AC-67; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Collaudo interattivo del selettore, provider media remoti e criteri CORE-12 completi. File pubblici non equivalgono ad asset versionati.",
+    "prs": "1325",
+    "todo": "Nessuno nel perimetro software approvato 1.0.0: capacità dei provider, selezione Media Manager e consegna protetta sono implementate e coperte da test. Provider/account, proxy, hosting e configurazione reale restano accettazione manuale.",
+    "tests": "Eseguire e registrare AC-02/67 su Joomla con provider configurati e account reali: provare selezione asset pubblico dal Media Manager, consegna privata autorizzata e negata, accesso diretto anonimo GET/HEAD/Range, revoca e recupero; verificare proxy/hosting e assenza di fuga. Accettazione manuale in attesa.",
     "criteria": "Media Manager; Selezione immagini e risorse pubbliche tramite gestore media e provider configurati; materiali didattici riservati attraverso consegna protetta"
   },
   {
@@ -948,23 +948,23 @@
   {
     "id": "CORE-14",
     "area": "CORE",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "204;1034;1037;1036",
-    "todo": "Completare accettazione manuale del Finder; completare i residui SEO tracciati in CAT-04.",
-    "tests": "Eseguire e registrare AC-41 e AC-69 sul sito Joomla di prova secondo docs/QA_TESTBOOK.md; la CI non sostituisce l’accettazione manuale.",
+    "prs": "204;1034;1036;1037;1099;1325",
+    "todo": "Nessuno nel perimetro software approvato 1.0.0; l’accettazione manuale Smart Search/plug-in reali resta separata. I residui SEO sono tracciati in CAT-04 e non appartengono a CORE-14.",
+    "tests": "Eseguire e registrare AC-41/69 sul sito Joomla di prova con Smart Search e plugin Finder abilitati: indicizzare corso pubblico, revocare/ripristinare accesso o pubblicazione, cambiare lingua/categoria, rimuovere e ricostruire indice; verificare che risultato e snippet privati spariscano e ricompaiano solo nella lingua corretta.",
     "criteria": "Smart Search / com_finder; Plugin Finder, contesti e aggiornamento dell'indice su modifica/stato/accesso/lingua; indicizzare solo schede o parti di contenuto autorizzate"
   },
   {
     "id": "CORE-15",
     "area": "CORE",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "183;1040;1090",
-    "todo": "Estendere la copertura agli stati/entità baseline pertinenti non ancora gestiti; revisione/archiviazione/ripristino corsi già presenti.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-23; AC-70; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Transizioni editoriali avanzate e copertura di tutte le entità/stati del requisito.",
+    "prs": "183;1040;1090;1325",
+    "todo": "Nessuno nel perimetro software approvato 1.0.0: workflow nativo del corso, blocco delle modifiche al programma in revisione e transizioni ACL per le entità coperte sono implementati. La verifica di toolbar/ruoli e configurazioni reali resta accettazione manuale.",
+    "tests": "Eseguire e registrare AC-23/70 su Joomla: provare le transizioni Bozza/In revisione/Pubblicato con ruoli distinti, verificare toolbar e autorizzazioni; durante la revisione tentare salvataggio lezione/modulo e verificare rifiuto senza variazioni di contenuti/revisioni; provare transizioni di percorsi/docenti e configurazione Workflow effettiva.",
     "criteria": "Workflow e stati editoriali; Integrare i workflow nativi per i corsi; lezioni e altre entità editoriali usano gli stati nativi e, quando previsto, lo stesso servizio workflow. Le transizioni sono autorizzate"
   },
   {
