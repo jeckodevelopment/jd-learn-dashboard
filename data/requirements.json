@@ -1256,23 +1256,23 @@
   {
     "id": "ACL-DET-01",
     "area": "ACL",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "18",
-    "todo": "Completare permessi/dipendenze di eliminazione e ulteriori azioni core; report/export/rettifiche avanzate differiti.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-49; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Report/export/rettifiche/eliminazioni e copertura dell’intera matrice dei ruoli ancora mancanti.",
+    "prs": "18;1333",
+    "todo": "Nessuno nel perimetro software 1.0.0.",
+    "tests": "Eseguire e registrare AC-49 su Joomla con ruoli, asset di corso, azioni dirette e docente assegnato; non dedurre l’accettazione da CI. Report/export/rettifiche avanzate restano fuori perimetro 1.0.0.",
     "criteria": "Pubblicare, leggere risultati, esportare, rettificare ed eliminare sono capacità distinte. Essere insegnante esposto nella scheda non conferisce alcuna di queste capacità"
   },
   {
     "id": "ACL-DET-02",
     "area": "ACL",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "1",
-    "todo": "Completare lifecycle/cache dei segreti e minimizzazione dei form/log core non coperti; export avanzati differiti.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-53; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Verifica completa di tutti i form/log/export futuri e lifecycle/cache dei segreti nell’ambiente reale.",
+    "prs": "1;1333",
+    "todo": "Nessuno nel perimetro software 1.0.0.",
+    "tests": "Eseguire e registrare AC-53 su Joomla con autore senza accesso alle credenziali, form/configurazione provider e consultazioni; verificare log e lifecycle sul sito di prova. Non dedurre l’accettazione da CI.",
     "criteria": "L'accesso al backend LMS richiede autorizzazione amministrativa, ma l'accesso alle credenziali dei provider non deve essere necessario a un autore. Campi segreti mascherati e non restituiti nelle risposte di consultazione"
   },
   {

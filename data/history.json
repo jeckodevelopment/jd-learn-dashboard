@@ -1,8 +1,40 @@
 {
   "schema": 1,
   "baselineAt": "2026-11-17T22:28:02.217447+00:00",
-  "generatedAt": "2026-12-08T07:34:26.409912+00:00",
+  "generatedAt": "2026-12-08T12:55:40.632560+00:00",
   "events": [
+    {
+      "type": "requirement_changed",
+      "at": "2026-12-08T12:55:40.632560+00:00",
+      "commit": "990f23b154c511225d3c8a2ff06590f8d700c7b1",
+      "id": "ACL-DET-01",
+      "from": "Parziale",
+      "to": "Completata"
+    },
+    {
+      "type": "requirement_changed",
+      "at": "2026-12-08T12:55:40.632560+00:00",
+      "commit": "990f23b154c511225d3c8a2ff06590f8d700c7b1",
+      "id": "ACL-DET-02",
+      "from": "Parziale",
+      "to": "Completata"
+    },
+    {
+      "type": "pr_merged",
+      "at": "2026-12-08T12:55:17Z",
+      "commit": "990f23b154c511225d3c8a2ff06590f8d700c7b1",
+      "number": 1333,
+      "title": "ACL-DET-01/02: close ACL and provider secret criteria",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1333"
+    },
+    {
+      "type": "estimate_changed",
+      "at": "2026-12-08T12:55:40.632560+00:00",
+      "commit": "990f23b154c511225d3c8a2ff06590f8d700c7b1",
+      "from": 87.41,
+      "to": 87.62,
+      "asOf": "2026-12-03"
+    },
     {
       "type": "requirement_changed",
       "at": "2026-12-08T01:21:05.528655+00:00",
@@ -1550,38 +1582,6 @@
       "number": 1276,
       "title": "ISC-01, ISC-02, ISC-04 — chiusura implementativa iscrizioni e accesso",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1276"
-    },
-    {
-      "type": "estimate_changed",
-      "at": "2026-12-05T20:27:49.963095+00:00",
-      "commit": "f8b0b4ccb8b8a6cfdffdfa7819adeb74fe659be4",
-      "from": 76.52,
-      "to": 76.64,
-      "asOf": "2026-12-03"
-    },
-    {
-      "type": "requirement_changed",
-      "at": "2026-12-05T19:48:56.267305+00:00",
-      "commit": "f69c159282c20f41754ee16625e32d5cc42ac1ce",
-      "id": "STA-01",
-      "from": "Parziale",
-      "to": "Completata"
-    },
-    {
-      "type": "requirement_changed",
-      "at": "2026-12-05T19:48:56.267305+00:00",
-      "commit": "f69c159282c20f41754ee16625e32d5cc42ac1ce",
-      "id": "STA-02",
-      "from": "Parziale",
-      "to": "Completata"
-    },
-    {
-      "type": "requirement_changed",
-      "at": "2026-12-05T19:48:56.267305+00:00",
-      "commit": "f69c159282c20f41754ee16625e32d5cc42ac1ce",
-      "id": "STA-03",
-      "from": "Parziale",
-      "to": "Completata"
     }
   ]
 }
