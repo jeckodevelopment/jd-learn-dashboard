@@ -1828,23 +1828,23 @@
   {
     "id": "DAT-01",
     "area": "DAT",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "183",
-    "todo": "Tutti i campi/limiti della baseline, campi custom, date e alias/SEO completi.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-80; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Tutti i campi/limiti della baseline, campi custom, date e alias/SEO completi.",
+    "prs": "183;1330",
+    "todo": "Nessuno.",
+    "tests": "Collaudo manuale Joomla AC-80; verificare la CI della candidata.",
     "criteria": "Dati editoriali.  Verificare titolo vuoto, spazi, limite 255; descrizione breve 500; durate positive; alias duplicato; lingua/categoria/accesso inesistenti; date invertite. I limiti non troncano silenziosamente. Le descrizioni sono sanificate secondo configurazione Joomla; i campi custom conservano i vincoli definiti nel core"
   },
   {
     "id": "DAT-02",
     "area": "DAT",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "183",
-    "todo": "Chiudere i criteri strutturali non coperti; dipendenze/cicli, duplicazione e riordino già presenti.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-80; AC-96; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Completare dipendenze/prerequisiti e validazione dei cicli per le regole didattiche avanzate; tutti gli scenari strutturali della baseline.",
+    "prs": "183;1330",
+    "todo": "Nessuno.",
+    "tests": "Collaudo manuale Joomla AC-80 e AC-96; verificare la CI della candidata.",
     "criteria": "Struttura.  Validare appartenenza univoca modulo/versione e lezione/modulo, ordine senza perdita di elementi, dipendenze disponibili e assenza di cicli. La duplicazione crea contenuti in bozza e nuovi ID, non iscrizioni, tentativi, attestati o diritti"
   },
   {

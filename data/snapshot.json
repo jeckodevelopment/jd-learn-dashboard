@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-07T22:51:23.220780+00:00",
+  "generatedAt": "2026-12-08T00:13:25.660140+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "f989d95714cf4595b4485dafa0edb3d4e5e5c19a",
-  "progress": 86.68,
-  "developmentProgress": 86.68,
+  "sourceCommit": "3821140627181269fe825973f060932b648e7e1f",
+  "progress": 86.77,
+  "developmentProgress": 86.77,
   "manualAcceptanceProgress": 4.27,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -105,11 +105,11 @@
       "label": "Privacy, sicurezza e compatibilità",
       "requirements": 51,
       "weight_percent": 21.79,
-      "development_evidence_floor_percent": 68.02,
+      "development_evidence_floor_percent": 68.41,
       "manual_acceptance_coverage_percent": 0,
       "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
-      "unverifiable_criteria": 55,
+      "unverifiable_criteria": 53,
       "unassessed_criteria": 0
     },
     {
@@ -135,6 +135,25 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1330,
+      "title": "DAT-01/02 — validazioni editoriali e integrità della struttura didattica",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1330",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-08T00:13:03Z",
+      "mergedAt": "2026-12-08T00:13:01Z",
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "991fb5b3fad078a95f2e223838ee1598f82a6b3d",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47950569464"
+      }
+    },
     {
       "number": 1329,
       "title": "Docs: record CORE-18/21/22 merge and CI evidence",
@@ -246,9 +265,9 @@
       "milestone": "1.0.0",
       "headSha": "67b45d1c7c684af3c8227f255668d4e58e835cf7",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47885811242"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -265,9 +284,9 @@
       "milestone": "1.0.0",
       "headSha": "e683bcf96af653aa82da28e2e25157fafc91759d",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47876753076"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -284,9 +303,9 @@
       "milestone": "1.0.0",
       "headSha": "353f22575ca60d3da5840c70a6acab154033b3f9",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47869650665"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1661,26 +1680,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1244,
-      "title": "CORE-23: reconcile public Joomla event contract evidence",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1244",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-04T21:13:59Z",
-      "mergedAt": "2026-12-04T21:13:56Z",
-      "labels": [
-        "documentation",
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "4ad46136a1cc99f0c61d5f40ee6f91de39cca95b",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1723,9 +1722,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.73.21-dev",
-    "createdAt": "2026-12-07T22:46:25Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47936400149/artifacts/16111143569"
+    "name": "JD-Learn-0.73.22-dev",
+    "createdAt": "2026-12-08T00:11:52Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47950569464/artifacts/16118859379"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
