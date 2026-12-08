@@ -1,8 +1,32 @@
 {
   "schema": 1,
   "baselineAt": "2026-11-17T22:28:02.217447+00:00",
-  "generatedAt": "2026-12-08T12:55:40.632560+00:00",
+  "generatedAt": "2026-12-08T14:09:43.967807+00:00",
   "events": [
+    {
+      "type": "requirement_changed",
+      "at": "2026-12-08T14:09:43.967807+00:00",
+      "commit": "4b8e799b6396092a0e1a7dffd9fbca7a1ff4c9b9",
+      "id": "ACL-DET-04",
+      "from": "Parziale",
+      "to": "Completata"
+    },
+    {
+      "type": "pr_merged",
+      "at": "2026-12-08T14:09:18Z",
+      "commit": "4b8e799b6396092a0e1a7dffd9fbca7a1ff4c9b9",
+      "number": 1334,
+      "title": "docs(acl): close ACL-DET-04 implementation evidence",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1334"
+    },
+    {
+      "type": "estimate_changed",
+      "at": "2026-12-08T14:09:43.967807+00:00",
+      "commit": "4b8e799b6396092a0e1a7dffd9fbca7a1ff4c9b9",
+      "from": 87.62,
+      "to": 87.94,
+      "asOf": "2026-12-08"
+    },
     {
       "type": "requirement_changed",
       "at": "2026-12-08T12:55:40.632560+00:00",
@@ -1558,30 +1582,6 @@
       "id": "ISC-01",
       "from": "Parziale",
       "to": "Completata"
-    },
-    {
-      "type": "requirement_changed",
-      "at": "2026-12-05T20:27:49.963095+00:00",
-      "commit": "f8b0b4ccb8b8a6cfdffdfa7819adeb74fe659be4",
-      "id": "ISC-02",
-      "from": "Parziale",
-      "to": "Completata"
-    },
-    {
-      "type": "requirement_changed",
-      "at": "2026-12-05T20:27:49.963095+00:00",
-      "commit": "f8b0b4ccb8b8a6cfdffdfa7819adeb74fe659be4",
-      "id": "ISC-04",
-      "from": "Parziale",
-      "to": "Completata"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-12-05T20:27:29Z",
-      "commit": "f8b0b4ccb8b8a6cfdffdfa7819adeb74fe659be4",
-      "number": 1276,
-      "title": "ISC-01, ISC-02, ISC-04 — chiusura implementativa iscrizioni e accesso",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1276"
     }
   ]
 }

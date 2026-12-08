@@ -1289,12 +1289,12 @@
   {
     "id": "ACL-DET-04",
     "area": "ACL",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "187",
-    "todo": "Estendere validazioni e autorizzazioni alle azioni core ancora mancanti; revisione indipendente e prove della matrice ruoli restano verifiche.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-49; AC-61; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Copertura completa delle azioni ancora mancanti, revisione sicurezza indipendente e test di tutti i ruoli/oggetti; nessuna certificazione ASVS.",
+    "prs": "187;1334",
+    "todo": "Nessuno.",
+    "tests": "Eseguire e registrare AC-49 e AC-61 in Joomla. Revisione sicurezza indipendente e prove ulteriori della matrice ruoli sono verifiche distinte; nessuna certificazione ASVS è dichiarata.",
     "criteria": "La specifica tecnica mapperà ogni azione ai permessi Joomla e agli asset pertinenti. I test comprendono URL diretti, richieste modificate, query, export e risorse; non soltanto la presenza dei pulsanti"
   },
   {

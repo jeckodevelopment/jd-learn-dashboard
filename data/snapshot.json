@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-08T12:55:40.632560+00:00",
+  "generatedAt": "2026-12-08T14:09:43.967807+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "990f23b154c511225d3c8a2ff06590f8d700c7b1",
-  "progress": 87.62,
-  "developmentProgress": 87.62,
+  "sourceCommit": "4b8e799b6396092a0e1a7dffd9fbca7a1ff4c9b9",
+  "progress": 87.94,
+  "developmentProgress": 87.94,
   "manualAcceptanceProgress": 4.27,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -93,11 +93,11 @@
       "label": "Joomla, ACL e configurazione",
       "requirements": 38,
       "weight_percent": 16.24,
-      "development_evidence_floor_percent": 98.03,
+      "development_evidence_floor_percent": 100.0,
       "manual_acceptance_coverage_percent": 2.63,
       "manual_fully_accepted_percent": 0.0,
       "missing_criteria": 0,
-      "unverifiable_criteria": 3,
+      "unverifiable_criteria": 0,
       "unassessed_criteria": 0
     },
     {
@@ -125,7 +125,7 @@
       "unassessed_criteria": 0
     }
   ],
-  "progressAsOf": "2026-12-03",
+  "progressAsOf": "2026-12-08",
   "progressBasis": "Criterion-based evidence floor with equal weight per in-scope requirement; unverifiable and unassessed criteria count as zero. Manual acceptance is calculated independently from REQUIREMENTS_STATUS.csv.",
   "counts": {
     "requirements": 269,
@@ -136,12 +136,32 @@
   },
   "prs": [
     {
+      "number": 1334,
+      "title": "docs(acl): close ACL-DET-04 implementation evidence",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1334",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-08T14:09:20Z",
+      "mergedAt": "2026-12-08T14:09:18Z",
+      "labels": [
+        "documentation",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "68b792c141a2816f90f71c03fcdb0e407dd852a2",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48074988935"
+      }
+    },
+    {
       "number": 1333,
       "title": "ACL-DET-01/02: close ACL and provider secret criteria",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1333",
       "status": "merged",
       "draft": false,
-      "updated": "2026-12-08T12:55:20Z",
+      "updated": "2026-12-08T12:56:49Z",
       "mergedAt": "2026-12-08T12:55:17Z",
       "labels": [
         "P1"
@@ -149,9 +169,9 @@
       "milestone": "1.0.0",
       "headSha": "931b3f606859682c94b1c39f105c6e282a4f701d",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48064587637"
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48064880402"
       }
     },
     {
@@ -206,9 +226,9 @@
       "milestone": "1.0.0",
       "headSha": "991fb5b3fad078a95f2e223838ee1598f82a6b3d",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47950569464"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1660,25 +1680,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1230,
-      "title": "CERT-H: persist and resume bounded certificate recovery jobs",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1230",
-      "status": "closed",
-      "draft": false,
-      "updated": "2026-12-04T21:33:48Z",
-      "mergedAt": null,
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "f2c156ecd41c2b47ff4bbb5ae40d161e598660de",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1722,8 +1723,8 @@
   },
   "package": {
     "name": "JD-Learn-0.73.24-dev",
-    "createdAt": "2026-12-08T12:52:26Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48063033289/artifacts/16168797350"
+    "createdAt": "2026-12-08T14:00:09Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48074988889/artifacts/16174097173"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
