@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-08T22:24:17.528469+00:00",
+  "generatedAt": "2026-12-08T22:51:58.185942+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "86c525b1326a3684eec6b6f2423df604964a8ddf",
-  "progress": 90.99,
-  "developmentProgress": 90.99,
+  "sourceCommit": "6370add7cc1a2695c53ce93e043bef285a1a0dae",
+  "progress": 91.09,
+  "developmentProgress": 91.09,
   "manualAcceptanceProgress": 4.27,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -105,11 +105,11 @@
       "label": "Privacy, sicurezza e compatibilità",
       "requirements": 51,
       "weight_percent": 21.79,
-      "development_evidence_floor_percent": 83.21,
+      "development_evidence_floor_percent": 83.7,
       "manual_acceptance_coverage_percent": 0,
       "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
-      "unverifiable_criteria": 23,
+      "unverifiable_criteria": 22,
       "unassessed_criteria": 0
     },
     {
@@ -135,6 +135,25 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1344,
+      "title": "SEC-P5 — decisione NO-GO e gate di approvazione della release",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1344",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-08T22:51:38Z",
+      "mergedAt": "2026-12-08T22:51:35Z",
+      "labels": [
+        "P0"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "7c5ff017aeae5639efc7ca9543beb299a3b09804",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48178548561"
+      }
+    },
     {
       "number": 1343,
       "title": "SEC-P4 — verifica browser del consenso e dello storage",
@@ -264,9 +283,9 @@
       "milestone": "1.0.0",
       "headSha": "f33c4f14eb7ea931686301ee6d7284ba26476e1b",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48128677675"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1655,26 +1674,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1256,
-      "title": "HTTP-01–06: unified MVC contract closure and HTTP regression matrix",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1256",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-05T00:57:33Z",
-      "mergedAt": "2026-12-05T00:57:31Z",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "3473aeecc28fa8e3d41cd3de0246ee0ba39101d6",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1718,8 +1717,8 @@
   },
   "package": {
     "name": "JD-Learn-0.74.2-dev",
-    "createdAt": "2026-12-08T22:12:11Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48172617191/artifacts/16224120645"
+    "createdAt": "2026-12-08T22:46:42Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48178548252/artifacts/16225408139"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
