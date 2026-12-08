@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-08T19:44:11.895098+00:00",
+  "generatedAt": "2026-12-08T19:49:11.895236+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "d17c16286333481edaa262112eaaddd9aa709c71",
-  "progress": 89.11,
-  "developmentProgress": 89.11,
+  "sourceCommit": "9dc317de71c929e3284fa2c160476d63e81341ec",
+  "progress": 89.88,
+  "developmentProgress": 89.88,
   "manualAcceptanceProgress": 4.27,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -13,7 +13,7 @@
     "requirements_passed": 0,
     "requirements_failed": 0,
     "coverage_percent": 4.27,
-    "fully_accepted_percent": 0.0
+    "fully_accepted_percent": 0
   },
   "macroareas": [
     {
@@ -21,9 +21,9 @@
       "label": "Catalogo, frontend e navigazione",
       "requirements": 43,
       "weight_percent": 18.38,
-      "development_evidence_floor_percent": 100.0,
+      "development_evidence_floor_percent": 100,
       "manual_acceptance_coverage_percent": 6.98,
-      "manual_fully_accepted_percent": 0.0,
+      "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -34,8 +34,8 @@
       "requirements": 20,
       "weight_percent": 8.55,
       "development_evidence_floor_percent": 98.33,
-      "manual_acceptance_coverage_percent": 0.0,
-      "manual_fully_accepted_percent": 0.0,
+      "manual_acceptance_coverage_percent": 0,
+      "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
       "unverifiable_criteria": 1,
       "unassessed_criteria": 0
@@ -47,7 +47,7 @@
       "weight_percent": 8.12,
       "development_evidence_floor_percent": 92.11,
       "manual_acceptance_coverage_percent": 5.26,
-      "manual_fully_accepted_percent": 0.0,
+      "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
       "unverifiable_criteria": 4,
       "unassessed_criteria": 0
@@ -57,9 +57,9 @@
       "label": "Provider e fruizione video",
       "requirements": 18,
       "weight_percent": 7.69,
-      "development_evidence_floor_percent": 85.0,
-      "manual_acceptance_coverage_percent": 0.0,
-      "manual_fully_accepted_percent": 0.0,
+      "development_evidence_floor_percent": 85,
+      "manual_acceptance_coverage_percent": 0,
+      "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
       "unverifiable_criteria": 10,
       "unassessed_criteria": 0
@@ -71,7 +71,7 @@
       "weight_percent": 7.26,
       "development_evidence_floor_percent": 97.06,
       "manual_acceptance_coverage_percent": 17.65,
-      "manual_fully_accepted_percent": 0.0,
+      "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
       "unverifiable_criteria": 1,
       "unassessed_criteria": 0
@@ -83,7 +83,7 @@
       "weight_percent": 5.56,
       "development_evidence_floor_percent": 96.15,
       "manual_acceptance_coverage_percent": 15.38,
-      "manual_fully_accepted_percent": 0.0,
+      "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
       "unverifiable_criteria": 1,
       "unassessed_criteria": 0
@@ -95,7 +95,7 @@
       "weight_percent": 16.24,
       "development_evidence_floor_percent": 99.12,
       "manual_acceptance_coverage_percent": 2.63,
-      "manual_fully_accepted_percent": 0.0,
+      "manual_fully_accepted_percent": 0,
       "missing_criteria": 1,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -105,11 +105,11 @@
       "label": "Privacy, sicurezza e compatibilità",
       "requirements": 51,
       "weight_percent": 21.79,
-      "development_evidence_floor_percent": 75.27,
-      "manual_acceptance_coverage_percent": 0.0,
-      "manual_fully_accepted_percent": 0.0,
+      "development_evidence_floor_percent": 78.8,
+      "manual_acceptance_coverage_percent": 0,
+      "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
-      "unverifiable_criteria": 41,
+      "unverifiable_criteria": 32,
       "unassessed_criteria": 0
     },
     {
@@ -118,8 +118,8 @@
       "requirements": 15,
       "weight_percent": 6.41,
       "development_evidence_floor_percent": 53.33,
-      "manual_acceptance_coverage_percent": 0.0,
-      "manual_fully_accepted_percent": 0.0,
+      "manual_acceptance_coverage_percent": 0,
+      "manual_fully_accepted_percent": 0,
       "missing_criteria": 5,
       "unverifiable_criteria": 24,
       "unassessed_criteria": 0
@@ -129,7 +129,7 @@
   "progressBasis": "Criterion-based evidence floor with equal weight per in-scope requirement; unverifiable and unassessed criteria count as zero. Manual acceptance is calculated independently from REQUIREMENTS_STATUS.csv.",
   "counts": {
     "requirements": 269,
-    "prOpen": 1,
+    "prOpen": 0,
     "issuesOpen": 1,
     "p0": 0,
     "p1": 1
@@ -139,18 +139,18 @@
       "number": 1339,
       "title": "SECDEV-04/05 — completamento implementativo sicurezza e richieste",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1339",
-      "status": "open",
+      "status": "merged",
       "draft": false,
-      "updated": "2026-12-08T19:38:31Z",
-      "mergedAt": null,
+      "updated": "2026-12-08T19:48:46Z",
+      "mergedAt": "2026-12-08T19:48:43Z",
       "labels": [
         "P1"
       ],
       "milestone": "1.0.0",
       "headSha": "c165a3fa2ee29ae9e88031491df720d45667ad83",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
+        "status": "completed",
+        "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48144464717"
       }
     },
@@ -1679,26 +1679,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1251,
-      "title": "CORE-13: preserve Joomla menu context on My courses progress filter",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1251",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-04T22:35:07Z",
-      "mergedAt": "2026-12-04T22:35:05Z",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "d6d8445d6b7c09e656e56824e35c928f99ed578a",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1741,9 +1721,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.74.0-dev",
-    "createdAt": "2026-12-08T19:21:28Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48139812896/artifacts/16206255529"
+    "name": "JD-Learn-0.74.1-dev",
+    "createdAt": "2026-12-08T19:46:48Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48144464717/artifacts/16208782611"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

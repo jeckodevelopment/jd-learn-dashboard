@@ -2213,23 +2213,23 @@
   {
     "id": "SECDEV-04",
     "area": "SECDEV",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "187;754",
-    "todo": "Estendere validazioni e autorizzazioni alle azioni core ancora mancanti; revisione indipendente e prove della matrice ruoli restano verifiche.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-113; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Copertura completa delle azioni ancora mancanti, revisione sicurezza indipendente e test di tutti i ruoli/oggetti; nessuna certificazione ASVS.",
+    "prs": "187;754;1339",
+    "todo": "Nessuno nel perimetro software 1.0.0; CI candidata da verificare.",
+    "tests": "AC-113, ruoli e oggetti reali, revisione indipendente; nessuna certificazione ASVS.",
     "criteria": "Identita, autorizzazioni e richieste.  Utenti/sessioni e livelli Joomla; controllo oggetto/parent a ogni operazione, CSRF su mutazioni browser, metodo HTTP, concorrenza e idempotenza. La presenza di un token CSRF non equivale a un permesso. I job e i plugin non acquisiscono privilegi generici da super user"
   },
   {
     "id": "SECDEV-05",
     "area": "SECDEV",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "202",
-    "todo": "Completare le configurazioni di storage/scanner e le chiamate esterne core non coperte; pulizia orfani già presente.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-114; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Scanner/provider reali, tutti gli scenari di storage/hosting, pulizia e collaudo sicurezza complessivo.",
+    "prs": "202;1339",
+    "todo": "Nessuno nel perimetro software 1.0.0; CI candidata da verificare.",
+    "tests": "AC-114, scanner e provider reali, storage/hosting/alias/proxy, revisione indipendente.",
     "criteria": "File e chiamate esterne.  Upload/storage protetti, MIME/limiti, percorsi generati, nessun eseguibile o estrazione ZIP automatica. API provider su HTTPS verificato e host ammessi, timeout/retry e protezione SSRF anche sui redirect; nessun fetch di URL server arbitrari. Nessun ripiego pubblico dopo errore di sicurezza"
   },
   {
