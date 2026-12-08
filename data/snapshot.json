@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-08T21:47:11.751826+00:00",
+  "generatedAt": "2026-12-08T22:24:17.528469+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "d8fe15f0cdb1a84d3b0eaeda64eb1d984ae4c4fd",
-  "progress": 90.77,
-  "developmentProgress": 90.77,
+  "sourceCommit": "86c525b1326a3684eec6b6f2423df604964a8ddf",
+  "progress": 90.99,
+  "developmentProgress": 90.99,
   "manualAcceptanceProgress": 4.27,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -105,11 +105,11 @@
       "label": "Privacy, sicurezza e compatibilità",
       "requirements": 51,
       "weight_percent": 21.79,
-      "development_evidence_floor_percent": 82.23,
+      "development_evidence_floor_percent": 83.21,
       "manual_acceptance_coverage_percent": 0,
       "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
-      "unverifiable_criteria": 25,
+      "unverifiable_criteria": 23,
       "unassessed_criteria": 0
     },
     {
@@ -135,6 +135,25 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1343,
+      "title": "SEC-P4 — verifica browser del consenso e dello storage",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1343",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-08T22:23:57Z",
+      "mergedAt": "2026-12-08T22:23:54Z",
+      "labels": [
+        "P0"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "e2dc950066f672692f40e5119a2403d04cd065ba",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48172617191"
+      }
+    },
     {
       "number": 1342,
       "title": "SECDEV-06 — chiusura implementativa segreti e dati",
@@ -1656,26 +1675,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1255,
-      "title": "HTTP-03/05: correlate lesson and audio JSON errors",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1255",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-05T00:06:27Z",
-      "mergedAt": "2026-12-05T00:06:25Z",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "32fe5f84c0c8a7eeea8978796b38dcf2cb10b58d",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1719,8 +1718,8 @@
   },
   "package": {
     "name": "JD-Learn-0.74.2-dev",
-    "createdAt": "2026-12-08T21:40:25Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48166677973/artifacts/16220258820"
+    "createdAt": "2026-12-08T22:12:11Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48172617191/artifacts/16224120645"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
