@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-08T20:21:40.271665+00:00",
+  "generatedAt": "2026-12-08T20:47:47.300681+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "8dccef7b609e04f26a95d785b1a1f304b08c0f13",
-  "progress": 90.02,
-  "developmentProgress": 90.02,
+  "sourceCommit": "855dc24cc08d9b1c15c830f095c783d9878d2cf1",
+  "progress": 90.34,
+  "developmentProgress": 90.34,
   "manualAcceptanceProgress": 4.27,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -105,11 +105,11 @@
       "label": "Privacy, sicurezza e compatibilità",
       "requirements": 51,
       "weight_percent": 21.79,
-      "development_evidence_floor_percent": 78.8,
+      "development_evidence_floor_percent": 80.27,
       "manual_acceptance_coverage_percent": 0,
       "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
-      "unverifiable_criteria": 32,
+      "unverifiable_criteria": 29,
       "unassessed_criteria": 0
     },
     {
@@ -136,12 +136,31 @@
   },
   "prs": [
     {
+      "number": 1341,
+      "title": "SECDEV-02 — chiusura implementativa core Joomla e PHP",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1341",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-08T20:47:22Z",
+      "mergedAt": "2026-12-08T20:47:20Z",
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "4c7fe7d755092b1c03b59e24e1993ce149f2b910",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48156163392"
+      }
+    },
+    {
       "number": 1340,
       "title": "CORE-22 / US-07 — changelog nativo della versione stabile proposta",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1340",
       "status": "merged",
       "draft": false,
-      "updated": "2026-12-08T20:21:16Z",
+      "updated": "2026-12-08T20:21:37Z",
       "mergedAt": "2026-12-08T20:21:13Z",
       "labels": [
         "P1"
@@ -151,7 +170,7 @@
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48151121703"
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48152850412"
       }
     },
     {
@@ -1658,26 +1677,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1253,
-      "title": "CORE-13: distinguish native teacher layouts and preserve language associations",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1253",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-04T23:28:55Z",
-      "mergedAt": "2026-12-04T23:28:52Z",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "2c9eb93482bd62c5a04bb9f6f32831020aa3919a",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1721,8 +1720,8 @@
   },
   "package": {
     "name": "JD-Learn-0.74.1-dev",
-    "createdAt": "2026-12-08T20:20:42Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48151121703/artifacts/16212031154"
+    "createdAt": "2026-12-08T20:44:59Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48156163392/artifacts/16214215905"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
