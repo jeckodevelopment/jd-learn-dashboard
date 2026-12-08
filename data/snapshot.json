@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-08T14:58:36.542041+00:00",
+  "generatedAt": "2026-12-08T16:09:02.809262+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "8311f4e10b8ab80a682dc98f5b3345ea1a0e53be",
-  "progress": 87.94,
-  "developmentProgress": 87.94,
+  "sourceCommit": "482d7e2163baef68ea64dfcf45d4ed5268d0a656",
+  "progress": 88.4,
+  "developmentProgress": 88.4,
   "manualAcceptanceProgress": 4.27,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -13,7 +13,7 @@
     "requirements_passed": 0,
     "requirements_failed": 0,
     "coverage_percent": 4.27,
-    "fully_accepted_percent": 0.0
+    "fully_accepted_percent": 0
   },
   "macroareas": [
     {
@@ -57,11 +57,11 @@
       "label": "Provider e fruizione video",
       "requirements": 18,
       "weight_percent": 7.69,
-      "development_evidence_floor_percent": 79.07,
+      "development_evidence_floor_percent": 85,
       "manual_acceptance_coverage_percent": 0,
       "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
-      "unverifiable_criteria": 14,
+      "unverifiable_criteria": 10,
       "unassessed_criteria": 0
     },
     {
@@ -135,6 +135,25 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1336,
+      "title": "test(PVD-04/05/06): reconcile provider authorisation, failure and compatibility",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1336",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-08T16:08:42Z",
+      "mergedAt": "2026-12-08T16:08:39Z",
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "97190c5084b9c8bed1839bcc6c6eca78f9a4077e",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48100641701"
+      }
+    },
     {
       "number": 1335,
       "title": "fix(PVD-01/02/03): reconcile provider contracts and clean classroom player feedback",
@@ -1661,25 +1680,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1248,
-      "title": "CORE-06: extend bilingual catalog and literal key gates to all 10 plugins",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1248",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-04T21:40:00Z",
-      "mergedAt": "2026-12-04T21:39:57Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "c300f2bb99ebe1d4b8ee2269f844017f4b921619",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1723,8 +1723,8 @@
   },
   "package": {
     "name": "JD-Learn-0.73.25-dev",
-    "createdAt": "2026-12-08T14:55:32Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48086041609/artifacts/16180575852"
+    "createdAt": "2026-12-08T16:07:23Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48100641701/artifacts/16184694535"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
