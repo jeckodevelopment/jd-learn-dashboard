@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-08T16:09:02.809262+00:00",
+  "generatedAt": "2026-12-08T19:04:41.596769+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "482d7e2163baef68ea64dfcf45d4ed5268d0a656",
-  "progress": 88.4,
-  "developmentProgress": 88.4,
+  "sourceCommit": "9e2c9e19784d932611b304973f076f64cc83a699",
+  "progress": 89.25,
+  "developmentProgress": 89.25,
   "manualAcceptanceProgress": 4.27,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -105,11 +105,11 @@
       "label": "Privacy, sicurezza e compatibilità",
       "requirements": 51,
       "weight_percent": 21.79,
-      "development_evidence_floor_percent": 71.35,
+      "development_evidence_floor_percent": 75.27,
       "manual_acceptance_coverage_percent": 0,
       "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
-      "unverifiable_criteria": 47,
+      "unverifiable_criteria": 41,
       "unassessed_criteria": 0
     },
     {
@@ -136,12 +136,31 @@
   },
   "prs": [
     {
+      "number": 1337,
+      "title": "feat(privacy): completamento PRI-01, PRI-02 e PRI-03 per 1.0.0",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1337",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-08T19:04:11Z",
+      "mergedAt": "2026-12-08T19:04:08Z",
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "f33c4f14eb7ea931686301ee6d7284ba26476e1b",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48128677675"
+      }
+    },
+    {
       "number": 1336,
       "title": "test(PVD-04/05/06): reconcile provider authorisation, failure and compatibility",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1336",
       "status": "merged",
       "draft": false,
-      "updated": "2026-12-08T16:08:42Z",
+      "updated": "2026-12-08T16:09:42Z",
       "mergedAt": "2026-12-08T16:08:39Z",
       "labels": [
         "P1"
@@ -151,7 +170,7 @@
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48100641701"
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48102458319"
       }
     },
     {
@@ -226,9 +245,9 @@
       "milestone": "1.0.0",
       "headSha": "931b3f606859682c94b1c39f105c6e282a4f701d",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48064880402"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -245,9 +264,9 @@
       "milestone": "1.0.0",
       "headSha": "8964e44458a209e7229718acf3f54f664b5eb969",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47960547498"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1661,25 +1680,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1249,
-      "title": "CORE-19: native mail retry and four-routine Scheduler diagnostics",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1249",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-04T21:48:25Z",
-      "mergedAt": "2026-12-04T21:48:22Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "a031ffd8f7d75373a06dd1dd0049e491bd3b6742",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1722,9 +1722,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.73.25-dev",
-    "createdAt": "2026-12-08T16:07:23Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48100641701/artifacts/16184694535"
+    "name": "JD-Learn-0.74.0-dev",
+    "createdAt": "2026-12-08T18:25:23Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48128677675/artifacts/16199018202"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
