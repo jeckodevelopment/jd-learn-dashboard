@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-08T19:49:11.895236+00:00",
+  "generatedAt": "2026-12-08T20:21:40.271665+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "9dc317de71c929e3284fa2c160476d63e81341ec",
-  "progress": 89.88,
-  "developmentProgress": 89.88,
+  "sourceCommit": "8dccef7b609e04f26a95d785b1a1f304b08c0f13",
+  "progress": 90.02,
+  "developmentProgress": 90.02,
   "manualAcceptanceProgress": 4.27,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -93,10 +93,10 @@
       "label": "Joomla, ACL e configurazione",
       "requirements": 38,
       "weight_percent": 16.24,
-      "development_evidence_floor_percent": 99.12,
+      "development_evidence_floor_percent": 100,
       "manual_acceptance_coverage_percent": 2.63,
       "manual_fully_accepted_percent": 0,
-      "missing_criteria": 1,
+      "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
     },
@@ -135,6 +135,25 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1340,
+      "title": "CORE-22 / US-07 — changelog nativo della versione stabile proposta",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1340",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-08T20:21:16Z",
+      "mergedAt": "2026-12-08T20:21:13Z",
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "236cb0eeb97eaa01e76ee836ccc97053cfed5d18",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48151121703"
+      }
+    },
     {
       "number": 1339,
       "title": "SECDEV-04/05 — completamento implementativo sicurezza e richieste",
@@ -226,9 +245,9 @@
       "milestone": "1.0.0",
       "headSha": "21947566ea03d80b5c870cb3dd9f8d95fa8090bf",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48086041609"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1659,26 +1678,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1252,
-      "title": "CORE-13: preserve Joomla routing context on catalog and category filters",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1252",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-04T23:07:23Z",
-      "mergedAt": "2026-12-04T23:07:21Z",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "b86414731b94bfb89c0e251c983fae83c4fe6fcb",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1722,8 +1721,8 @@
   },
   "package": {
     "name": "JD-Learn-0.74.1-dev",
-    "createdAt": "2026-12-08T19:46:48Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48144464717/artifacts/16208782611"
+    "createdAt": "2026-12-08T20:20:42Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48151121703/artifacts/16212031154"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
