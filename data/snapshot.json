@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-08T14:09:43.967807+00:00",
+  "generatedAt": "2026-12-08T14:58:36.542041+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "4b8e799b6396092a0e1a7dffd9fbca7a1ff4c9b9",
+  "sourceCommit": "8311f4e10b8ab80a682dc98f5b3345ea1a0e53be",
   "progress": 87.94,
   "developmentProgress": 87.94,
   "manualAcceptanceProgress": 4.27,
@@ -21,9 +21,9 @@
       "label": "Catalogo, frontend e navigazione",
       "requirements": 43,
       "weight_percent": 18.38,
-      "development_evidence_floor_percent": 100.0,
+      "development_evidence_floor_percent": 100,
       "manual_acceptance_coverage_percent": 6.98,
-      "manual_fully_accepted_percent": 0.0,
+      "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -34,8 +34,8 @@
       "requirements": 20,
       "weight_percent": 8.55,
       "development_evidence_floor_percent": 98.33,
-      "manual_acceptance_coverage_percent": 0.0,
-      "manual_fully_accepted_percent": 0.0,
+      "manual_acceptance_coverage_percent": 0,
+      "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
       "unverifiable_criteria": 1,
       "unassessed_criteria": 0
@@ -47,7 +47,7 @@
       "weight_percent": 8.12,
       "development_evidence_floor_percent": 92.11,
       "manual_acceptance_coverage_percent": 5.26,
-      "manual_fully_accepted_percent": 0.0,
+      "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
       "unverifiable_criteria": 4,
       "unassessed_criteria": 0
@@ -58,8 +58,8 @@
       "requirements": 18,
       "weight_percent": 7.69,
       "development_evidence_floor_percent": 79.07,
-      "manual_acceptance_coverage_percent": 0.0,
-      "manual_fully_accepted_percent": 0.0,
+      "manual_acceptance_coverage_percent": 0,
+      "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
       "unverifiable_criteria": 14,
       "unassessed_criteria": 0
@@ -71,7 +71,7 @@
       "weight_percent": 7.26,
       "development_evidence_floor_percent": 97.06,
       "manual_acceptance_coverage_percent": 17.65,
-      "manual_fully_accepted_percent": 0.0,
+      "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
       "unverifiable_criteria": 1,
       "unassessed_criteria": 0
@@ -83,7 +83,7 @@
       "weight_percent": 5.56,
       "development_evidence_floor_percent": 96.15,
       "manual_acceptance_coverage_percent": 15.38,
-      "manual_fully_accepted_percent": 0.0,
+      "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
       "unverifiable_criteria": 1,
       "unassessed_criteria": 0
@@ -93,9 +93,9 @@
       "label": "Joomla, ACL e configurazione",
       "requirements": 38,
       "weight_percent": 16.24,
-      "development_evidence_floor_percent": 100.0,
+      "development_evidence_floor_percent": 100,
       "manual_acceptance_coverage_percent": 2.63,
-      "manual_fully_accepted_percent": 0.0,
+      "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -106,8 +106,8 @@
       "requirements": 51,
       "weight_percent": 21.79,
       "development_evidence_floor_percent": 71.35,
-      "manual_acceptance_coverage_percent": 0.0,
-      "manual_fully_accepted_percent": 0.0,
+      "manual_acceptance_coverage_percent": 0,
+      "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
       "unverifiable_criteria": 47,
       "unassessed_criteria": 0
@@ -118,8 +118,8 @@
       "requirements": 15,
       "weight_percent": 6.41,
       "development_evidence_floor_percent": 53.33,
-      "manual_acceptance_coverage_percent": 0.0,
-      "manual_fully_accepted_percent": 0.0,
+      "manual_acceptance_coverage_percent": 0,
+      "manual_fully_accepted_percent": 0,
       "missing_criteria": 5,
       "unverifiable_criteria": 24,
       "unassessed_criteria": 0
@@ -135,6 +135,44 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1335,
+      "title": "fix(PVD-01/02/03): reconcile provider contracts and clean classroom player feedback",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1335",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-08T14:58:14Z",
+      "mergedAt": "2026-12-08T14:58:12Z",
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "21947566ea03d80b5c870cb3dd9f8d95fa8090bf",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48086041609"
+      }
+    },
+    {
+      "number": 1326,
+      "title": "CORE-18/20/21/12: riconciliazione software e chiusura CORE-20",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1326",
+      "status": "closed",
+      "draft": false,
+      "updated": "2026-12-08T14:18:45Z",
+      "mergedAt": null,
+      "labels": [
+        "P1"
+      ],
+      "milestone": null,
+      "headSha": "1f4aa2cc5c5d11338be0b8e618488fca2ff61a9b",
+      "ci": {
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
     {
       "number": 1334,
       "title": "docs(acl): close ACL-DET-04 implementation evidence",
@@ -207,9 +245,9 @@
       "milestone": "1.0.0",
       "headSha": "88df8b7e39e9873f1e5592e1b0b45b353165d109",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47955134618"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -283,25 +321,6 @@
         "P1"
       ],
       "milestone": "1.0.0",
-      "headSha": "1f4aa2cc5c5d11338be0b8e618488fca2ff61a9b",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1326,
-      "title": "CORE-18/20/21/12: riconciliazione software e chiusura CORE-20",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1326",
-      "status": "closed",
-      "draft": false,
-      "updated": "2026-12-07T19:23:56Z",
-      "mergedAt": null,
-      "labels": [
-        "P1"
-      ],
-      "milestone": null,
       "headSha": "1f4aa2cc5c5d11338be0b8e618488fca2ff61a9b",
       "ci": {
         "status": "unknown",
@@ -1661,25 +1680,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1222,
-      "title": "CORE-06: resolve native editorial workflow labels in runtime catalogs",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1222",
-      "status": "closed",
-      "draft": false,
-      "updated": "2026-12-04T21:33:50Z",
-      "mergedAt": null,
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "7b3fa46e01a82bf8526edb0e4f54d207864baaa9",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1722,9 +1722,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.73.24-dev",
-    "createdAt": "2026-12-08T14:00:09Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48074988889/artifacts/16174097173"
+    "name": "JD-Learn-0.73.25-dev",
+    "createdAt": "2026-12-08T14:55:32Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48086041609/artifacts/16180575852"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
