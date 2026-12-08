@@ -1861,12 +1861,12 @@
   {
     "id": "DAT-04",
     "area": "DAT",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "Misto",
     "manual": "Non eseguita",
-    "prs": "202",
-    "todo": "Completare i limiti effettivi e le configurazioni di risorse/scanner non coperte; import CSV differito.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-80; AC-95; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): CSV10MiB/10000righe e tutti i limiti/formati/configurazioni e scanner reali.",
+    "prs": "202;1331",
+    "todo": "Nessuno.",
+    "tests": "Collaudo manuale Joomla AC-80/95, hosting e scanner/provider reali; verificare CI della candidata.",
     "criteria": "Validazione risorse/provider e limiti upload dei materiali core."
   },
   {
@@ -1905,12 +1905,12 @@
   {
     "id": "DAT-08",
     "area": "DAT",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "110",
-    "todo": "Completare lifecycle delle configurazioni e conservazione di permessi/override core; email e modelli attestato differiti.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-76; AC-84; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Rimozioni/lifecycle e attestati, Mail Templates/override e configurazioni complete da collaudare.",
+    "prs": "110;1331",
+    "todo": "Nessuno.",
+    "tests": "Collaudo manuale Joomla AC-76/84, lingua, contatto, storage e task reali; verificare CI della candidata.",
     "criteria": "Configurazione sicura.  Alla prima installazione componenti/provider non configurati rimangono disabilitati, senza credenziali dimostrative né contenuti pubblicati automaticamente. Impostare lingua fallback, contatto supporto, storage riservato e task; i corsi senza test o attestato non richiedono parametri di funzioni disattivate"
   },
   {
