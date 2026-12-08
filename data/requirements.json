@@ -739,12 +739,12 @@
   {
     "id": "ACC-01",
     "area": "ACC",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "190;530",
-    "todo": "Completare alternative testuali, sottotitoli/trascrizioni e correzioni di accessibilità emerse dalle prove; audit automatico/manuale resta separato.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-16; AC-90; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Audit WCAG2.2 AA automatico e manuale completo, tastiera/screen reader/zoom/contrasto, sottotitoli e media accessibili.",
+    "prs": "190;530;1332",
+    "todo": "Nessuno.",
+    "tests": "Collaudo manuale Joomla AC-16/90 e FE12-04/05, lettori schermo, tastiera, contrasto, zoom, override/dispositivi e media reali; verificare CI della candidata. Nessuna attestazione WCAG 2.2 AA.",
     "criteria": "Obiettivo progettuale WCAG 2.2 AA per le schermate realizzate: tastiera, focus visibile, etichette, errori comprensibili, contrasto, zoom, ridisposizione, alternative testuali, sottotitoli e trascrizioni dove pertinenti. Verifica automatica e manuale; il componente non può rendere accessibile da solo un PDF o un video caricato dall'autore"
   },
   {

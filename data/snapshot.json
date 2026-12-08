@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-08T00:45:39.942916+00:00",
+  "generatedAt": "2026-12-08T01:21:05.528655+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "a4bbc602706fa704650d826a04104f399f88e3f2",
-  "progress": 87.09,
-  "developmentProgress": 87.09,
+  "sourceCommit": "19f2fde021ff7372ed0cf4c495d11e2c32e3be3a",
+  "progress": 87.41,
+  "developmentProgress": 87.41,
   "manualAcceptanceProgress": 4.27,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -105,11 +105,11 @@
       "label": "Privacy, sicurezza e compatibilità",
       "requirements": 51,
       "weight_percent": 21.79,
-      "development_evidence_floor_percent": 69.88,
+      "development_evidence_floor_percent": 71.35,
       "manual_acceptance_coverage_percent": 0,
       "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
-      "unverifiable_criteria": 50,
+      "unverifiable_criteria": 47,
       "unassessed_criteria": 0
     },
     {
@@ -135,6 +135,25 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1332,
+      "title": "ACC-01 — accessibilità frontend e sottotitoli locali protetti",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1332",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-08T01:20:42Z",
+      "mergedAt": "2026-12-08T01:20:39Z",
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "8964e44458a209e7229718acf3f54f664b5eb969",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47960547498"
+      }
+    },
     {
       "number": 1331,
       "title": "DAT-04/08 — risorse e configurazione sicura",
@@ -188,9 +207,9 @@
       "milestone": "1.0.0",
       "headSha": "b33fafa48950694ce9430f966af5d715ae5b5256",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47938036768"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -208,9 +227,9 @@
       "milestone": "1.0.0",
       "headSha": "7e056df400ac71f8279cf305684eb309b7e1d61f",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47936400156"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1660,25 +1679,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1246,
-      "title": "CORE-19: native scheduler retry and replay regressions",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1246",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-04T21:31:14Z",
-      "mergedAt": "2026-12-04T21:31:11Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "446f6fe74f07d2fbdc7f9e10be7ceece5b9a7c87",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1721,9 +1721,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.73.23-dev",
-    "createdAt": "2026-12-08T00:43:32Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47955134618/artifacts/16119808833"
+    "name": "JD-Learn-0.73.24-dev",
+    "createdAt": "2026-12-08T01:18:23Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/47960547498/artifacts/16123692750"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
