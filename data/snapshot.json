@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-08T23:10:03.845677+00:00",
+  "generatedAt": "2026-12-08T23:27:27.450312+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "e73abfc4b71a98c77a87a9faa23626fa8960cd5a",
-  "progress": 91.43,
-  "developmentProgress": 91.43,
+  "sourceCommit": "301a23b22fda44dc0a41d83a448601b2a0f804ab",
+  "progress": 91.54,
+  "developmentProgress": 91.54,
   "manualAcceptanceProgress": 4.27,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -117,11 +117,11 @@
       "label": "Packaging, documentazione e reporting",
       "requirements": 15,
       "weight_percent": 6.41,
-      "development_evidence_floor_percent": 53.33,
+      "development_evidence_floor_percent": 55,
       "manual_acceptance_coverage_percent": 0,
       "manual_fully_accepted_percent": 0,
       "missing_criteria": 5,
-      "unverifiable_criteria": 24,
+      "unverifiable_criteria": 23,
       "unassessed_criteria": 0
     }
   ],
@@ -135,6 +135,25 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1346,
+      "title": "DOC-01 — guida installazione e primo avvio IT/EN",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1346",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-08T23:27:07Z",
+      "mergedAt": "2026-12-08T23:27:05Z",
+      "labels": [
+        "P0"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "599b5babd3c179b9862da7b2764760ad5c5eb8bd",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48185482248"
+      }
+    },
     {
       "number": 1345,
       "title": "SECDEV-08 — chiusura implementativa rilascio e manutenzione",
@@ -263,9 +282,9 @@
       "milestone": "1.0.0",
       "headSha": "c165a3fa2ee29ae9e88031491df720d45667ad83",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48144464717"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1654,25 +1673,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1258,
-      "title": "JOO-02: native Joomla template and responsive integration verification",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1258",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-05T02:07:50Z",
-      "mergedAt": "2026-12-05T02:07:48Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "ea2c135efb944d2ecffcc0d873c726f8d332820c",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1716,8 +1716,8 @@
   },
   "package": {
     "name": "JD-Learn-0.74.2-dev",
-    "createdAt": "2026-12-08T23:07:15Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48182445361/artifacts/16227362306"
+    "createdAt": "2026-12-08T23:26:40Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48185482248/artifacts/16227354899"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
