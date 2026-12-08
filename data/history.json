@@ -1,8 +1,32 @@
 {
   "schema": 1,
   "baselineAt": "2026-11-17T22:28:02.217447+00:00",
-  "generatedAt": "2026-12-08T20:47:47.300681+00:00",
+  "generatedAt": "2026-12-08T21:47:11.751826+00:00",
   "events": [
+    {
+      "type": "requirement_changed",
+      "at": "2026-12-08T21:47:11.751826+00:00",
+      "commit": "d8fe15f0cdb1a84d3b0eaeda64eb1d984ae4c4fd",
+      "id": "SECDEV-06",
+      "from": "Parziale",
+      "to": "Completata"
+    },
+    {
+      "type": "pr_merged",
+      "at": "2026-12-08T21:46:37Z",
+      "commit": "d8fe15f0cdb1a84d3b0eaeda64eb1d984ae4c4fd",
+      "number": 1342,
+      "title": "SECDEV-06 — chiusura implementativa segreti e dati",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1342"
+    },
+    {
+      "type": "estimate_changed",
+      "at": "2026-12-08T21:47:11.751826+00:00",
+      "commit": "d8fe15f0cdb1a84d3b0eaeda64eb1d984ae4c4fd",
+      "from": 90.34,
+      "to": 90.77,
+      "asOf": "2026-12-08"
+    },
     {
       "type": "requirement_changed",
       "at": "2026-12-08T20:47:47.300681+00:00",
@@ -1556,30 +1580,6 @@
       "at": "2026-12-05T23:47:16.764312+00:00",
       "commit": "a59712481c92e29b3b3529a4dff51a889d50104e",
       "id": "UI-03",
-      "from": "Parziale",
-      "to": "Completata"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-12-05T23:46:47Z",
-      "commit": "a59712481c92e29b3b3529a4dff51a889d50104e",
-      "number": 1283,
-      "title": "fix(ui): complete frontend DOM and CSS customization contracts (UI-01/02/03)",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1283"
-    },
-    {
-      "type": "estimate_changed",
-      "at": "2026-12-05T23:47:16.764312+00:00",
-      "commit": "a59712481c92e29b3b3529a4dff51a889d50104e",
-      "from": 78.27,
-      "to": 78.74,
-      "asOf": "2026-12-03"
-    },
-    {
-      "type": "requirement_changed",
-      "at": "2026-12-05T23:04:53.338457+00:00",
-      "commit": "f16217684e53f5c96870e12590fca31271a80e15",
-      "id": "STU-01",
       "from": "Parziale",
       "to": "Completata"
     }

@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-08T20:47:47.300681+00:00",
+  "generatedAt": "2026-12-08T21:47:11.751826+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "855dc24cc08d9b1c15c830f095c783d9878d2cf1",
-  "progress": 90.34,
-  "developmentProgress": 90.34,
+  "sourceCommit": "d8fe15f0cdb1a84d3b0eaeda64eb1d984ae4c4fd",
+  "progress": 90.77,
+  "developmentProgress": 90.77,
   "manualAcceptanceProgress": 4.27,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -105,11 +105,11 @@
       "label": "Privacy, sicurezza e compatibilità",
       "requirements": 51,
       "weight_percent": 21.79,
-      "development_evidence_floor_percent": 80.27,
+      "development_evidence_floor_percent": 82.23,
       "manual_acceptance_coverage_percent": 0,
       "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
-      "unverifiable_criteria": 29,
+      "unverifiable_criteria": 25,
       "unassessed_criteria": 0
     },
     {
@@ -136,12 +136,31 @@
   },
   "prs": [
     {
+      "number": 1342,
+      "title": "SECDEV-06 — chiusura implementativa segreti e dati",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1342",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-08T21:46:40Z",
+      "mergedAt": "2026-12-08T21:46:37Z",
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "da350f0a7501447d89662e1aaab387ab76cdb331",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48166677973"
+      }
+    },
+    {
       "number": 1341,
       "title": "SECDEV-02 — chiusura implementativa core Joomla e PHP",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1341",
       "status": "merged",
       "draft": false,
-      "updated": "2026-12-08T20:47:22Z",
+      "updated": "2026-12-08T20:48:02Z",
       "mergedAt": "2026-12-08T20:47:20Z",
       "labels": [
         "P1"
@@ -151,7 +170,7 @@
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48156163392"
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48157898687"
       }
     },
     {
@@ -245,9 +264,9 @@
       "milestone": "1.0.0",
       "headSha": "97190c5084b9c8bed1839bcc6c6eca78f9a4077e",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48102458319"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1657,26 +1676,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1254,
-      "title": "CORE-13: reconcile completed implementation and routing evidence",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1254",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-04T23:51:16Z",
-      "mergedAt": "2026-12-04T23:51:13Z",
-      "labels": [
-        "documentation",
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "4492e7bf1557a00ef0ff28dd125889272c8e3af7",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1719,9 +1718,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.74.1-dev",
-    "createdAt": "2026-12-08T20:44:59Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48156163392/artifacts/16214215905"
+    "name": "JD-Learn-0.74.2-dev",
+    "createdAt": "2026-12-08T21:40:25Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48166677973/artifacts/16220258820"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

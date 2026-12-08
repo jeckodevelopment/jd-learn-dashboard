@@ -2235,12 +2235,12 @@
   {
     "id": "SECDEV-06",
     "area": "SECDEV",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "1",
-    "todo": "Completare lifecycle/cache dei segreti e minimizzazione dei form/log core non coperti; export avanzati differiti.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-115; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Verifica completa di tutti i form/log/export futuri e lifecycle/cache dei segreti nell’ambiente reale.",
+    "prs": "1;1342",
+    "todo": "Nessuno nel perimetro software approvato. Mantiene i gate; nuove lacune riproducibili richiedono correzioni.",
+    "tests": "AC-115: configurazione server e rotazione Stream reali; ispezione config, export, log, browser, ZIP, protezione backup e storage, proxy/cache e ruoli. Eventuali token letterali preesistenti richiedono sostituzione/rotazione e valutazione delle copie. Collaudo non eseguito.",
     "criteria": "Segreti e dati.  SecretProvider/configurazione server protetta, chiavi separate dal database ove necessarie, nessun segreto nei form lezione, DTO, export, log o pacchetti. Primitive crittografiche sicure mantenute, cache personale corretta, risposte quiz non anticipate e nessuna crittografia proprietaria improvvisata. Un normale campo password del form non viene considerato automaticamente cifratura a riposo"
   },
   {
