@@ -1036,13 +1036,13 @@
   {
     "id": "CORE-22",
     "area": "CORE",
-    "state": "Completata",
+    "state": "Parziale",
     "scope": "1.0.0",
     "manual": "Non eseguita",
     "prs": "1;110;128;203;236;243;249",
-    "todo": "Nessuno nel perimetro software approvato 1.0.0. Package, manifest, update server, pipeline release e procedure di recovery sono presenti; l’esecuzione di upgrade/restore su hosting reale è accettazione manuale.",
-    "tests": "Eseguire e registrare AC-14/76 su Joomla candidato: rilevamento e upgrade nativo dell’intero package con dati/configurazioni/plug-in persistenti, casi di feed/ZIP non disponibili o incompatibili, backup e ripristino in ambiente isolato. Collaudo update server e recovery su hosting variabili ancora in attesa.",
-    "criteria": "Installazione e aggiornamenti; Manifest, update server, gestione dipendenze e migrazioni supportate; messaggi post-installazione dove necessari"
+    "todo": "US-07: generare e pubblicare il changelog XML dalle note DOC-10; inserire changelogurl nella voce stabile del feed Joomla. Nessun altro criterio software riaperto.",
+    "tests": "Eseguire e registrare AC-14/76 su Joomla candidato: rilevamento e upgrade nativo dell’intero package con dati/configurazioni/plug-in persistenti, casi di feed/ZIP non disponibili o incompatibili, backup e ripristino in ambiente isolato. Collaudo update server e recovery su hosting variabili ancora in attesa. Dopo lo sviluppo di US-07, verificare su Joomla che il pulsante apra le note della versione proposta senza avviare l’aggiornamento.",
+    "criteria": "Installazione e aggiornamenti; Manifest, update server, gestione dipendenze e migrazioni supportate; messaggi post-installazione dove necessari; US-07: visualizzare il changelog della versione stabile proposta nella schermata nativa Aggiornamenti prima di installarla."
   },
   {
     "id": "CORE-23",
