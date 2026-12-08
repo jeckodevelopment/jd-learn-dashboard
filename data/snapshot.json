@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-08T22:51:58.185942+00:00",
+  "generatedAt": "2026-12-08T23:10:03.845677+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "6370add7cc1a2695c53ce93e043bef285a1a0dae",
-  "progress": 91.09,
-  "developmentProgress": 91.09,
+  "sourceCommit": "e73abfc4b71a98c77a87a9faa23626fa8960cd5a",
+  "progress": 91.43,
+  "developmentProgress": 91.43,
   "manualAcceptanceProgress": 4.27,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -105,11 +105,11 @@
       "label": "Privacy, sicurezza e compatibilità",
       "requirements": 51,
       "weight_percent": 21.79,
-      "development_evidence_floor_percent": 83.7,
+      "development_evidence_floor_percent": 85.27,
       "manual_acceptance_coverage_percent": 0,
       "manual_fully_accepted_percent": 0,
       "missing_criteria": 0,
-      "unverifiable_criteria": 22,
+      "unverifiable_criteria": 18,
       "unassessed_criteria": 0
     },
     {
@@ -135,6 +135,25 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1345,
+      "title": "SECDEV-08 — chiusura implementativa rilascio e manutenzione",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1345",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-08T23:09:37Z",
+      "mergedAt": "2026-12-08T23:09:35Z",
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "99eda1b84e993710863735b59345233ba583d8ae",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48182445361"
+      }
+    },
     {
       "number": 1344,
       "title": "SEC-P5 — decisione NO-GO e gate di approvazione della release",
@@ -264,9 +283,9 @@
       "milestone": "1.0.0",
       "headSha": "390cf81a3c53db9a5e1825eedbfbf025d3b1877f",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48139812896"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1654,26 +1673,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1257,
-      "title": "HTTP-01–06: reconcile all 22 implementation criteria",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1257",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-05T01:43:04Z",
-      "mergedAt": "2026-12-05T01:43:02Z",
-      "labels": [
-        "documentation",
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "750da0d52b3de187a56bdfae82653b47e937f181",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1717,8 +1716,8 @@
   },
   "package": {
     "name": "JD-Learn-0.74.2-dev",
-    "createdAt": "2026-12-08T22:46:42Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48178548252/artifacts/16225408139"
+    "createdAt": "2026-12-08T23:07:15Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48182445361/artifacts/16227362306"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

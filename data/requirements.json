@@ -2257,12 +2257,12 @@
   {
     "id": "SECDEV-08",
     "area": "SECDEV",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "1;110;128;203;236;243;249",
-    "todo": "Completare update server/firma e istruzioni di manutenzione/recovery per il core; installazione/upgrade già implementati.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-117; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Update server/firma, backup-ripristino verificato, matrice completa su patch corrente e documentazione finale di tutti i moduli.",
+    "prs": "1;110;128;203;236;243;249;1345",
+    "todo": "Nessuno nel perimetro software approvato. CI candidata obbligatoria; nessuna autorizzazione alla pubblicazione.",
+    "tests": "AC-117: installazione e upgrade su clone, recupero coerente DB/files/configurazione, verifica feed HTTPS e hosting, checksum e collaudo finale IMP-10. Non eseguiti.",
     "criteria": "Rilascio e manutenzione.  Build riproducibile, pacchetto senza segreti/file dev, checksum, changelog e aggiornamenti Joomla su HTTPS. Collaudare installazione, aggiornamenti con dati/configurazioni esistenti e recupero; ripetere le verifiche pertinenti per modifiche sensibili. Nessuna checklist viene dichiarata superata prima dell'esecuzione"
   },
   {
