@@ -1190,23 +1190,23 @@
   {
     "id": "PERF-06",
     "area": "PERF",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "93;190",
-    "todo": "Completare cache metadati e invalidazione multilivello dei flussi core non coperti.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-38; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Cache metadati e invalidazione complete, test di tutte le viste/chiavi multilivello e carico.",
+    "prs": "93;190;1358",
+    "todo": "Nessuno per la baseline; configurazione reale e misurazioni restano collaudo.",
+    "tests": "AC-38: Joomla e reverse proxy/CDN effettivi con due utenti, un ospite, mutazioni editoriali, nuova versione e revoca.",
     "criteria": "Cache e autorizzazioni.  Cache dei metadati non personali con invalidazione su modifica/pubblicazione. Risultati, risposte, token e stato personale non entrano in cache pubbliche né nelle pagine HTML condivise. Quando una vista dipende da lingua o livelli di accesso, le chiavi o l'esclusione dalla cache devono rispecchiarlo. Nessuna ottimizzazione può prolungare silenziosamente un'autorizzazione revocata. Cache condivisa opzionale secondo infrastruttura; il prodotto non deve richiedere un servizio esterno proprietario per funzionare"
   },
   {
     "id": "PERF-07",
     "area": "PERF",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "177;226",
-    "todo": "Completare collaudo e misurazioni di hosting/carico; il flusso standard non dipende da Nginx.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-28; AC-36; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Configurazione hosting/provider reali e benchmark; non si presume un web server specifico.",
+    "prs": "177;226;1358",
+    "todo": "Nessuno per la baseline; configurazione reale e misurazioni restano collaudo.",
+    "tests": "AC-28 e AC-36: Stream reale, payload e tempi per i Range, processi PHP e concorrenza sulla candidata e ambiente dichiarati.",
     "criteria": "Video e file.  YouTube, Vimeo e Cloudflare erogano il flusso direttamente al browser: PHP Joomla non fa da proxy ai segmenti video. Token Stream generati sul server senza interrogare l'API del provider a ogni evento di progresso; chiavi e configurazioni protette. I video locali necessitano di consegna efficiente da web server o storage autorizzato e relativo collaudo: non si assume che un normale hosting PHP possa distribuire centinaia di flussi. Per file grandi prevedere consegna autorizzata senza mantenere inutilmente occupato un processo PHP"
   },
   {

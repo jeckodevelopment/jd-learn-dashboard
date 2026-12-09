@@ -1,8 +1,40 @@
 {
   "schema": 1,
   "baselineAt": "2026-11-17T22:28:02.217447+00:00",
-  "generatedAt": "2026-12-09T16:46:19.075985+00:00",
+  "generatedAt": "2026-12-09T17:09:21.645359+00:00",
   "events": [
+    {
+      "type": "requirement_changed",
+      "at": "2026-12-09T17:09:21.645359+00:00",
+      "commit": "2d050aad31f6ca22e061d2d8d385927e82b6550f",
+      "id": "PERF-06",
+      "from": "Parziale",
+      "to": "Completata"
+    },
+    {
+      "type": "requirement_changed",
+      "at": "2026-12-09T17:09:21.645359+00:00",
+      "commit": "2d050aad31f6ca22e061d2d8d385927e82b6550f",
+      "id": "PERF-07",
+      "from": "Parziale",
+      "to": "Completata"
+    },
+    {
+      "type": "pr_merged",
+      "at": "2026-12-09T17:08:54Z",
+      "commit": "2d050aad31f6ca22e061d2d8d385927e82b6550f",
+      "number": 1358,
+      "title": "PERF-06/07: Cache metadata and bound protected delivery",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1358"
+    },
+    {
+      "type": "estimate_changed",
+      "at": "2026-12-09T17:09:21.645359+00:00",
+      "commit": "2d050aad31f6ca22e061d2d8d385927e82b6550f",
+      "from": 94.57,
+      "to": 94.92,
+      "asOf": "2026-12-09"
+    },
     {
       "type": "requirement_changed",
       "at": "2026-12-09T16:46:19.075985+00:00",
@@ -1550,38 +1582,6 @@
       "id": "CFG-03",
       "from": "Parziale",
       "to": "Completata"
-    },
-    {
-      "type": "requirement_changed",
-      "at": "2026-12-06T17:20:08.840251+00:00",
-      "commit": "bda2ceeb686d22b9c409cb7aae24453722653968",
-      "id": "CFG-04",
-      "from": "Parziale",
-      "to": "Completata"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-12-06T17:19:41Z",
-      "commit": "bda2ceeb686d22b9c409cb7aae24453722653968",
-      "number": 1295,
-      "title": "Complete CFG-01–04 configuration, snapshots, errors and manuals",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1295"
-    },
-    {
-      "type": "estimate_changed",
-      "at": "2026-12-06T17:20:08.840251+00:00",
-      "commit": "bda2ceeb686d22b9c409cb7aae24453722653968",
-      "from": 81.23,
-      "to": 82.17,
-      "asOf": "2026-12-03"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-12-06T16:25:08Z",
-      "commit": "d294fc39d9d4eb158914345adb78c429a2952837",
-      "number": 1294,
-      "title": "docs: CFG-04 — manuali offline e procedura di ripristino",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1294"
     }
   ]
 }

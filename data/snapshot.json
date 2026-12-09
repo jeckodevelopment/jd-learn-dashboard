@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-09T16:46:19.075985+00:00",
+  "generatedAt": "2026-12-09T17:09:21.645359+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "71335c3b7d0e3819f752e8d236ab93e93cdc03c0",
-  "progress": 94.57,
-  "developmentProgress": 94.57,
+  "sourceCommit": "2d050aad31f6ca22e061d2d8d385927e82b6550f",
+  "progress": 94.92,
+  "developmentProgress": 94.92,
   "manualAcceptanceProgress": 4.27,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -105,11 +105,11 @@
       "label": "Privacy, sicurezza e compatibilità",
       "requirements": 51,
       "weight_percent": 21.79,
-      "development_evidence_floor_percent": 92.14,
+      "development_evidence_floor_percent": 93.77,
       "manual_acceptance_coverage_percent": 0.0,
       "manual_fully_accepted_percent": 0.0,
       "missing_criteria": 0,
-      "unverifiable_criteria": 11,
+      "unverifiable_criteria": 9,
       "unassessed_criteria": 0
     },
     {
@@ -135,6 +135,25 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1358,
+      "title": "PERF-06/07: Cache metadata and bound protected delivery",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1358",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-09T17:08:57Z",
+      "mergedAt": "2026-12-09T17:08:54Z",
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "8dbdd89ebd7632b3c881282cf5b9c3c975ec8ed5",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48355260677"
+      }
+    },
     {
       "number": 1357,
       "title": "PERF-05: Bound video and quiz progress saves",
@@ -329,9 +348,9 @@
       "milestone": "1.0.0",
       "headSha": "2e1ee489a6c8c8246ebe721348ce4cca6a11463c",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48295246238"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1660,26 +1679,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1270,
-      "title": "LIFE-02/03/09 e LES-01–04: chiusura del perimetro implementativo",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1270",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-05T16:30:07Z",
-      "mergedAt": "2026-12-05T16:30:00Z",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "49365e3fd7cdb85d8f309a57dadec6db1398d184",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1722,9 +1721,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.74.5-dev",
-    "createdAt": "2026-12-09T16:44:03Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48351504765/artifacts/16310010176"
+    "name": "JD-Learn-0.74.6-dev",
+    "createdAt": "2026-12-09T17:02:24Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48355260677/artifacts/16311700333"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
