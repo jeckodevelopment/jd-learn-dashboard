@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-09T13:25:25.387711+00:00",
+  "generatedAt": "2026-12-09T13:49:01.876638+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "118aa95ac4e491d2b3869a57f663bb4c5f760246",
-  "progress": 92.08,
-  "developmentProgress": 92.08,
+  "sourceCommit": "e92f8e11c550916b27243cede957aac829d910d1",
+  "progress": 92.5,
+  "developmentProgress": 92.5,
   "manualAcceptanceProgress": 4.27,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -117,11 +117,11 @@
       "label": "Packaging, documentazione e reporting",
       "requirements": 15,
       "weight_percent": 6.41,
-      "development_evidence_floor_percent": 63.33,
+      "development_evidence_floor_percent": 70.0,
       "manual_acceptance_coverage_percent": 0.0,
       "manual_fully_accepted_percent": 0.0,
       "missing_criteria": 5,
-      "unverifiable_criteria": 18,
+      "unverifiable_criteria": 15,
       "unassessed_criteria": 0
     }
   ],
@@ -135,6 +135,26 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1351,
+      "title": "DOC-06: complete contextual IT/EN help",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1351",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-09T13:48:28Z",
+      "mergedAt": "2026-12-09T13:48:25Z",
+      "labels": [
+        "documentation",
+        "P0"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "2235e26f25a7fb05ebae66f6cc2f8eef543ab50a",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48314236341"
+      }
+    },
     {
       "number": 1350,
       "title": "docs(DOC-04): completa il riferimento tecnico di package e servizi Joomla",
@@ -1655,25 +1675,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1263,
-      "title": "SIC-01/02: chiusura implementativa sicurezza e upload 1.0.0",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1263",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-05T12:08:55Z",
-      "mergedAt": "2026-12-05T12:08:53Z",
-      "labels": [
-        "P0"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "18dec0f33178cc6838693fb294636a9c40b99bda",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1716,9 +1717,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.74.2-dev",
-    "createdAt": "2026-12-09T13:13:09Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48308647331/artifacts/16288086783"
+    "name": "JD-Learn-0.74.3-dev",
+    "createdAt": "2026-12-09T13:44:49Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48314236341/artifacts/16292500229"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
