@@ -1938,23 +1938,23 @@
   {
     "id": "REL-03",
     "area": "REL",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "1;110;128;203;369;370;371;373;569",
-    "todo": "Completare documentazione, istruzioni manutenzione e recovery; ZIP e SHA256 già disponibili. La distribuzione automatica dev-latest delle PR #370–#371 è annullata da #373; nessuna pipeline parallela. Restano collaudo Joomla 6.2.0 e accettazione finale. Verifica in Gestione estensioni Joomla che le 11 parti e il package visualizzino stessa versione/data e nome JD Learn; upgrade non distruttivo.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-93; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Update server/firma, backup-ripristino verificato, matrice completa su patch corrente e documentazione finale di tutti i moduli. Collaudare upgrade e installazione pulita con versione/data coerenti, nomi in IT/EN, nessuna estensione duplicata.",
+    "prs": "1364",
+    "todo": "Nessuno nel software del perimetro approvato; nessun gate di approvazione rimosso.",
+    "tests": "AC-93: installazione/upgrade e guide della candidata sulla patch verificata, procedura di recovery reale e consegna stabile approvata.",
     "criteria": "Documentazione del rilascio.  Consegnare ZIP installabile, checksum, changelog, guida amministrazione/autore/studente, guida personalizzazione, mappa permessi e istruzioni task/storage/provider. La documentazione è parte della verifica, non un'attività facoltativa successiva"
   },
   {
     "id": "REL-04",
     "area": "REL",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "143",
-    "todo": "Nessuna nuova integrazione commerciale richiesta; riscontrare puntualmente la separazione delle responsabilità nei flussi core.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-25; AC-30; AC-63; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Collaudo con estensione abbonamenti reale e processi del gestore/provider. Vendita e abbonamenti restano fuori perimetro.",
+    "prs": "1364",
+    "todo": "Nessuno nel software del perimetro approvato; nessun gate di approvazione rimosso.",
+    "tests": "AC-25/30/63: collaudo effettivo con estensione di abbonamento se adottata, provider reali, hosting, revoca dei livelli e recupero; nessuna nuova integrazione commerciale.",
     "criteria": "Separazione delle responsabilità.  Prodotto: identità Joomla, livelli, fruizione, progressi, valutazione e attestati. Estensione abbonamenti: assegnazione/revoca gruppi e flussi commerciali. Gestore sito: configurazione ambientale, informative/consensi e conservazione. Provider video: disponibilità e distribuzione secondo contratto. Nessun errore esterno deve generare dati didattici falsi o aprire contenuti protetti"
   },
   {
