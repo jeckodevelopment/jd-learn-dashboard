@@ -1135,12 +1135,12 @@
   {
     "id": "PERF-01",
     "area": "PERF",
-    "state": "Non iniziata",
+    "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "",
-    "todo": "Realizzare e verificare i criteri della descrizione baseline; nessuna copertura dedotta da funzioni vicine.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-36; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Realizzare e verificare i criteri della descrizione baseline; nessuna copertura dedotta da funzioni vicine.",
+    "prs": "1353",
+    "todo": "Nessuno per la definizione e validazione del piano; modello di carico e misure dei lotti PERF-02/03/10 separati.",
+    "tests": "Dichiarare hosting e sonda effettivi. Concordare ed eseguire AC-36 fuori dalle pipeline, verificare tempi, integrità, carico osservato e saturazione. Nessuna capacità dichiarata ora.",
     "criteria": "Definizione del carico.  Utenti registrati, sessioni aperte, studenti attivi e richieste simultanee sono grandezze distinte. La richiesta confermata è il supporto a centinaia di studenti attivi in contemporanea. Profilo di collaudo confermato: 300 studenti attivi per 60 minuti e picco di 500 per 10 minuti, con carico progressivo e prova oltre soglia per individuare il punto di saturazione. Il profilo è un obiettivo di accettazione, non una capacità già ottenuta"
   },
   {

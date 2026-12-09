@@ -1,8 +1,32 @@
 {
   "schema": 1,
   "baselineAt": "2026-11-17T22:28:02.217447+00:00",
-  "generatedAt": "2026-12-09T14:11:10.458116+00:00",
+  "generatedAt": "2026-12-09T14:42:22.234490+00:00",
   "events": [
+    {
+      "type": "requirement_changed",
+      "at": "2026-12-09T14:42:22.234490+00:00",
+      "commit": "5a2446fd1b0226d3ffc5150dd7ff16ad6c9da8f6",
+      "id": "PERF-01",
+      "from": "Non iniziata",
+      "to": "Completata"
+    },
+    {
+      "type": "pr_merged",
+      "at": "2026-12-09T14:41:58Z",
+      "commit": "5a2446fd1b0226d3ffc5150dd7ff16ad6c9da8f6",
+      "number": 1353,
+      "title": "PERF-01: define offline load profile without running a benchmark",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1353"
+    },
+    {
+      "type": "estimate_changed",
+      "at": "2026-12-09T14:42:22.234490+00:00",
+      "commit": "5a2446fd1b0226d3ffc5150dd7ff16ad6c9da8f6",
+      "from": 93.07,
+      "to": 93.5,
+      "asOf": "2026-12-09"
+    },
     {
       "type": "requirement_changed",
       "at": "2026-12-09T14:11:10.458116+00:00",
@@ -1558,30 +1582,6 @@
       "id": "MAIL-02",
       "from": "Parziale",
       "to": "Completata"
-    },
-    {
-      "type": "requirement_changed",
-      "at": "2026-12-06T14:53:34.825902+00:00",
-      "commit": "a9ecc93e079e3e637671724cd1c1d121c030efc3",
-      "id": "MAIL-03",
-      "from": "Parziale",
-      "to": "Completata"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-12-06T14:53:08Z",
-      "commit": "a9ecc93e079e3e637671724cd1c1d121c030efc3",
-      "number": 1291,
-      "title": "fix(mail): chiusura implementativa MAIL-01, MAIL-02 e MAIL-03",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1291"
-    },
-    {
-      "type": "estimate_changed",
-      "at": "2026-12-06T14:53:34.825902+00:00",
-      "commit": "a9ecc93e079e3e637671724cd1c1d121c030efc3",
-      "from": 80.06,
-      "to": 80.61,
-      "asOf": "2026-12-03"
     }
   ]
 }

@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-09T14:11:10.458116+00:00",
+  "generatedAt": "2026-12-09T14:42:22.234490+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "676402c9882ea92932f669213b2a459f69a5138d",
-  "progress": 93.07,
-  "developmentProgress": 93.07,
+  "sourceCommit": "5a2446fd1b0226d3ffc5150dd7ff16ad6c9da8f6",
+  "progress": 93.5,
+  "developmentProgress": 93.5,
   "manualAcceptanceProgress": 4.27,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -105,11 +105,11 @@
       "label": "Privacy, sicurezza e compatibilità",
       "requirements": 51,
       "weight_percent": 21.79,
-      "development_evidence_floor_percent": 85.27,
+      "development_evidence_floor_percent": 87.23,
       "manual_acceptance_coverage_percent": 0.0,
       "manual_fully_accepted_percent": 0.0,
       "missing_criteria": 0,
-      "unverifiable_criteria": 18,
+      "unverifiable_criteria": 16,
       "unassessed_criteria": 0
     },
     {
@@ -135,6 +135,26 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1353,
+      "title": "PERF-01: define offline load profile without running a benchmark",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1353",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-09T14:42:01Z",
+      "mergedAt": "2026-12-09T14:41:58Z",
+      "labels": [
+        "documentation",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "add217947511fdcc374e1049fce2a0178012c74d",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48324489365"
+      }
+    },
     {
       "number": 1352,
       "title": "DOC-08/09: complete documentation gate and troubleshooting",
@@ -307,9 +327,9 @@
       "milestone": "1.0.0",
       "headSha": "7c5ff017aeae5639efc7ca9543beb299a3b09804",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48178548561"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1657,25 +1677,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1265,
-      "title": "EDGE-05/08: chiusura implementativa revoca quiz e concorrenza",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1265",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-05T13:07:41Z",
-      "mergedAt": "2026-12-05T13:07:38Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "13b8462e9b5ff2c9d84f276efbfcedbcc35b7c64",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1719,8 +1720,8 @@
   },
   "package": {
     "name": "JD-Learn-0.74.3-dev",
-    "createdAt": "2026-12-09T14:10:20Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48319149245/artifacts/16292048779"
+    "createdAt": "2026-12-09T14:35:58Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48324489365/artifacts/16296508565"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
