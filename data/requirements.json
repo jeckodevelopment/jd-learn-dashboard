@@ -1916,23 +1916,23 @@
   {
     "id": "REL-01",
     "area": "REL",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "196",
-    "todo": "Completare strumenti di stile/analisi statica/scansioni e report di qualità mancanti; esecuzione dell’accettazione, audit, carico e recovery nelle verifiche residue.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-93; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Matrice completa AC/provider non eseguita, analisi statica/stile/scan completi, audit sicurezza, browser/accessibilità, carico e recovery. Nessun ASVS/WCAG o rilascio certificato.",
+    "prs": "1363",
+    "todo": "Nessuno per la raccolta software 1.0.0; accettazione finale separata.",
+    "tests": "AC-93: eseguire il testbook pertinente sulla candidata e registrare esiti e decisioni.",
     "criteria": "Accettazione funzionale.  Per ogni requisito del rilascio 1, almeno una prova prevista nella matrice, eseguita con risultato e riferimento al build. Nessun caso obbligatorio lasciato senza esito; anomalie registrate con gravità, riproduzione e decisione. Le funzioni differite non possono comparire come completate nel report. Le opzioni disattivate hanno comportamento testato"
   },
   {
     "id": "REL-02",
     "area": "REL",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "196",
-    "todo": "Completare strumenti di stile/analisi statica/scansioni e report di qualità mancanti; esecuzione dell’accettazione, audit, carico e recovery nelle verifiche residue.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-36; AC-76; AC-90; AC-95; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Matrice completa AC/provider non eseguita, analisi statica/stile/scan completi, audit sicurezza, browser/accessibilità, carico e recovery. Nessun ASVS/WCAG o rilascio certificato.",
+    "prs": "1363",
+    "todo": "Nessuno per la raccolta software 1.0.0; accettazione finale separata.",
+    "tests": "AC-36/76/90/95: evidenze reali di carico, upgrade, provider, accessibilità e ripristino. Campagna concordata separatamente.",
     "criteria": "Accettazione non funzionale.  Prove accessibilità automatiche e manuali, controllo ID unici, test sicurezza degli oggetti e dei ruoli, carico misto e picco, aggiornamento con dati esistenti e ripristino. Il report prestazionale contiene l'ambiente e i risultati reali, non solo il numero di utenti virtuali impostato. Testare i provider reali su browser supportati con contenuti autorizzati"
   },
   {

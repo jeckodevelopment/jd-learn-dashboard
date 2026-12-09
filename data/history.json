@@ -1,8 +1,40 @@
 {
   "schema": 1,
   "baselineAt": "2026-11-17T22:28:02.217447+00:00",
-  "generatedAt": "2026-12-09T19:26:21.553419+00:00",
+  "generatedAt": "2026-12-09T19:55:24.856631+00:00",
   "events": [
+    {
+      "type": "requirement_changed",
+      "at": "2026-12-09T19:55:24.856631+00:00",
+      "commit": "16dc3cd98c1e2f742a3b46bd1ef9b0c21e461361",
+      "id": "REL-01",
+      "from": "Parziale",
+      "to": "Completata"
+    },
+    {
+      "type": "requirement_changed",
+      "at": "2026-12-09T19:55:24.856631+00:00",
+      "commit": "16dc3cd98c1e2f742a3b46bd1ef9b0c21e461361",
+      "id": "REL-02",
+      "from": "Parziale",
+      "to": "Completata"
+    },
+    {
+      "type": "pr_merged",
+      "at": "2026-12-09T19:54:55Z",
+      "commit": "16dc3cd98c1e2f742a3b46bd1ef9b0c21e461361",
+      "number": 1363,
+      "title": "Completa gli strumenti REL-01 e REL-02",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1363"
+    },
+    {
+      "type": "estimate_changed",
+      "at": "2026-12-09T19:55:24.856631+00:00",
+      "commit": "16dc3cd98c1e2f742a3b46bd1ef9b0c21e461361",
+      "from": 96.23,
+      "to": 96.38,
+      "asOf": "2026-12-09"
+    },
     {
       "type": "requirement_changed",
       "at": "2026-12-09T19:26:21.553419+00:00",
@@ -1550,38 +1582,6 @@
       "from": 83.1,
       "to": 83.57,
       "asOf": "2026-12-03"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-12-06T20:05:41Z",
-      "commit": "cba89221e6bb130784c93077a732c51d6d2f81d5",
-      "number": 1309,
-      "title": "P2: guida la prima configurazione delle attività pianificate",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1309"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-12-06T19:58:57Z",
-      "commit": "ff08e4a87b6caf51df7b964c9d7a6d110c2e9dfc",
-      "number": 1310,
-      "title": "docs: formalizza il redesign frontend nativo di JD Learn",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1310"
-    },
-    {
-      "type": "requirement_changed",
-      "at": "2026-12-06T19:54:50.360963+00:00",
-      "commit": "ad32b2d0e338eb984287f4a9faf8d2afb3609a51",
-      "id": "CORE-04",
-      "from": "Parziale",
-      "to": "Completata"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-12-06T19:54:30Z",
-      "commit": "ad32b2d0e338eb984287f4a9faf8d2afb3609a51",
-      "number": 1306,
-      "title": "feat(CORE-04/05/06): complete native ACL, template and language integration",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1306"
     }
   ]
 }
