@@ -1138,7 +1138,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "1353",
+    "prs": "1353;1365",
     "todo": "Nessuno per la definizione e validazione del piano; modello di carico e misure dei lotti PERF-02/03/10 separati.",
     "tests": "Dichiarare hosting e sonda effettivi. Concordare ed eseguire AC-36 fuori dalle pipeline, verificare tempi, integrità, carico osservato e saturazione. Nessuna capacità dichiarata ora.",
     "criteria": "Definizione del carico.  Utenti registrati, sessioni aperte, studenti attivi e richieste simultanee sono grandezze distinte. La richiesta confermata è il supporto a centinaia di studenti attivi in contemporanea. Profilo di collaudo confermato: 300 studenti attivi per 60 minuti e picco di 500 per 10 minuti, con carico progressivo e prova oltre soglia per individuare il punto di saturazione. Il profilo è un obiettivo di accettazione, non una capacità già ottenuta"
@@ -1149,7 +1149,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "1354",
+    "prs": "1354;1365",
     "todo": "Nessuno per la definizione e il generatore offline; provisioning e validazione del clone appartengono alla preparazione della prova AC-36.",
     "tests": "Su clone isolato predisporre dati e ruoli, verificare sessioni/token Joomla indipendenti, confermare mix, tempi e picchi della campagna concordata. Nessuna prova eseguita.",
     "criteria": "Modello realistico.  Distribuzione di riferimento: 60% video, 20% quiz, 15% navigazione/consultazione materiali, 5% avvio/completamento corso e attestati. Gli utenti virtuali hanno account distinti e tempi di interazione realistici; non basta aprire sessioni inattive. Aggiungere prove concentrate di accesso ai corsi e invio quiz nello stesso momento. Dataset di riferimento: 10.000 utenti, 500 corsi e 100.000 iscrizioni con progressi/tentativi preesistenti. Volumi e distribuzione definitivi saranno riportati nel verbale di prova"
@@ -1160,7 +1160,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "1355",
+    "prs": "1355;1365",
     "todo": "Nessuno per la definizione dei budget e la valutazione offline; le misure effettive sono una fase di collaudo distinta.",
     "tests": "Sonda nella stessa regione, campioni dei plateau su candidata e controlli di integrità, verbale AC-36 e saturazione osservata; campagna separata e non eseguita.",
     "criteria": "Budget di risposta.  Sull'ambiente di riferimento, misurare tempi HTTP end-to-end dalla sonda nella stessa regione: p95 entro 1,5 s per le pagine LMS e 800 ms per salvataggi di progresso/risposte; p95 entro 2 s per la consegna del quiz, con richiesta di attestato accodata se necessaria. Errori tecnici inattesi e timeout sotto l'1% delle richieste valide; zero perdite o duplicazioni di dati confermati e zero esposizioni tra utenti. Queste soglie sono obiettivi di collaudo confermati, non SLA commerciali. Misurare separatamente rendering client, caricamento dei provider e riproduzione video, esclusi dai tempi del backend Joomla"
@@ -1237,7 +1237,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "1360",
+    "prs": "1360;1365",
     "todo": "Nessuno nel perimetro approvato. Le misure effettive sono collaudo, non implementazione.",
     "tests": "AC-36: acquisire il rapporto effettivo nella campagna separata concordata; benchmark non in pipeline.",
     "criteria": "Ambiente e prova.  Dichiarare per ogni test versione Joomla/PHP/database, CPU, RAM, storage, limiti PHP-FPM/hosting, configurazione cache/sessione, cron/worker, provider e località della sonda. Raccogliere throughput, p50/p95/p99, errori, consumo CPU/RAM, connessioni/lock database, query lente e arretrato code. Eseguire prove con cache fredda e calda, controlli di integrità dopo il carico e ripetizione delle prove dopo cambiamenti rilevanti. Separare test backend con provider simulato da verifiche browser reali dei tre provider, senza caricare artificialmente servizi esterni senza autorizzazione. Il report finale deve dire quale carico è stato sostenuto e quale risorsa ha limitato la prova"
