@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-09T21:22:36.546805+00:00",
+  "generatedAt": "2026-12-09T21:43:38.812468+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "aebd948812c606b586dc9ef3383acc74b06fa6a7",
+  "sourceCommit": "0e0df14d0c8cc6c381e685b918ddccccc42fc6c0",
   "progress": 96.73,
   "developmentProgress": 96.73,
   "manualAcceptanceProgress": 4.27,
@@ -130,11 +130,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 0,
-    "p0": 0,
-    "p1": 0
+    "issuesOpen": 4,
+    "p0": 1,
+    "p1": 3
   },
   "prs": [
+    {
+      "number": 1367,
+      "title": "Corregge i permessi Git del workspace della prova manuale",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1367",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-09T21:43:18Z",
+      "mergedAt": "2026-12-09T21:43:15Z",
+      "labels": [
+        "documentation",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "555aef059a1e0c588839fae33d3f6664c77db491",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48411045467"
+      }
+    },
     {
       "number": 1366,
       "title": "Corregge il checkout Git della prova manuale JD Learn",
@@ -308,9 +328,9 @@
       "milestone": "1.0.0",
       "headSha": "8dbdd89ebd7632b3c881282cf5b9c3c975ec8ed5",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48355260677"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1663,28 +1683,63 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1279,
-      "title": "SCR-01/02/03 — chiusura implementativa catalogo, categorie e scheda corso",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1279",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-05T21:51:03Z",
-      "mergedAt": "2026-12-05T21:50:39Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "577a3fe072929aa0dd6cd9444d95e6192dfd4b0a",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
-  "issues": [],
+  "issues": [
+    {
+      "number": 1371,
+      "title": "Catalogo corsi - Testo introduttivo",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1371",
+      "priority": "P1",
+      "labels": [
+        "enhancement",
+        "UX",
+        "P1",
+        "frontend"
+      ],
+      "updated": "2026-12-09T21:36:19Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 1370,
+      "title": "Errore 403 su pulsante \"Segna come completato\"",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1370",
+      "priority": "P0",
+      "labels": [
+        "bug",
+        "P0"
+      ],
+      "updated": "2026-12-09T21:34:51Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 1369,
+      "title": "Catalogo corsi - Mostra/Nascondi opzioni",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1369",
+      "priority": "P1",
+      "labels": [
+        "enhancement",
+        "UX",
+        "P1",
+        "frontend"
+      ],
+      "updated": "2026-12-09T21:33:05Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 1368,
+      "title": "Quiz - Testo introduttivo",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1368",
+      "priority": "P1",
+      "labels": [
+        "enhancement",
+        "UX",
+        "P1"
+      ],
+      "updated": "2026-12-09T21:31:08Z",
+      "milestone": "1.0.0"
+    }
+  ],
   "manualQa": {
     "schema": 1,
     "updatedAt": "2026-11-17",
@@ -1713,8 +1768,8 @@
   },
   "package": {
     "name": "JD-Learn-0.74.9-dev",
-    "createdAt": "2026-12-09T21:21:11Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48406940214/artifacts/16335892597"
+    "createdAt": "2026-12-09T21:42:43Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48411045467/artifacts/16336883860"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
