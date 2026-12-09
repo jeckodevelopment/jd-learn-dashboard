@@ -1,8 +1,32 @@
 {
   "schema": 1,
   "baselineAt": "2026-11-17T22:28:02.217447+00:00",
-  "generatedAt": "2026-12-09T04:41:47.880312+00:00",
+  "generatedAt": "2026-12-09T07:09:17.462964+00:00",
   "events": [
+    {
+      "type": "requirement_changed",
+      "at": "2026-12-09T07:09:17.462964+00:00",
+      "commit": "62c16cfd3060cb90f1afe4bab786ff31c901f08f",
+      "id": "DOC-02",
+      "from": "Parziale",
+      "to": "Completata"
+    },
+    {
+      "type": "pr_merged",
+      "at": "2026-12-09T07:08:45Z",
+      "commit": "62c16cfd3060cb90f1afe4bab786ff31c901f08f",
+      "number": 1347,
+      "title": "docs(DOC-02): completa la revisione delle 29 schermate amministrative",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1347"
+    },
+    {
+      "type": "estimate_changed",
+      "at": "2026-12-09T07:09:17.462964+00:00",
+      "commit": "62c16cfd3060cb90f1afe4bab786ff31c901f08f",
+      "from": 91.54,
+      "to": 91.65,
+      "asOf": "2026-12-08"
+    },
     {
       "type": "requirement_changed",
       "at": "2026-12-08T23:27:27.450312+00:00",
@@ -1558,30 +1582,6 @@
       "id": "JOO-01",
       "from": "Parziale",
       "to": "Completata"
-    },
-    {
-      "type": "requirement_changed",
-      "at": "2026-12-06T01:20:43.135821+00:00",
-      "commit": "c9a370583ce2744815a0e10be4ba69ecb736bac7",
-      "id": "JOO-03",
-      "from": "Parziale",
-      "to": "Completata"
-    },
-    {
-      "type": "requirement_changed",
-      "at": "2026-12-06T01:20:43.135821+00:00",
-      "commit": "c9a370583ce2744815a0e10be4ba69ecb736bac7",
-      "id": "JOO-05",
-      "from": "Parziale",
-      "to": "Completata"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-12-06T01:20:19Z",
-      "commit": "c9a370583ce2744815a0e10be4ba69ecb736bac7",
-      "number": 1286,
-      "title": "JOO-01/03/05: complete package, recovery and scale implementation",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1286"
     }
   ]
 }
