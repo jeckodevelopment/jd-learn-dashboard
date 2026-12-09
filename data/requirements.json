@@ -1245,12 +1245,12 @@
   {
     "id": "PERF-11",
     "area": "PERF",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "124",
-    "todo": "Completare diagnostica delle esecuzioni/task core; code generali e report avanzati differiti.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-36; AC-73; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Diagnostica operativa completa, code/lease/ultime esecuzioni e dimensionamento dell’hosting.",
+    "prs": "1361",
+    "todo": "Nessuno per diagnostica core e consultazione passiva; report e code avanzati non richiesti.",
+    "tests": "AC-36/73: campagna separata concordata, verifica cron/worker e ripresa su hosting reale. Il multi-nodo richiede un collaudo dedicato.",
     "criteria": "Operabilità.  Diagnostica di task, code, storage e configurazione; errori tecnici correlabili senza registrare risposte, credenziali o token in chiaro. L'hosting va dimensionato e verificato prima della messa in produzione: il supporto a centinaia di studenti non è una promessa valida su qualsiasi piano condiviso. L'architettura rimane compatibile con crescita successiva su risorse maggiori; un'eventuale distribuzione su più nodi richiede sessioni, cache, file e lock condivisi e un collaudo dedicato"
   },
   {

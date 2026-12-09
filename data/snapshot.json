@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-09T18:49:52.671473+00:00",
+  "generatedAt": "2026-12-09T19:08:13.732697+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "2f8016415ebd3405fefd8abd4524177557889c10",
-  "progress": 95.85,
-  "developmentProgress": 95.85,
+  "sourceCommit": "e4dcd8f1465962aeb947a4b1d0a8332296fdb158",
+  "progress": 96.06,
+  "developmentProgress": 96.06,
   "manualAcceptanceProgress": 4.27,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -105,11 +105,11 @@
       "label": "Privacy, sicurezza e compatibilità",
       "requirements": 51,
       "weight_percent": 21.79,
-      "development_evidence_floor_percent": 98.02,
+      "development_evidence_floor_percent": 99.0,
       "manual_acceptance_coverage_percent": 0.0,
       "manual_fully_accepted_percent": 0.0,
       "missing_criteria": 0,
-      "unverifiable_criteria": 4,
+      "unverifiable_criteria": 3,
       "unassessed_criteria": 0
     },
     {
@@ -129,7 +129,7 @@
   "progressBasis": "Criterion-based evidence floor with equal weight per in-scope requirement; unverifiable and unassessed criteria count as zero. Manual acceptance is calculated independently from REQUIREMENTS_STATUS.csv.",
   "counts": {
     "requirements": 269,
-    "prOpen": 1,
+    "prOpen": 0,
     "issuesOpen": 1,
     "p0": 0,
     "p1": 1
@@ -139,20 +139,20 @@
       "number": 1361,
       "title": "Chiude l’implementazione PERF-11",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1361",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-09T18:48:56Z",
-      "mergedAt": null,
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-09T19:07:48Z",
+      "mergedAt": "2026-12-09T19:07:46Z",
       "labels": [
         "documentation",
         "P1"
       ],
       "milestone": "1.0.0",
-      "headSha": "2ba99a018c96fb5bc5b75ea316b9bc0f786e41b4",
+      "headSha": "af389f2d2a8b5a96bc6c85adaeb574e11b443010",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48378391410"
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48380458610"
       }
     },
     {
@@ -327,9 +327,9 @@
       "milestone": "1.0.0",
       "headSha": "ac819eb6adaedf54ef960327f37836a6c2ee2aef",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48319149245"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -347,9 +347,9 @@
       "milestone": "1.0.0",
       "headSha": "2235e26f25a7fb05ebae66f6cc2f8eef543ab50a",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48314236341"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1678,26 +1678,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1273,
-      "title": "MAT-06/07/08 — chiusura ciclo materiali e riconciliazione MAT-01–05",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1273",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-05T18:33:42Z",
-      "mergedAt": "2026-12-05T18:32:59Z",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "420298bffc740ad120aa1899585305ac9367e7e6",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1740,9 +1720,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.74.8-dev",
-    "createdAt": "2026-12-09T18:22:58Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48371886563/artifacts/16316503677"
+    "name": "JD-Learn-0.74.9-dev",
+    "createdAt": "2026-12-09T19:06:53Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48380458610/artifacts/16324147689"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
