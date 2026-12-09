@@ -1146,12 +1146,12 @@
   {
     "id": "PERF-02",
     "area": "PERF",
-    "state": "Non iniziata",
+    "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "",
-    "todo": "Realizzare e verificare i criteri della descrizione baseline; nessuna copertura dedotta da funzioni vicine.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-36; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Realizzare e verificare i criteri della descrizione baseline; nessuna copertura dedotta da funzioni vicine.",
+    "prs": "1354",
+    "todo": "Nessuno per la definizione e il generatore offline; provisioning e validazione del clone appartengono alla preparazione della prova AC-36.",
+    "tests": "Su clone isolato predisporre dati e ruoli, verificare sessioni/token Joomla indipendenti, confermare mix, tempi e picchi della campagna concordata. Nessuna prova eseguita.",
     "criteria": "Modello realistico.  Distribuzione di riferimento: 60% video, 20% quiz, 15% navigazione/consultazione materiali, 5% avvio/completamento corso e attestati. Gli utenti virtuali hanno account distinti e tempi di interazione realistici; non basta aprire sessioni inattive. Aggiungere prove concentrate di accesso ai corsi e invio quiz nello stesso momento. Dataset di riferimento: 10.000 utenti, 500 corsi e 100.000 iscrizioni con progressi/tentativi preesistenti. Volumi e distribuzione definitivi saranno riportati nel verbale di prova"
   },
   {

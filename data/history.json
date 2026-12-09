@@ -1,8 +1,32 @@
 {
   "schema": 1,
   "baselineAt": "2026-11-17T22:28:02.217447+00:00",
-  "generatedAt": "2026-12-09T14:42:22.234490+00:00",
+  "generatedAt": "2026-12-09T15:12:01.633829+00:00",
   "events": [
+    {
+      "type": "requirement_changed",
+      "at": "2026-12-09T15:12:01.633829+00:00",
+      "commit": "e9d9e9576d62fa02901baac492b2968267bf080c",
+      "id": "PERF-02",
+      "from": "Non iniziata",
+      "to": "Completata"
+    },
+    {
+      "type": "pr_merged",
+      "at": "2026-12-09T15:11:28Z",
+      "commit": "e9d9e9576d62fa02901baac492b2968267bf080c",
+      "number": 1354,
+      "title": "PERF-02: add reproducible offline workload fixture",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1354"
+    },
+    {
+      "type": "estimate_changed",
+      "at": "2026-12-09T15:12:01.633829+00:00",
+      "commit": "e9d9e9576d62fa02901baac492b2968267bf080c",
+      "from": 93.5,
+      "to": 93.71,
+      "asOf": "2026-12-09"
+    },
     {
       "type": "requirement_changed",
       "at": "2026-12-09T14:42:22.234490+00:00",
@@ -1558,30 +1582,6 @@
       "number": 1292,
       "title": "fix(mail): chiusura implementativa MAIL-04, MAIL-05 e MAIL-06",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1292"
-    },
-    {
-      "type": "estimate_changed",
-      "at": "2026-12-06T15:19:23.288349+00:00",
-      "commit": "9c04696ef2dd5ee9f43bd3f2476ec7c1f02b1c64",
-      "from": 80.61,
-      "to": 80.84,
-      "asOf": "2026-12-03"
-    },
-    {
-      "type": "requirement_changed",
-      "at": "2026-12-06T14:53:34.825902+00:00",
-      "commit": "a9ecc93e079e3e637671724cd1c1d121c030efc3",
-      "id": "MAIL-01",
-      "from": "Parziale",
-      "to": "Completata"
-    },
-    {
-      "type": "requirement_changed",
-      "at": "2026-12-06T14:53:34.825902+00:00",
-      "commit": "a9ecc93e079e3e637671724cd1c1d121c030efc3",
-      "id": "MAIL-02",
-      "from": "Parziale",
-      "to": "Completata"
     }
   ]
 }
