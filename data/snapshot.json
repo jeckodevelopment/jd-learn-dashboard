@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-09T15:33:31.183486+00:00",
+  "generatedAt": "2026-12-09T16:19:31.560914+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "50f6791616bfa3bc379bfce5ca3aec0116b0d6b6",
-  "progress": 94.14,
-  "developmentProgress": 94.14,
+  "sourceCommit": "7fd3c1f925d5a6b0e354a6ff5bc9611a7d6af5a0",
+  "progress": 94.35,
+  "developmentProgress": 94.35,
   "manualAcceptanceProgress": 4.27,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -105,11 +105,11 @@
       "label": "Privacy, sicurezza e compatibilità",
       "requirements": 51,
       "weight_percent": 21.79,
-      "development_evidence_floor_percent": 90.17,
+      "development_evidence_floor_percent": 91.15,
       "manual_acceptance_coverage_percent": 0.0,
       "manual_fully_accepted_percent": 0.0,
       "missing_criteria": 0,
-      "unverifiable_criteria": 13,
+      "unverifiable_criteria": 12,
       "unassessed_criteria": 0
     },
     {
@@ -135,6 +135,26 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1356,
+      "title": "PERF-04: batch dashboard teacher queries and verify query plans",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1356",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-09T16:19:08Z",
+      "mergedAt": "2026-12-09T16:19:05Z",
+      "labels": [
+        "documentation",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "01410bc6bb0b31ac85dbd2427c34f7d678004f48",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48345264321"
+      }
+    },
     {
       "number": 1355,
       "title": "PERF-03: evaluate response budgets and integrity offline",
@@ -329,9 +349,9 @@
       "milestone": "1.0.0",
       "headSha": "599b5babd3c179b9862da7b2764760ad5c5eb8bd",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48185482248"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1660,25 +1680,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1268,
-      "title": "LES-02/03/04: chiusura implementativa sicurezza link e storage",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1268",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-05T14:57:07Z",
-      "mergedAt": "2026-12-05T14:57:05Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "af8a4999b6e953572885d418d40e167ee20f804e",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1721,9 +1722,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.74.3-dev",
-    "createdAt": "2026-12-09T15:29:44Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48335654465/artifacts/16299459884"
+    "name": "JD-Learn-0.74.4-dev",
+    "createdAt": "2026-12-09T16:15:08Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48345264321/artifacts/16305588354"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

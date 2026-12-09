@@ -1168,12 +1168,12 @@
   {
     "id": "PERF-04",
     "area": "PERF",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "138;143",
-    "todo": "Completare piani/query e dataset dei flussi core; report avanzati differiti. Benchmark è verifica, non funzione attestata.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-36; AC-88; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Piani/query e dataset prestazionali reali; report/job completi; nessuna prova300/500 o capacità di hosting certificata.",
+    "prs": "138;143;1356",
+    "todo": "Nessuno per paginazione, accorpamento e regressione SQL; ulteriori affinamenti dipendono dalle misure della candidata.",
+    "tests": "AC-36: rieseguire la verifica su candidata e hosting dichiarati, confrontare piani e query lente, lock e contatori su progressi e roster. Campagna concordata separatamente.",
     "criteria": "Database.  Query paginated e filtri indicizzati; evitare query ripetute per ogni scheda o lezione (N+1). Indici coerenti con utente/iscrizione/versione/lezione/quiz, vincoli univoci e transazioni brevi per le operazioni sensibili. Aggiornamenti del progresso atomici e idempotenti, senza riscrivere l'intero storico del corso a ogni evento. Le viste di sintesi non devono ricostruire tutti gli eventi per ciascuno studente a ogni apertura pagina. Verificare piani di esecuzione e query lente sul dataset di riferimento"
   },
   {
