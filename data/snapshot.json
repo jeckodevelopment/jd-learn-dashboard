@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-09T15:12:01.633829+00:00",
+  "generatedAt": "2026-12-09T15:33:31.183486+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "e9d9e9576d62fa02901baac492b2968267bf080c",
-  "progress": 93.71,
-  "developmentProgress": 93.71,
+  "sourceCommit": "50f6791616bfa3bc379bfce5ca3aec0116b0d6b6",
+  "progress": 94.14,
+  "developmentProgress": 94.14,
   "manualAcceptanceProgress": 4.27,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -105,11 +105,11 @@
       "label": "Privacy, sicurezza e compatibilità",
       "requirements": 51,
       "weight_percent": 21.79,
-      "development_evidence_floor_percent": 88.21,
+      "development_evidence_floor_percent": 90.17,
       "manual_acceptance_coverage_percent": 0.0,
       "manual_fully_accepted_percent": 0.0,
       "missing_criteria": 0,
-      "unverifiable_criteria": 15,
+      "unverifiable_criteria": 13,
       "unassessed_criteria": 0
     },
     {
@@ -135,6 +135,26 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1355,
+      "title": "PERF-03: evaluate response budgets and integrity offline",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1355",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-09T15:33:04Z",
+      "mergedAt": "2026-12-09T15:33:01Z",
+      "labels": [
+        "documentation",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "1c84d2b60d1a14fe8b2196351390f4770a453b81",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48335654465"
+      }
+    },
     {
       "number": 1354,
       "title": "PERF-02: add reproducible offline workload fixture",
@@ -1659,25 +1679,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1267,
-      "title": "EDGE-12 / EDGE-13 / EDGE-14 — chiusura implementativa 1.0.0",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1267",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-05T14:22:58Z",
-      "mergedAt": "2026-12-05T14:22:56Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "36e9ccd40524a9dbd0162560abed8e0efc13636e",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1721,8 +1722,8 @@
   },
   "package": {
     "name": "JD-Learn-0.74.3-dev",
-    "createdAt": "2026-12-09T15:07:16Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48330565220/artifacts/16300571003"
+    "createdAt": "2026-12-09T15:29:44Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48335654465/artifacts/16299459884"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

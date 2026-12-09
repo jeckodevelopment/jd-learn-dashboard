@@ -1157,12 +1157,12 @@
   {
     "id": "PERF-03",
     "area": "PERF",
-    "state": "Non iniziata",
+    "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "",
-    "todo": "Realizzare e verificare i criteri della descrizione baseline; nessuna copertura dedotta da funzioni vicine.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-36; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Realizzare e verificare i criteri della descrizione baseline; nessuna copertura dedotta da funzioni vicine.",
+    "prs": "1355",
+    "todo": "Nessuno per la definizione dei budget e la valutazione offline; le misure effettive sono una fase di collaudo distinta.",
+    "tests": "Sonda nella stessa regione, campioni dei plateau su candidata e controlli di integrità, verbale AC-36 e saturazione osservata; campagna separata e non eseguita.",
     "criteria": "Budget di risposta.  Sull'ambiente di riferimento, misurare tempi HTTP end-to-end dalla sonda nella stessa regione: p95 entro 1,5 s per le pagine LMS e 800 ms per salvataggi di progresso/risposte; p95 entro 2 s per la consegna del quiz, con richiesta di attestato accodata se necessaria. Errori tecnici inattesi e timeout sotto l'1% delle richieste valide; zero perdite o duplicazioni di dati confermati e zero esposizioni tra utenti. Queste soglie sono obiettivi di collaudo confermati, non SLA commerciali. Misurare separatamente rendering client, caricamento dei provider e riproduzione video, esclusi dai tempi del backend Joomla"
   },
   {

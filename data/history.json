@@ -1,8 +1,32 @@
 {
   "schema": 1,
   "baselineAt": "2026-11-17T22:28:02.217447+00:00",
-  "generatedAt": "2026-12-09T15:12:01.633829+00:00",
+  "generatedAt": "2026-12-09T15:33:31.183486+00:00",
   "events": [
+    {
+      "type": "requirement_changed",
+      "at": "2026-12-09T15:33:31.183486+00:00",
+      "commit": "50f6791616bfa3bc379bfce5ca3aec0116b0d6b6",
+      "id": "PERF-03",
+      "from": "Non iniziata",
+      "to": "Completata"
+    },
+    {
+      "type": "pr_merged",
+      "at": "2026-12-09T15:33:01Z",
+      "commit": "50f6791616bfa3bc379bfce5ca3aec0116b0d6b6",
+      "number": 1355,
+      "title": "PERF-03: evaluate response budgets and integrity offline",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1355"
+    },
+    {
+      "type": "estimate_changed",
+      "at": "2026-12-09T15:33:31.183486+00:00",
+      "commit": "50f6791616bfa3bc379bfce5ca3aec0116b0d6b6",
+      "from": 93.71,
+      "to": 94.14,
+      "asOf": "2026-12-09"
+    },
     {
       "type": "requirement_changed",
       "at": "2026-12-09T15:12:01.633829+00:00",
@@ -1558,30 +1582,6 @@
       "id": "MAIL-04",
       "from": "Parziale",
       "to": "Completata"
-    },
-    {
-      "type": "requirement_changed",
-      "at": "2026-12-06T15:19:23.288349+00:00",
-      "commit": "9c04696ef2dd5ee9f43bd3f2476ec7c1f02b1c64",
-      "id": "MAIL-05",
-      "from": "Parziale",
-      "to": "Completata"
-    },
-    {
-      "type": "requirement_changed",
-      "at": "2026-12-06T15:19:23.288349+00:00",
-      "commit": "9c04696ef2dd5ee9f43bd3f2476ec7c1f02b1c64",
-      "id": "MAIL-06",
-      "from": "Parziale",
-      "to": "Completata"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-12-06T15:18:59Z",
-      "commit": "9c04696ef2dd5ee9f43bd3f2476ec7c1f02b1c64",
-      "number": 1292,
-      "title": "fix(mail): chiusura implementativa MAIL-04, MAIL-05 e MAIL-06",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1292"
     }
   ]
 }
