@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-09T12:02:47.795901+00:00",
+  "generatedAt": "2026-12-09T12:32:40.988443+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "3ef4d58f03669712de272990a3daf136f388c612",
-  "progress": 91.65,
-  "developmentProgress": 91.65,
+  "sourceCommit": "da95dcc42ab4e6c4ba751978c0ff941268b7d9de",
+  "progress": 91.97,
+  "developmentProgress": 91.97,
   "manualAcceptanceProgress": 4.27,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -117,11 +117,11 @@
       "label": "Packaging, documentazione e reporting",
       "requirements": 15,
       "weight_percent": 6.41,
-      "development_evidence_floor_percent": 56.67,
+      "development_evidence_floor_percent": 61.67,
       "manual_acceptance_coverage_percent": 0.0,
       "manual_fully_accepted_percent": 0.0,
       "missing_criteria": 5,
-      "unverifiable_criteria": 22,
+      "unverifiable_criteria": 19,
       "unassessed_criteria": 0
     }
   ],
@@ -135,6 +135,26 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1349,
+      "title": "docs(DOC-03): completa i manuali docente e studente",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1349",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-09T12:32:16Z",
+      "mergedAt": "2026-12-09T12:32:13Z",
+      "labels": [
+        "documentation",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "84aa07e93b71f69de886852ff31b3993a8032527",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48300324241"
+      }
+    },
     {
       "number": 1348,
       "title": "docs(DOC-02): registra evidenze post-merge e pacchetto",
@@ -1653,26 +1673,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1261,
-      "title": "PBASE-04: close bundled provider lifecycle and test coverage",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1261",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-05T03:26:38Z",
-      "mergedAt": "2026-12-05T03:26:35Z",
-      "labels": [
-        "documentation",
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "06fe676ce093194609c5b5cd5fc46f5f2043c0f2",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1716,8 +1716,8 @@
   },
   "package": {
     "name": "JD-Learn-0.74.2-dev",
-    "createdAt": "2026-12-09T11:55:08Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48295246238/artifacts/16279529388"
+    "createdAt": "2026-12-09T12:25:06Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48300324241/artifacts/16284055424"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
