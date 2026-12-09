@@ -1,8 +1,40 @@
 {
   "schema": 1,
   "baselineAt": "2026-11-17T22:28:02.217447+00:00",
-  "generatedAt": "2026-12-09T17:30:33.013586+00:00",
+  "generatedAt": "2026-12-09T18:25:27.459119+00:00",
   "events": [
+    {
+      "type": "requirement_changed",
+      "at": "2026-12-09T18:25:27.459119+00:00",
+      "commit": "2f8016415ebd3405fefd8abd4524177557889c10",
+      "id": "PERF-09",
+      "from": "Parziale",
+      "to": "Completata"
+    },
+    {
+      "type": "requirement_changed",
+      "at": "2026-12-09T18:25:27.459119+00:00",
+      "commit": "2f8016415ebd3405fefd8abd4524177557889c10",
+      "id": "PERF-10",
+      "from": "Non iniziata",
+      "to": "Completata"
+    },
+    {
+      "type": "pr_merged",
+      "at": "2026-12-09T18:25:00Z",
+      "commit": "2f8016415ebd3405fefd8abd4524177557889c10",
+      "number": 1360,
+      "title": "Chiude l’implementazione PERF-09 e PERF-10",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1360"
+    },
+    {
+      "type": "estimate_changed",
+      "at": "2026-12-09T18:25:27.459119+00:00",
+      "commit": "2f8016415ebd3405fefd8abd4524177557889c10",
+      "from": 95.21,
+      "to": 95.85,
+      "asOf": "2026-12-09"
+    },
     {
       "type": "requirement_changed",
       "at": "2026-12-09T17:30:33.013586+00:00",
@@ -1550,38 +1582,6 @@
       "id": "CFG-05",
       "from": "Parziale",
       "to": "Completata"
-    },
-    {
-      "type": "requirement_changed",
-      "at": "2026-12-06T18:30:51.133677+00:00",
-      "commit": "694cf5d5cb51ba8ce76fce5fb6cdb59fbb5e8e33",
-      "id": "CFG-06",
-      "from": "Parziale",
-      "to": "Completata"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-12-06T18:30:28Z",
-      "commit": "694cf5d5cb51ba8ce76fce5fb6cdb59fbb5e8e33",
-      "number": 1297,
-      "title": "Complete CORE-01, CORE-02 and CORE-03 native Joomla integration",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1297"
-    },
-    {
-      "type": "estimate_changed",
-      "at": "2026-12-06T18:30:51.133677+00:00",
-      "commit": "694cf5d5cb51ba8ce76fce5fb6cdb59fbb5e8e33",
-      "from": 82.17,
-      "to": 83.1,
-      "asOf": "2026-12-03"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-12-06T17:47:29Z",
-      "commit": "968232d89910d8f2626b1331af14bd17d9d5fe09",
-      "number": 1296,
-      "title": "Complete CFG-05 and CFG-06 release completeness reconciliation",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1296"
     }
   ]
 }

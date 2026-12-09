@@ -1223,23 +1223,23 @@
   {
     "id": "PERF-09",
     "area": "PERF",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "190",
-    "todo": "Completare ottimizzazioni immagini e layout dei flussi core.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-75; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Tutte le ottimizzazioni immagini/layout e metriche frontend in un ambiente dichiarato.",
+    "prs": "1360",
+    "todo": "Nessuno nel perimetro approvato. Le misure effettive sono collaudo, non implementazione.",
+    "tests": "AC-75: acquisire byte, layout, cache e player su Joomla reale.",
     "criteria": "Frontend.  Asset versionati e caricati per vista tramite Web Asset Manager; player inizializzato solo nell'aula o nell'anteprima attivata, non un iframe per ogni scheda del catalogo. Immagini responsive e lazy loading ove opportuno; paginazione obbligatoria per elenchi grandi. Nessun polling continuo di tutte le lezioni o ricaricamento completo dell'aula per salvare il progresso"
   },
   {
     "id": "PERF-10",
     "area": "PERF",
-    "state": "Non iniziata",
+    "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "",
-    "todo": "Realizzare e verificare i criteri della descrizione baseline; nessuna copertura dedotta da funzioni vicine.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-36; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Realizzare e verificare i criteri della descrizione baseline; nessuna copertura dedotta da funzioni vicine.",
+    "prs": "1360",
+    "todo": "Nessuno nel perimetro approvato. Le misure effettive sono collaudo, non implementazione.",
+    "tests": "AC-36: acquisire il rapporto effettivo nella campagna separata concordata; benchmark non in pipeline.",
     "criteria": "Ambiente e prova.  Dichiarare per ogni test versione Joomla/PHP/database, CPU, RAM, storage, limiti PHP-FPM/hosting, configurazione cache/sessione, cron/worker, provider e località della sonda. Raccogliere throughput, p50/p95/p99, errori, consumo CPU/RAM, connessioni/lock database, query lente e arretrato code. Eseguire prove con cache fredda e calda, controlli di integrità dopo il carico e ripetizione delle prove dopo cambiamenti rilevanti. Separare test backend con provider simulato da verifiche browser reali dei tre provider, senza caricare artificialmente servizi esterni senza autorizzazione. Il report finale deve dire quale carico è stato sostenuto e quale risorsa ha limitato la prova"
   },
   {

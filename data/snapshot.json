@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-09T17:30:33.013586+00:00",
+  "generatedAt": "2026-12-09T18:25:27.459119+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "3e5af420bfd187c2741e737f543ccdad4b1db0ed",
-  "progress": 95.21,
-  "developmentProgress": 95.21,
+  "sourceCommit": "2f8016415ebd3405fefd8abd4524177557889c10",
+  "progress": 95.85,
+  "developmentProgress": 95.85,
   "manualAcceptanceProgress": 4.27,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -105,11 +105,11 @@
       "label": "Privacy, sicurezza e compatibilità",
       "requirements": 51,
       "weight_percent": 21.79,
-      "development_evidence_floor_percent": 95.08,
+      "development_evidence_floor_percent": 98.02,
       "manual_acceptance_coverage_percent": 0.0,
       "manual_fully_accepted_percent": 0.0,
       "missing_criteria": 0,
-      "unverifiable_criteria": 7,
+      "unverifiable_criteria": 4,
       "unassessed_criteria": 0
     },
     {
@@ -135,6 +135,26 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1360,
+      "title": "Chiude l’implementazione PERF-09 e PERF-10",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1360",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-09T18:25:02Z",
+      "mergedAt": "2026-12-09T18:25:00Z",
+      "labels": [
+        "documentation",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "b3a62da368787b7afc7ad08b96ac97621bcbed07",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48371886563"
+      }
+    },
     {
       "number": 1359,
       "title": "PERF-08: Bound long certificate operations",
@@ -327,9 +347,9 @@
       "milestone": "1.0.0",
       "headSha": "d6cd3ca5acdb2d67077bb362d2b8aa6a76ee44de",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48308647331"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1658,26 +1678,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1272,
-      "title": "MAT-04/05 — riconciliazione accesso e consegna protetta dei materiali",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1272",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-05T18:08:15Z",
-      "mergedAt": "2026-12-05T18:07:23Z",
-      "labels": [
-        "documentation",
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "ca3ff960150a507a66e5e119e61f11c806175068",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1720,9 +1720,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.74.7-dev",
-    "createdAt": "2026-12-09T17:25:42Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48360133773/artifacts/16312134799"
+    "name": "JD-Learn-0.74.8-dev",
+    "createdAt": "2026-12-09T18:22:58Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48371886563/artifacts/16316503677"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
