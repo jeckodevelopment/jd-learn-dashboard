@@ -1,8 +1,32 @@
 {
   "schema": 1,
   "baselineAt": "2026-11-17T22:28:02.217447+00:00",
-  "generatedAt": "2026-12-09T19:08:13.732697+00:00",
+  "generatedAt": "2026-12-09T19:26:21.553419+00:00",
   "events": [
+    {
+      "type": "requirement_changed",
+      "at": "2026-12-09T19:26:21.553419+00:00",
+      "commit": "10da5a7db69b1800f6c06c2220801cca4b72f383",
+      "id": "SECDEV-07",
+      "from": "Parziale",
+      "to": "Completata"
+    },
+    {
+      "type": "pr_merged",
+      "at": "2026-12-09T19:25:58Z",
+      "commit": "10da5a7db69b1800f6c06c2220801cca4b72f383",
+      "number": 1362,
+      "title": "Completa il riesame verificabile SECDEV-07",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1362"
+    },
+    {
+      "type": "estimate_changed",
+      "at": "2026-12-09T19:26:21.553419+00:00",
+      "commit": "10da5a7db69b1800f6c06c2220801cca4b72f383",
+      "from": 96.06,
+      "to": 96.23,
+      "asOf": "2026-12-09"
+    },
     {
       "type": "requirement_changed",
       "at": "2026-12-09T19:08:13.732697+00:00",
@@ -1558,30 +1582,6 @@
       "number": 1306,
       "title": "feat(CORE-04/05/06): complete native ACL, template and language integration",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1306"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-12-06T19:40:36Z",
-      "commit": "87e944e7bc4836c416dc89324fd9ddd27a6dd320",
-      "number": 1308,
-      "title": "P2: migliora la leggibilità e i pannelli della Diagnostica",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1308"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-12-06T19:14:11Z",
-      "commit": "e00e1c92dcc89061d3ce922572a4d648f426f4fa",
-      "number": 1307,
-      "title": "P2: correggi etichette backend e ritorno alla dashboard dagli Attestati",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1307"
-    },
-    {
-      "type": "requirement_changed",
-      "at": "2026-12-06T18:30:51.133677+00:00",
-      "commit": "694cf5d5cb51ba8ce76fce5fb6cdb59fbb5e8e33",
-      "id": "CORE-01",
-      "from": "Parziale",
-      "to": "Completata"
     }
   ]
 }

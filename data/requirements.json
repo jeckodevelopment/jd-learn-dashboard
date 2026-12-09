@@ -2246,12 +2246,12 @@
   {
     "id": "SECDEV-07",
     "area": "SECDEV",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "196;854;858",
-    "todo": "SECDEV-07/criterion_02 implementato nel software mediante Semgrep e Ruff, pacchetti first-party inventariati e scansioni segreti; restano debito Ruff storico e advisory hosting, criterion_04/05 review finali non verificabili. Il processo verificabile (criterion_01) è implementato e integrato PR #854.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-116; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Matrice completa AC/provider non eseguita, analisi statica/stile/scan completi, audit sicurezza, browser/accessibilità, carico e recovery. Nessun ASVS/WCAG o rilascio certificato.",
+    "prs": "196;854;858;1362",
+    "todo": "Nessuno per la raccolta e il blocco software. Segnalazioni Ruff residue di stile tracciate, senza nuove regressioni.",
+    "tests": "AC-116; advisory e patch dell’hosting reale, riesame delle segnalazioni e assessment indipendente sulla candidata. Nessun GO attribuito.",
     "criteria": "Processo verificabile.  Modello delle minacce, revisione codice sensibile, lockfile/inventario dipendenze, lint/stile/analisi statica/scansione segreti e dipendenze, test positivi e negativi. OWASP ASVS come riferimento con versione fissata, senza certificazioni implicite. Vulnerabilita critiche/alte confermate e pertinenti non risolte bloccano la distribuzione; non applicabilita e falsi positivi motivati"
   },
   {

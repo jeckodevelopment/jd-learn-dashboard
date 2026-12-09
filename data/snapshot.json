@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-09T19:08:13.732697+00:00",
+  "generatedAt": "2026-12-09T19:26:21.553419+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "e4dcd8f1465962aeb947a4b1d0a8332296fdb158",
-  "progress": 96.06,
-  "developmentProgress": 96.06,
+  "sourceCommit": "10da5a7db69b1800f6c06c2220801cca4b72f383",
+  "progress": 96.23,
+  "developmentProgress": 96.23,
   "manualAcceptanceProgress": 4.27,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -105,11 +105,11 @@
       "label": "Privacy, sicurezza e compatibilità",
       "requirements": 51,
       "weight_percent": 21.79,
-      "development_evidence_floor_percent": 99.0,
+      "development_evidence_floor_percent": 99.78,
       "manual_acceptance_coverage_percent": 0.0,
       "manual_fully_accepted_percent": 0.0,
       "missing_criteria": 0,
-      "unverifiable_criteria": 3,
+      "unverifiable_criteria": 1,
       "unassessed_criteria": 0
     },
     {
@@ -135,6 +135,26 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1362,
+      "title": "Completa il riesame verificabile SECDEV-07",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1362",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-09T19:26:01Z",
+      "mergedAt": "2026-12-09T19:25:58Z",
+      "labels": [
+        "documentation",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "b0151dfee24011ef0ff25e74a00667818ae48c96",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48384126273"
+      }
+    },
     {
       "number": 1361,
       "title": "Chiude l’implementazione PERF-11",
@@ -307,9 +327,9 @@
       "milestone": "1.0.0",
       "headSha": "add217947511fdcc374e1049fce2a0178012c74d",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48324489365"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1658,26 +1678,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1274,
-      "title": "MAT-05 — riconciliazione definitiva della consegna PHP protetta",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1274",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-05T18:48:51Z",
-      "mergedAt": "2026-12-05T18:48:48Z",
-      "labels": [
-        "documentation",
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "f9b0d6a1e1dba18c9c5f70d20f7e2ef8293f8173",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1721,8 +1721,8 @@
   },
   "package": {
     "name": "JD-Learn-0.74.9-dev",
-    "createdAt": "2026-12-09T19:06:53Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48380458610/artifacts/16324147689"
+    "createdAt": "2026-12-09T19:25:34Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48384126273/artifacts/16326077321"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
