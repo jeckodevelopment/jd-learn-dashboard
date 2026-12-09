@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-09T17:09:21.645359+00:00",
+  "generatedAt": "2026-12-09T17:30:33.013586+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "2d050aad31f6ca22e061d2d8d385927e82b6550f",
-  "progress": 94.92,
-  "developmentProgress": 94.92,
+  "sourceCommit": "3e5af420bfd187c2741e737f543ccdad4b1db0ed",
+  "progress": 95.21,
+  "developmentProgress": 95.21,
   "manualAcceptanceProgress": 4.27,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -105,11 +105,11 @@
       "label": "Privacy, sicurezza e compatibilità",
       "requirements": 51,
       "weight_percent": 21.79,
-      "development_evidence_floor_percent": 93.77,
+      "development_evidence_floor_percent": 95.08,
       "manual_acceptance_coverage_percent": 0.0,
       "manual_fully_accepted_percent": 0.0,
       "missing_criteria": 0,
-      "unverifiable_criteria": 9,
+      "unverifiable_criteria": 7,
       "unassessed_criteria": 0
     },
     {
@@ -135,6 +135,25 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1359,
+      "title": "PERF-08: Bound long certificate operations",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1359",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-09T17:30:03Z",
+      "mergedAt": "2026-12-09T17:30:00Z",
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "16e93252ef0bc6d102e5bee73231465b65851212",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48360133773"
+      }
+    },
     {
       "number": 1358,
       "title": "PERF-06/07: Cache metadata and bound protected delivery",
@@ -328,9 +347,9 @@
       "milestone": "1.0.0",
       "headSha": "84aa07e93b71f69de886852ff31b3993a8032527",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48300324241"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1659,26 +1678,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1271,
-      "title": "MAT-01/02/03 — completamento ciclo materiali",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1271",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-05T17:40:57Z",
-      "mergedAt": "2026-12-05T17:40:55Z",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "4e04058f165691a84f971a7cbc0b3cb464f0c8a7",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1721,9 +1720,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.74.6-dev",
-    "createdAt": "2026-12-09T17:02:24Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48355260677/artifacts/16311700333"
+    "name": "JD-Learn-0.74.7-dev",
+    "createdAt": "2026-12-09T17:25:42Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48360133773/artifacts/16312134799"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

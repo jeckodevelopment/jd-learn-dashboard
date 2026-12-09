@@ -1212,13 +1212,13 @@
   {
     "id": "PERF-08",
     "area": "PERF",
-    "state": "Non iniziata",
+    "state": "Completata",
     "scope": "Misto",
     "manual": "Non eseguita",
-    "prs": "",
-    "todo": "Realizzare e verificare i criteri della descrizione baseline; nessuna copertura dedotta da funzioni vicine.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-39; AC-73; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Realizzare e verificare i criteri della descrizione baseline; nessuna copertura dedotta da funzioni vicine.",
-    "criteria": "Criteri baseline applicabili ai flussi core definiti in RELEASE_SCOPE_MATRIX.md."
+    "prs": "1359",
+    "todo": "Nessuno per coda mail, recupero PDF e download protetto nel perimetro core; nessun export massivo richiesto.",
+    "tests": "AC-39 e AC-73: arresto/ripresa e concorrenza su hosting reale, continuità aula/quiz e tempi del worker; misurare nella campagna separata.",
+    "criteria": "Outbox ritentabile, Scheduler e recupero PDF a lotti, emissione e consegna idempotenti, sessione non trattenuta durante il rendering."
   },
   {
     "id": "PERF-09",

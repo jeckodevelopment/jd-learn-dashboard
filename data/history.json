@@ -1,8 +1,32 @@
 {
   "schema": 1,
   "baselineAt": "2026-11-17T22:28:02.217447+00:00",
-  "generatedAt": "2026-12-09T17:09:21.645359+00:00",
+  "generatedAt": "2026-12-09T17:30:33.013586+00:00",
   "events": [
+    {
+      "type": "requirement_changed",
+      "at": "2026-12-09T17:30:33.013586+00:00",
+      "commit": "3e5af420bfd187c2741e737f543ccdad4b1db0ed",
+      "id": "PERF-08",
+      "from": "Non iniziata",
+      "to": "Completata"
+    },
+    {
+      "type": "pr_merged",
+      "at": "2026-12-09T17:30:00Z",
+      "commit": "3e5af420bfd187c2741e737f543ccdad4b1db0ed",
+      "number": 1359,
+      "title": "PERF-08: Bound long certificate operations",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1359"
+    },
+    {
+      "type": "estimate_changed",
+      "at": "2026-12-09T17:30:33.013586+00:00",
+      "commit": "3e5af420bfd187c2741e737f543ccdad4b1db0ed",
+      "from": 94.92,
+      "to": 95.21,
+      "asOf": "2026-12-09"
+    },
     {
       "type": "requirement_changed",
       "at": "2026-12-09T17:09:21.645359+00:00",
@@ -1558,30 +1582,6 @@
       "number": 1296,
       "title": "Complete CFG-05 and CFG-06 release completeness reconciliation",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1296"
-    },
-    {
-      "type": "requirement_changed",
-      "at": "2026-12-06T17:20:08.840251+00:00",
-      "commit": "bda2ceeb686d22b9c409cb7aae24453722653968",
-      "id": "CFG-01",
-      "from": "Parziale",
-      "to": "Completata"
-    },
-    {
-      "type": "requirement_changed",
-      "at": "2026-12-06T17:20:08.840251+00:00",
-      "commit": "bda2ceeb686d22b9c409cb7aae24453722653968",
-      "id": "CFG-02",
-      "from": "Parziale",
-      "to": "Completata"
-    },
-    {
-      "type": "requirement_changed",
-      "at": "2026-12-06T17:20:08.840251+00:00",
-      "commit": "bda2ceeb686d22b9c409cb7aae24453722653968",
-      "id": "CFG-03",
-      "from": "Parziale",
-      "to": "Completata"
     }
   ]
 }
