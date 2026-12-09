@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-09T22:40:31.917454+00:00",
+  "generatedAt": "2026-12-09T22:56:25.400413+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "cd8484cc912b612ca9e1c6e14713451ea7b3ffe9",
+  "sourceCommit": "47debedda9c665c42c98684cbb61bb588ead0b6c",
   "progress": 96.73,
   "developmentProgress": 96.73,
   "manualAcceptanceProgress": 4.27,
@@ -130,11 +130,33 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 5,
+    "issuesOpen": 4,
     "p0": 1,
-    "p1": 4
+    "p1": 3
   },
   "prs": [
+    {
+      "number": 1376,
+      "title": "Aggiunge il testo introduttivo al Catalogo corsi",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1376",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-09T22:56:04Z",
+      "mergedAt": "2026-12-09T22:56:02Z",
+      "labels": [
+        "enhancement",
+        "UX",
+        "P1",
+        "frontend"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "9bf10c7b9bfce12502dd521258d0419abeb6e7de",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48424197799"
+      }
+    },
     {
       "number": 1373,
       "title": "Configura i link Categorie e Percorsi nel catalogo corsi",
@@ -312,9 +334,9 @@
       "milestone": "1.0.0",
       "headSha": "af389f2d2a8b5a96bc6c85adaeb574e11b443010",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48380458610"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1668,25 +1690,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1282,
-      "title": "STU-01/02/03/05 — chiusura implementativa area discente, aula e preferenze",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1282",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-05T23:05:12Z",
-      "mergedAt": "2026-12-05T23:04:31Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "d67c4fb343dc82f6d0feb9a74bb4a546ef7ac594",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1711,20 +1714,6 @@
         "P1"
       ],
       "updated": "2026-12-09T22:28:43Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1371,
-      "title": "Catalogo corsi - Testo introduttivo",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1371",
-      "priority": "P1",
-      "labels": [
-        "enhancement",
-        "UX",
-        "P1",
-        "frontend"
-      ],
-      "updated": "2026-12-09T21:36:19Z",
       "milestone": "1.0.0"
     },
     {
@@ -1780,9 +1769,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.74.10-dev",
-    "createdAt": "2026-12-09T22:38:52Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48421299886/artifacts/16343582580"
+    "name": "JD-Learn-0.74.11-dev",
+    "createdAt": "2026-12-09T22:55:20Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48424197799/artifacts/16342184678"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
