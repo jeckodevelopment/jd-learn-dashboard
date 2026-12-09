@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-09T16:19:31.560914+00:00",
+  "generatedAt": "2026-12-09T16:46:19.075985+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "7fd3c1f925d5a6b0e354a6ff5bc9611a7d6af5a0",
-  "progress": 94.35,
-  "developmentProgress": 94.35,
+  "sourceCommit": "71335c3b7d0e3819f752e8d236ab93e93cdc03c0",
+  "progress": 94.57,
+  "developmentProgress": 94.57,
   "manualAcceptanceProgress": 4.27,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -105,11 +105,11 @@
       "label": "Privacy, sicurezza e compatibilità",
       "requirements": 51,
       "weight_percent": 21.79,
-      "development_evidence_floor_percent": 91.15,
+      "development_evidence_floor_percent": 92.14,
       "manual_acceptance_coverage_percent": 0.0,
       "manual_fully_accepted_percent": 0.0,
       "missing_criteria": 0,
-      "unverifiable_criteria": 12,
+      "unverifiable_criteria": 11,
       "unassessed_criteria": 0
     },
     {
@@ -135,6 +135,25 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1357,
+      "title": "PERF-05: Bound video and quiz progress saves",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1357",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-09T16:45:45Z",
+      "mergedAt": "2026-12-09T16:45:43Z",
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "bead8e51d57bda05f8e75b1e12091f27cca3d5a3",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48351504765"
+      }
+    },
     {
       "number": 1356,
       "title": "PERF-04: batch dashboard teacher queries and verify query plans",
@@ -330,9 +349,9 @@
       "milestone": "1.0.0",
       "headSha": "0f538383e276af858cacb55c247af5245156dc8f",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48248353850"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1661,25 +1680,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1269,
-      "title": "LIFE-02/03/09: ricollocazione ACL e protezione lifecycle privacy",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1269",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-05T15:37:06Z",
-      "mergedAt": "2026-12-05T15:37:03Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "baa20d97c67d53b87e156db3c4dfe10da270c010",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1722,9 +1722,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.74.4-dev",
-    "createdAt": "2026-12-09T16:15:08Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48345264321/artifacts/16305588354"
+    "name": "JD-Learn-0.74.5-dev",
+    "createdAt": "2026-12-09T16:44:03Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48351504765/artifacts/16310010176"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

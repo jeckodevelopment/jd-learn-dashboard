@@ -1179,12 +1179,12 @@
   {
     "id": "PERF-05",
     "area": "PERF",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "13;177",
-    "todo": "Completare configurabilità degli intervalli e budget per i flussi core; benchmark separato.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-37; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Intervalli/configurabilità completi e budget sotto carico su300/500, rete e browser reali.",
+    "prs": "13;177;1357",
+    "todo": "Nessuno. La misura del budget su hosting/browser/provider reali è collaudo, non sviluppo residuo.",
+    "tests": "AC-37 e AC-52: misurare la cadenza con i quattro provider, riaprire dopo un errore, verificare conferme e integrità; capacità 300/500 nella campagna separata concordata.",
     "criteria": "Frequenza dei salvataggi.  Normalizzare gli eventi dei player nel browser e aggregare il progresso; non inviare una richiesta al server per ogni `timeupdate`. Intervallo di 20 s, configurabile fra 15 e 30 s durante riproduzione, con salvataggi aggiuntivi limitati su pausa, cambio lezione e completamento. Quiz con salvataggio raggruppato su modifica e periodico secondo il budget concordato. Distribuire temporalmente i salvataggi per evitare picchi sincronizzati, limitare payload e batch e gestire ritentativi con backoff senza duplicare eventi. Con 500 video attivi e un intervallo di 20 s si attendono circa 25 richieste/s di solo progresso: navigazione, quiz e altri eventi sono carico aggiuntivo"
   },
   {
