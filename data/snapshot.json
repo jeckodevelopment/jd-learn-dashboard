@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-09T13:49:01.876638+00:00",
+  "generatedAt": "2026-12-09T14:11:10.458116+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "e92f8e11c550916b27243cede957aac829d910d1",
-  "progress": 92.5,
-  "developmentProgress": 92.5,
+  "sourceCommit": "676402c9882ea92932f669213b2a459f69a5138d",
+  "progress": 93.07,
+  "developmentProgress": 93.07,
   "manualAcceptanceProgress": 4.27,
   "manualAcceptance": {
     "requirements_with_recorded_result": 10,
@@ -117,11 +117,11 @@
       "label": "Packaging, documentazione e reporting",
       "requirements": 15,
       "weight_percent": 6.41,
-      "development_evidence_floor_percent": 70.0,
+      "development_evidence_floor_percent": 78.89,
       "manual_acceptance_coverage_percent": 0.0,
       "manual_fully_accepted_percent": 0.0,
       "missing_criteria": 5,
-      "unverifiable_criteria": 15,
+      "unverifiable_criteria": 10,
       "unassessed_criteria": 0
     }
   ],
@@ -135,6 +135,26 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1352,
+      "title": "DOC-08/09: complete documentation gate and troubleshooting",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1352",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-09T14:10:38Z",
+      "mergedAt": "2026-12-09T14:10:35Z",
+      "labels": [
+        "documentation",
+        "P0"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "ac819eb6adaedf54ef960327f37836a6c2ee2aef",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48319149245"
+      }
+    },
     {
       "number": 1351,
       "title": "DOC-06: complete contextual IT/EN help",
@@ -306,9 +326,9 @@
       "milestone": "1.0.0",
       "headSha": "e2dc950066f672692f40e5119a2403d04cd065ba",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48172617191"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1656,25 +1676,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1264,
-      "title": "EDGE-01/02: chiusura implementativa catena accesso e anteprime",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1264",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-05T12:51:00Z",
-      "mergedAt": "2026-12-05T12:50:58Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "8a85933ca581f76ec8c27f0fde9eab96867387e5",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1718,8 +1719,8 @@
   },
   "package": {
     "name": "JD-Learn-0.74.3-dev",
-    "createdAt": "2026-12-09T13:44:49Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48314236341/artifacts/16292500229"
+    "createdAt": "2026-12-09T14:10:20Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48319149245/artifacts/16292048779"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

@@ -1,8 +1,40 @@
 {
   "schema": 1,
   "baselineAt": "2026-11-17T22:28:02.217447+00:00",
-  "generatedAt": "2026-12-09T13:49:01.876638+00:00",
+  "generatedAt": "2026-12-09T14:11:10.458116+00:00",
   "events": [
+    {
+      "type": "requirement_changed",
+      "at": "2026-12-09T14:11:10.458116+00:00",
+      "commit": "676402c9882ea92932f669213b2a459f69a5138d",
+      "id": "DOC-08",
+      "from": "Parziale",
+      "to": "Completata"
+    },
+    {
+      "type": "requirement_changed",
+      "at": "2026-12-09T14:11:10.458116+00:00",
+      "commit": "676402c9882ea92932f669213b2a459f69a5138d",
+      "id": "DOC-09",
+      "from": "Parziale",
+      "to": "Completata"
+    },
+    {
+      "type": "pr_merged",
+      "at": "2026-12-09T14:10:35Z",
+      "commit": "676402c9882ea92932f669213b2a459f69a5138d",
+      "number": 1352,
+      "title": "DOC-08/09: complete documentation gate and troubleshooting",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1352"
+    },
+    {
+      "type": "estimate_changed",
+      "at": "2026-12-09T14:11:10.458116+00:00",
+      "commit": "676402c9882ea92932f669213b2a459f69a5138d",
+      "from": 92.5,
+      "to": 93.07,
+      "asOf": "2026-12-09"
+    },
     {
       "type": "requirement_changed",
       "at": "2026-12-09T13:49:01.876638+00:00",
@@ -1550,38 +1582,6 @@
       "from": 80.06,
       "to": 80.61,
       "asOf": "2026-12-03"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-12-06T14:16:18Z",
-      "commit": "34559b04b7bbf5988c3817a8648d1d3ab4308b5b",
-      "number": 1290,
-      "title": "Docs: reconcile VID-07/08 CI and package evidence",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1290"
-    },
-    {
-      "type": "requirement_changed",
-      "at": "2026-12-06T13:57:59.844144+00:00",
-      "commit": "60b070c0d02df8117a25d4927250e0be11d28fab",
-      "id": "VID-07",
-      "from": "Parziale",
-      "to": "Completata"
-    },
-    {
-      "type": "requirement_changed",
-      "at": "2026-12-06T13:57:59.844144+00:00",
-      "commit": "60b070c0d02df8117a25d4927250e0be11d28fab",
-      "id": "VID-08",
-      "from": "Parziale",
-      "to": "Completata"
-    },
-    {
-      "type": "pr_merged",
-      "at": "2026-12-06T13:57:33Z",
-      "commit": "60b070c0d02df8117a25d4927250e0be11d28fab",
-      "number": 1289,
-      "title": "VID-07/08: chiusura implementativa e riconciliazione",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1289"
     }
   ]
 }

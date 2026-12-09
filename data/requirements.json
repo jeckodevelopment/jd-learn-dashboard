@@ -2598,23 +2598,23 @@
   {
     "id": "DOC-08",
     "area": "DOC",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "818",
-    "todo": "Eseguire censimento dei deliverable e interventi necessari; nessuna completezza certificata.",
-    "tests": "Eseguire gli scenari approvati sul codice e documentazione della candidata 1.0.0; produrre report e collegamento alla PR/testbook.",
+    "prs": "818;1352",
+    "todo": "Nessuno per i criteri implementativi.",
+    "tests": "Eseguire walkthrough dei flussi, apertura delle guide di tutte le viste IT/EN e revisione indipendente dei rapporti sulla candidata prima della pubblicazione stabile.",
     "criteria": "Matrice di copertura documentale e gate prima della release: nessun flusso core senza guida e accettazione registrata."
   },
   {
     "id": "DOC-09",
     "area": "DOC",
-    "state": "Parziale",
+    "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "1143;1147",
-    "todo": "I contenuti documentali IT/EN e la mappatura scenari sono presenti; restano da eseguire e registrare le procedure SMTP, provider, storage/ACL e CI sul sito candidato. Non promuovere i criteri senza gli esiti osservati.",
-    "tests": "Eseguire e registrare i quattro scenari DOC-09 nel testbook sul build candidato: ambiente, ruolo, passaggi e risultati reali, senza segreti o dati personali.",
+    "prs": "1143;1147;1352",
+    "todo": "Nessuno per i criteri implementativi.",
+    "tests": "Eseguire e registrare i casi DOC09-SMTP, DOC09-VIDEO, DOC09-STORAGE-ACL e DOC09-CI su candidata con servizi di prova.",
     "criteria": "Manuale di troubleshooting e FAQ per SMTP, video, storage, ACL e CI con soluzioni collaudate."
   },
   {
