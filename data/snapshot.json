@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-10T19:52:29.163103+00:00",
+  "generatedAt": "2026-12-10T22:12:14.691052+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd",
+  "sourceCommit": "85a3c3b34cd9717fcbbccd34d343a3ae42a63ad1",
   "progress": 96.73,
   "developmentProgress": 96.73,
   "manualAcceptanceProgress": 4.27,
@@ -130,11 +130,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 1,
-    "p0": 1,
-    "p1": 0
+    "issuesOpen": 2,
+    "p0": 0,
+    "p1": 1
   },
   "prs": [
+    {
+      "number": 1389,
+      "title": "Document 0.74.18-dev manual tests and AC-36 campaign",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1389",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-10T22:11:49Z",
+      "mergedAt": "2026-12-10T22:11:47Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "2d2df8cbf5811ea2c427d3e41dfe8cdbace3fb5e",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48658164011"
+      }
+    },
     {
       "number": 1386,
       "title": "Keep videos playable when observed duration differs",
@@ -270,9 +290,9 @@
       "milestone": "1.0.0",
       "headSha": "2ce95edfe47a7b94a44663b347b87674f9d2156a",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48506313078"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1676,38 +1696,31 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1292,
-      "title": "fix(mail): chiusura implementativa MAIL-04, MAIL-05 e MAIL-06",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1292",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-06T15:19:02Z",
-      "mergedAt": "2026-12-06T15:18:59Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "ccf9ab6366941ff397d384455d72601b5d64e4ec",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
     {
-      "number": 1370,
-      "title": "Errore 403 su pulsante \"Segna come completato\"",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1370",
-      "priority": "P0",
+      "number": 1388,
+      "title": "Dopo il rifiuto di un’iscrizione ricompare Request enrolment e il clic apre un errore 409",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1388",
+      "priority": "P2",
       "labels": [
         "bug",
-        "P0"
+        "P2"
       ],
-      "updated": "2026-12-09T21:34:51Z",
+      "updated": "2026-12-10T21:53:41Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 1387,
+      "title": "Pulsanti sovrapposti",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1387",
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-10T21:39:11Z",
       "milestone": "1.0.0"
     }
   ],
@@ -1739,8 +1752,8 @@
   },
   "package": {
     "name": "JD-Learn-0.74.18-dev",
-    "createdAt": "2026-12-10T18:28:16Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423"
+    "createdAt": "2026-12-10T22:09:35Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48658164009/artifacts/16461518017"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

@@ -799,7 +799,7 @@
     "manual": "Non eseguita",
     "prs": "138;143;1286",
     "todo": "Nessuno nel perimetro software core JOO-05 (2/2 criteri implemented). I requisiti PERF individuali e le misure ambientali restano indipendenti.",
-    "tests": "AC-36; AC-37 e sezione 17.4: profilo 300/500 attivi, mix, p95, errori, query/cache e isolamento su ambiente dichiarato; nessun benchmark reale attestato.",
+    "tests": "Restano AC-37 provider/browser, dimensionamento dell’hosting e riscontri ambientali/di cache.",
     "criteria": "Prestazioni: dimensionamento per centinaia di studenti simultanei, elenchi paginati, report indicizzati, elaborazioni lunghe in background e video separati dal traffico applicativo. I dati personali non entrano in cache pubbliche. Applicare requisiti e profilo di collaudo della sezione 17.4; nessuna capacità garantita senza prova sull'ambiente di riferimento dichiarato"
   },
   {
@@ -1140,7 +1140,7 @@
     "manual": "Non eseguita",
     "prs": "1353;1365",
     "todo": "Nessuno per la definizione e validazione del piano; modello di carico e misure dei lotti PERF-02/03/10 separati.",
-    "tests": "Dichiarare hosting e sonda effettivi. Concordare ed eseguire AC-36 fuori dalle pipeline, verificare tempi, integrità, carico osservato e saturazione. Nessuna capacità dichiarata ora.",
+    "tests": "Restano dimensionamento hosting e prova di saturazione oltre 500, non eseguita nel run.",
     "criteria": "Definizione del carico.  Utenti registrati, sessioni aperte, studenti attivi e richieste simultanee sono grandezze distinte. La richiesta confermata è il supporto a centinaia di studenti attivi in contemporanea. Profilo di collaudo confermato: 300 studenti attivi per 60 minuti e picco di 500 per 10 minuti, con carico progressivo e prova oltre soglia per individuare il punto di saturazione. Il profilo è un obiettivo di accettazione, non una capacità già ottenuta"
   },
   {
@@ -1151,7 +1151,7 @@
     "manual": "Non eseguita",
     "prs": "1354;1365",
     "todo": "Nessuno per la definizione e il generatore offline; provisioning e validazione del clone appartengono alla preparazione della prova AC-36.",
-    "tests": "Su clone isolato predisporre dati e ruoli, verificare sessioni/token Joomla indipendenti, confermare mix, tempi e picchi della campagna concordata. Nessuna prova eseguita.",
+    "tests": "Restano picchi concentrati separati dal mix, non attestati dalla campagna.",
     "criteria": "Modello realistico.  Distribuzione di riferimento: 60% video, 20% quiz, 15% navigazione/consultazione materiali, 5% avvio/completamento corso e attestati. Gli utenti virtuali hanno account distinti e tempi di interazione realistici; non basta aprire sessioni inattive. Aggiungere prove concentrate di accesso ai corsi e invio quiz nello stesso momento. Dataset di riferimento: 10.000 utenti, 500 corsi e 100.000 iscrizioni con progressi/tentativi preesistenti. Volumi e distribuzione definitivi saranno riportati nel verbale di prova"
   },
   {
@@ -1162,7 +1162,7 @@
     "manual": "Non eseguita",
     "prs": "1355;1365",
     "todo": "Nessuno per la definizione dei budget e la valutazione offline; le misure effettive sono una fase di collaudo distinta.",
-    "tests": "Sonda nella stessa regione, campioni dei plateau su candidata e controlli di integrità, verbale AC-36 e saturazione osservata; campagna separata e non eseguita.",
+    "tests": "Restano saturazione non cercata e misure separate browser/provider su ambiente reale.",
     "criteria": "Budget di risposta.  Sull'ambiente di riferimento, misurare tempi HTTP end-to-end dalla sonda nella stessa regione: p95 entro 1,5 s per le pagine LMS e 800 ms per salvataggi di progresso/risposte; p95 entro 2 s per la consegna del quiz, con richiesta di attestato accodata se necessaria. Errori tecnici inattesi e timeout sotto l'1% delle richieste valide; zero perdite o duplicazioni di dati confermati e zero esposizioni tra utenti. Queste soglie sono obiettivi di collaudo confermati, non SLA commerciali. Misurare separatamente rendering client, caricamento dei provider e riproduzione video, esclusi dai tempi del backend Joomla"
   },
   {
@@ -1173,7 +1173,7 @@
     "manual": "Non eseguita",
     "prs": "138;143;1356",
     "todo": "Nessuno per paginazione, accorpamento e regressione SQL; ulteriori affinamenti dipendono dalle misure della candidata.",
-    "tests": "AC-36: rieseguire la verifica su candidata e hosting dichiarati, confrontare piani e query lente, lock e contatori su progressi e roster. Campagna concordata separatamente.",
+    "tests": "Restano verifica dei piani effettivi e misure di contesa/slow queries sull’hosting di riferimento; i contatori non sono un EXPLAIN.",
     "criteria": "Database.  Query paginated e filtri indicizzati; evitare query ripetute per ogni scheda o lezione (N+1). Indici coerenti con utente/iscrizione/versione/lezione/quiz, vincoli univoci e transazioni brevi per le operazioni sensibili. Aggiornamenti del progresso atomici e idempotenti, senza riscrivere l'intero storico del corso a ogni evento. Le viste di sintesi non devono ricostruire tutti gli eventi per ciascuno studente a ogni apertura pagina. Verificare piani di esecuzione e query lente sul dataset di riferimento"
   },
   {
@@ -1184,7 +1184,7 @@
     "manual": "Non eseguita",
     "prs": "13;177;1357;1385",
     "todo": "Nessuno. La misura del budget su hosting/browser/provider reali è collaudo, non sviluppo residuo.",
-    "tests": "AC-37 e AC-52: misurare la cadenza con i quattro provider, riaprire dopo un errore, verificare conferme e integrità; capacità 300/500 nella campagna separata concordata.",
+    "tests": "Restano AC-37/52: cadenza, ripresa/retry lato browser, rete e quattro provider reali.",
     "criteria": "Frequenza dei salvataggi.  Normalizzare gli eventi dei player nel browser e aggregare il progresso; non inviare una richiesta al server per ogni `timeupdate`. Intervallo di 20 s, configurabile fra 15 e 30 s durante riproduzione, con salvataggi aggiuntivi limitati su pausa, cambio lezione e completamento. Quiz con salvataggio raggruppato su modifica e periodico secondo il budget concordato. Distribuire temporalmente i salvataggi per evitare picchi sincronizzati, limitare payload e batch e gestire ritentativi con backoff senza duplicare eventi. Con 500 video attivi e un intervallo di 20 s si attendono circa 25 richieste/s di solo progresso: navigazione, quiz e altri eventi sono carico aggiuntivo"
   },
   {
@@ -1206,7 +1206,7 @@
     "manual": "Non eseguita",
     "prs": "177;226;1358",
     "todo": "Nessuno per la baseline; configurazione reale e misurazioni restano collaudo.",
-    "tests": "AC-28 e AC-36: Stream reale, payload e tempi per i Range, processi PHP e concorrenza sulla candidata e ambiente dichiarati.",
+    "tests": "Resta AC-28 con Stream reale e Range/MP4 locali, tempi di consegna e occupazione dei processi sull’hosting.",
     "criteria": "Video e file.  YouTube, Vimeo e Cloudflare erogano il flusso direttamente al browser: PHP Joomla non fa da proxy ai segmenti video. Token Stream generati sul server senza interrogare l'API del provider a ogni evento di progresso; chiavi e configurazioni protette. I video locali necessitano di consegna efficiente da web server o storage autorizzato e relativo collaudo: non si assume che un normale hosting PHP possa distribuire centinaia di flussi. Per file grandi prevedere consegna autorizzata senza mantenere inutilmente occupato un processo PHP"
   },
   {
@@ -1239,7 +1239,7 @@
     "manual": "Non eseguita",
     "prs": "1360;1365",
     "todo": "Nessuno nel perimetro approvato. Le misure effettive sono collaudo, non implementazione.",
-    "tests": "AC-36: acquisire il rapporto effettivo nella campagna separata concordata; benchmark non in pipeline.",
+    "tests": "Restano profilo hosting/CPU/RAM, misure freddo/caldo, arretrato e saturazione non strumentati in questa campagna; browser/provider distinti.",
     "criteria": "Ambiente e prova.  Dichiarare per ogni test versione Joomla/PHP/database, CPU, RAM, storage, limiti PHP-FPM/hosting, configurazione cache/sessione, cron/worker, provider e località della sonda. Raccogliere throughput, p50/p95/p99, errori, consumo CPU/RAM, connessioni/lock database, query lente e arretrato code. Eseguire prove con cache fredda e calda, controlli di integrità dopo il carico e ripetizione delle prove dopo cambiamenti rilevanti. Separare test backend con provider simulato da verifiche browser reali dei tre provider, senza caricare artificialmente servizi esterni senza autorizzazione. Il report finale deve dire quale carico è stato sostenuto e quale risorsa ha limitato la prova"
   },
   {
@@ -1250,7 +1250,7 @@
     "manual": "Non eseguita",
     "prs": "1361",
     "todo": "Nessuno per diagnostica core e consultazione passiva; report e code avanzati non richiesti.",
-    "tests": "AC-36/73: campagna separata concordata, verifica cron/worker e ripresa su hosting reale. Il multi-nodo richiede un collaudo dedicato.",
+    "tests": "Resta AC-73: cron, worker, code, storage e ripresa su hosting reale; multi-nodo distinto.",
     "criteria": "Operabilità.  Diagnostica di task, code, storage e configurazione; errori tecnici correlabili senza registrare risposte, credenziali o token in chiaro. L'hosting va dimensionato e verificato prima della messa in produzione: il supporto a centinaia di studenti non è una promessa valida su qualsiasi piano condiviso. L'architettura rimane compatibile con crescita successiva su risorse maggiori; un'eventuale distribuzione su più nodi richiede sessioni, cache, file e lock condivisi e un collaudo dedicato"
   },
   {
@@ -1932,7 +1932,7 @@
     "manual": "Non eseguita",
     "prs": "1363",
     "todo": "Nessuno per la raccolta software 1.0.0; accettazione finale separata.",
-    "tests": "AC-36/76/90/95: evidenze reali di carico, upgrade, provider, accessibilità e ripristino. Campagna concordata separatamente.",
+    "tests": "Restano upgrade e ripristino, accessibilità, sicurezza e provider su browser/hosting; nessuna decisione di rilascio derivata.",
     "criteria": "Accettazione non funzionale.  Prove accessibilità automatiche e manuali, controllo ID unici, test sicurezza degli oggetti e dei ruoli, carico misto e picco, aggiornamento con dati esistenti e ripristino. Il report prestazionale contiene l'ambiente e i risultati reali, non solo il numero di utenti virtuali impostato. Testare i provider reali su browser supportati con contenuti autorizzati"
   },
   {
