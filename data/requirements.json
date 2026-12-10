@@ -203,7 +203,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "533;535;1125;1288;1385",
+    "prs": "533;535;1125;1288;1385;1386",
     "todo": "Nessuno nel perimetro software 1.0.0: consenso, errori provider e assenza di completamenti impliciti sono coperti da test. Due criteri restano non verificabili con SDK simulati: risposte live e CMP reale.",
     "tests": "Collaudo AC-30 con CMP configurata: prima del consenso nessuna richiesta iframe/SDK/poster; provare consenso rifiutato, concesso e revocato, rete non disponibile, video rimosso e dominio non autorizzato per ciascun provider; messaggio distinto e nessun progresso sugli errori. Nessun test live eseguito.",
     "criteria": "Privacy e disponibilità.  Non caricare iframe, SDK, poster remoti o richieste al provider prima delle condizioni di caricamento configurate dal sito. Gestire consenso non disponibile/rifiutato, video eliminato, embed disabilitato, errore rete e restrizione di dominio con messaggi distinti. Nessun errore attribuisce un completamento automatico. La compatibilità con il gestore consensi adottato dal sito e l'eventuale alternativa didattica sono da definire"
@@ -423,7 +423,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "198;278;1278",
+    "prs": "198;278;1278;1386",
     "todo": "Nessuno nel perimetro 1.0.0; comportamento software implementato.",
     "tests": "AC-05/30: provider e account reali, capacità incomplete, errore temporaneo, consenso e regola tracciata invariata. Collaudo Joomla in attesa.",
     "criteria": "Se un provider non permette il tracciamento, l'autore deve scegliere una regola supportata prima della pubblicazione. Un errore momentaneo del player non converte automaticamente il requisito in completamento manuale"
