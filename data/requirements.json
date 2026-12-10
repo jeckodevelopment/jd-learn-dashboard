@@ -203,7 +203,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "533;535;1125;1288",
+    "prs": "533;535;1125;1288;1385",
     "todo": "Nessuno nel perimetro software 1.0.0: consenso, errori provider e assenza di completamenti impliciti sono coperti da test. Due criteri restano non verificabili con SDK simulati: risposte live e CMP reale.",
     "tests": "Collaudo AC-30 con CMP configurata: prima del consenso nessuna richiesta iframe/SDK/poster; provare consenso rifiutato, concesso e revocato, rete non disponibile, video rimosso e dominio non autorizzato per ciascun provider; messaggio distinto e nessun progresso sugli errori. Nessun test live eseguito.",
     "criteria": "Privacy e disponibilità.  Non caricare iframe, SDK, poster remoti o richieste al provider prima delle condizioni di caricamento configurate dal sito. Gestire consenso non disponibile/rifiutato, video eliminato, embed disabilitato, errore rete e restrizione di dominio con messaggi distinti. Nessun errore attribuisce un completamento automatico. La compatibilità con il gestore consensi adottato dal sito e l'eventuale alternativa didattica sono da definire"
@@ -1182,7 +1182,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "13;177;1357",
+    "prs": "13;177;1357;1385",
     "todo": "Nessuno. La misura del budget su hosting/browser/provider reali è collaudo, non sviluppo residuo.",
     "tests": "AC-37 e AC-52: misurare la cadenza con i quattro provider, riaprire dopo un errore, verificare conferme e integrità; capacità 300/500 nella campagna separata concordata.",
     "criteria": "Frequenza dei salvataggi.  Normalizzare gli eventi dei player nel browser e aggregare il progresso; non inviare una richiesta al server per ogni `timeupdate`. Intervallo di 20 s, configurabile fra 15 e 30 s durante riproduzione, con salvataggi aggiuntivi limitati su pausa, cambio lezione e completamento. Quiz con salvataggio raggruppato su modifica e periodico secondo il budget concordato. Distribuire temporalmente i salvataggi per evitare picchi sincronizzati, limitare payload e batch e gestire ritentativi con backoff senza duplicare eventi. Con 500 video attivi e un intervallo di 20 s si attendono circa 25 richieste/s di solo progresso: navigazione, quiz e altri eventi sono carico aggiuntivo"
@@ -1391,7 +1391,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "132;187;190;1061;1062;1383;1384",
+    "prs": "132;187;190;1061;1062;1383;1384;1385",
     "todo": "Nessuno nel perimetro software SCR-06: la soglia video predefinita e l’eccezione manuale esplicita sono implementate e coperte da test Joomla. Collaudo manuale/provider reale resta separato.",
     "tests": "Eseguire e registrare AC-43, AC-44 e AC-89 secondo docs/QA_TESTBOOK.md. Verificare esperienza aula completa, stati di navigazione e feedback, e configurazioni reali di provider/CMP.",
     "criteria": "Aula.  Indice moduli/lezioni, titolo, contenuto, materiali, avanzamento, precedente/successiva e indicatore salvataggio. Aprire una lezione non la completa; per testi/documenti/audio, pulsante Segna come completata. Per video richiesti il pulsante non sostituisce la soglia, salvo scelta editoriale esplicita di regola manuale. In sequenziale, clic su attività bloccata mostra prerequisito e link all'attività da completare. La ripresa preferisce l'ultima attività iniziata ancora disponibile, altrimenti la prima obbligatoria non completata; nessun reindirizzamento a contenuto revocato"
