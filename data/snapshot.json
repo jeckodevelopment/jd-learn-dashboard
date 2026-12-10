@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-10T13:10:00.016837+00:00",
+  "generatedAt": "2026-12-10T15:07:14.718155+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "77694fb4bc7a213b0681ed60b2d42d30fa9c8d40",
+  "sourceCommit": "080e898e9d2de5fddfdebb6224e1ac4225f514c1",
   "progress": 96.73,
   "developmentProgress": 96.73,
   "manualAcceptanceProgress": 4.27,
@@ -130,11 +130,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 4,
-    "p0": 2,
-    "p1": 2
+    "issuesOpen": 1,
+    "p0": 1,
+    "p1": 0
   },
   "prs": [
+    {
+      "number": 1383,
+      "title": "Correggi link ai docenti e messaggi all’avvio video",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1383",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-10T15:06:51Z",
+      "mergedAt": "2026-12-10T15:06:48Z",
+      "labels": [
+        "bug",
+        "P0"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "14676f477da92a7f8d08821f2a649106bef89391",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48569044963"
+      }
+    },
     {
       "number": 1382,
       "title": "Evita la contesa tra iscrizioni distinte nei quiz",
@@ -295,9 +315,9 @@
       "milestone": "1.0.0",
       "headSha": "1ffb3ae7ed39b8de49e29fa1a76992559586f572",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48414523476"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1674,66 +1694,9 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1288,
-      "title": "VID-04/05/06: chiusura implementativa e riconciliazione",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1288",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-06T12:49:15Z",
-      "mergedAt": "2026-12-06T12:49:13Z",
-      "labels": [
-        "documentation",
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "6c940178e5cfdabb9be23bd30ab51c0073d75ea4",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
-    {
-      "number": 1378,
-      "title": "Routing docenti",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1378",
-      "priority": "P0",
-      "labels": [
-        "bug",
-        "UX",
-        "P0",
-        "frontend"
-      ],
-      "updated": "2026-12-09T23:27:24Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1375,
-      "title": "Lezione video - Segna come completato - valutazione",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1375",
-      "priority": "P1",
-      "labels": [
-        "P1"
-      ],
-      "updated": "2026-12-09T22:34:40Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1374,
-      "title": "Aula - messaggi diagnostici",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1374",
-      "priority": "P1",
-      "labels": [
-        "UX",
-        "P1"
-      ],
-      "updated": "2026-12-09T22:28:43Z",
-      "milestone": "1.0.0"
-    },
     {
       "number": 1370,
       "title": "Errore 403 su pulsante \"Segna come completato\"",
@@ -1774,9 +1737,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.74.14-dev",
-    "createdAt": "2026-12-10T12:40:18Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48546951876/artifacts/16407205702"
+    "name": "JD-Learn-0.74.15-dev",
+    "createdAt": "2026-12-10T14:38:29Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48569044963/artifacts/16415633926"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
