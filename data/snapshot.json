@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-09T23:21:25.216419+00:00",
+  "generatedAt": "2026-12-10T00:04:44.306016+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "df25dc3e249d7c5fdc80ed5508bc5f10a6547868",
+  "sourceCommit": "3e04d6623ed9d08cd161842f71b3eca8f92e14a1",
   "progress": 96.73,
   "developmentProgress": 96.73,
   "manualAcceptanceProgress": 4.27,
@@ -130,11 +130,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 3,
-    "p0": 1,
+    "issuesOpen": 4,
+    "p0": 2,
     "p1": 2
   },
   "prs": [
+    {
+      "number": 1379,
+      "title": "Diagnostica la perdita di utenti nella prova di carico manuale",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1379",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-10T00:04:23Z",
+      "mergedAt": "2026-12-10T00:04:20Z",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "3d46162c309517237e865ad1172920099b3a72f6",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48435213292"
+      }
+    },
     {
       "number": 1377,
       "title": "Aggiunge il testo introduttivo ai quiz",
@@ -315,9 +335,9 @@
       "milestone": "1.0.0",
       "headSha": "272fdb12a91fa1873c19e5663f44b8637871bd56",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48389959829"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1672,28 +1692,23 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1284,
-      "title": "Complete UI-04, UI-05 and UI-06 frontend customization contracts",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1284",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-06T00:33:39Z",
-      "mergedAt": "2026-12-06T00:33:20Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "a25fb03519ff4e4124ad3c9ba2b58435ec3eedf8",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1378,
+      "title": "Routing docenti",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1378",
+      "priority": "P0",
+      "labels": [
+        "bug",
+        "UX",
+        "P0",
+        "frontend"
+      ],
+      "updated": "2026-12-09T23:27:24Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1375,
       "title": "Lezione video - Segna come completato - valutazione",
@@ -1758,8 +1773,8 @@
   },
   "package": {
     "name": "JD-Learn-0.74.12-dev",
-    "createdAt": "2026-12-09T23:19:06Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48428187872/artifacts/16347396088"
+    "createdAt": "2026-12-10T00:03:48Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48435213292/artifacts/16348463078"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
