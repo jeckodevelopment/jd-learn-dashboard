@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-10T08:12:28.911343+00:00",
+  "generatedAt": "2026-12-10T08:45:02.768938+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "3e04d6623ed9d08cd161842f71b3eca8f92e14a1",
+  "sourceCommit": "a671590135e172cb45ae7f7e9013c655bb605502",
   "progress": 96.73,
   "developmentProgress": 96.73,
   "manualAcceptanceProgress": 4.27,
@@ -135,6 +135,26 @@
     "p1": 2
   },
   "prs": [
+    {
+      "number": 1380,
+      "title": "Collega gli HTTP 5xx al log del laboratorio performance",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1380",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-10T08:44:39Z",
+      "mergedAt": "2026-12-10T08:44:37Z",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "2ce95edfe47a7b94a44663b347b87674f9d2156a",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48506313078"
+      }
+    },
     {
       "number": 1379,
       "title": "Diagnostica la perdita di utenti nella prova di carico manuale",
@@ -315,9 +335,9 @@
       "milestone": "1.0.0",
       "headSha": "b43e93d6a357fec3c54bfaef70958faf922d4605",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48393023879"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1672,26 +1692,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1285,
-      "title": "CERT-01 / CERT-05: reconcile completed core implementation",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1285",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-06T00:49:51Z",
-      "mergedAt": "2026-12-06T00:49:33Z",
-      "labels": [
-        "documentation",
-        "P0"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "26855bc3704669d11faf10012494ae0dde2ef6a5",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1772,9 +1772,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-performance-diagnostic-48447841306",
-    "createdAt": "2026-12-10T01:41:20Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48447841306/artifacts/16355858383"
+    "name": "JD-Learn-0.74.12-dev",
+    "createdAt": "2026-12-10T08:43:14Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48506313078/artifacts/16383872312"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
