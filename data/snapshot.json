@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-11T01:56:36.996998+00:00",
+  "generatedAt": "2026-12-11T10:05:54.889622+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "85a3c3b34cd9717fcbbccd34d343a3ae42a63ad1",
+  "sourceCommit": "ecbbbdef0fa625b0f6f5b817a37c77848792c3b9",
   "progress": 96.73,
   "developmentProgress": 96.73,
   "manualAcceptanceProgress": 4.27,
@@ -129,7 +129,7 @@
   "progressBasis": "Criterion-based evidence floor with equal weight per in-scope requirement; unverifiable and unassessed criteria count as zero. Manual acceptance is calculated independently from REQUIREMENTS_STATUS.csv.",
   "counts": {
     "requirements": 269,
-    "prOpen": 1,
+    "prOpen": 0,
     "issuesOpen": 2,
     "p0": 0,
     "p1": 1
@@ -139,17 +139,20 @@
       "number": 1390,
       "title": "docs: registra gli esiti di collaudo della 0.74.18",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1390",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-10T22:58:56Z",
-      "mergedAt": null,
-      "labels": [],
-      "milestone": null,
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-11T10:05:32Z",
+      "mergedAt": "2026-12-11T10:05:29Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
       "headSha": "f86afff572d9fd3d00aadb180b11598ebcf135b5",
       "ci": {
         "status": "completed",
-        "conclusion": "failure",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48667861106"
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48760047614"
       }
     },
     {
@@ -1689,25 +1692,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "fc90b9303fce6d5e20e97138e9bc2a252c4d7f39",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1293,
-      "title": "fix(mail): chiusura implementativa MAIL-07, MAIL-09 e MAIL-10",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1293",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-06T15:49:03Z",
-      "mergedAt": "2026-12-06T15:49:00Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "f89c23e98e01bef807865a660d67d59c30912d8f",
       "ci": {
         "status": "unknown",
         "conclusion": null,
