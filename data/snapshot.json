@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-11T21:45:18.133428+00:00",
+  "generatedAt": "2026-12-11T22:26:34.134800+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "78c5df9a866a7fbc928b06de9d8ea317b3a90e78",
+  "sourceCommit": "ae1930db6eb247bef292bf4cfd12df036c61f797",
   "progress": 97.07,
   "developmentProgress": 97.07,
   "manualAcceptanceProgress": 39.32,
@@ -135,6 +135,26 @@
     "p1": 2
   },
   "prs": [
+    {
+      "number": 1447,
+      "title": "docs(qa): registra il collaudo di archivio con quiz aperto",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1447",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-11T22:26:11Z",
+      "mergedAt": "2026-12-11T22:26:09Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "a149d8c74bc67fedc3aa95eeabd25c8293a0f8dd",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48887558234"
+      }
+    },
     {
       "number": 1446,
       "title": "Registra l’accettazione integrale di DAT-02 su Joomla",
@@ -370,9 +390,9 @@
       "milestone": "1.0.0",
       "headSha": "41dd21aaf32e5a90167654c33a1d4892d5d7f3de",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48830025859"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1708,29 +1728,21 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1338,
-      "title": "docs(core-22): registra il requisito US-07 per il changelog Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1338",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-08T19:27:14Z",
-      "mergedAt": "2026-12-08T19:27:11Z",
-      "labels": [
-        "documentation",
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "390cf81a3c53db9a5e1825eedbfbf025d3b1877f",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1397,
+      "title": "ACL: dopo il salvataggio dei permessi un valore Allowed risulta Not Allowed (Locked)",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1397",
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-11T21:53:22Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1440,
       "title": "Editor corso: l’aiuto per Request with approval descrive un flusso non ancora disponibile",
@@ -1916,18 +1928,6 @@
         "P2"
       ],
       "updated": "2026-12-11T18:49:09Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1397,
-      "title": "ACL: dopo il salvataggio dei permessi un valore Allowed risulta Not Allowed (Locked)",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1397",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-11T12:09:25Z",
       "milestone": "1.0.0"
     },
     {
@@ -4044,13 +4044,49 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#accettazione-dat-02-nel-perimetro-100",
         "evidence_note": "Evidenze riunite su Joomla 6.2.2, candidata 0.74.18-dev: nuovo ID in bozza, riordino senza perdite, ciclo rifiutato, scelta limitata ai moduli della bozza, spostamento con ID invariato e dipendenza tra moduli che blocca la lezione fino al completamento del prerequisito. Il corso sorgente di prova aveva iscrizione al 100%, tentativo Submitted 1/1, un attestato e il permesso Edit Allowed per un gruppo sintetico. La copia nasce Draft con versione e struttura indipendenti, registro a zero e Edit Inherited. Dopo pubblicazione e nuova iscrizione dello stesso discente, copia allo 0% e quiz con 0/3 tentativi; l’elenco attestati mostra solo quello della sorgente, dove il tentativo originale resta Passed 1/1. Nessuna email inviata. La prova non estende l’accettazione ad ACL globali, provider o migrazioni."
+      },
+      {
+        "id": "QA-LCM-07418-ARCHIVE-OPEN-QUIZ",
+        "requirement_ids": [
+          "LCM-01"
+        ],
+        "title": "Archiviazione di un corso con quiz aperto",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#archiviazione-di-un-corso-con-quiz-aperto",
+        "evidence_note": "Su Joomla 6.2.2, candidata 0.74.18-dev, un discente sintetico con corso completato, un tentativo Submitted 1/1 e un attestato apre il secondo tentativo senza timer. Archiviato il corso, ricaricare il quiz già aperto restituisce 404 e l’elenco attestati conserva lo stesso documento. Restore course riporta il corso a Published ma il quiz restituisce ancora 403, Learning delivery is suspended for this course. L’anteprima di Resume course indica un tentativo aperto preservato. Dopo la conferma esplicita, il discente ritrova il tentativo n. 2 Open e il precedente Submitted 1/1. Open admissions richiede un’azione separata e ripristina le impostazioni iniziali; il registro conserva una sola iscrizione, completamento al 100% e data originaria. Non attestati persistenza della risposta in quella prova, riproduzione video durante l’archiviazione e operatore a permessi ridotti. LCM-01 rimane parziale."
+      },
+      {
+        "id": "QA-LCM-07418-MANAGER-BASELINE",
+        "requirement_ids": [
+          "LCM-01"
+        ],
+        "title": "Operatore Manager e accesso a JD Learn",
+        "result": "blocked",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#operatore-manager-e-accesso-a-jd-learn",
+        "evidence_note": "Su Joomla 6.2.2 un account sintetico con il solo gruppo nativo Manager è riuscito ad accedere al backend, ma nel menu Components non aveva la voce JD Learn. Non è stato quindi possibile stabilire una base di accesso per provare la sola transizione Archive con permessi ridotti. Nessuna modifica ai permessi del componente o del gruppo; l’account sintetico è stato bloccato al termine e Joomla mostra Unblock. Il caso è bloccato dalla configurazione del ruolo di prova, non dimostra un difetto o una corretta negazione specifica di Archive."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.18-dev",
-    "createdAt": "2026-12-11T21:27:40Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48878373833/artifacts/16572145571"
+    "createdAt": "2026-12-11T22:24:54Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48887558234/artifacts/16575392885"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
