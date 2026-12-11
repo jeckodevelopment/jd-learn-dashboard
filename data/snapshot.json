@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-11T16:08:53.568145+00:00",
+  "generatedAt": "2026-12-11T16:25:35.250778+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "db47371106be68ca4b7e608a3f31e84e531cf9ac",
+  "sourceCommit": "19d46ec11babf7d02b8942edb9ca5480426c0c1c",
   "progress": 96.73,
   "developmentProgress": 96.73,
-  "manualAcceptanceProgress": 29.49,
+  "manualAcceptanceProgress": 30.77,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 69,
-    "requirements_not_run": 165,
-    "requirements_partial": 57,
+    "requirements_with_recorded_result": 72,
+    "requirements_not_run": 162,
+    "requirements_partial": 60,
     "requirements_passed": 12,
     "requirements_failed": 0,
-    "coverage_percent": 29.49,
+    "coverage_percent": 30.77,
     "fully_accepted_percent": 5.13
   },
   "macroareas": [
@@ -22,7 +22,7 @@
       "requirements": 43,
       "weight_percent": 18.38,
       "development_evidence_floor_percent": 100.0,
-      "manual_acceptance_coverage_percent": 37.21,
+      "manual_acceptance_coverage_percent": 44.19,
       "manual_fully_accepted_percent": 9.3,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
@@ -136,23 +136,43 @@
   },
   "prs": [
     {
-      "number": 1415,
-      "title": "Registra collaudi Joomla su docenti e navigazione categorie",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1415",
+      "number": 1416,
+      "title": "Accetta SCR-04 e PRO-03 nel collaudo Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1416",
       "status": "open",
       "draft": true,
-      "updated": "2026-12-11T16:08:29Z",
+      "updated": "2026-12-11T16:25:08Z",
       "mergedAt": null,
       "labels": [
         "documentation",
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "029570590fa9fc0c66c3c05ed1f84996272e1bd4",
+      "headSha": "a34468e087653d4005c6c6a14422a455f253091e",
       "ci": {
         "status": "completed",
-        "conclusion": "failure",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48820324262"
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48823342456"
+      }
+    },
+    {
+      "number": 1415,
+      "title": "Registra collaudi Joomla su docenti e navigazione categorie",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1415",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-11T16:25:09Z",
+      "mergedAt": "2026-12-11T16:25:06Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "f4c5a104bc4e4a113a176da712767591756e614c",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48822670256"
       }
     },
     {
@@ -290,9 +310,9 @@
       "milestone": "1.0.0",
       "headSha": "735efdd95cc935172aaedc37e4c0799baf59c3f0",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48803429572"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1712,25 +1732,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "67b45d1c7c684af3c8227f255668d4e58e835cf7",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1323,
-      "title": "CORE-07/08: completamento multilingua e privacy Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1323",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-07T17:28:02Z",
-      "mergedAt": "2026-12-07T17:27:59Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "e683bcf96af653aa82da28e2e25157fafc91759d",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -3281,13 +3282,67 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#categoria-copertina-e-stile-alternativo",
         "evidence_note": "Copertina locale scelta nel Media Manager, con testo alternativo esplicito. L’immagine si carica e usa object-fit: contain sia in Cassiopeia standard sia con lo stile derivato Cassiopeia Extended. Quest’ultimo mantiene intestazione, descrizione preparata e card dei corsi. Ripristinato il template predefinito della sola voce sintetica. Non si tratta di un template indipendente; paginazione su più pagine e altre viewport non attestate."
+      },
+      {
+        "id": "QA-UI-07418-TEACHERS-DIRECTORY",
+        "requirement_ids": [
+          "UI-22"
+        ],
+        "title": "Elenco docenti pubblico, ricerca, conteggi e opzioni di menu",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#elenco-e-profilo-docenti-su-nuova-installazione",
+        "evidence_note": "Joomla 6.2.2, 0.74.18-dev, template Cassiopeia, desktop con viewport 1363 px. Il titolo viene dalla voce di menu; due profili pubblici sono ordinati per nome e mostrano iniziali, sintesi, conteggio e CTA. Il profilo pubblicato riservato e la bozza non compaiono come ospite; la ricerca Bruno restituisce il solo profilo pertinente, Clara e un termine inesistente restituiscono lo stato vuoto. Il conteggio passa da 1 a 0 quando il corso associato diventa Registered e torna a 1 quando ridiventa Public. Disattivare foto/iniziali, conteggio, ricerca e sintesi nella voce menu li rimuove lasciando i link profilo; poi i quattro controlli vengono ripristinati. Aggiungendo una foto locale al primo profilo, viene caricata con alt; il secondo continua a mostrare le iniziali. Da provare separazione per lingue, paginazione oltre la prima pagina e altre larghezze/template."
+      },
+      {
+        "id": "QA-UI-07418-TEACHER-COURSES",
+        "requirement_ids": [
+          "UI-23"
+        ],
+        "title": "Profilo docente e layout alternativo Corsi per docente",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#elenco-e-profilo-docenti-su-nuova-installazione",
+        "evidence_note": "Il link della directory apre il profilo con nome e biografia. Senza corsi pubblicati mostra No courses available. Con un corso pubblico la card mostra il corso e il co-docente pubblico ma non ripete il docente corrente. Quando la scheda promozionale del corso è Registered non compare come ospite; torna visibile ripristinando Public. La voce Courses by teacher apre intestazione compatta e scheda con il co-docente; la ricerca senza corrispondenze mostra lo stato vuoto. La foto locale caricata per il docente appare anche nel profilo con alt. Da provare campi nativi con accessi differenziati, altre larghezze e template, override e paginazione reale."
+      },
+      {
+        "id": "QA-UI-07418-CATEGORY-DIRECTORY",
+        "requirement_ids": [
+          "UI-20"
+        ],
+        "title": "Elenco categorie e navigazione gerarchica da ospite",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#elenco-e-profilo-docenti-su-nuova-installazione",
+        "evidence_note": "La voce Course categories usa il titolo configurato e mostra la categoria pubblica radice, senza immagine, con un corso visibile. Dalla card si raggiunge la scheda della categoria con il corso e la sottocategoria pubblica; la seconda sottocategoria, pubblicata ma Registered, non compare nel ramo ospite. Una seconda categoria radice senza corsi mostra una PNG locale caricata con alt, accanto alla prima senza immagine; i conteggi sono rispettivamente 0 e 1. Da provare immagine non valida, variazione del conteggio con un corso non accessibile, lingua e larghezze/template ulteriori."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.18-dev",
-    "createdAt": "2026-12-11T16:04:21Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48819436408/artifacts/16542395632"
+    "createdAt": "2026-12-11T16:22:11Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48822670256/artifacts/16543208487"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
