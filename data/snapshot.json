@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-11T13:40:25.877626+00:00",
+  "generatedAt": "2026-12-11T13:47:50.405811+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "1a81c2e6908e083056412626a09af8acafd68971",
+  "sourceCommit": "97fbfa7fb74454b1437ed91690d0ad387fbd6cdf",
   "progress": 96.73,
   "developmentProgress": 96.73,
-  "manualAcceptanceProgress": 19.23,
+  "manualAcceptanceProgress": 19.66,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 45,
-    "requirements_not_run": 189,
-    "requirements_partial": 39,
+    "requirements_with_recorded_result": 46,
+    "requirements_not_run": 188,
+    "requirements_partial": 40,
     "requirements_passed": 6,
     "requirements_failed": 0,
-    "coverage_percent": 19.23,
+    "coverage_percent": 19.66,
     "fully_accepted_percent": 2.56
   },
   "macroareas": [
@@ -106,7 +106,7 @@
       "requirements": 51,
       "weight_percent": 21.79,
       "development_evidence_floor_percent": 99.78,
-      "manual_acceptance_coverage_percent": 0.0,
+      "manual_acceptance_coverage_percent": 1.96,
       "manual_fully_accepted_percent": 0.0,
       "missing_criteria": 0,
       "unverifiable_criteria": 1,
@@ -129,7 +129,7 @@
   "progressBasis": "Criterion-based evidence floor with equal weight per in-scope requirement; unverifiable and unassessed criteria count as zero. Manual acceptance is calculated independently from REQUIREMENTS_STATUS.csv.",
   "counts": {
     "requirements": 269,
-    "prOpen": 1,
+    "prOpen": 0,
     "issuesOpen": 5,
     "p0": 0,
     "p1": 2
@@ -139,10 +139,10 @@
       "number": 1403,
       "title": "Registra collaudo parziale DAT-02",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1403",
-      "status": "open",
+      "status": "merged",
       "draft": false,
-      "updated": "2026-12-11T13:40:18Z",
-      "mergedAt": null,
+      "updated": "2026-12-11T13:47:29Z",
+      "mergedAt": "2026-12-11T13:47:27Z",
       "labels": [
         "documentation",
         "P2"
@@ -150,8 +150,8 @@
       "milestone": "1.0.0",
       "headSha": "cef196ccfbac2102e1c8d7eb5e94b017aa57c9d3",
       "ci": {
-        "status": "queued",
-        "conclusion": null,
+        "status": "completed",
+        "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48794324883"
       }
     },
@@ -1706,25 +1706,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1311,
-      "title": "fix(CORE-04/05/06): final implementation and evidence reconciliation",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1311",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-06T21:47:20Z",
-      "mergedAt": "2026-12-06T21:47:17Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "6af557fa339d6b8d85896536709bad3dc3ed57d7",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -2598,13 +2579,31 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#provider-video-attivazione-nativa",
         "evidence_note": "YouTube, Vimeo, Cloudflare Stream e HTML5 presenti nel gruppo jlmsvideo, tutti 0.74.18 e appartenenti al pacchetto installato. Abilitati singolarmente da System > Plugins: solo il provider attivato è registrato in diagnostica; senza prerequisiti il playback non è dichiarato disponibile. Dopo disattivazione tutti nuovamente Disabled. Nessun segreto, riproduzione reale, upgrade o quinto plugin provato."
+      },
+      {
+        "id": "QA-DAT-07418-STRUCTURE-ISOLATION",
+        "requirement_ids": [
+          "DAT-02"
+        ],
+        "title": "Copia didattica isolata, riordino e rifiuto di un ciclo",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#struttura-didattica-copia-riordino-e-cicli",
+        "evidence_note": "Corso pubblicato con iscrizioni duplicato come bozza v1; corso, versione, moduli e lezioni con nuovi identificativi e registro iscrizioni vuoto, mentre l’originale conserva stati e progressi. Copie di modulo e lezione autonome; ordine salvato e persistente, nessuna lezione persa. Una dipendenza valida persiste; quella inversa è rifiutata per ciclo. Non provati attestati esistenti, ACL specifiche o tutti i valori di confine."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.18-dev",
-    "createdAt": "2026-12-11T13:38:04Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48792973770/artifacts/16526038309"
+    "createdAt": "2026-12-11T13:46:14Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48794324883/artifacts/16528095583"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
