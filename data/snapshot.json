@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-11T13:32:13.865810+00:00",
+  "generatedAt": "2026-12-11T13:40:25.877626+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "648bf46f09ac4bb09436f0f6507361f57de5f39f",
+  "sourceCommit": "1a81c2e6908e083056412626a09af8acafd68971",
   "progress": 96.73,
   "developmentProgress": 96.73,
-  "manualAcceptanceProgress": 17.95,
+  "manualAcceptanceProgress": 19.23,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 42,
-    "requirements_not_run": 192,
-    "requirements_partial": 36,
+    "requirements_with_recorded_result": 45,
+    "requirements_not_run": 189,
+    "requirements_partial": 39,
     "requirements_passed": 6,
     "requirements_failed": 0,
-    "coverage_percent": 17.95,
+    "coverage_percent": 19.23,
     "fully_accepted_percent": 2.56
   },
   "macroareas": [
@@ -22,7 +22,7 @@
       "requirements": 43,
       "weight_percent": 18.38,
       "development_evidence_floor_percent": 100.0,
-      "manual_acceptance_coverage_percent": 20.93,
+      "manual_acceptance_coverage_percent": 25.58,
       "manual_fully_accepted_percent": 4.65,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
@@ -58,7 +58,7 @@
       "requirements": 18,
       "weight_percent": 7.69,
       "development_evidence_floor_percent": 85.0,
-      "manual_acceptance_coverage_percent": 0.0,
+      "manual_acceptance_coverage_percent": 5.56,
       "manual_fully_accepted_percent": 0.0,
       "missing_criteria": 0,
       "unverifiable_criteria": 10,
@@ -136,13 +136,33 @@
   },
   "prs": [
     {
+      "number": 1403,
+      "title": "Registra collaudo parziale DAT-02",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1403",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-12-11T13:40:18Z",
+      "mergedAt": null,
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "cef196ccfbac2102e1c8d7eb5e94b017aa57c9d3",
+      "ci": {
+        "status": "queued",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48794324883"
+      }
+    },
+    {
       "number": 1402,
       "title": "Registra collaudi su area didattica, preferenze, percorsi e provider",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1402",
-      "status": "open",
+      "status": "merged",
       "draft": false,
-      "updated": "2026-12-11T13:32:07Z",
-      "mergedAt": null,
+      "updated": "2026-12-11T13:40:03Z",
+      "mergedAt": "2026-12-11T13:40:00Z",
       "labels": [
         "documentation",
         "P2"
@@ -150,8 +170,8 @@
       "milestone": "1.0.0",
       "headSha": "9ea6eee7df44126e7d9f2669dad84e239517c44b",
       "ci": {
-        "status": "queued",
-        "conclusion": null,
+        "status": "completed",
+        "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48792973770"
       }
     },
@@ -350,9 +370,9 @@
       "milestone": "1.0.0",
       "headSha": "2d2df8cbf5811ea2c427d3e41dfe8cdbace3fb5e",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48658164011"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1705,25 +1725,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1309,
-      "title": "P2: guida la prima configurazione delle attività pianificate",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1309",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-06T20:05:44Z",
-      "mergedAt": "2026-12-06T20:05:41Z",
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "b98584142f57a1dc47e47d796bcd8049eb65b058",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -2525,13 +2526,85 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#accettazione-ui-19-nel-perimetro-100",
         "evidence_note": "Copertina locale caricata senza ritaglio, testo alternativo, descrizione e intestazione; due schede impilate nell’ordine editoriale, Review per l’iscrizione autorizzata ed Explore per l’altro corso. Ospite: il corso riservato resta anonimo e non c’è progresso personale. Calcolo aggregato verificato nella stessa sessione di collaudo con il precedente scenario CAT-03."
+      },
+      {
+        "id": "QA-UI-07418-COURSE-FILTERS",
+        "requirement_ids": [
+          "UI-14"
+        ],
+        "title": "I miei corsi: filtro per stato, stato vuoto e azione di revisione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#verifiche-parziali-area-didattica-preferenze-e-catalogo-percorsi",
+        "evidence_note": "Il filtro In progress non mostra il corso completato e propone il catalogo. Con Completed, il corso riappare con 100% e Review. Non verificati ordinamento a più righe, paginazione, attestati, vista con accesso revocato o adattamento a più viewport."
+      },
+      {
+        "id": "QA-UI-07418-PREFERENCES-READ",
+        "requirement_ids": [
+          "UI-16"
+        ],
+        "title": "Preferenze: titolo di menu, consenso facoltativo e nessun salvataggio senza invio",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#verifiche-parziali-area-didattica-preferenze-e-catalogo-percorsi",
+        "evidence_note": "La pagina usa il titolo della voce di menu. Un solo controllo etichettato espone gli annunci come facoltativi e separati dagli avvisi operativi. Spuntare e ricaricare senza usare Request subscription non salva il consenso. Con il controllo non selezionato, il browser blocca la richiesta e indica il campo da selezionare. Il flusso di conferma via email non è stato attivato."
+      },
+      {
+        "id": "QA-UI-07418-PATHWAY-EMPTY",
+        "requirement_ids": [
+          "UI-18"
+        ],
+        "title": "Catalogo percorsi: copertina, conteggio autorizzato, collegamento e stato vuoto",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#verifiche-parziali-area-didattica-preferenze-e-catalogo-percorsi",
+        "evidence_note": "Titolo dalla voce di menu, copertina locale, categoria, sintesi e un corso visibile su due per l’ospite. Il link apre la scheda. Ritirando l’unica fixture, No learning pathways are available; dopo ripubblicazione la scheda torna accessibile. Non verificata la griglia alle tre larghezze."
+      },
+      {
+        "id": "QA-PVD-07418-NATIVE-TOGGLES",
+        "requirement_ids": [
+          "PVD-01"
+        ],
+        "title": "Quattro provider inclusi e attivazione nativa indipendente",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#provider-video-attivazione-nativa",
+        "evidence_note": "YouTube, Vimeo, Cloudflare Stream e HTML5 presenti nel gruppo jlmsvideo, tutti 0.74.18 e appartenenti al pacchetto installato. Abilitati singolarmente da System > Plugins: solo il provider attivato è registrato in diagnostica; senza prerequisiti il playback non è dichiarato disponibile. Dopo disattivazione tutti nuovamente Disabled. Nessun segreto, riproduzione reale, upgrade o quinto plugin provato."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.18-dev",
-    "createdAt": "2026-12-11T13:30:59Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48791384278/artifacts/16526591507"
+    "createdAt": "2026-12-11T13:38:04Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48792973770/artifacts/16526038309"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
