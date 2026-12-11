@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-11T11:52:35.768175+00:00",
+  "generatedAt": "2026-12-11T12:04:48.324551+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "a0d0a1f0dc1b857671a91f318a7db5282d1cf5ce",
+  "sourceCommit": "c21628f981177e964cf0e5dc073109e16939fb73",
   "progress": 96.73,
   "developmentProgress": 96.73,
-  "manualAcceptanceProgress": 16.67,
+  "manualAcceptanceProgress": 17.09,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 39,
-    "requirements_not_run": 195,
+    "requirements_with_recorded_result": 40,
+    "requirements_not_run": 194,
     "requirements_partial": 39,
-    "requirements_passed": 0,
+    "requirements_passed": 1,
     "requirements_failed": 0,
-    "coverage_percent": 16.67,
-    "fully_accepted_percent": 0.0
+    "coverage_percent": 17.09,
+    "fully_accepted_percent": 0.43
   },
   "macroareas": [
     {
@@ -22,8 +22,8 @@
       "requirements": 43,
       "weight_percent": 18.38,
       "development_evidence_floor_percent": 100.0,
-      "manual_acceptance_coverage_percent": 18.6,
-      "manual_fully_accepted_percent": 0.0,
+      "manual_acceptance_coverage_percent": 20.93,
+      "manual_fully_accepted_percent": 2.33,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -130,11 +130,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 3,
+    "issuesOpen": 4,
     "p0": 0,
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1396,
+      "title": "docs: chiude il collaudo CAT-03 e registra iscrizioni e banca domande",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1396",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-11T12:04:28Z",
+      "mergedAt": "2026-12-11T12:04:26Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "c8c343dedcb110600a2f9e6bcc98d55b4c121f9a",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48777705312"
+      }
+    },
     {
       "number": 1394,
       "title": "docs: registra il collaudo manuale del quiz a tempo",
@@ -310,9 +330,9 @@
       "milestone": "1.0.0",
       "headSha": "14676f477da92a7f8d08821f2a649106bef89391",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48569044963"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1681,28 +1701,21 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1297,
-      "title": "Complete CORE-01, CORE-02 and CORE-03 native Joomla integration",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1297",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-06T18:31:20Z",
-      "mergedAt": "2026-12-06T18:30:28Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "7a1019b7c6ccb66a7caff80a83f750917249f9bc",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1395,
+      "title": "Banca domande: chiavi di lingua visibili dopo cestinazione e nel ripristino",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1395",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-11T11:55:06Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1392,
       "title": "Scheduler: impossibile salvare il task di scadenza quiz con intervallo valido",
@@ -2220,13 +2233,106 @@
         },
         "result": "passed",
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#quiz-valutato-e-banca-domande"
+      },
+      {
+        "id": "QA-PATH-07418-CAT03-FULL",
+        "requirement_ids": [
+          "CAT-03"
+        ],
+        "title": "CAT-03: ordine, aggregazione, rispetto degli accessi e frontend",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#accettazione-cat-03-nel-perimetro-100",
+        "evidence_note": "Quattro criteri 1.0.0 coperti. Conteggi per due discenti isolati (100% e 25% con 50% e 0%); ospite senza identità/URL del corso riservato. Il percorso non crea iscrizioni. Ripubblicazione verificata. Fase 2 esclusa."
+      },
+      {
+        "id": "QA-ENROL-07418-STALE",
+        "requirement_ids": [
+          "ISC-02",
+          "SCR-15"
+        ],
+        "title": "Anteprima di sospensione obsoleta respinta",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#iscrizione-sospensione-e-riattivazione",
+        "evidence_note": "Dopo che il discente riprende l’aula, la vecchia anteprima genera 409. Stato Active e completamento 100% invariati."
+      },
+      {
+        "id": "QA-ENROL-07418-STATE",
+        "requirement_ids": [
+          "ISC-02",
+          "ISC-04",
+          "SCR-15"
+        ],
+        "title": "Sospensione e riattivazione con conservazione del completamento",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#iscrizione-sospensione-e-riattivazione",
+        "evidence_note": "Sospensione confermata da anteprima fresca. URL aula restituisce 403, l’altro corso resta accessibile. Dopo riattivazione aula al 100% con data completamento precedente. Due transizioni nello storico. Non provati quiz aperti o migrazione."
+      },
+      {
+        "id": "QA-QUIZ-07418-BANK-REVISIONS",
+        "requirement_ids": [
+          "QUI-02"
+        ],
+        "title": "Validazione, nuova revisione e conservazione del tentativo",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#qui-02-esiti-aggiuntivi-di-revisione-ed-eliminazione",
+        "evidence_note": "Copia senza risposta corretta rifiutata con 422; modifica valida crea revisione. Modifica e cestinazione della domanda originale non cambiano domanda, spiegazione o punteggio nel tentativo già concluso."
+      },
+      {
+        "id": "QA-QUIZ-07418-BANK-TRASH",
+        "requirement_ids": [
+          "QUI-02"
+        ],
+        "title": "Cestino, ripristino e protezione della domanda in uso",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#qui-02-esiti-aggiuntivi-di-revisione-ed-eliminazione",
+        "evidence_note": "Una copia nuova senza dipendenze si cestina, ripristina in bozza e cancella. Nel cestino, Delete è disabilitato sulla domanda in uso. L’operatore senza core.delete non è stato provato. Due etichette non tradotte in #1395."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.18-dev",
-    "createdAt": "2026-12-11T11:51:50Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48775917471/artifacts/16519201995"
+    "createdAt": "2026-12-11T12:04:14Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48777705312/artifacts/16519918982"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
