@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-11T20:45:20.446263+00:00",
+  "generatedAt": "2026-12-11T20:56:20.127134+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "467d8590750059d7dcf2e59be69ead435a1e4735",
+  "sourceCommit": "9a1e3e93ddfc1a7cc0b0688b5b4d6c20a8518a75",
   "progress": 97.07,
   "developmentProgress": 97.07,
-  "manualAcceptanceProgress": 38.89,
+  "manualAcceptanceProgress": 39.32,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 91,
-    "requirements_not_run": 143,
-    "requirements_partial": 77,
+    "requirements_with_recorded_result": 92,
+    "requirements_not_run": 142,
+    "requirements_partial": 78,
     "requirements_passed": 14,
     "requirements_failed": 0,
-    "coverage_percent": 38.89,
+    "coverage_percent": 39.32,
     "fully_accepted_percent": 5.98
   },
   "macroareas": [
@@ -22,7 +22,7 @@
       "requirements": 43,
       "weight_percent": 18.38,
       "development_evidence_floor_percent": 100.0,
-      "manual_acceptance_coverage_percent": 55.81,
+      "manual_acceptance_coverage_percent": 58.14,
       "manual_fully_accepted_percent": 11.63,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
@@ -135,6 +135,26 @@
     "p1": 2
   },
   "prs": [
+    {
+      "number": 1444,
+      "title": "Registra il collaudo della scheda corso [SCR-03]",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1444",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-11T20:55:59Z",
+      "mergedAt": "2026-12-11T20:55:57Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "2d31d9a114b3fbb509680de72256d11f7889d3a2",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48872473270"
+      }
+    },
     {
       "number": 1443,
       "title": "Registra collaudi area personale e sottocategorie [SCR-02, SCR-05]",
@@ -350,9 +370,9 @@
       "milestone": "1.0.0",
       "headSha": "f17e7549ba0f153fcc21bd24f8d04cf799cb78a1",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48825601785"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1701,25 +1721,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "97190c5084b9c8bed1839bcc6c6eca78f9a4077e",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1335,
-      "title": "fix(PVD-01/02/03): reconcile provider contracts and clean classroom player feedback",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1335",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-08T14:58:14Z",
-      "mergedAt": "2026-12-08T14:58:12Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "21947566ea03d80b5c870cb3dd9f8d95fa8090bf",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -3987,13 +3988,31 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#categorie-sottocategorie-e-visibilità",
         "evidence_note": "Su Joomla 6.2.2 la vista categoria raggiunta dal catalogo mostra titolo, descrizione e il corso collegato. Con due sottocategorie pubblicate, una Public e una Special, il discente Registered vede solo il titolo e link della prima e nessun totale delle sottocategorie nascoste. Portando temporaneamente quella Special a Public, il secondo link compare nella stessa sessione; tornando a Special sparisce di nuovo. Spostando la figlia pubblica al livello radice, esce dall’elenco del genitore; ripristinando il genitore riappare. Non provati eliminazione o riassegnazione di una categoria con corsi, paginazione delle sottocategorie, percorso multilingua o versioni di corso."
+      },
+      {
+        "id": "QA-SCR-07418-COURSE-PRESENTATION",
+        "requirement_ids": [
+          "SCR-03"
+        ],
+        "title": "Scheda corso, programma e profilo docente",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#scheda-corso-programma-e-profilo-docente",
+        "evidence_note": "Su Joomla 6.2.2 un Registered senza iscrizione apre la scheda pubblicata e vede presentazione, obiettivi, destinatari, prerequisito dichiarato, livello intermedio e durata editoriale di 47 minuti. Nel programma vede modulo e titolo della lezione di testo obbligatoria, senza link alla lezione né corpo. La scheda espone le regole di completamento e segnala che l’edizione non prevede attestato, senza azioni di rilascio. Il link al docente Public apre il profilo con biografia. Impostando temporaneamente il docente a Special, nome e link scompaiono per il Registered mentre la scheda del corso resta visibile; al ripristino Public il link ricompare. Non provati attestato abilitato, media o allegati riservati, né tutte le modalità d’iscrizione. L’evidenza è parziale."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.18-dev",
-    "createdAt": "2026-12-11T20:42:01Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48870459372/artifacts/16568196533"
+    "createdAt": "2026-12-11T20:53:44Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48872473270/artifacts/16569090612"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
