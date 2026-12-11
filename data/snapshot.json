@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-11T23:20:57.713050+00:00",
+  "generatedAt": "2026-12-11T23:29:52.419912+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "a8bedd5e09888c0e39cd007c7ada7047f31a1861",
+  "sourceCommit": "8da6f0034929a643d4efa134971e45e24c3a4b99",
   "progress": 97.07,
   "developmentProgress": 97.07,
   "manualAcceptanceProgress": 39.32,
@@ -129,7 +129,7 @@
   "progressBasis": "Criterion-based evidence floor with equal weight per in-scope requirement; unverifiable and unassessed criteria count as zero. Manual acceptance is calculated independently from REQUIREMENTS_STATUS.csv.",
   "counts": {
     "requirements": 269,
-    "prOpen": 1,
+    "prOpen": 0,
     "issuesOpen": 24,
     "p0": 0,
     "p1": 2
@@ -139,10 +139,10 @@
       "number": 1454,
       "title": "docs(qa): registra sospensione corso e fine pubblicazione",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1454",
-      "status": "open",
+      "status": "merged",
       "draft": false,
-      "updated": "2026-12-11T23:20:46Z",
-      "mergedAt": null,
+      "updated": "2026-12-11T23:29:23Z",
+      "mergedAt": "2026-12-11T23:29:21Z",
       "labels": [
         "documentation",
         "P2"
@@ -150,8 +150,8 @@
       "milestone": "1.0.0",
       "headSha": "fd25a500d2cf9d5606fa76cefa907f4b38fadcc9",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
+        "status": "completed",
+        "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48897044293"
       }
     },
@@ -1728,25 +1728,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "7c5ff017aeae5639efc7ca9543beb299a3b09804",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1343,
-      "title": "SEC-P4 — verifica browser del consenso e dello storage",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1343",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-08T22:23:57Z",
-      "mergedAt": "2026-12-08T22:23:54Z",
-      "labels": [
-        "P0"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "e2dc950066f672692f40e5119a2403d04cd065ba",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -4326,13 +4307,49 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#revoca-del-livello-joomla-durante-il-quiz",
         "evidence_note": "Su Joomla 6.2.2, candidata 0.74.18-dev, un corso sintetico richiede un livello Joomla associato a un solo gruppo di prova; il discente resta anche Registered. In un secondo tentativo a tempo, Save answers conferma la risposta 4. Rimosso soltanto il gruppo di prova, con lo stesso account ancora attivo, premere Save answers senza modificare la risposta dalla scheda già aperta mostra Quiz access is unavailable, e disabilita radio, salvataggio e consegna. A ricarica l’URL del quiz dà 403. Ripristinato il gruppo, ricaricare senza nuovo login riapre Attempt 2, 2/3, con risposta 4 già selezionata. A fine prova il corso torna al livello Registered e il gruppo temporaneo viene rimosso dal discente. Nessun altro account o permesso globale modificato."
+      },
+      {
+        "id": "QA-STA-07418-TIMED-DELIVERY-SUSPENSION",
+        "requirement_ids": [
+          "STA-03"
+        ],
+        "title": "Sospensione del corso con quiz temporizzato aperto",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#sospensione-del-corso-con-quiz-temporizzato-aperto",
+        "evidence_note": "Su Joomla 6.2.2, candidata 0.74.18-dev, il discente sintetico apre il tentativo n. 3 con scadenza UTC 23:14:59. L’anteprima di Suspend learning delivery indica una iscrizione e un quiz aperto da conservare. Dopo la conferma il quiz già aperto, ricaricato, dà 403 Learning delivery is suspended for this course, distinto dal messaggio della revoca personale e da Time expired. Il ripristino esplicito Resume learning delivery riapre nella stessa sessione il tentativo n. 3, con 3/3 tentativi e la stessa scadenza UTC 23:14:59. Nessuna risposta inviata in questo caso e nessuna proroga. Non provate tutte le finestre AC-51 né entrambe le lingue; STA-03 resta parziale."
+      },
+      {
+        "id": "QA-STA-07418-PROMOTION-END-EXISTING-LEARNER",
+        "requirement_ids": [
+          "STA-03"
+        ],
+        "title": "Fine pubblicazione e continuazione dell’accesso per l’iscritto",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#fine-pubblicazione-e-continuazione-dellaccesso-per-liscritto",
+        "evidence_note": "Su Joomla 6.2.2, candidata 0.74.18-dev, un corso sintetico pubblicato con un discente iscritto ha inizialmente una scheda in catalogo e un quiz a tempo. Nel backend si salva per la sola pubblicazione un istante passato; il valore persiste e il corso sparisce dal catalogo. Nella stessa sessione dell’iscritto il quiz già aperto continua a esporre la scadenza originale e poi mostra il suo esito Time expired senza introdurre nuovi tentativi. Back to the lesson apre ancora la lezione legittimamente assegnata. Rimuovendo la data di fine pubblicazione, il corso riappare nel catalogo. Non equiparare questo caso alla scadenza didattica: non è stata dimostrata l’applicazione di una nuova finestra didattica ad un’edizione già pubblicata."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.18-dev",
-    "createdAt": "2026-12-11T23:18:49Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48895797909/artifacts/16580676116"
+    "createdAt": "2026-12-11T23:27:18Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48897044293/artifacts/16581192114"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
