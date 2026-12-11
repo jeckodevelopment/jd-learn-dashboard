@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-11T14:12:06.671828+00:00",
+  "generatedAt": "2026-12-11T14:21:36.880463+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "39811d3c7ea76d5097473c36731692fa55554b2d",
+  "sourceCommit": "f29dcb20670b84e03bd94b45dc8ff0df06af549a",
   "progress": 96.73,
   "developmentProgress": 96.73,
-  "manualAcceptanceProgress": 21.37,
+  "manualAcceptanceProgress": 21.79,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 50,
-    "requirements_not_run": 184,
-    "requirements_partial": 43,
-    "requirements_passed": 7,
+    "requirements_with_recorded_result": 51,
+    "requirements_not_run": 183,
+    "requirements_partial": 42,
+    "requirements_passed": 9,
     "requirements_failed": 0,
-    "coverage_percent": 21.37,
-    "fully_accepted_percent": 2.99
+    "coverage_percent": 21.79,
+    "fully_accepted_percent": 3.85
   },
   "macroareas": [
     {
@@ -47,7 +47,7 @@
       "weight_percent": 8.12,
       "development_evidence_floor_percent": 92.11,
       "manual_acceptance_coverage_percent": 42.11,
-      "manual_fully_accepted_percent": 10.53,
+      "manual_fully_accepted_percent": 15.79,
       "missing_criteria": 0,
       "unverifiable_criteria": 4,
       "unassessed_criteria": 0
@@ -58,8 +58,8 @@
       "requirements": 18,
       "weight_percent": 7.69,
       "development_evidence_floor_percent": 85.0,
-      "manual_acceptance_coverage_percent": 5.56,
-      "manual_fully_accepted_percent": 0.0,
+      "manual_acceptance_coverage_percent": 11.11,
+      "manual_fully_accepted_percent": 5.56,
       "missing_criteria": 0,
       "unverifiable_criteria": 10,
       "unassessed_criteria": 0
@@ -136,13 +136,33 @@
   },
   "prs": [
     {
+      "number": 1407,
+      "title": "Accetta EDGE-02 e documenta il collaudo del documento obbligatorio",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1407",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-12-11T14:21:28Z",
+      "mergedAt": null,
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "d181048cedd9d379e61bc1ea7d4385e78f2ad78b",
+      "ci": {
+        "status": "queued",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48801470429"
+      }
+    },
+    {
       "number": 1406,
       "title": "Accetta PBASE-01 e STA-01 su Joomla",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1406",
-      "status": "open",
+      "status": "merged",
       "draft": false,
-      "updated": "2026-12-11T14:11:50Z",
-      "mergedAt": null,
+      "updated": "2026-12-11T14:21:17Z",
+      "mergedAt": "2026-12-11T14:21:13Z",
       "labels": [
         "documentation",
         "P2"
@@ -150,8 +170,8 @@
       "milestone": "1.0.0",
       "headSha": "0ac638eb94d7e18527902a70c791c82eed681276",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
+        "status": "completed",
+        "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48799755945"
       }
     },
@@ -350,9 +370,9 @@
       "milestone": "1.0.0",
       "headSha": "504b9a85ee46d0973c7d637baf4de572e56617f2",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48775917471"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1708,25 +1728,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1314,
-      "title": "fix(UI-08): adotta gli indicatori di stato nelle viste native",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1314",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-06T23:49:46Z",
-      "mergedAt": "2026-12-06T23:49:44Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "d04af6245430896116b707e43e8219eddad15507",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -2674,13 +2675,49 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#materiali-riservati-download-e-progresso",
         "evidence_note": "I download del materiale della lezione non cambiano la percentuale, 0% anche dopo ricarica. Solo Mark lesson as completed porta al 50%; l’altra lezione obbligatoria ancora non disponibile resta bloccata. Non provati comportamento della lezione di tipo documento e retention dei log."
+      },
+      {
+        "id": "QA-PBASE-07418-PACKAGE-FULL",
+        "requirement_ids": [
+          "PBASE-01"
+        ],
+        "title": "PBASE-01: distribuzione unica e provider inattivi alla prima installazione",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#accettazione-pbase-01-nel-perimetro-100",
+        "evidence_note": "ZIP esatto della candidata ricostruito e confrontato via SHA-256. Contiene il componente e i quattro plugin video, tutti presenti sotto lo stesso pacchetto Joomla 0.74.18 dopo l’installazione pulita. All’avvio tutti disabilitati, playback predefinito spento e riferimenti a credenziali assenti; il provider esterno non è configurato."
+      },
+      {
+        "id": "QA-STA-07418-TIMEZONE-FULL",
+        "requirement_ids": [
+          "STA-01"
+        ],
+        "title": "STA-01: istanti UTC, scadenza server e cambio di fuso",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#accettazione-sta-01-nel-perimetro-100",
+        "evidence_note": "Tentativo a 180 secondi, risposta salvata e scadenza UTC invariata cambiando il profilo Joomla da predefinito a Tokyo. Chiusa la pagina prima della scadenza senza consegna; al ritorno lo stesso tentativo è scaduto e valutato 1/1 sulle risposte salvate. Cambiato il profilo a New York e ricaricato: stesso tentativo, istante ed esito, senza pulsante di consegna. Ripristinato il fuso originale."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.18-dev",
-    "createdAt": "2026-12-11T14:10:57Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48798217458/artifacts/16528687793"
+    "createdAt": "2026-12-11T14:19:48Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48799755945/artifacts/16530690133"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
