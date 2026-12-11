@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-11T17:19:42.744336+00:00",
+  "generatedAt": "2026-12-11T17:49:51.802339+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "2cf8c952a8772dd455f21fce625efbd22dcca7f5",
+  "sourceCommit": "d085638b46a044f97574fc8e35fb0046d6799ea5",
   "progress": 96.73,
   "developmentProgress": 96.73,
   "manualAcceptanceProgress": 34.62,
@@ -129,7 +129,7 @@
   "progressBasis": "Criterion-based evidence floor with equal weight per in-scope requirement; unverifiable and unassessed criteria count as zero. Manual acceptance is calculated independently from REQUIREMENTS_STATUS.csv.",
   "counts": {
     "requirements": 269,
-    "prOpen": 1,
+    "prOpen": 0,
     "issuesOpen": 5,
     "p0": 0,
     "p1": 2
@@ -139,10 +139,10 @@
       "number": 1420,
       "title": "Registra la consegna del quiz oltre il termine didattico",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1420",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-11T17:19:37Z",
-      "mergedAt": null,
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-11T17:49:22Z",
+      "mergedAt": "2026-12-11T17:49:19Z",
       "labels": [
         "documentation",
         "P2"
@@ -150,9 +150,9 @@
       "milestone": "1.0.0",
       "headSha": "7c151c222ac8d187b7c9b207ab13df72f8174756",
       "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48835023651"
       }
     },
     {
@@ -1715,26 +1715,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "991fb5b3fad078a95f2e223838ee1598f82a6b3d",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1329,
-      "title": "Docs: record CORE-18/21/22 merge and CI evidence",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1329",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-07T22:51:02Z",
-      "mergedAt": "2026-12-07T22:50:59Z",
-      "labels": [
-        "documentation",
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "b33fafa48950694ce9430f966af5d715ae5b5256",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -3611,13 +3591,32 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#tempo-minimo-del-quiz-e-proroga-del-tentativo",
         "evidence_note": "Con il tentativo 1 già aperto, cinque minuti preventivi salvati per i tentativi futuri lasciano invariati 3600 secondi e deadline 17:52:06 UTC dello stesso tentativo. Dalla revisione, Extend attempt deadline mostra l’anteprima; l’amministratore inserisce motivo e conferma cinque minuti di proroga del tentativo corrente. L’audit registra vecchia e nuova deadline, motivo e autore. Alla ricarica il discente vede 1/3 tentativi, 300 secondi di proroga corrente e deadline 17:57:06 UTC; può ancora salvare la risposta nello stesso tentativo. Non provati operatori limitati, passaggio oltre la deadline originaria, concorrenza, nuova partenza dopo il completamento o tutta la gerarchia di configurazione."
+      },
+      {
+        "id": "QA-STA-07418-OPEN-TIMED-QUIZ-AFTER-WINDOW",
+        "requirement_ids": [
+          "STA-03",
+          "STA-02"
+        ],
+        "title": "Consegna dopo il termine didattico con timer ancora valido",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#consegna-di-un-quiz-aperto-dopo-la-fine-della-finestra-didattica",
+        "evidence_note": "Joomla 6.2.2, candidata 0.74.18-dev, discente sintetico. La nuova edizione pubblicata chiude la finestra didattica alle 17:05:38 UTC. Il quiz da 120 secondi viene aperto prima del termine, con deadline originaria 17:03:52 UTC. Una proroga operativa di cinque minuti porta la deadline del tentativo a 17:08:52 UTC; la risposta è salvata prima della fine della finestra. Dopo la scadenza originaria la ricarica mantiene lo stesso tentativo aperto con risposta salvata. Dopo le 17:05:38, e prima delle 17:08:52, la consegna con conferma è accettata: risultato Passed 1/1, storico amministrativo Submitted 1/1, un solo tentativo conteggiato. Nuovi avvii non offerti e URL aula già legittimamente usato restituisce 403 con il dettaglio della finestra didattica. Non estendere questo esito alla revoca di account o livello, alla modalità senza timer o al worker di chiusura."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.18-dev",
-    "createdAt": "2026-12-11T17:09:11Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48831862822/artifacts/16549051254"
+    "createdAt": "2026-12-11T17:27:15Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48835023651/artifacts/16549944045"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
