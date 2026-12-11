@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-11T20:35:33.360799+00:00",
+  "generatedAt": "2026-12-11T20:45:20.446263+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "20c236ec2c66c74ca72ca9823b30d0da790a07f1",
+  "sourceCommit": "467d8590750059d7dcf2e59be69ead435a1e4735",
   "progress": 97.07,
   "developmentProgress": 97.07,
-  "manualAcceptanceProgress": 38.03,
+  "manualAcceptanceProgress": 38.89,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 89,
-    "requirements_not_run": 145,
-    "requirements_partial": 75,
+    "requirements_with_recorded_result": 91,
+    "requirements_not_run": 143,
+    "requirements_partial": 77,
     "requirements_passed": 14,
     "requirements_failed": 0,
-    "coverage_percent": 38.03,
+    "coverage_percent": 38.89,
     "fully_accepted_percent": 5.98
   },
   "macroareas": [
@@ -22,7 +22,7 @@
       "requirements": 43,
       "weight_percent": 18.38,
       "development_evidence_floor_percent": 100.0,
-      "manual_acceptance_coverage_percent": 51.16,
+      "manual_acceptance_coverage_percent": 55.81,
       "manual_fully_accepted_percent": 11.63,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
@@ -135,6 +135,26 @@
     "p1": 2
   },
   "prs": [
+    {
+      "number": 1443,
+      "title": "Registra collaudi area personale e sottocategorie [SCR-02, SCR-05]",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1443",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-11T20:44:58Z",
+      "mergedAt": "2026-12-11T20:44:56Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "2776b4317840c159b1bee4937d64440d74f1858c",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48870459372"
+      }
+    },
     {
       "number": 1442,
       "title": "Registra collaudi Joomla su modelli email e anteprima senza invio",
@@ -350,9 +370,9 @@
       "milestone": "1.0.0",
       "headSha": "f4c5a104bc4e4a113a176da712767591756e614c",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48822670256"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1700,25 +1720,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "21947566ea03d80b5c870cb3dd9f8d95fa8090bf",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1326,
-      "title": "CORE-18/20/21/12: riconciliazione software e chiusura CORE-20",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1326",
-      "status": "closed",
-      "draft": false,
-      "updated": "2026-12-08T14:18:45Z",
-      "mergedAt": null,
-      "labels": [
-        "P1"
-      ],
-      "milestone": null,
-      "headSha": "1f4aa2cc5c5d11338be0b8e618488fca2ff61a9b",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -3950,13 +3951,49 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#anteprima-email-senza-invio",
         "evidence_note": "Su Joomla 6.2.2, Message learners carica il modello com_jlms.course.message dal sistema Joomla e propone due discenti sintetici con iscrizione Active nel corso. Deselezionando il secondo, Preview and confirmation conta un solo destinatario, risolve COURSE_TITLE nel soggetto e rende il corpo con un destinatario di esempio. La conferma è inizialmente deselezionata; non sono stati premuti i pulsanti di test o di accodamento. Non valutati destinatari fuori corso o sospesi, concorrenza, invio o SMTP."
+      },
+      {
+        "id": "QA-SCR-07418-MY-COURSES",
+        "requirement_ids": [
+          "SCR-05"
+        ],
+        "title": "Area personale, filtri e stato vuoto",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#area-personale-filtri-e-stato-vuoto",
+        "evidence_note": "Su Joomla 6.2.2 la dashboard del discente completato conta un corso Completed e zero negli altri stati. My courses mostra Completed, Classroom available e 100%. Il filtro In progress non mostra righe, il filtro Completed fa riapparire il corso e Review apre l’aula conservando il 100%. Un altro discente iscritto vede lo stesso corso al proprio 0% con Not started e Start, non il progresso del primo. Dopo Start, senza completare la lezione, la riga diventa In progress allo 0% e Resume apre la lezione già avviata. Un terzo account Registered senza iscrizioni vede lo stato vuoto di My courses senza filtri restrittivi e il collegamento All courses apre il catalogo autorizzato. Non provati paginazione su più pagine, attestati o storico con aula indisponibile; sul caso di didattica sospesa resta aperta la #1422, non ripetuta in questo lotto."
+      },
+      {
+        "id": "QA-SCR-07418-CATEGORY-HIERARCHY",
+        "requirement_ids": [
+          "SCR-02"
+        ],
+        "title": "Categorie, sottocategorie e visibilità",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#categorie-sottocategorie-e-visibilità",
+        "evidence_note": "Su Joomla 6.2.2 la vista categoria raggiunta dal catalogo mostra titolo, descrizione e il corso collegato. Con due sottocategorie pubblicate, una Public e una Special, il discente Registered vede solo il titolo e link della prima e nessun totale delle sottocategorie nascoste. Portando temporaneamente quella Special a Public, il secondo link compare nella stessa sessione; tornando a Special sparisce di nuovo. Spostando la figlia pubblica al livello radice, esce dall’elenco del genitore; ripristinando il genitore riappare. Non provati eliminazione o riassegnazione di una categoria con corsi, paginazione delle sottocategorie, percorso multilingua o versioni di corso."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.18-dev",
-    "createdAt": "2026-12-11T20:23:48Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48867268052/artifacts/16565419452"
+    "createdAt": "2026-12-11T20:42:01Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48870459372/artifacts/16568196533"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
