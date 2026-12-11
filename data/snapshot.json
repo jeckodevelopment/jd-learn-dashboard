@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-11T23:29:52.419912+00:00",
+  "generatedAt": "2026-12-11T23:51:21.042814+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "8da6f0034929a643d4efa134971e45e24c3a4b99",
+  "sourceCommit": "48817d45a00bc3c4467b1059e73ba63f67e8471b",
   "progress": 97.07,
   "developmentProgress": 97.07,
   "manualAcceptanceProgress": 39.32,
@@ -130,11 +130,30 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 24,
+    "issuesOpen": 23,
     "p0": 0,
-    "p1": 2
+    "p1": 1
   },
   "prs": [
+    {
+      "number": 1455,
+      "title": "fix(acl): conserva i permessi ereditati nelle opzioni di JD Learn",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1455",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-11T23:50:58Z",
+      "mergedAt": "2026-12-11T23:50:56Z",
+      "labels": [
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "2fec9ffb75c57769af4bd7bf0e3cc83438ec058e",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48899833625"
+      }
+    },
     {
       "number": 1454,
       "title": "docs(qa): registra sospensione corso e fine pubblicazione",
@@ -390,9 +409,9 @@
       "milestone": "1.0.0",
       "headSha": "fcdea5c8c555a80dc98f1b32d04083c87f772a87",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48856348802"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -410,9 +429,9 @@
       "milestone": "1.0.0",
       "headSha": "5be849ac8ba362de701d1f18e3e0398384a4e646",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48853537988"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1714,25 +1733,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1344,
-      "title": "SEC-P5 — decisione NO-GO e gate di approvazione della release",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1344",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-08T22:51:38Z",
-      "mergedAt": "2026-12-08T22:51:35Z",
-      "labels": [
-        "P0"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "7c5ff017aeae5639efc7ca9543beb299a3b09804",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1758,18 +1758,6 @@
         "P2"
       ],
       "updated": "2026-12-11T22:57:25Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1397,
-      "title": "ACL: dopo il salvataggio dei permessi un valore Allowed risulta Not Allowed (Locked)",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1397",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-11T21:53:22Z",
       "milestone": "1.0.0"
     },
     {
@@ -4347,9 +4335,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.74.18-dev",
-    "createdAt": "2026-12-11T23:27:18Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48897044293/artifacts/16581192114"
+    "name": "JD-Learn-0.74.19-dev",
+    "createdAt": "2026-12-11T23:46:44Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48899833625/artifacts/16584645307"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
