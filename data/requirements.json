@@ -279,10 +279,10 @@
     "area": "ISC",
     "state": "Completata",
     "scope": "Misto",
-    "manual": "Non eseguita",
+    "manual": "Superata",
     "prs": "18;1277",
     "todo": "Nessuno nel perimetro software 1.0.0: 3/3 criteri implemented.",
-    "tests": "Collaudo Joomla AC-26: revoca/ripristino accesso, sospensione/riattivazione e nuova versione con edizione distinta e storico preservato; verificare anche concorrenza reale.",
+    "tests": "Nessuna per ISC-05 nel perimetro 1.0.0; tre criteri superati, verbale docs/QA_EVIDENCE_0.74.18_2026-12-11.md.",
     "criteria": "Ripristino accesso senza perdita dei progressi."
   },
   {
@@ -301,7 +301,7 @@
     "area": "ISC",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "13;484;486;488;913;915;917",
     "todo": "Nessuno: implementazione software completa; i collaudi manuali Joomla e la verifica operativa dei provider remoti restano separati. I token video gia emessi da terzi non possono essere revocati retroattivamente dal solo LMS, ma il server non autorizza nuove operazioni dopo la revoca.",
     "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-25; AC-59; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Collaudo completo browser/dispositivi/provider, scadenze/notifiche e integrazione esterna; token già emessi non revocabili istantaneamente.",

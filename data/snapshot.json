@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-11T12:36:52.471353+00:00",
+  "generatedAt": "2026-12-11T12:45:11.014957+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "6d585b7da4b54b17885a82f7ca495be939c3b5b7",
+  "sourceCommit": "b33d79441d75c69e9a2a904548b465fcfa65fcf0",
   "progress": 96.73,
   "developmentProgress": 96.73,
-  "manualAcceptanceProgress": 17.09,
+  "manualAcceptanceProgress": 17.95,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 40,
-    "requirements_not_run": 194,
-    "requirements_partial": 37,
-    "requirements_passed": 3,
+    "requirements_with_recorded_result": 42,
+    "requirements_not_run": 192,
+    "requirements_partial": 38,
+    "requirements_passed": 4,
     "requirements_failed": 0,
-    "coverage_percent": 17.09,
-    "fully_accepted_percent": 1.28
+    "coverage_percent": 17.95,
+    "fully_accepted_percent": 1.71
   },
   "macroareas": [
     {
@@ -46,8 +46,8 @@
       "requirements": 19,
       "weight_percent": 8.12,
       "development_evidence_floor_percent": 92.11,
-      "manual_acceptance_coverage_percent": 31.58,
-      "manual_fully_accepted_percent": 5.26,
+      "manual_acceptance_coverage_percent": 42.11,
+      "manual_fully_accepted_percent": 10.53,
       "missing_criteria": 0,
       "unverifiable_criteria": 4,
       "unassessed_criteria": 0
@@ -129,7 +129,7 @@
   "progressBasis": "Criterion-based evidence floor with equal weight per in-scope requirement; unverifiable and unassessed criteria count as zero. Manual acceptance is calculated independently from REQUIREMENTS_STATUS.csv.",
   "counts": {
     "requirements": 269,
-    "prOpen": 1,
+    "prOpen": 0,
     "issuesOpen": 5,
     "p0": 0,
     "p1": 2
@@ -139,10 +139,10 @@
       "number": 1400,
       "title": "docs: chiude il collaudo ISC-05 e registra la revoca in sessione",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1400",
-      "status": "open",
+      "status": "merged",
       "draft": false,
-      "updated": "2026-12-11T12:36:43Z",
-      "mergedAt": null,
+      "updated": "2026-12-11T12:44:47Z",
+      "mergedAt": "2026-12-11T12:44:44Z",
       "labels": [
         "documentation",
         "P2"
@@ -150,8 +150,8 @@
       "milestone": "1.0.0",
       "headSha": "d4a5be25e0d4b69a48e301d6df3dc75ae44a3589",
       "ci": {
-        "status": "pending",
-        "conclusion": null,
+        "status": "completed",
+        "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48783989151"
       }
     },
@@ -1704,25 +1704,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1306,
-      "title": "feat(CORE-04/05/06): complete native ACL, template and language integration",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1306",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-06T19:54:32Z",
-      "mergedAt": "2026-12-06T19:54:30Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "75b105c041d00c99fd7660634784c6d5443b3888",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -2452,13 +2433,49 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#migrazione-esplicita-senza-quiz",
         "evidence_note": "Mappatura confermata da anteprima, motivazione e conferma. V2 Migrated con 50%, V3 Active con il 50% e la nuova lettura facoltativa; altro discente resta in V1. Non provati tentativi quiz aperti, replay o ruolo non autorizzato. Il Registro azioni utente di Joomla conferma la transizione e il singolo completamento trasferito."
+      },
+      {
+        "id": "QA-ACCESS-07418-ISC05-FULL",
+        "requirement_ids": [
+          "ISC-05"
+        ],
+        "title": "ISC-05: sospensione, ripristino di gruppo e conservazione della stessa edizione",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#accettazione-isc-05-nel-perimetro-100",
+        "evidence_note": "Tre criteri 1.0.0 verificati. Riattivazione conserva 100% e data. Togliendo e reintegrando il gruppo dedicato in sessione studente già aperta, aula bloccata e poi ripristinata al 50% sulla stessa iscrizione ed edizione. Edizione storica distinta tramite la migrazione esplicita."
+      },
+      {
+        "id": "QA-ACCESS-07418-SAME-SESSION",
+        "requirement_ids": [
+          "ISC-07"
+        ],
+        "title": "Revoca e ripristino del livello Joomla nella sessione già aperta",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#accettazione-isc-05-nel-perimetro-100",
+        "evidence_note": "Durante la sessione del discente, revoca del gruppo dedicato: accesso all’aula 403, account ancora autenticato. Ripristino del gruppo: stessa aula accessibile e stesso progresso al 50%, storico invariato. Non verificati video, download e quiz in corso."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.18-dev",
-    "createdAt": "2026-12-11T12:34:55Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48782664417/artifacts/16521928305"
+    "createdAt": "2026-12-11T12:43:09Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48783989151/artifacts/16523410202"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
