@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-11T19:13:30.804738+00:00",
+  "generatedAt": "2026-12-11T19:25:59.204646+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "aa765bb04ad39c1502332ec94a24cdb345cde795",
-  "progress": 96.98,
-  "developmentProgress": 96.98,
-  "manualAcceptanceProgress": 34.62,
+  "sourceCommit": "cfd5e1ae62e38937fe3446b4be0cba802b5b1f78",
+  "progress": 97.07,
+  "developmentProgress": 97.07,
+  "manualAcceptanceProgress": 35.9,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 81,
-    "requirements_not_run": 153,
-    "requirements_partial": 67,
+    "requirements_with_recorded_result": 84,
+    "requirements_not_run": 150,
+    "requirements_partial": 70,
     "requirements_passed": 14,
     "requirements_failed": 0,
-    "coverage_percent": 34.62,
+    "coverage_percent": 35.9,
     "fully_accepted_percent": 5.98
   },
   "macroareas": [
@@ -46,7 +46,7 @@
       "requirements": 19,
       "weight_percent": 8.12,
       "development_evidence_floor_percent": 92.11,
-      "manual_acceptance_coverage_percent": 57.89,
+      "manual_acceptance_coverage_percent": 63.16,
       "manual_fully_accepted_percent": 21.05,
       "missing_criteria": 0,
       "unverifiable_criteria": 4,
@@ -57,11 +57,11 @@
       "label": "Provider e fruizione video",
       "requirements": 18,
       "weight_percent": 7.69,
-      "development_evidence_floor_percent": 85.0,
-      "manual_acceptance_coverage_percent": 11.11,
+      "development_evidence_floor_percent": 86.11,
+      "manual_acceptance_coverage_percent": 16.67,
       "manual_fully_accepted_percent": 5.56,
       "missing_criteria": 0,
-      "unverifiable_criteria": 10,
+      "unverifiable_criteria": 9,
       "unassessed_criteria": 0
     },
     {
@@ -118,7 +118,7 @@
       "requirements": 15,
       "weight_percent": 6.41,
       "development_evidence_floor_percent": 88.33,
-      "manual_acceptance_coverage_percent": 13.33,
+      "manual_acceptance_coverage_percent": 20.0,
       "manual_fully_accepted_percent": 0.0,
       "missing_criteria": 5,
       "unverifiable_criteria": 3,
@@ -130,11 +130,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 20,
+    "issuesOpen": 21,
     "p0": 0,
     "p1": 2
   },
   "prs": [
+    {
+      "number": 1439,
+      "title": "Registra il rifiuto MP4 senza storage e riconcilia PBASE-01",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1439",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-11T19:25:33Z",
+      "mergedAt": "2026-12-11T19:25:31Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "fcdea5c8c555a80dc98f1b32d04083c87f772a87",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48856348802"
+      }
+    },
     {
       "number": 1437,
       "title": "Riconcilia nell’audit la prova approvazione/quiz e il report di carico",
@@ -330,9 +350,9 @@
       "milestone": "1.0.0",
       "headSha": "dadf2478f66e2c746fec358405320269de6a3a4e",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48811892971"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1703,28 +1723,20 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1332,
-      "title": "ACC-01 — accessibilità frontend e sottotitoli locali protetti",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1332",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-08T01:20:42Z",
-      "mergedAt": "2026-12-08T01:20:39Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "8964e44458a209e7229718acf3f54f664b5eb969",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1438,
+      "title": "Upload MP4: spiegare i prerequisiti mancanti nella lezione invece della pagina 503",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1438",
+      "priority": "P2",
+      "labels": [
+        "P2"
+      ],
+      "updated": "2026-12-11T19:13:29Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1435,
       "title": "Permessi docenti: Edit Own e Edit State mostrano chiavi non tradotte",
@@ -3832,13 +3844,50 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#quiz-obbligatorio-nei-corsi-con-approvazione",
         "evidence_note": "Su una copia distinta senza termine didattico, il quiz da 0 secondi conserva la risposta 4 dopo Save answers e ricarica completa, con 1/3 tentativi. Annullando la conferma di consegna non si chiude il tentativo; confermando si ottiene Passed 1/1 e nel backend #1 Submitted 1/1, conteggiato una sola volta. Nel diverso caso con termine didattico già registrato, la vista amministrativa Extend attempt deadline mostrava che una prova senza timer non necessita di proroga e non offriva la conferma. La vista amministrativa di revisione non esponeva le singole risposte del tentativo aperto scaduto; la ricarica positiva è del corso di controllo e non prova la lettura post-scadenza del tentativo originale."
+      },
+      {
+        "id": "QA-VID-07418-HTML5-PRIVATE-STORAGE-GATE",
+        "requirement_ids": [
+          "LES-03",
+          "VID-02"
+        ],
+        "title": "Video locale senza prerequisiti di hosting",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#video-locale-senza-prerequisiti-di-hosting",
+        "evidence_note": "Joomla 6.2.2, candidata 0.74.18-dev. I quattro provider base sono presenti e inizialmente disabilitati. Il riferimento alla credenziale Cloudflare è vuoto e il playback non è attivo. Nelle opzioni Protected local video: directory privata e ffprobe non configurati, consegna Disabled. Attivando il solo HTML5, la diagnostica indica Playback not yet available. Una lezione in bozza permette di selezionare un campione MP4/H.264 sintetico da tre secondi, senza dati reali. Con JUPLOAD, Joomla risponde 503 Protected storage is unavailable or file integrity cannot be verified. Configure a valid private directory. Riaprendo, la versione è ancora Draft e No video file is attached yet. Non è stato impostato alcun percorso e il plugin è stato riportato a Disabled. Non provati streaming, decoder, sottotitoli o tutte le topologie hosting. Non è un errore nel rifiuto lato server; l’esperienza di caricamento è tracciata in #1438."
+      },
+      {
+        "id": "QA-REL-07418-ACCESSIBILITY-SAMPLE",
+        "requirement_ids": [
+          "REL-02"
+        ],
+        "title": "Campione di accessibilità: identificativi e tastiera",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#campione-di-accessibilità-identificativi-e-tastiera",
+        "evidence_note": "Chrome su Joomla 6.2.2, candidata 0.74.18-dev. Nessun identificativo HTML duplicato nel catalogo (43 ID), scheda corso (45), registro iscrizioni (51) e diagnostica componente (43); un elemento main per pagina. Nel catalogo il riepilogo Search and filters si apre con Invio; Tab porta a Category, Maiusc+Tab torna al riepilogo, il campo Search courses accetta testo da tastiera e Invio filtra al solo corso di prova. Il campione non sostituisce la verifica completa di contrasto, lettori di schermo, dispositivi mobili, altre viste o accessibilità della candidata stabile."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.18-dev",
-    "createdAt": "2026-12-11T19:08:59Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48853537988/artifacts/16558119751"
+    "createdAt": "2026-12-11T19:23:44Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48856348802/artifacts/16561117197"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
