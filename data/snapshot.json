@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-11T16:40:38.185005+00:00",
+  "generatedAt": "2026-12-11T16:49:45.831639+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "9bcfa18b89b30aa73ad3616b149f9998d85143bf",
+  "sourceCommit": "1ce99ec2a81969a785c8cf2f398d3edb7f1ffb8d",
   "progress": 96.73,
   "developmentProgress": 96.73,
-  "manualAcceptanceProgress": 32.05,
+  "manualAcceptanceProgress": 33.33,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 75,
-    "requirements_not_run": 159,
-    "requirements_partial": 61,
+    "requirements_with_recorded_result": 78,
+    "requirements_not_run": 156,
+    "requirements_partial": 64,
     "requirements_passed": 14,
     "requirements_failed": 0,
-    "coverage_percent": 32.05,
+    "coverage_percent": 33.33,
     "fully_accepted_percent": 5.98
   },
   "macroareas": [
@@ -22,7 +22,7 @@
       "requirements": 43,
       "weight_percent": 18.38,
       "development_evidence_floor_percent": 100.0,
-      "manual_acceptance_coverage_percent": 46.51,
+      "manual_acceptance_coverage_percent": 51.16,
       "manual_fully_accepted_percent": 11.63,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
@@ -118,7 +118,7 @@
       "requirements": 15,
       "weight_percent": 6.41,
       "development_evidence_floor_percent": 86.67,
-      "manual_acceptance_coverage_percent": 6.67,
+      "manual_acceptance_coverage_percent": 13.33,
       "manual_fully_accepted_percent": 0.0,
       "missing_criteria": 5,
       "unverifiable_criteria": 4,
@@ -136,23 +136,43 @@
   },
   "prs": [
     {
-      "number": 1417,
-      "title": "Registra i collaudi Joomla su catalogo, calendario e iscrizioni",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1417",
+      "number": 1418,
+      "title": "Registra la scadenza didattica con iscrizione attiva",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1418",
       "status": "open",
       "draft": true,
-      "updated": "2026-12-11T16:40:16Z",
+      "updated": "2026-12-11T16:49:16Z",
       "mergedAt": null,
       "labels": [
         "documentation",
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "1ce53138b8084ddc551879744b6fa5f674758076",
+      "headSha": "2c54190f277128b3bb6663d9c854d342adb4f94e",
+      "ci": {
+        "status": "completed",
+        "conclusion": "cancelled",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48828180729"
+      }
+    },
+    {
+      "number": 1417,
+      "title": "Registra i collaudi Joomla su catalogo, calendario e iscrizioni",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1417",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-11T16:49:17Z",
+      "mergedAt": "2026-12-11T16:49:14Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "0322fc1a8a156dff69573e05cad3e179a0a256b4",
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48825711654"
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48827689282"
       }
     },
     {
@@ -310,9 +330,9 @@
       "milestone": "1.0.0",
       "headSha": "6eb811f731106cde63b4d0c0d493ce7cc0174f29",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48805068964"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1714,25 +1734,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "1f4aa2cc5c5d11338be0b8e618488fca2ff61a9b",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1325,
-      "title": "CORE-12/14/15: chiusura implementativa e riconciliazione",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1325",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-07T18:55:49Z",
-      "mergedAt": "2026-12-07T18:54:25Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "5194c53febb34242578d75765fb92a34c274745c",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -3463,13 +3464,103 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#accettazione-dei-percorsi-e-conflitto-delle-regole-di-aggregazione",
         "evidence_note": "Duplicando un corso pubblicato con un discente al 100%, risultano una nuova bozza, un nuovo corso, una nuova versione e una nuova lezione, con il modulo e il testo originali. Dopo pubblicazione il discente risulta Not enrolled per la copia, vede Enroll and start e inizia al 0% soltanto dopo l’iscrizione. La versione e il progresso del corso di origine restano distinti. Non coinvolti quiz, attestati preesistenti, riordinamento, dipendenze in conflitto, associazioni incoerenti e vincoli di struttura."
+      },
+      {
+        "id": "QA-SCR-07418-CATALOG-PAGINATION",
+        "requirement_ids": [
+          "SCR-01"
+        ],
+        "title": "Filtri persistenti, paginazione e riservatezza del catalogo",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#catalogo-paginato-e-filtri-del-registro-iscrizioni",
+        "evidence_note": "Joomla 6.2.2, candidata 0.74.18-dev, template Cassiopeia, profilo Registered. Ricerca, categoria, docente e vista elenco compaiono nell’URL, persistono dopo ricarica e riportano al giusto stato con indietro/avanti. Con 13 corsi sintetici, sono visibili 12 schede nella prima pagina e una nella seconda, con start=12. Cambiando filtro dalla pagina due la richiesta non include start e restituisce il risultato dalla prima. Clear filters ripristina le 12 schede e il link alla seconda pagina. L’ordinamento per titolo produce una sequenza alfabetica distinta; editoriale e data di pubblicazione sono selezionabili e coincidono per queste copie, senza prova su date indipendenti. Il livello promozionale Special toglie la scheda dai risultati del discente Registered; ripristinando Public torna visibile. Non eseguiti errore recuperabile, lingua, menu multilingua e viewport ulteriori."
+      },
+      {
+        "id": "QA-SCR-07418-CATALOG-DURATION-SAVED",
+        "requirement_ids": [
+          "SCR-01"
+        ],
+        "title": "Il filtro di durata usa una stima diversa dalla scheda pubblicata",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#catalogo-paginato-e-filtri-del-registro-iscrizioni",
+        "evidence_note": "Con due corsi già pubblicati senza una durata visibile, si salva in editor una stima di 20 e una di 90 minuti senza ripubblicare il programma. Il filtro Under 30 include il primo, ma la sua card non mostra alcuna durata. Il filtro 61 to 120 include il secondo, che non mostra i 90 minuti. Una nuova versione pubblicata in seguito con stima 20 compare nello stesso gruppo e mostra 20 minutes (estimate). Il filtro usa il dato editoriale aggiornato; card e ordinamento usano la versione pubblicata. Il comportamento non è coerente tra filtro e scheda; non segnare l’accettazione integrale."
+      },
+      {
+        "id": "QA-AUT-07418-PUBLICATION-VERSUS-LEARNING",
+        "requirement_ids": [
+          "AUT-02"
+        ],
+        "title": "Finestre distinte di pubblicazione e apprendimento",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#catalogo-paginato-e-filtri-del-registro-iscrizioni",
+        "evidence_note": "Con il solo termine di pubblicazione impostato nel passato, il titolo della fixture pubblicata sparisce dal catalogo Registered. Svuotandolo, la scheda torna visibile. Impostare solo il termine didattico dal form editoriale su un corso già pubblicato non modifica la finestra dell’edizione esistente: il discente apre l’aula, come indicato da docs/CALENDAR.md. In una nuova bozza, salvando prima della pubblicazione la finestra didattica 16:00–16:10 UTC e pubblicando dopo la fine, la scheda resta visibile con le date e non mostra Enroll and start. Non collaudati l’istante al confine, i casi DST in questa prova, i ruoli ridotti o i quiz già aperti."
+      },
+      {
+        "id": "QA-REP-07418-ROSTER-CORE-DATES",
+        "requirement_ids": [
+          "REP-02"
+        ],
+        "title": "Registro per corso: stato distinto e date note del discente",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#catalogo-paginato-e-filtri-del-registro-iscrizioni",
+        "evidence_note": "Lo stesso corso comprende due iscrizioni attive: una a 0% con date di attività e completamento vuote, l’altra a 100% con prima attività, ultima attività e completamento UTC. I filtri Completed e Not started selezionano una diversa riga; la combinazione tra ricerca per nome utente e progresso incompatibile restituisce 0, messaggio esplicito, persistente dopo ricarica. Non attestati operatore limitato, accesso a risultati e attestati o paginazione con più record."
+      },
+      {
+        "id": "QA-SCR-07418-ROSTER-FILTERS",
+        "requirement_ids": [
+          "SCR-14"
+        ],
+        "title": "Roster per corso: filtri di avanzamento e stato vuoto",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#catalogo-paginato-e-filtri-del-registro-iscrizioni",
+        "evidence_note": "Registro di un corso con due iscrizioni attive, una Not started · 0% e l’altra Completed · 100%. Il filtro per avanzamento distingue i risultati; incrociarlo con la ricerca per username incompatibile restituisce 0 e l’esito permane dopo ricarica. I link di sospensione sono visibili al super utente e l’annullamento è offerto solo sulla fixture non iniziata. Permessi di operatori ridotti, copertura di altri stati e azioni non attestati da questo caso."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.18-dev",
-    "createdAt": "2026-12-11T16:36:28Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48825601785/artifacts/16545116445"
+    "createdAt": "2026-12-11T16:48:37Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48827689282/artifacts/16546606820"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

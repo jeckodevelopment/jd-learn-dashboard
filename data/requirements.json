@@ -62,7 +62,7 @@
     "manual": "Parziale",
     "prs": "153;159;162;177;179;183;235",
     "todo": "Nessuno nel ciclo editoriale e preview read-only dei contenuti core; quiz non simulati.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-70; AC-86; AC-119; AC-120; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Preview editoriale: video read-only integrato in #177/0.41.46-dev; audio/documenti integrati dalla PR #179/0.41.47-dev; quiz non simulati. Collaudo Joomla della preview e SCR-13 pendente.",
+    "tests": "Finestre di pubblicazione e fruizione verificate; restano ruoli editoriali distinti, anteprima senza scritture, istante al confine e scenari di aggiornamento di versioni già assegnate.",
     "criteria": "Ciclo editoriale.  Bozza → in revisione → pubblicato → archiviato. Pubblicazione riservata ai ruoli autorizzati; date di inizio/fine opzionali. Anteprima come studente senza alterare statistiche reali. Il workflow autorizza la pubblicazione degli aggiornamenti, senza imporre il ritiro del corso vigente per modificarlo; una versione di lavoro non sostituisce quella pubblicata fino alla transizione autorizzata."
   },
   {
@@ -609,10 +609,10 @@
     "area": "REP",
     "state": "Completata",
     "scope": "Misto",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "94",
     "todo": "Nessuno nel roster operativo AC-128; ricerca aggiunta da #94 non è un nuovo gate.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-12; AC-88; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Dashboard aggregata, dettaglio studente/attività/quiz/attestati, filtri origine/periodo/gruppi e operazioni massive.",
+    "tests": "Restano operatore limitato, visibilità di risultati e attestati, paginazione ed esiti sugli altri corsi.",
     "criteria": "Roster per corso con stato, avanzamento, date e ambito ACL (AC-128)."
   },
   {
@@ -1335,10 +1335,10 @@
     "area": "SCR",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "162;669;672;675;678;680;695;697;699;702;704;706;880;1061;1279;1319",
     "todo": "Nessuno nel perimetro software approvato SCR SCR-01 1.0.0: 6/6 criteri implemented. Collaudo Joomla separato.",
-    "tests": "AC-85: collaudare filtri combinati, browser avanti/indietro, limiti, paginazione, lingue IT/EN, ACL, template/override e stati vuoti/errore.",
+    "tests": "Restano errore recuperabile, durata per prima pubblicazione e modifica editoriale, lingue e menu multilingua, override e altri ruoli/viewport. Rilievo durata separato nel verbale.",
     "criteria": "Catalogo/categoria.  Ricerca e filtri persistono nell'URL per condivisione e navigazione avanti/indietro. Cambiare filtro ritorna alla prima pagina. Default: 12 elementi, ordinamento editoriale, alternative titolo/data/durata; limiti applicati dal server. Scheda ripetuta: immagine, titolo, descrizione breve, durata, difficoltà, docenti e azione disponibile. Nessun dato promozionale riservato compare in un risultato pubblico. Zero risultati mostra filtri attivi e azione Azzera filtri; errore backend mostra Riprova senza perdere i filtri"
   },
   {
@@ -1478,10 +1478,10 @@
     "area": "SCR",
     "state": "Completata",
     "scope": "Misto",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "94",
     "todo": "Nessuno nel roster operativo AC-128 e azioni singole esistenti.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-12; AC-74; AC-88; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Dashboard aggregata, dettaglio studente/attività/quiz/attestati, filtri origine/periodo/gruppi e operazioni massive.",
+    "tests": "Restano ruoli ridotti, operazioni singole e altri stati del roster su più pagine.",
     "criteria": "Roster essenziale AC-128 e azioni singole autorizzate."
   },
   {
