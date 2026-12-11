@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-11T12:04:48.324551+00:00",
+  "generatedAt": "2026-12-11T12:27:58.222883+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "c21628f981177e964cf0e5dc073109e16939fb73",
+  "sourceCommit": "6d4a54ccb38c2c79f293ba44c3500391481da5a2",
   "progress": 96.73,
   "developmentProgress": 96.73,
   "manualAcceptanceProgress": 17.09,
   "manualAcceptance": {
     "requirements_with_recorded_result": 40,
     "requirements_not_run": 194,
-    "requirements_partial": 39,
-    "requirements_passed": 1,
+    "requirements_partial": 38,
+    "requirements_passed": 2,
     "requirements_failed": 0,
     "coverage_percent": 17.09,
-    "fully_accepted_percent": 0.43
+    "fully_accepted_percent": 0.85
   },
   "macroareas": [
     {
@@ -47,7 +47,7 @@
       "weight_percent": 8.12,
       "development_evidence_floor_percent": 92.11,
       "manual_acceptance_coverage_percent": 31.58,
-      "manual_fully_accepted_percent": 0.0,
+      "manual_fully_accepted_percent": 5.26,
       "missing_criteria": 0,
       "unverifiable_criteria": 4,
       "unassessed_criteria": 0
@@ -130,11 +130,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 4,
+    "issuesOpen": 5,
     "p0": 0,
-    "p1": 1
+    "p1": 2
   },
   "prs": [
+    {
+      "number": 1398,
+      "title": "docs: chiude il collaudo ISC-08 e registra il blocco ACL",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1398",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-11T12:27:40Z",
+      "mergedAt": "2026-12-11T12:27:38Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "ea6e71bf7d81b59760314cc6cc59208fc674026e",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48781495284"
+      }
+    },
     {
       "number": 1396,
       "title": "docs: chiude il collaudo CAT-03 e registra iscrizioni e banca domande",
@@ -1682,28 +1702,21 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1307,
-      "title": "P2: correggi etichette backend e ritorno alla dashboard dagli Attestati",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1307",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-06T19:14:29Z",
-      "mergedAt": "2026-12-06T19:14:11Z",
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "1dd98db261e73ea1b2ea87465758087b3e566270",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1397,
+      "title": "ACL: dopo il salvataggio dei permessi un valore Allowed risulta Not Allowed (Locked)",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1397",
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-11T12:09:25Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1395,
       "title": "Banca domande: chiavi di lingua visibili dopo cestinazione e nel ripristino",
@@ -2326,13 +2339,68 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#qui-02-esiti-aggiuntivi-di-revisione-ed-eliminazione",
         "evidence_note": "Una copia nuova senza dipendenze si cestina, ripristina in bozza e cancella. Nel cestino, Delete è disabilitato sulla domanda in uso. L’operatore senza core.delete non è stato provato. Due etichette non tradotte in #1395."
+      },
+      {
+        "id": "QA-ACCESS-07418-ISC08-FULL",
+        "requirement_ids": [
+          "ISC-08"
+        ],
+        "title": "ISC-08: livello Joomla, limiti della lezione e percorsi multiaccesso",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#accettazione-isc-08-nel-perimetro-100",
+        "evidence_note": "Tutti i tre criteri 1.0.0 verificati. Un solo livello Registered nel corso; scheda pubblica e anteprima esplicita, aula protetta. Lezione privata futura resta bloccata. Il percorso misto non amplia permessi o iscrizioni."
+      },
+      {
+        "id": "QA-ACCESS-07418-PREVIEW-DENOM",
+        "requirement_ids": [
+          "ISC-04",
+          "PRO-02"
+        ],
+        "title": "Anteprima senza iscrizione e denominatore con lezione futura",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#accettazione-isc-08-nel-perimetro-100",
+        "evidence_note": "Come ospite e Registered non iscritto, anteprima in sola lettura e registro vuoto. Dopo iscrizione esplicita, una lezione completata e una obbligatoria futura mantengono lo stato in corso a 50%. Aula diretta da ospite: 401."
+      },
+      {
+        "id": "QA-QUIZ-07418-BANK-ACL",
+        "requirement_ids": [
+          "QUI-02"
+        ],
+        "title": "Banca domande: operatore con diritto di gestione ma senza diritto di eliminazione",
+        "result": "blocked",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/issues/1397",
+        "evidence_note": "Controllo admin positivo: Delete attivo sulla domanda cestinata non collegata. Per il revisore i permessi di accesso/quiz risultano Locked dopo il salvataggio nonostante Allowed; il backend Joomla è accessibile ma la banca risponde 403. Non verificato il diniego specifico di eliminazione."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.18-dev",
-    "createdAt": "2026-12-11T12:04:14Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48777705312/artifacts/16519918982"
+    "createdAt": "2026-12-11T12:27:04Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48781495284/artifacts/16522075948"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
