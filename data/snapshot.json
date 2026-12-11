@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-11T14:21:36.880463+00:00",
+  "generatedAt": "2026-12-11T14:32:35.925555+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "f29dcb20670b84e03bd94b45dc8ff0df06af549a",
+  "sourceCommit": "9b5bc911b7b1d639a5687a124adf778b7676008a",
   "progress": 96.73,
   "developmentProgress": 96.73,
-  "manualAcceptanceProgress": 21.79,
+  "manualAcceptanceProgress": 22.22,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 51,
-    "requirements_not_run": 183,
+    "requirements_with_recorded_result": 52,
+    "requirements_not_run": 182,
     "requirements_partial": 42,
-    "requirements_passed": 9,
+    "requirements_passed": 10,
     "requirements_failed": 0,
-    "coverage_percent": 21.79,
-    "fully_accepted_percent": 3.85
+    "coverage_percent": 22.22,
+    "fully_accepted_percent": 4.27
   },
   "macroareas": [
     {
@@ -106,8 +106,8 @@
       "requirements": 51,
       "weight_percent": 21.79,
       "development_evidence_floor_percent": 99.78,
-      "manual_acceptance_coverage_percent": 1.96,
-      "manual_fully_accepted_percent": 0.0,
+      "manual_acceptance_coverage_percent": 3.92,
+      "manual_fully_accepted_percent": 1.96,
       "missing_criteria": 0,
       "unverifiable_criteria": 1,
       "unassessed_criteria": 0
@@ -129,20 +129,60 @@
   "progressBasis": "Criterion-based evidence floor with equal weight per in-scope requirement; unverifiable and unassessed criteria count as zero. Manual acceptance is calculated independently from REQUIREMENTS_STATUS.csv.",
   "counts": {
     "requirements": 269,
-    "prOpen": 1,
+    "prOpen": 2,
     "issuesOpen": 5,
     "p0": 0,
     "p1": 2
   },
   "prs": [
     {
+      "number": 1408,
+      "title": "Accetta STU-04 e registra la divergenza EDGE-03",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1408",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-12-11T14:32:21Z",
+      "mergedAt": null,
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "735efdd95cc935172aaedc37e4c0799baf59c3f0",
+      "ci": {
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48803429572"
+      }
+    },
+    {
+      "number": 1409,
+      "title": "Accetta UI-17 e registra le prove di disponibilità corso",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1409",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-11T14:32:20Z",
+      "mergedAt": null,
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "bf3bd28375eb8066e6ee41add2df1d5adeae434a",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48802968285"
+      }
+    },
+    {
       "number": 1407,
       "title": "Accetta EDGE-02 e documenta il collaudo del documento obbligatorio",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1407",
-      "status": "open",
+      "status": "merged",
       "draft": false,
-      "updated": "2026-12-11T14:21:28Z",
-      "mergedAt": null,
+      "updated": "2026-12-11T14:32:15Z",
+      "mergedAt": "2026-12-11T14:32:12Z",
       "labels": [
         "documentation",
         "P2"
@@ -150,8 +190,8 @@
       "milestone": "1.0.0",
       "headSha": "d181048cedd9d379e61bc1ea7d4385e78f2ad78b",
       "ci": {
-        "status": "queued",
-        "conclusion": null,
+        "status": "completed",
+        "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48801470429"
       }
     },
@@ -310,9 +350,9 @@
       "milestone": "1.0.0",
       "headSha": "519f98d4611b01e241542015c49735b04f0254f6",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48782664417"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -330,9 +370,9 @@
       "milestone": "1.0.0",
       "headSha": "ea6e71bf7d81b59760314cc6cc59208fc674026e",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48781495284"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -350,9 +390,9 @@
       "milestone": "1.0.0",
       "headSha": "c8c343dedcb110600a2f9e6bcc98d55b4c121f9a",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48777705312"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1709,25 +1749,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1315,
-      "title": "Visual-02 (UI-09/UI-10): catalogo e scheda corso nativi",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1315",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-07T00:20:51Z",
-      "mergedAt": "2026-12-07T00:20:49Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "9df66696ba97390c1d4fca751acd44d4281637b3",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -2711,13 +2732,49 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#accettazione-sta-01-nel-perimetro-100",
         "evidence_note": "Tentativo a 180 secondi, risposta salvata e scadenza UTC invariata cambiando il profilo Joomla da predefinito a Tokyo. Chiusa la pagina prima della scadenza senza consegna; al ritorno lo stesso tentativo è scaduto e valutato 1/1 sulle risposte salvate. Cambiato il profilo a New York e ricaricato: stesso tentativo, istante ed esito, senza pulsante di consegna. Ripristinato il fuso originale."
+      },
+      {
+        "id": "QA-EDGE-07418-PREVIEW-DOCUMENT-FULL",
+        "requirement_ids": [
+          "EDGE-02"
+        ],
+        "title": "EDGE-02: anteprime di testo e documento e consultazione senza credito",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#accettazione-edge-02-nel-perimetro-100",
+        "evidence_note": "Anteprime di testo e documento pubblicate solo con opzioni di programma e lezione previste. Visita da ospite e da discente non iscritto senza frequenza, tentativi o attestati. Allegati espliciti separati dal materiale privato. Anteprima audio e video rifiutata in authoring; nessuna opzione per il quiz. La precedente prova su corso di sola consultazione ha verificato nessun progresso o attestato con zero obbligatorie."
+      },
+      {
+        "id": "QA-MAT-07418-REQUIRED-DOCUMENT",
+        "requirement_ids": [
+          "MAT-07"
+        ],
+        "title": "Documento obbligatorio e conferma esplicita dopo il download",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#documento-obbligatorio-e-conferma-esplicita",
+        "evidence_note": "Con il solo file pubblico di anteprima, la lezione documento non supera il controllo di pubblicazione. Aggiunto un documento didattico riservato pronto, la versione è pubblicata. L’iscritto scarica il documento dalla sua aula ma resta allo 0%; solo la conferma esplicita lo porta al 33% (una obbligatoria su tre). Ripristinata la configurazione PHP; retention web server fuori da questa prova."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.18-dev",
-    "createdAt": "2026-12-11T14:19:48Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48799755945/artifacts/16530690133"
+    "createdAt": "2026-12-11T14:27:47Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48801470429/artifacts/16530469331"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
