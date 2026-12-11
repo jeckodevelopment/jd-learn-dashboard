@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-11T10:05:54.889622+00:00",
+  "generatedAt": "2026-12-11T11:30:31.588315+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "ecbbbdef0fa625b0f6f5b817a37c77848792c3b9",
+  "sourceCommit": "2953e55e622c11003f7b53b60f7f9aa27ee2a104",
   "progress": 96.73,
   "developmentProgress": 96.73,
-  "manualAcceptanceProgress": 4.27,
+  "manualAcceptanceProgress": 12.82,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 10,
-    "requirements_not_run": 224,
-    "requirements_partial": 10,
+    "requirements_with_recorded_result": 30,
+    "requirements_not_run": 204,
+    "requirements_partial": 30,
     "requirements_passed": 0,
     "requirements_failed": 0,
-    "coverage_percent": 4.27,
+    "coverage_percent": 12.82,
     "fully_accepted_percent": 0.0
   },
   "macroareas": [
@@ -22,7 +22,7 @@
       "requirements": 43,
       "weight_percent": 18.38,
       "development_evidence_floor_percent": 100.0,
-      "manual_acceptance_coverage_percent": 6.98,
+      "manual_acceptance_coverage_percent": 9.3,
       "manual_fully_accepted_percent": 0.0,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
@@ -34,7 +34,7 @@
       "requirements": 20,
       "weight_percent": 8.55,
       "development_evidence_floor_percent": 98.33,
-      "manual_acceptance_coverage_percent": 0.0,
+      "manual_acceptance_coverage_percent": 35.0,
       "manual_fully_accepted_percent": 0.0,
       "missing_criteria": 0,
       "unverifiable_criteria": 1,
@@ -46,7 +46,7 @@
       "requirements": 19,
       "weight_percent": 8.12,
       "development_evidence_floor_percent": 92.11,
-      "manual_acceptance_coverage_percent": 5.26,
+      "manual_acceptance_coverage_percent": 21.05,
       "manual_fully_accepted_percent": 0.0,
       "missing_criteria": 0,
       "unverifiable_criteria": 4,
@@ -70,7 +70,7 @@
       "requirements": 17,
       "weight_percent": 7.26,
       "development_evidence_floor_percent": 97.06,
-      "manual_acceptance_coverage_percent": 17.65,
+      "manual_acceptance_coverage_percent": 35.29,
       "manual_fully_accepted_percent": 0.0,
       "missing_criteria": 0,
       "unverifiable_criteria": 1,
@@ -94,7 +94,7 @@
       "requirements": 38,
       "weight_percent": 16.24,
       "development_evidence_floor_percent": 100.0,
-      "manual_acceptance_coverage_percent": 2.63,
+      "manual_acceptance_coverage_percent": 15.79,
       "manual_fully_accepted_percent": 0.0,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
@@ -118,7 +118,7 @@
       "requirements": 15,
       "weight_percent": 6.41,
       "development_evidence_floor_percent": 86.67,
-      "manual_acceptance_coverage_percent": 0.0,
+      "manual_acceptance_coverage_percent": 6.67,
       "manual_fully_accepted_percent": 0.0,
       "missing_criteria": 5,
       "unverifiable_criteria": 4,
@@ -130,11 +130,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 2,
+    "issuesOpen": 3,
     "p0": 0,
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1391,
+      "title": "docs: riconcilia collaudi Joomla 0.74.18 nella matrice",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1391",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-11T11:30:10Z",
+      "mergedAt": "2026-12-11T11:30:08Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "5f4300c04a683a82c09d7fda7fcf31e0fe05cc05",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48772374698"
+      }
+    },
     {
       "number": 1390,
       "title": "docs: registra gli esiti di collaudo della 0.74.18",
@@ -290,9 +310,9 @@
       "milestone": "1.0.0",
       "headSha": "19ad150bac5de141f42769fcbbd7e5c2a95ec5a5",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48521188432"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1678,28 +1698,21 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1294,
-      "title": "docs: CFG-04 — manuali offline e procedura di ripristino",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1294",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-06T16:25:46Z",
-      "mergedAt": "2026-12-06T16:25:08Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "fc90b9303fce6d5e20e97138e9bc2a252c4d7f39",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1392,
+      "title": "Scheduler: impossibile salvare il task di scadenza quiz con intervallo valido",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1392",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-11T11:29:12Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1388,
       "title": "Dopo il rifiuto di un’iscrizione ricompare Request enrolment e il clic apre un errore 409",
@@ -1727,7 +1740,7 @@
   ],
   "manualQa": {
     "schema": 1,
-    "updatedAt": "2026-11-17",
+    "updatedAt": "2026-12-10",
     "cases": [
       {
         "id": "QA-CERT-EXISTING-PDF-001",
@@ -1748,13 +1761,255 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
         "evidence_note": "Il piano documenta la conferma utente del download funzionante dopo installazione dell'artefatto PR #566. Sono esclusi stato ready nel backend, integrità seriale/snapshot, formati alternativi, ACL/HEAD, backup e recupero."
+      },
+      {
+        "id": "QA-07418-INSTALL",
+        "requirement_ids": [
+          "JOO-01",
+          "JOO-03",
+          "CORE-22"
+        ],
+        "title": "Installazione pulita e registrazione del sito aggiornamenti",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-10",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/ecbbbdef0fa625b0f6f5b817a37c77848792c3b9/docs/QA_EVIDENCE_0.74.18_2026-12-10.md",
+        "evidence_note": "L1.1–L1.3: installazione riuscita, estensioni 0.74.18, dashboard disponibile e voce JD Learn attiva con URL corretto. Non eseguiti aggiornamento, changelog, backup o ripristino."
+      },
+      {
+        "id": "QA-07418-AUTHOR",
+        "requirement_ids": [
+          "AUT-01",
+          "AUT-02",
+          "AUT-03"
+        ],
+        "title": "Creazione del corso e pubblicazione dopo validazione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-10",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/ecbbbdef0fa625b0f6f5b817a37c77848792c3b9/docs/QA_EVIDENCE_0.74.18_2026-12-10.md",
+        "evidence_note": "L2.0–L2.7: categoria, bozza, modulo e lezione obbligatoria salvati. Il controllo impedisce la pubblicazione senza descrizione completa, poi il corso viene pubblicato. Workflow integrale, controlli delle dipendenze e recupero non provati."
+      },
+      {
+        "id": "QA-07418-CATALOG",
+        "requirement_ids": [
+          "CAT-01",
+          "CAT-02",
+          "ISC-04"
+        ],
+        "title": "Catalogo, scheda pubblica e aula riservata",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-10",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/ecbbbdef0fa625b0f6f5b817a37c77848792c3b9/docs/QA_EVIDENCE_0.74.18_2026-12-10.md",
+        "evidence_note": "L2.0–L2.7: scheda e programma visibili nel catalogo; aula riservata. Non provati tutti i filtri, le modalità di visualizzazione, i livelli e i prerequisiti."
+      },
+      {
+        "id": "QA-07418-COMPLETE",
+        "requirement_ids": [
+          "ISC-01",
+          "ISC-04",
+          "PRO-01",
+          "PRO-02",
+          "PRO-03",
+          "DOC-03"
+        ],
+        "title": "Iscrizione autonoma e completamento persistente di lezione e corso",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-10",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/ecbbbdef0fa625b0f6f5b817a37c77848792c3b9/docs/QA_EVIDENCE_0.74.18_2026-12-10.md",
+        "evidence_note": "L3.2–L3.5: uno studente Registered si iscrive e apre la lezione; il completamento manuale conclude la lezione e il corso. Gli stati persistono dopo ricarica. Corso senza quiz; non provati tutti gli stati e le soglie."
+      },
+      {
+        "id": "QA-07418-VERSION",
+        "requirement_ids": [
+          "AUT-04",
+          "DOC-03"
+        ],
+        "title": "Assegnazione della versione e conservazione dei progressi",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-10",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/ecbbbdef0fa625b0f6f5b817a37c77848792c3b9/docs/QA_EVIDENCE_0.74.18_2026-12-10.md",
+        "evidence_note": "L2.8–L2.11: la bozza non modifica V1. Dopo la pubblicazione il primo iscritto mantiene V1 e il completamento; un nuovo iscritto riceve V2 senza ereditarlo. Confronto e ripristino delle revisioni editoriali non provati."
+      },
+      {
+        "id": "QA-07418-DECISION",
+        "requirement_ids": [
+          "ISC-01",
+          "ISC-02",
+          "ISC-04"
+        ],
+        "title": "Richiesta pendente, approvazione e rifiuto",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-10",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/ecbbbdef0fa625b0f6f5b817a37c77848792c3b9/docs/QA_EVIDENCE_0.74.18_2026-12-10.md",
+        "evidence_note": "Dopo ricarica la richiesta pendente permane e non apre l’aula; dopo approvazione l’aula si apre; il rifiuto non crea un’iscrizione. Sospensione, riattivazione e scadenza non provate. Il nuovo invio dopo rifiuto è un caso separato."
+      },
+      {
+        "id": "QA-07418-REJECT-RETRY",
+        "requirement_ids": [
+          "ISC-01",
+          "ISC-02",
+          "ISC-04"
+        ],
+        "title": "Richiesta nuovamente proposta dopo un rifiuto",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-10",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/ecbbbdef0fa625b0f6f5b817a37c77848792c3b9/docs/QA_EVIDENCE_0.74.18_2026-12-10.md",
+        "evidence_note": "La nuova azione Request enrolment dopo un rifiuto conduce a HTTP 409; tracciato nella issue #1388. Non altera il risultato del caso di rifiuto senza accesso."
+      },
+      {
+        "id": "QA-07418-TEACHER-ROUTES",
+        "requirement_ids": [
+          "CAT-02",
+          "CORE-13",
+          "ISC-04",
+          "STU-01"
+        ],
+        "title": "Pagine pubbliche docente e accesso allo spazio personale",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-10",
+        "build": {
+          "version": null,
+          "artifact_url": null,
+          "commit": null
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/ecbbbdef0fa625b0f6f5b817a37c77848792c3b9/docs/QA_EVIDENCE_0.74.18_2026-12-10.md",
+        "evidence_note": "Su un ambiente distinto sono osservate scheda pubblica, voce di menu docente nelle due viste, blocco anonimo dell’aula e ripresa confermata. Il verbale cita anche un passaggio quiz e un download PDF ma non ne descrive i criteri; non attribuiti a un collaudo quiz completo. Identificativo esatto dell’artefatto su questo ambiente non attestato."
+      },
+      {
+        "id": "QA-07418-TEACHER-SETUP",
+        "requirement_ids": [
+          "DOC-03",
+          "CORE-03"
+        ],
+        "title": "Preparazione del docente delegato",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-10",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/ecbbbdef0fa625b0f6f5b817a37c77848792c3b9/docs/QA_EVIDENCE_0.74.18_2026-12-10.md",
+        "evidence_note": "D1.1–D1.3: gruppo dedicato, account e profilo collegato creati. Non conferma che il ruolo possa operare come docente delegato."
+      },
+      {
+        "id": "QA-07418-TEACHER-ACL",
+        "requirement_ids": [
+          "DOC-03",
+          "CORE-03"
+        ],
+        "title": "Esercizio dei permessi docente delegato",
+        "result": "blocked",
+        "scope": "partial",
+        "tested_at": "2026-12-10",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/ecbbbdef0fa625b0f6f5b817a37c77848792c3b9/docs/QA_EVIDENCE_0.74.18_2026-12-10.md",
+        "evidence_note": "D1.4: Edit Own è impostato su Allowed ma risulta effettivamente Not Allowed (Locked) dopo Save; due etichette non tradotte. Non verificata la causa né l’operatività del ruolo."
+      },
+      {
+        "id": "QA-07418-CERT-ISSUE",
+        "requirement_ids": [
+          "CERT-02",
+          "CERT-03",
+          "CERT-04",
+          "CERT-05",
+          "STU-01",
+          "DOC-03"
+        ],
+        "title": "Emissione e download di un nuovo attestato",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-10",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/ecbbbdef0fa625b0f6f5b817a37c77848792c3b9/docs/QA_EVIDENCE_0.74.18_2026-12-10.md",
+        "evidence_note": "S2: nessun attestato prima del completamento; un solo record PDF pending dopo. Generate PDF produce il documento e lo stato Available. Download PDF restituisce gli stessi byte; resta un record. Non provati layout, logo, concorrenza, isolamento tra utenti o recupero."
+      },
+      {
+        "id": "QA-07418-CERT-OPTION",
+        "requirement_ids": [
+          "CERT-01",
+          "DOC-03"
+        ],
+        "title": "Salvataggio dell’abilitazione attestato per corso",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-10",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/ecbbbdef0fa625b0f6f5b817a37c77848792c3b9/docs/QA_EVIDENCE_0.74.18_2026-12-10.md",
+        "evidence_note": "S2.2: Yes in Certificates torna su Use global dopo Save. Yes in Email notifications persiste perché il campo compare due volte. Il percorso alternativo ha consentito il test; non verificate opzione globale e tutti i casi di precedenza."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.18-dev",
-    "createdAt": "2026-12-10T22:09:35Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48658164009/artifacts/16461518017"
+    "createdAt": "2026-12-11T11:29:56Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48772374662/artifacts/16518205147"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
