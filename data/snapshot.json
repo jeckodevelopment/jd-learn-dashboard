@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-11T11:30:31.588315+00:00",
+  "generatedAt": "2026-12-11T11:44:51.858495+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "2953e55e622c11003f7b53b60f7f9aa27ee2a104",
+  "sourceCommit": "67748ea74a68f2b0c410caade44fd0f221459d96",
   "progress": 96.73,
   "developmentProgress": 96.73,
-  "manualAcceptanceProgress": 12.82,
+  "manualAcceptanceProgress": 15.38,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 30,
-    "requirements_not_run": 204,
-    "requirements_partial": 30,
+    "requirements_with_recorded_result": 36,
+    "requirements_not_run": 198,
+    "requirements_partial": 36,
     "requirements_passed": 0,
     "requirements_failed": 0,
-    "coverage_percent": 12.82,
+    "coverage_percent": 15.38,
     "fully_accepted_percent": 0.0
   },
   "macroareas": [
@@ -22,7 +22,7 @@
       "requirements": 43,
       "weight_percent": 18.38,
       "development_evidence_floor_percent": 100.0,
-      "manual_acceptance_coverage_percent": 9.3,
+      "manual_acceptance_coverage_percent": 16.28,
       "manual_fully_accepted_percent": 0.0,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
@@ -46,7 +46,7 @@
       "requirements": 19,
       "weight_percent": 8.12,
       "development_evidence_floor_percent": 92.11,
-      "manual_acceptance_coverage_percent": 21.05,
+      "manual_acceptance_coverage_percent": 26.32,
       "manual_fully_accepted_percent": 0.0,
       "missing_criteria": 0,
       "unverifiable_criteria": 4,
@@ -94,7 +94,7 @@
       "requirements": 38,
       "weight_percent": 16.24,
       "development_evidence_floor_percent": 100.0,
-      "manual_acceptance_coverage_percent": 15.79,
+      "manual_acceptance_coverage_percent": 21.05,
       "manual_fully_accepted_percent": 0.0,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
@@ -129,12 +129,52 @@
   "progressBasis": "Criterion-based evidence floor with equal weight per in-scope requirement; unverifiable and unassessed criteria count as zero. Manual acceptance is calculated independently from REQUIREMENTS_STATUS.csv.",
   "counts": {
     "requirements": 269,
-    "prOpen": 0,
+    "prOpen": 1,
     "issuesOpen": 3,
     "p0": 0,
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1394,
+      "title": "docs: registra il collaudo manuale del quiz a tempo",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1394",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-12-11T11:44:42Z",
+      "mergedAt": null,
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "504b9a85ee46d0973c7d637baf4de572e56617f2",
+      "ci": {
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48775917471"
+      }
+    },
+    {
+      "number": 1393,
+      "title": "docs: registra il collaudo di percorsi formativi e Scheduler",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1393",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-11T11:44:23Z",
+      "mergedAt": "2026-12-11T11:44:21Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "2fe2559029130cf6c0444d2d13eb09041bae179d",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48774747978"
+      }
+    },
     {
       "number": 1391,
       "title": "docs: riconcilia collaudi Joomla 0.74.18 nella matrice",
@@ -290,9 +330,9 @@
       "milestone": "1.0.0",
       "headSha": "e5ecc0ad1c3c0e11212beae69625dce1f28c305f",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48546951876"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1679,25 +1719,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1295,
-      "title": "Complete CFG-01–04 configuration, snapshots, errors and manuals",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1295",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-06T17:20:08Z",
-      "mergedAt": "2026-12-06T17:19:41Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "bdde6feb41cb660d4b193fc3e9f083468bf1f4f8",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1740,7 +1761,7 @@
   ],
   "manualQa": {
     "schema": 1,
-    "updatedAt": "2026-12-10",
+    "updatedAt": "2026-12-11",
     "cases": [
       {
         "id": "QA-CERT-EXISTING-PDF-001",
@@ -2003,13 +2024,132 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/ecbbbdef0fa625b0f6f5b817a37c77848792c3b9/docs/QA_EVIDENCE_0.74.18_2026-12-10.md",
         "evidence_note": "S2.2: Yes in Certificates torna su Use global dopo Save. Yes in Email notifications persiste perché il campo compare due volte. Il percorso alternativo ha consentito il test; non verificate opzione globale e tutti i casi di precedenza."
+      },
+      {
+        "id": "QA-SCHED-07418-DISCOVERY",
+        "title": "Tipi di attività JD Learn e coda email disabilitata",
+        "result": "passed",
+        "evidence_note": "Quattro tipi di attività JD Learn visibili in New, coda email preinstallata e disabilitata. Nessuna esecuzione o diagnostica integrale verificata.",
+        "requirement_ids": [
+          "JOO-04"
+        ],
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/issues/1392"
+      },
+      {
+        "id": "QA-SCHED-07418-EXPIRE-SAVE",
+        "title": "Configurazione della scadenza dei quiz nello Scheduler",
+        "result": "failed",
+        "evidence_note": "Con intervallo valido di 5 minuti e stato Disabled, il task chiusura quiz non viene salvato. Con gli stessi parametri si salva il controllo nativo Global Check-in. Nessun task eseguito.",
+        "requirement_ids": [
+          "JOO-04"
+        ],
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/issues/1392"
+      },
+      {
+        "id": "QA-PATH-07418-EDITOR",
+        "requirement_ids": [
+          "CAT-03",
+          "CORE-01",
+          "UI-19"
+        ],
+        "title": "Categoria nativa, salvataggio e ordine di due corsi",
+        "evidence_note": "Create categorie separate, percorso pubblico e due corsi. Dopo riapertura, stato e ordine editoriale risultano salvati. Non provati eliminazione, gerarchia e riordino di categorie.",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "result": "passed",
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#percorsi-formativi-categorie-native-riservatezza-e-progressi"
+      },
+      {
+        "id": "QA-PATH-07418-GUEST",
+        "requirement_ids": [
+          "CAT-03",
+          "CORE-13",
+          "ISC-08",
+          "UI-02",
+          "UI-18",
+          "UI-19"
+        ],
+        "title": "Menu nativo, catalogo e dettaglio per ospite",
+        "evidence_note": "La voce Learning pathways apre il catalogo con categoria e un corso visibile. Il dettaglio SEF mostra il segnaposto del corso riservato allo step 1 senza titolo, ID o link e il corso pubblico allo step 2. Nessun progresso personale. Non provati non SEF e ACL della categoria.",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "result": "passed",
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#percorsi-formativi-categorie-native-riservatezza-e-progressi"
+      },
+      {
+        "id": "QA-PATH-07418-LEARNER",
+        "requirement_ids": [
+          "CAT-03",
+          "ISC-08",
+          "UI-19"
+        ],
+        "title": "Progresso distinto per corso e nessuna iscrizione cumulativa",
+        "evidence_note": "Registered vede entrambi i corsi, inizialmente Not enrolled. Iscrizione e completamento del solo step 2: Completed, 100%; step 1 resta Not enrolled. Non provati secondo account, sospensione e archivio.",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "result": "passed",
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#percorsi-formativi-categorie-native-riservatezza-e-progressi"
+      },
+      {
+        "id": "QA-PATH-07418-PUBLICATION",
+        "requirement_ids": [
+          "CAT-03",
+          "UI-18",
+          "UI-19"
+        ],
+        "title": "Ritiro e ripubblicazione del percorso",
+        "evidence_note": "Unpublish fa sparire la scheda dalla lista; Publish la ripristina con gli stessi corsi, ordine e progressi. Non testato l’URL diretto mentre non pubblicato.",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "result": "passed",
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#percorsi-formativi-categorie-native-riservatezza-e-progressi"
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.18-dev",
-    "createdAt": "2026-12-11T11:29:56Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48772374662/artifacts/16518205147"
+    "createdAt": "2026-12-11T11:43:13Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48774747978/artifacts/16517699569"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
