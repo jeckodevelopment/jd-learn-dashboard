@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-11T13:47:50.405811+00:00",
+  "generatedAt": "2026-12-11T13:55:43.900876+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "97fbfa7fb74454b1437ed91690d0ad387fbd6cdf",
+  "sourceCommit": "b47a8a2910e6fd20fcb386f92402f80332dd5935",
   "progress": 96.73,
   "developmentProgress": 96.73,
-  "manualAcceptanceProgress": 19.66,
+  "manualAcceptanceProgress": 20.09,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 46,
-    "requirements_not_run": 188,
+    "requirements_with_recorded_result": 47,
+    "requirements_not_run": 187,
     "requirements_partial": 40,
-    "requirements_passed": 6,
+    "requirements_passed": 7,
     "requirements_failed": 0,
-    "coverage_percent": 19.66,
-    "fully_accepted_percent": 2.56
+    "coverage_percent": 20.09,
+    "fully_accepted_percent": 2.99
   },
   "macroareas": [
     {
@@ -22,8 +22,8 @@
       "requirements": 43,
       "weight_percent": 18.38,
       "development_evidence_floor_percent": 100.0,
-      "manual_acceptance_coverage_percent": 25.58,
-      "manual_fully_accepted_percent": 4.65,
+      "manual_acceptance_coverage_percent": 27.91,
+      "manual_fully_accepted_percent": 6.98,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -135,6 +135,26 @@
     "p1": 2
   },
   "prs": [
+    {
+      "number": 1404,
+      "title": "Accetta UI-12: anteprima pubblica di sola lettura",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1404",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-11T13:55:23Z",
+      "mergedAt": "2026-12-11T13:55:20Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "5da547491f4b6a43aad755bc76bc38446dceddb4",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48795713401"
+      }
+    },
     {
       "number": 1403,
       "title": "Registra collaudo parziale DAT-02",
@@ -350,9 +370,9 @@
       "milestone": "1.0.0",
       "headSha": "f86afff572d9fd3d00aadb180b11598ebcf135b5",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48760047614"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1686,26 +1706,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1313,
-      "title": "docs(UI-08–UI-27): introduce approved frontend redesign into stable baseline",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1313",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-06T21:56:12Z",
-      "mergedAt": "2026-12-06T21:56:09Z",
-      "labels": [
-        "documentation",
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "8a61ce518423a3f76662737a0ba855a8b9b0337b",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -2597,13 +2597,31 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#struttura-didattica-copia-riordino-e-cicli",
         "evidence_note": "Corso pubblicato con iscrizioni duplicato come bozza v1; corso, versione, moduli e lezioni con nuovi identificativi e registro iscrizioni vuoto, mentre l’originale conserva stati e progressi. Copie di modulo e lezione autonome; ordine salvato e persistente, nessuna lezione persa. Una dipendenza valida persiste; quella inversa è rifiutata per ciclo. Non provati attestati esistenti, ACL specifiche o tutti i valori di confine."
+      },
+      {
+        "id": "QA-PREVIEW-07418-UI12-FULL",
+        "requirement_ids": [
+          "UI-12"
+        ],
+        "title": "UI-12: anteprima pubblica in sola lettura con docente e allegati separati",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#accettazione-ui-12-nel-perimetro-100",
+        "evidence_note": "Titolo della lezione e del corso, profilo docente pubblico e avviso neutro, nessuna durata inventata. Corpo lezione condiviso, senza player o iframe, form o barra progresso. L’ospite scarica il solo file della lezione esplicitamente autorizzato con consegna PHP attiva; allegato riservato e allegato pubblico di corso non compaiono nella lezione. Ritorno alla scheda verificato, registro iscritti vuoto; impostazione PHP ripristinata."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.18-dev",
-    "createdAt": "2026-12-11T13:46:14Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48794324883/artifacts/16528095583"
+    "createdAt": "2026-12-11T13:54:48Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48795713401/artifacts/16528437428"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
