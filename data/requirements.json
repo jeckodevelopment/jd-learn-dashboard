@@ -84,7 +84,7 @@
     "manual": "Parziale",
     "prs": "65;183;192;861;863;920;927;928",
     "todo": "Nessuno: non vi sono residui implementativi AUT-04 nel perimetro software approvato 1.0.0; i cinque criteri risultano implementati con evidenza CI. Non equivale a collaudo Joomla.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-10; AC-48; AC-71; AC-119; AC-120; AC-125; docs/QA_TESTBOOK.md. Accettazione manuale Joomla ancora Non eseguita: comprendere ripristino database e file privati con chiave originale, comportamento sullo specifico hosting e download degli attestati storici. Limiti della precedente evidenza (da applicare al solo core): Migrazioni esplicite con equivalenze, collaudo completo del recupero con tutti i ruoli/risorse e AC-119/120/125.",
+    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-10; AC-48; AC-71; AC-119; AC-120; AC-125; docs/QA_TESTBOOK.md. Accettazione manuale Joomla ancora Non eseguita: comprendere ripristino database e file privati con chiave originale, comportamento sullo specifico hosting e download degli attestati storici. Limiti della precedente evidenza (da applicare al solo core): Migrazioni esplicite con equivalenze, collaudo completo del recupero con tutti i ruoli/risorse e AC-119/120/125. Collaudo del confronto editoriale riuscito, Restore della sola revisione precedente termina con 500 Layout default not found e non cambia il titolo: correggere e riprovare, distinto dal ripristino infrastrutturale.",
     "criteria": "Versioni.  La revisione editoriale usa Joomla Content History, con confronto e ripristino autorizzati. Il normale salvataggio dei dati promozionali di un corso pubblicato aggiorna la scheda corrente e conserva lo stato pubblicato. Il percorso di modifica distingue chiaramente dati editoriali e programma didattico, senza una classificazione aggiuntiva obbligatoria per ogni normale salvataggio. Modifiche di struttura, lezioni, materiali, obbligatorietà o valutazione si preparano in una copia di lavoro completa del programma corrente e si pubblicano come nuova versione didattica, con conferma dell’impatto. Gli iscritti esistenti restano sulla versione assegnata; i nuovi usano la versione attiva. Migrazione degli iscritti solo esplicita, con anteprima dell’impatto e mappatura delle equivalenze. Un aggiornamento o un ripristino editoriale non revoca attestati, non azzera risultati e non sovrascrive contenuti didattici storici."
   },
   {
@@ -961,10 +961,10 @@
     "area": "CORE",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "183;1040;1090;1325",
     "todo": "Nessuno nel perimetro software approvato 1.0.0: workflow nativo del corso, blocco delle modifiche al programma in revisione e transizioni ACL per le entità coperte sono implementati. La verifica di toolbar/ruoli e configurazioni reali resta accettazione manuale.",
-    "tests": "Eseguire e registrare AC-23/70 su Joomla: provare le transizioni Bozza/In revisione/Pubblicato con ruoli distinti, verificare toolbar e autorizzazioni; durante la revisione tentare salvataggio lezione/modulo e verificare rifiuto senza variazioni di contenuti/revisioni; provare transizioni di percorsi/docenti e configurazione Workflow effettiva.",
+    "tests": "Eseguire e registrare AC-23/70 su Joomla: provare le transizioni Bozza/In revisione/Pubblicato con ruoli distinti, verificare toolbar e autorizzazioni; durante la revisione tentare salvataggio lezione/modulo e verificare rifiuto senza variazioni di contenuti/revisioni; provare transizioni di percorsi/docenti e configurazione Workflow effettiva. Nel profilo amministrativo provati due cicli di revisione, il blocco di una scheda lezione già aperta e la pubblicazione previa conferma; restano ruoli distinti, modulo e altre entità.",
     "criteria": "Workflow e stati editoriali; Integrare i workflow nativi per i corsi; lezioni e altre entità editoriali usano gli stati nativi e, quando previsto, lo stesso servizio workflow. Le transizioni sono autorizzate"
   },
   {
@@ -2886,10 +2886,10 @@
     "area": "UI",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "1319",
     "todo": "Nessuno nel perimetro software approvato del candidato; CI richiesta prima del merge.",
-    "tests": "Eseguire AC-148 e registrare esito Joomla separatamente.",
+    "tests": "Eseguire AC-148 e registrare esito Joomla separatamente. Nel template standard sono provati intestazione, descrizione condizionale, visibilità ospite, sezioni indipendenti e stato vuoto; restano cover, paginazione oltre una pagina, secondo template e viewport.",
     "criteria": "Singola categoria. Intestazione, cover integra e descrizione condizionale. Sottocategorie compatte e catalogo con card condivise. Parametri e paginazioni supportati, sezioni indipendenti e stati vuoti; ACL preservate."
   },
   {

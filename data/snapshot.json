@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-11T15:08:26.060174+00:00",
+  "generatedAt": "2026-12-11T15:18:05.587178+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "648fd90578c2af7e5026fb96c47b5d0d0578ed92",
+  "sourceCommit": "b21916d56ca5afdd74cea37f1706f1d29aa4ffac",
   "progress": 96.73,
   "developmentProgress": 96.73,
-  "manualAcceptanceProgress": 25.64,
+  "manualAcceptanceProgress": 26.5,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 60,
-    "requirements_not_run": 174,
-    "requirements_partial": 48,
+    "requirements_with_recorded_result": 62,
+    "requirements_not_run": 172,
+    "requirements_partial": 50,
     "requirements_passed": 12,
     "requirements_failed": 0,
-    "coverage_percent": 25.64,
+    "coverage_percent": 26.5,
     "fully_accepted_percent": 5.13
   },
   "macroareas": [
@@ -22,7 +22,7 @@
       "requirements": 43,
       "weight_percent": 18.38,
       "development_evidence_floor_percent": 100.0,
-      "manual_acceptance_coverage_percent": 32.56,
+      "manual_acceptance_coverage_percent": 34.88,
       "manual_fully_accepted_percent": 9.3,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
@@ -94,7 +94,7 @@
       "requirements": 38,
       "weight_percent": 16.24,
       "development_evidence_floor_percent": 100.0,
-      "manual_acceptance_coverage_percent": 23.68,
+      "manual_acceptance_coverage_percent": 26.32,
       "manual_fully_accepted_percent": 0.0,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
@@ -129,7 +129,7 @@
   "progressBasis": "Criterion-based evidence floor with equal weight per in-scope requirement; unverifiable and unassessed criteria count as zero. Manual acceptance is calculated independently from REQUIREMENTS_STATUS.csv.",
   "counts": {
     "requirements": 269,
-    "prOpen": 3,
+    "prOpen": 2,
     "issuesOpen": 5,
     "p0": 0,
     "p1": 2
@@ -140,29 +140,49 @@
       "title": "Registra archiviazione e cestino corsi nel collaudo Joomla",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1413",
       "status": "open",
-      "draft": true,
-      "updated": "2026-12-11T15:08:14Z",
+      "draft": false,
+      "updated": "2026-12-11T15:17:45Z",
       "mergedAt": null,
       "labels": [
         "documentation",
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "476a86275077ef15b15659374d54d0948fdc5f20",
+      "headSha": "dadf2478f66e2c746fec358405320269de6a3a4e",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48808563706"
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48811892971"
+      }
+    },
+    {
+      "number": 1414,
+      "title": "Registra il collaudo di tag, campi nativi e metadati Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1414",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-11T15:17:44Z",
+      "mergedAt": null,
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "0f6b352b12bd632c461df58e7e7adfceaab2f367",
+      "ci": {
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48811603138"
       }
     },
     {
       "number": 1412,
       "title": "Registra workflow, cronologia editoriale e singola categoria",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1412",
-      "status": "open",
+      "status": "merged",
       "draft": false,
-      "updated": "2026-12-11T15:08:14Z",
-      "mergedAt": null,
+      "updated": "2026-12-11T15:17:35Z",
+      "mergedAt": "2026-12-11T15:17:33Z",
       "labels": [
         "documentation",
         "P2"
@@ -170,29 +190,9 @@
       "milestone": "1.0.0",
       "headSha": "6c1dced138ef326add04f512fda0efd95e88bc25",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48810076392"
-      }
-    },
-    {
-      "number": 1414,
-      "title": "Registra il collaudo dei tag nativi Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1414",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-11T15:04:46Z",
-      "mergedAt": null,
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "1b2c5596e63c234843097fed6b669a236538eb17",
-      "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48809415079"
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48810076392"
       }
     },
     {
@@ -310,9 +310,9 @@
       "milestone": "1.0.0",
       "headSha": "0ac638eb94d7e18527902a70c791c82eed681276",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48799755945"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -330,9 +330,9 @@
       "milestone": "1.0.0",
       "headSha": "d3fda1345de067d74251c86233c1e4f934cb13d4",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48798217458"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1754,25 +1754,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1320,
-      "title": "Visual-07: teacher directory, profile and editor UI-22–UI-24",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1320",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-07T14:20:18Z",
-      "mergedAt": "2026-12-07T14:19:31Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "4e9436b1c90819d2e38db79aabab9f9000f5cca3",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -2993,13 +2974,67 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#smart-search-joomla-indice-e-prima-pubblicazione",
         "evidence_note": "Un corso con catalogo e contenuto pubblici, categoria pubblicata e senza date inserite riceve un valore Publication starts alla prima pubblicazione. Non compare nell’indice anche dopo l’indicizzazione nativa. Svuotando il valore e salvando, compare nell’indice e nella ricerca ospite. Atteso: la pubblicazione immediata di una scheda interamente pubblica deve renderla ricercabile, senza inserimento di date da parte dell’operatore. Non si propone di includere indiscriminatamente corsi con finestre future o scadute."
+      },
+      {
+        "id": "QA-CORE-07418-EDITORIAL-REVIEW",
+        "requirement_ids": [
+          "CORE-15"
+        ],
+        "title": "Workflow: invio in revisione, blocco e pubblicazione controllata",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#workflow-e-cronologia-editoriale",
+        "evidence_note": "Una copia di lavoro passa da Draft a In review. Non espone i controlli di modifica; anche un editor lezione già aperto non salva dopo il cambio di stato: Check the submitted values, titolo precedente invariato. Return to draft consente nuovamente di aprire l’editor. Approve and publish apre il confronto tra V1 e V2 (una lezione modificata) e richiede conferma esplicita; dopo conferma risulta Published. Non provati distinti ruoli editoriali o workflow di percorsi e docenti."
+      },
+      {
+        "id": "QA-AUT-07418-HISTORY-RESTORE",
+        "requirement_ids": [
+          "AUT-04"
+        ],
+        "title": "Cronologia editoriale: confronto disponibile, Restore non applicato",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#workflow-e-cronologia-editoriale",
+        "evidence_note": "Un cambio del titolo promozionale aggiorna la scheda pubblicata senza toccare la versione didattica. Versions registra la nota e Compare mostra i due titoli. Con la sola versione precedente selezionata, Restore restituisce la pagina Joomla 500 Layout default not found. Riaprendo l’editor e la ricerca ospite, il titolo modificato permane e il corso è ancora pubblicato. Il confronto è riuscito, il ripristino non è dimostrato e non viene segnato superato."
+      },
+      {
+        "id": "QA-UI-07418-CATEGORY-SECTIONS",
+        "requirement_ids": [
+          "UI-21"
+        ],
+        "title": "Categoria: sezioni indipendenti, stato vuoto e ACL",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#singola-categoria-sezioni-e-visibilità",
+        "evidence_note": "Nel template standard, la voce Course category mostra il titolo della categoria, la descrizione solo quando presente, la sottocategoria e la card del corso. Disattivare alternativamente Show subcategories e Show courses nasconde solo la sezione scelta. Aprendo una sottocategoria vuota compare No categories or courses are available in this section. Impostando la sottocategoria su Registered, sparisce per l’ospite senza rimuovere i corsi pubblici della categoria padre. Cover, più pagine, secondo template e altre viewport non attestati."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.18-dev",
-    "createdAt": "2026-12-11T15:06:28Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48808196455/artifacts/16535397818"
+    "createdAt": "2026-12-11T15:14:39Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48810076392/artifacts/16537151359"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
