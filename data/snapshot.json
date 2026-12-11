@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-11T16:49:45.831639+00:00",
+  "generatedAt": "2026-12-11T17:02:45.782079+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "1ce99ec2a81969a785c8cf2f398d3edb7f1ffb8d",
+  "sourceCommit": "0d4dbca83c4e5451f7abae5145c654cb59ebdf55",
   "progress": 96.73,
   "developmentProgress": 96.73,
-  "manualAcceptanceProgress": 33.33,
+  "manualAcceptanceProgress": 33.76,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 78,
-    "requirements_not_run": 156,
-    "requirements_partial": 64,
+    "requirements_with_recorded_result": 79,
+    "requirements_not_run": 155,
+    "requirements_partial": 65,
     "requirements_passed": 14,
     "requirements_failed": 0,
-    "coverage_percent": 33.33,
+    "coverage_percent": 33.76,
     "fully_accepted_percent": 5.98
   },
   "macroareas": [
@@ -46,7 +46,7 @@
       "requirements": 19,
       "weight_percent": 8.12,
       "development_evidence_floor_percent": 92.11,
-      "manual_acceptance_coverage_percent": 47.37,
+      "manual_acceptance_coverage_percent": 52.63,
       "manual_fully_accepted_percent": 21.05,
       "missing_criteria": 0,
       "unverifiable_criteria": 4,
@@ -136,23 +136,43 @@
   },
   "prs": [
     {
-      "number": 1418,
-      "title": "Registra la scadenza didattica con iscrizione attiva",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1418",
+      "number": 1419,
+      "title": "Registra tempo minimo del quiz e proroga autorizzata",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1419",
       "status": "open",
       "draft": true,
-      "updated": "2026-12-11T16:49:16Z",
+      "updated": "2026-12-11T17:02:27Z",
       "mergedAt": null,
       "labels": [
         "documentation",
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "2c54190f277128b3bb6663d9c854d342adb4f94e",
+      "headSha": "d046e63af1d350210dbd4a49726823d4572af0fe",
       "ci": {
         "status": "completed",
         "conclusion": "cancelled",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48828180729"
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48830484611"
+      }
+    },
+    {
+      "number": 1418,
+      "title": "Registra la scadenza didattica con iscrizione attiva",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1418",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-11T17:02:28Z",
+      "mergedAt": "2026-12-11T17:02:25Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "41dd21aaf32e5a90167654c33a1d4892d5d7f3de",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48830025859"
       }
     },
     {
@@ -310,9 +330,9 @@
       "milestone": "1.0.0",
       "headSha": "a0140eba91e087f53088bbf709b3aecb3ec87279",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48806731949"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1715,25 +1735,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "7e056df400ac71f8279cf305684eb309b7e1d61f",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1327,
-      "title": "CORE-18/20/21/12: riconciliazione software e chiusura CORE-20",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1327",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-07T21:25:43Z",
-      "mergedAt": "2026-12-07T21:25:40Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "1f4aa2cc5c5d11338be0b8e618488fca2ff61a9b",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -3554,13 +3555,32 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#catalogo-paginato-e-filtri-del-registro-iscrizioni",
         "evidence_note": "Registro di un corso con due iscrizioni attive, una Not started · 0% e l’altra Completed · 100%. Il filtro per avanzamento distingue i risultati; incrociarlo con la ricerca per username incompatibile restituisce 0 e l’esito permane dopo ricarica. I link di sospensione sono visibili al super utente e l’annullamento è offerto solo sulla fixture non iniziata. Permessi di operatori ridotti, copertura di altri stati e azioni non attestati da questo caso."
+      },
+      {
+        "id": "QA-STA-07418-EDITION-END-ACTIVE",
+        "requirement_ids": [
+          "ISC-04",
+          "STA-03"
+        ],
+        "title": "Finestra didattica scaduta: aula bloccata senza perdita di progresso",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#scadenza-della-finestra-didattica-con-iscrizione-in-corso",
+        "evidence_note": "Su Joomla 6.2.2, candidata 0.74.18-dev, un corso sintetico viene pubblicato con termine didattico 16:42:00 UTC e pubblicazione ancora attiva. Prima del termine, il discente si iscrive, completa una delle due lezioni obbligatorie e raggiunge il 50%. Dopo il termine, ricaricando lo stesso URL aula si riceve 403 con il dettaglio The enrollment is outside its permitted educational window. La scheda promozionale resta visibile con la data UTC e non offre Resume. Il registro amministrativo conserva la stessa iscrizione attiva, versione, edizione, orari e progresso In progress al 50%, senza data di completamento. Le colonne delle date proprie dell’iscrizione rimangono vuote: la scadenza proviene dall’edizione. Non provati nello stesso scenario quiz aperti, account bloccati, proroghe o confine al singolo secondo."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.18-dev",
-    "createdAt": "2026-12-11T16:48:37Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48827689282/artifacts/16546606820"
+    "createdAt": "2026-12-11T17:01:23Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48830025859/artifacts/16547184525"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
