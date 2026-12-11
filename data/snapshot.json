@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-11T14:32:35.925555+00:00",
+  "generatedAt": "2026-12-11T14:41:36.013421+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "9b5bc911b7b1d639a5687a124adf778b7676008a",
+  "sourceCommit": "8604280322c2ae942713c90bf40b2d88133ff2d6",
   "progress": 96.73,
   "developmentProgress": 96.73,
-  "manualAcceptanceProgress": 22.22,
+  "manualAcceptanceProgress": 23.08,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 52,
-    "requirements_not_run": 182,
-    "requirements_partial": 42,
-    "requirements_passed": 10,
+    "requirements_with_recorded_result": 54,
+    "requirements_not_run": 180,
+    "requirements_partial": 43,
+    "requirements_passed": 11,
     "requirements_failed": 0,
-    "coverage_percent": 22.22,
-    "fully_accepted_percent": 4.27
+    "coverage_percent": 23.08,
+    "fully_accepted_percent": 4.7
   },
   "macroareas": [
     {
@@ -46,8 +46,8 @@
       "requirements": 19,
       "weight_percent": 8.12,
       "development_evidence_floor_percent": 92.11,
-      "manual_acceptance_coverage_percent": 42.11,
-      "manual_fully_accepted_percent": 15.79,
+      "manual_acceptance_coverage_percent": 47.37,
+      "manual_fully_accepted_percent": 21.05,
       "missing_criteria": 0,
       "unverifiable_criteria": 4,
       "unassessed_criteria": 0
@@ -106,7 +106,7 @@
       "requirements": 51,
       "weight_percent": 21.79,
       "development_evidence_floor_percent": 99.78,
-      "manual_acceptance_coverage_percent": 3.92,
+      "manual_acceptance_coverage_percent": 5.88,
       "manual_fully_accepted_percent": 1.96,
       "missing_criteria": 0,
       "unverifiable_criteria": 1,
@@ -136,13 +136,53 @@
   },
   "prs": [
     {
+      "number": 1409,
+      "title": "Accetta UI-17 e registra le prove di disponibilità corso",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1409",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-12-11T14:41:23Z",
+      "mergedAt": null,
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "6eb811f731106cde63b4d0c0d493ce7cc0174f29",
+      "ci": {
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48805068964"
+      }
+    },
+    {
+      "number": 1410,
+      "title": "Registra i collaudi sul ciclo di vita dei docenti",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1410",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-11T14:41:22Z",
+      "mergedAt": null,
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "7fd0b398b43f7184540ffec85483594fa5e7552d",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48804077091"
+      }
+    },
+    {
       "number": 1408,
       "title": "Accetta STU-04 e registra la divergenza EDGE-03",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1408",
-      "status": "open",
+      "status": "merged",
       "draft": false,
-      "updated": "2026-12-11T14:32:21Z",
-      "mergedAt": null,
+      "updated": "2026-12-11T14:41:09Z",
+      "mergedAt": "2026-12-11T14:41:05Z",
       "labels": [
         "documentation",
         "P2"
@@ -150,29 +190,9 @@
       "milestone": "1.0.0",
       "headSha": "735efdd95cc935172aaedc37e4c0799baf59c3f0",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48803429572"
-      }
-    },
-    {
-      "number": 1409,
-      "title": "Accetta UI-17 e registra le prove di disponibilità corso",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1409",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-11T14:32:20Z",
-      "mergedAt": null,
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "bf3bd28375eb8066e6ee41add2df1d5adeae434a",
-      "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48802968285"
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48803429572"
       }
     },
     {
@@ -330,9 +350,9 @@
       "milestone": "1.0.0",
       "headSha": "d4a5be25e0d4b69a48e301d6df3dc75ae44a3589",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48783989151"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1730,25 +1750,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1316,
-      "title": "Visual-03 (UI-11/UI-12): aula e anteprima native",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1316",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-07T01:00:34Z",
-      "mergedAt": "2026-12-07T01:00:31Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "291874034b4baaabe546e532607f6fbaa07f7bdd",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -2768,13 +2769,49 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#documento-obbligatorio-e-conferma-esplicita",
         "evidence_note": "Con il solo file pubblico di anteprima, la lezione documento non supera il controllo di pubblicazione. Aggiunto un documento didattico riservato pronto, la versione è pubblicata. L’iscritto scarica il documento dalla sua aula ma resta allo 0%; solo la conferma esplicita lo porta al 33% (una obbligatoria su tre). Ripristinata la configurazione PHP; retention web server fuori da questa prova."
+      },
+      {
+        "id": "QA-STU-07418-SEQUENCE-FULL",
+        "requirement_ids": [
+          "STU-04"
+        ],
+        "title": "STU-04: sequenza, attività facoltative e rilascio didattico",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#accettazione-stu-04-nel-perimetro-100",
+        "evidence_note": "In modalità sequenziale il documento è bloccato all’inizio e si apre dopo il testo, anche con una facoltativa precedente non completata. Un’altra facoltativa con prerequisito esplicito si sblocca dopo il documento e non aumenta il 66%. La terza obbligatoria ha data di disponibilità e resta nel denominatore; una chiusura prima dell’apertura del corso impedisce la pubblicazione. Nel test DAT-02 il ciclo è respinto."
+      },
+      {
+        "id": "QA-EDGE-07418-SEQUENCE-DIVERGENCE",
+        "requirement_ids": [
+          "EDGE-03"
+        ],
+        "title": "Sequenza: blocco aggiuntivo oltre il prerequisito dichiarato",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#sequenza-dipendenze-dichiarate-e-blocco-aggiuntivo",
+        "evidence_note": "Con sequenza e prerequisito esplicito già soddisfatto, una facoltativa collocata dopo una lezione obbligatoria futura resta bloccata. La guida in pagina annuncia il blocco per obbligatorie precedenti, mentre EDGE-03 descrive le dipendenze dichiarate. Da allineare specifica e comportamento; nessuna accettazione integrale."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.18-dev",
-    "createdAt": "2026-12-11T14:27:47Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48801470429/artifacts/16530469331"
+    "createdAt": "2026-12-11T14:38:43Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48803429572/artifacts/16531927031"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
