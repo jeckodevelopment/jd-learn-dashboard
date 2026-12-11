@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-11T22:53:31.844177+00:00",
+  "generatedAt": "2026-12-11T23:07:14.080115+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "fe9e824f196f1b646a6f36fca483511db806bdff",
+  "sourceCommit": "cecbd2a5d91b2648884a5767c6965591b510f2a5",
   "progress": 97.07,
   "developmentProgress": 97.07,
   "manualAcceptanceProgress": 39.32,
@@ -130,11 +130,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 22,
+    "issuesOpen": 24,
     "p0": 0,
     "p1": 2
   },
   "prs": [
+    {
+      "number": 1451,
+      "title": "docs(qa): registra preflight consultazione e pool quiz",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1451",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-11T23:06:55Z",
+      "mergedAt": "2026-12-11T23:06:52Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "6a0d5e9e8523657b5cd1576abba2846dce709aa1",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48893753818"
+      }
+    },
     {
       "number": 1449,
       "title": "docs(qa): registra catalogo percorsi senza copertina",
@@ -390,9 +410,9 @@
       "milestone": "1.0.0",
       "headSha": "7c151c222ac8d187b7c9b207ab13df72f8174756",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48835023651"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1711,28 +1731,33 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1341,
-      "title": "SECDEV-02 — chiusura implementativa core Joomla e PHP",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1341",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-08T20:48:02Z",
-      "mergedAt": "2026-12-08T20:47:20Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "4c7fe7d755092b1c03b59e24e1993ce149f2b910",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1452,
+      "title": "Eliminazione docente: indicare che va scollegato l’account Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1452",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-11T23:00:33Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 1450,
+      "title": "Editor quiz: il numero di domande oltre il pool porta a una pagina 400 generica",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1450",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-11T22:57:25Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1397,
       "title": "ACL: dopo il salvataggio dei permessi un valore Allowed risulta Not Allowed (Locked)",
@@ -4136,13 +4161,49 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#catalogo-percorsi-tre-schede-senza-copertina",
         "evidence_note": "Su Joomla 6.2.2, candidata 0.74.18-dev, una categoria nativa dei percorsi e una voce di menu Learning pathways mostrano tre percorsi pubblicati con una scheda ciascuno, categoria e titolo menu. Nessuna immagine caricata: tutte e tre le schede rendono il segnaposto grafico neutro, senza immagini rotte. Su Cassiopeia con le due sezioni laterali standard nella stessa colonna, viewport 1348 px, due schede sono affiancate e la terza va a capo; allineamento e larghezze verificati. La CTA Explore the pathway apre il dettaglio; il corso sottostante, promosso pubblicamente ma con accesso allo studio Registered, offre all’ospite Sign in to start, non accesso o iscrizione. Il tipo di menu non espone parametri per i filtri. Non verificate le configurazioni a tre e una colonna; UI-18 resta parziale."
+      },
+      {
+        "id": "QA-AUT-07418-CONSULTATION-PREFLIGHT",
+        "requirement_ids": [
+          "AUT-03"
+        ],
+        "title": "Preflight consultazione: lezione facoltativa e durata video",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#preflight-consultazione-lezione-facoltativa-e-durata-video",
+        "evidence_note": "Su Joomla 6.2.2, candidata 0.74.18-dev, una bozza con presentazione, un modulo e una lezione di testo facoltativa non ha blocchi strutturali in Consultation only. Passando la stessa bozza a Learning with completion, il preflight chiede almeno una lezione obbligatoria. Ripristinata la consultazione, il blocco scompare. In una seconda verifica è aggiunto un video facoltativo con il plugin YouTube temporaneamente abilitato. In Detect automatically, senza durata verificata, il preflight mostra un avviso distinto nei messaggi facoltativi. Salvando Manual fallback con 120 secondi, il valore è persistito e l’avviso di durata scompare; resta un blocco separato sulla configurazione del provider oltre agli avvisi editoriali sulle trascrizioni e le tracce. Il plugin torna disabilitato. Nessuna pubblicazione o riproduzione effettiva, nessuna email inviata; non verificati risorse mancanti e preflight di quiz o dipendenze in questo lotto."
+      },
+      {
+        "id": "QA-AUT-07418-QUIZ-POOL-REJECTED",
+        "requirement_ids": [
+          "AUT-03"
+        ],
+        "title": "Editor quiz: estrazione maggiore del pool",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#editor-quiz-estrazione-maggiore-del-pool",
+        "evidence_note": "Su Joomla 6.2.2, candidata 0.74.18-dev, in una bozza separata da corsi attivi l’editor propone una domanda nel pool. Richiedere l’estrazione casuale di due domande e salvare viene respinto con la pagina Joomla 400 Check the submitted values. Tornando al programma, il quiz non esiste, le due attività precedenti rimangono e la versione resta Draft. Il rifiuto impedisce una configurazione incompatibile, ma l’errore non indica il campo e non riapre il form: [#1450](https://github.com/jeckodevelopment/jd_learn/issues/1450). Non eseguita pubblicazione del quiz, non provati pool vuoti o altre configurazioni."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.18-dev",
-    "createdAt": "2026-12-11T22:51:57Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48891881907/artifacts/16579181987"
+    "createdAt": "2026-12-11T23:05:29Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48893753818/artifacts/16578683810"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
