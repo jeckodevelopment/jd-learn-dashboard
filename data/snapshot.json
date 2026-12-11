@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-11T19:25:59.204646+00:00",
+  "generatedAt": "2026-12-11T20:15:41.750876+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "cfd5e1ae62e38937fe3446b4be0cba802b5b1f78",
+  "sourceCommit": "ce44cff4af4b6c96903c00d9db354e2a352f2a55",
   "progress": 97.07,
   "developmentProgress": 97.07,
-  "manualAcceptanceProgress": 35.9,
+  "manualAcceptanceProgress": 36.32,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 84,
-    "requirements_not_run": 150,
-    "requirements_partial": 70,
+    "requirements_with_recorded_result": 85,
+    "requirements_not_run": 149,
+    "requirements_partial": 71,
     "requirements_passed": 14,
     "requirements_failed": 0,
-    "coverage_percent": 35.9,
+    "coverage_percent": 36.32,
     "fully_accepted_percent": 5.98
   },
   "macroareas": [
@@ -118,7 +118,7 @@
       "requirements": 15,
       "weight_percent": 6.41,
       "development_evidence_floor_percent": 88.33,
-      "manual_acceptance_coverage_percent": 20.0,
+      "manual_acceptance_coverage_percent": 26.67,
       "manual_fully_accepted_percent": 0.0,
       "missing_criteria": 5,
       "unverifiable_criteria": 3,
@@ -130,11 +130,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 21,
+    "issuesOpen": 22,
     "p0": 0,
     "p1": 2
   },
   "prs": [
+    {
+      "number": 1441,
+      "title": "Registra il collaudo dell’iscrizione esplicita [REL-01, ISC-01]",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1441",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-11T20:15:11Z",
+      "mergedAt": "2026-12-11T20:15:09Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "73b80776e5993e96936f43ed0de535e5ce3fead9",
+      "ci": {
+        "status": "completed",
+        "conclusion": "cancelled",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48861812502"
+      }
+    },
     {
       "number": 1439,
       "title": "Registra il rifiuto MP4 senza storage e riconcilia PBASE-01",
@@ -330,9 +350,9 @@
       "milestone": "1.0.0",
       "headSha": "f130ac0df5aef8dcc297fa8149f9faa49150b294",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48819436408"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1704,28 +1724,20 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1333,
-      "title": "ACL-DET-01/02: close ACL and provider secret criteria",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1333",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-08T12:56:49Z",
-      "mergedAt": "2026-12-08T12:55:17Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "931b3f606859682c94b1c39f105c6e282a4f701d",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1440,
+      "title": "Editor corso: l’aiuto per Request with approval descrive un flusso non ancora disponibile",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1440",
+      "priority": "P2",
+      "labels": [
+        "P2"
+      ],
+      "updated": "2026-12-11T19:30:45Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1438,
       "title": "Upload MP4: spiegare i prerequisiti mancanti nella lezione invece della pagina 503",
@@ -3881,13 +3893,32 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#campione-di-accessibilità-identificativi-e-tastiera",
         "evidence_note": "Chrome su Joomla 6.2.2, candidata 0.74.18-dev. Nessun identificativo HTML duplicato nel catalogo (43 ID), scheda corso (45), registro iscrizioni (51) e diagnostica componente (43); un elemento main per pagina. Nel catalogo il riepilogo Search and filters si apre con Invio; Tab porta a Category, Maiusc+Tab torna al riepilogo, il campo Search courses accetta testo da tastiera e Invio filtra al solo corso di prova. Il campione non sostituisce la verifica completa di contrasto, lettori di schermo, dispositivi mobili, altre viste o accessibilità della candidata stabile."
+      },
+      {
+        "id": "QA-REL-07418-EXPLICIT-ADMISSION",
+        "requirement_ids": [
+          "REL-01",
+          "ISC-01"
+        ],
+        "title": "Iscrizione esclusivamente amministrativa",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#iscrizione-esclusivamente-amministrativa",
+        "evidence_note": "Su Joomla 6.2.2 un account Registered non ancora iscritto apre la scheda del corso pubblicato in modalità Explicit enrolment. La scheda conferma il livello Joomla e dichiara che l’iscrizione automatica non è disponibile; non offre Start né Request enrolment. L’amministratore seleziona il discente in Manual enrollment, controlla il riepilogo di versione ed edizione, compila la motivazione e conferma senza concedere gruppi. Il backend conferma Manual enrollment recorded. Ricaricata la stessa scheda, il discente vede Start, entra in aula allo 0% e completa la lezione di testo; al reload il 100% persiste. Lo storico mostra una sola iscrizione Active per il discente, Completed 100%, con date di avvio e completamento. Invio email disattivato. È un campione di REL-01/criterion_06, non il collaudo di tutte le opzioni disattivate né l’accettazione integrale di REL-01 o ISC-01."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.18-dev",
-    "createdAt": "2026-12-11T19:23:44Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48856348802/artifacts/16561117197"
+    "createdAt": "2026-12-11T19:53:22Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48861812400/artifacts/16562912030"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
