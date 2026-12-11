@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-11T21:15:18.526004+00:00",
+  "generatedAt": "2026-12-11T21:45:18.133428+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "a760427c6b53ba8634bb99d9d137e0c1329fc05d",
+  "sourceCommit": "78c5df9a866a7fbc928b06de9d8ea317b3a90e78",
   "progress": 97.07,
   "developmentProgress": 97.07,
   "manualAcceptanceProgress": 39.32,
   "manualAcceptance": {
     "requirements_with_recorded_result": 92,
     "requirements_not_run": 142,
-    "requirements_partial": 78,
-    "requirements_passed": 14,
+    "requirements_partial": 77,
+    "requirements_passed": 15,
     "requirements_failed": 0,
     "coverage_percent": 39.32,
-    "fully_accepted_percent": 5.98
+    "fully_accepted_percent": 6.41
   },
   "macroareas": [
     {
@@ -107,7 +107,7 @@
       "weight_percent": 21.79,
       "development_evidence_floor_percent": 99.78,
       "manual_acceptance_coverage_percent": 11.76,
-      "manual_fully_accepted_percent": 1.96,
+      "manual_fully_accepted_percent": 3.92,
       "missing_criteria": 0,
       "unverifiable_criteria": 1,
       "unassessed_criteria": 0
@@ -135,6 +135,26 @@
     "p1": 2
   },
   "prs": [
+    {
+      "number": 1446,
+      "title": "Registra l’accettazione integrale di DAT-02 su Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1446",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-11T21:44:55Z",
+      "mergedAt": "2026-12-11T21:44:53Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "4243dedaa2e23a9a01fa2914cf4f24b2ba5ef7a4",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48878373833"
+      }
+    },
     {
       "number": 1445,
       "title": "Registra gli esiti di spostamento tra moduli [DAT-02]",
@@ -370,9 +390,9 @@
       "milestone": "1.0.0",
       "headSha": "0322fc1a8a156dff69573e05cad3e179a0a256b4",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48827689282"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1703,25 +1723,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "390cf81a3c53db9a5e1825eedbfbf025d3b1877f",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1337,
-      "title": "feat(privacy): completamento PRI-01, PRI-02 e PRI-03 per 1.0.0",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1337",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-08T19:04:11Z",
-      "mergedAt": "2026-12-08T19:04:08Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "f33c4f14eb7ea931686301ee6d7284ba26476e1b",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -4025,13 +4026,31 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#spostamento-e-dipendenze-tra-moduli",
         "evidence_note": "Su Joomla 6.2.2, nella bozza sintetica ottenuta per duplicazione, Move to another module propone soltanto i due moduli della bozza. Lo spostamento toglie la lezione dal primo modulo e la inserisce una sola volta nel secondo mantenendo il medesimo identificativo; stato verificato dopo ricarica. Una nuova lezione nel primo modulo può selezionare la lezione del secondo come prerequisito; dopo salvataggio e riapertura rimane selezionata la lezione del duplicato, non l’omonima dell’originale. Il corso sorgente resta pubblicato con un modulo e la sua lezione originaria. Questo esito integra il precedente collaudo di riordino e cicli; DAT-02 resta parziale perché mancano riscontri sulla mancata copia di attestati, tentativi e diritti espliciti da un sorgente che li contiene."
+      },
+      {
+        "id": "QA-DAT-07418-DAT02-FULL",
+        "requirement_ids": [
+          "DAT-02"
+        ],
+        "title": "DAT-02: struttura didattica e isolamento della copia",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#accettazione-dat-02-nel-perimetro-100",
+        "evidence_note": "Evidenze riunite su Joomla 6.2.2, candidata 0.74.18-dev: nuovo ID in bozza, riordino senza perdite, ciclo rifiutato, scelta limitata ai moduli della bozza, spostamento con ID invariato e dipendenza tra moduli che blocca la lezione fino al completamento del prerequisito. Il corso sorgente di prova aveva iscrizione al 100%, tentativo Submitted 1/1, un attestato e il permesso Edit Allowed per un gruppo sintetico. La copia nasce Draft con versione e struttura indipendenti, registro a zero e Edit Inherited. Dopo pubblicazione e nuova iscrizione dello stesso discente, copia allo 0% e quiz con 0/3 tentativi; l’elenco attestati mostra solo quello della sorgente, dove il tentativo originale resta Passed 1/1. Nessuna email inviata. La prova non estende l’accettazione ad ACL globali, provider o migrazioni."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.18-dev",
-    "createdAt": "2026-12-11T21:03:47Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48874073959/artifacts/16569472021"
+    "createdAt": "2026-12-11T21:27:40Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48878373833/artifacts/16572145571"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
