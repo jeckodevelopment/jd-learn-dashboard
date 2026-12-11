@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-11T14:58:41.864227+00:00",
+  "generatedAt": "2026-12-11T15:08:26.060174+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "d6d614985c29eaf61183e32b24c0461819389402",
+  "sourceCommit": "648fd90578c2af7e5026fb96c47b5d0d0578ed92",
   "progress": 96.73,
   "developmentProgress": 96.73,
-  "manualAcceptanceProgress": 25.21,
+  "manualAcceptanceProgress": 25.64,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 59,
-    "requirements_not_run": 175,
-    "requirements_partial": 47,
+    "requirements_with_recorded_result": 60,
+    "requirements_not_run": 174,
+    "requirements_partial": 48,
     "requirements_passed": 12,
     "requirements_failed": 0,
-    "coverage_percent": 25.21,
+    "coverage_percent": 25.64,
     "fully_accepted_percent": 5.13
   },
   "macroareas": [
@@ -94,7 +94,7 @@
       "requirements": 38,
       "weight_percent": 16.24,
       "development_evidence_floor_percent": 100.0,
-      "manual_acceptance_coverage_percent": 21.05,
+      "manual_acceptance_coverage_percent": 23.68,
       "manual_fully_accepted_percent": 0.0,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
@@ -136,23 +136,23 @@
   },
   "prs": [
     {
-      "number": 1411,
-      "title": "Registra Smart Search e l’anomalia alla prima pubblicazione",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1411",
+      "number": 1413,
+      "title": "Registra archiviazione e cestino corsi nel collaudo Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1413",
       "status": "open",
-      "draft": false,
-      "updated": "2026-12-11T14:58:24Z",
+      "draft": true,
+      "updated": "2026-12-11T15:08:14Z",
       "mergedAt": null,
       "labels": [
         "documentation",
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "fbdf5f5291fd3a822f52fb4d2c7417cfc2224df4",
+      "headSha": "476a86275077ef15b15659374d54d0948fdc5f20",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48808196455"
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48808563706"
       }
     },
     {
@@ -160,39 +160,59 @@
       "title": "Registra workflow, cronologia editoriale e singola categoria",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1412",
       "status": "open",
-      "draft": true,
-      "updated": "2026-12-11T14:58:23Z",
+      "draft": false,
+      "updated": "2026-12-11T15:08:14Z",
       "mergedAt": null,
       "labels": [
         "documentation",
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "f48ed5717baf53d5cb5f7cf0afd8917f2066b6e8",
+      "headSha": "6c1dced138ef326add04f512fda0efd95e88bc25",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48806875166"
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48810076392"
       }
     },
     {
-      "number": 1413,
-      "title": "Registra archiviazione e cestino corsi nel collaudo Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1413",
+      "number": 1414,
+      "title": "Registra il collaudo dei tag nativi Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1414",
       "status": "open",
       "draft": true,
-      "updated": "2026-12-11T14:58:06Z",
+      "updated": "2026-12-11T15:04:46Z",
       "mergedAt": null,
       "labels": [
         "documentation",
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "ce65d5912bfe30a52a9caf02ca2762661744d64c",
+      "headSha": "1b2c5596e63c234843097fed6b669a236538eb17",
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48808150534"
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48809415079"
+      }
+    },
+    {
+      "number": 1411,
+      "title": "Registra Smart Search e l’anomalia alla prima pubblicazione",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1411",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-11T15:08:07Z",
+      "mergedAt": "2026-12-11T15:08:04Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "fbdf5f5291fd3a822f52fb4d2c7417cfc2224df4",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48808196455"
       }
     },
     {
@@ -330,9 +350,9 @@
       "milestone": "1.0.0",
       "headSha": "5da547491f4b6a43aad755bc76bc38446dceddb4",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48795713401"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -350,9 +370,9 @@
       "milestone": "1.0.0",
       "headSha": "cef196ccfbac2102e1c8d7eb5e94b017aa57c9d3",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48794324883"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1753,25 +1773,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1319,
-      "title": "Visual-06: native pathways and categories, UI-18–UI-21 reconciliation",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1319",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-07T13:42:56Z",
-      "mergedAt": "2026-12-07T13:41:56Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "d2216a3e31e66ff361ad1a4de0c6efdb0c5d0555",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -2956,13 +2957,49 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#ciclo-di-vita-e-assegnazioni-docente",
         "evidence_note": "In una scheda con un solo docente, Remove item toglie la selezione sul form. Save & Close conferma Course saved. Riaprendo, il medesimo docente è ancora selezionato. Sostituire con un altro docente e salvare funziona. Ripristinate entrambe le assegnazioni originali."
+      },
+      {
+        "id": "QA-CORE-07418-FINDER-ACCESS",
+        "requirement_ids": [
+          "CORE-14"
+        ],
+        "title": "Smart Search: pubblicazione, accesso, categoria e ricostruzione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#smart-search-joomla-indice-e-prima-pubblicazione",
+        "evidence_note": "Dopo aver svuotato la data iniziale, il corso pubblico compare con titolo e descrizione e il link apre la scheda come ospite. Impostando Learning content access su Registered, sparisce dall’indice e dalla ricerca ospite; tornando a Public ricompare. La ricerca conferma la stessa rimozione e il ripristino dopo la sospensione e ripubblicazione della categoria. Rimossa soltanto la riga sintetica dall’indice, l’indicizzatore Joomla la ricrea. Il corso rimane ricercabile dopo il passaggio da All a English; l’isolamento fra due lingue non è stato provato."
+      },
+      {
+        "id": "QA-CORE-07418-FINDER-FIRST-PUBLICATION",
+        "requirement_ids": [
+          "CORE-14"
+        ],
+        "title": "I nuovi corsi pubblici non compaiono con la data d’inizio automatica",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#smart-search-joomla-indice-e-prima-pubblicazione",
+        "evidence_note": "Un corso con catalogo e contenuto pubblici, categoria pubblicata e senza date inserite riceve un valore Publication starts alla prima pubblicazione. Non compare nell’indice anche dopo l’indicizzazione nativa. Svuotando il valore e salvando, compare nell’indice e nella ricerca ospite. Atteso: la pubblicazione immediata di una scheda interamente pubblica deve renderla ricercabile, senza inserimento di date da parte dell’operatore. Non si propone di includere indiscriminatamente corsi con finestre future o scadute."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.18-dev",
-    "createdAt": "2026-12-11T14:56:34Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48806731949/artifacts/16531954723"
+    "createdAt": "2026-12-11T15:06:28Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48808196455/artifacts/16535397818"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
