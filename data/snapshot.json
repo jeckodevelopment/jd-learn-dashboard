@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-11T14:41:36.013421+00:00",
+  "generatedAt": "2026-12-11T14:50:49.451930+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "8604280322c2ae942713c90bf40b2d88133ff2d6",
+  "sourceCommit": "579254e894ca2777aa14c2def48e48c4a024bbac",
   "progress": 96.73,
   "developmentProgress": 96.73,
-  "manualAcceptanceProgress": 23.08,
+  "manualAcceptanceProgress": 24.79,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 54,
-    "requirements_not_run": 180,
-    "requirements_partial": 43,
-    "requirements_passed": 11,
+    "requirements_with_recorded_result": 58,
+    "requirements_not_run": 176,
+    "requirements_partial": 46,
+    "requirements_passed": 12,
     "requirements_failed": 0,
-    "coverage_percent": 23.08,
-    "fully_accepted_percent": 4.7
+    "coverage_percent": 24.79,
+    "fully_accepted_percent": 5.13
   },
   "macroareas": [
     {
@@ -22,8 +22,8 @@
       "requirements": 43,
       "weight_percent": 18.38,
       "development_evidence_floor_percent": 100.0,
-      "manual_acceptance_coverage_percent": 27.91,
-      "manual_fully_accepted_percent": 6.98,
+      "manual_acceptance_coverage_percent": 32.56,
+      "manual_fully_accepted_percent": 9.3,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -106,7 +106,7 @@
       "requirements": 51,
       "weight_percent": 21.79,
       "development_evidence_floor_percent": 99.78,
-      "manual_acceptance_coverage_percent": 5.88,
+      "manual_acceptance_coverage_percent": 9.8,
       "manual_fully_accepted_percent": 1.96,
       "missing_criteria": 0,
       "unverifiable_criteria": 1,
@@ -136,13 +136,53 @@
   },
   "prs": [
     {
+      "number": 1410,
+      "title": "Registra i collaudi sul ciclo di vita dei docenti",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1410",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-12-11T14:50:26Z",
+      "mergedAt": null,
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "a0140eba91e087f53088bbf709b3aecb3ec87279",
+      "ci": {
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48806731949"
+      }
+    },
+    {
+      "number": 1411,
+      "title": "Registra Smart Search e l’anomalia alla prima pubblicazione",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1411",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-11T14:50:24Z",
+      "mergedAt": null,
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "f98bf47115d54398105962af92f44a9c03a2ff67",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48806055800"
+      }
+    },
+    {
       "number": 1409,
       "title": "Accetta UI-17 e registra le prove di disponibilità corso",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1409",
-      "status": "open",
+      "status": "merged",
       "draft": false,
-      "updated": "2026-12-11T14:41:23Z",
-      "mergedAt": null,
+      "updated": "2026-12-11T14:50:20Z",
+      "mergedAt": "2026-12-11T14:50:17Z",
       "labels": [
         "documentation",
         "P2"
@@ -150,29 +190,9 @@
       "milestone": "1.0.0",
       "headSha": "6eb811f731106cde63b4d0c0d493ce7cc0174f29",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48805068964"
-      }
-    },
-    {
-      "number": 1410,
-      "title": "Registra i collaudi sul ciclo di vita dei docenti",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1410",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-11T14:41:22Z",
-      "mergedAt": null,
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "7fd0b398b43f7184540ffec85483594fa5e7552d",
-      "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48804077091"
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48805068964"
       }
     },
     {
@@ -330,9 +350,9 @@
       "milestone": "1.0.0",
       "headSha": "134ee6ffb2e7a7561205cea37d8b07d71982d427",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48791384278"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1731,25 +1751,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1317,
-      "title": "Visual-04 (UI-13–UI-16): area didattica personale nativa",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1317",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-07T02:05:22Z",
-      "mergedAt": "2026-12-07T02:05:20Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "08ab23c3e8bdcc2a215ffe3db5afd64b1c11a289",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -2805,13 +2806,106 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#sequenza-dipendenze-dichiarate-e-blocco-aggiuntivo",
         "evidence_note": "Con sequenza e prerequisito esplicito già soddisfatto, una facoltativa collocata dopo una lezione obbligatoria futura resta bloccata. La guida in pagina annuncia il blocco per obbligatorie precedenti, mentre EDGE-03 descrive le dipendenze dichiarate. Da allineare specifica e comportamento; nessuna accettazione integrale."
+      },
+      {
+        "id": "QA-EDGE-07418-COURSE-OPERATIONS",
+        "requirement_ids": [
+          "EDGE-09"
+        ],
+        "title": "Chiusura ammissioni e sospensione erogazione indipendenti",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#disponibilita-corso-e-coerenza-delle-azioni",
+        "evidence_note": "Chiudere le ammissioni richiede motivo e conferma; gli iscritti mantengono l’aula e il progresso. Il backend respinge nuove iscrizioni senza creare righe. Sospendere la didattica è distinto: scheda pubblica ancora visibile, aula già aperta respinta con 403. Alla riattivazione l’iscritto ritrova il 100% senza nuovo login; ripristinate le impostazioni. Non attesta archiviazione, cestino e dipendenze esterne."
+      },
+      {
+        "id": "QA-EDGE-07418-CLOSED-ADMISSION-CTA",
+        "requirement_ids": [
+          "CAT-02",
+          "UI-10"
+        ],
+        "title": "Scheda con ammissioni chiuse propone ancora una nuova iscrizione",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#disponibilita-corso-e-coerenza-delle-azioni",
+        "evidence_note": "Utente Registered non iscritto vede ancora Enroll and start. L’azione restituisce pagina Joomla 409 New admissions are closed for this course. Il registro conserva le due righe precedenti e non aggiunge una nuova iscrizione. Atteso: scheda visibile ma CTA coerente con le ammissioni chiuse."
+      },
+      {
+        "id": "QA-UI-07418-SUSPENDED-REVIEW-CTA",
+        "requirement_ids": [
+          "UI-14"
+        ],
+        "title": "I miei corsi propone Rivedi benché l’erogazione sia sospesa",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#disponibilita-corso-e-coerenza-delle-azioni",
+        "evidence_note": "Lo storico conserva il 100%, ma in My courses la riga mostra Classroom available e Review. Seguendo Review si ottiene 403 Learning delivery is suspended for this course. La scheda pubblica mostra invece correttamente l’aula indisponibile. Atteso: storico conservato senza azione non utilizzabile."
+      },
+      {
+        "id": "QA-UI-07418-QUIZ-INTERACTION-FULL",
+        "requirement_ids": [
+          "UI-17"
+        ],
+        "title": "UI-17: condizioni, salvataggio, esiti e revisione del quiz",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#accettazione-ui-17-nel-perimetro-100",
+        "evidence_note": "Condizioni e tentativi effettivi; radio native, riepilogo, timer UTC e ripresa del tentativo. Salvataggio confermato e consegna esplicita nella prova standard. Durante sospensione, la pagina già aperta segnala modifiche non confermate; al ripristino conserva risposta e scadenza originali. Alla scadenza mostra esito reale, punteggi, revisione autorizzata con testo/stato/icona e storico dei tre tentativi."
+      },
+      {
+        "id": "QA-EDGE-07418-OPEN-QUIZ-PAUSE",
+        "requirement_ids": [
+          "EDGE-09",
+          "EDGE-05",
+          "ISC-07"
+        ],
+        "title": "Quiz aperto durante la sospensione dell’erogazione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#quiz-aperto-durante-la-sospensione-dellerogazione",
+        "evidence_note": "Con il quiz già aperto, la sospensione dell’erogazione respinge la modifica dalla pagina già aperta; non si perde la risposta già salvata. Primo ripristino prima del termine: stesso tentativo e scadenza UTC. Seconda sospensione fino oltre la scadenza: dopo ripristino il tentativo è Expired, 1/1 sull’ultima risposta confermata. I tentativi precedenti restano nello storico. Non provati tentativi senza timer, revoca del gruppo Joomla durante video o combinazioni con terze parti."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.18-dev",
-    "createdAt": "2026-12-11T14:38:43Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48803429572/artifacts/16531927031"
+    "createdAt": "2026-12-11T14:47:56Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48805068964/artifacts/16534507405"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
