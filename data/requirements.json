@@ -238,7 +238,7 @@
     "manual": "Parziale",
     "prs": "70;143;187;449;452;457;1276",
     "todo": "Nessuno nel perimetro software 1.0.0; verifiche automatiche e collaudo manuale distinti.",
-    "tests": "AC-40/55: collaudare solo ammissione singola, ACL, conferma, capienza/replay e richieste pendenti; mantenere gli esiti parziali già registrati. Import CSV fuori perimetro. Vedere docs/QA_TESTBOOK.md.",
+    "tests": "Restano capienza, ruoli ridotti, richieste pendenti e correzione della preassegnazione esplicita senza livello Joomla. Ammissione ordinaria e prevenzione dei duplicati osservate.",
     "criteria": "Inizia automatico e ammissione manuale singola con controllo livello Joomla."
   },
   {
@@ -400,10 +400,10 @@
     "area": "PRO",
     "state": "Completata",
     "scope": "Misto",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "187",
     "todo": "Nessuno per il completamento server delle attività core.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-08; AC-09; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Accettazione Joomla di tutte le regole incluse; attestati esclusi dal rilascio 1.",
+    "tests": "Nessuna per i due criteri core: completamento di tutte le attività obbligatorie non quiz e data server persistente. Approvazioni e soglie quiz avanzate fuori perimetro.",
     "criteria": "Completamento server delle attività obbligatorie non quiz."
   },
   {
@@ -1368,10 +1368,10 @@
     "area": "SCR",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Superata",
     "prs": "93;147;688",
     "todo": "Nessuno nel sottoinsieme aggregazione della prima stabile.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-79; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Verificare nella CI e manualmente nel Joomla reale l’ordine, accesso, stato studente e assenza di divulgazione dei corsi nascosti; nessun attestato o sblocco automatico.",
+    "tests": "Nessuna per i cinque criteri core di AC-79: ordine, stato e accesso, base completa per la percentuale, nessun 100% per corso bloccato, nessun attestato o migrazione automatica del percorso. EDGE-04 resta separato.",
     "criteria": "Percorso.  Elenco ordinato di corsi; ogni elemento mostra il proprio accesso e stato personale. Percentuale aggregata solo se lo studente ha iscrizioni e requisiti definiti per i corsi necessari; evitare un 100% del percorso calcolato ignorando corsi bloccati. Nella prima release nessun rilascio di attestato di percorso né migrazione automatica fra percorsi"
   },
   {
@@ -1709,10 +1709,10 @@
     "area": "EDGE",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "93;138;147",
     "todo": "Nessuno: pesi uniformi, zero senza accesso e nessuna concessione di diritti.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-79; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Verificare CI su entrambi i database e manualmente; il test automatico deve confermare che percorsi e associazioni non cambiano iscrizioni, livelli o accesso.",
+    "tests": "AC-79: riconciliare il conteggio a zero di EDGE-04 con la soppressione della percentuale senza base completa richiesta da SCR-04. Non dimostrato il profilo senza corsi necessari; nessuna accettazione integrale.",
     "criteria": "Percorso aggregato.  Ogni corso necessario pesa allo stesso modo. Percentuale = somma delle percentuali dei corsi richiesti / numero dei corsi richiesti; corso non iniziato o senza iscrizione vale zero. Corsi non autorizzati contano zero senza rivelare contenuti non pubblicabili; etichetta “percorso con corsi non disponibili” dove consentita. Un percorso senza corsi necessari non espone percentuale né completamento. Nessuna certificazione di percorso nel rilascio 1. L'associazione non cambia gruppi, livelli o iscrizioni"
   },
   {
@@ -1844,7 +1844,7 @@
     "manual": "Parziale",
     "prs": "183;1330",
     "todo": "Nessuno.",
-    "tests": "Collaudo manuale Joomla AC-80 e AC-96; verificare la CI della candidata.",
+    "tests": "Restano riordinamento e invarianti strutturali, dipendenze, quiz e attestati non trasferiti. Provata copia con nuovi ID e senza iscrizioni o progressi.",
     "criteria": "Struttura.  Validare appartenenza univoca modulo/versione e lezione/modulo, ordine senza perdita di elementi, dipendenze disponibili e assenza di cicli. La duplicazione crea contenuti in bozza e nuovi ID, non iscrizioni, tentativi, attestati o diritti"
   },
   {
@@ -2710,10 +2710,10 @@
     "area": "LCM",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "575;576;577;881;883;885;887;955;956",
     "todo": "Nessuno nel contratto core/FK: archiviazione, cestinazione, ripristino, purga condizionata e blocco FK di terze parti implementati. Nessuna garanzia per riferimenti senza FK.",
-    "tests": "Collaudo Joomla differito: ruoli, HTTP/CSRF, corsi condivisi, rollback e integrazioni effettivamente installate; audit manuale dei riferimenti senza FK.",
+    "tests": "Restano azioni massive miste e rollback, ruoli ridotti, purga controllata e riferimenti esterni. Registra anche la traduzione mancante JTOOLBAR_RESTORE.",
     "criteria": "Percorsi: archiviazione, cestinazione/ripristino ed eliminazione condizionata senza alterare corsi aggregati; storico preservato"
   },
   {

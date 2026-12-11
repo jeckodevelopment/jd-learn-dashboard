@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-11T16:25:35.250778+00:00",
+  "generatedAt": "2026-12-11T16:40:38.185005+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "19d46ec11babf7d02b8942edb9ca5480426c0c1c",
+  "sourceCommit": "9bcfa18b89b30aa73ad3616b149f9998d85143bf",
   "progress": 96.73,
   "developmentProgress": 96.73,
-  "manualAcceptanceProgress": 30.77,
+  "manualAcceptanceProgress": 32.05,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 72,
-    "requirements_not_run": 162,
-    "requirements_partial": 60,
-    "requirements_passed": 12,
+    "requirements_with_recorded_result": 75,
+    "requirements_not_run": 159,
+    "requirements_partial": 61,
+    "requirements_passed": 14,
     "requirements_failed": 0,
-    "coverage_percent": 30.77,
-    "fully_accepted_percent": 5.13
+    "coverage_percent": 32.05,
+    "fully_accepted_percent": 5.98
   },
   "macroareas": [
     {
@@ -22,8 +22,8 @@
       "requirements": 43,
       "weight_percent": 18.38,
       "development_evidence_floor_percent": 100.0,
-      "manual_acceptance_coverage_percent": 44.19,
-      "manual_fully_accepted_percent": 9.3,
+      "manual_acceptance_coverage_percent": 46.51,
+      "manual_fully_accepted_percent": 11.63,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -34,8 +34,8 @@
       "requirements": 20,
       "weight_percent": 8.55,
       "development_evidence_floor_percent": 98.33,
-      "manual_acceptance_coverage_percent": 50.0,
-      "manual_fully_accepted_percent": 10.0,
+      "manual_acceptance_coverage_percent": 55.0,
+      "manual_fully_accepted_percent": 15.0,
       "missing_criteria": 0,
       "unverifiable_criteria": 1,
       "unassessed_criteria": 0
@@ -106,7 +106,7 @@
       "requirements": 51,
       "weight_percent": 21.79,
       "development_evidence_floor_percent": 99.78,
-      "manual_acceptance_coverage_percent": 9.8,
+      "manual_acceptance_coverage_percent": 11.76,
       "manual_fully_accepted_percent": 1.96,
       "missing_criteria": 0,
       "unverifiable_criteria": 1,
@@ -136,23 +136,43 @@
   },
   "prs": [
     {
-      "number": 1416,
-      "title": "Accetta SCR-04 e PRO-03 nel collaudo Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1416",
+      "number": 1417,
+      "title": "Registra i collaudi Joomla su catalogo, calendario e iscrizioni",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1417",
       "status": "open",
       "draft": true,
-      "updated": "2026-12-11T16:25:08Z",
+      "updated": "2026-12-11T16:40:16Z",
       "mergedAt": null,
       "labels": [
         "documentation",
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "a34468e087653d4005c6c6a14422a455f253091e",
+      "headSha": "1ce53138b8084ddc551879744b6fa5f674758076",
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48823342456"
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48825711654"
+      }
+    },
+    {
+      "number": 1416,
+      "title": "Accetta SCR-04 e PRO-03 nel collaudo Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1416",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-11T16:40:17Z",
+      "mergedAt": "2026-12-11T16:40:13Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "f17e7549ba0f153fcc21bd24f8d04cf799cb78a1",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48825601785"
       }
     },
     {
@@ -1713,25 +1733,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "5194c53febb34242578d75765fb92a34c274745c",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1324,
-      "title": "CORE-10/11: close native fields and content event coverage",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1324",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-07T18:12:31Z",
-      "mergedAt": "2026-12-07T18:12:28Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "67b45d1c7c684af3c8227f255668d4e58e835cf7",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -3336,13 +3337,139 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#elenco-e-profilo-docenti-su-nuova-installazione",
         "evidence_note": "La voce Course categories usa il titolo configurato e mostra la categoria pubblica radice, senza immagine, con un corso visibile. Dalla card si raggiunge la scheda della categoria con il corso e la sottocategoria pubblica; la seconda sottocategoria, pubblicata ma Registered, non compare nel ramo ospite. Una seconda categoria radice senza corsi mostra una PNG locale caricata con alt, accanto alla prima senza immagine; i conteggi sono rispettivamente 0 e 1. Da provare immagine non valida, variazione del conteggio con un corso non accessibile, lingua e larghezze/template ulteriori."
+      },
+      {
+        "id": "QA-PATH-07418-SCR04-FULL",
+        "requirement_ids": [
+          "SCR-04"
+        ],
+        "title": "Percorso: ordine, progressi personali e tutela delle iscrizioni",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#accettazione-dei-percorsi-e-conflitto-delle-regole-di-aggregazione",
+        "evidence_note": "Con due corsi in ordine editoriale, sono visibili stato e azione per ciascun corso. A 100% sul primo e senza iscrizione sul secondo non compare un aggregato. Iscritto al secondo, 100% e 0% mostrano 50%. Revocando l’accesso al primo in questa stessa sessione, resta il segnaposto senza titolo o link e non compare un 100% basato solo sul corso visibile. Ripristinando i livelli originali torna 50%. Completato anche il secondo, il percorso mostra 100% e My certificates mostra 0 attestati. Rimuovendo il secondo corso dal percorso, le due registrazioni conservano esattamente iscrizione, versione, stato, percentuale e date: nessuna migrazione automatica. Riscontro concorde con QA-PATH-07418-CAT03-FULL per ordine e rispetto degli accessi."
+      },
+      {
+        "id": "QA-PATH-07418-EDGE04-AGGREGATE",
+        "requirement_ids": [
+          "EDGE-04"
+        ],
+        "title": "Divergenza tra EDGE-04 e SCR-04 quando manca la base per il calcolo",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#accettazione-dei-percorsi-e-conflitto-delle-regole-di-aggregazione",
+        "evidence_note": "Il tentativo di salvare un nuovo percorso pubblico senza corsi è respinto con errore generico; non è stata provata la relativa vista. Con due iscrizioni e progressi 100% e 0%, il percorso mostra 50%. Se manca la seconda iscrizione o si revoca la visibilità e fruizione sul primo corso, non c’è un aggregato numerico: il corso revocato mostra solo un segnaposto. EDGE-04 prescrive il contributo a zero, mentre SCR-04 espone la percentuale solo con tutte le iscrizioni e una base valida. Il comportamento osservato corrisponde a SCR-04. Non attribuire un’accettazione integrale a EDGE-04 senza riconciliare il significato della regola e il caso del percorso senza corsi."
+      },
+      {
+        "id": "QA-PRO-07418-PRO03-FULL",
+        "requirement_ids": [
+          "PRO-03"
+        ],
+        "title": "Completamento server delle lezioni obbligatorie e timestamp persistente",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#accettazione-dei-percorsi-e-conflitto-delle-regole-di-aggregazione",
+        "evidence_note": "Un nuovo iscritto apre la prima lezione e parte a 0%. Completata la prima di due lezioni obbligatorie, la scheda iscrizione resta In progress al 50% senza data di completamento. Aprire l’attività facoltativa senza completarla lascia il 50%. Completare la seconda obbligatoria porta a Completed al 100%, benché la facoltativa non sia completata; il backend Joomla registra il timestamp UTC. Dopo ricarica e nuovo clic su Mark lesson as completed il 100% permane e la data di completamento non cambia. Perimetro core non quiz; non estendere il risultato ad approvazioni o soglie quiz differite."
+      },
+      {
+        "id": "QA-LCM-07418-PATHWAY-ARCHIVE-RESTORE",
+        "requirement_ids": [
+          "LCM-03"
+        ],
+        "title": "Archiviazione, cestino e ripristino conservativo del percorso",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#accettazione-dei-percorsi-e-conflitto-delle-regole-di-aggregazione",
+        "evidence_note": "Archive sposta il percorso sintetico in Archived e lo stesso URL restituisce 404. Le due iscrizioni storiche dei corsi rimangono identiche; Publish rende di nuovo accessibile il percorso. Trash lo porta in Trashed e l’URL torna 404. Il ripristino, il cui pulsante è visualizzato come JTOOLBAR_RESTORE, riporta il percorso in Unpublished; occorre Publish esplicito, dopo il quale il progresso è 100% e le iscrizioni dei due corsi restano identiche. Non provati azioni massive miste, rollback, ruoli ridotti, purga o riferimenti di altre estensioni."
+      },
+      {
+        "id": "QA-ISC-07418-MANUAL-SINGLE",
+        "requirement_ids": [
+          "ISC-01"
+        ],
+        "title": "Ammissione manuale singola con conferma e conservazione dell’iscrizione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#accettazione-dei-percorsi-e-conflitto-delle-regole-di-aggregazione",
+        "evidence_note": "Con account sintetico Registered e corso con livello Registered, l’anteprima indica identità, versione ed edizione. Il salvataggio richiede motivazione e conferma esplicita senza concessione di gruppi; registra una sola iscrizione Active, Not started e senza data di completamento. La seconda anteprima mostra la stessa iscrizione attiva e avvisa che stato e progresso sono conservati. Il registro conta una sola riga per il discente. Quando l’account era solo Public, l’ammissione ordinaria restituiva 403 senza creare iscrizioni. Invio email disattivato."
+      },
+      {
+        "id": "QA-ISC-07418-PREASSIGNMENT",
+        "requirement_ids": [
+          "ISC-01"
+        ],
+        "title": "Preassegnazione esplicita con livello Joomla non ancora assegnato",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#accettazione-dei-percorsi-e-conflitto-delle-regole-di-aggregazione",
+        "evidence_note": "Con account sintetico Registered e corso pubblicato che richiede Special, Check and preview con Allow preassignment without current access selezionato restituisce 403 e non crea una riga di iscrizione. Il controllo positivo dopo ripristino del livello Registered consente anteprima e conferma dell’ammissione ordinaria. Il 403 è distinto dal normale blocco di fruizione: il form promette una preassegnazione esplicita senza assegnare il livello. Da analizzare senza attenuare il controllo del livello durante lo studio."
+      },
+      {
+        "id": "QA-DAT-07418-COPY-ISOLATION",
+        "requirement_ids": [
+          "DAT-02"
+        ],
+        "title": "Copia didattica: nuove identità e nessuna iscrizione ereditata",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#accettazione-dei-percorsi-e-conflitto-delle-regole-di-aggregazione",
+        "evidence_note": "Duplicando un corso pubblicato con un discente al 100%, risultano una nuova bozza, un nuovo corso, una nuova versione e una nuova lezione, con il modulo e il testo originali. Dopo pubblicazione il discente risulta Not enrolled per la copia, vede Enroll and start e inizia al 0% soltanto dopo l’iscrizione. La versione e il progresso del corso di origine restano distinti. Non coinvolti quiz, attestati preesistenti, riordinamento, dipendenze in conflitto, associazioni incoerenti e vincoli di struttura."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.18-dev",
-    "createdAt": "2026-12-11T16:22:11Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48822670256/artifacts/16543208487"
+    "createdAt": "2026-12-11T16:36:28Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48825601785/artifacts/16545116445"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
