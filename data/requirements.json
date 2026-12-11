@@ -983,10 +983,10 @@
     "area": "CORE",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "88;728",
     "todo": "Nessuno dei due criteri tecnici CORE-17 è rimasto scoperto dopo il plugin actionlog e l'evento post-commit. Eventuali difetti emersi dal collaudo saranno tracciati separatamente.",
-    "tests": "Collaudo manuale Joomla: transizioni di workflow, rollback e negazioni senza log, plugin disabilitato e upgrade, IT/EN, ACL ridotte, payload minimo e assenza duplicazioni con l'audit transazionale; registrare nel testbook.",
+    "tests": "Provate transizioni native, passaggio plugin disabilitato/riattivato e payload esposto dal registro. Restano rollback, negazioni senza log, upgrade, locale italiano, ACL ridotte e correlazione con l’audit transazionale.",
     "criteria": "User Actions Log; Plugin per il registro azioni Joomla sulle operazioni amministrative rilevanti; audit didattico complementare e senza duplicazione indiscriminata di dati"
   },
   {
@@ -2361,7 +2361,7 @@
     "manual": "Parziale",
     "prs": "302;490;510;561;563;565;566;1221",
     "todo": "Nessuno nel perimetro software 1.0.0 (3/3 criteri implemented).",
-    "tests": "Collaudo Joomla AC-47: accesso anonimo/altrui negato, GET/HEAD, header no-store, secondo download identico, accesso diretto asset negato. Conferma precedente solo parziale.",
+    "tests": "Download idempotente del titolare, ospite 401 e altro discente 404 collaudati; restano HEAD, header di cache e asset separati per gli scenari previsti.",
     "criteria": "Download autenticato dall'area personale dello studente esclusivamente dei propri attestati; ACL e protezione accesso ai PDF, senza URL pubblici non autorizzati."
   },
   {
@@ -2688,10 +2688,10 @@
     "area": "LCM",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "617;619;622;625;950;951",
     "todo": "Nessuno nel core LCM-01: archiviazione e blocco di ingressi didattici diretti e retry e conservazione storico e ripristino con gate chiusi dimostrati da test Joomla. Integrazioni terze e browser/hosting reali restano da collaudare.",
-    "tests": "Collaudo Joomla separato su ruoli autorizzati e limitati e su URL diretti di iscrizioni pregresse e video/quiz da tab gia aperte; controllare accessi post-restore solo con riapertura esplicita e permanenza di storico e attestati.",
+    "tests": "Verificati URL di scheda e aula, progresso, attestato PDF storico e stato dopo riattivazione esplicita. Restano autorizzazioni di ruoli ridotti, video e quiz già aperti.",
     "criteria": "Archiviazione corsi: blocco nuove iscrizioni e fruizione anche da endpoint diretti; preservare storico personale, frequenze, progressi e attestati; riattivazione senza riapertura automatica"
   },
   {
@@ -2699,10 +2699,10 @@
     "area": "LCM",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "613;614;615;625;903;953",
     "todo": "Nessuno nel core LCM-02: filtri, toolbar, transizioni, purge di un corso vuoto, ACL e protezione delle dipendenze note sono implementati. Nessuna garanzia per riferimenti non dichiarati di estensioni terze.",
-    "tests": "Collaudo manuale differito: ruoli limitati, URL diretti, persistenza degli storici e compatibilita con estensioni terze installate. La CI copre solo Joomla core e JD Learn.",
+    "tests": "Verificati toolbar, filtro, dipendenze, restore conservativo e progresso. Restano ruoli ridotti, azioni massive miste, eliminazione senza dipendenze e correzione della chiave Restore e del percorso di ripubblicazione diretta dopo il ripristino.",
     "criteria": "Corsi: toolbar e filtri Joomla, cestinazione/ripristino, eliminazione fisica vietata in presenza di utenti o dipendenze storiche"
   },
   {

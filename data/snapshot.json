@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-11T15:18:05.587178+00:00",
+  "generatedAt": "2026-12-11T15:27:31.210723+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "b21916d56ca5afdd74cea37f1706f1d29aa4ffac",
+  "sourceCommit": "79debaf9fb91ee826246b2b721e0d12e4004d360",
   "progress": 96.73,
   "developmentProgress": 96.73,
-  "manualAcceptanceProgress": 26.5,
+  "manualAcceptanceProgress": 27.78,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 62,
-    "requirements_not_run": 172,
-    "requirements_partial": 50,
+    "requirements_with_recorded_result": 65,
+    "requirements_not_run": 169,
+    "requirements_partial": 53,
     "requirements_passed": 12,
     "requirements_failed": 0,
-    "coverage_percent": 26.5,
+    "coverage_percent": 27.78,
     "fully_accepted_percent": 5.13
   },
   "macroareas": [
@@ -34,7 +34,7 @@
       "requirements": 20,
       "weight_percent": 8.55,
       "development_evidence_floor_percent": 98.33,
-      "manual_acceptance_coverage_percent": 40.0,
+      "manual_acceptance_coverage_percent": 50.0,
       "manual_fully_accepted_percent": 10.0,
       "missing_criteria": 0,
       "unverifiable_criteria": 1,
@@ -94,7 +94,7 @@
       "requirements": 38,
       "weight_percent": 16.24,
       "development_evidence_floor_percent": 100.0,
-      "manual_acceptance_coverage_percent": 26.32,
+      "manual_acceptance_coverage_percent": 28.95,
       "manual_fully_accepted_percent": 0.0,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
@@ -129,20 +129,40 @@
   "progressBasis": "Criterion-based evidence floor with equal weight per in-scope requirement; unverifiable and unassessed criteria count as zero. Manual acceptance is calculated independently from REQUIREMENTS_STATUS.csv.",
   "counts": {
     "requirements": 269,
-    "prOpen": 2,
+    "prOpen": 1,
     "issuesOpen": 5,
     "p0": 0,
     "p1": 2
   },
   "prs": [
     {
+      "number": 1414,
+      "title": "Registra il collaudo di tag, campi nativi e metadati Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1414",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-11T15:27:05Z",
+      "mergedAt": null,
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "67847f8af065c94c4a3cd65275303af2f842ce1d",
+      "ci": {
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
       "number": 1413,
       "title": "Registra archiviazione e cestino corsi nel collaudo Joomla",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1413",
-      "status": "open",
+      "status": "merged",
       "draft": false,
-      "updated": "2026-12-11T15:17:45Z",
-      "mergedAt": null,
+      "updated": "2026-12-11T15:27:06Z",
+      "mergedAt": "2026-12-11T15:27:03Z",
       "labels": [
         "documentation",
         "P2"
@@ -150,29 +170,9 @@
       "milestone": "1.0.0",
       "headSha": "dadf2478f66e2c746fec358405320269de6a3a4e",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
+        "status": "completed",
+        "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48811892971"
-      }
-    },
-    {
-      "number": 1414,
-      "title": "Registra il collaudo di tag, campi nativi e metadati Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1414",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-11T15:17:44Z",
-      "mergedAt": null,
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "0f6b352b12bd632c461df58e7e7adfceaab2f367",
-      "ci": {
-        "status": "in_progress",
-        "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48811603138"
       }
     },
     {
@@ -1735,25 +1735,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1321,
-      "title": "Visual-08: revoca consenso e consolidamento frontend UI-25–UI-26",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1321",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-07T16:22:00Z",
-      "mergedAt": "2026-12-07T16:21:21Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "a3abe358d73cd509ff447b43058ecfedcba5bd3f",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -3028,13 +3009,122 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#singola-categoria-sezioni-e-visibilità",
         "evidence_note": "Nel template standard, la voce Course category mostra il titolo della categoria, la descrizione solo quando presente, la sottocategoria e la card del corso. Disattivare alternativamente Show subcategories e Show courses nasconde solo la sezione scelta. Aprendo una sottocategoria vuota compare No categories or courses are available in this section. Impostando la sottocategoria su Registered, sparisce per l’ospite senza rimuovere i corsi pubblici della categoria padre. Cover, più pagine, secondo template e altre viewport non attestati."
+      },
+      {
+        "id": "QA-LCM-07418-COURSE-ARCHIVE",
+        "requirement_ids": [
+          "LCM-01"
+        ],
+        "title": "Archivio e ripristino del corso senza riapertura automatica",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#ciclo-di-vita-del-corso-archivio-e-cestino",
+        "evidence_note": "Dopo Archive course, la scheda e il collegamento già aperto dell’aula restituiscono 404. Restore course ripristina la scheda pubblica ma l’aula resta sospesa e dà 403; anche le ammissioni restano chiuse. Nel registro persistono versione, edizione, due iscrizioni e il completamento al 100%. Solo Resume course, con motivazione e conferma, riapre l’aula dello stesso discente con progresso invariato; Open admissions è un’operazione distinta. Non provati attestati esistenti, ruoli ridotti o una scheda video già aperta."
+      },
+      {
+        "id": "QA-LCM-07418-COURSE-TRASH",
+        "requirement_ids": [
+          "LCM-02"
+        ],
+        "title": "Cestino, dipendenze di eliminazione e ripristino conservativo",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#ciclo-di-vita-del-corso-archivio-e-cestino",
+        "evidence_note": "La toolbar Trash toglie il corso sintetico dall’elenco ordinario e il suo URL aula dà 404. Il filtro Trashed mostra l’elemento. Review permanent deletion impact elenca fra l’altro due iscrizioni e un collegamento da un percorso; vieta la cancellazione senza renderne disponibile la conferma. La toolbar di ripristino lo riporta nella lista normale come Unpublished. Nell’iscrizione preesistente rimangono versione ed esito Completed · 100%; l’aula non si riapre. Non provati utenti con permessi ridotti, selezioni massive miste o cancellazione di un corso privo di dipendenze."
+      },
+      {
+        "id": "QA-LCM-07418-COURSE-RESTORE-UI",
+        "requirement_ids": [
+          "LCM-02"
+        ],
+        "title": "Copia didattica già pubblicata, ma nessuna azione diretta per ripubblicare il corso",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#ciclo-di-vita-del-corso-archivio-e-cestino",
+        "evidence_note": "Dopo il ripristino dal cestino, la toolbar mostra la chiave JTOOLBAR_RESTORE anziché una stringa localizzata. Il programma indica simultaneamente il corso Unpublished e la stessa Version 1 · Published, ma offre solo Unpublish e Edit curriculum. Nel form del corso Status è disabilitato e rimanda alle transizioni del programma. Non è stato osservato un percorso per ripubblicare direttamente la stessa versione, senza creare una nuova copia. La fixture resta non pubblicata."
+      },
+      {
+        "id": "QA-CERT-07418-PDF-OWNERSHIP",
+        "requirement_ids": [
+          "CERT-05"
+        ],
+        "title": "Download PDF: titolare, utente estraneo e ospite",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#attestato-pdf-download-e-storico-in-archivio",
+        "evidence_note": "Il titolare completa il corso, vede un solo attestato in My certificates, usa Generate PDF e poi Download PDF. I due file hanno SHA-256 identico senza un secondo attestato. Lo stesso link legittimo in assenza di login dà 401. Con un diverso discente autenticato, l’elenco non mostra attestati e il link dà 404. Non attestati HEAD, header di cache o asset separati."
+      },
+      {
+        "id": "QA-LCM-07418-ARCHIVED-CERTIFICATE",
+        "requirement_ids": [
+          "LCM-01",
+          "CERT-05"
+        ],
+        "title": "Il titolare conserva lo stesso PDF dopo l’archiviazione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#attestato-pdf-download-e-storico-in-archivio",
+        "evidence_note": "Archiviato il corso dopo l’emissione dell’attestato. My certificates continua a mostrare l’unico documento emesso; il terzo download, effettuato con il corso ancora archiviato, dà lo stesso SHA-256 già misurato prima. Il ripristino successivo non ha riaperto automaticamente le attività. La prova non include ruoli amministrativi ridotti o accesso a video/quiz aperti."
+      },
+      {
+        "id": "QA-CORE-07418-JOOMLA-ACTION-LOG",
+        "requirement_ids": [
+          "CORE-17"
+        ],
+        "title": "Action Log nativo: transizioni registrate una volta e assenza di nuove righe con plugin disabilitato",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#registro-azioni-nativo-joomla",
+        "evidence_note": "Con JD Learn - Action Log attivo, User Actions Log filtrato per estensione mostra pubblicazione, invio in revisione, ritorno a bozza, archivio e ripristino. Le righe di transizione riportano corso, versione, workflow, autore amministrativo e data, senza contenuti didattici, risposte o dati del discente. Disabilitato solo il plugin JD Learn, una coppia archivio/ripristino riesce e dopo riattivazione il filtro mostra ancora le otto righe precedenti per la fixture, senza recupero retroattivo. Con plugin riattivato, un’altra coppia aggiunge esattamente due righe, una per transizione. Non attestati upgrade, traduzione italiana, ACL ridotte o l’intera correlazione con l’audit transazionale."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.18-dev",
-    "createdAt": "2026-12-11T15:14:39Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48810076392/artifacts/16537151359"
+    "createdAt": "2026-12-11T15:25:36Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48811892971/artifacts/16537942025"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
