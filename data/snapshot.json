@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-11T23:07:14.080115+00:00",
+  "generatedAt": "2026-12-11T23:20:57.713050+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "cecbd2a5d91b2648884a5767c6965591b510f2a5",
+  "sourceCommit": "a8bedd5e09888c0e39cd007c7ada7047f31a1861",
   "progress": 97.07,
   "developmentProgress": 97.07,
   "manualAcceptanceProgress": 39.32,
   "manualAcceptance": {
     "requirements_with_recorded_result": 92,
     "requirements_not_run": 142,
-    "requirements_partial": 76,
-    "requirements_passed": 16,
+    "requirements_partial": 75,
+    "requirements_passed": 17,
     "requirements_failed": 0,
     "coverage_percent": 39.32,
-    "fully_accepted_percent": 6.84
+    "fully_accepted_percent": 7.26
   },
   "macroareas": [
     {
@@ -107,7 +107,7 @@
       "weight_percent": 21.79,
       "development_evidence_floor_percent": 99.78,
       "manual_acceptance_coverage_percent": 11.76,
-      "manual_fully_accepted_percent": 3.92,
+      "manual_fully_accepted_percent": 5.88,
       "missing_criteria": 0,
       "unverifiable_criteria": 1,
       "unassessed_criteria": 0
@@ -129,12 +129,52 @@
   "progressBasis": "Criterion-based evidence floor with equal weight per in-scope requirement; unverifiable and unassessed criteria count as zero. Manual acceptance is calculated independently from REQUIREMENTS_STATUS.csv.",
   "counts": {
     "requirements": 269,
-    "prOpen": 0,
+    "prOpen": 1,
     "issuesOpen": 24,
     "p0": 0,
     "p1": 2
   },
   "prs": [
+    {
+      "number": 1454,
+      "title": "docs(qa): registra sospensione corso e fine pubblicazione",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1454",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-12-11T23:20:46Z",
+      "mergedAt": null,
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "fd25a500d2cf9d5606fa76cefa907f4b38fadcc9",
+      "ci": {
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48897044293"
+      }
+    },
+    {
+      "number": 1453,
+      "title": "docs(qa): accetta EDGE-05 e registra categorie e docenti",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1453",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-11T23:20:28Z",
+      "mergedAt": "2026-12-11T23:20:25Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "e53babdbf50703b710f89420c5c730b47ef2c4cb",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48895797909"
+      }
+    },
     {
       "number": 1451,
       "title": "docs(qa): registra preflight consultazione e pool quiz",
@@ -390,9 +430,9 @@
       "milestone": "1.0.0",
       "headSha": "5309dfc2b5c65a631a9a6bd346ed502aa8ecbeca",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48851878179"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1707,25 +1747,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "e2dc950066f672692f40e5119a2403d04cd065ba",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1342,
-      "title": "SECDEV-06 — chiusura implementativa segreti e dati",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1342",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-08T21:46:40Z",
-      "mergedAt": "2026-12-08T21:46:37Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "da350f0a7501447d89662e1aaab387ab76cdb331",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -4197,13 +4218,121 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#editor-quiz-estrazione-maggiore-del-pool",
         "evidence_note": "Su Joomla 6.2.2, candidata 0.74.18-dev, in una bozza separata da corsi attivi l’editor propone una domanda nel pool. Richiedere l’estrazione casuale di due domande e salvare viene respinto con la pagina Joomla 400 Check the submitted values. Tornando al programma, il quiz non esiste, le due attività precedenti rimangono e la versione resta Draft. Il rifiuto impedisce una configurazione incompatibile, ma l’errore non indica il campo e non riapre il form: [#1450](https://github.com/jeckodevelopment/jd_learn/issues/1450). Non eseguita pubblicazione del quiz, non provati pool vuoti o altre configurazioni."
+      },
+      {
+        "id": "QA-LCM-07418-TEACHER-ACCOUNT-UNLINK",
+        "requirement_ids": [
+          "LCM-04"
+        ],
+        "title": "Eliminazione docente e conservazione dell’account Joomla",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#eliminazione-docente-e-conservazione-dellaccount-joomla",
+        "evidence_note": "Su Joomla 6.2.2, candidata 0.74.18-dev, un profilo docente sintetico non pubblicato, con zero assegnazioni e account Registered collegato, è cestinato. La conferma di eliminazione risponde 403 e il profilo resta nel cestino. Il messaggio cita soltanto corsi/versioni, anche se il blocco dipende dal collegamento vivo a un utente. Un controllo sintetico separato senza account né corsi viene eliminato. Sul primo profilo, Select User → No User e salvataggio permettono di eliminare lo stesso profilo dal cestino. Il record utente Joomla rimane attivo, con stesso ID e gruppo Registered, nel registro nativo. Il messaggio fuorviante è tracciato nella [#1452](https://github.com/jeckodevelopment/jd_learn/issues/1452). Non provati audit di riferimenti da estensioni esterne né operatore con privilegi ridotti; LCM-04 resta parziale."
+      },
+      {
+        "id": "QA-SCR-07418-CATEGORY-REASSIGN",
+        "requirement_ids": [
+          "SCR-02"
+        ],
+        "title": "Ricollocazione nativa e dipendenze delle categorie",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#ricollocazione-nativa-e-dipendenze-delle-categorie",
+        "evidence_note": "Su Joomla 6.2.2, candidata 0.74.18-dev, una categoria Joomla sintetica ha un solo corso in bozza. Category dependency cleanup mostra Courses 1, con zero discendenti. Il cestinamento è consentito, ma il Delete nativo respinge la rimozione perché esistono riferimenti JD Learn; la categoria rimane nel cestino. La ricollocazione nella seconda categoria sintetica aggiorna il conteggio a zero. Il corso mantiene Unpublished, Version 1 Draft, un modulo e due lezioni, con la nuova categoria selezionata. Il successivo Delete rimuove la categoria sorgente vuota. In una seconda verifica, spostando il corso in una categoria figlia, il riepilogo del genitore mostra zero corsi diretti e un corso discendente, avvisando che i contenuti delle sottocategorie non vengono spostati da quella azione. Non provato l’operatore delegato; SCR-02 resta parziale."
+      },
+      {
+        "id": "QA-EDGE-07418-UNTIMED-ACCOUNT-REVOKE",
+        "requirement_ids": [
+          "EDGE-05"
+        ],
+        "title": "Blocco account e ripresa del quiz senza timer",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#blocco-account-e-ripresa-del-quiz-senza-timer",
+        "evidence_note": "Su Joomla 6.2.2, candidata 0.74.18-dev, un discente sintetico Registered ha un tentativo non temporizzato già aperto (Attempt 2, 2/3). Il blocco del suo solo account in Joomla rende la ricarica dell’URL già usato non autorizzata (401); i controlli del quiz non sono più mostrati. Ripristinato lo stesso account, dopo nuovo login il medesimo tentativo 2 è ancora aperto, con 2/3 tentativi e il precedente tentativo 1 ancora nello storico. Non sono state salvate o consegnate risposte durante la revoca; non verificati timer, persistenza delle risposte o invio da una scheda conservata senza ricarica. EDGE-05 resta parziale."
+      },
+      {
+        "id": "QA-EDGE-07418-TIMED-ACCOUNT-REVOKE",
+        "requirement_ids": [
+          "EDGE-05"
+        ],
+        "title": "Quiz con timer e salvataggio negato dopo blocco account",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#quiz-con-timer-e-salvataggio-negato-dopo-blocco-account",
+        "evidence_note": "Su Joomla 6.2.2, candidata 0.74.18-dev, un discente sintetico apre un quiz di 120 secondi e riceve Answers saved per la risposta 4. Il timer indica scadenza UTC 23:08:23. Dopo il blocco del solo account in Joomla, dalla stessa scheda ancora aperta prova a salvare la risposta 5 con Save answers: la UI mostra Quiz access is unavailable e disabilita radio e salvataggio, senza confermare la modifica. Dopo la scadenza originale e il ripristino dell’account, un nuovo login e la riapertura dello stesso tentativo mostrano Expired, Passed 1/1, risposta salvata 4 e contatore invariato 1/3. Nessuna consegna manuale e nessuna proroga. L’outbox prima della scadenza non contiene notifiche per il corso sintetico; gli invii erano disattivati. Non si attesta esecuzione dello Scheduler a sessione chiusa."
+      },
+      {
+        "id": "QA-EDGE-07418-EDGE05-FULL",
+        "requirement_ids": [
+          "EDGE-05"
+        ],
+        "title": "Accettazione EDGE-05 nel perimetro 1.0.0",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#accettazione-edge-05-nel-perimetro-100",
+        "evidence_note": "AC-59 consente di esercitare la revoca tramite perdita del livello oppure blocco account. Si è usato il blocco dell’account Joomla per entrambe le configurazioni. QA-EDGE-07418-TIMED-ACCOUNT-REVOKE copre avviso esplicito, rifiuto di un salvataggio dalla scheda già aperta, disabilitazione dell’input, esclusione della risposta non confermata, conservazione della risposta già salvata e valutazione nello stesso tentativo alla scadenza originale, osservata dopo nuovo accesso. QA-EDGE-07418-UNTIMED-ACCOUNT-REVOKE conferma che il quiz senza timer non è accessibile (401) durante la revoca, ma riapre lo stesso tentativo dopo il ripristino. QA-STA-07418-OPEN-TIMED-QUIZ-AFTER-WINDOW e QA-STA-07418-OPEN-UNTIMED-QUIZ-AFTER-WINDOW attestano la distinzione dalla sola fine della finestra didattica: può restare utilizzabile il timer del quiz già iniziato; senza timer non si può continuare fuori finestra. QA-EDGE-07418-VIEWING-LEVEL-REVOKE conferma anche la revoca del solo gruppo, senza logout: salvataggio invariato respinto da scheda aperta, 403 a ricarica, stesso tentativo e risposta dopo ripristino. Non attestate l’esecuzione Scheduler senza ricarica o il recapito email."
+      },
+      {
+        "id": "QA-EDGE-07418-VIEWING-LEVEL-REVOKE",
+        "requirement_ids": [
+          "EDGE-05"
+        ],
+        "title": "Revoca del livello Joomla durante il quiz",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#revoca-del-livello-joomla-durante-il-quiz",
+        "evidence_note": "Su Joomla 6.2.2, candidata 0.74.18-dev, un corso sintetico richiede un livello Joomla associato a un solo gruppo di prova; il discente resta anche Registered. In un secondo tentativo a tempo, Save answers conferma la risposta 4. Rimosso soltanto il gruppo di prova, con lo stesso account ancora attivo, premere Save answers senza modificare la risposta dalla scheda già aperta mostra Quiz access is unavailable, e disabilita radio, salvataggio e consegna. A ricarica l’URL del quiz dà 403. Ripristinato il gruppo, ricaricare senza nuovo login riapre Attempt 2, 2/3, con risposta 4 già selezionata. A fine prova il corso torna al livello Registered e il gruppo temporaneo viene rimosso dal discente. Nessun altro account o permesso globale modificato."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.18-dev",
-    "createdAt": "2026-12-11T23:05:29Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48893753818/artifacts/16578683810"
+    "createdAt": "2026-12-11T23:18:49Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48895797909/artifacts/16580676116"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

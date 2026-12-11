@@ -1349,7 +1349,7 @@
     "manual": "Parziale",
     "prs": "15;1061;1206;1279",
     "todo": "Nessuno nel perimetro software approvato SCR SCR-02 1.0.0: 4/4 criteri implemented. Collaudo Joomla separato.",
-    "tests": "AC-60; AC-85: collaudare gerarchia e conteggi, spostamento nativo, revoca ACL, riepilogo e ricollocazione con ruoli differenti, rifiuto cancellazione con riferimenti e cancellazione a ramo libero.",
+    "tests": "AC-60/85: gerarchia e riservatezza dei figli, conteggi diretti e discendenti, blocco con dipendenza, ricollocazione e cancellazione vuota collaudati. Restano ruoli delegati e altri casi ACL pertinenti; nessuna accettazione integrale.",
     "criteria": "Categoria.  Titolo, descrizione, eventuali sottocategorie e corsi; categoria con figli nascosti non ne rivela numero o titoli. Eliminazione/spostamento di categoria gestiti in amministrazione con indicazione dei corsi coinvolti. La scheda categoria non concede l'accesso ai corsi elencati"
   },
   {
@@ -1720,10 +1720,10 @@
     "area": "EDGE",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "13;1265",
     "todo": "Nessuno nel perimetro software candidato; subordinato a CI completa.",
-    "tests": "AC-59: revoca livello/account durante tentativo con/senza timer e risposte immutate, conservazione risposte e grace didattica distinta; ripristino e ricaricamento.",
+    "tests": "Nessuna per AC-59: blocco account con e senza timer e revoca del livello con tentativo aperto collaudati. Scheduler senza ricarica non attestato.",
     "criteria": "Revoca durante quiz.  Alla perdita del livello o al blocco account, interrompere salvataggi/consegne e mostrare accesso non disponibile. Le risposte già confermate restano. Se il tentativo ha timer, la scadenza originale chiude e valuta le risposte salvate; senza timer il tentativo rimane aperto ma non utilizzabile fino al ripristino dell'accesso o annullamento autorizzato. Il browser non accumula risposte da consegnare dopo la revoca. La sola scadenza didattica può consentire di concludere un tentativo già iniziato entro il limite originario, come annunciato prima dell'avvio. Si distinguono quindi scadenza didattica e perdita dell'autorizzazione Joomla"
   },
   {
@@ -2724,7 +2724,7 @@
     "manual": "Parziale",
     "prs": "578;579;885;889;958;960",
     "todo": "Nessuno: sviluppo core LCM-04 completato; integrazioni prive di FK esterne al contratto richiedono verifiche proprie; accettazione Joomla reale separata",
-    "tests": "Verifiche descritte in docs/LIFECYCLE_1.0.0_APPROVED.md; registrare esiti QA_TESTBOOK.md",
+    "tests": "Vedere docs/LIFECYCLE_1.0.0_APPROVED.md: passati i controlli noti su assegnazioni, storico e account Joomla collegato/scollegato. Restano audit riferimenti di estensioni esterne e ruoli ridotti. Messaggio del blocco da chiarire (#1452). Nessuna accettazione integrale.",
     "criteria": "Docenti: non pubblicazione, cestinazione/ripristino, cancellazione condizionata; mantenere account Joomla e riferimenti storici"
   },
   {
