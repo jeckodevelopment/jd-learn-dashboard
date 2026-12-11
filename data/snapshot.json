@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-11T11:44:51.858495+00:00",
+  "generatedAt": "2026-12-11T11:52:35.768175+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "67748ea74a68f2b0c410caade44fd0f221459d96",
+  "sourceCommit": "a0d0a1f0dc1b857671a91f318a7db5282d1cf5ce",
   "progress": 96.73,
   "developmentProgress": 96.73,
-  "manualAcceptanceProgress": 15.38,
+  "manualAcceptanceProgress": 16.67,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 36,
-    "requirements_not_run": 198,
-    "requirements_partial": 36,
+    "requirements_with_recorded_result": 39,
+    "requirements_not_run": 195,
+    "requirements_partial": 39,
     "requirements_passed": 0,
     "requirements_failed": 0,
-    "coverage_percent": 15.38,
+    "coverage_percent": 16.67,
     "fully_accepted_percent": 0.0
   },
   "macroareas": [
@@ -22,7 +22,7 @@
       "requirements": 43,
       "weight_percent": 18.38,
       "development_evidence_floor_percent": 100.0,
-      "manual_acceptance_coverage_percent": 16.28,
+      "manual_acceptance_coverage_percent": 18.6,
       "manual_fully_accepted_percent": 0.0,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
@@ -46,7 +46,7 @@
       "requirements": 19,
       "weight_percent": 8.12,
       "development_evidence_floor_percent": 92.11,
-      "manual_acceptance_coverage_percent": 26.32,
+      "manual_acceptance_coverage_percent": 31.58,
       "manual_fully_accepted_percent": 0.0,
       "missing_criteria": 0,
       "unverifiable_criteria": 4,
@@ -70,7 +70,7 @@
       "requirements": 17,
       "weight_percent": 7.26,
       "development_evidence_floor_percent": 97.06,
-      "manual_acceptance_coverage_percent": 35.29,
+      "manual_acceptance_coverage_percent": 41.18,
       "manual_fully_accepted_percent": 0.0,
       "missing_criteria": 0,
       "unverifiable_criteria": 1,
@@ -129,7 +129,7 @@
   "progressBasis": "Criterion-based evidence floor with equal weight per in-scope requirement; unverifiable and unassessed criteria count as zero. Manual acceptance is calculated independently from REQUIREMENTS_STATUS.csv.",
   "counts": {
     "requirements": 269,
-    "prOpen": 1,
+    "prOpen": 0,
     "issuesOpen": 3,
     "p0": 0,
     "p1": 1
@@ -139,10 +139,10 @@
       "number": 1394,
       "title": "docs: registra il collaudo manuale del quiz a tempo",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1394",
-      "status": "open",
+      "status": "merged",
       "draft": false,
-      "updated": "2026-12-11T11:44:42Z",
-      "mergedAt": null,
+      "updated": "2026-12-11T11:52:07Z",
+      "mergedAt": "2026-12-11T11:52:04Z",
       "labels": [
         "documentation",
         "P2"
@@ -150,8 +150,8 @@
       "milestone": "1.0.0",
       "headSha": "504b9a85ee46d0973c7d637baf4de572e56617f2",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
+        "status": "completed",
+        "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48775917471"
       }
     },
@@ -1700,25 +1700,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1296,
-      "title": "Complete CFG-05 and CFG-06 release completeness reconciliation",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1296",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-06T17:48:11Z",
-      "mergedAt": "2026-12-06T17:47:29Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "41ce24b999120472ffa7fb96549586dc6fd7e6c9",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -2143,13 +2124,109 @@
         },
         "result": "passed",
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#percorsi-formativi-categorie-native-riservatezza-e-progressi"
+      },
+      {
+        "id": "QA-QUIZ-07418-BANK",
+        "requirement_ids": [
+          "QUI-02"
+        ],
+        "title": "Creazione, categoria e duplicazione in banca domande",
+        "evidence_note": "Categoria Joomla dedicata; domanda a scelta singola con due opzioni e spiegazione, pubblicata e ritrovata in elenco. Duplicate crea un record distinto in bozza senza mutare l’originale collegato al quiz. Cancellazione non eseguita.",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "result": "passed",
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#quiz-valutato-e-banca-domande"
+      },
+      {
+        "id": "QA-QUIZ-07418-PUBLICATION",
+        "requirement_ids": [
+          "AUT-04",
+          "DOC-03"
+        ],
+        "title": "Pubblicazione di un quiz in una nuova versione del programma",
+        "evidence_note": "Quiz obbligatorio con introduzione e revisione v1 della domanda. La versione di lavoro passa da V2 Draft a V2 Published previa schermata di impatto e conferma; il nuovo iscritto apre la versione con il quiz. Non verificata la conservazione di tentativi di iscritti preesistenti in questo caso.",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "result": "passed",
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#quiz-valutato-e-banca-domande"
+      },
+      {
+        "id": "QA-QUIZ-07418-SAVE-RESUME",
+        "requirement_ids": [
+          "SCR-07",
+          "STA-01",
+          "DOC-03"
+        ],
+        "title": "Salvataggio confermato, ricarica e tentativo invariato",
+        "evidence_note": "La pagina introduttiva mostra 0/3 senza consumare un tentativo. Dopo Start a new attempt appare 1/3; Save answers conferma il salvataggio. La ricarica ripristina la risposta nello stesso tentativo e conserva lo stesso istante di scadenza UTC. Non provati errore di rete o cambio di fuso.",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "result": "passed",
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#quiz-valutato-e-banca-domande"
+      },
+      {
+        "id": "QA-QUIZ-07418-FAIL",
+        "requirement_ids": [
+          "PRO-02",
+          "DOC-03"
+        ],
+        "title": "Risposta errata, feedback differito e progresso non concluso",
+        "evidence_note": "Il primo tentativo dà Not passed: 0/1, feedback non disponibile e un nuovo tentativo è consentito. Tornando all’aula, il progresso resta al 50%.",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "result": "passed",
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#quiz-valutato-e-banca-domande"
+      },
+      {
+        "id": "QA-QUIZ-07418-TIMED-PASS",
+        "requirement_ids": [
+          "STA-01",
+          "PRO-02",
+          "DOC-03"
+        ],
+        "title": "Chiusura a scadenza e feedback dopo il superamento",
+        "evidence_note": "Secondo tentativo: salvata la risposta corretta. Senza consegna manuale, alla scadenza risulta superato con 1/1; la correzione è disponibile e il corso arriva al 100%. Prova con la pagina aperta; non attesta l’elaborazione del task Scheduler.",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "result": "passed",
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#quiz-valutato-e-banca-domande"
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.18-dev",
-    "createdAt": "2026-12-11T11:43:13Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48774747978/artifacts/16517699569"
+    "createdAt": "2026-12-11T11:51:50Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48775917471/artifacts/16519201995"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
