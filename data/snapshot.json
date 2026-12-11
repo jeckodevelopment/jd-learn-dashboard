@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-11T14:50:49.451930+00:00",
+  "generatedAt": "2026-12-11T14:58:41.864227+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "579254e894ca2777aa14c2def48e48c4a024bbac",
+  "sourceCommit": "d6d614985c29eaf61183e32b24c0461819389402",
   "progress": 96.73,
   "developmentProgress": 96.73,
-  "manualAcceptanceProgress": 24.79,
+  "manualAcceptanceProgress": 25.21,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 58,
-    "requirements_not_run": 176,
-    "requirements_partial": 46,
+    "requirements_with_recorded_result": 59,
+    "requirements_not_run": 175,
+    "requirements_partial": 47,
     "requirements_passed": 12,
     "requirements_failed": 0,
-    "coverage_percent": 24.79,
+    "coverage_percent": 25.21,
     "fully_accepted_percent": 5.13
   },
   "macroareas": [
@@ -34,7 +34,7 @@
       "requirements": 20,
       "weight_percent": 8.55,
       "development_evidence_floor_percent": 98.33,
-      "manual_acceptance_coverage_percent": 35.0,
+      "manual_acceptance_coverage_percent": 40.0,
       "manual_fully_accepted_percent": 10.0,
       "missing_criteria": 0,
       "unverifiable_criteria": 1,
@@ -129,20 +129,80 @@
   "progressBasis": "Criterion-based evidence floor with equal weight per in-scope requirement; unverifiable and unassessed criteria count as zero. Manual acceptance is calculated independently from REQUIREMENTS_STATUS.csv.",
   "counts": {
     "requirements": 269,
-    "prOpen": 2,
+    "prOpen": 3,
     "issuesOpen": 5,
     "p0": 0,
     "p1": 2
   },
   "prs": [
     {
+      "number": 1411,
+      "title": "Registra Smart Search e l’anomalia alla prima pubblicazione",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1411",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-12-11T14:58:24Z",
+      "mergedAt": null,
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "fbdf5f5291fd3a822f52fb4d2c7417cfc2224df4",
+      "ci": {
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48808196455"
+      }
+    },
+    {
+      "number": 1412,
+      "title": "Registra workflow, cronologia editoriale e singola categoria",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1412",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-11T14:58:23Z",
+      "mergedAt": null,
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "f48ed5717baf53d5cb5f7cf0afd8917f2066b6e8",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48806875166"
+      }
+    },
+    {
+      "number": 1413,
+      "title": "Registra archiviazione e cestino corsi nel collaudo Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1413",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-11T14:58:06Z",
+      "mergedAt": null,
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "ce65d5912bfe30a52a9caf02ca2762661744d64c",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48808150534"
+      }
+    },
+    {
       "number": 1410,
       "title": "Registra i collaudi sul ciclo di vita dei docenti",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1410",
-      "status": "open",
+      "status": "merged",
       "draft": false,
-      "updated": "2026-12-11T14:50:26Z",
-      "mergedAt": null,
+      "updated": "2026-12-11T14:58:18Z",
+      "mergedAt": "2026-12-11T14:58:15Z",
       "labels": [
         "documentation",
         "P2"
@@ -150,29 +210,9 @@
       "milestone": "1.0.0",
       "headSha": "a0140eba91e087f53088bbf709b3aecb3ec87279",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48806731949"
-      }
-    },
-    {
-      "number": 1411,
-      "title": "Registra Smart Search e l’anomalia alla prima pubblicazione",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1411",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-11T14:50:24Z",
-      "mergedAt": null,
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "f98bf47115d54398105962af92f44a9c03a2ff67",
-      "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48806055800"
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48806731949"
       }
     },
     {
@@ -330,9 +370,9 @@
       "milestone": "1.0.0",
       "headSha": "9ea6eee7df44126e7d9f2669dad84e239517c44b",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48792973770"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1732,25 +1772,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1318,
-      "title": "Visual-05: complete native quiz presentation and UI-17 reconciliation",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1318",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-07T02:49:14Z",
-      "mergedAt": "2026-12-07T02:49:12Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "e3962117b4cb5e34b8a8107b66d535130bea0dfb",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -2899,13 +2920,49 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#quiz-aperto-durante-la-sospensione-dellerogazione",
         "evidence_note": "Con il quiz già aperto, la sospensione dell’erogazione respinge la modifica dalla pagina già aperta; non si perde la risposta già salvata. Primo ripristino prima del termine: stesso tentativo e scadenza UTC. Seconda sospensione fino oltre la scadenza: dopo ripristino il tentativo è Expired, 1/1 sull’ultima risposta confermata. I tentativi precedenti restano nello storico. Non provati tentativi senza timer, revoca del gruppo Joomla durante video o combinazioni con terze parti."
+      },
+      {
+        "id": "QA-LCM-07418-TEACHER-REFERENCES",
+        "requirement_ids": [
+          "LCM-04"
+        ],
+        "title": "Docenti: ripristino conservativo, blocco delle dipendenze e rimozione senza riferimenti",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#ciclo-di-vita-e-assegnazioni-docente",
+        "evidence_note": "Il profilo assegnato, cestinato, non è più visibile sul frontend. La cancellazione è rifiutata con due corsi collegati e nuovamente rifiutata con zero assegnazioni correnti dopo sostituzione temporanea, mantenendo le versioni storiche. Dopo Restore il profilo resta non pubblicato e non raggiungibile; con Publish riappaiono le stesse due associazioni. Un altro profilo sintetico senza dipendenze viene eliminato dal cestino. Nessun account Joomla eliminato; audit delle estensioni esterne e ruoli limitati non attestato."
+      },
+      {
+        "id": "QA-TEACHER-07418-LAST-ASSIGNMENT",
+        "requirement_ids": [
+          "CORE-20"
+        ],
+        "title": "Il corso non conserva la rimozione dell’ultimo docente dal selettore",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#ciclo-di-vita-e-assegnazioni-docente",
+        "evidence_note": "In una scheda con un solo docente, Remove item toglie la selezione sul form. Save & Close conferma Course saved. Riaprendo, il medesimo docente è ancora selezionato. Sostituire con un altro docente e salvare funziona. Ripristinate entrambe le assegnazioni originali."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.18-dev",
-    "createdAt": "2026-12-11T14:47:56Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48805068964/artifacts/16534507405"
+    "createdAt": "2026-12-11T14:56:34Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48806731949/artifacts/16531954723"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
