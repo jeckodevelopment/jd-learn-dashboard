@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-11T13:55:43.900876+00:00",
+  "generatedAt": "2026-12-11T14:12:06.671828+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "b47a8a2910e6fd20fcb386f92402f80332dd5935",
+  "sourceCommit": "39811d3c7ea76d5097473c36731692fa55554b2d",
   "progress": 96.73,
   "developmentProgress": 96.73,
-  "manualAcceptanceProgress": 20.09,
+  "manualAcceptanceProgress": 21.37,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 47,
-    "requirements_not_run": 187,
-    "requirements_partial": 40,
+    "requirements_with_recorded_result": 50,
+    "requirements_not_run": 184,
+    "requirements_partial": 43,
     "requirements_passed": 7,
     "requirements_failed": 0,
-    "coverage_percent": 20.09,
+    "coverage_percent": 21.37,
     "fully_accepted_percent": 2.99
   },
   "macroareas": [
@@ -70,7 +70,7 @@
       "requirements": 17,
       "weight_percent": 7.26,
       "development_evidence_floor_percent": 97.06,
-      "manual_acceptance_coverage_percent": 41.18,
+      "manual_acceptance_coverage_percent": 58.82,
       "manual_fully_accepted_percent": 0.0,
       "missing_criteria": 0,
       "unverifiable_criteria": 1,
@@ -129,12 +129,52 @@
   "progressBasis": "Criterion-based evidence floor with equal weight per in-scope requirement; unverifiable and unassessed criteria count as zero. Manual acceptance is calculated independently from REQUIREMENTS_STATUS.csv.",
   "counts": {
     "requirements": 269,
-    "prOpen": 0,
+    "prOpen": 1,
     "issuesOpen": 5,
     "p0": 0,
     "p1": 2
   },
   "prs": [
+    {
+      "number": 1406,
+      "title": "Accetta PBASE-01 e STA-01 su Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1406",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-12-11T14:11:50Z",
+      "mergedAt": null,
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "0ac638eb94d7e18527902a70c791c82eed681276",
+      "ci": {
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48799755945"
+      }
+    },
+    {
+      "number": 1405,
+      "title": "Registra il collaudo dei materiali riservati",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1405",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-11T14:11:45Z",
+      "mergedAt": "2026-12-11T14:11:41Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "d3fda1345de067d74251c86233c1e4f934cb13d4",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48798217458"
+      }
+    },
     {
       "number": 1404,
       "title": "Accetta UI-12: anteprima pubblica di sola lettura",
@@ -330,9 +370,9 @@
       "milestone": "1.0.0",
       "headSha": "2fe2559029130cf6c0444d2d13eb09041bae179d",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48774747978"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -350,9 +390,9 @@
       "milestone": "1.0.0",
       "headSha": "5f4300c04a683a82c09d7fda7fcf31e0fe05cc05",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48772374698"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1687,25 +1727,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1312,
-      "title": "Visual-01: design system condiviso per il frontend nativo",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1312",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-06T22:06:00Z",
-      "mergedAt": "2026-12-06T22:05:58Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "8a79af96a8d7a258bf331687116b05206a0725ce",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -2615,13 +2636,51 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#accettazione-ui-12-nel-perimetro-100",
         "evidence_note": "Titolo della lezione e del corso, profilo docente pubblico e avviso neutro, nessuna durata inventata. Corpo lezione condiviso, senza player o iframe, form o barra progresso. L’ospite scarica il solo file della lezione esplicitamente autorizzato con consegna PHP attiva; allegato riservato e allegato pubblico di corso non compaiono nella lezione. Ritorno alla scheda verificato, registro iscritti vuoto; impostazione PHP ripristinata."
+      },
+      {
+        "id": "QA-MAT-07418-PROTECTED-DELIVERY",
+        "requirement_ids": [
+          "MAT-04",
+          "MAT-05",
+          "ISC-07"
+        ],
+        "title": "Download riservato: iscritto, ospite, sospensione e riattivazione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#materiali-riservati-download-e-progresso",
+        "evidence_note": "Con consegna PHP attiva, il file riservato della lezione è scaricabile per l’iscritto. Lo stesso link, dopo logout, dà 401. Nella stessa sessione autenticata, sospensione del solo discente: 403; riattivazione: lo stesso link scarica di nuovo, senza nuovo login. Ripristinata la configurazione PHP iniziale. Non copre Range, intestazioni, file grandi, tutte le combinazioni di prerequisiti, né revoca in video o quiz."
+      },
+      {
+        "id": "QA-MAT-07418-NO-IMPLICIT-CREDIT",
+        "requirement_ids": [
+          "MAT-07"
+        ],
+        "title": "Allegato opzionale senza completamento implicito",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#materiali-riservati-download-e-progresso",
+        "evidence_note": "I download del materiale della lezione non cambiano la percentuale, 0% anche dopo ricarica. Solo Mark lesson as completed porta al 50%; l’altra lezione obbligatoria ancora non disponibile resta bloccata. Non provati comportamento della lezione di tipo documento e retention dei log."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.18-dev",
-    "createdAt": "2026-12-11T13:54:48Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48795713401/artifacts/16528437428"
+    "createdAt": "2026-12-11T14:10:57Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48798217458/artifacts/16528687793"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
