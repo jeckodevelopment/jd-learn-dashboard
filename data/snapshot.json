@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-11T15:27:31.210723+00:00",
+  "generatedAt": "2026-12-11T16:08:53.568145+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "79debaf9fb91ee826246b2b721e0d12e4004d360",
+  "sourceCommit": "db47371106be68ca4b7e608a3f31e84e531cf9ac",
   "progress": 96.73,
   "developmentProgress": 96.73,
-  "manualAcceptanceProgress": 27.78,
+  "manualAcceptanceProgress": 29.49,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 65,
-    "requirements_not_run": 169,
-    "requirements_partial": 53,
+    "requirements_with_recorded_result": 69,
+    "requirements_not_run": 165,
+    "requirements_partial": 57,
     "requirements_passed": 12,
     "requirements_failed": 0,
-    "coverage_percent": 27.78,
+    "coverage_percent": 29.49,
     "fully_accepted_percent": 5.13
   },
   "macroareas": [
@@ -22,7 +22,7 @@
       "requirements": 43,
       "weight_percent": 18.38,
       "development_evidence_floor_percent": 100.0,
-      "manual_acceptance_coverage_percent": 34.88,
+      "manual_acceptance_coverage_percent": 37.21,
       "manual_fully_accepted_percent": 9.3,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
@@ -94,7 +94,7 @@
       "requirements": 38,
       "weight_percent": 16.24,
       "development_evidence_floor_percent": 100.0,
-      "manual_acceptance_coverage_percent": 28.95,
+      "manual_acceptance_coverage_percent": 36.84,
       "manual_fully_accepted_percent": 0.0,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
@@ -136,23 +136,43 @@
   },
   "prs": [
     {
-      "number": 1414,
-      "title": "Registra il collaudo di tag, campi nativi e metadati Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1414",
+      "number": 1415,
+      "title": "Registra collaudi Joomla su docenti e navigazione categorie",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1415",
       "status": "open",
       "draft": true,
-      "updated": "2026-12-11T15:27:05Z",
+      "updated": "2026-12-11T16:08:29Z",
       "mergedAt": null,
       "labels": [
         "documentation",
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "67847f8af065c94c4a3cd65275303af2f842ce1d",
+      "headSha": "029570590fa9fc0c66c3c05ed1f84996272e1bd4",
       "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
+        "status": "completed",
+        "conclusion": "failure",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48820324262"
+      }
+    },
+    {
+      "number": 1414,
+      "title": "Registra il collaudo di tag, campi nativi e metadati Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1414",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-11T16:08:30Z",
+      "mergedAt": "2026-12-11T16:08:27Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "f130ac0df5aef8dcc297fa8149f9faa49150b294",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48819436408"
       }
     },
     {
@@ -290,9 +310,9 @@
       "milestone": "1.0.0",
       "headSha": "d181048cedd9d379e61bc1ea7d4385e78f2ad78b",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48801470429"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1716,25 +1736,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1322,
-      "title": "Visual-09: responsive, accessibilità e regressioni frontend UI-27",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1322",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-07T16:41:49Z",
-      "mergedAt": "2026-12-07T16:40:56Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "353f22575ca60d3da5840c70a6acab154033b3f9",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -3118,13 +3119,175 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#registro-azioni-nativo-joomla",
         "evidence_note": "Con JD Learn - Action Log attivo, User Actions Log filtrato per estensione mostra pubblicazione, invio in revisione, ritorno a bozza, archivio e ripristino. Le righe di transizione riportano corso, versione, workflow, autore amministrativo e data, senza contenuti didattici, risposte o dati del discente. Disabilitato solo il plugin JD Learn, una coppia archivio/ripristino riesce e dopo riattivazione il filtro mostra ancora le otto righe precedenti per la fixture, senza recupero retroattivo. Con plugin riattivato, un’altra coppia aggiunge esattamente due righe, una per transizione. Non attestati upgrade, traduzione italiana, ACL ridotte o l’intera correlazione con l’audit transazionale."
+      },
+      {
+        "id": "QA-CORE-07418-NATIVE-TAG-MAPPING",
+        "requirement_ids": [
+          "CORE-09"
+        ],
+        "title": "Tag Joomla: profili, percorsi e risultati",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#tag-nativi-docenti-percorsi-e-editor-corso",
+        "evidence_note": "Due tag Joomla permangono dopo salvataggio nei form docente e percorso. Una voce Tagged Items per il tag pubblico mostra entrambe le schede e i link aprono i rispettivi dettagli. La rinomina del tag conserva entrambe le associazioni. Dopo la rimozione del tag da un solo percorso, il risultato del docente rimane e quello del percorso scompare. Variando il livello del tag, la voce menu mantenuta Public continua a mostrare le due entità già pubbliche; il collaudo non attesta che una voce pubblica erediti automaticamente il livello del tag. Non provata eliminazione permanente."
+      },
+      {
+        "id": "QA-CORE-07418-COURSE-TAGS-EDITOR",
+        "requirement_ids": [
+          "CORE-09"
+        ],
+        "title": "Il campo tag non è utilizzabile nel form del corso",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#tag-nativi-docenti-percorsi-e-editor-corso",
+        "evidence_note": "Sono disponibili tag nativi pubblicati e selezionabili in docente e percorso, ma nelle schede dell’editor di un corso pubblicato non compare un selettore Tags. Il form XML dichiara il campo, ma il layout della candidata non lo espone. Atteso: l’autore può assegnare e rimuovere tag nativi da un corso, senza dover usare operazioni fuori dal suo editor."
+      },
+      {
+        "id": "QA-CORE-07418-NATIVE-FIELDS",
+        "requirement_ids": [
+          "CORE-10"
+        ],
+        "title": "Campi Joomla: corso, docente e valore didattico assegnato",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#campi-personalizzati-contenuti-e-versione-didattica",
+        "evidence_note": "Il gestore nativo espone i tre contesti. Il campo testo corso è assegnato alla sua categoria, resta nell’editor dopo salvataggio e compare nella scheda. Cambiandolo a Registered il valore scompare per l’ospite e resta visibile al discente autenticato. Il campo testo del docente è salvato e reso nella sua scheda. Un valore di lezione aggiunto nella V4 è visibile al nuovo iscritto a 0%; il primo discente mantiene V3 al 100% e non vede il valore nuovo."
+      },
+      {
+        "id": "QA-CORE-07418-LESSON-FIELD-ACCESS-SNAPSHOT",
+        "requirement_ids": [
+          "CORE-10"
+        ],
+        "title": "La modifica della definizione di accesso non cambia subito una lezione pubblicata",
+        "result": "blocked",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#campi-personalizzati-contenuti-e-versione-didattica",
+        "evidence_note": "Per il campo della lezione V4, cambiare nel gestore Joomla l’accesso da Public a Special non modifica la resa della versione già assegnata al discente Registered. Il livello Special è confermato nel gestore. La candidata conserva i metadati didattici della versione pubblicata: chiarire se la ridefinizione dell’accesso al campo debba valere immediatamente oppure per una nuova pubblicazione. Ripristinata la configurazione iniziale. Non provati ruoli di authoring ridotti, due lingue effettive, rimozione di gruppi dal discente o diversi tipi di campo."
+      },
+      {
+        "id": "QA-CAT-07418-SEO-METADATA",
+        "requirement_ids": [
+          "CAT-04"
+        ],
+        "title": "Titolo, descrizione e immagine social secondo l’accesso",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#metadati-seo-pubblici-e-route-canonical",
+        "evidence_note": "Una scheda con visibilità e contenuto pubblici emette canonical, titolo browser personalizzato, descrizione, og:title, og:description e og:image con immagine locale. Con contenuto limitato a Registered ma promozione pubblica non emette canonical né Open Graph e presenta noindex, nofollow. Aula e My certificates, aperte come discente, hanno lo stesso robots e non espongono metadata di condivisione. Verificato HTML, non tutte le intestazioni HTTP o le lingue."
+      },
+      {
+        "id": "QA-CAT-07418-SEO-CANONICAL-ROUTES",
+        "requirement_ids": [
+          "CAT-04"
+        ],
+        "title": "La stessa scheda emette canonical differenti da due menu",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#metadati-seo-pubblici-e-route-canonical",
+        "evidence_note": "Accesso alla stessa scheda pubblica da una voce Course Catalog e da una voce Course category. Entrambe mostrano titolo e scheda corretti, ma la canonical segue il rispettivo Itemid producendo due URL canonici distinti. Da verificare un’unica destinazione canonica coerente, senza alterare identità e breadcrumb delle voci."
+      },
+      {
+        "id": "QA-CORE-07418-FINDER-RESTORED-SCHEDULE",
+        "requirement_ids": [
+          "CORE-14"
+        ],
+        "title": "Corso pubblico ripristinato dopo archivio non indicizzato",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#metadati-seo-pubblici-e-route-canonical",
+        "evidence_note": "Dopo il ripristino dall’archivio il corso torna pubblicato e accessibile, ma la ricerca nativa non lo trova. Il form Joomla mostra un inizio pubblicazione generato dopo l’operazione, benché fosse precedentemente vuoto. Questo conferma il rilievo sulla data iniziale anche per il percorso di ripristino; non rende automaticamente indicizzabili le finestre future o scadute."
+      },
+      {
+        "id": "QA-CORE-07418-CONTENT-PREPARE",
+        "requirement_ids": [
+          "CORE-11"
+        ],
+        "title": "Plugin Joomla per contenuti: corso, categoria, percorso e corpo della lezione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#contenuto-editoriale-preparato-da-joomla",
+        "evidence_note": "Un modulo Custom sintetico inserito con il plugin nativo Load Modules è reso come testo nelle descrizioni del corso, della categoria e del percorso e nel corpo di una lezione pubblicata. Nell’ultima prova il marcatore è confermato nel testo salvato prima della pubblicazione; un nuovo iscritto apre la versione e vede il contenuto del modulo. L’ospite che apre il medesimo URL aula riceve 401, senza testo della lezione né del modulo. Restano distinti l’anteprima pubblica, la biografia docente e i campi Editor/trascrizioni, ruoli e altri plugin."
+      },
+      {
+        "id": "QA-UI-07418-CATEGORY-COVER-STYLE",
+        "requirement_ids": [
+          "UI-21"
+        ],
+        "title": "Copertina categoria e resa con stile Cassiopeia derivato",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#categoria-copertina-e-stile-alternativo",
+        "evidence_note": "Copertina locale scelta nel Media Manager, con testo alternativo esplicito. L’immagine si carica e usa object-fit: contain sia in Cassiopeia standard sia con lo stile derivato Cassiopeia Extended. Quest’ultimo mantiene intestazione, descrizione preparata e card dei corsi. Ripristinato il template predefinito della sola voce sintetica. Non si tratta di un template indipendente; paginazione su più pagine e altre viewport non attestate."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.18-dev",
-    "createdAt": "2026-12-11T15:25:36Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48811892971/artifacts/16537942025"
+    "createdAt": "2026-12-11T16:04:21Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48819436408/artifacts/16542395632"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

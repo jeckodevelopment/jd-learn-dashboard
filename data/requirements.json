@@ -37,10 +37,10 @@
     "area": "CAT",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "162;204;207;208;482;520;522;524;526;528;905;907;908",
     "todo": "Nessuno nel perimetro implementativo core CAT-04 1.0.0: 5/5 criteri implemented. Le verifiche manuali di combinazioni menu, lingue, breadcrumb e risultati Finder sono separate.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-69; AC-85; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Alias/canonical/social SEO completi e collaudo interattivo del Finder previsto in IMP-07.",
+    "tests": "Provati HTML e metadati social, robots delle aree personali e rimozione SEO per contenuto riservato. Allineare il canonical tra voci e ricollaudare intestazioni, lingue, breadcrumb e tutte le combinazioni AC-69/85.",
     "criteria": "Ricerca Joomla e SEO.  Voci di menu, URL leggibili, metadati, immagini social per schede pubbliche; integrazione Smart Search. Area personale, risultati e contenuti protetti esclusi dall'indicizzazione. Il motore di ricerca applica gli stessi vincoli di accesso della navigazione"
   },
   {
@@ -895,10 +895,10 @@
     "area": "CORE",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "222;1040;1081",
     "todo": "Nessuno nel perimetro core di registrazione/esposizione dei tag per le entità editoriali previste: corsi, docenti e percorsi. Ricerca/ACL sul sito installato e accettazione Joomla sono verifiche manuali.",
-    "tests": "Eseguire AC-19 e AC-64 in Joomla: assegnare, rimuovere e riassegnare tag su corso, docente e percorso; verificare ricerca tag, ACL, lingua e visibilità dopo upgrade. Stato collaudo manuale: In attesa.",
+    "tests": "AC-19 e AC-64: provati assegnazione, rinomina e scollegamento selettivo su docente e percorso. Ripristinare il campo tag nell’editor corso, verificare gli equivalenti flussi corso, l’eliminazione del tag e le regole di visibilità con configurazione menu coerente.",
     "criteria": "Associazione nativa tag Joomla ai corsi; le altre entità editoriali restano fuori da questa PR."
   },
   {
@@ -906,10 +906,10 @@
     "area": "CORE",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "60;65;93;104;169;183;192;266;378;1036;1069;1073;1086;1111;1157;1176;1180;1324",
     "todo": "Nessuno: nessun residuo software nel perimetro nativo CORE-10 1.0.0. La gestione dei valori usa i form/plugin/layout Joomla e rispetta permessi, lingua, livello di accesso e snapshot didattico. Restano solo verifiche sul sito reale; non si presume l’accettazione di ogni plugin di terze parti.",
-    "tests": "Eseguire e registrare AC-19; AC-65; AC-122; AC-123; AC-129 secondo docs/QA_TESTBOOK.md: gruppi, ruoli/editor, lingue IT/EN, campi Public/Registered, accesso nativo com_fields, pubblicazione/snapshot e ripristino Content History per corso/docente/percorso. Nessun esito manuale è stato attribuito.",
+    "tests": "Eseguire e registrare AC-19; AC-65; AC-122; AC-123; AC-129 secondo docs/QA_TESTBOOK.md: gruppi, ruoli/editor, lingue IT/EN, campi Public/Registered, accesso nativo com_fields, pubblicazione/snapshot e ripristino Content History per corso/docente/percorso. Nessun esito manuale è stato attribuito. Provati campo testo nei tre contesti, ACL della scheda e valore didattico assegnato. Chiarire l’effetto della ridefinizione del livello sui campi lezione già pubblicati; non attestati ruoli limitati, due lingue, gruppi e tutti i tipi di campo.",
     "criteria": "Campi personalizzati / com_fields;  Campi e gruppi di campi nativi per corsi, lezioni e profili docente, con lingua, accesso, permessi e resa nei layout; categorie solo nei contesti pertinenti. La segreteria può configurare campi di presentazione, email pubblica, riferimenti e altri dati senza codice o schema proprietario. Docente e segreteria modificano i valori secondo le ACL Joomla; l’email dell’account non viene pubblicata automaticamente. Dalle aree backend di corsi e lezioni è disponibile l’accesso alla vista nativa com_fields del contesto corretto."
   },
   {
@@ -917,10 +917,10 @@
     "area": "CORE",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "183;1036;1104;1106;1109;1118;1127;1128;1131;1148;1150;1324",
     "todo": "Nessuno: nessun contesto software documentato CORE-11 resta escluso dalla matrice 1.0.0. L’accettazione manuale di AC-66 con plugin content reali e ruoli/installazioni Joomla differenti resta distinta.",
-    "tests": "Eseguire e registrare AC-66 su Joomla con plugin content installati: markup sicuro e attivo, corso/docente/categoria/percorso, preview non disponibile, iscritti e lezioni bloccate da prerequisiti/calendario. Verificare che nessun dato dello studente venga passato ai plugin. Accettazione manuale in attesa.",
+    "tests": "Provata la resa Load Modules su descrizioni corso, categoria, percorso e corpo della lezione, senza contenuto nell’aula di un ospite. Restano biografia docente, anteprima, campi Editor, trascrizioni, ruoli e altre configurazioni di plugin.",
     "criteria": "Editor e content plugin; Editor selezionato in Joomla; applicare gli eventi di preparazione contenuto nei contesti documentati, rispettando filtri e autorizzazioni"
   },
   {
@@ -953,7 +953,7 @@
     "manual": "Parziale",
     "prs": "204;1034;1036;1037;1099;1325",
     "todo": "Nessuno nel perimetro software approvato 1.0.0; l’accettazione manuale Smart Search/plug-in reali resta separata. I residui SEO sono tracciati in CAT-04 e non appartengono a CORE-14.",
-    "tests": "AC-41/69: restano da verificare la separazione fra due lingue realmente attive e la rimozione dell’entità corso, distinti dalla ricostruzione selettiva e dallo stato della categoria già verificati. Correggere e ricollaudare l’assenza dall’indice alla prima pubblicazione immediata. Non accettato integralmente.",
+    "tests": "AC-41/69: restano da verificare la separazione fra due lingue realmente attive e la rimozione dell’entità corso, distinti dalla ricostruzione selettiva e dallo stato della categoria già verificati. Correggere e ricollaudare l’assenza dall’indice alla prima pubblicazione immediata. Non accettato integralmente. Ripetere il collaudo dopo il ripristino dall’archivio, che riassegna una data iniziale e lascia la scheda pubblica fuori dall’indice.",
     "criteria": "Smart Search / com_finder; Plugin Finder, contesti e aggiornamento dell'indice su modifica/stato/accesso/lingua; indicizzare solo schede o parti di contenuto autorizzate"
   },
   {
@@ -2889,7 +2889,7 @@
     "manual": "Parziale",
     "prs": "1319",
     "todo": "Nessuno nel perimetro software approvato del candidato; CI richiesta prima del merge.",
-    "tests": "Eseguire AC-148 e registrare esito Joomla separatamente. Nel template standard sono provati intestazione, descrizione condizionale, visibilità ospite, sezioni indipendenti e stato vuoto; restano cover, paginazione oltre una pagina, secondo template e viewport.",
+    "tests": "AC-148: provati titolo, descrizione, copertina e testo alternativo, sezioni separate, stato vuoto e ACL con Cassiopeia e resa con stile derivato. Restano paginazione su più pagine, template indipendente e più viewport.",
     "criteria": "Singola categoria. Intestazione, cover integra e descrizione condizionale. Sottocategorie compatte e catalogo con card condivise. Parametri e paginazioni supportati, sezioni indipendenti e stati vuoti; ACL preservate."
   },
   {
