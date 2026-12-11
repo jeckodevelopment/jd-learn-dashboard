@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-11T20:56:20.127134+00:00",
+  "generatedAt": "2026-12-11T21:15:18.526004+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "9a1e3e93ddfc1a7cc0b0688b5b4d6c20a8518a75",
+  "sourceCommit": "a760427c6b53ba8634bb99d9d137e0c1329fc05d",
   "progress": 97.07,
   "developmentProgress": 97.07,
   "manualAcceptanceProgress": 39.32,
@@ -135,6 +135,26 @@
     "p1": 2
   },
   "prs": [
+    {
+      "number": 1445,
+      "title": "Registra gli esiti di spostamento tra moduli [DAT-02]",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1445",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-11T21:14:55Z",
+      "mergedAt": "2026-12-11T21:14:52Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "093bc07cd80ef3fc902826fd547e9f7501359d39",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48874073959"
+      }
+    },
     {
       "number": 1444,
       "title": "Registra il collaudo della scheda corso [SCR-03]",
@@ -1702,25 +1722,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "f33c4f14eb7ea931686301ee6d7284ba26476e1b",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1336,
-      "title": "test(PVD-04/05/06): reconcile provider authorisation, failure and compatibility",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1336",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-08T16:09:42Z",
-      "mergedAt": "2026-12-08T16:08:39Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "97190c5084b9c8bed1839bcc6c6eca78f9a4077e",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -4006,13 +4007,31 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#scheda-corso-programma-e-profilo-docente",
         "evidence_note": "Su Joomla 6.2.2 un Registered senza iscrizione apre la scheda pubblicata e vede presentazione, obiettivi, destinatari, prerequisito dichiarato, livello intermedio e durata editoriale di 47 minuti. Nel programma vede modulo e titolo della lezione di testo obbligatoria, senza link alla lezione né corpo. La scheda espone le regole di completamento e segnala che l’edizione non prevede attestato, senza azioni di rilascio. Il link al docente Public apre il profilo con biografia. Impostando temporaneamente il docente a Special, nome e link scompaiono per il Registered mentre la scheda del corso resta visibile; al ripristino Public il link ricompare. Non provati attestato abilitato, media o allegati riservati, né tutte le modalità d’iscrizione. L’evidenza è parziale."
+      },
+      {
+        "id": "QA-DAT-07418-CROSS-MODULE",
+        "requirement_ids": [
+          "DAT-02"
+        ],
+        "title": "Spostamento e dipendenze tra moduli",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#spostamento-e-dipendenze-tra-moduli",
+        "evidence_note": "Su Joomla 6.2.2, nella bozza sintetica ottenuta per duplicazione, Move to another module propone soltanto i due moduli della bozza. Lo spostamento toglie la lezione dal primo modulo e la inserisce una sola volta nel secondo mantenendo il medesimo identificativo; stato verificato dopo ricarica. Una nuova lezione nel primo modulo può selezionare la lezione del secondo come prerequisito; dopo salvataggio e riapertura rimane selezionata la lezione del duplicato, non l’omonima dell’originale. Il corso sorgente resta pubblicato con un modulo e la sua lezione originaria. Questo esito integra il precedente collaudo di riordino e cicli; DAT-02 resta parziale perché mancano riscontri sulla mancata copia di attestati, tentativi e diritti espliciti da un sorgente che li contiene."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.18-dev",
-    "createdAt": "2026-12-11T20:53:44Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48872473270/artifacts/16569090612"
+    "createdAt": "2026-12-11T21:03:47Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48874073959/artifacts/16569472021"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
