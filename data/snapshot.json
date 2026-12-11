@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-11T20:15:41.750876+00:00",
+  "generatedAt": "2026-12-11T20:35:33.360799+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "ce44cff4af4b6c96903c00d9db354e2a352f2a55",
+  "sourceCommit": "20c236ec2c66c74ca72ca9823b30d0da790a07f1",
   "progress": 97.07,
   "developmentProgress": 97.07,
-  "manualAcceptanceProgress": 36.32,
+  "manualAcceptanceProgress": 38.03,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 85,
-    "requirements_not_run": 149,
-    "requirements_partial": 71,
+    "requirements_with_recorded_result": 89,
+    "requirements_not_run": 145,
+    "requirements_partial": 75,
     "requirements_passed": 14,
     "requirements_failed": 0,
-    "coverage_percent": 36.32,
+    "coverage_percent": 38.03,
     "fully_accepted_percent": 5.98
   },
   "macroareas": [
@@ -82,7 +82,7 @@
       "requirements": 13,
       "weight_percent": 5.56,
       "development_evidence_floor_percent": 96.15,
-      "manual_acceptance_coverage_percent": 15.38,
+      "manual_acceptance_coverage_percent": 38.46,
       "manual_fully_accepted_percent": 0.0,
       "missing_criteria": 0,
       "unverifiable_criteria": 1,
@@ -94,7 +94,7 @@
       "requirements": 38,
       "weight_percent": 16.24,
       "development_evidence_floor_percent": 100.0,
-      "manual_acceptance_coverage_percent": 39.47,
+      "manual_acceptance_coverage_percent": 42.11,
       "manual_fully_accepted_percent": 0.0,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
@@ -135,6 +135,26 @@
     "p1": 2
   },
   "prs": [
+    {
+      "number": 1442,
+      "title": "Registra collaudi Joomla su modelli email e anteprima senza invio",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1442",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-11T20:35:14Z",
+      "mergedAt": "2026-12-11T20:35:11Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "097ffa32166da8c1bcfe092e85845799ea85a86a",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48867268052"
+      }
+    },
     {
       "number": 1441,
       "title": "Registra il collaudo dell’iscrizione esplicita [REL-01, ISC-01]",
@@ -1699,26 +1719,6 @@
       ],
       "milestone": null,
       "headSha": "1f4aa2cc5c5d11338be0b8e618488fca2ff61a9b",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1334,
-      "title": "docs(acl): close ACL-DET-04 implementation evidence",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1334",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-08T14:09:20Z",
-      "mergedAt": "2026-12-08T14:09:18Z",
-      "labels": [
-        "documentation",
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "68b792c141a2816f90f71c03fcdb0e407dd852a2",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -3912,13 +3912,51 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#iscrizione-esclusivamente-amministrativa",
         "evidence_note": "Su Joomla 6.2.2 un account Registered non ancora iscritto apre la scheda del corso pubblicato in modalità Explicit enrolment. La scheda conferma il livello Joomla e dichiara che l’iscrizione automatica non è disponibile; non offre Start né Request enrolment. L’amministratore seleziona il discente in Manual enrollment, controlla il riepilogo di versione ed edizione, compila la motivazione e conferma senza concedere gruppi. Il backend conferma Manual enrollment recorded. Ricaricata la stessa scheda, il discente vede Start, entra in aula allo 0% e completa la lezione di testo; al reload il 100% persiste. Lo storico mostra una sola iscrizione Active per il discente, Completed 100%, con date di avvio e completamento. Invio email disattivato. È un campione di REL-01/criterion_06, non il collaudo di tutte le opzioni disattivate né l’accettazione integrale di REL-01 o ISC-01."
+      },
+      {
+        "id": "QA-MAIL-07418-NATIVE-TEMPLATE",
+        "requirement_ids": [
+          "CORE-18",
+          "MAIL-01"
+        ],
+        "title": "Modello email nativo modificabile",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#modello-email-nativo-modificabile",
+        "evidence_note": "Su Joomla 6.2.2, System → Mail Templates elenca i modelli JD Learn. Enrollment confirmed (en-GB) mostra soggetto, corpo e cinque tag (USER_FULLNAME, COURSE_TITLE, SITE_NAME, COURSE_URL, ENROLLMENT_DATE). Un prefisso sintetico aggiunto al soggetto e salvato resta dopo il reload; il comando Reset To Default Subject seguito dal salvataggio ripristina il testo iniziale, verificato dopo un altro reload. Nessun invio, nessuna prova SMTP, aggiornamento o lingua italiana."
+      },
+      {
+        "id": "QA-MAIL-07418-PARTIAL-PREVIEW",
+        "requirement_ids": [
+          "MAIL-06",
+          "MAIL-08"
+        ],
+        "title": "Anteprima email senza invio",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#anteprima-email-senza-invio",
+        "evidence_note": "Su Joomla 6.2.2, Message learners carica il modello com_jlms.course.message dal sistema Joomla e propone due discenti sintetici con iscrizione Active nel corso. Deselezionando il secondo, Preview and confirmation conta un solo destinatario, risolve COURSE_TITLE nel soggetto e rende il corpo con un destinatario di esempio. La conferma è inizialmente deselezionata; non sono stati premuti i pulsanti di test o di accodamento. Non valutati destinatari fuori corso o sospesi, concorrenza, invio o SMTP."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.18-dev",
-    "createdAt": "2026-12-11T19:53:22Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48861812400/artifacts/16562912030"
+    "createdAt": "2026-12-11T20:23:48Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48867268052/artifacts/16565419452"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
