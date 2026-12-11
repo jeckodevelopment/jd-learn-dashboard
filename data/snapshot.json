@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-11T22:26:34.134800+00:00",
+  "generatedAt": "2026-12-11T22:36:51.952508+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "ae1930db6eb247bef292bf4cfd12df036c61f797",
+  "sourceCommit": "7ca919e870466174ceb795f6931fbb454d28274f",
   "progress": 97.07,
   "developmentProgress": 97.07,
   "manualAcceptanceProgress": 39.32,
   "manualAcceptance": {
     "requirements_with_recorded_result": 92,
     "requirements_not_run": 142,
-    "requirements_partial": 77,
-    "requirements_passed": 15,
+    "requirements_partial": 76,
+    "requirements_passed": 16,
     "requirements_failed": 0,
     "coverage_percent": 39.32,
-    "fully_accepted_percent": 6.41
+    "fully_accepted_percent": 6.84
   },
   "macroareas": [
     {
@@ -47,7 +47,7 @@
       "weight_percent": 8.12,
       "development_evidence_floor_percent": 92.11,
       "manual_acceptance_coverage_percent": 63.16,
-      "manual_fully_accepted_percent": 21.05,
+      "manual_fully_accepted_percent": 26.32,
       "missing_criteria": 0,
       "unverifiable_criteria": 4,
       "unassessed_criteria": 0
@@ -135,6 +135,26 @@
     "p1": 2
   },
   "prs": [
+    {
+      "number": 1448,
+      "title": "docs(qa): accetta ISC-02 nel perimetro 1.0.0",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1448",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-11T22:36:30Z",
+      "mergedAt": "2026-12-11T22:36:28Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "75c9397fbc09b71c408333a502aa22d07f5e8f34",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48889380895"
+      }
+    },
     {
       "number": 1447,
       "title": "docs(qa): registra il collaudo di archivio con quiz aperto",
@@ -1704,25 +1724,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "236cb0eeb97eaa01e76ee836ccc97053cfed5d18",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1339,
-      "title": "SECDEV-04/05 — completamento implementativo sicurezza e richieste",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1339",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-08T19:48:46Z",
-      "mergedAt": "2026-12-08T19:48:43Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "c165a3fa2ee29ae9e88031491df720d45667ad83",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -4080,13 +4081,49 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#operatore-manager-e-accesso-a-jd-learn",
         "evidence_note": "Su Joomla 6.2.2 un account sintetico con il solo gruppo nativo Manager è riuscito ad accedere al backend, ma nel menu Components non aveva la voce JD Learn. Non è stato quindi possibile stabilire una base di accesso per provare la sola transizione Archive con permessi ridotti. Nessuna modifica ai permessi del componente o del gruppo; l’account sintetico è stato bloccato al termine e Joomla mostra Unblock. Il caso è bloccato dalla configurazione del ruolo di prova, non dimostra un difetto o una corretta negazione specifica di Archive."
+      },
+      {
+        "id": "QA-ENROL-07418-COMPLETED-SUSPENSION",
+        "requirement_ids": [
+          "ISC-02"
+        ],
+        "title": "Sospensione di un’iscrizione completata con quiz aperto",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#sospensione-di-uniscrizione-completata-con-quiz-aperto",
+        "evidence_note": "Su Joomla 6.2.2, candidata 0.74.18-dev, un’iscrizione sintetica Active e Completed al 100% aveva un quiz senza timer ancora aperto. L’anteprima di sospensione mostra un tentativo aperto e 3/3 lezioni conservate. Dopo conferma il registro mostra Suspended e Completed al 100%, con stessi ID di iscrizione, versione ed edizione e stessa data di completamento. La riattivazione esplicita riporta la stessa iscrizione a Active, sempre Completed al 100%; lo storico registra una transizione per ciascuna azione. Non ripetuta la verifica dell’accesso dello studente già nel caso QA-ENROL-07418-STATE; non provati annullamento, scadenza, persistenza delle risposte o replay della conferma."
+      },
+      {
+        "id": "QA-ENROL-07418-ISC02-FULL",
+        "requirement_ids": [
+          "ISC-02"
+        ],
+        "title": "Accettazione ISC-02 nel perimetro 1.0.0",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#accettazione-isc-02-nel-perimetro-100",
+        "evidence_note": "Il perimetro 1.0.0 già approvato in RELEASE_SCOPE_MATRIX.md è attiva/sospesa, riattivazione e fruizione corrente. Nel caso QA-ENROL-07418-STATE, la sospensione rimuove Review e nega l’aula (403); la riattivazione ripristina la fruizione al 100% sulla stessa iscrizione. QA-ENROL-07418-STALE conferma che un’anteprima obsoleta non modifica lo stato. QA-ENROL-07418-COMPLETED-SUSPENSION osserva esplicitamente Suspended e Completed al 100% in contemporanea, con stessa versione, edizione e data originale; il ritorno ad Active conserva i valori. Il completamento è quindi distinto dallo stato di accesso anche con un tentativo aperto. Non è accettazione del criterio più ampio state_combinations (scadenza, annullamento e combinazioni del ciclo) né di replay, gruppi delegati o recapito email."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.18-dev",
-    "createdAt": "2026-12-11T22:24:54Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48887558234/artifacts/16575392885"
+    "createdAt": "2026-12-11T22:35:16Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48889380895/artifacts/16576821304"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
