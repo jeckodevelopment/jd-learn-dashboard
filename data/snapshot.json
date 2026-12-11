@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-11T22:36:51.952508+00:00",
+  "generatedAt": "2026-12-11T22:53:31.844177+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "7ca919e870466174ceb795f6931fbb454d28274f",
+  "sourceCommit": "fe9e824f196f1b646a6f36fca483511db806bdff",
   "progress": 97.07,
   "developmentProgress": 97.07,
   "manualAcceptanceProgress": 39.32,
@@ -135,6 +135,26 @@
     "p1": 2
   },
   "prs": [
+    {
+      "number": 1449,
+      "title": "docs(qa): registra catalogo percorsi senza copertina",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1449",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-11T22:53:11Z",
+      "mergedAt": "2026-12-11T22:53:08Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "60553765ca2b657d23ec284afc18b4f4c0bea227",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48891881907"
+      }
+    },
     {
       "number": 1448,
       "title": "docs(qa): accetta ISC-02 nel perimetro 1.0.0",
@@ -390,9 +410,9 @@
       "milestone": "1.0.0",
       "headSha": "7a908aefb02bd62b1c6b15731ff5daaf15643eaa",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48831862822"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1705,25 +1725,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "4c7fe7d755092b1c03b59e24e1993ce149f2b910",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1340,
-      "title": "CORE-22 / US-07 — changelog nativo della versione stabile proposta",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1340",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-08T20:21:37Z",
-      "mergedAt": "2026-12-08T20:21:13Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "236cb0eeb97eaa01e76ee836ccc97053cfed5d18",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -4117,13 +4118,31 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#accettazione-isc-02-nel-perimetro-100",
         "evidence_note": "Il perimetro 1.0.0 già approvato in RELEASE_SCOPE_MATRIX.md è attiva/sospesa, riattivazione e fruizione corrente. Nel caso QA-ENROL-07418-STATE, la sospensione rimuove Review e nega l’aula (403); la riattivazione ripristina la fruizione al 100% sulla stessa iscrizione. QA-ENROL-07418-STALE conferma che un’anteprima obsoleta non modifica lo stato. QA-ENROL-07418-COMPLETED-SUSPENSION osserva esplicitamente Suspended e Completed al 100% in contemporanea, con stessa versione, edizione e data originale; il ritorno ad Active conserva i valori. Il completamento è quindi distinto dallo stato di accesso anche con un tentativo aperto. Non è accettazione del criterio più ampio state_combinations (scadenza, annullamento e combinazioni del ciclo) né di replay, gruppi delegati o recapito email."
+      },
+      {
+        "id": "QA-UI-07418-PATHWAY-FALLBACK-GRID",
+        "requirement_ids": [
+          "UI-18"
+        ],
+        "title": "Catalogo percorsi: tre schede senza copertina",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-11",
+        "build": {
+          "version": "0.74.18-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48615147126/artifacts/16437897423",
+          "pr": 1386,
+          "commit": "b8870b68c2bbaa6df7c7eabf4391081ac03338dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#catalogo-percorsi-tre-schede-senza-copertina",
+        "evidence_note": "Su Joomla 6.2.2, candidata 0.74.18-dev, una categoria nativa dei percorsi e una voce di menu Learning pathways mostrano tre percorsi pubblicati con una scheda ciascuno, categoria e titolo menu. Nessuna immagine caricata: tutte e tre le schede rendono il segnaposto grafico neutro, senza immagini rotte. Su Cassiopeia con le due sezioni laterali standard nella stessa colonna, viewport 1348 px, due schede sono affiancate e la terza va a capo; allineamento e larghezze verificati. La CTA Explore the pathway apre il dettaglio; il corso sottostante, promosso pubblicamente ma con accesso allo studio Registered, offre all’ospite Sign in to start, non accesso o iscrizione. Il tipo di menu non espone parametri per i filtri. Non verificate le configurazioni a tre e una colonna; UI-18 resta parziale."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.18-dev",
-    "createdAt": "2026-12-11T22:35:16Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48889380895/artifacts/16576821304"
+    "createdAt": "2026-12-11T22:51:57Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48891881907/artifacts/16579181987"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
