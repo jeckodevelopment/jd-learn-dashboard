@@ -18,7 +18,7 @@
     "manual": "Parziale",
     "prs": "162;207;468;500;522;686;738;893;895;1465",
     "todo": "Nessuno nel perimetro software core CAT-02 della release 1.0.0: 5/5 criteri implemented. Restano solo verifiche di accettazione Joomla e integrazioni non incluse o non verificabili.",
-    "tests": "Completare AC-41/42/121/124 nel perimetro core; verificato ritorno dal login con livello didattico negato e nessuna iscrizione.",
+    "tests": "Completare AC-41/42/121/124 nel perimetro core; verificato ritorno dal login con livello didattico negato e nessuna iscrizione; da correggere e ricollaudare la soglia senza video obbligatori (#1503).",
     "criteria": "Scheda e azioni di accesso/avvio/ripresa, docenti e programma non quiz."
   },
   {
@@ -2028,10 +2028,10 @@
     "area": "MAT",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "86;202;1183;1271;1273",
     "todo": "Nessuno nel perimetro software 1.0.0; verifiche automatiche e collaudo ambientale sono distinti.",
-    "tests": "AC-100: collaudare Joomla, layout, paginazione e soglie PHP/proxy effettive nei due ambiti. Vedere docs/QA_TESTBOOK.md. Nessun esito manuale attribuito.",
+    "tests": "Verificati ambiti distinti, anteprima in scheda, upload sotto/sopra soglia e paginazione in backend e in aula. Indipendenza delle pagine in aula da correggere e ricollaudare (#1506); restano combinazioni di permessi e hosting.",
     "criteria": "Due ambiti.  Ogni versione di corso puo avere materiali generali e ogni lezione materiali propri, senza limite funzionale di un solo allegato. Nell'aula mostrare gruppi separati Materiali del corso e Materiali della lezione; nella scheda corso regione #jlms-course-materials. Liste paginate e limiti di upload reali configurati"
   },
   {

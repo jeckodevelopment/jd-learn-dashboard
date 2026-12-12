@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-12T18:02:12.746477+00:00",
+  "generatedAt": "2026-12-12T18:23:06.117095+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "c05ec6feba5a8dc3dccd1844a2f393f8d6b27512",
+  "sourceCommit": "972ffeab8c48cd191dc35904477f2954b4cbb63e",
   "progress": 97.07,
   "developmentProgress": 97.07,
-  "manualAcceptanceProgress": 45.73,
+  "manualAcceptanceProgress": 46.15,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 107,
-    "requirements_not_run": 127,
-    "requirements_partial": 74,
+    "requirements_with_recorded_result": 108,
+    "requirements_not_run": 126,
+    "requirements_partial": 75,
     "requirements_passed": 32,
     "requirements_failed": 1,
-    "coverage_percent": 45.73,
+    "coverage_percent": 46.15,
     "fully_accepted_percent": 13.68
   },
   "macroareas": [
@@ -70,7 +70,7 @@
       "requirements": 17,
       "weight_percent": 7.26,
       "development_evidence_floor_percent": 97.06,
-      "manual_acceptance_coverage_percent": 64.71,
+      "manual_acceptance_coverage_percent": 70.59,
       "manual_fully_accepted_percent": 11.76,
       "missing_criteria": 0,
       "unverifiable_criteria": 1,
@@ -129,12 +129,52 @@
   "progressBasis": "Criterion-based evidence floor with equal weight per in-scope requirement; unverifiable and unassessed criteria count as zero. Manual acceptance is calculated independently from REQUIREMENTS_STATUS.csv.",
   "counts": {
     "requirements": 269,
-    "prOpen": 0,
-    "issuesOpen": 15,
+    "prOpen": 1,
+    "issuesOpen": 17,
     "p0": 0,
-    "p1": 0
+    "p1": 1
   },
   "prs": [
+    {
+      "number": 1508,
+      "title": "Registra collaudi materiali storici e lezioni documento e audio",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1508",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-12T18:23:01Z",
+      "mergedAt": null,
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "30dd5df06f67e0a66645d6c67b88c904f0c17676",
+      "ci": {
+        "status": "queued",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49009578611"
+      }
+    },
+    {
+      "number": 1505,
+      "title": "Registra collaudi materiali privati e scheda corso",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1505",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-12T18:22:44Z",
+      "mergedAt": "2026-12-12T18:22:41Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "4f741a7c876615dff01e563497ad9dc982b3936e",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49008659689"
+      }
+    },
     {
       "number": 1502,
       "title": "Registra collaudi dashboard, aula e conservazione corsi",
@@ -350,9 +390,9 @@
       "milestone": "1.0.0",
       "headSha": "35a82505857f0685b95f2260fda7fc61852b8756",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48990059711"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -370,9 +410,9 @@
       "milestone": "1.0.0",
       "headSha": "256d3aaeb4e6595e038f361e3de8db4e4709ce70",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48988683353"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1693,29 +1733,33 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1386,
-      "title": "Keep videos playable when observed duration differs",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1386",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-10T19:51:55Z",
-      "mergedAt": "2026-12-10T19:51:52Z",
-      "labels": [
-        "bug",
-        "P0"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "a0cee098f80cea364af2f34e836026c62579f842",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1506,
+      "title": "[P2] MAT-01: sfogliare i materiali di una lezione azzera la pagina dei materiali del corso",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1506",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-12T18:19:44Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 1507,
+      "title": "[P1] La lezione audio apre una pagina Joomla 500 invece dell’aula",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1507",
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-12T18:18:20Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1504,
       "title": "[P2] LIFE-01: l’anteprima di eliminazione mostra i nomi delle tabelle invece di etichette",
@@ -5406,13 +5450,70 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#aula-programma-da-tastiera-navigazione-e-viewport-stretto",
         "evidence_note": "Joomla 6.2.2, candidata 0.74.38-dev, corso sintetico con una lezione di testo e un quiz già completati. Sul desktop il programma è aperto; Invio chiude e riapre il pannello, aggiornando aria-expanded e lasciando valido aria-controls. Dal quiz il link Previous lesson apre la lezione di testo; Next lesson ritorna al quiz con modulo, stati Completed e progresso persistito del 100%. Nei materiali della lezione senza allegati appare lo stato vuoto. Nel wrapper con viewport effettivo di 420 px nessun overflow orizzontale: il programma parte chiuso, il comando è raggiungibile da tastiera, lo apre e il titolo della lezione resta visibile. Nessuna misurazione di riproduzione, navigazione con lezioni bloccate, allegati riservati o fallimento di un salvataggio."
+      },
+      {
+        "id": "QA-CAT-07438-CONDITIONAL-VIDEO-THRESHOLD",
+        "requirement_ids": [
+          "CAT-02"
+        ],
+        "title": "Scheda corso: soglia video esposta senza video obbligatori",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#scheda-corso-soglia-video-esposta-senza-video-obbligatori",
+        "evidence_note": "Joomla 6.2.2, candidata 0.74.38-dev, ospite. Una versione pubblicata con un solo testo e un quiz, entrambi obbligatori, mostra in How to complete this course la riga Required video lesson completion threshold: 90%. Confermata da backend la stessa versione, con un modulo e due lezioni, nessun video. La frase compare anche nel controllo con unico video facoltativo. La presentazione dichiara correttamente se la versione prevede l’attestato e distingue la pubblicazione, con fuso UTC, dalla finestra di fruizione. Difetto editoriale della scheda, non prova di accredito video: #1503."
+      },
+      {
+        "id": "QA-MAT-07438-TWO-SCOPES-AND-DOWNLOAD",
+        "requirement_ids": [
+          "MAT-01",
+          "MAT-04",
+          "MAT-05",
+          "MAT-07"
+        ],
+        "title": "Materiali privati: ambiti corso e lezione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#materiali-privati-ambiti-corso-e-lezione",
+        "evidence_note": "Joomla 6.2.2, candidata 0.74.38-dev. Due file sintetici TXT da 62 byte in una bozza separata: uno generale e uno sulla sola lezione testuale, entrambi ready e privati. Il backend offre filtri distinti per corso, testo e quiz: il quiz restituisce zero. Pubblicata la versione 1, né l’ospite né un utente autenticato non iscritto vedono i due file nella scheda. Iscrizione ordinaria con tutte le notifiche del corso disattivate. Nell’aula lo studente trova il file generale e quello della lezione in gruppi separati; nella pagina del quiz non compare il file della lezione. Con la consegna PHP disabilitata il download restituisce il 503 di configurazione; con l’opzione protetta temporaneamente abilitata entrambi i download riescono, byte identici alle due fixture verificate con SHA-256. Progresso 0% prima e dopo i download e passando al quiz. Opzione riportata a No, studente disattivato, coda email 0. Non verificati paginazione oltre il limite, altri server, intestazioni HTTP, retention o documento obbligatorio."
+      },
+      {
+        "id": "QA-MAT-07438-PAGING-LIMITS-PUBLIC-SAMPLE",
+        "requirement_ids": [
+          "MAT-01"
+        ],
+        "title": "Materiali: soglia, paginazione e anteprima pubblica",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#materiali-soglia-paginazione-e-anteprima-pubblica",
+        "evidence_note": "Joomla 6.2.2, candidata 0.74.38-dev. Nella v2 in bozza il limite provvisorio di 1 MiB è esposto nell’interfaccia; un TXT sintetico da 1.120.000 byte viene rifiutato in entrambi gli ambiti con messaggio sul limite effettivo, senza creare il collegamento. Caricati più TXT piccoli: con 21 allegati per ambito, ciascun filtro del backend mostra 20 righe più 1 nella seconda pagina, senza mischiare gli ambiti. Aggiornamento pubblicato esplicitamente con confronto di 41 allegati aggiunti e 1 iscrizione che conserva la v1. Nella regione Materiali del corso della scheda pubblica compare solo il TXT marcato per l’anteprima; l’ospite lo scarica con SHA-256 identico alla fixture e nessun file privato è mostrato. Un nuovo studente riceve la v2: in aula le due seconde pagine mostrano ciascuna la risorsa corretta, ma seguire il link del secondo gruppo riporta il primo alla pagina 1 e viceversa (#1506). Progresso fermo a 0%. Limite a 20 MiB e consegna PHP disattivata come in partenza, utenti temporanei disattivati e coda email 0."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.38-dev",
-    "createdAt": "2026-12-12T17:59:19Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49006488508/artifacts/16630636831"
+    "createdAt": "2026-12-12T18:20:29Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49008659689/artifacts/16631443811"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
