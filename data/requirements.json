@@ -18,7 +18,7 @@
     "manual": "Parziale",
     "prs": "162;207;468;500;522;686;738;893;895;1465",
     "todo": "Nessuno nel perimetro software core CAT-02 della release 1.0.0: 5/5 criteri implemented. Restano solo verifiche di accettazione Joomla e integrazioni non incluse o non verificabili.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-41; AC-42; AC-121; AC-124; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Completare azioni per approvazioni/anteprime/attestati, metadati social e regole di completamento; collaudo integrale della scheda e dei collegamenti docente.",
+    "tests": "Completare AC-41/42/121/124 nel perimetro core; verificato ritorno dal login con livello didattico negato e nessuna iscrizione.",
     "criteria": "Scheda e azioni di accesso/avvio/ripresa, docenti e programma non quiz."
   },
   {
@@ -84,7 +84,7 @@
     "manual": "Parziale",
     "prs": "65;183;192;861;863;920;927;928;1469",
     "todo": "Nessuno: non vi sono residui implementativi AUT-04 nel perimetro software approvato 1.0.0; i cinque criteri risultano implementati con evidenza CI. Non equivale a collaudo Joomla.",
-    "tests": "La regressione 500 di Restore non si riproduce e le due versioni sono conservate. Restano ripristino di struttura diversa, ruoli e attestati storici; non attestati backup e restore infrastrutturali.",
+    "tests": "Restore attraverso revisioni con versione didattica diversa verifica titolo, V4/100% e PDF intatti; restano checkout concorrente, aggiornamento del pacchetto e ulteriori scenari.",
     "criteria": "Versioni.  La revisione editoriale usa Joomla Content History, con confronto e ripristino autorizzati. Il normale salvataggio dei dati promozionali di un corso pubblicato aggiorna la scheda corrente e conserva lo stato pubblicato. Il percorso di modifica distingue chiaramente dati editoriali e programma didattico, senza una classificazione aggiuntiva obbligatoria per ogni normale salvataggio. Modifiche di struttura, lezioni, materiali, obbligatorietà o valutazione si preparano in una copia di lavoro completa del programma corrente e si pubblicano come nuova versione didattica, con conferma dell’impatto. Gli iscritti esistenti restano sulla versione assegnata; i nuovi usano la versione attiva. Migrazione degli iscritti solo esplicita, con anteprima dell’impatto e mappatura delle equivalenze. Un aggiornamento o un ripristino editoriale non revoca attestati, non azzera risultati e non sovrascrive contenuti didattici storici."
   },
   {
@@ -92,10 +92,10 @@
     "area": "AUT",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Fallita",
     "prs": "15;192",
     "todo": "Nessuno nel modello di traduzioni con iscrizioni separate.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-20; AC-48; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Collaudo completo AC-20/48 con iscrizioni e risultati distinti, cambio lingua/fallback e associazioni dei gruppi pubblicati. Nessuna condivisione automatica dei progressi.",
+    "tests": "AC-20/48: l’editor associazioni Joomla nega la modifica per corsi JD Learn (#1493). Ricollaudare associazione bilingue e iscrizioni/progressi separati dopo correzione.",
     "criteria": "Lingue.  Interfaccia traducibile e contenuti con lingua assegnata. Nella prima versione le traduzioni dei corsi hanno iscrizioni distinte; la condivisione dei progressi tra traduzioni è un'opzione futura da progettare"
   },
   {
@@ -1360,7 +1360,7 @@
     "manual": "Parziale",
     "prs": "162;686;1139;1140;1142;1279",
     "todo": "Nessuno nel perimetro software approvato SCR SCR-03 1.0.0: 5/5 criteri implemented. Collaudo Joomla separato.",
-    "tests": "AC-40; AC-41; AC-42: collaudare scheda, CTA con guest/discente, programma e anteprime autorizzate, regole, lingua, responsive e override. Elementi avanzati fuori perimetro invariati.",
+    "tests": "Restano combinazioni di ruolo/stato, override e lingue; verificato ritorno senza attribuzione di accesso anche con scheda pubblica.",
     "criteria": "Scheda e azioni dei corsi core."
   },
   {
@@ -1965,7 +1965,7 @@
     "manual": "Parziale",
     "prs": "1;177;183;1335",
     "todo": "Nessuno nel perimetro software 1.0.0.",
-    "tests": "AC-97: verificare installazione, attivazione/configurazione indipendente, upgrade e quattro provider reali.",
+    "tests": "AC-97: verificata registrazione e attivazione indipendente del plugin dimostrativo; restano upgrade e riproduzione/progresso con provider reali.",
     "criteria": "Quattro plugin distribuiti e contratto estendibile."
   },
   {
@@ -2017,10 +2017,10 @@
     "area": "PVD",
     "state": "Completata",
     "scope": "Misto",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "1;177;183;1336",
     "todo": "Nessuno nel perimetro software 1.0.0.",
-    "tests": "AC-97: verificare i quattro plugin distribuiti e il contratto sul Joomla target; quinto provider reale fase 2.",
+    "tests": "AC-97/98/99: resta un quinto provider con player e progressi effettivi, oltre a incompatibilità e chiavi duplicate su Joomla.",
     "criteria": "Interfaccia estendibile senza cambiare corso/progresso."
   },
   {
@@ -2317,7 +2317,7 @@
     "manual": "Parziale",
     "prs": "300;475;556;1463",
     "todo": "Nessuno nel perimetro software 1.0.0 (2/2 criteri implemented).",
-    "tests": "Collaudo Joomla AC-09/AC-47: globale ON/OFF, override inherit/enabled/disabled, pubblicazione nuova versione, consultazione e permessi; immutabilità storica.",
+    "tests": "Verificati override Yes con default No, soglia di completamento, emissione e conservazione storica; restano tutte le combinazioni di override, consultazione e ruoli.",
     "criteria": "Opzione globale e per corso per abilitare gli attestati; per default nessuna emissione su corsi non abilitati. I permessi sono applicati server-side."
   },
   {
@@ -2328,7 +2328,7 @@
     "manual": "Parziale",
     "prs": "300;556;557;559;568;1207;1208;1209;1210;1211;1212;1213;1214",
     "todo": "Nessuno nel perimetro software 1.0.0; entrambi i criteri riconciliati con codice e CI integrate.",
-    "tests": "Collaudo manuale Joomla secondo docs/QA_TESTBOOK.md e docs/CERTIFICATES_1.0.0.md: completamento, replay, recupero con ACL/CSRF, concorrenza, storico e PDF su sito reale. Nessuna accettazione dichiarata.",
+    "tests": "Ritestare #1495 e collaudare generatori, recupero e idempotenza nei diversi percorsi.",
     "criteria": "Emissione automatica di un attestato solo dopo il completamento effettivo e persistito di un corso in modalità apprendimento, secondo le regole di completamento core. Mai su salvataggio editoriale, anteprima, corso non completato o sola consultazione."
   },
   {
@@ -2361,7 +2361,7 @@
     "manual": "Parziale",
     "prs": "302;490;510;561;563;565;566;1221",
     "todo": "Nessuno nel perimetro software 1.0.0 (3/3 criteri implemented).",
-    "tests": "Download idempotente del titolare, ospite 401 e altro discente 404 collaudati; restano HEAD, header di cache e asset separati per gli scenari previsti.",
+    "tests": "Positivi download ripetuto e invariato, ospite 401 e altro account 404; restano HEAD, header di cache e ACL sugli asset separati.",
     "criteria": "Download autenticato dall'area personale dello studente esclusivamente dei propri attestati; ACL e protezione accesso ai PDF, senza URL pubblici non autorizzati."
   },
   {
@@ -2369,10 +2369,10 @@
     "area": "CERT",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "304;475;479;481;549;568;1228;1237;1238;1240;1307",
     "todo": "Nessuno: 3/3 criteri implemented.",
-    "tests": "Eseguire sul sito Joomla di prova i casi QA di CERT-06: autorizzazione per ruolo, accesso negato senza permesso/CSRF, stati PDF integro/mancante/alterato/non autenticabile/storage non disponibile, limite di 10 elementi e recupero puntuale senza nuova emissione. Registrare build ed esito; non dichiarare il collaudo manuale superato dalla CI.",
+    "tests": "Restano PDF alterato, mancante o non autenticabile, storage indisponibile, limite di dieci righe e recupero puntuale.",
     "criteria": "Vista amministrativa per ricerca, consultazione e download degli attestati emessi, con ACL coerenti con Joomla e limitazione dei dati visibili."
   },
   {
@@ -2691,7 +2691,7 @@
     "manual": "Parziale",
     "prs": "617;619;622;625;950;951",
     "todo": "Nessuno nel core LCM-01: archiviazione e blocco di ingressi didattici diretti e retry e conservazione storico e ripristino con gate chiusi dimostrati da test Joomla. Integrazioni terze e browser/hosting reali restano da collaudare.",
-    "tests": "Verificati scheda e aula, quiz già aperto, storico, progressi, attestato PDF e riattivazione esplicita. Restano riproduzione video e azione specifica con operatore limitato; QA-LCM-07418-MANAGER-BASELINE nel registro documenta il blocco prima dell’accesso al componente.",
+    "tests": "Restano riproduzione video e azione di archiviazione con operatore limitato abilitato alla specifica transizione workflow.",
     "criteria": "Archiviazione corsi: blocco nuove iscrizioni e fruizione anche da endpoint diretti; preservare storico personale, frequenze, progressi e attestati; riattivazione senza riapertura automatica"
   },
   {
@@ -2724,7 +2724,7 @@
     "manual": "Parziale",
     "prs": "578;579;885;889;958;960;1456",
     "todo": "Nessuno: sviluppo core LCM-04 completato; integrazioni prive di FK esterne al contratto richiedono verifiche proprie; accettazione Joomla reale separata",
-    "tests": "Vedere docs/LIFECYCLE_1.0.0_APPROVED.md: passati i controlli noti su assegnazioni, storico e account Joomla collegato/scollegato. Restano audit riferimenti di estensioni esterne e ruoli ridotti. Messaggio del blocco da chiarire (#1452). Nessuna accettazione integrale.",
+    "tests": "Verificato ripristino con delega e senza Delete. Restano audit riferimenti esterni e correzione della chiave di lingua #1494.",
     "criteria": "Docenti: non pubblicazione, cestinazione/ripristino, cancellazione condizionata; mantenere account Joomla e riferimenti storici"
   },
   {
@@ -2809,10 +2809,10 @@
     "area": "UI",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "1317;1466",
     "todo": "Nessuno nel perimetro software approvato del candidato; CI richiesta prima del merge.",
-    "tests": "AC-141: restano ordinamento e paginazione su più corsi, copertina e docente nella versione assegnata e storico/attestati. Verificati Cassiopeia e 420 px nel template indipendente.",
+    "tests": "Nessuna per AC-141 nel perimetro 1.0.0.",
     "criteria": "I miei corsi. Filtri per stato, ordinamento attività e paginazione secondo proiezioni. Righe adattive con cover, docente, stato e progresso. Azioni autorizzate, storico anche senza accesso, attestati disponibili e stati vuoti."
   },
   {
@@ -2820,10 +2820,10 @@
     "area": "UI",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "1317",
     "todo": "Nessuno nel perimetro software approvato del candidato; CI richiesta prima del merge.",
-    "tests": "Eseguire AC-142 e registrare esito Joomla separatamente.",
+    "tests": "AC-142: restano template Cassiopeia con le schede e paginazione oltre 20 record. Verificati 420 px, stati, ordine, download e pagina vuota.",
     "criteria": "I miei attestati. Griglia adattiva con grafica vettoriale locale neutra, titolo, data e codice. Stati effettivi di emissione/disponibilità, ordinamento e paginazione supportati. Download proprio protetto, stato vuoto e assenza di azioni amministrative."
   },
   {
