@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-11T23:51:21.042814+00:00",
+  "generatedAt": "2026-12-12T00:21:35.634081+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "48817d45a00bc3c4467b1059e73ba63f67e8471b",
+  "sourceCommit": "673f67c49ad098a113db612f1dc7751ce377e658",
   "progress": 97.07,
   "developmentProgress": 97.07,
   "manualAcceptanceProgress": 39.32,
@@ -129,12 +129,48 @@
   "progressBasis": "Criterion-based evidence floor with equal weight per in-scope requirement; unverifiable and unassessed criteria count as zero. Manual acceptance is calculated independently from REQUIREMENTS_STATUS.csv.",
   "counts": {
     "requirements": 269,
-    "prOpen": 0,
-    "issuesOpen": 23,
+    "prOpen": 1,
+    "issuesOpen": 22,
     "p0": 0,
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1457,
+      "title": "fix(quiz): conserva il modulo se il numero di domande da estrarre non è valido",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1457",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-12T00:21:26Z",
+      "mergedAt": null,
+      "labels": [],
+      "milestone": null,
+      "headSha": "3a068add4a5172607b004c91aad011771fa5c921",
+      "ci": {
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48905132923"
+      }
+    },
+    {
+      "number": 1456,
+      "title": "fix(docenti): indica quando scollegare l’account Joomla prima di eliminare il profilo",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1456",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-12T00:21:06Z",
+      "mergedAt": "2026-12-12T00:21:03Z",
+      "labels": [
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "e094500bd6721983c852b1a41bd18a9be354dc19",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48904170702"
+      }
+    },
     {
       "number": 1455,
       "title": "fix(acl): conserva i permessi ereditati nelle opzioni di JD Learn",
@@ -369,9 +405,9 @@
       "milestone": "1.0.0",
       "headSha": "097ffa32166da8c1bcfe092e85845799ea85a86a",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48867268052"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -389,9 +425,9 @@
       "milestone": "1.0.0",
       "headSha": "73b80776e5993e96936f43ed0de535e5ce3fead9",
       "ci": {
-        "status": "completed",
-        "conclusion": "cancelled",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48861812502"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1714,40 +1750,9 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1345,
-      "title": "SECDEV-08 — chiusura implementativa rilascio e manutenzione",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1345",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-08T23:09:37Z",
-      "mergedAt": "2026-12-08T23:09:35Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "99eda1b84e993710863735b59345233ba583d8ae",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
-    {
-      "number": 1452,
-      "title": "Eliminazione docente: indicare che va scollegato l’account Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1452",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-11T23:00:33Z",
-      "milestone": "1.0.0"
-    },
     {
       "number": 1450,
       "title": "Editor quiz: il numero di domande oltre il pool porta a una pagina 400 generica",
@@ -4335,9 +4340,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.74.19-dev",
-    "createdAt": "2026-12-11T23:46:44Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48899833625/artifacts/16584645307"
+    "name": "JD-Learn-0.74.20-dev",
+    "createdAt": "2026-12-12T00:20:40Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48904170702/artifacts/16585507989"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
