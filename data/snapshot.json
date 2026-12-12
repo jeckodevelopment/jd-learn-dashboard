@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-12T00:21:35.634081+00:00",
+  "generatedAt": "2026-12-12T01:04:23.157151+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "673f67c49ad098a113db612f1dc7751ce377e658",
+  "sourceCommit": "1b89f1a3e250af23fdee4f6f6017a52bea5fc997",
   "progress": 97.07,
   "developmentProgress": 97.07,
   "manualAcceptanceProgress": 39.32,
@@ -129,8 +129,8 @@
   "progressBasis": "Criterion-based evidence floor with equal weight per in-scope requirement; unverifiable and unassessed criteria count as zero. Manual acceptance is calculated independently from REQUIREMENTS_STATUS.csv.",
   "counts": {
     "requirements": 269,
-    "prOpen": 1,
-    "issuesOpen": 22,
+    "prOpen": 0,
+    "issuesOpen": 21,
     "p0": 0,
     "p1": 1
   },
@@ -139,17 +139,19 @@
       "number": 1457,
       "title": "fix(quiz): conserva il modulo se il numero di domande da estrarre non è valido",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1457",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-12T00:21:26Z",
-      "mergedAt": null,
-      "labels": [],
-      "milestone": null,
-      "headSha": "3a068add4a5172607b004c91aad011771fa5c921",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-12T01:04:03Z",
+      "mergedAt": "2026-12-12T01:04:01Z",
+      "labels": [
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "d66e1161afd79147b9bc4263c654838024503eb0",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48905132923"
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48909481583"
       }
     },
     {
@@ -345,9 +347,9 @@
       "milestone": "1.0.0",
       "headSha": "093bc07cd80ef3fc902826fd547e9f7501359d39",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48874073959"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -365,9 +367,9 @@
       "milestone": "1.0.0",
       "headSha": "2d31d9a114b3fbb509680de72256d11f7889d3a2",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48872473270"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -385,9 +387,9 @@
       "milestone": "1.0.0",
       "headSha": "2776b4317840c159b1bee4937d64440d74f1858c",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48870459372"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1731,40 +1733,9 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1346,
-      "title": "DOC-01 — guida installazione e primo avvio IT/EN",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1346",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-08T23:27:07Z",
-      "mergedAt": "2026-12-08T23:27:05Z",
-      "labels": [
-        "P0"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "599b5babd3c179b9862da7b2764760ad5c5eb8bd",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
-    {
-      "number": 1450,
-      "title": "Editor quiz: il numero di domande oltre il pool porta a una pagina 400 generica",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1450",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-11T22:57:25Z",
-      "milestone": "1.0.0"
-    },
     {
       "number": 1440,
       "title": "Editor corso: l’aiuto per Request with approval descrive un flusso non ancora disponibile",
@@ -4340,9 +4311,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.74.20-dev",
-    "createdAt": "2026-12-12T00:20:40Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48904170702/artifacts/16585507989"
+    "name": "JD-Learn-0.74.21-dev",
+    "createdAt": "2026-12-12T01:03:39Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48909481583/artifacts/16588037556"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
