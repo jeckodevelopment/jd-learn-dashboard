@@ -467,7 +467,7 @@
     "state": "Completata",
     "scope": "Misto",
     "manual": "Parziale",
-    "prs": "13;120;194;732;1455;1457",
+    "prs": "13;120;194;732;1455;1457;1461",
     "todo": "Nessuno nella sola eccezione amministrativa AC-131.",
     "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-45; AC-80; AC-131; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Rivalutazioni, disponibilità specifiche, UI/accessibilità completa e collaudo end-to-end dei singoli criteri; vedere anche tempi/annullamenti/proroghe già implementati nelle guide dedicate. AC-131 integrata in main 0.41.27-dev: lista Search Tools separata dal form, crea/duplica/elimina con CSRF/ACL e cancellazione bloccata sulle revisioni usate; collaudo manuale Joomla AC-131 ancora pendente; nessuna funzionalità didattica quiz aggiunta.",
     "criteria": "Sola amministrazione banca esistente: elenco/form, crea/duplica/elimina (AC-131)."
@@ -2700,7 +2700,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Parziale",
-    "prs": "613;614;615;625;903;953",
+    "prs": "613;614;615;625;903;953;1461",
     "todo": "Nessuno nel core LCM-02: filtri, toolbar, transizioni, purge di un corso vuoto, ACL e protezione delle dipendenze note sono implementati. Nessuna garanzia per riferimenti non dichiarati di estensioni terze.",
     "tests": "Verificati toolbar, filtro, dipendenze, restore conservativo e progresso. Restano ruoli ridotti, azioni massive miste, eliminazione senza dipendenze e correzione della chiave Restore e del percorso di ripubblicazione diretta dopo il ripristino.",
     "criteria": "Corsi: toolbar e filtri Joomla, cestinazione/ripristino, eliminazione fisica vietata in presenza di utenti o dipendenze storiche"
@@ -2711,7 +2711,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Parziale",
-    "prs": "575;576;577;881;883;885;887;955;956",
+    "prs": "575;576;577;881;883;885;887;955;956;1461",
     "todo": "Nessuno nel contratto core/FK: archiviazione, cestinazione, ripristino, purga condizionata e blocco FK di terze parti implementati. Nessuna garanzia per riferimenti senza FK.",
     "tests": "Restano azioni massive miste e rollback, ruoli ridotti, purga controllata e riferimenti esterni. Registra anche la traduzione mancante JTOOLBAR_RESTORE.",
     "criteria": "Percorsi: archiviazione, cestinazione/ripristino ed eliminazione condizionata senza alterare corsi aggregati; storico preservato"
