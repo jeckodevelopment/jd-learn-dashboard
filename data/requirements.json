@@ -2039,10 +2039,10 @@
     "area": "MAT",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "86;202;465;1271;1273",
     "todo": "Nessuno nel perimetro software 1.0.0; verifiche automatiche e collaudo ambientale sono distinti.",
-    "tests": "AC-100 e AC-103: collaudare metadati, date, stato, ordinamento, pubblicabilità, versioni e scanner sul sito Joomla. Vedere docs/QA_TESTBOOK.md. Nessun esito manuale attribuito.",
+    "tests": "Da collaudare: scanner effettivo, pubblicazione e disponibilità in frontend con finestre attive/scadute e sostituzione di file sotto gli altri ruoli, override CSS e ambiente hosting. Evidenza parziale; #1527 da correggere e ricollaudare.",
     "criteria": "Campi.  Materiale con ID, ambito/proprietario, titolo obbligatorio, descrizione, asset/revisione, nome file sanificato, formato/MIME, dimensione, ordine, stato, date e pubblicabilita esplicita. Il proprietario e il corso sono ricavati e validati dal server. File in staging non visibili nel frontend"
   },
   {
@@ -2105,10 +2105,10 @@
     "area": "MAT",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "86;202;217;219;229;465;1273",
     "todo": "Nessuno nel perimetro software 1.0.0; verifiche automatiche e collaudo ambientale sono distinti.",
-    "tests": "AC-100, AC-93: collaudare editor, date, metadati, ordine/stato, sostituzione, CSS/override, scanner e hosting. Vedere docs/QA_TESTBOOK.md. Nessun esito manuale attribuito.",
+    "tests": "Da collaudare: scanner effettivo, pubblicazione e disponibilità in frontend con finestre attive/scadute e sostituzione di file sotto gli altri ruoli, override CSS e ambiente hosting. Evidenza parziale; #1527 da correggere e ricollaudare.",
     "criteria": "Editor e personalizzazione.  Gestione materiali nelle schede del corso e della lezione: upload, metadati, ordine, stato, sostituzione e rimozione con i permessi pertinenti. CSS pubblico #jlms-course-materials, #jlms-lesson-resources e classi .jlms-material, __title, __meta, __action; override Joomla. Nessuna cartella pubblica come ripiego per file riservati"
   },
   {

@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-12T23:15:11.553170+00:00",
+  "generatedAt": "2026-12-12T23:29:33.568658+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "26b5bb649ac81a4d9ad940c6cabc2494a0d33960",
+  "sourceCommit": "5c1aac0277aab2bc583423c044440fc1c64e08b8",
   "progress": 97.07,
   "developmentProgress": 97.07,
-  "manualAcceptanceProgress": 49.57,
+  "manualAcceptanceProgress": 50.43,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 116,
-    "requirements_not_run": 118,
-    "requirements_partial": 78,
+    "requirements_with_recorded_result": 118,
+    "requirements_not_run": 116,
+    "requirements_partial": 80,
     "requirements_passed": 37,
     "requirements_failed": 1,
-    "coverage_percent": 49.57,
+    "coverage_percent": 50.43,
     "fully_accepted_percent": 15.81
   },
   "macroareas": [
@@ -70,7 +70,7 @@
       "requirements": 17,
       "weight_percent": 7.26,
       "development_evidence_floor_percent": 97.06,
-      "manual_acceptance_coverage_percent": 76.47,
+      "manual_acceptance_coverage_percent": 88.24,
       "manual_fully_accepted_percent": 17.65,
       "missing_criteria": 0,
       "unverifiable_criteria": 1,
@@ -129,7 +129,7 @@
   "progressBasis": "Criterion-based evidence floor with equal weight per in-scope requirement; unverifiable and unassessed criteria count as zero. Manual acceptance is calculated independently from REQUIREMENTS_STATUS.csv.",
   "counts": {
     "requirements": 269,
-    "prOpen": 1,
+    "prOpen": 0,
     "issuesOpen": 18,
     "p0": 0,
     "p1": 0
@@ -139,10 +139,10 @@
       "number": 1528,
       "title": "docs(qa): registra i materiali Joomla nelle bozze",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1528",
-      "status": "open",
+      "status": "merged",
       "draft": false,
-      "updated": "2026-12-12T23:15:03Z",
-      "mergedAt": null,
+      "updated": "2026-12-12T23:29:17Z",
+      "mergedAt": "2026-12-12T23:29:15Z",
       "labels": [
         "documentation",
         "P2"
@@ -150,8 +150,8 @@
       "milestone": "1.0.0",
       "headSha": "3e25c4baaec61a54855996396195e43e6730dce4",
       "ci": {
-        "status": "queued",
-        "conclusion": null,
+        "status": "completed",
+        "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49039019230"
       }
     },
@@ -1705,26 +1705,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "6eb811f731106cde63b4d0c0d493ce7cc0174f29",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1408,
-      "title": "Accetta STU-04 e registra la divergenza EDGE-03",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1408",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-11T14:41:09Z",
-      "mergedAt": "2026-12-11T14:41:05Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "735efdd95cc935172aaedc37e4c0799baf59c3f0",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -5997,13 +5977,32 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-12.md#ripristino-conservativo-di-un-percorso-sintetico",
         "evidence_note": "Su Joomla 6.2.2/JD Learn 0.74.41-dev, creato dal pannello un nuovo percorso sintetico senza corsi, non pubblicato. Cestinato da selezione singola, reso visibile dal filtro Cestinati e ripristinato a Non pubblicato. Poi associato un corso sintetico esistente, archiviato, cestinato e ripristinato: lo stato torna Non pubblicato e l’associazione è ancora selezionata nell’editor. Rimossa la sola relazione aggiunta per la prova: il percorso resta vuoto e non pubblicato. Nell’elenco corsi 34 righe prima e dopo, con i primi cinque record identici. Nessuna cancellazione definitiva eseguita: la conferma del comando indica che opera sul percorso selezionato e vuoto, ma non riepiloga titolo o dipendenze. Da collaudare: purga singola effettiva di un percorso vuoto, blocco su dipendenze dichiarate, ruoli e annullamento atomico su selezioni miste, integrità dopo upgrade. Il controllo finale è un campione di elenco, non una verifica completa dello storico o dei permessi."
+      },
+      {
+        "id": "QA-MAT-07441-DRAFT-METADATA-AND-SCOPE",
+        "requirement_ids": [
+          "MAT-02",
+          "MAT-08"
+        ],
+        "title": "Metadati, ordine e collegamento dei materiali in bozza",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.41-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49034723496/artifacts/16642049877",
+          "pr": 1522,
+          "commit": "4dbfee801b5b332d0f4e5b229804537f9f17bb38"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-12.md#metadati-ordine-e-collegamento-dei-materiali-in-bozza",
+        "evidence_note": "Su Joomla 6.2.2/JD Learn 0.74.41-dev, caricati nella versione di lavoro due TXT sintetici (91 e 97 B; MIME text/plain, stato Ready, riservati). Titolo, descrizione e finestre UTC sono rimasti salvati. Spostando il secondo a ordine 0 passa davanti al primo, di ordine 1; stato Non pubblicato e nuova descrizione si conservano dopo il salvataggio, con date e file invariati. Il primo file, collegato anche a una lezione mediante Link existing material, è apparso in quella sola lista filtrata con un diverso ID di collegamento; la relazione al corso è rimasta. Rimossi solo i tre collegamenti sintetici creati per la prova: resta il materiale precedente nella bozza e nella versione pubblicata. Nessuna pubblicazione o modifica della versione storica. Finestra con fine anteriore all’inizio: l’upload è rifiutato, non compare alcuna nuova riga e con date valide si salva. Il rifiuto apre però una pagina di errore fuori dall’editor, senza conservare il form per correggerlo (#1527). L’antivirus non è configurato e non viene dichiarata alcuna scansione. Da collaudare: scanner effettivo, pubblicazione e disponibilità in frontend con finestre attive/scadute e sostituzione di file sotto gli altri ruoli, override CSS e ambiente hosting. Evidenza parziale; #1527 da correggere e ricollaudare."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.41-dev",
-    "createdAt": "2026-12-12T23:11:04Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49037928668/artifacts/16644655294"
+    "createdAt": "2026-12-12T23:23:05Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49039019230/artifacts/16644885891"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
