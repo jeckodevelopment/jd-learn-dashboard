@@ -238,7 +238,7 @@
     "manual": "Parziale",
     "prs": "70;143;187;449;452;457;1276;1458;1462;1472",
     "todo": "Nessuno nel perimetro software 1.0.0; verifiche automatiche e collaudo manuale distinti.",
-    "tests": "Restano capienza, ruoli ridotti, richieste pendenti e correzione della preassegnazione esplicita senza livello Joomla. Ammissione ordinaria e prevenzione dei duplicati osservate.",
+    "tests": "Preassegnazione esplicita senza diritto di fruizione, anteprima/avviso, unicità e recupero dopo ripristino del livello verificati. Restano capienza, ruoli ridotti e richieste pendenti pertinenti.",
     "criteria": "Inizia automatico e ammissione manuale singola con controllo livello Joomla."
   },
   {
@@ -1808,10 +1808,10 @@
     "area": "EDGE",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Superata",
     "prs": "143;1267",
     "todo": "Nessuno nel perimetro core approvato.",
-    "tests": "AC-40/55: collaudo identità e ammissione singola; import massivo e trasferimenti esclusi dalla baseline core.",
+    "tests": "Nessuna per i sette criteri 1.0.0 di EDGE-13; import massivo e trasferimenti tra identità esclusi dalla baseline.",
     "criteria": "Iscrizione e identità.  Per il primo avvio selezionare la versione pubblicata corrente. Duplicazioni concorrenti restituiscono la stessa iscrizione. Un'iscrizione manuale/import può preassegnare il corso a un utente senza livello, ma non abilitarlo alla fruizione: mostrare l'avviso. Il LMS non aggiunge gruppi commerciali. Account ricreato con stessa email non eredita lo storico; trasferimenti fra identità sono fuori perimetro e non avvengono tramite import"
   },
   {

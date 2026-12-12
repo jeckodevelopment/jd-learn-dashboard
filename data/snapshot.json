@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-12T18:36:34.825917+00:00",
+  "generatedAt": "2026-12-12T18:48:21.262417+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "8d76d2be60a2577f532e0151915d3d5a368687b5",
+  "sourceCommit": "47239544a9292eb1fe1269d79ef4682ff8bae49c",
   "progress": 97.07,
   "developmentProgress": 97.07,
-  "manualAcceptanceProgress": 47.01,
+  "manualAcceptanceProgress": 47.44,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 110,
-    "requirements_not_run": 124,
+    "requirements_with_recorded_result": 111,
+    "requirements_not_run": 123,
     "requirements_partial": 77,
-    "requirements_passed": 32,
+    "requirements_passed": 33,
     "requirements_failed": 1,
-    "coverage_percent": 47.01,
-    "fully_accepted_percent": 13.68
+    "coverage_percent": 47.44,
+    "fully_accepted_percent": 14.1
   },
   "macroareas": [
     {
@@ -106,8 +106,8 @@
       "requirements": 51,
       "weight_percent": 21.79,
       "development_evidence_floor_percent": 99.78,
-      "manual_acceptance_coverage_percent": 13.73,
-      "manual_fully_accepted_percent": 9.8,
+      "manual_acceptance_coverage_percent": 15.69,
+      "manual_fully_accepted_percent": 11.76,
       "missing_criteria": 0,
       "unverifiable_criteria": 1,
       "unassessed_criteria": 0
@@ -135,6 +135,26 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1509,
+      "title": "Registra l’accettazione EDGE-13 su identità e iscrizioni",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1509",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-12T18:48:02Z",
+      "mergedAt": "2026-12-12T18:48:00Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "a94715499542990028b17753f8f21bc9210de88d",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49011192910"
+      }
+    },
     {
       "number": 1508,
       "title": "Registra collaudi materiali storici e lezioni documento e audio",
@@ -370,9 +390,9 @@
       "milestone": "1.0.0",
       "headSha": "5c9ec463fb3ddc864187e604bb8f75c9f98a0827",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48991483410"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1688,26 +1708,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "5f4300c04a683a82c09d7fda7fcf31e0fe05cc05",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1390,
-      "title": "docs: registra gli esiti di collaudo della 0.74.18",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1390",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-11T10:05:32Z",
-      "mergedAt": "2026-12-11T10:05:29Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "f86afff572d9fd3d00aadb180b11598ebcf135b5",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -5546,13 +5546,50 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#lezione-audio-errore-500-allapertura-dellaula",
         "evidence_note": "Joomla 6.2.2, candidata 0.74.38-dev. Audio lesson facoltativa, MP3 sintetico audio/mpeg da 16.526 byte allegato alla lezione e ready. La versione passa la pubblicazione, l’anteprima editoriale rende un elemento audio con controlli e assenza di accredito. In aula, per un nuovo studente iscritto alla v3 e con consegna PHP attiva, aprire la lezione audio dal programma restituisce 500 Save failed. Check the data and try again. Anche a ricarica, nessun player. Il controllo Documento della stessa iscrizione continua ad aprirsi con progresso 33%. Nessuna riproduzione audio frontend attribuita (#1507). Consegna PHP ripristinata a No, studente disattivato, coda email 0."
+      },
+      {
+        "id": "QA-ISC-07438-PREASSIGNMENT-NO-ACL-GRANT",
+        "requirement_ids": [
+          "ISC-01",
+          "EDGE-13"
+        ],
+        "title": "Preassegnazione esplicita senza cambiare i gruppi Joomla",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#preassegnazione-esplicita-senza-cambiare-i-gruppi-joomla",
+        "evidence_note": "Joomla 6.2.2, candidata 0.74.38-dev. Il profilo sintetico è abilitato con il solo gruppo QA Question Reviewers; la scheda promozionale resta Public e l’accesso didattico del solo corso QA è temporaneamente Super Users. L’anteprima standard di iscrizione amministrativa restituisce il diniego 403, senza creare un’iscrizione. Selezionando esplicitamente la preassegnazione, l’anteprima avvisa che l’assegnazione non concede gruppi e che lezioni, risorse e risposte restano protette. Con motivazione e conferma viene creata una sola assegnazione sulla v3 pubblicata; l’anteprima successiva segnala l’iscrizione già esistente. Nel frontend lo stesso account vede il titolo a 0%, il messaggio sui permessi mancanti e nessun pulsante per accedere all’aula. Il gruppo Joomla non è cambiato. Ripristinando Registered per il corso, sullo stesso accesso compare Start per la stessa assegnazione, ancora a 0%. Nessun ruolo mutato, account QA disattivato al termine e coda email 0. Non provati capienza, concorrenza né ricreazione dell’identità."
+      },
+      {
+        "id": "QA-EDGE-07438-EDGE13-FULL",
+        "requirement_ids": [
+          "EDGE-13"
+        ],
+        "title": "Accettazione EDGE-13: identità, iscrizione e preassegnazione",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#accettazione-edge-13-identità-iscrizione-e-preassegnazione",
+        "evidence_note": "AC-40/55, Joomla 6.2.2, candidata 0.74.38-dev. Due richieste Enroll and start inviate contemporaneamente da schede normali dello stesso account nuovo: entrambe aprono la medesima aula a 0%, il backend contiene una sola iscrizione alla v3 pubblicata anche con v4 in bozza, e l’account mantiene il solo gruppo Registered. La prova QA-ISC-07438-PREASSIGNMENT-NO-ACL-GRANT verifica avviso, negazione senza scelta esplicita, titolo visibile senza fruizione, gruppi invariati, una sola assegnazione e recupero dopo il ripristino del livello. Una diversa identità sintetica con progresso 33% viene eliminata e ricreata con la medesima email e un nuovo ID: area personale inizialmente vuota e nuova iscrizione a 0%; il backend conserva separata la precedente riga Account unavailable al 33%. Una conferma amministrativa lasciata aperta su un altro account sintetico eliminato e ricreato con la stessa email viene rifiutata con 404 e non crea una riga per la nuova identità. Trasferimenti e importazioni massive sono fuori dal perimetro 1.0.0 approvato. Account temporanei rimasti disattivati, configurazione ripristinata e coda email 0."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.38-dev",
-    "createdAt": "2026-12-12T18:36:00Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49010135876/artifacts/16631943595"
+    "createdAt": "2026-12-12T18:45:29Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49011192910/artifacts/16632825920"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
