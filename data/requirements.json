@@ -7,7 +7,7 @@
     "manual": "Parziale",
     "prs": "209;210;211;213;418;496;498;524;684;742;1139;1140;1142;1144;1373;1376",
     "todo": "Nessuno nel perimetro di implementazione core CAT-01 1.0.0: 5/5 criteri implemented. Rimangono i casi di accettazione Joomla, anche per filtri combinati, ACL e associazioni.",
-    "tests": "Collaudo Joomla: filtri combinati, traduzioni e associazioni, paginazione, gestione dipendenze e cancellazione successiva, ruoli e layout; nessuna informazione di corsi/profili/percorsi non accessibili.",
+    "tests": "Provati filtri combinati categoria/tag/docente/percorso/difficoltà/durata, elenco, paginazione e scomparsa della scheda riservata. Restano combinazioni di lingua e disponibilità, ordinamento e altre condizioni ACL.",
     "criteria": "Catalogo.  Viste a schede ed elenco, paginazione, ricerca per titolo e descrizione; filtri per categoria, percorso, docente, difficoltà, lingua e durata. Filtro sui tag e sui corsi disponibili. Non esporre titoli o descrizioni di contenuti riservati salvo scheda promozionale esplicitamente pubblica"
   },
   {
@@ -2754,10 +2754,10 @@
     "area": "UI",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "1315;1319",
     "todo": "Nessuno nel perimetro software approvato del candidato; CI richiesta prima del merge.",
-    "tests": "AC-136: test visuale catalogo con menu, filtri, copertine, avatar, viewport e template; esito separato.",
+    "tests": "Verificati desktop, titoli, accordion, paginazione, metadati, risultato combinato e modalità elenco. Resta continuità del contesto menu e stile dopo Apply (#1487); restano CTA/stati e griglia su viewport ulteriori.",
     "criteria": "Catalogo dei corsi. Titolo da menu, ricerca e filtri in accordion con parametri e paginazione Joomla. Griglia 3/2/1 in funzione del contenitore e variante elenco preservata. Schede con cover 16:9 o fallback, categoria, titolo, sintesi, docente e metadati disponibili. CTA allineate e stati vuoti/filtri attivi; routing e ACL preservati."
   },
   {
@@ -2875,10 +2875,10 @@
     "area": "UI",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "1319",
     "todo": "Nessuno nel perimetro software approvato del candidato; CI richiesta prima del merge.",
-    "tests": "Verificati variazione del conteggio con corso non accessibile e segnaposto senza immagine valida. Restano ampio collaudo di lingua, larghezze e template indipendente.",
+    "tests": "Nessuna per AC-147; singolare del testo tracciato separatamente (#1486).",
     "criteria": "Elenco categorie. Griglia adattiva, titoli e sintesi con immagini facoltative. Variante compatta senza immagine, allineamento delle schede miste. Navigazione gerarchica e conteggi esclusivamente autorizzati."
   },
   {
@@ -2886,10 +2886,10 @@
     "area": "UI",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "1319",
     "todo": "Nessuno nel perimetro software approvato del candidato; CI richiesta prima del merge.",
-    "tests": "AC-148: provati titolo, descrizione, copertina e testo alternativo, sezioni separate, stato vuoto e ACL con Cassiopeia e resa con stile derivato. Restano paginazione su più pagine, template indipendente e più viewport.",
+    "tests": "Nessuna per AC-148 nel perimetro 1.0.0.",
     "criteria": "Singola categoria. Intestazione, cover integra e descrizione condizionale. Sottocategorie compatte e catalogo con card condivise. Parametri e paginazioni supportati, sezioni indipendenti e stati vuoti; ACL preservate."
   },
   {
@@ -2897,10 +2897,10 @@
     "area": "UI",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "1320",
     "todo": "Nessuno nel perimetro software approvato del candidato; CI richiesta prima del merge.",
-    "tests": "Da provare separazione per lingue, paginazione oltre la prima pagina e altre larghezze/template.",
+    "tests": "Nessuna per AC-149 nel perimetro 1.0.0; profilo individuale UI-23 distinto.",
     "criteria": "Elenco docenti. Griglia adattiva con avatar circolare o iniziali locali e nome pubblico. Sintesi e conteggi autorizzati, ordinamento/ricerca/paginazione supportati. CTA profilo e opzioni menu disponibili; nessuna esposizione di account."
   },
   {
@@ -2908,10 +2908,10 @@
     "area": "UI",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "1320",
     "todo": "Nessuno nel perimetro software approvato del candidato; CI richiesta prima del merge.",
-    "tests": "Da provare campi nativi con accessi differenziati, altre larghezze e template, override e paginazione reale.",
+    "tests": "Nessuna per AC-150 nel perimetro 1.0.0.",
     "criteria": "Profilo docente e layout corsi. Profilo con avatar, nome, biografia e metadati autorizzati, mobile verticale. Card corsi condivise senza ripetere docente corrente; co-docenti pubblicabili. Layout alternativo teacher/courses con intestazione compatta, ricerca e paginazione supportate."
   },
   {

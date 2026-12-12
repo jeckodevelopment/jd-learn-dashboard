@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-12T16:16:44.054308+00:00",
+  "generatedAt": "2026-12-12T16:31:23.485226+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "5475a5b6167c3e161ec4075764bedcc339427a2f",
+  "sourceCommit": "a207bb6b4bf2dbf8c215018969ae724e38af145e",
   "progress": 97.07,
   "developmentProgress": 97.07,
-  "manualAcceptanceProgress": 40.17,
+  "manualAcceptanceProgress": 40.6,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 94,
-    "requirements_not_run": 140,
-    "requirements_partial": 71,
-    "requirements_passed": 23,
+    "requirements_with_recorded_result": 95,
+    "requirements_not_run": 139,
+    "requirements_partial": 68,
+    "requirements_passed": 27,
     "requirements_failed": 0,
-    "coverage_percent": 40.17,
-    "fully_accepted_percent": 9.83
+    "coverage_percent": 40.6,
+    "fully_accepted_percent": 11.54
   },
   "macroareas": [
     {
@@ -22,8 +22,8 @@
       "requirements": 43,
       "weight_percent": 18.38,
       "development_evidence_floor_percent": 100.0,
-      "manual_acceptance_coverage_percent": 58.14,
-      "manual_fully_accepted_percent": 13.95,
+      "manual_acceptance_coverage_percent": 60.47,
+      "manual_fully_accepted_percent": 23.26,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -130,11 +130,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 5,
+    "issuesOpen": 6,
     "p0": 0,
     "p1": 0
   },
   "prs": [
+    {
+      "number": 1488,
+      "title": "Registra le accettazioni Joomla per categorie e docenti",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1488",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-12T16:31:06Z",
+      "mergedAt": "2026-12-12T16:31:04Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "dda49005895044989b6edab89a3f4df26d373313",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48997117475"
+      }
+    },
     {
       "number": 1485,
       "title": "Registra l’accettazione CORE-14 e le prove del registro iscritti",
@@ -1693,29 +1713,18 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1379,
-      "title": "Diagnostica la perdita di utenti nella prova di carico manuale",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1379",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-10T00:04:23Z",
-      "mergedAt": "2026-12-10T00:04:20Z",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "3d46162c309517237e865ad1172920099b3a72f6",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1489,
+      "title": "Profilo docente frontend: tradurre il form e rendere coerente il salvataggio della biografia",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1489",
+      "priority": "Non assegnata",
+      "labels": [],
+      "updated": "2026-12-12T16:22:37Z",
+      "milestone": null
+    },
     {
       "number": 1487,
       "title": "Applicare i filtri del catalogo perde il contesto della voce di menu",
@@ -4559,13 +4568,194 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#directory-categorie-conteggio-e-segnaposto-senza-copertina",
         "evidence_note": "Joomla 6.2.2, ospite. In Course categories il conteggio della categoria pubblica passa da uno a zero quando la pagina promozionale dell’unico corso viene limitata a Registered; ripristinando Public torna a uno. La categoria non scompare. Una categoria sintetica salvata dopo aver inserito un percorso immagine locale inesistente mostra il segnaposto compatto e nessun elemento immagine. Non attesta un percorso valido cancellato dopo il salvataggio, secondo template indipendente o altri viewport."
+      },
+      {
+        "id": "QA-UI-07438-CATEGORY-DIRECTORY-TEMPLATES",
+        "requirement_ids": [
+          "UI-20"
+        ],
+        "title": "Directory categorie su Cassiopeia e template indipendente",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#directory-categorie-su-cassiopeia-e-template-indipendente",
+        "evidence_note": "Joomla 6.2.2, ospite. Il template QA è indipendente da Cassiopeia e non sovrascrive i layout JD Learn. A 1363 px Cassiopeia ospita due colonne da 481 px nel contenitore 986 px; nel template indipendente il contenitore da 1184 px usa la griglia larga, e le due schede miste (copertina PNG 640 px con alt, omessa con segnaposto) hanno stessa posizione verticale e altezza. Alla viewport di 420 px via wrapper nativo, le schede occupano una colonna da 388 px e non si sovrappongono. Titolo, sintesi, link alla categoria e conteggi vengono resi anche in italiano. Nota di testo non funzionale: «1 corsi visibili», issue #1486."
+      },
+      {
+        "id": "QA-UI-07438-UI20-FULL",
+        "requirement_ids": [
+          "UI-20"
+        ],
+        "title": "Accettazione UI-20 nel perimetro 1.0.0",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#accettazione-ui-20-nel-perimetro-100",
+        "evidence_note": "AC-147: QA-UI-07418-CATEGORY-DIRECTORY verifica la navigazione gerarchica e l’esclusione di una sottocategoria riservata per l’ospite. QA-UI-07438-CATEGORY-COUNT-FALLBACK prova il conteggio che cambia con l’accesso promozionale e il segnaposto. QA-UI-07438-CATEGORY-DIRECTORY-TEMPLATES completa template indipendente, viewport, copertina, sintesi e allineamento. La grammatica del singolare è tracciata separatamente senza difetto del valore o dei permessi."
+      },
+      {
+        "id": "QA-UI-07438-CATEGORY-DETAIL-PAGES",
+        "requirement_ids": [
+          "UI-21"
+        ],
+        "title": "Dettaglio categoria con seconda pagina reale",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#dettaglio-categoria-con-seconda-pagina-reale",
+        "evidence_note": "Joomla 6.2.2, template indipendente, ospite. Voce Category detail con sei corsi per pagina: sette risultati, prima pagina con sei schede, pagina 2 raggiunta dal pulsante Joomla con start=6 e il settimo corso distinto. La sottocategoria pubblica rimane in entrambe le pagine e la sottocategoria Registered non è mostrata. La sottocategoria pubblica vuota presenta il messaggio previsto. Intestazione, descrizione e cover PNG con alt sono visibili; a 420 px nel wrapper l’immagine risulta caricata, i due blocchi e sei schede sono presenti, senza overflow orizzontale (larghezza documento 405 px)."
+      },
+      {
+        "id": "QA-UI-07438-UI21-FULL",
+        "requirement_ids": [
+          "UI-21"
+        ],
+        "title": "Accettazione UI-21 nel perimetro 1.0.0",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#accettazione-ui-21-nel-perimetro-100",
+        "evidence_note": "AC-148: QA-UI-07418-CATEGORY-SECTIONS verifica Cassiopeia, i due comandi menu indipendenti, lo stato vuoto e ACL; QA-UI-07418-CATEGORY-COVER-STYLE verifica immagine locale integra con testo alternativo e resa nella gerarchia di stile. QA-UI-07438-CATEGORY-DETAIL-PAGES aggiunge il template realmente indipendente, viewport stretto e navigazione reale su due pagine da sei corsi con separazione stabile delle sottocategorie. Non implica accettazione delle altre viste di catalogo o della paginazione del registro iscritti."
+      },
+      {
+        "id": "QA-CAT-07438-CATALOG-MULTIFILTER",
+        "requirement_ids": [
+          "CAT-01",
+          "UI-09"
+        ],
+        "title": "Catalogo: filtri combinati, metadati e riservatezza",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#catalogo-filtri-combinati-metadati-e-riservatezza",
+        "evidence_note": "Joomla 6.2.2, ospite. Una voce dedicata con limite sei usa titolo da menu, accordion chiuso a riposo e tre colonne a desktop nel template indipendente. La seconda pagina mostra il settimo corso con copertina, alt, categoria, sintesi, link al docente, durata stimata e difficoltà. I filtri combinati categoria, tag, difficoltà, durata, docente, percorso e modalità elenco trovano solo il corso corretto e azzerano la pagina. Con promozione Registered la scheda scompare dalla stessa combinazione; tornando Public riappare. La perdita del contesto menu è un risultato separato."
+      },
+      {
+        "id": "QA-UI-07438-CATALOG-FILTER-MENU",
+        "requirement_ids": [
+          "UI-09"
+        ],
+        "title": "Catalogo: perdita della voce di menu dopo Apply",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#catalogo-perdita-della-voce-di-menu-dopo-apply",
+        "evidence_note": "Con due voci catalogo (una standard e una con titolo, template indipendente e limite dedicati), la paginazione resta sulla seconda voce. Aprendo l’accordion e applicando più filtri e la vista elenco, le righe filtrate sono corrette ma si torna all’URL della prima voce, al suo titolo e al suo template. Il limite effettivo non è isolabile con un solo risultato. Tracciato in #1487; UI-09 resta parziale."
+      },
+      {
+        "id": "QA-UI-07438-TEACHERS-LANG-PAGES",
+        "requirement_ids": [
+          "UI-22"
+        ],
+        "title": "Directory docenti: lingue, paginazione e account non esposto",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#directory-docenti-lingue-paginazione-e-account-non-esposto",
+        "evidence_note": "Joomla 6.2.2, ospite. Il template QA indipendente mostra su desktop una griglia con due profili, uno con iniziali e l’altro con immagine locale e alt. Nel wrapper di 420 px sono impilati su una sola colonna da 373 px. Con limite Joomla di un profilo, il link della seconda pagina mostra il docente inglese successivo, non il primo. Con filtro lingua nativo en-GB e it-IT, il profilo All compare in entrambe, mentre i profili monolingui compaiono solo nella rispettiva lingua. Collegando un account sintetico al profilo inglese, nome e biografia del docente sono visibili, ma nome e username dell’account non compaiono in elenco o profilo. Ripristinati plugin lingua, wrapper e collegamento account."
+      },
+      {
+        "id": "QA-UI-07438-UI22-FULL",
+        "requirement_ids": [
+          "UI-22"
+        ],
+        "title": "Accettazione UI-22 nel perimetro 1.0.0",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#accettazione-ui-22-nel-perimetro-100",
+        "evidence_note": "AC-149: QA-UI-07418-TEACHERS-DIRECTORY copre Cassiopeia, ordinamento, ricerca, sintesi, avatar o iniziali, conteggio autorizzato, CTA, controlli menu, profili pubblicati e invisibilità degli altri. QA-UI-07438-TEACHERS-LANG-PAGES completa tema indipendente, viewport, paginazione reale, filtro IT/EN e non esposizione dell’account collegato. Non è accettazione integrale del dettaglio docente UI-23."
+      },
+      {
+        "id": "QA-UI-07438-TEACHER-PROFILE-FIELDS-PAGES",
+        "requirement_ids": [
+          "UI-23"
+        ],
+        "title": "Profilo docente: campi autorizzati e seconda pagina",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#profilo-docente-campi-autorizzati-e-seconda-pagina",
+        "evidence_note": "Joomla 6.2.2, template indipendente. Il profilo presenta avatar, nome, biografia e due corsi pubblici. A 420 px via wrapper nativo, l’avatar è caricato, i due corsi sono presenti e non c’è overflow orizzontale (documento 405 px). Due campi Joomla valorizzati sullo stesso profilo: da ospite il pubblico compare e il Registered non compare; accedendo come discente sintetico Registered compaiono entrambi. Nel layout Corsi del docente, con limite un corso, pagina due mostra l’altro corso mantenendo l’intestazione compatta; ricerca senza corrispondenze dà lo stato vuoto. Il discente è stato bloccato dopo il controllo e il wrapper ripristinato."
+      },
+      {
+        "id": "QA-UI-07438-UI23-FULL",
+        "requirement_ids": [
+          "UI-23"
+        ],
+        "title": "Accettazione UI-23 nel perimetro 1.0.0",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#accettazione-ui-23-nel-perimetro-100",
+        "evidence_note": "AC-150: QA-UI-07418-TEACHER-COURSES attesta Cassiopeia, avatar e biografia, corso e co-docente pubblico senza ripetere il docente corrente, occultamento della scheda Registered e layout alternativo con ricerca. QA-UI-07438-TEACHER-PROFILE-FIELDS-PAGES completa tema realmente indipendente, viewport 420 px, campi nativi con ACL differenziate e paginazione su due pagine. Questa accettazione riguarda il profilo pubblico e Corsi del docente, non l’editor docente."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.38-dev",
-    "createdAt": "2026-12-12T16:15:23Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48995533132/artifacts/16626245716"
+    "createdAt": "2026-12-12T16:30:28Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48997117475/artifacts/16627145866"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
