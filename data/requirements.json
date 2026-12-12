@@ -62,7 +62,7 @@
     "manual": "Parziale",
     "prs": "153;159;162;177;179;183;235",
     "todo": "Nessuno nel ciclo editoriale e preview read-only dei contenuti core; quiz non simulati.",
-    "tests": "Finestre di pubblicazione e fruizione verificate; restano ruoli editoriali distinti, anteprima senza scritture, istante al confine e scenari di aggiornamento di versioni già assegnate.",
+    "tests": "Restano ruolo revisore, transizioni di revisione, prove interattive di anteprima e casi di aggiornamento di versioni già assegnate. Il pulsante di apertura della bozza è tracciato in #1512.",
     "criteria": "Ciclo editoriale.  Bozza → in revisione → pubblicato → archiviato. Pubblicazione riservata ai ruoli autorizzati; date di inizio/fine opzionali. Anteprima come studente senza alterare statistiche reali. Il workflow autorizza la pubblicazione degli aggiornamenti, senza imporre il ritiro del corso vigente per modificarlo; una versione di lavoro non sostituisce quella pubblicata fino alla transizione autorizzata."
   },
   {
@@ -788,7 +788,7 @@
     "manual": "Parziale",
     "prs": "202;718;1309;1475",
     "todo": "Nessuno dei due criteri tecnici JOO-04; eventuali bug emersi dai collaudi saranno tracciati separatamente.",
-    "tests": "Restano CLI/Lazy Scheduler, monitoraggio dei ritardi, ulteriori tipi di task e ricollaudo di #1491.",
+    "tests": "Lazy Scheduler verificato; restano CLI, ritardi, ulteriori tipi di task e ricollaudo di #1491.",
     "criteria": "Attività pianificate per notifiche, scadenze e pulizie, con diagnostica dell'ultima esecuzione. Le autorizzazioni e le scadenze sono comunque controllate al momento dell'accesso: un task in ritardo non deve lasciare aperto un corso scaduto"
   },
   {

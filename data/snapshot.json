@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-12T20:33:49.134890+00:00",
+  "generatedAt": "2026-12-12T20:44:10.640618+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "24aa22025ccc76a84af12e3f56fc4c77a3cdab2b",
+  "sourceCommit": "c18df0c45bff8579b03dee488921afd72c740b20",
   "progress": 97.07,
   "developmentProgress": 97.07,
   "manualAcceptanceProgress": 47.86,
@@ -130,11 +130,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 18,
+    "issuesOpen": 19,
     "p0": 0,
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1513,
+      "title": "docs: registra runner Lazy e collaudo bozza editoriale",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1513",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-12T20:43:52Z",
+      "mergedAt": "2026-12-12T20:43:50Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "6a5a5cbc820742d09627c8346b76e16209749d96",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49023088885"
+      }
+    },
     {
       "number": 1511,
       "title": "docs: registra il collaudo integrale del catalogo CAT-01",
@@ -350,9 +370,9 @@
       "milestone": "1.0.0",
       "headSha": "5ea84279d187b4e79ab3c728d03ac3e6096c60d5",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48998353270"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1693,29 +1713,21 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1394,
-      "title": "docs: registra il collaudo manuale del quiz a tempo",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1394",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-11T11:52:07Z",
-      "mergedAt": "2026-12-11T11:52:04Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "504b9a85ee46d0973c7d637baf4de572e56617f2",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1514,
+      "title": "Pubblicazione: indicare quale regola manca quando una lezione ha l’anteprima pubblica",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1514",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-12T20:38:21Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1512,
       "title": "Programma: «Edit curriculum» proposto all’editor anche quando la creazione della bozza è negata",
@@ -5652,13 +5664,50 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#catalogo-accettazione-integrale-cat-01",
         "evidence_note": "Joomla 6.2.2, candidata 0.74.38-dev. Il caso QA-CAT-07438-CATALOG-MULTIFILTER documenta griglia/elenco, due pagine, filtri categoria/docente/percorso/difficoltà/durata/tag combinati e controllo della scheda riservata. Nel nuovo lotto: (1) ordinamento per titolo con Alfabetico → Fondamenti → Zeta, per durata con 15 → 75 → non specificata, e filtro 61–120 che seleziona il corso da 75 minuti. (2) In assenza del filtro sono consultabili i quattro corsi autorizzati; con le quattro combinazioni ammissioni/erogazione torna solo aperte/attiva. Categoria + ricerca Zeta + disponibilità non dà risultati; Clear filters fa tornare il corso, e la scheda promozionale sospesa è consultabile senza comandi di avvio per il discente. (3) Il catalogo en-GB esclude il corso it-IT, il catalogo it-IT esclude en-GB; il corso Tutte compare in entrambi. Riattivando la didattica del corso it-IT, compare nel filtro italiano ma non in quello inglese. Locale predefinito en-GB ripristinato. (4) Sette corsi corrispondenti: sei sulla prima pagina e uno sulla seconda, con disponibilità ancora attiva sia da ospite sia da Registered. Disabilitando i filtri nella voce Joomla, il collegamento precedente non restringe più i risultati; impostazione ripristinata. (5) Ricerca per titolo e per parola presente solo nella sintesi: zero risultati da ospite per la scheda Registered, il corso corretto come Registered. La categoria resa temporaneamente Registered nasconde tutti i corsi all’ospite anche con filtro attivo; ripristinata Public, i risultati riappaiono. Pubblicazione futura sul corso di controllo lo esclude dalla ricerca con filtro attivo; ripristinata la data, il risultato torna. Il discente risulta nuovamente disattivato e la coda resta invariata, senza nuovi accodamenti."
+      },
+      {
+        "id": "QA-JOO-07438-SCHEDULER-QUIZ-LAZY",
+        "requirement_ids": [
+          "JOO-04"
+        ],
+        "title": "Scheduler: chiusura del quiz con Lazy Scheduler",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#scheduler-chiusura-del-quiz-con-lazy-scheduler",
+        "evidence_note": "Joomla 6.2.2, 0.74.38-dev. Plugin System – Schedule Runner attivo, Lazy abilitato. Intervallo richieste abbassato da 300 a 15 secondi e task quiz da 5 a 1 minuto. Nel clone sintetico QA Paginazione 6 il discente Registered raggiunge 50%, apre il quiz a tempo, salva 4 alle 20:20:30 UTC, lascia il quiz e resta sulla home. Il primo giro Lazy (#3, precedente alla scadenza) ha codice 0 e non chiude il tentativo; il registro resta 50%. Dopo scadenza 20:21:26 e normale visita della home, lo storico nativo mostra giro #4 con codice 0, e prima che il discente riapra il quiz il backend è già al 100%, completamento registrato alle 20:21:26 UTC. Poi frontend Expired · 1/1. Nessun Run Task manuale durante la prova. Task quiz disabilitato e intervallo ricondotto a 5 min, Lazy a 300 s, discente bloccato. Task email mai eseguito, coda invariata due righe preesistenti di test, zero tentativi. Restano CLI, ritardi e altri task; nessuna accettazione integrale JOO-04."
+      },
+      {
+        "id": "QA-AUT-07438-WORKING-COPY-EDITOR",
+        "requirement_ids": [
+          "AUT-02",
+          "CORE-15"
+        ],
+        "title": "Copia di lavoro con ruolo editoriale separato",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#copia-di-lavoro-con-ruolo-editoriale-separato",
+        "evidence_note": "Joomla 6.2.2, candidata 0.74.38-dev. Il gruppo sintetico editor (figlio di Manager) può aprire JD Learn e ha Create e Edit del componente, con Edit State negato. Per il corso sintetico QA Paginazione 2 consulta v1 Published; Edit curriculum appare ma mostra un diniego generico e non crea una bozza (#1512). L’amministratore avvia v2 Draft. Tornando come editor si può aggiungere e salvare una nuova lezione nella v2; non sono proposte transizioni di pubblicazione. Visita da ospite alla scheda promozionale: il programma v1 resta accessibile e mostra le due lezioni iniziali, non quella della bozza. Account editor bloccato dopo il collaudo. L’amministratore apre Editorial preview della v2 e la nuova lezione: testo visibile, iscrizioni zero prima e dopo (conteggio del registro). Non verificati separatamente tentativi/sessioni, flussi interattivi in anteprima o ruolo revisore; nessuna accettazione integrale."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.38-dev",
-    "createdAt": "2026-12-12T20:25:22Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49021483272/artifacts/16636941999"
+    "createdAt": "2026-12-12T20:40:42Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49023088885/artifacts/16637796795"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
