@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-12T16:42:45.554887+00:00",
+  "generatedAt": "2026-12-12T16:56:40.248173+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "d9674390a60b02d3d9c5875bc0fddb9756233ef3",
+  "sourceCommit": "97e1ef3a244ceead7b92cd56abe9a629ac5bc80f",
   "progress": 97.07,
   "developmentProgress": 97.07,
-  "manualAcceptanceProgress": 41.03,
+  "manualAcceptanceProgress": 41.45,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 96,
-    "requirements_not_run": 138,
-    "requirements_partial": 68,
+    "requirements_with_recorded_result": 97,
+    "requirements_not_run": 137,
+    "requirements_partial": 69,
     "requirements_passed": 28,
     "requirements_failed": 0,
-    "coverage_percent": 41.03,
+    "coverage_percent": 41.45,
     "fully_accepted_percent": 11.97
   },
   "macroareas": [
@@ -118,7 +118,7 @@
       "requirements": 15,
       "weight_percent": 6.41,
       "development_evidence_floor_percent": 88.33,
-      "manual_acceptance_coverage_percent": 26.67,
+      "manual_acceptance_coverage_percent": 33.33,
       "manual_fully_accepted_percent": 0.0,
       "missing_criteria": 5,
       "unverifiable_criteria": 3,
@@ -130,11 +130,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 7,
+    "issuesOpen": 10,
     "p0": 0,
     "p1": 0
   },
   "prs": [
+    {
+      "number": 1492,
+      "title": "Registra collaudi Scheduler, editor Joomla e guida contestuale",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1492",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-12T16:56:20Z",
+      "mergedAt": "2026-12-12T16:56:18Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "80584ee0c0da2d2b7985b9c3f9157fee6a93aee2",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48999584225"
+      }
+    },
     {
       "number": 1490,
       "title": "Registra l’accettazione della scheda corso e i collaudi delle viste personali",
@@ -1693,29 +1713,36 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1381,
-      "title": "Evita la contesa della pulizia globale all’avvio dei video",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1381",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-10T11:01:44Z",
-      "mergedAt": "2026-12-10T11:01:42Z",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "19ad150bac5de141f42769fcbbd7e5c2a95ec5a5",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1495,
+      "title": "Recupero attestati: Calcola anteprima torna alla dashboard senza risultati",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1495",
+      "priority": "Non assegnata",
+      "labels": [],
+      "updated": "2026-12-12T16:56:08Z",
+      "milestone": null
+    },
+    {
+      "number": 1494,
+      "title": "Docenti: il pulsante di ripristino mostra JTOOLBAR_RESTORE in inglese",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1494",
+      "priority": "Non assegnata",
+      "labels": [],
+      "updated": "2026-12-12T16:49:16Z",
+      "milestone": null
+    },
+    {
+      "number": 1493,
+      "title": "Associazioni multilingua: Joomla mostra «Edit not permitted» sui corsi JD Learn",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1493",
+      "priority": "Non assegnata",
+      "labels": [],
+      "updated": "2026-12-12T16:46:14Z",
+      "milestone": null
+    },
     {
       "number": 1491,
       "title": "La diagnostica Scheduler conta anche i task cestinati come duplicati",
@@ -4812,13 +4839,121 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#i-miei-corsi-filtri-stato-vuoto-e-ripresa",
         "evidence_note": "AC-141, Joomla 6.2.2, template indipendente. La voce sintetica fornisce il titolo, i filtri per stato, lo stato aula disponibile e il progresso accessibile del 50%. Completed mostra uno stato vuoto e il collegamento al catalogo, In progress ripristina la riga e Resume apre l’aula conservando il 50%. Un ospite che apre la voce pubblica non vede dati della lista e riceve 401. Nella singola iscrizione di prova non erano visibili copertina e docente; il controllo va ripetuto con iscrizioni a corsi che li hanno nella versione di consegna. Restano paginazione oltre una pagina, ordinamento tra più corsi, verifica responsive e storico/attestati. Il discente ha fatto logout ed è stato bloccato; coda email senza messaggi."
+      },
+      {
+        "id": "QA-JOO-07438-SCHEDULER-HEALTH-BASELINE",
+        "requirement_ids": [
+          "JOO-04"
+        ],
+        "title": "Diagnostica Scheduler: stato e duplicati reali",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#diagnostica-scheduler-stato-e-duplicati-reali",
+        "evidence_note": "Joomla 6.2.2. Diagnostica mostra Disabled per la coda mail e la scadenza quiz, Not configured per pulizia allegati e recupero attestati, Never come ultima esecuzione e prossima esecuzione coerente con Scheduler. Un secondo task quiz disabilitato attiva Duplicate tasks: investigate. Nessuna attività eseguita, nessuna email in coda."
+      },
+      {
+        "id": "QA-JOO-07438-SCHEDULER-HEALTH-TRASH",
+        "requirement_ids": [
+          "JOO-04"
+        ],
+        "title": "Diagnostica Scheduler: falso duplicato nel cestino",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#diagnostica-scheduler-falso-duplicato-nel-cestino",
+        "evidence_note": "Il duplicato sintetico cestinato non è nella lista ordinaria di Scheduler, ma è presente con filtro Trashed. La diagnostica continua a contarlo dopo nuova apertura. Eliminato definitivamente solo il duplicato, l’originale torna Disabled. Issue #1491. Cron, Lazy Scheduler ed esiti di esecuzione non sono stati collaudati; JOO-04 resta parziale."
+      },
+      {
+        "id": "QA-CORE-07438-JOOMLA-EDITOR-AND-CONTENT",
+        "requirement_ids": [
+          "CORE-11"
+        ],
+        "title": "Editor Joomla e preparazione di biografia, campo Editor e anteprima",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#editor-joomla-e-preparazione-di-biografia-campo-editor-e-anteprima",
+        "evidence_note": "AC-66, Joomla 6.2.2. Cambiando Editor Joomla del solo account di prova a Editor - None, la descrizione completa del corso usa textarea senza iframe; ripristinando il valore predefinito torna TinyMCE. In un profilo sintetico, Load Modules rende il modulo nativo senza posizione globale dalla biografia. Un testo con strong e un elemento personalizzato innocuo conserva testo e formattazione ammessa, non l’elemento fuori lista. Un campo Joomla Editor con Safe HTML rende il modulo sul profilo Public; passando il campo a Registered il contenuto scompare per l’ospite. Il campo è stato poi disattivato e la biografia ripristinata. Nella copia sintetica pubblicata V3, la sola anteprima autorizzata rende il corpo e il modulo Joomla. Restano campi Editor di corso e lezione, trascrizioni e perimetro di ruoli/plugin da coprire. Integra QA-CORE-07418-CONTENT-PREPARE; CORE-11 resta parziale."
+      },
+      {
+        "id": "QA-DOC-07438-BILINGUAL-CONTEXT-HELP",
+        "requirement_ids": [
+          "DOC-05"
+        ],
+        "title": "Guida contestuale inglese e italiana su cinque viste",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#guida-contestuale-inglese-e-italiana-su-cinque-viste",
+        "evidence_note": "Installazione Joomla 6.2.2, candidata 0.74.38-dev. Il comando nativo di editor corso, diagnostica, coda email, disponibilità corso e registro iscritti espone una guida locale pertinente; in inglese e in italiano si aprono i cinque file distinti e tutti i collegamenti raggiungono il capitolo corretto del manuale locale. Nel registro iscritti, Invio sul pulsante Help apre realmente la finestra della guida prevista. Lingua dell’account ripristinata. Restano tutte le altre viste, altri ruoli, tastiera estesa e percorso di upgrade."
+      },
+      {
+        "id": "QA-UI-07438-MYCOURSES-TEMPLATES-MOBILE",
+        "requirement_ids": [
+          "UI-14"
+        ],
+        "title": "I miei corsi: template e viewport 420 pixel",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#i-miei-corsi-template-e-viewport-420-pixel",
+        "evidence_note": "AC-141. Sulla stessa iscrizione in progresso al 50%, Cassiopeia mantiene barra e Resume. Nel template indipendente, wrapper Joomla a 420 px con documento 405 px, la scheda misura 373 px e la copertina mancante ha un fallback locale. Nessun overflow orizzontale. Titolo e stato restano disponibili. Voce, wrapper e blocco dell’account ripristinati."
+      },
+      {
+        "id": "QA-CORE-07438-WORKFLOW-LOG-AND-AVAILABILITY",
+        "requirement_ids": [
+          "CORE-17"
+        ],
+        "title": "Registro azioni e audit disponibilità separati",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#registro-azioni-e-audit-disponibilita-separati",
+        "evidence_note": "AC-24/72, Joomla 6.2.2. User Actions Log filtrato per JD Learn mostra una riga per ciascuna pubblicazione V2 e V3 della copia sintetica, con corso, versione, workflow, operatore e data; il messaggio non include testo della lezione o dati del discente. Chiusura e riapertura delle ammissioni hanno due righe operative nella sezione Availability change history della stessa copia. Questo riscontro integra QA-CORE-07418-JOOMLA-ACTION-LOG; non prova tutte le operazioni, i ruoli o i rollback e non chiude CORE-17."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.38-dev",
-    "createdAt": "2026-12-12T16:40:27Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48998353270/artifacts/16626019897"
+    "createdAt": "2026-12-12T16:52:42Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48999584225/artifacts/16627238303"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

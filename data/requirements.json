@@ -788,7 +788,7 @@
     "manual": "Parziale",
     "prs": "202;718;1309;1475",
     "todo": "Nessuno dei due criteri tecnici JOO-04; eventuali bug emersi dai collaudi saranno tracciati separatamente.",
-    "tests": "Salvataggio con intervallo unico verificato su Joomla 6.2.2. Restano cron CLI/Lazy Scheduler, ultima e prossima esecuzione, assenza/duplicati/ritardi/fallimenti, ACL e IT/EN. Nessuna prova SMTP.",
+    "tests": "Restano cron CLI/Lazy Scheduler, monitoraggio dei ritardi ed esiti del runner e verifica dopo la correzione di #1491, falso duplicato per task cestinati.",
     "criteria": "Attività pianificate per notifiche, scadenze e pulizie, con diagnostica dell'ultima esecuzione. Le autorizzazioni e le scadenze sono comunque controllate al momento dell'accesso: un task in ritardo non deve lasciare aperto un corso scaduto"
   },
   {
@@ -920,7 +920,7 @@
     "manual": "Parziale",
     "prs": "183;1036;1104;1106;1109;1118;1127;1128;1131;1148;1150;1324",
     "todo": "Nessuno: nessun contesto software documentato CORE-11 resta escluso dalla matrice 1.0.0. L’accettazione manuale di AC-66 con plugin content reali e ruoli/installazioni Joomla differenti resta distinta.",
-    "tests": "Provata la resa Load Modules su descrizioni corso, categoria, percorso e corpo della lezione, senza contenuto nell’aula di un ospite. Restano biografia docente, anteprima, campi Editor, trascrizioni, ruoli e altre configurazioni di plugin.",
+    "tests": "AC-66: restano campi Editor di corso e lezione, trascrizioni e altre combinazioni di ACL e plugin. Positivi editor Joomla alternativo, biografia, campo Editor del docente e anteprima autorizzata.",
     "criteria": "Editor e content plugin; Editor selezionato in Joomla; applicare gli eventi di preparazione contenuto nei contesti documentati, rispettando filtri e autorizzazioni"
   },
   {
@@ -2567,10 +2567,10 @@
     "area": "DOC",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "710;712;714;716",
     "todo": "Nessuno per i tre criteri tecnici DOC-05; eventuali correzioni verranno tracciate se emergono dal collaudo Joomla reale.",
-    "tests": "Eseguire tutte le 29 viste e i 58 link su Joomla IT/EN, installazione e upgrade, ACL, tastiera, screen reader, viewport mobile; registrare esiti reali.",
+    "tests": "DOC-05: restano le altre viste dell’inventario, tastiera e ruoli estesi, e verifica dopo upgrade. Cinque viste e i relativi capitoli locali verificati in IT/EN.",
     "criteria": "Guida contestuale IT/EN per schermate amministrative Joomla, collegata ai capitoli pertinenti del manuale."
   },
   {
@@ -2812,7 +2812,7 @@
     "manual": "Parziale",
     "prs": "1317;1466",
     "todo": "Nessuno nel perimetro software approvato del candidato; CI richiesta prima del merge.",
-    "tests": "AC-141: restano ordinamento e paginazione, copertina e docente sui dati della versione assegnata, responsive, storico/attestati.",
+    "tests": "AC-141: restano ordinamento e paginazione su più corsi, copertina e docente nella versione assegnata e storico/attestati. Verificati Cassiopeia e 420 px nel template indipendente.",
     "criteria": "I miei corsi. Filtri per stato, ordinamento attività e paginazione secondo proiezioni. Righe adattive con cover, docente, stato e progresso. Azioni autorizzate, storico anche senza accesso, attestati disponibili e stati vuoti."
   },
   {
