@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-12T01:04:23.157151+00:00",
+  "generatedAt": "2026-12-12T01:22:05.117325+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "1b89f1a3e250af23fdee4f6f6017a52bea5fc997",
+  "sourceCommit": "4440911cedd42e56680f81e5e5a13c0f4fe8d2c1",
   "progress": 97.07,
   "developmentProgress": 97.07,
   "manualAcceptanceProgress": 39.32,
@@ -130,11 +130,30 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 21,
+    "issuesOpen": 20,
     "p0": 0,
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1458,
+      "title": "fix(iscrizioni): mostra l’esito di rifiuto senza riaprire la richiesta",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1458",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-12T01:21:36Z",
+      "mergedAt": "2026-12-12T01:21:34Z",
+      "labels": [
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "a14a35bed2812dcb2e975d15baea24cc00cbcf8b",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48911330776"
+      }
+    },
     {
       "number": 1457,
       "title": "fix(quiz): conserva il modulo se il numero di domande da estrarre non è valido",
@@ -307,9 +326,9 @@
       "milestone": "1.0.0",
       "headSha": "a149d8c74bc67fedc3aa95eeabd25c8293a0f8dd",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48887558234"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -327,9 +346,9 @@
       "milestone": "1.0.0",
       "headSha": "4243dedaa2e23a9a01fa2914cf4f24b2ba5ef7a4",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48878373833"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1713,194 +1732,9 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1347,
-      "title": "docs(DOC-02): completa la revisione delle 29 schermate amministrative",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1347",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-09T07:08:48Z",
-      "mergedAt": "2026-12-09T07:08:45Z",
-      "labels": [
-        "documentation",
-        "P0"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "0f538383e276af858cacb55c247af5245156dc8f",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
-    {
-      "number": 1440,
-      "title": "Editor corso: l’aiuto per Request with approval descrive un flusso non ancora disponibile",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1440",
-      "priority": "P2",
-      "labels": [
-        "P2"
-      ],
-      "updated": "2026-12-11T19:30:45Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1438,
-      "title": "Upload MP4: spiegare i prerequisiti mancanti nella lezione invece della pagina 503",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1438",
-      "priority": "P2",
-      "labels": [
-        "P2"
-      ],
-      "updated": "2026-12-11T19:13:29Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1435,
-      "title": "Permessi docenti: Edit Own e Edit State mostrano chiavi non tradotte",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1435",
-      "priority": "P2",
-      "labels": [
-        "P2"
-      ],
-      "updated": "2026-12-11T18:50:31Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1434,
-      "title": "Chiarire la precedenza tra sequenza e prerequisiti dichiarati per lezioni facoltative",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1434",
-      "priority": "P2",
-      "labels": [
-        "P2"
-      ],
-      "updated": "2026-12-11T18:49:27Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1433,
-      "title": "Chiarire il calcolo del progresso del percorso per corsi non fruibili o non iscritti",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1433",
-      "priority": "P2",
-      "labels": [
-        "P2"
-      ],
-      "updated": "2026-12-11T18:49:26Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1432,
-      "title": "Catalogo: filtro durata e scheda leggono valori diversi",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1432",
-      "priority": "P2",
-      "labels": [
-        "P2"
-      ],
-      "updated": "2026-12-11T18:49:23Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1431,
-      "title": "L’anteprima di preassegnazione non funziona per il discente senza accesso attuale",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1431",
-      "priority": "P2",
-      "labels": [
-        "P2"
-      ],
-      "updated": "2026-12-11T18:49:22Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1430,
-      "title": "Attestati per corso: il selettore duplicato riporta Yes a Use global",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1430",
-      "priority": "P2",
-      "labels": [
-        "P2"
-      ],
-      "updated": "2026-12-11T18:49:21Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1429,
-      "title": "SEO: la canonical del corso cambia a seconda della voce di menu",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1429",
-      "priority": "P2",
-      "labels": [
-        "P2"
-      ],
-      "updated": "2026-12-11T18:49:20Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1428,
-      "title": "Dopo il ripristino dal cestino manca una transizione per ripubblicare il corso",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1428",
-      "priority": "P2",
-      "labels": [
-        "P2"
-      ],
-      "updated": "2026-12-11T18:49:18Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1427,
-      "title": "Localizzazione: JTOOLBAR_RESTORE visibile per corsi e percorsi cestinati",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1427",
-      "priority": "P2",
-      "labels": [
-        "P2"
-      ],
-      "updated": "2026-12-11T18:49:17Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1426,
-      "title": "Versioni Joomla: Restore della presentazione del corso restituisce errore 500",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1426",
-      "priority": "P2",
-      "labels": [
-        "P2"
-      ],
-      "updated": "2026-12-11T18:49:16Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1425,
-      "title": "Smart Search: il corso pubblico non è indicizzato dopo pubblicazione o ripristino",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1425",
-      "priority": "P2",
-      "labels": [
-        "P2"
-      ],
-      "updated": "2026-12-11T18:49:15Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1424,
-      "title": "Corsi: manca il selettore Tags nell’editor",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1424",
-      "priority": "P2",
-      "labels": [
-        "P2"
-      ],
-      "updated": "2026-12-11T18:49:14Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1423,
-      "title": "Ammissioni chiuse: la scheda propone ancora Enroll and start",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1423",
-      "priority": "P2",
-      "labels": [
-        "P2"
-      ],
-      "updated": "2026-12-11T18:49:12Z",
-      "milestone": "1.0.0"
-    },
     {
       "number": 1422,
       "title": "My courses: Review resta disponibile quando la didattica è sospesa",
@@ -1909,7 +1743,7 @@
       "labels": [
         "P2"
       ],
-      "updated": "2026-12-11T18:49:11Z",
+      "updated": "2026-12-12T01:18:08Z",
       "milestone": "1.0.0"
     },
     {
@@ -1920,7 +1754,7 @@
       "labels": [
         "P2"
       ],
-      "updated": "2026-12-11T18:49:09Z",
+      "updated": "2026-12-12T01:17:59Z",
       "milestone": "1.0.0"
     },
     {
@@ -1932,7 +1766,7 @@
         "bug",
         "P2"
       ],
-      "updated": "2026-12-11T11:55:06Z",
+      "updated": "2026-12-12T01:17:50Z",
       "milestone": "1.0.0"
     },
     {
@@ -1944,19 +1778,172 @@
         "bug",
         "P2"
       ],
-      "updated": "2026-12-11T11:29:12Z",
+      "updated": "2026-12-12T01:17:37Z",
       "milestone": "1.0.0"
     },
     {
-      "number": 1388,
-      "title": "Dopo il rifiuto di un’iscrizione ricompare Request enrolment e il clic apre un errore 409",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1388",
+      "number": 1423,
+      "title": "Ammissioni chiuse: la scheda propone ancora Enroll and start",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1423",
       "priority": "P2",
       "labels": [
-        "bug",
         "P2"
       ],
-      "updated": "2026-12-10T21:53:41Z",
+      "updated": "2026-12-12T01:16:50Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 1424,
+      "title": "Corsi: manca il selettore Tags nell’editor",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1424",
+      "priority": "P2",
+      "labels": [
+        "P2"
+      ],
+      "updated": "2026-12-12T01:16:42Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 1425,
+      "title": "Smart Search: il corso pubblico non è indicizzato dopo pubblicazione o ripristino",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1425",
+      "priority": "P2",
+      "labels": [
+        "P2"
+      ],
+      "updated": "2026-12-12T01:16:35Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 1426,
+      "title": "Versioni Joomla: Restore della presentazione del corso restituisce errore 500",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1426",
+      "priority": "P2",
+      "labels": [
+        "P2"
+      ],
+      "updated": "2026-12-12T01:16:28Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 1427,
+      "title": "Localizzazione: JTOOLBAR_RESTORE visibile per corsi e percorsi cestinati",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1427",
+      "priority": "P2",
+      "labels": [
+        "P2"
+      ],
+      "updated": "2026-12-12T01:16:21Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 1428,
+      "title": "Dopo il ripristino dal cestino manca una transizione per ripubblicare il corso",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1428",
+      "priority": "P2",
+      "labels": [
+        "P2"
+      ],
+      "updated": "2026-12-12T01:16:11Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 1429,
+      "title": "SEO: la canonical del corso cambia a seconda della voce di menu",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1429",
+      "priority": "P2",
+      "labels": [
+        "P2"
+      ],
+      "updated": "2026-12-12T01:16:02Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 1430,
+      "title": "Attestati per corso: il selettore duplicato riporta Yes a Use global",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1430",
+      "priority": "P2",
+      "labels": [
+        "P2"
+      ],
+      "updated": "2026-12-12T01:15:50Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 1431,
+      "title": "L’anteprima di preassegnazione non funziona per il discente senza accesso attuale",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1431",
+      "priority": "P2",
+      "labels": [
+        "P2"
+      ],
+      "updated": "2026-12-12T01:15:41Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 1433,
+      "title": "Chiarire il calcolo del progresso del percorso per corsi non fruibili o non iscritti",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1433",
+      "priority": "P2",
+      "labels": [
+        "P2"
+      ],
+      "updated": "2026-12-12T01:15:31Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 1432,
+      "title": "Catalogo: filtro durata e scheda leggono valori diversi",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1432",
+      "priority": "P2",
+      "labels": [
+        "P2"
+      ],
+      "updated": "2026-12-12T01:15:15Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 1434,
+      "title": "Chiarire la precedenza tra sequenza e prerequisiti dichiarati per lezioni facoltative",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1434",
+      "priority": "P2",
+      "labels": [
+        "P2"
+      ],
+      "updated": "2026-12-12T01:15:06Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 1435,
+      "title": "Permessi docenti: Edit Own e Edit State mostrano chiavi non tradotte",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1435",
+      "priority": "P2",
+      "labels": [
+        "P2"
+      ],
+      "updated": "2026-12-12T01:14:58Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 1438,
+      "title": "Upload MP4: spiegare i prerequisiti mancanti nella lezione invece della pagina 503",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1438",
+      "priority": "P2",
+      "labels": [
+        "P2"
+      ],
+      "updated": "2026-12-12T01:14:51Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 1440,
+      "title": "Editor corso: l’aiuto per Request with approval descrive un flusso non ancora disponibile",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1440",
+      "priority": "P2",
+      "labels": [
+        "P2"
+      ],
+      "updated": "2026-12-12T01:14:41Z",
       "milestone": "1.0.0"
     },
     {
@@ -4311,9 +4298,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.74.21-dev",
-    "createdAt": "2026-12-12T01:03:39Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48909481583/artifacts/16588037556"
+    "name": "JD-Learn-0.74.22-dev",
+    "createdAt": "2026-12-12T01:19:19Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48911330776/artifacts/16588079967"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
