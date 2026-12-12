@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-12T18:48:21.262417+00:00",
+  "generatedAt": "2026-12-12T20:18:02.316164+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "47239544a9292eb1fe1269d79ef4682ff8bae49c",
+  "sourceCommit": "14c44590d1a82f0a3009d1ec0b0f95edbcebe095",
   "progress": 97.07,
   "developmentProgress": 97.07,
-  "manualAcceptanceProgress": 47.44,
+  "manualAcceptanceProgress": 47.86,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 111,
-    "requirements_not_run": 123,
-    "requirements_partial": 77,
+    "requirements_with_recorded_result": 112,
+    "requirements_not_run": 122,
+    "requirements_partial": 78,
     "requirements_passed": 33,
     "requirements_failed": 1,
-    "coverage_percent": 47.44,
+    "coverage_percent": 47.86,
     "fully_accepted_percent": 14.1
   },
   "macroareas": [
@@ -118,7 +118,7 @@
       "requirements": 15,
       "weight_percent": 6.41,
       "development_evidence_floor_percent": 88.33,
-      "manual_acceptance_coverage_percent": 33.33,
+      "manual_acceptance_coverage_percent": 40.0,
       "manual_fully_accepted_percent": 0.0,
       "missing_criteria": 5,
       "unverifiable_criteria": 3,
@@ -135,6 +135,26 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1510,
+      "title": "docs: collauda installazione pulita e runner Scheduler su Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1510",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-12T20:17:36Z",
+      "mergedAt": "2026-12-12T20:17:34Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "524b3ccd15bb8228fbaeae89b3ece7c87aff4a6a",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49020424146"
+      }
+    },
     {
       "number": 1509,
       "title": "Registra l’accettazione EDGE-13 su identità e iscrizioni",
@@ -350,9 +370,9 @@
       "milestone": "1.0.0",
       "headSha": "4ffec422a9741840594d2f0218f81376c9e3af86",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48995533132"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -370,9 +390,9 @@
       "milestone": "1.0.0",
       "headSha": "411aef1583ef484743b2107c5b727d51ea6ad829",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48994293774"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1688,26 +1708,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "2fe2559029130cf6c0444d2d13eb09041bae179d",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1391,
-      "title": "docs: riconcilia collaudi Joomla 0.74.18 nella matrice",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1391",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-11T11:30:10Z",
-      "mergedAt": "2026-12-11T11:30:08Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "5f4300c04a683a82c09d7fda7fcf31e0fe05cc05",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -5583,13 +5583,52 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#accettazione-edge-13-identità-iscrizione-e-preassegnazione",
         "evidence_note": "AC-40/55, Joomla 6.2.2, candidata 0.74.38-dev. Due richieste Enroll and start inviate contemporaneamente da schede normali dello stesso account nuovo: entrambe aprono la medesima aula a 0%, il backend contiene una sola iscrizione alla v3 pubblicata anche con v4 in bozza, e l’account mantiene il solo gruppo Registered. La prova QA-ISC-07438-PREASSIGNMENT-NO-ACL-GRANT verifica avviso, negazione senza scelta esplicita, titolo visibile senza fruizione, gruppi invariati, una sola assegnazione e recupero dopo il ripristino del livello. Una diversa identità sintetica con progresso 33% viene eliminata e ricreata con la medesima email e un nuovo ID: area personale inizialmente vuota e nuova iscrizione a 0%; il backend conserva separata la precedente riga Account unavailable al 33%. Una conferma amministrativa lasciata aperta su un altro account sintetico eliminato e ricreato con la stessa email viene rifiutata con 404 e non crea una riga per la nuova identità. Trasferimenti e importazioni massive sono fuori dal perimetro 1.0.0 approvato. Account temporanei rimasti disattivati, configurazione ripristinata e coda email 0."
+      },
+      {
+        "id": "QA-JOO-07438-SCHEDULER-QUIZ-MANUAL-RUN",
+        "requirement_ids": [
+          "JOO-04"
+        ],
+        "title": "Scheduler: esecuzione manuale registrata",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#scheduler-esecuzione-manuale-registrata",
+        "evidence_note": "Joomla 6.2.2, installazione pulita. In System → Scheduled Tasks sono disponibili quattro tipi JD Learn e viene preconfigurato soltanto il task email, disabilitato. Creato il task di scadenza quiz con intervallo di 5 minuti e limite di 25, eseguito con Run Task senza tentativi presenti. Il pannello mostra Completed, durata circa 0,06 s; Execution History mostra una sola esecuzione con codice 0. Dopo aver disabilitato il task di prova, JD Learn → Component diagnostics riporta Disabled, ultima e prossima esecuzione coerenti, Last exit code: 0 e 0 errori. Seconda esecuzione: un discente esclusivamente Registered ha raggiunto il 50%, avviato un quiz da 60 secondi, salvato la risposta corretta e lasciato la pagina. Passato il termine, Run Task restituisce Completed; Execution History mostra la seconda esecuzione con codice 0. Prima di riaprire il quiz, il registro backend indica Completed · 100% con data di completamento uguale alla scadenza del tentativo. Poi il frontend mostra Expired · 1/1 e Time expired, senza consegna manuale. Discente disattivato. Joomla Send Mail era già su No e il task email è rimasto disabilitato e mai eseguito. La coda JD Learn ha comunque creato due notifiche per il solo account sintetico con dominio .invalid (iscrizione e completamento), entrambe Pending e con zero tentativi di invio. Disattivate anche le notifiche operative nelle opzioni di JD Learn prima di proseguire. Restano CLI/Lazy Scheduler, monitoraggio dei ritardi, ulteriori tipi di task e il rilievo #1491."
+      },
+      {
+        "id": "QA-DOC-07438-CLEAN-FIRST-COURSE",
+        "requirement_ids": [
+          "DOC-01",
+          "JOO-01",
+          "JOO-03",
+          "CORE-11"
+        ],
+        "title": "Installazione pulita e primo corso",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#installazione-pulita-e-primo-corso",
+        "evidence_note": "Su Joomla 6.2.2 senza JD Learn, Send Mail impostato su No prima dell’installazione. Extensions → Install accetta lo ZIP ufficiale della candidata e conferma Installation of the package was successful. Nella UI inglese sono stati creati categoria con alias esplicito, corso con descrizione completa tramite editor, modulo e lezione testuale obbligatoria. Approve and publish porta la versione 1 a Published; Editorial preview apre la lezione e mostra il testo salvato con l’editor Joomla. Non è stato svolto l’intero walkthrough della guida IT/EN; non provati upgrade via feed, backup/ripristino, content plugin o trascrizioni. Nessun requisito promosso ad accettato."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.38-dev",
-    "createdAt": "2026-12-12T18:45:29Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49011192910/artifacts/16632825920"
+    "createdAt": "2026-12-12T20:16:18Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49020424139/artifacts/16636707943"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

@@ -788,7 +788,7 @@
     "manual": "Parziale",
     "prs": "202;718;1309;1475",
     "todo": "Nessuno dei due criteri tecnici JOO-04; eventuali bug emersi dai collaudi saranno tracciati separatamente.",
-    "tests": "Restano cron CLI/Lazy Scheduler, monitoraggio dei ritardi ed esiti del runner e verifica dopo la correzione di #1491, falso duplicato per task cestinati.",
+    "tests": "Restano CLI/Lazy Scheduler, monitoraggio dei ritardi, ulteriori tipi di task e ricollaudo di #1491.",
     "criteria": "Attività pianificate per notifiche, scadenze e pulizie, con diagnostica dell'ultima esecuzione. Le autorizzazioni e le scadenze sono comunque controllate al momento dell'accesso: un task in ritardo non deve lasciare aperto un corso scaduto"
   },
   {
@@ -920,7 +920,7 @@
     "manual": "Parziale",
     "prs": "183;1036;1104;1106;1109;1118;1127;1128;1131;1148;1150;1324",
     "todo": "Nessuno: nessun contesto software documentato CORE-11 resta escluso dalla matrice 1.0.0. L’accettazione manuale di AC-66 con plugin content reali e ruoli/installazioni Joomla differenti resta distinta.",
-    "tests": "AC-66: restano campi Editor di corso e lezione, trascrizioni e altre combinazioni di ACL e plugin. Positivi editor Joomla alternativo, biografia, campo Editor del docente e anteprima autorizzata.",
+    "tests": "Restano trascrizioni, contesti documentati di content preparation, filtri e autorizzazioni; verificato il salvataggio con gli editor di corso e lezione e il testo lezione in anteprima.",
     "criteria": "Editor e content plugin; Editor selezionato in Joomla; applicare gli eventi di preparazione contenuto nei contesti documentati, rispettando filtri e autorizzazioni"
   },
   {
@@ -2523,10 +2523,10 @@
     "area": "DOC",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "1346",
     "todo": "Nessuno nel perimetro documentale approvato. CI candidata obbligatoria.",
-    "tests": "DOC-01: walkthrough IT/EN con amministratore su Joomla pulito, primo corso, upgrade con dati e restore coerente su clone; registrare esiti e candidata. Collaudo non eseguito.",
+    "tests": "Restano walkthrough completo IT/EN, upgrade con dati e ripristino coerente su clone.",
     "criteria": "Guida installazione, requisiti Joomla/PHP/DB, primo avvio, upgrade, rollback e backup; prove di installazione pulita e upgrade con dati."
   },
   {
