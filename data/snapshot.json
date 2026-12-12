@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-12T23:03:08.210945+00:00",
+  "generatedAt": "2026-12-12T23:15:11.553170+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "99b81b4123f639f6dcb9b02e01f37f4bc6691d6b",
+  "sourceCommit": "26b5bb649ac81a4d9ad940c6cabc2494a0d33960",
   "progress": 97.07,
   "developmentProgress": 97.07,
   "manualAcceptanceProgress": 49.57,
@@ -129,12 +129,52 @@
   "progressBasis": "Criterion-based evidence floor with equal weight per in-scope requirement; unverifiable and unassessed criteria count as zero. Manual acceptance is calculated independently from REQUIREMENTS_STATUS.csv.",
   "counts": {
     "requirements": 269,
-    "prOpen": 0,
-    "issuesOpen": 17,
+    "prOpen": 1,
+    "issuesOpen": 18,
     "p0": 0,
     "p1": 0
   },
   "prs": [
+    {
+      "number": 1528,
+      "title": "docs(qa): registra i materiali Joomla nelle bozze",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1528",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-12-12T23:15:03Z",
+      "mergedAt": null,
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "3e25c4baaec61a54855996396195e43e6730dce4",
+      "ci": {
+        "status": "queued",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49039019230"
+      }
+    },
+    {
+      "number": 1526,
+      "title": "docs(qa): registra il ripristino conservativo dei percorsi",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1526",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-12T23:14:45Z",
+      "mergedAt": "2026-12-12T23:14:42Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "5f9cf51afc243cc47d92c9e183a8fd40db423811",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49037928668"
+      }
+    },
     {
       "number": 1525,
       "title": "docs(qa): registra 27 guide Joomla bilingui",
@@ -327,9 +367,9 @@
       "milestone": "1.0.0",
       "headSha": "f49029f6ab52fbb909ffed3b1a470d862cf1c6b9",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49024129742"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -347,9 +387,9 @@
       "milestone": "1.0.0",
       "headSha": "6a5a5cbc820742d09627c8346b76e16209749d96",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49023088885"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1690,29 +1730,20 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1407,
-      "title": "Accetta EDGE-02 e documenta il collaudo del documento obbligatorio",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1407",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-11T14:32:15Z",
-      "mergedAt": "2026-12-11T14:32:12Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "d181048cedd9d379e61bc1ea7d4385e78f2ad78b",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1527,
+      "title": "Materiali: una finestra di pubblicazione non valida porta fuori dall’editor",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1527",
+      "priority": "P2",
+      "labels": [
+        "P2"
+      ],
+      "updated": "2026-12-12T23:10:52Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1523,
       "title": "Diagnostica: i modelli email predefiniti risultano mancanti anche se registrati",
@@ -5948,13 +5979,31 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-12.md#guide-contestuali-nelle-viste-amministrative",
         "evidence_note": "Per 27 viste effettive, il comando Aiuto/Help punta al file locale della lingua attiva e ogni file apre il capitolo ancorato corretto del manuale, con titolo e impostazione linguistica coerenti, in italiano e inglese. Apertura effettiva da tastiera confermata per il pannello principale e i materiali (inglese), con clic sul capitolo per i materiali. Le altre destinazioni sono state osservate dal comando reale e aperte nel browser. Editor chiusi senza modifiche e preferenza amministrativa ripristinata a Usa predefinito. Nessuna email inviata o accodata. Le viste secondarie sono state aperte dai collegamenti del corso, registro iscritti, banca domande e attestati; verificati anche anteprima di annuncio e compositore di messaggi senza conferma o invio. Editor quiz collaudato su una bozza sintetica di lavoro, lasciata non pubblicata; la versione pubblicata e le iscrizioni non sono state modificate. Verificati anche la guida dei tempi aggiuntivi e il riepilogo dei tentativi di un quiz pubblicato, senza variare durate o tentativi. Viste: dashboard, courses, pathways, teachers, questionbank, certificates, mailqueue, mailvariables, categoryreassignment, course, curriculum, enrollments, pathway, teacher, materials, manualenrollment, enrollmentstate, enrollmentmigration, coursepreview, certificate, question, courseannouncement, courseoperations, coursemessage, quiz, quiztime, quizreview. Restano publicationreview e quizextend, il test da tastiera con un operatore delegato, lettore di schermo, viewport mobile e verifica dopo upgrade."
+      },
+      {
+        "id": "QA-LCM-07441-PATHWAY-CONSERVATIVE-RESTORE",
+        "requirement_ids": [
+          "LCM-03"
+        ],
+        "title": "Ripristino conservativo di un percorso sintetico",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.41-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49034723496/artifacts/16642049877",
+          "pr": 1522,
+          "commit": "4dbfee801b5b332d0f4e5b229804537f9f17bb38"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-12.md#ripristino-conservativo-di-un-percorso-sintetico",
+        "evidence_note": "Su Joomla 6.2.2/JD Learn 0.74.41-dev, creato dal pannello un nuovo percorso sintetico senza corsi, non pubblicato. Cestinato da selezione singola, reso visibile dal filtro Cestinati e ripristinato a Non pubblicato. Poi associato un corso sintetico esistente, archiviato, cestinato e ripristinato: lo stato torna Non pubblicato e l’associazione è ancora selezionata nell’editor. Rimossa la sola relazione aggiunta per la prova: il percorso resta vuoto e non pubblicato. Nell’elenco corsi 34 righe prima e dopo, con i primi cinque record identici. Nessuna cancellazione definitiva eseguita: la conferma del comando indica che opera sul percorso selezionato e vuoto, ma non riepiloga titolo o dipendenze. Da collaudare: purga singola effettiva di un percorso vuoto, blocco su dipendenze dichiarate, ruoli e annullamento atomico su selezioni miste, integrità dopo upgrade. Il controllo finale è un campione di elenco, non una verifica completa dello storico o dei permessi."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.41-dev",
-    "createdAt": "2026-12-12T23:00:52Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49036951276/artifacts/16643955521"
+    "createdAt": "2026-12-12T23:11:04Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49037928668/artifacts/16644655294"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
