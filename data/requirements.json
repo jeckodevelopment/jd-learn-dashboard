@@ -62,7 +62,7 @@
     "manual": "Parziale",
     "prs": "153;159;162;177;179;183;235",
     "todo": "Nessuno nel ciclo editoriale e preview read-only dei contenuti core; quiz non simulati.",
-    "tests": "Restano ruolo revisore, transizioni di revisione, prove interattive di anteprima e casi di aggiornamento di versioni già assegnate. Il pulsante di apertura della bozza è tracciato in #1512.",
+    "tests": "Restano ruolo revisore distinto, attività interattive in anteprima e casi di aggiornamento di versioni già assegnate. Il pulsante di apertura della bozza è tracciato in #1512.",
     "criteria": "Ciclo editoriale.  Bozza → in revisione → pubblicato → archiviato. Pubblicazione riservata ai ruoli autorizzati; date di inizio/fine opzionali. Anteprima come studente senza alterare statistiche reali. Il workflow autorizza la pubblicazione degli aggiornamenti, senza imporre il ritiro del corso vigente per modificarlo; una versione di lavoro non sostituisce quella pubblicata fino alla transizione autorizzata."
   },
   {
@@ -964,7 +964,7 @@
     "manual": "Parziale",
     "prs": "183;1040;1090;1325",
     "todo": "Nessuno nel perimetro software approvato 1.0.0: workflow nativo del corso, blocco delle modifiche al programma in revisione e transizioni ACL per le entità coperte sono implementati. La verifica di toolbar/ruoli e configurazioni reali resta accettazione manuale.",
-    "tests": "Eseguire e registrare AC-23/70 su Joomla: provare le transizioni Bozza/In revisione/Pubblicato con ruoli distinti, verificare toolbar e autorizzazioni; durante la revisione tentare salvataggio lezione/modulo e verificare rifiuto senza variazioni di contenuti/revisioni; provare transizioni di percorsi/docenti e configurazione Workflow effettiva. Nel profilo amministrativo provati due cicli di revisione, il blocco di una scheda lezione già aperta e la pubblicazione previa conferma; restano ruoli distinti, modulo e altre entità.",
+    "tests": "Restano AC-23/70 con ruoli distinti, transizioni di percorsi/docenti e configurazione Workflow effettiva. Con profilo amministrativo verificati blocchi per lezione e modulo già aperti, ritorno in bozza; pubblicazione previa conferma verificata solo nel caso precedente.",
     "criteria": "Workflow e stati editoriali; Integrare i workflow nativi per i corsi; lezioni e altre entità editoriali usano gli stati nativi e, quando previsto, lo stesso servizio workflow. Le transizioni sono autorizzate"
   },
   {
@@ -2578,10 +2578,10 @@
     "area": "DOC",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "724;1154;1351",
     "todo": "Nessuno per i tre criteri implementativi.",
-    "tests": "DOC-06: verificare form e opzioni IT/EN, campi condizionali, leggibilità da tastiera e lettore di schermo, viewport mobile e anteprime. Vedere QA Testbook.",
+    "tests": "Restano altri form e opzioni, campi condizionali, ruoli delegati, viewport mobile e uso con lettore di schermo. Non equivale ad accettazione integrale.",
     "criteria": "Descrizioni e tooltip localizzati per campi e azioni non ovvie, con scopo, formato, limiti, effetti e avvertenze."
   },
   {
@@ -2589,10 +2589,10 @@
     "area": "DOC",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "740;758;760;787;789;816;836;1173;1175;1308",
     "todo": "Nessuno nel perimetro implementativo: procedure sicure e diagnostica configurativa per Scheduler e provider video con rimedi localizzati e gate ACL/assenza side effect; collaudo reale e prove degradate esterne ancora da eseguire.",
-    "tests": "Eseguire gli scenari approvati sul codice e documentazione della candidata 1.0.0; produrre report e collegamento alla PR/testbook.",
+    "tests": "Restano la correzione e la verifica delle anteprime con risultati, altri ruoli, lingua IT, operazioni autorizzate e ulteriori condizioni reali. Esito parziale, non prova del buon esito dei job.",
     "criteria": "Procedure guidate, test di configurazione e messaggi attuabili per operazioni ad alto rischio."
   },
   {

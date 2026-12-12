@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-12T23:41:03.629172+00:00",
+  "generatedAt": "2026-12-12T23:57:31.257641+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "dc6c047488327f7d7e70122f44b768104af6b4f6",
+  "sourceCommit": "c4b038546a92fa64ed66ebab687923db3cca8727",
   "progress": 97.07,
   "developmentProgress": 97.07,
-  "manualAcceptanceProgress": 50.43,
+  "manualAcceptanceProgress": 51.28,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 118,
-    "requirements_not_run": 116,
-    "requirements_partial": 80,
+    "requirements_with_recorded_result": 120,
+    "requirements_not_run": 114,
+    "requirements_partial": 82,
     "requirements_passed": 37,
     "requirements_failed": 1,
-    "coverage_percent": 50.43,
+    "coverage_percent": 51.28,
     "fully_accepted_percent": 15.81
   },
   "macroareas": [
@@ -118,7 +118,7 @@
       "requirements": 15,
       "weight_percent": 6.41,
       "development_evidence_floor_percent": 88.33,
-      "manual_acceptance_coverage_percent": 40.0,
+      "manual_acceptance_coverage_percent": 53.33,
       "manual_fully_accepted_percent": 0.0,
       "missing_criteria": 5,
       "unverifiable_criteria": 3,
@@ -130,11 +130,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 19,
+    "issuesOpen": 20,
     "p0": 0,
     "p1": 0
   },
   "prs": [
+    {
+      "number": 1531,
+      "title": "docs(qa): registra gli aiuti del corso e la diagnostica Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1531",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-12T23:56:48Z",
+      "mergedAt": "2026-12-12T23:56:46Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "a18020b2b69f0263c32a03d6a3938a61cc07bebd",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49042057408"
+      }
+    },
     {
       "number": 1529,
       "title": "docs(qa): registra la persistenza dei campi Joomla raggruppati",
@@ -347,9 +367,9 @@
       "milestone": "1.0.0",
       "headSha": "9375b13e0c20dfcfd8c34ab62ebeab6ac7903931",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49027601218"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1690,29 +1710,20 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1410,
-      "title": "Registra i collaudi sul ciclo di vita dei docenti",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1410",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-11T14:58:18Z",
-      "mergedAt": "2026-12-11T14:58:15Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "a0140eba91e087f53088bbf709b3aecb3ec87279",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1532,
+      "title": "[P2] Anteprima editoriale: «Can access course content» è fuorviante su un corso non pubblicato",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1532",
+      "priority": "P2",
+      "labels": [
+        "P2"
+      ],
+      "updated": "2026-12-12T23:48:20Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1530,
       "title": "[P2] Editor lezioni: i campi video restano attivi per una lezione Testo",
@@ -6025,13 +6036,104 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-12.md#gruppo-campi-joomla-e-conservazione-del-valore",
         "evidence_note": "Su Joomla 6.2.2/JD Learn 0.74.41-dev, creato un gruppo nativo di com_fields nel contesto Corsi e un campo Area di testo con livello Registered. In un corso sintetico non pubblicato, il campo compare nel gruppo previsto nella scheda Campi aggiuntivi. Salvate due righe, la riapertura restituisce il testo identico. Disattivando soltanto il gruppo, il gruppo e il campo scompaiono dall’editor. Salvato il corso con il campo nascosto e riattivato il gruppo, il valore torna invariato, inclusa l’interruzione di riga. A fine prova il corso, il campo e il gruppo risultano non pubblicati; non modificati corsi preesistenti o versioni pubblicate. Da collaudare: gruppi con ruoli delegati e altri tipi di campo, combinazioni IT/EN, ACL in frontend, snapshot delle lezioni e ripristino delle varie entità. Il livello Registered è stato configurato, non verificato come restrizione frontend in questo caso."
+      },
+      {
+        "id": "QA-DOC-07441-DOC06-COURSE-HELP",
+        "requirement_ids": [
+          "DOC-06"
+        ],
+        "title": "Descrizioni contestuali IT e EN nel form Corso",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.41-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49034723496/artifacts/16642049877",
+          "pr": 1522,
+          "commit": "4dbfee801b5b332d0f4e5b229804537f9f17bb38"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-12.md#descrizioni-contestuali-it-e-en-nel-form-corso",
+        "evidence_note": "Su Joomla 6.2.2/JD Learn 0.74.41-dev, nel corso campione non pubblicato, verificati in inglese e italiano gli aiuti di copertina (alt e immagine decorativa), difficoltà, separazione tra scheda e contenuto didattico, modalità d’iscrizione e quattro date (due di pubblicazione e due di didattica) con il fuso UTC. Gli aiuti SEO erano visibili sotto Opzioni in EN nel corso esistente e in IT nel form Nuovo, con limiti 255/500. Per sette campi visibili del pannello Accesso e pubblicazione il riferimento aria-describedby raggiungeva una descrizione esistente; con Freccia destra si sono spostati focus e selezione su Attestati. Salvataggio senza modifiche in IT: verificato al riapri la persistenza del titolo, dei due livelli, delle due date di pubblicazione vuote e del titolo SEO vuoto in un campione; corso ancora non pubblicato. Il form Nuovo ha salvato il corso di prova incompleto con titolo e categoria, senza pubblicarlo; il programma offriva Crea la prima versione in bozza, senza versioni assegnate. Il nuovo corso mostrava categoria di prova, didattica Registered, scheda Public e stato Sospeso nei valori iniziali. Preferenza lingua del backend ripristinata al predefinito (EN). Restano altri form e opzioni, campi condizionali, ruoli delegati, viewport mobile e uso con lettore di schermo. Non equivale ad accettazione integrale."
+      },
+      {
+        "id": "QA-DOC-07441-DOC07-DIAGNOSTICS",
+        "requirement_ids": [
+          "DOC-07"
+        ],
+        "title": "Istruzioni e anteprime in Diagnostica",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.41-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49034723496/artifacts/16642049877",
+          "pr": 1522,
+          "commit": "4dbfee801b5b332d0f4e5b229804537f9f17bb38"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-12.md#istruzioni-e-anteprime-in-diagnostica",
+        "evidence_note": "Come amministratore en-GB, la pagina Diagnostica presenta cinque procedure contestuali per storage e video, coda email, attestati, pubblicazione e Scheduler, con verifiche prima della modifica e avvisi specifici. Le sezioni Operations health, Configuration checks e Bulk certificate recovery sono chiuse di default. I controlli mostrano stati disabilitato o non configurato, motivazioni e azioni suggerite; nell’anteprima Retention tutte le cinque categorie erano non configurate e nessuna rimozione è stata invocata. In Selective recovery, Calculate preview per un singolo ID di prova fuori dagli attestati esistenti con motivazione valida è tornato alla dashboard senza conteggio; al rientro la tabella Recent jobs era ancora vuota. Il sintomo è già tracciato in #1495. Il falso positivo sui template già tracciato in #1523 resta visibile. Nessuna rigenerazione, rimozione o azione sulla coda email eseguita. Restano la correzione e la verifica delle anteprime con risultati, altri ruoli, lingua IT, operazioni autorizzate e ulteriori condizioni reali. Esito parziale, non prova del buon esito dei job."
+      },
+      {
+        "id": "QA-DOC-07441-DOC06-LESSON-CONDITIONAL",
+        "requirement_ids": [
+          "DOC-06"
+        ],
+        "title": "Campi condizionali della lezione",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.41-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49034723496/artifacts/16642049877",
+          "pr": 1522,
+          "commit": "4dbfee801b5b332d0f4e5b229804537f9f17bb38"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-12.md#campi-condizionali-della-lezione",
+        "evidence_note": "Nel programma della nuova bozza, Add lesson apre il form con tipo Text ma i controlli Video completion rule (con asterisco), Lesson video threshold e Video URL or reference restano visibili e abilitati. Anche partendo dal collegamento Video e scegliendo Text i controlli restano visibili. Titolo e corpo sono stati salvati come lezione testuale senza compilare alcun campo video; corso non pubblicato, versione 1 in bozza, un modulo e una lezione. Non testati pubblicazione o riproduzione. Difetto di presentazione #1530."
+      },
+      {
+        "id": "QA-AUT-07441-STALE-MODULE-REVIEW",
+        "requirement_ids": [
+          "AUT-02",
+          "CORE-15"
+        ],
+        "title": "Salvataggio simultaneo del modulo durante la revisione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.41-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49034723496/artifacts/16642049877",
+          "pr": 1522,
+          "commit": "4dbfee801b5b332d0f4e5b229804537f9f17bb38"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-12.md#salvataggio-simultaneo-del-modulo-durante-la-revisione",
+        "evidence_note": "Come amministratore, un corso nuovo con un modulo e una lezione inizialmente segnala nel preflight la descrizione estesa mancante; salvandola, il blocco sparisce e restano gli avvisi facoltativi per sintesi e copertina. Con l’editor del modulo aperto in una scheda e il programma in un’altra, Send for review passa la stessa versione 1 a In review senza pubblicarla. Il programma non consente modifiche. Salvando un cambio di titolo dalla scheda già aperta, Joomla risponde Check the submitted values; il nome del modulo nel programma resta quello originario. L’anteprima editoriale apre la lezione di testo con il contenuto atteso, con indicazione UI che non registra progresso o tentativi. Return to draft riabilita Edit module; stesso titolo e stessa versione in Draft, corso ancora Unpublished. Nessun test con ruoli distinti, pubblicazione successiva, mutazioni a tentativi o altre entità."
+      },
+      {
+        "id": "QA-LES-07441-LESSON-WINDOW-EDITOR",
+        "requirement_ids": [
+          "LES-01"
+        ],
+        "title": "Finestra della lezione nel programma",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.41-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49034723496/artifacts/16642049877",
+          "pr": 1522,
+          "commit": "4dbfee801b5b332d0f4e5b229804537f9f17bb38"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-12.md#finestra-della-lezione-nel-programma",
+        "evidence_note": "In Joomla 6.2.2/JD Learn 0.74.41-dev, editor inglese di una lezione Testo nella prima bozza sintetica. Available from/Available until inizialmente vuoti; gli aiuti espongono il significato dei valori vuoti, la precedenza dei prerequisiti e la necessità che la fine sia successiva all’inizio. Inserendo l’apertura alle 12:00 e la chiusura alle 11:00 dello stesso giorno, il salvataggio è rifiutato con Each end must follow its start, and publication and learning windows must overlap. I valori digitati restano nel form per la correzione. Correggendo la fine alle 13:00, entrambe le date restano esatte alla riapertura. Poi rimosse e salvate: alla riapertura entrambi i campi sono vuoti. Versione 1 sempre in Draft, corso sempre Unpublished. È una prova dell’editor: non verifica la scadenza della lezione in aula o di un quiz iniziato."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.41-dev",
-    "createdAt": "2026-12-12T23:40:30Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49040675711/artifacts/16645357069"
+    "createdAt": "2026-12-12T23:53:18Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49042057408/artifacts/16645607033"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
