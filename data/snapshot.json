@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-12T22:53:33.469736+00:00",
+  "generatedAt": "2026-12-12T23:03:08.210945+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "c5a6ad664688d9e4e630d606d6b05faa9c1f3671",
+  "sourceCommit": "99b81b4123f639f6dcb9b02e01f37f4bc6691d6b",
   "progress": 97.07,
   "developmentProgress": 97.07,
   "manualAcceptanceProgress": 49.57,
@@ -129,7 +129,7 @@
   "progressBasis": "Criterion-based evidence floor with equal weight per in-scope requirement; unverifiable and unassessed criteria count as zero. Manual acceptance is calculated independently from REQUIREMENTS_STATUS.csv.",
   "counts": {
     "requirements": 269,
-    "prOpen": 1,
+    "prOpen": 0,
     "issuesOpen": 17,
     "p0": 0,
     "p1": 0
@@ -139,17 +139,20 @@
       "number": 1525,
       "title": "docs(qa): registra 27 guide Joomla bilingui",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1525",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-12T22:53:30Z",
-      "mergedAt": null,
-      "labels": [],
-      "milestone": null,
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-12T23:02:50Z",
+      "mergedAt": "2026-12-12T23:02:48Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
       "headSha": "43143c2842ea05239dee30e21f116763573c0114",
       "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49036951276"
       }
     },
     {
@@ -364,9 +367,9 @@
       "milestone": "1.0.0",
       "headSha": "87d878603ab904f8c42860571785b1608adb7b56",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49021483272"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1702,26 +1705,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "d181048cedd9d379e61bc1ea7d4385e78f2ad78b",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1406,
-      "title": "Accetta PBASE-01 e STA-01 su Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1406",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-11T14:21:17Z",
-      "mergedAt": "2026-12-11T14:21:13Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "0ac638eb94d7e18527902a70c791c82eed681276",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -5947,13 +5930,31 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-12.md#diagnostica-joomla-e-salute-operativa-in-sola-lettura",
         "evidence_note": "Nel pannello della dashboard, il collegamento Component diagnostics segnalava Problem detected. Configuration checks, Operations health e Bulk certificate recovery erano chiusi all'apertura; Configuration checks e Bulk certificate recovery si aprivano da tastiera. Configuration checks distingueva OK (riferimenti categorie e livelli presenti), Needs attention (provider installati ma disattivati, consegna PHP disabilitata) ed Error (istanze Scheduler non ancora configurate), con indicazioni operative pertinenti. I task mail e quiz risultavano disattivati e il pannello distingueva la data dell'ultima esecuzione del quiz da Never per la mail. Operations health mostrava dati aggregati: le due voci mail sintetiche preesistenti erano pronte ma nessuna era in elaborazione, differita, incerta o fallita nelle ultime 24 ore; coda recupero attestati a zero, nessun lease scaduto, verifiche locali di directory e protezioni. I collegamenti dei quattro task puntavano al riepilogo di Scheduler senza eseguirli. Recupero massivo proponeva modalità selettiva e completa, due estremi ID, motivazione e una distinta azione di anteprima; nessun avvio, nessun invio o accodamento. Le sezioni sono state richiuse. Anomalia #1523: Configuration checks mostrava Error / Default templates missing, mentre System → Mail Templates filtrato su JD Learn esponeva tutti i 17 ID attesi e l’editor in en-GB e it-IT. Nessun modello modificato e nessuna mail inviata o accodata. Restano passaggi di stato dei task e della coda, controlli con provider reali, correlazione completa con Mail Templates, verifiche operative dell’hosting e dei ruoli autorizzati. Non costituisce accettazione integrale."
+      },
+      {
+        "id": "QA-DOC-07441-CONTEXTUAL-HELP-27-VIEWS",
+        "requirement_ids": [
+          "DOC-05"
+        ],
+        "title": "Guide contestuali nelle viste amministrative",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.41-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49034723496/artifacts/16642049877",
+          "pr": 1522,
+          "commit": "4dbfee801b5b332d0f4e5b229804537f9f17bb38"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-12.md#guide-contestuali-nelle-viste-amministrative",
+        "evidence_note": "Per 27 viste effettive, il comando Aiuto/Help punta al file locale della lingua attiva e ogni file apre il capitolo ancorato corretto del manuale, con titolo e impostazione linguistica coerenti, in italiano e inglese. Apertura effettiva da tastiera confermata per il pannello principale e i materiali (inglese), con clic sul capitolo per i materiali. Le altre destinazioni sono state osservate dal comando reale e aperte nel browser. Editor chiusi senza modifiche e preferenza amministrativa ripristinata a Usa predefinito. Nessuna email inviata o accodata. Le viste secondarie sono state aperte dai collegamenti del corso, registro iscritti, banca domande e attestati; verificati anche anteprima di annuncio e compositore di messaggi senza conferma o invio. Editor quiz collaudato su una bozza sintetica di lavoro, lasciata non pubblicata; la versione pubblicata e le iscrizioni non sono state modificate. Verificati anche la guida dei tempi aggiuntivi e il riepilogo dei tentativi di un quiz pubblicato, senza variare durate o tentativi. Viste: dashboard, courses, pathways, teachers, questionbank, certificates, mailqueue, mailvariables, categoryreassignment, course, curriculum, enrollments, pathway, teacher, materials, manualenrollment, enrollmentstate, enrollmentmigration, coursepreview, certificate, question, courseannouncement, courseoperations, coursemessage, quiz, quiztime, quizreview. Restano publicationreview e quizextend, il test da tastiera con un operatore delegato, lettore di schermo, viewport mobile e verifica dopo upgrade."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.41-dev",
-    "createdAt": "2026-12-12T22:52:53Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49036060840/artifacts/16643535638"
+    "createdAt": "2026-12-12T23:00:52Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49036951276/artifacts/16643955521"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
