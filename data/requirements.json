@@ -862,10 +862,10 @@
     "area": "CORE",
     "state": "Completata",
     "scope": "Misto",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "190;194;368;1040;1068;1149;1170;1229;1306;1311",
     "todo": "Nessuno nel perimetro implementativo del candidato; CI completa richiesta prima del merge. Collaudi manuali e fase 2 distinti.",
-    "tests": "AC-20; AC-62; verificare Language Overrides e interfaccia IT/EN sul sito reale, SMTP e modelli personalizzati separatamente dal software.",
+    "tests": "Restano le altre viste, le stringhe dei plugin e i modelli con SMTP reale; in questa istanza non si inviano email.",
     "criteria": "Criteri baseline applicabili ai flussi core definiti in RELEASE_SCOPE_MATRIX.md."
   },
   {
@@ -1492,7 +1492,7 @@
     "manual": "Parziale",
     "prs": "70",
     "todo": "Nessuno nel perimetro software approvato 1.0.0: 4/4 criteri implemented. Collaudo Joomla separato.",
-    "tests": "AC-54/58/83: collaudare il solo perimetro core con amministratore e ruolo limitato, ammissione singola, sospensione/riattivazione e migrazione non quiz, conferma, accesso revocato, replay, audit e storico. Nessun esito manuale attribuito.",
+    "tests": "Restano i cambi di condizioni tra anteprima e conferma, il tentativo aperto, l’audit puntuale del doppio invio e tutti i ruoli applicabili.",
     "criteria": "Azioni singole di ammissione/sospensione/riattivazione e migrazione esplicita non quiz."
   },
   {
