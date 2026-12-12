@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-12T16:31:23.485226+00:00",
+  "generatedAt": "2026-12-12T16:42:45.554887+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "a207bb6b4bf2dbf8c215018969ae724e38af145e",
+  "sourceCommit": "d9674390a60b02d3d9c5875bc0fddb9756233ef3",
   "progress": 97.07,
   "developmentProgress": 97.07,
-  "manualAcceptanceProgress": 40.6,
+  "manualAcceptanceProgress": 41.03,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 95,
-    "requirements_not_run": 139,
+    "requirements_with_recorded_result": 96,
+    "requirements_not_run": 138,
     "requirements_partial": 68,
-    "requirements_passed": 27,
+    "requirements_passed": 28,
     "requirements_failed": 0,
-    "coverage_percent": 40.6,
-    "fully_accepted_percent": 11.54
+    "coverage_percent": 41.03,
+    "fully_accepted_percent": 11.97
   },
   "macroareas": [
     {
@@ -22,8 +22,8 @@
       "requirements": 43,
       "weight_percent": 18.38,
       "development_evidence_floor_percent": 100.0,
-      "manual_acceptance_coverage_percent": 60.47,
-      "manual_fully_accepted_percent": 23.26,
+      "manual_acceptance_coverage_percent": 62.79,
+      "manual_fully_accepted_percent": 25.58,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -130,11 +130,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 6,
+    "issuesOpen": 7,
     "p0": 0,
     "p1": 0
   },
   "prs": [
+    {
+      "number": 1490,
+      "title": "Registra l’accettazione della scheda corso e i collaudi delle viste personali",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1490",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-12T16:42:22Z",
+      "mergedAt": "2026-12-12T16:42:20Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "5ea84279d187b4e79ab3c728d03ac3e6096c60d5",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48998353270"
+      }
+    },
     {
       "number": 1488,
       "title": "Registra le accettazioni Joomla per categorie e docenti",
@@ -347,9 +367,9 @@
       "milestone": "1.0.0",
       "headSha": "e0535f33dcf8e8788724b1cf09d4aef0897506b8",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48960181871"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1693,29 +1713,18 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1380,
-      "title": "Collega gli HTTP 5xx al log del laboratorio performance",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1380",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-10T08:44:39Z",
-      "mergedAt": "2026-12-10T08:44:37Z",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "2ce95edfe47a7b94a44663b347b87674f9d2156a",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1491,
+      "title": "La diagnostica Scheduler conta anche i task cestinati come duplicati",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1491",
+      "priority": "Non assegnata",
+      "labels": [],
+      "updated": "2026-12-12T16:34:20Z",
+      "milestone": null
+    },
     {
       "number": 1489,
       "title": "Profilo docente frontend: tradurre il form e rendere coerente il salvataggio della biografia",
@@ -4749,13 +4758,67 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#accettazione-ui-23-nel-perimetro-100",
         "evidence_note": "AC-150: QA-UI-07418-TEACHER-COURSES attesta Cassiopeia, avatar e biografia, corso e co-docente pubblico senza ripetere il docente corrente, occultamento della scheda Registered e layout alternativo con ricerca. QA-UI-07438-TEACHER-PROFILE-FIELDS-PAGES completa tema realmente indipendente, viewport 420 px, campi nativi con ACL differenziate e paginazione su due pagine. Questa accettazione riguarda il profilo pubblico e Corsi del docente, non l’editor docente."
+      },
+      {
+        "id": "QA-UI-07438-TEACHER-SELF-EDIT",
+        "requirement_ids": [
+          "UI-24"
+        ],
+        "title": "Modifica del profilo docente: titolare, validazione e annullamento",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#modifica-del-profilo-docente-titolare-validazione-e-annullamento",
+        "evidence_note": "AC-151. Su Joomla 6.2.2, template indipendente, il revisore sintetico collegato al docente e autorizzato a Edit Own vede Edit profile solo sulla propria scheda (seconda scheda pubblica senza comando). Il form espone titolo, biografia, immagine locale e anteprima del ritratto con testo alternativo, senza operazioni account o corsi. Titolo vuoto bloccato dalla validazione e annullamento senza modifiche persistite. La biografia salvata riappare su scheda e form. Non risultano corretti alcuni testi: etichette con chiave di lingua, conferma Course saved. e biografia con corsivo nonostante la dicitura plain text (issue #1489). Prova incompleta: mancano modifica effettiva della foto, esito con Cassiopeia e viewport stretto e verifica successiva alla correzione. Biografia, permessi, collegamento e blocco account ripristinati; nessuna mail inviata."
+      },
+      {
+        "id": "QA-UI-07438-UI10-FULL",
+        "requirement_ids": [
+          "UI-10"
+        ],
+        "title": "Accettazione UI-10: scheda del corso e anteprima",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#accettazione-ui-10-scheda-del-corso-e-anteprima",
+        "evidence_note": "AC-137, Joomla 6.2.2. visual_01: una sola intestazione corso, docente pubblico con link, copertina locale 640 × 360 contenuta senza ritaglio, presentazione e descrizione, categoria, livello e durata 45 minuti. visual_02: template indipendente 792/360 px e Cassiopeia 654/297 px, pannello sticky a desktop; wrapper Joomla a 420 px, documento 405 px, copertina e descrizione prima del pannello azioni nella colonna da 373 px. visual_03: ospite Sign in to start; Registered senza iscrizione Enroll and start; discente iscritto Start apre la lezione, dopo il completamento della prima lezione la scheda offre Resume. Sulla copia a nuove ammissioni temporaneamente chiuse, l’avviso sostituisce Enroll and start: il precedente caso QA-EDGE-07418-CLOSED-ADMISSION-CTA non si riproduce. Riaprendo, l’azione ritorna senza creare iscrizioni. visual_04: l’accordion si chiude con Invio e si riapre con Spazio; nella copia con anteprima abilitata soltanto la lezione di testo espone Open preview, il corpo non appare nella scheda e il quiz è solo un titolo non interattivo. L’anteprima mostra il testo, l’avviso di sola lettura e il ritorno alla scheda, senza azioni di avanzamento. Vedere anche QA-PREVIEW-07418-UI12-FULL per la separazione degli allegati. Account e menu ripristinati. Accettazione visuale della scheda, non di tutti i flussi di iscrizione, degli stati didattici o del catalogo."
+      },
+      {
+        "id": "QA-UI-07438-MYCOURSES-FILTER-RESUME",
+        "requirement_ids": [
+          "UI-14"
+        ],
+        "title": "I miei corsi: filtri, stato vuoto e ripresa",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#i-miei-corsi-filtri-stato-vuoto-e-ripresa",
+        "evidence_note": "AC-141, Joomla 6.2.2, template indipendente. La voce sintetica fornisce il titolo, i filtri per stato, lo stato aula disponibile e il progresso accessibile del 50%. Completed mostra uno stato vuoto e il collegamento al catalogo, In progress ripristina la riga e Resume apre l’aula conservando il 50%. Un ospite che apre la voce pubblica non vede dati della lista e riceve 401. Nella singola iscrizione di prova non erano visibili copertina e docente; il controllo va ripetuto con iscrizioni a corsi che li hanno nella versione di consegna. Restano paginazione oltre una pagina, ordinamento tra più corsi, verifica responsive e storico/attestati. Il discente ha fatto logout ed è stato bloccato; coda email senza messaggi."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.38-dev",
-    "createdAt": "2026-12-12T16:30:28Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48997117475/artifacts/16627145866"
+    "createdAt": "2026-12-12T16:40:27Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48998353270/artifacts/16626019897"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
