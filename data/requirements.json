@@ -95,7 +95,7 @@
     "manual": "Fallita",
     "prs": "15;192",
     "todo": "Nessuno nel modello di traduzioni con iscrizioni separate.",
-    "tests": "AC-20/48: l’editor associazioni Joomla nega la modifica per corsi JD Learn (#1493). Ricollaudare associazione bilingue e iscrizioni/progressi separati dopo correzione.",
+    "tests": "AC-20/48: l’editor associazioni Joomla nega la modifica per corsi JD Learn (#1493). Ricollaudare associazione bilingue e iscrizioni/progressi separati dopo correzione. Restano categorie associate, combinazioni di visibilità e destinazioni non applicabili, e conservazione di versioni, iscrizioni e progressi con studenti già iscritti. L’editor affiancato nativo dei corsi pubblicati resta tracciato in #1493.",
     "criteria": "Lingue.  Interfaccia traducibile e contenuti con lingua assegnata. Nella prima versione le traduzioni dei corsi hanno iscrizioni distinte; la condivisione dei progressi tra traduzioni è un'opzione futura da progettare"
   },
   {
@@ -873,10 +873,10 @@
     "area": "CORE",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "223;224;1037;1067;1323",
     "todo": "Nessuno nel perimetro software del requisito CORE; CI candidata e collaudo restano assi separati.",
-    "tests": "Eseguire e registrare AC-20/AC-48 in Joomla, inclusi ricerca titolo/ID, combinazioni multi-lingua e conservazione di versioni/iscrizioni/progressi.",
+    "tests": "Eseguire e registrare AC-20/AC-48 in Joomla, inclusi ricerca titolo/ID, combinazioni multi-lingua e conservazione di versioni/iscrizioni/progressi. Restano categorie associate, combinazioni di visibilità e destinazioni non applicabili, e conservazione di versioni, iscrizioni e progressi con studenti già iscritti. L’editor affiancato nativo dei corsi pubblicati resta tracciato in #1493.",
     "criteria": "Multilingua e associazioni; Lingua dei contenuti, filtro lingua e associazioni fra traduzioni di corsi/categorie secondo i contesti supportati; rispetto delle voci menu multilingua"
   },
   {
@@ -1500,10 +1500,10 @@
     "area": "SCR",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "124;867;869;870;873;874;875;876;877;878;879;1308",
     "todo": "Nessuno nel perimetro core SCR-16; ogni ulteriore test con provider remoti e ambienti terzi appartiene alla verifica di installazione o al collaudo esplicito.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-53; AC-73; AC-84; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Diagnostica operativa completa, code/lease/ultime esecuzioni e dimensionamento dell’hosting.",
+    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-53; AC-73; AC-84; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Diagnostica operativa completa, code/lease/ultime esecuzioni e dimensionamento dell’hosting. Restano passaggi di stato dei task e della coda, controlli con provider reali, correlazione completa con Mail Templates, verifiche operative dell’hosting e dei ruoli autorizzati. Non costituisce accettazione integrale.",
     "criteria": "Configurazione/diagnostica.  Parametri globali, valori ereditati, provider, template email, task, storage e controlli iniziali. Mostrare funzionalità non configurate con ragione e istruzioni; nessuna credenziale leggibile. Il controllo connessione non deve pubblicare video, alterare gruppi o inviare messaggi reali senza azione esplicita dell'operatore"
   },
   {
