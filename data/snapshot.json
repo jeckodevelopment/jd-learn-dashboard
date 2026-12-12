@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-12T22:22:56.915576+00:00",
+  "generatedAt": "2026-12-12T22:40:46.254325+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "c366f99e2d02aace9174d0bd88f39586917e9328",
+  "sourceCommit": "8853e29c7ebd6bb1a0347fd6b8c13f8d64e09810",
   "progress": 97.07,
   "developmentProgress": 97.07,
   "manualAcceptanceProgress": 48.72,
@@ -132,9 +132,28 @@
     "prOpen": 0,
     "issuesOpen": 17,
     "p0": 0,
-    "p1": 1
+    "p1": 0
   },
   "prs": [
+    {
+      "number": 1522,
+      "title": "fix: ripristina la riproduzione audio in aula",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1522",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-12T22:40:23Z",
+      "mergedAt": "2026-12-12T22:40:21Z",
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "4dbfee801b5b332d0f4e5b229804537f9f17bb38",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49034723496"
+      }
+    },
     {
       "number": 1521,
       "title": "fix: salva i percorsi Joomla senza corsi",
@@ -1691,29 +1710,20 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1404,
-      "title": "Accetta UI-12: anteprima pubblica di sola lettura",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1404",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-11T13:55:23Z",
-      "mergedAt": "2026-12-11T13:55:20Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "5da547491f4b6a43aad755bc76bc38446dceddb4",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1523,
+      "title": "Diagnostica: i modelli email predefiniti risultano mancanti anche se registrati",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1523",
+      "priority": "P2",
+      "labels": [
+        "P2"
+      ],
+      "updated": "2026-12-12T22:35:28Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1514,
       "title": "Pubblicazione: indicare quale regola manca quando una lezione ha l’anteprima pubblica",
@@ -1748,18 +1758,6 @@
         "P2"
       ],
       "updated": "2026-12-12T18:19:44Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1507,
-      "title": "[P1] La lezione audio apre una pagina Joomla 500 invece dell’aula",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1507",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-12T18:18:20Z",
       "milestone": "1.0.0"
     },
     {
@@ -5875,13 +5873,33 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.40_2026-12-12.md#accettazione-edge-04-aggregato-e-percorso-senza-corsi",
         "evidence_note": "AC-79, Joomla 6.2.2, candidata locale 0.74.40-dev. Nel backend con categoria pubblicata, nuovo percorso di test salvato Unpublished con zero righe e ID persistente; successiva pubblicazione con zero righe riuscita. Aggiunto e salvato un corso verificando la selezione persistente; rimossa l’unica riga, salvato nuovamente senza errore e riaperto il programma con zero righe mantenendo Published. Scheda del percorso aperta da catalogo ospite e da un diverso discente sintetico solo Registered: This pathway has no required courses yet. Nessuna percentuale, nessun completamento, attestato o azione di iscrizione esposti. Disattivato il discente e riportato il percorso in Unpublished. Nessuna email inviata né accodata. Completa i casi precedenti QA-EDGE-07438-EDGE04-DENOMINATOR, QA-PATH-07418-SCR04-FULL e QA-PATH-07418-CAT03-FULL: 100/100 dà 100%; con base completa e secondo corso iscritto non iniziato o visibile ma sospeso l’aggregato è 50%; se manca l’iscrizione oppure il corso è nascosto non c’è aggregato, il titolo riservato resta anonimo e compare l’indicazione di indisponibilità dove applicabile. I percorsi non emettono attestati e l’associazione non cambia gruppi, livelli o iscrizioni. Supera il precedente rilievo QA-PATH-07438-EDGE04-EMPTY-EDITOR (#1480)."
+      },
+      {
+        "id": "QA-AUDIO-07441-CLASSROOM",
+        "requirement_ids": [
+          "LES-01",
+          "STU-02",
+          "UI-11",
+          "CORE-11"
+        ],
+        "title": "Lezione audio: riproduzione, ripresa e indisponibilità",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.41-dev",
+          "local_package_sha256_playback": "a9a1b48374d22cac37e60b3547272198cc34711ef33f888ec31526e08c008ff1",
+          "local_package_sha256_fallback": "ac1b9a37171fe78cd78ba9943ed973c583dbbd455be65e5985f01a78fc253527"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-12.md#lezione-audio-riproduzione-ripresa-e-indisponibilit%C3%A0",
+        "evidence_note": "Joomla 6.2.2, candidata locale 0.74.41-dev. Nel corso sintetico, versione 2 pubblicata, lezione audio obbligatoria con clip MP3 da 16.526 byte, ready e Private material; trascrizione sintetica. Nuova iscrizione di discente Registered. Con i soli bind corretti la lezione non restituiva più 500, ma restava senza player: la proiezione della lezione non trasmetteva il file risolto alla vista. Con entrambe le correzioni, player nativo con file via consegna protetta. I metadati indicano due secondi, premuto Play e visto elapsed 2.0 ed ended true; indicazione Audio position saved e ricarica con data-resume-ms 2000, corso ancora a 0%. Il completamento esplicito porta il corso al 33%. La trascrizione è visibile aprendo Audio transcript. Variante fallback: disabilitata la consegna protetta PHP (default originario), con la stessa iscrizione aula accessibile e avanzamento 33%; avviso contestuale in inglese realmente visibile e trascrizione fruibile. Il test Node prova che errore o media non pronto non inviano un salvataggio posizione a zero. Non attribuire a questa prova live una verifica di persistenza della posizione durante il guasto. Account sintetico bloccato; configurazione PHP ripristinata a No; nessuna mail inviata né accodata."
       }
     ]
   },
   "package": {
-    "name": "JD-Learn-0.74.40-dev",
-    "createdAt": "2026-12-12T22:21:56Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49033056313/artifacts/16641144729"
+    "name": "JD-Learn-0.74.41-dev",
+    "createdAt": "2026-12-12T22:37:19Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49034723496/artifacts/16642049877"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
