@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-12T09:24:03.223527+00:00",
+  "generatedAt": "2026-12-12T09:30:30.669440+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "0b69a3db8af7e58a104909a1dcc79bdded84e7e3",
+  "sourceCommit": "ae3af6d325332ad5d18eb21e521494d9de526c5f",
   "progress": 97.07,
   "developmentProgress": 97.07,
   "manualAcceptanceProgress": 39.32,
@@ -129,31 +129,12 @@
   "progressBasis": "Criterion-based evidence floor with equal weight per in-scope requirement; unverifiable and unassessed criteria count as zero. Manual acceptance is calculated independently from REQUIREMENTS_STATUS.csv.",
   "counts": {
     "requirements": 269,
-    "prOpen": 2,
-    "issuesOpen": 5,
+    "prOpen": 1,
+    "issuesOpen": 4,
     "p0": 0,
     "p1": 0
   },
   "prs": [
-    {
-      "number": 1473,
-      "title": "Usa la durata pubblicata in filtro e ordine del catalogo",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1473",
-      "status": "open",
-      "draft": false,
-      "updated": "2026-12-12T09:18:34Z",
-      "mergedAt": null,
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "35956ba3425741978ebaeb93ec1e8388606a1021",
-      "ci": {
-        "status": "in_progress",
-        "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48956952194"
-      }
-    },
     {
       "number": 1459,
       "title": "test(scheduler): riproduce il salvataggio del task JD Learn disabilitato",
@@ -171,6 +152,25 @@
         "status": "unknown",
         "conclusion": null,
         "url": null
+      }
+    },
+    {
+      "number": 1473,
+      "title": "Usa la durata pubblicata in filtro e ordine del catalogo",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1473",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-12T09:30:02Z",
+      "mergedAt": "2026-12-12T09:30:00Z",
+      "labels": [
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "35956ba3425741978ebaeb93ec1e8388606a1021",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48956952194"
       }
     },
     {
@@ -1740,26 +1740,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1361,
-      "title": "Chiude l’implementazione PERF-11",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1361",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-09T19:07:48Z",
-      "mergedAt": "2026-12-09T19:07:46Z",
-      "labels": [
-        "documentation",
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "af389f2d2a8b5a96bc6c85adaeb574e11b443010",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1784,17 +1764,6 @@
         "P2"
       ],
       "updated": "2026-12-12T01:15:31Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1432,
-      "title": "Catalogo: filtro durata e scheda leggono valori diversi",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1432",
-      "priority": "P2",
-      "labels": [
-        "P2"
-      ],
-      "updated": "2026-12-12T01:15:15Z",
       "milestone": "1.0.0"
     },
     {
@@ -4159,9 +4128,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.74.35-dev",
-    "createdAt": "2026-12-12T08:54:12Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48954014170/artifacts/16608267197"
+    "name": "JD-Learn-0.74.36-dev",
+    "createdAt": "2026-12-12T09:24:44Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48956952194/artifacts/16609184623"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
