@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-12T18:23:06.117095+00:00",
+  "generatedAt": "2026-12-12T18:36:34.825917+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "972ffeab8c48cd191dc35904477f2954b4cbb63e",
+  "sourceCommit": "8d76d2be60a2577f532e0151915d3d5a368687b5",
   "progress": 97.07,
   "developmentProgress": 97.07,
-  "manualAcceptanceProgress": 46.15,
+  "manualAcceptanceProgress": 47.01,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 108,
-    "requirements_not_run": 126,
-    "requirements_partial": 75,
+    "requirements_with_recorded_result": 110,
+    "requirements_not_run": 124,
+    "requirements_partial": 77,
     "requirements_passed": 32,
     "requirements_failed": 1,
-    "coverage_percent": 46.15,
+    "coverage_percent": 47.01,
     "fully_accepted_percent": 13.68
   },
   "macroareas": [
@@ -46,7 +46,7 @@
       "requirements": 19,
       "weight_percent": 8.12,
       "development_evidence_floor_percent": 92.11,
-      "manual_acceptance_coverage_percent": 68.42,
+      "manual_acceptance_coverage_percent": 73.68,
       "manual_fully_accepted_percent": 26.32,
       "missing_criteria": 0,
       "unverifiable_criteria": 4,
@@ -70,7 +70,7 @@
       "requirements": 17,
       "weight_percent": 7.26,
       "development_evidence_floor_percent": 97.06,
-      "manual_acceptance_coverage_percent": 70.59,
+      "manual_acceptance_coverage_percent": 76.47,
       "manual_fully_accepted_percent": 11.76,
       "missing_criteria": 0,
       "unverifiable_criteria": 1,
@@ -129,7 +129,7 @@
   "progressBasis": "Criterion-based evidence floor with equal weight per in-scope requirement; unverifiable and unassessed criteria count as zero. Manual acceptance is calculated independently from REQUIREMENTS_STATUS.csv.",
   "counts": {
     "requirements": 269,
-    "prOpen": 1,
+    "prOpen": 0,
     "issuesOpen": 17,
     "p0": 0,
     "p1": 1
@@ -139,10 +139,10 @@
       "number": 1508,
       "title": "Registra collaudi materiali storici e lezioni documento e audio",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1508",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-12T18:23:01Z",
-      "mergedAt": null,
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-12T18:36:19Z",
+      "mergedAt": "2026-12-12T18:36:16Z",
       "labels": [
         "documentation",
         "P2"
@@ -150,9 +150,9 @@
       "milestone": "1.0.0",
       "headSha": "30dd5df06f67e0a66645d6c67b88c904f0c17676",
       "ci": {
-        "status": "queued",
-        "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49009578611"
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49010135876"
       }
     },
     {
@@ -1708,26 +1708,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "f86afff572d9fd3d00aadb180b11598ebcf135b5",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1389,
-      "title": "Document 0.74.18-dev manual tests and AC-36 campaign",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1389",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-10T22:11:49Z",
-      "mergedAt": "2026-12-10T22:11:47Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "2d2df8cbf5811ea2c427d3e41dfe8cdbace3fb5e",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -5507,13 +5487,72 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#materiali-soglia-paginazione-e-anteprima-pubblica",
         "evidence_note": "Joomla 6.2.2, candidata 0.74.38-dev. Nella v2 in bozza il limite provvisorio di 1 MiB è esposto nell’interfaccia; un TXT sintetico da 1.120.000 byte viene rifiutato in entrambi gli ambiti con messaggio sul limite effettivo, senza creare il collegamento. Caricati più TXT piccoli: con 21 allegati per ambito, ciascun filtro del backend mostra 20 righe più 1 nella seconda pagina, senza mischiare gli ambiti. Aggiornamento pubblicato esplicitamente con confronto di 41 allegati aggiunti e 1 iscrizione che conserva la v1. Nella regione Materiali del corso della scheda pubblica compare solo il TXT marcato per l’anteprima; l’ospite lo scarica con SHA-256 identico alla fixture e nessun file privato è mostrato. Un nuovo studente riceve la v2: in aula le due seconde pagine mostrano ciascuna la risorsa corretta, ma seguire il link del secondo gruppo riporta il primo alla pagina 1 e viceversa (#1506). Progresso fermo a 0%. Limite a 20 MiB e consegna PHP disattivata come in partenza, utenti temporanei disattivati e coda email 0."
+      },
+      {
+        "id": "QA-MAT-07438-HISTORICAL-ASSET-BYTES",
+        "requirement_ids": [
+          "MAT-06"
+        ],
+        "title": "Materiale sostituito: download immutabili per versione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#materiale-sostituito-download-immutabili-per-versione",
+        "evidence_note": "Joomla 6.2.2, candidata 0.74.38-dev. Il file privato di corso viene sostituito nella sola bozza v3 mantenendo il titolo, da un TXT di 62 byte a un TXT di 52 byte. Tre download amministrativi verificati con SHA-256: v1 e v2 mantengono lo stesso file originale, la v3 restituisce esclusivamente il nuovo file. Dopo la pubblicazione v2, dalla propria iscrizione v1 lo studente ritrova soltanto i materiali della v1 e scarica di nuovo il file originale con lo stesso SHA-256; nessun progresso da download. Riepilogo v3: un’iscrizione resta su v1 e una su v2. In una successiva bozza v4, rimuovere il solo collegamento generale riduce il conteggio da 45 a 44; la v3 pubblicata conserva titolo, file, dimensione e collegamento. Il registro finale mostra tre iscrizioni distinte, v1/v2 al 0% e v3 al 33%; tutti e tre gli account QA sono disattivati. Non eseguiti pulizia fisica, backup/ripristino o upgrade."
+      },
+      {
+        "id": "QA-MAT-07438-REQUIRED-DOCUMENT-EXPLICIT-CREDIT",
+        "requirement_ids": [
+          "MAT-07",
+          "LES-01",
+          "STU-02",
+          "UI-11"
+        ],
+        "title": "Documento obbligatorio: il download non attribuisce credito",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#documento-obbligatorio-il-download-non-attribuisce-credito",
+        "evidence_note": "Joomla 6.2.2, candidata 0.74.38-dev. Nella v3, documento obbligatorio con PDF privato ready nella propria lezione, distinto dagli allegati generali. Nell’anteprima editoriale il documento appare soltanto nella lezione pertinente. In aula l’iscritto alla v3 vede sia View in browser (apre una scheda separata), sia Download file. Il PDF scaricato è identico alla fixture secondo SHA-256. Dopo download e ricarica il progresso resta 0%; il comando Mark lesson as completed porta esplicitamente il corso a 33% (una delle tre lezioni obbligatorie). L’esito persiste dopo navigazione. Non verificati header HTTP del visualizzatore né policy di retention."
+      },
+      {
+        "id": "QA-LES-07438-AUDIO-CLASSROOM-500",
+        "requirement_ids": [
+          "LES-01",
+          "STU-02",
+          "UI-11"
+        ],
+        "title": "Lezione audio: errore 500 all’apertura dell’aula",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#lezione-audio-errore-500-allapertura-dellaula",
+        "evidence_note": "Joomla 6.2.2, candidata 0.74.38-dev. Audio lesson facoltativa, MP3 sintetico audio/mpeg da 16.526 byte allegato alla lezione e ready. La versione passa la pubblicazione, l’anteprima editoriale rende un elemento audio con controlli e assenza di accredito. In aula, per un nuovo studente iscritto alla v3 e con consegna PHP attiva, aprire la lezione audio dal programma restituisce 500 Save failed. Check the data and try again. Anche a ricarica, nessun player. Il controllo Documento della stessa iscrizione continua ad aprirsi con progresso 33%. Nessuna riproduzione audio frontend attribuita (#1507). Consegna PHP ripristinata a No, studente disattivato, coda email 0."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.38-dev",
-    "createdAt": "2026-12-12T18:20:29Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49008659689/artifacts/16631443811"
+    "createdAt": "2026-12-12T18:36:00Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49010135876/artifacts/16631943595"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

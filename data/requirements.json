@@ -103,10 +103,10 @@
     "area": "LES",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "132;134;181;183;187;202;451;861",
     "todo": "Nessuno nel perimetro di implementazione core LES-01 1.0.0: tutti i criteri del registro funzionale sono implemented. Restano le verifiche manuali Joomla e le eventuali dipendenze di altri requisiti.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-89; AC-86; AC-120; AC-125; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Sequenziamento automatico/rilascio temporale e collaudo integrale di tutti i tipi; la trascrizione audio facoltativa è implementata dall’incremento IMP-04 e resta da accettare sul sito Joomla. Scenari trascrizione: salvataggio/riapertura bozza, resa aula autorizzata IT/EN, filtro HTML, testo vuoto, cambio tipo, isolamento fra lezioni/versioni, accesso negato; vedi sezione LES-01 / SCR-06 del QA_TESTBOOK.",
+    "tests": "Testo, quiz, PDF obbligatorio e allegati verificati in parte. Audio frontend 500 (#1507); restano riproduzione effettiva, altri tipi, disponibilità e regole combinate.",
     "criteria": "Ogni lezione ha titolo, contenuto, disponibilità, obbligatorietà e regola di completamento. Ogni versione del corso e ciascuna lezione possono avere materiali extra PDF e altri file, con ambiti separati e gestione specificata nella sezione 38. Gli allegati aggiuntivi non diventano automaticamente attività obbligatorie"
   },
   {
@@ -337,7 +337,7 @@
     "manual": "Parziale",
     "prs": "185;187;190;1282;1377",
     "todo": "Nessuno nel perimetro approvato 1.0.0.",
-    "tests": "AC-16/32/90: aula testo/quiz e programma desktop/stretto verificati. Restano audio/documento/video, materiali autorizzati/negati nel medesimo flusso, lezioni bloccate e compatibilità su più template.",
+    "tests": "AC-16/32/90: testo, quiz, documento e programma desktop/stretto verificati in parte. Lezione audio 500 (#1507); restano video, lezioni bloccate e compatibilità su più template.",
     "criteria": "Aula.  Contenuto centrale, indice di moduli e lezioni, stato delle attività, navigazione precedente/successiva e materiali contestuali. Su smartphone l'indice è apribile senza sottrarre spazio costante al contenuto; su PC si evita di costringere a scorrere l'intera pagina per cambiare lezione"
   },
   {
@@ -2083,10 +2083,10 @@
     "area": "MAT",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "65;86;192;202;217;219;227;229;1273",
     "todo": "Nessuno nel perimetro software 1.0.0; verifiche automatiche e collaudo ambientale sono distinti.",
-    "tests": "AC-102, AC-120, AC-125: collaudare ciclo di versioni, riferimenti storici, upgrade, backup/ripristino e Scheduler su Joomla e hosting reali. Vedere docs/QA_TESTBOOK.md. Nessun esito manuale attribuito.",
+    "tests": "Verificate sostituzione nella bozza e versioni/download storici immutati. Restano rimozione fisica, Scheduler, backup/ripristino e upgrade.",
     "criteria": "Versioni e rimozione.  Sostituzione con nuova revisione immutabile, senza sovrascrivere blob storici; cancellazione fisica solo senza riferimenti e secondo politica. Materiali di una lezione e del corso seguono la versione assegnata allo studente. Nessuna cancellazione dei contenuti per reset o rimozione del singolo studente"
   },
   {
@@ -2097,7 +2097,7 @@
     "manual": "Parziale",
     "prs": "86;202;1273",
     "todo": "Nessuno nel perimetro software 1.0.0; verifiche automatiche e collaudo ambientale sono distinti.",
-    "tests": "AC-102, AC-89: collaudare letture senza credito, documento obbligatorio e policy log/retention del titolare e del web server. Vedere docs/QA_TESTBOOK.md. Nessun esito manuale attribuito.",
+    "tests": "Verificati download extra senza credito e documento obbligatorio con completamento esplicito. Restano apertura su tutti i tipi e policy dei log/retention del titolare e del server.",
     "criteria": "Completamento.  I materiali extra sono supporti facoltativi: apertura, download o aggiunta di un file non cambiano la percentuale del corso. Un documento obbligatorio deve essere una lezione con una regola propria. Non raccogliere un registro indefinito dei download senza una finalita e conservazione configurate"
   },
   {
@@ -2779,7 +2779,7 @@
     "manual": "Parziale",
     "prs": "1316",
     "todo": "Nessuno nel perimetro software approvato del candidato; CI richiesta prima del merge.",
-    "tests": "AC-138: testo/quiz, programma e navigazione, esiti persistiti e mobile verificati. Restano video/audio/documento, materiali, accessi o lezioni bloccate e riscontri di errore reale.",
+    "tests": "AC-138: testo, quiz, documento, programma e navigazione, esiti persistiti e mobile verificati in parte. Audio frontend 500 (#1507); restano video, altri materiali, accessi o lezioni bloccate e riscontri di errore.",
     "criteria": "Aula didattica. Intestazione compatta e progresso didattico distinto dal playback. Contenuto sinistro e programma destro sticky richiudibile, mobile inizialmente chiuso. Modulo corrente aperto, stati e navigazione manuale autorizzata. Contenuto multimediale/testuale/quiz e materiali con accessi esistenti. Feedback salvataggio reale, errori persistenti e hook preservati."
   },
   {
