@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-12T16:03:56.482125+00:00",
+  "generatedAt": "2026-12-12T16:16:44.054308+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "2ea4f6fd530cfd766553444172e86310eea57e5a",
+  "sourceCommit": "5475a5b6167c3e161ec4075764bedcc339427a2f",
   "progress": 97.07,
   "developmentProgress": 97.07,
   "manualAcceptanceProgress": 40.17,
   "manualAcceptance": {
     "requirements_with_recorded_result": 94,
     "requirements_not_run": 140,
-    "requirements_partial": 72,
-    "requirements_passed": 22,
+    "requirements_partial": 71,
+    "requirements_passed": 23,
     "requirements_failed": 0,
     "coverage_percent": 40.17,
-    "fully_accepted_percent": 9.4
+    "fully_accepted_percent": 9.83
   },
   "macroareas": [
     {
@@ -95,7 +95,7 @@
       "weight_percent": 16.24,
       "development_evidence_floor_percent": 100.0,
       "manual_acceptance_coverage_percent": 47.37,
-      "manual_fully_accepted_percent": 2.63,
+      "manual_fully_accepted_percent": 5.26,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -130,11 +130,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 3,
+    "issuesOpen": 5,
     "p0": 0,
     "p1": 0
   },
   "prs": [
+    {
+      "number": 1485,
+      "title": "Registra l’accettazione CORE-14 e le prove del registro iscritti",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1485",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-12T16:16:15Z",
+      "mergedAt": "2026-12-12T16:16:13Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "4ffec422a9741840594d2f0218f81376c9e3af86",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48995533132"
+      }
+    },
     {
       "number": 1483,
       "title": "Registra l’accettazione Joomla del lifecycle corsi LCM-02",
@@ -326,9 +346,9 @@
       "milestone": "1.0.0",
       "headSha": "35956ba3425741978ebaeb93ec1e8388606a1021",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48956952194"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1693,30 +1713,31 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1377,
-      "title": "Aggiunge il testo introduttivo ai quiz",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1377",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-09T23:20:56Z",
-      "mergedAt": "2026-12-09T23:20:53Z",
-      "labels": [
-        "enhancement",
-        "UX",
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "59bcd5ab3a3d838c70dfd9f3138078b1a2b1fcb3",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1487,
+      "title": "Applicare i filtri del catalogo perde il contesto della voce di menu",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1487",
+      "priority": "P2",
+      "labels": [
+        "P2"
+      ],
+      "updated": "2026-12-12T16:12:28Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 1486,
+      "title": "Usare il singolare per il conteggio di un solo corso visibile",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1486",
+      "priority": "P2",
+      "labels": [
+        "P2"
+      ],
+      "updated": "2026-12-12T16:06:59Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1484,
       "title": "I pulsanti della paginazione del registro iscritti non cambiano pagina",
@@ -4447,13 +4468,104 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#accettazione-lcm-02-nel-perimetro-100",
         "evidence_note": "QA-LCM-07418-COURSE-TRASH e QA-EDGE-07438-COURSE-RESTORE attestano toolbar e filtri, blocco con dipendenze, tutela di storico e progresso, ripristino senza riapertura automatica. QA-LCM-07438-COURSE-PURGE-EMPTY dimostra il controllo positivo di eliminazione della sola bozza priva di legami. QA-LCM-07438-COURSE-MIXED-ACL chiude transizione massiva di due stati iniziali e separazione delle azioni consentite per i due ruoli. Non estende l’accettazione al lifecycle di altri tipi di entità."
+      },
+      {
+        "id": "QA-CORE-07438-FINDER-LANG-RETIRE",
+        "requirement_ids": [
+          "CORE-14"
+        ],
+        "title": "Ricerca Finder IT/EN e ritiro dall’indice",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#ricerca-finder-iten-e-ritiro-dallindice",
+        "evidence_note": "Joomla 6.2.2, Finder e filtro multilingue nativo attivi, voci di ricerca e lingue contenuto en-GB e it-IT distinte. Da ospite, la ricerca in inglese restituisce il solo corso inglese e non trova quello italiano; in italiano accade il contrario. Cambiando in inglese la lingua del corso italiano pubblicato, il risultato scompare immediatamente in italiano e compare in inglese senza reindicizzazione. Ripristinando it-IT torna nella ricerca italiana; il cestino lo toglie subito sia dal frontend italiano, sia dall’elenco Indexed Content, mentre il corso inglese resta nell’indice. Ripristinati lingua e accesso del corso di controllo e stato del plugin multilingue. Non è stato eseguito il purge del corso pubblicato."
+      },
+      {
+        "id": "QA-CORE-07438-CORE14-FULL",
+        "requirement_ids": [
+          "CORE-14"
+        ],
+        "title": "Accettazione CORE-14 nel perimetro 1.0.0",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#accettazione-core-14-nel-perimetro-100",
+        "evidence_note": "AC-41 e AC-69: QA-CORE-07418-FINDER-ACCESS dimostra comparsa del corso pubblico, rimozione con fruizione riservata o categoria non pubblicata e ricostruzione dell’indice. QA-CORE-07438-FINDER-ACCESS-LEVELS ripete la separazione su 0.74.38-dev con data iniziale automatica; l’articolo pubblico di controllo resta. QA-CORE-07438-FINDER-LANG-RETIRE completa cambi di lingua, separazione reale IT/EN e ritiro dall’indice via cestino. Il caso AC-69 richiede ritiro dall’indice, non eliminazione fisica di un corso pubblicato con storico. Non estende l’accettazione a Tagged Items o ad altri requisiti di AC-41."
+      },
+      {
+        "id": "QA-SCR-07438-ROSTER-DELEGATION",
+        "requirement_ids": [
+          "SCR-14",
+          "REP-02"
+        ],
+        "title": "Registro iscritti: delega e azioni singole",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#registro-iscritti-delega-e-azioni-singole",
+        "evidence_note": "Joomla 6.2.2, revisore sintetico con Manage enrolments solo sul corso A. A apre il registro con le righe V1 e V2, percentuali e date; il corso B (registro aperto dall’amministratore) risponde 403 allo stesso revisore. Ammissione singola con anteprima, motivo e conferma crea una sola riga V2 Not started 0% con date di attività assenti; l’account era e resta solo Registered. Sospensione e riattivazione della singola iscrizione di controllo sono registrate con motivazione e autore; l’altra riga non cambia. Delega ripristinata, account sintetici bloccati, coda email vuota. Nessuna accettazione integrale dei report o della paginazione."
+      },
+      {
+        "id": "QA-SCR-07438-ROSTER-PAGINATION",
+        "requirement_ids": [
+          "SCR-14"
+        ],
+        "title": "Link di paginazione del registro iscritti",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#link-di-paginazione-del-registro-iscritti",
+        "evidence_note": "Con tre iscrizioni sintetiche e limite Joomla impostato a una riga, clic su Go to page 2 lascia selezionata Page 1 e mostra la stessa riga. L’URL termina con #. Il controllo positivo con offset pagina 2 restituisce la seconda riga e marca Page 2; un nuovo filtro per discente restituisce la sola riga attesa. Tracciato in #1484; SCR-14 rimane parziale."
+      },
+      {
+        "id": "QA-UI-07438-CATEGORY-COUNT-FALLBACK",
+        "requirement_ids": [
+          "UI-20"
+        ],
+        "title": "Directory categorie: conteggio e segnaposto senza copertina",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#directory-categorie-conteggio-e-segnaposto-senza-copertina",
+        "evidence_note": "Joomla 6.2.2, ospite. In Course categories il conteggio della categoria pubblica passa da uno a zero quando la pagina promozionale dell’unico corso viene limitata a Registered; ripristinando Public torna a uno. La categoria non scompare. Una categoria sintetica salvata dopo aver inserito un percorso immagine locale inesistente mostra il segnaposto compatto e nessun elemento immagine. Non attesta un percorso valido cancellato dopo il salvataggio, secondo template indipendente o altri viewport."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.38-dev",
-    "createdAt": "2026-12-12T16:02:29Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48994293774/artifacts/16625082706"
+    "createdAt": "2026-12-12T16:15:23Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48995533132/artifacts/16626245716"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

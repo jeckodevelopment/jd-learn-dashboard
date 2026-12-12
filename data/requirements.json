@@ -612,7 +612,7 @@
     "manual": "Parziale",
     "prs": "94",
     "todo": "Nessuno nel roster operativo AC-128; ricerca aggiunta da #94 non è un nuovo gate.",
-    "tests": "Restano operatore limitato, visibilità di risultati e attestati, paginazione ed esiti sugli altri corsi.",
+    "tests": "Provati ambito per corso e operatore limitato. Restano visibilità di risultati e attestati nel perimetro e paginazione utente (#1484 per il registro).",
     "criteria": "Roster per corso con stato, avanzamento, date e ambito ACL (AC-128)."
   },
   {
@@ -950,10 +950,10 @@
     "area": "CORE",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "204;1034;1036;1037;1099;1325;1468",
     "todo": "Nessuno nel perimetro software approvato 1.0.0; l’accettazione manuale Smart Search/plug-in reali resta separata. I residui SEO sono tracciati in CAT-04 e non appartengono a CORE-14.",
-    "tests": "AC-41/69: rimozione immediata con fruizione Registered e presenza con entrambi gli accessi Public osservate con data di pubblicazione automatica. Restano separazione fra due lingue attive e rimozione permanente dell’entità corso.",
+    "tests": "Nessuna per CORE-14 nel perimetro di AC-41/69. Ritiro dalla ricerca verificato tramite cestino, distinto dalla cancellazione fisica del corso e da Tagged Items.",
     "criteria": "Smart Search / com_finder; Plugin Finder, contesti e aggiornamento dell'indice su modifica/stato/accesso/lingua; indicizzare solo schede o parti di contenuto autorizzate"
   },
   {
@@ -1481,7 +1481,7 @@
     "manual": "Parziale",
     "prs": "94",
     "todo": "Nessuno nel roster operativo AC-128 e azioni singole esistenti.",
-    "tests": "Restano ruoli ridotti, operazioni singole e altri stati del roster su più pagine.",
+    "tests": "Verificati ambito e ruolo limitato, stati e date operative, ammissione singola, sospensione e riattivazione e relativo audit. Resta la navigazione fra pagine (#1484).",
     "criteria": "Roster essenziale AC-128 e azioni singole autorizzate."
   },
   {
@@ -2878,7 +2878,7 @@
     "manual": "Parziale",
     "prs": "1319",
     "todo": "Nessuno nel perimetro software approvato del candidato; CI richiesta prima del merge.",
-    "tests": "Da provare immagine non valida, variazione del conteggio con un corso non accessibile, lingua e larghezze/template ulteriori.",
+    "tests": "Verificati variazione del conteggio con corso non accessibile e segnaposto senza immagine valida. Restano ampio collaudo di lingua, larghezze e template indipendente.",
     "criteria": "Elenco categorie. Griglia adattiva, titoli e sintesi con immagini facoltative. Variante compatta senza immagine, allineamento delle schede miste. Navigazione gerarchica e conteggi esclusivamente autorizzati."
   },
   {
