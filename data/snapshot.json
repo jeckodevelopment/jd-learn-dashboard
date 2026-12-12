@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-12T15:40:17.408643+00:00",
+  "generatedAt": "2026-12-12T16:03:56.482125+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "e77f56e72bdf2d18f6617411a4c54a37db1e5901",
+  "sourceCommit": "2ea4f6fd530cfd766553444172e86310eea57e5a",
   "progress": 97.07,
   "developmentProgress": 97.07,
   "manualAcceptanceProgress": 40.17,
   "manualAcceptance": {
     "requirements_with_recorded_result": 94,
     "requirements_not_run": 140,
-    "requirements_partial": 73,
-    "requirements_passed": 21,
+    "requirements_partial": 72,
+    "requirements_passed": 22,
     "requirements_failed": 0,
     "coverage_percent": 40.17,
-    "fully_accepted_percent": 8.97
+    "fully_accepted_percent": 9.4
   },
   "macroareas": [
     {
@@ -35,7 +35,7 @@
       "weight_percent": 8.55,
       "development_evidence_floor_percent": 100.0,
       "manual_acceptance_coverage_percent": 55.0,
-      "manual_fully_accepted_percent": 15.0,
+      "manual_fully_accepted_percent": 20.0,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -130,11 +130,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 2,
+    "issuesOpen": 3,
     "p0": 0,
     "p1": 0
   },
   "prs": [
+    {
+      "number": 1483,
+      "title": "Registra l’accettazione Joomla del lifecycle corsi LCM-02",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1483",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-12T16:03:36Z",
+      "mergedAt": "2026-12-12T16:03:34Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "411aef1583ef484743b2107c5b727d51ea6ad829",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48994293774"
+      }
+    },
     {
       "number": 1482,
       "title": "Registra le accettazioni EDGE-09 e ACL-DET-03 su Joomla",
@@ -325,9 +345,9 @@
       "milestone": "1.0.0",
       "headSha": "c10f9ba960f809de9d12545c031791ba5826757b",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48954014170"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1694,31 +1714,20 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1376,
-      "title": "Aggiunge il testo introduttivo al Catalogo corsi",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1376",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-09T22:56:04Z",
-      "mergedAt": "2026-12-09T22:56:02Z",
-      "labels": [
-        "enhancement",
-        "UX",
-        "P1",
-        "frontend"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "9bf10c7b9bfce12502dd521258d0419abeb6e7de",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1484,
+      "title": "I pulsanti della paginazione del registro iscritti non cambiano pagina",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1484",
+      "priority": "P2",
+      "labels": [
+        "P2"
+      ],
+      "updated": "2026-12-12T16:01:48Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1480,
       "title": "L’editor non salva un percorso senza corsi e mostra un errore generico",
@@ -4384,13 +4393,67 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#smart-search-distingue-corso-interamente-pubblico-e-sola-promozione-pubblica",
         "evidence_note": "Joomla 6.2.2: il plugin Finder è attivo. Con pagina promozionale Public e fruizione Public, il corso appare nell’indice anche con data di pubblicazione automatica già raggiunta; ripristinando fruizione Registered il corso sparisce immediatamente e l’articolo pubblico di controllo resta. Il catalogo JD Learn conserva la scheda promozionale pubblica. Coerente con il filtro intenzionale del plugin Finder per corsi interamente pubblici; non prova due lingue o rimozione permanente e non decide la policy di Tagged Items (#1479)."
+      },
+      {
+        "id": "QA-LCM-07438-COURSE-PURGE-EMPTY",
+        "requirement_ids": [
+          "LCM-02"
+        ],
+        "title": "Cancellazione della sola bozza senza dipendenze",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#cancellazione-della-sola-bozza-senza-dipendenze",
+        "evidence_note": "Su Joomla 6.2.2, nuova bozza sintetica senza programma, iscrizioni o associazioni. Dopo il cestino il riepilogo di eliminazione mostra zero versioni, edizioni, iscrizioni, docenti, percorsi, operazioni, notifiche, campagne e associazioni. La conferma esplicita elimina la sola bozza: non è più nel cestino. Il corso di controllo con storico non è stato eliminato."
+      },
+      {
+        "id": "QA-LCM-07438-COURSE-MIXED-ACL",
+        "requirement_ids": [
+          "LCM-02"
+        ],
+        "title": "Cestinazione e ripristino massivi, con controllo ACL",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#cestinazione-e-ripristino-massivi-con-controllo-acl",
+        "evidence_note": "L’amministratore seleziona due soli corsi sintetici, uno pubblicato con iscrizioni sulle versioni V1 e V2, uno in bozza. Trash li porta entrambi nel cestino; Restore in blocco li rende entrambi Unpublished. Dopo la ripubblicazione esplicita della stessa V2 e riapertura di ammissioni ed erogazione, entrambe le iscrizioni conservano ID, versione e avanzamento. Il revisore può consultare e selezionare le righe, ma senza Edit State e Delete non dispone di Trash/Archive né di Restore; il riepilogo di eliminazione non è offerto e il relativo URL amministrativo risponde JERROR_ALERTNOAUTHOR. Regole originarie ripristinate e account bloccato. Nessuna notifica in coda."
+      },
+      {
+        "id": "QA-LCM-07438-LCM02-FULL",
+        "requirement_ids": [
+          "LCM-02"
+        ],
+        "title": "Accettazione LCM-02 nel perimetro 1.0.0",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#accettazione-lcm-02-nel-perimetro-100",
+        "evidence_note": "QA-LCM-07418-COURSE-TRASH e QA-EDGE-07438-COURSE-RESTORE attestano toolbar e filtri, blocco con dipendenze, tutela di storico e progresso, ripristino senza riapertura automatica. QA-LCM-07438-COURSE-PURGE-EMPTY dimostra il controllo positivo di eliminazione della sola bozza priva di legami. QA-LCM-07438-COURSE-MIXED-ACL chiude transizione massiva di due stati iniziali e separazione delle azioni consentite per i due ruoli. Non estende l’accettazione al lifecycle di altri tipi di entità."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.38-dev",
-    "createdAt": "2026-12-12T15:33:47Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48991483410/artifacts/16623683794"
+    "createdAt": "2026-12-12T16:02:29Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48994293774/artifacts/16625082706"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
