@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-12T23:29:33.568658+00:00",
+  "generatedAt": "2026-12-12T23:41:03.629172+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "5c1aac0277aab2bc583423c044440fc1c64e08b8",
+  "sourceCommit": "dc6c047488327f7d7e70122f44b768104af6b4f6",
   "progress": 97.07,
   "developmentProgress": 97.07,
   "manualAcceptanceProgress": 50.43,
@@ -130,11 +130,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 18,
+    "issuesOpen": 19,
     "p0": 0,
     "p1": 0
   },
   "prs": [
+    {
+      "number": 1529,
+      "title": "docs(qa): registra la persistenza dei campi Joomla raggruppati",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1529",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-12T23:40:44Z",
+      "mergedAt": "2026-12-12T23:40:42Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "1c7c49c5e105a5942b28fdedb8c0f52316d92fda",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49040675711"
+      }
+    },
     {
       "number": 1528,
       "title": "docs(qa): registra i materiali Joomla nelle bozze",
@@ -347,9 +367,9 @@
       "milestone": "1.0.0",
       "headSha": "365446411a8d91cf2a7e9086b071ad68012d83d9",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49025072370"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1690,29 +1710,20 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1409,
-      "title": "Accetta UI-17 e registra le prove di disponibilità corso",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1409",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-11T14:50:20Z",
-      "mergedAt": "2026-12-11T14:50:17Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "6eb811f731106cde63b4d0c0d493ce7cc0174f29",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1530,
+      "title": "[P2] Editor lezioni: i campi video restano attivi per una lezione Testo",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1530",
+      "priority": "P2",
+      "labels": [
+        "P2"
+      ],
+      "updated": "2026-12-12T23:38:13Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1527,
       "title": "Materiali: una finestra di pubblicazione non valida porta fuori dall’editor",
@@ -5996,13 +6007,31 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-12.md#metadati-ordine-e-collegamento-dei-materiali-in-bozza",
         "evidence_note": "Su Joomla 6.2.2/JD Learn 0.74.41-dev, caricati nella versione di lavoro due TXT sintetici (91 e 97 B; MIME text/plain, stato Ready, riservati). Titolo, descrizione e finestre UTC sono rimasti salvati. Spostando il secondo a ordine 0 passa davanti al primo, di ordine 1; stato Non pubblicato e nuova descrizione si conservano dopo il salvataggio, con date e file invariati. Il primo file, collegato anche a una lezione mediante Link existing material, è apparso in quella sola lista filtrata con un diverso ID di collegamento; la relazione al corso è rimasta. Rimossi solo i tre collegamenti sintetici creati per la prova: resta il materiale precedente nella bozza e nella versione pubblicata. Nessuna pubblicazione o modifica della versione storica. Finestra con fine anteriore all’inizio: l’upload è rifiutato, non compare alcuna nuova riga e con date valide si salva. Il rifiuto apre però una pagina di errore fuori dall’editor, senza conservare il form per correggerlo (#1527). L’antivirus non è configurato e non viene dichiarata alcuna scansione. Da collaudare: scanner effettivo, pubblicazione e disponibilità in frontend con finestre attive/scadute e sostituzione di file sotto gli altri ruoli, override CSS e ambiente hosting. Evidenza parziale; #1527 da correggere e ricollaudare."
+      },
+      {
+        "id": "QA-CORE-07441-NATIVE-FIELD-GROUP",
+        "requirement_ids": [
+          "CORE-10"
+        ],
+        "title": "Gruppo campi Joomla e conservazione del valore",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.41-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49034723496/artifacts/16642049877",
+          "pr": 1522,
+          "commit": "4dbfee801b5b332d0f4e5b229804537f9f17bb38"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-12.md#gruppo-campi-joomla-e-conservazione-del-valore",
+        "evidence_note": "Su Joomla 6.2.2/JD Learn 0.74.41-dev, creato un gruppo nativo di com_fields nel contesto Corsi e un campo Area di testo con livello Registered. In un corso sintetico non pubblicato, il campo compare nel gruppo previsto nella scheda Campi aggiuntivi. Salvate due righe, la riapertura restituisce il testo identico. Disattivando soltanto il gruppo, il gruppo e il campo scompaiono dall’editor. Salvato il corso con il campo nascosto e riattivato il gruppo, il valore torna invariato, inclusa l’interruzione di riga. A fine prova il corso, il campo e il gruppo risultano non pubblicati; non modificati corsi preesistenti o versioni pubblicate. Da collaudare: gruppi con ruoli delegati e altri tipi di campo, combinazioni IT/EN, ACL in frontend, snapshot delle lezioni e ripristino delle varie entità. Il livello Registered è stato configurato, non verificato come restrizione frontend in questo caso."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.41-dev",
-    "createdAt": "2026-12-12T23:23:05Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49039019230/artifacts/16644885891"
+    "createdAt": "2026-12-12T23:40:30Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49040675711/artifacts/16645357069"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
