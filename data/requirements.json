@@ -1710,10 +1710,10 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Parziale",
-    "prs": "93;138;147",
+    "prs": "93;138;147;1477",
     "todo": "Nessuno: pesi uniformi, zero senza accesso e nessuna concessione di diritti.",
     "tests": "AC-79: riconciliare il conteggio a zero di EDGE-04 con la soppressione della percentuale senza base completa richiesta da SCR-04. Non dimostrato il profilo senza corsi necessari; nessuna accettazione integrale.",
-    "criteria": "Percorso aggregato.  Ogni corso necessario pesa allo stesso modo. Percentuale = somma delle percentuali dei corsi richiesti / numero dei corsi richiesti; corso non iniziato o senza iscrizione vale zero. Corsi non autorizzati contano zero senza rivelare contenuti non pubblicabili; etichetta “percorso con corsi non disponibili” dove consentita. Un percorso senza corsi necessari non espone percentuale né completamento. Nessuna certificazione di percorso nel rilascio 1. L'associazione non cambia gruppi, livelli o iscrizioni"
+    "criteria": "Percorso aggregato.  Ogni corso necessario pesa allo stesso modo. Percentuale = somma delle percentuali dei corsi richiesti / numero dei corsi richiesti; solo con base completa secondo SCR-04 si calcola la percentuale. Un corso con progresso applicabile, iscritto ma non iniziato o visibile ma non fruibile, contribuisce zero. Senza iscrizione, visibilità o regole valide non si mostra l’aggregato; i corsi nascosti restano anonimi; etichetta “percorso con corsi non disponibili” dove consentita. Un percorso senza corsi necessari non espone percentuale né completamento. Nessuna certificazione di percorso nel rilascio 1. L'associazione non cambia gruppi, livelli o iscrizioni"
   },
   {
     "id": "EDGE-05",

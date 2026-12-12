@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-12T11:03:13.842964+00:00",
+  "generatedAt": "2026-12-12T11:39:56.610653+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "e64503c49c172b6c7cdd857abd6b22e4ac9acb59",
+  "sourceCommit": "436e943d7d8d68c17ae38485c7aefb6ee1d87df0",
   "progress": 97.07,
   "developmentProgress": 97.07,
   "manualAcceptanceProgress": 39.32,
@@ -129,19 +129,39 @@
   "progressBasis": "Criterion-based evidence floor with equal weight per in-scope requirement; unverifiable and unassessed criteria count as zero. Manual acceptance is calculated independently from REQUIREMENTS_STATUS.csv.",
   "counts": {
     "requirements": 269,
-    "prOpen": 1,
-    "issuesOpen": 1,
+    "prOpen": 0,
+    "issuesOpen": 0,
     "p0": 0,
     "p1": 0
   },
   "prs": [
     {
+      "number": 1477,
+      "title": "Distingue progresso zero da mancanza di base nei percorsi",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1477",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-12T11:39:29Z",
+      "mergedAt": "2026-12-12T11:39:26Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "2e3f9c18e7905ef65cf09af7d4a2fe0e40b8a146",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48969022326"
+      }
+    },
+    {
       "number": 1459,
       "title": "test(scheduler): riproduce il salvataggio del task JD Learn disabilitato",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1459",
-      "status": "open",
+      "status": "closed",
       "draft": true,
-      "updated": "2026-12-12T02:11:49Z",
+      "updated": "2026-12-12T11:12:28Z",
       "mergedAt": null,
       "labels": [
         "P2"
@@ -302,9 +322,9 @@
       "milestone": "1.0.0",
       "headSha": "d4550ffd41b31475ac6e4ac384ce81ee45f3d983",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48944793855"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1698,61 +1718,9 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1366,
-      "title": "Corregge il checkout Git della prova manuale JD Learn",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1366",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-09T21:22:04Z",
-      "mergedAt": "2026-12-09T21:22:02Z",
-      "labels": [
-        "documentation",
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "36bb49863776070cf21158c03cd8057772453e59",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1365,
-      "title": "Implementa la campagna di carico manuale e isolata",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1365",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-09T20:48:51Z",
-      "mergedAt": "2026-12-09T20:48:48Z",
-      "labels": [
-        "documentation",
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "6477ec96472831e094b23192fd80cd1ee51479a9",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
-  "issues": [
-    {
-      "number": 1433,
-      "title": "Chiarire il calcolo del progresso del percorso per corsi non fruibili o non iscritti",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1433",
-      "priority": "P2",
-      "labels": [
-        "P2"
-      ],
-      "updated": "2026-12-12T01:15:31Z",
-      "milestone": "1.0.0"
-    }
-  ],
+  "issues": [],
   "manualQa": {
     "schema": 1,
     "updatedAt": "2026-12-11",
@@ -4093,8 +4061,8 @@
   },
   "package": {
     "name": "JD-Learn-0.74.38-dev",
-    "createdAt": "2026-12-12T11:02:21Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48965662121/artifacts/16613680463"
+    "createdAt": "2026-12-12T11:37:47Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48969022326/artifacts/16615095655"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
