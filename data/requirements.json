@@ -1712,7 +1712,7 @@
     "manual": "Parziale",
     "prs": "93;138;147;1477",
     "todo": "Nessuno: pesi uniformi, zero senza accesso e nessuna concessione di diritti.",
-    "tests": "AC-79: la #1477 distingue zero con base completa e aggregato assente senza base. La UI non salva il percorso vuoto (#1480); verificare il caso dal frontend dopo correzione.",
+    "tests": "Verificato l’aggregato con corso indisponibile/nascosto e senza termini numerici. Resta #1480: salvataggio senza alcuna riga, anche da Unpublished, con errore generico.",
     "criteria": "Percorso aggregato.  Ogni corso necessario pesa allo stesso modo. Percentuale = somma delle percentuali dei corsi richiesti / numero dei corsi richiesti; solo con base completa secondo SCR-04 si calcola la percentuale. Un corso con progresso applicabile, iscritto ma non iniziato o visibile ma non fruibile, contribuisce zero. Senza iscrizione, visibilità o regole valide non si mostra l’aggregato; i corsi nascosti restano anonimi; etichetta “percorso con corsi non disponibili” dove consentita. Un percorso senza corsi necessari non espone percentuale né completamento. Nessuna certificazione di percorso nel rilascio 1. L'associazione non cambia gruppi, livelli o iscrizioni"
   },
   {
@@ -1830,10 +1830,10 @@
     "area": "DAT",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "183;1330",
     "todo": "Nessuno.",
-    "tests": "Collaudo manuale Joomla AC-80; verificare la CI della candidata.",
+    "tests": "Restano input lingua/categoria/accesso non disponibili, limiti server non esercitati e conservazione dei dati storici.",
     "criteria": "Dati editoriali.  Verificare titolo vuoto, spazi, limite 255; descrizione breve 500; durate positive; alias duplicato; lingua/categoria/accesso inesistenti; date invertite. I limiti non troncano silenziosamente. Le descrizioni sono sanificate secondo configurazione Joomla; i campi custom conservano i vincoli definiti nel core"
   },
   {
@@ -2006,10 +2006,10 @@
     "area": "PVD",
     "state": "Completata",
     "scope": "Misto",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "1;177;183;1336",
     "todo": "Nessuno nel perimetro software 1.0.0.",
-    "tests": "AC-98: disattivare/ripristinare singolarmente i quattro provider, simulare guasti reali e verificare progressi, compatibilità, installazione/upgrade.",
+    "tests": "Restano comportamento in errore e riproduzione effettiva per tutti i provider; opzione video legacy da chiarire in #1499.",
     "criteria": "Errori/disattivazione/compatibilità dei quattro plugin distribuiti."
   },
   {
@@ -2691,7 +2691,7 @@
     "manual": "Parziale",
     "prs": "617;619;622;625;950;951",
     "todo": "Nessuno nel core LCM-01: archiviazione e blocco di ingressi didattici diretti e retry e conservazione storico e ripristino con gate chiusi dimostrati da test Joomla. Integrazioni terze e browser/hosting reali restano da collaudare.",
-    "tests": "Restano riproduzione video e azione di archiviazione con operatore limitato abilitato alla specifica transizione workflow.",
+    "tests": "Verificati archivio delegato, storia e blocco URL video. Resta riproduzione video effettiva con prima/dopo; etichetta #1498.",
     "criteria": "Archiviazione corsi: blocco nuove iscrizioni e fruizione anche da endpoint diretti; preservare storico personale, frequenze, progressi e attestati; riattivazione senza riapertura automatica"
   },
   {
@@ -2713,7 +2713,7 @@
     "manual": "Parziale",
     "prs": "575;576;577;881;883;885;887;955;956;1461",
     "todo": "Nessuno nel contratto core/FK: archiviazione, cestinazione, ripristino, purga condizionata e blocco FK di terze parti implementati. Nessuna garanzia per riferimenti senza FK.",
-    "tests": "Restano azioni massive miste e rollback, ruoli ridotti, purga controllata e riferimenti esterni. Registra anche la traduzione mancante JTOOLBAR_RESTORE.",
+    "tests": "Restano rollback con selezione mista non autorizzata, purga di percorso vuoto bloccata da #1480 e audit riferimenti esterni.",
     "criteria": "Percorsi: archiviazione, cestinazione/ripristino ed eliminazione condizionata senza alterare corsi aggregati; storico preservato"
   },
   {

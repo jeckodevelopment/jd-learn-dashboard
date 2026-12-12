@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-12T17:36:38.441970+00:00",
+  "generatedAt": "2026-12-12T17:49:48.621565+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "240c63c8a17444c081d9e2b8e3218f99b77a5f66",
+  "sourceCommit": "0fd822ee5e64e1616f8b29495fa79e4abbc92563",
   "progress": 97.07,
   "developmentProgress": 97.07,
-  "manualAcceptanceProgress": 43.16,
+  "manualAcceptanceProgress": 44.02,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 101,
-    "requirements_not_run": 133,
-    "requirements_partial": 68,
+    "requirements_with_recorded_result": 103,
+    "requirements_not_run": 131,
+    "requirements_partial": 70,
     "requirements_passed": 32,
     "requirements_failed": 1,
-    "coverage_percent": 43.16,
+    "coverage_percent": 44.02,
     "fully_accepted_percent": 13.68
   },
   "macroareas": [
@@ -58,7 +58,7 @@
       "requirements": 18,
       "weight_percent": 7.69,
       "development_evidence_floor_percent": 86.11,
-      "manual_acceptance_coverage_percent": 22.22,
+      "manual_acceptance_coverage_percent": 27.78,
       "manual_fully_accepted_percent": 5.56,
       "missing_criteria": 0,
       "unverifiable_criteria": 9,
@@ -106,7 +106,7 @@
       "requirements": 51,
       "weight_percent": 21.79,
       "development_evidence_floor_percent": 99.78,
-      "manual_acceptance_coverage_percent": 11.76,
+      "manual_acceptance_coverage_percent": 13.73,
       "manual_fully_accepted_percent": 9.8,
       "missing_criteria": 0,
       "unverifiable_criteria": 1,
@@ -130,11 +130,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 12,
+    "issuesOpen": 13,
     "p0": 0,
     "p1": 0
   },
   "prs": [
+    {
+      "number": 1500,
+      "title": "Registra collaudi percorsi, archivio, video e limiti editoriali",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1500",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-12T17:49:28Z",
+      "mergedAt": "2026-12-12T17:49:26Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "bbbc9d3ee24be631cbab2233831d3dbdb0613fe5",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49005293404"
+      }
+    },
     {
       "number": 1497,
       "title": "Accetta CERT-01, SCR-05 ed EDGE-03 dai collaudi Joomla",
@@ -1693,29 +1713,21 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1384,
-      "title": "Correggi i link ai docenti e il completamento in aula",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1384",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-10T15:40:43Z",
-      "mergedAt": "2026-12-10T15:40:40Z",
-      "labels": [
-        "bug",
-        "P0"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "29805840832edb1b121ef1b7b6311fe4cc8e1cf1",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1501,
+      "title": "[P2] UI-13: il selettore dei tipi di voce Joomla non distingue la dashboard da I miei corsi",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1501",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-12T17:42:40Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1499,
       "title": "Chiarire che la policy video «Explicit load (legacy setting)» non consente la pubblicazione",
@@ -5225,13 +5237,103 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#accettazione-edge-03-sequenza-e-prerequisiti-espliciti",
         "evidence_note": "AC-43 e parte didattica di AC-79. Due corsi Joomla 6.2.2 con A e B obbligatorie, C facoltativa con prerequisito esplicito A, D obbligatoria con B. Nell’editor sequenziale viene proposto B perché è l’ultima attività obbligatoria; per C l’autore sostituisce la proposta con A. Dopo A, entrambi al 33%: C è apribile in Libera, non in Sequenziale finché B non è completata. Dopo B entrambe C e D sono apribili al 66% nella versione sequenziale. Completare D senza svolgere C dà 100%, C resta Not started. Riprodotto anche il confronto A+B+C con C al 50% senza link fino al completamento di B. QA-STU-07418-SEQUENCE-FULL documenta il precedente obbligatorio proposto, il blocco con data futura senza ridurre il denominatore, e la pubblicazione irraggiungibile impedita. QA-DAT-07418-CROSS-MODULE e QA-DAT-07418-STRUCTURE-ISOLATION completano dipendenza esplicita, indicazione in aula e rifiuto dei cicli. La divergenza QA-EDGE-07418-SEQUENCE-DIVERGENCE coincide con la regola approvata in #1476, ora verificata in entrambi i modi su Joomla. Nessuna mail inviata o accodata."
+      },
+      {
+        "id": "QA-EDGE-07438-EDGE04-DENOMINATOR",
+        "requirement_ids": [
+          "EDGE-04"
+        ],
+        "title": "Semantica EDGE-04: base, media e corsi non fruibili",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#semantica-edge-04-base-media-e-corsi-non-fruibili",
+        "evidence_note": "AC-79, Joomla 6.2.2. Due corsi in ordine editoriale con iscrizioni attive al 100% danno 100%. Lasciando il secondo Public a catalogo ma negando la sola fruizione, l’aggregato scende a 50% e compare Some courses are not currently available to you and count as zero progress. Rendendo riservata anche la scheda del corso, scompaiono nome e collegamento, resta il segnaposto anonimo e non c’è aggregato. Ripristinando i livelli torna 100%. In un secondo percorso, l’unico corso è Consultation only: dopo iscrizione attiva e apertura della lezione non esiste azione di completamento, l’aggregato è assente e la vista indica 0 corsi obbligatori / This pathway has no required courses yet. QA-PATH-07418-SCR04-FULL e QA-PATH-07418-CAT03-FULL provano anche media 100/0 con secondo iscritto non iniziato, assenza di aggregato quando manca un’iscrizione, nessuna emissione di attestato di percorso e nessun cambio di gruppi o iscrizioni per l’associazione. Si applica la semantica chiarita dopo QA-PATH-07418-EDGE04-AGGREGATE; #1480 resta separata per il messaggio al salvataggio senza alcuna riga di corso. Gruppo e accessi non cambiati dall’associazione; account bloccato dopo logout e nessuna mail inviata. La prova consultiva non sostituisce la creazione di un percorso senza righe: la bozza Unpublished è ancora respinta con Check the pathway details, category, language, and course ordering. EDGE-04 resta parziale fino alla correzione di #1480."
+      },
+      {
+        "id": "QA-LCM-07438-PATHWAY-MIXED-ARCHIVE-RESTORE",
+        "requirement_ids": [
+          "LCM-03"
+        ],
+        "title": "Archiviazione e ripristino massivi dei percorsi QA",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#archiviazione-e-ripristino-massivi-dei-percorsi-qa",
+        "evidence_note": "Joomla 6.2.2. Selezione di due soli percorsi sintetici, uno Published e uno Unpublished. Archive porta entrambi ad Archived; Trash li porta entrambi nel cestino, Restore li riporta a Unpublished, Publish esplicito ripubblica. L’iscrizione di controllo resta la stessa, V4, Completed 100%. L’eliminazione definitiva del percorso nel cestino con corso associato è negata con motivazione esplicita, senza perdita del record. La prova in positivo di purga di percorso vuoto resta bloccata dal salvataggio Unpublished senza righe (#1480). Restano rollback di una selezione mista non autorizzata, purga positiva e audit dipendenze esterne."
+      },
+      {
+        "id": "QA-LCM-07438-DELEGATED-WORKFLOW-AND-VIDEO",
+        "requirement_ids": [
+          "LCM-01"
+        ],
+        "title": "Archivio delegato, attestato storico e accesso al player",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#archivio-delegato-attestato-storico-e-accesso-al-player",
+        "evidence_note": "Joomla 6.2.2. Operatore sintetico con accesso amministrativo al componente, Edit, Edit State ed Execute Transition, senza amministrazione globale o Delete, esegue Archive course e Restore course. Il precedente collegamento Review dà 404; lo storico resta 100% con data e PDF. Restore conserva V4 e riporta il corso allo stato pubblicato ma lascia sospesa l’erogazione; ripristinate erogazione e ammissioni separatamente, torna Review. Il riquadro di pubblicazione etichetta Unpublished durante l’archivio (#1498). In una seconda copia con lezione YouTube, il player è presente prima dell’archivio; riaprendo lo stesso URL archiviato si ottiene 404 senza iframe. Restore da solo dà 403 per erogazione sospesa; dopo riattivazione esplicita torna l’iframe. La riproduzione effettiva non è confermata: Play non ha prodotto uno stato Pause osservabile. Policy e plugin riportati ai valori originari, account bloccati, coda mail vuota."
+      },
+      {
+        "id": "QA-PVD-07438-LEGACY-POLICY-PUBLICATION",
+        "requirement_ids": [
+          "PVD-05"
+        ],
+        "title": "Video: blocco pubblicazione con policy legacy",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#video-blocco-pubblicazione-con-policy-legacy",
+        "evidence_note": "Su Joomla 6.2.2, provider YouTube abilitato con SDK attivo. Pubblicazione della copia con sorgente valida rifiutata con External video is blocked by the JD Learn consent policy sia in Blocked sia in Explicit load (legacy setting). Con Show player when the lesson opens, la stessa bozza si pubblica e l’iframe YouTube viene caricato in aula. La dicitura legacy non spiega il blocco (#1499). Nessuna riproduzione effettiva o avanzamento video attribuiti, restano gli altri provider e stati documentati. Configurazione ripristinata."
+      },
+      {
+        "id": "QA-DAT-07438-COURSE-FIELD-BOUNDS",
+        "requirement_ids": [
+          "DAT-01"
+        ],
+        "title": "Dati editoriali: limiti, alias e ordinamento delle date",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#dati-editoriali-limiti-alias-e-ordinamento-delle-date",
+        "evidence_note": "Joomla 6.2.2, bozza sintetica. Il titolo di soli spazi è rifiutato. La descrizione breve da 501 caratteri viene respinta dal server con indicazione esplicita di 500, senza troncamento né creazione. Il controllo nativo segnala durata -1 sotto il minimo di 1. Un alias già usato nella categoria e lingua è rifiutato con messaggio esplicito. Con alias distinto, titolo da 255 caratteri, descrizione breve da 500 e durata 45 si salvano integralmente. Una data di fine pubblicazione antecedente all’inizio è rifiutata con messaggio; dopo Cancel e riapertura, entrambe le date restano vuote. Nessuna pubblicazione o iscrizione. Restano combinazioni di lingua/categoria/accesso non disponibili, altri limiti server e loro effetti sui contenuti storici."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.38-dev",
-    "createdAt": "2026-12-12T17:35:01Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49003768959/artifacts/16629313583"
+    "createdAt": "2026-12-12T17:48:56Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49005293404/artifacts/16630675286"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
