@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-12T11:39:56.610653+00:00",
+  "generatedAt": "2026-12-12T15:08:50.875102+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "436e943d7d8d68c17ae38485c7aefb6ee1d87df0",
+  "sourceCommit": "1ed7c00cd11b77f8f4f82eff34fa044f9db0c753",
   "progress": 97.07,
   "developmentProgress": 97.07,
   "manualAcceptanceProgress": 39.32,
   "manualAcceptance": {
     "requirements_with_recorded_result": 92,
     "requirements_not_run": 142,
-    "requirements_partial": 75,
-    "requirements_passed": 17,
+    "requirements_partial": 74,
+    "requirements_passed": 18,
     "requirements_failed": 0,
     "coverage_percent": 39.32,
-    "fully_accepted_percent": 7.26
+    "fully_accepted_percent": 7.69
   },
   "macroareas": [
     {
@@ -71,7 +71,7 @@
       "weight_percent": 7.26,
       "development_evidence_floor_percent": 97.06,
       "manual_acceptance_coverage_percent": 58.82,
-      "manual_fully_accepted_percent": 0.0,
+      "manual_fully_accepted_percent": 5.88,
       "missing_criteria": 0,
       "unverifiable_criteria": 1,
       "unassessed_criteria": 0
@@ -130,11 +130,50 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 0,
+    "issuesOpen": 2,
     "p0": 0,
     "p1": 0
   },
   "prs": [
+    {
+      "number": 1478,
+      "title": "Registra il collaudo Joomla e l’accettazione QUI-02",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1478",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-12T15:08:26Z",
+      "mergedAt": "2026-12-12T15:08:24Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "256d3aaeb4e6595e038f361e3de8db4e4709ce70",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48988683353"
+      }
+    },
+    {
+      "number": 1459,
+      "title": "test(scheduler): riproduce il salvataggio del task JD Learn disabilitato",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1459",
+      "status": "closed",
+      "draft": true,
+      "updated": "2026-12-12T14:21:07Z",
+      "mergedAt": null,
+      "labels": [
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "6cde2eae09228ce0d89488c011ad147cc2bcb020",
+      "ci": {
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
     {
       "number": 1477,
       "title": "Distingue progresso zero da mancanza di base nei percorsi",
@@ -153,25 +192,6 @@
         "status": "completed",
         "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48969022326"
-      }
-    },
-    {
-      "number": 1459,
-      "title": "test(scheduler): riproduce il salvataggio del task JD Learn disabilitato",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1459",
-      "status": "closed",
-      "draft": true,
-      "updated": "2026-12-12T11:12:28Z",
-      "mergedAt": null,
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "6cde2eae09228ce0d89488c011ad147cc2bcb020",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
       }
     },
     {
@@ -1698,32 +1718,35 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1367,
-      "title": "Corregge i permessi Git del workspace della prova manuale",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1367",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-09T21:43:18Z",
-      "mergedAt": "2026-12-09T21:43:15Z",
-      "labels": [
-        "documentation",
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "555aef059a1e0c588839fae33d3f6664c77db491",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
-  "issues": [],
+  "issues": [
+    {
+      "number": 1480,
+      "title": "L’editor non salva un percorso senza corsi e mostra un errore generico",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1480",
+      "priority": "P2",
+      "labels": [
+        "P2"
+      ],
+      "updated": "2026-12-12T15:01:46Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 1479,
+      "title": "I corsi pubblici con tag non appaiono in Tagged Items di Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1479",
+      "priority": "P2",
+      "labels": [
+        "P2"
+      ],
+      "updated": "2026-12-12T15:00:40Z",
+      "milestone": "1.0.0"
+    }
+  ],
   "manualQa": {
     "schema": 1,
-    "updatedAt": "2026-12-11",
+    "updatedAt": "2026-12-12",
     "cases": [
       {
         "id": "QA-CERT-EXISTING-PDF-001",
@@ -4056,13 +4079,49 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.18_2026-12-11.md#fine-pubblicazione-e-continuazione-dellaccesso-per-liscritto",
         "evidence_note": "Su Joomla 6.2.2, candidata 0.74.18-dev, un corso sintetico pubblicato con un discente iscritto ha inizialmente una scheda in catalogo e un quiz a tempo. Nel backend si salva per la sola pubblicazione un istante passato; il valore persiste e il corso sparisce dal catalogo. Nella stessa sessione dell’iscritto il quiz già aperto continua a esporre la scadenza originale e poi mostra il suo esito Time expired senza introdurre nuovi tentativi. Back to the lesson apre ancora la lezione legittimamente assegnata. Rimuovendo la data di fine pubblicazione, il corso riappare nel catalogo. Non equiparare questo caso alla scadenza didattica: non è stata dimostrata l’applicazione di una nuova finestra didattica ad un’edizione già pubblicata."
+      },
+      {
+        "id": "QA-QUIZ-07438-BANK-ACL",
+        "requirement_ids": [
+          "QUI-02"
+        ],
+        "title": "Banca domande: eliminazione non disponibile al revisore",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#banca-domande-eliminazione-non-disponibile-al-revisore",
+        "evidence_note": "Joomla 6.2.2, installazione pulita della candidata 0.74.38-dev. Il gruppo sintetico figlio di Manager conserva, dopo salvataggio, Access Administration Interface e Manage quizzes = Allowed, Delete = Denied. L’account appartiene soltanto a quel gruppo. L’amministratore crea e cestina una domanda autonoma in una categoria nativa; sulla riga cestinata Restore e Delete sono disponibili. Con l’account limitato, nella stessa banca e sulla stessa riga Restore resta abilitato e Delete non compare. A fine verifica il solo account sintetico è stato bloccato. Nessuna email inviata."
+      },
+      {
+        "id": "QA-QUIZ-07438-QUI02-FULL",
+        "requirement_ids": [
+          "QUI-02"
+        ],
+        "title": "Accettazione QUI-02 nel perimetro 1.0.0",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#accettazione-qui-02-nel-perimetro-100",
+        "evidence_note": "AC-131, amministrazione della banca domande in scope 1.0.0: i casi QA-QUIZ-07418-BANK, QA-QUIZ-07418-BANK-REVISIONS, QA-QUIZ-07418-BANK-TRASH documentano lista separata dal form, creazione, rifiuto della risposta non valida, duplicazione senza alterare l’originale, revisione, conservazione del tentativo storico, cestinazione/ripristino ed eliminazione di una copia autonoma con protezione della domanda in uso. QA-QUIZ-07438-BANK-ACL completa la prova con ruolo senza diritto di eliminazione e sostituisce il precedente blocco QA-QUIZ-07418-BANK-ACL, lasciandolo a storico. Nessuna estensione del perimetro ai processi di rivalutazione o ad altri scenari didattici."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.38-dev",
-    "createdAt": "2026-12-12T11:37:47Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48969022326/artifacts/16615095655"
+    "createdAt": "2026-12-12T15:06:10Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48988683353/artifacts/16623470276"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
