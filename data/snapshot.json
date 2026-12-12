@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-12T20:54:00.397962+00:00",
+  "generatedAt": "2026-12-12T21:09:03.730630+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "658bf9b3cd8de7a973db810a6ca9b669b3ce5e0c",
+  "sourceCommit": "7a94180080a06dd5de704eec186564001318e42f",
   "progress": 97.07,
   "developmentProgress": 97.07,
   "manualAcceptanceProgress": 47.86,
   "manualAcceptance": {
     "requirements_with_recorded_result": 112,
     "requirements_not_run": 122,
-    "requirements_partial": 77,
-    "requirements_passed": 34,
+    "requirements_partial": 75,
+    "requirements_passed": 36,
     "requirements_failed": 1,
     "coverage_percent": 47.86,
-    "fully_accepted_percent": 14.53
+    "fully_accepted_percent": 15.38
   },
   "macroareas": [
     {
@@ -23,7 +23,7 @@
       "weight_percent": 18.38,
       "development_evidence_floor_percent": 100.0,
       "manual_acceptance_coverage_percent": 69.77,
-      "manual_fully_accepted_percent": 32.56,
+      "manual_fully_accepted_percent": 34.88,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -71,7 +71,7 @@
       "weight_percent": 7.26,
       "development_evidence_floor_percent": 97.06,
       "manual_acceptance_coverage_percent": 76.47,
-      "manual_fully_accepted_percent": 11.76,
+      "manual_fully_accepted_percent": 17.65,
       "missing_criteria": 0,
       "unverifiable_criteria": 1,
       "unassessed_criteria": 0
@@ -135,6 +135,26 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1516,
+      "title": "docs: accetta paginazione e immutabilità degli attestati Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1516",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-12T21:08:40Z",
+      "mergedAt": "2026-12-12T21:08:37Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "365446411a8d91cf2a7e9086b071ad68012d83d9",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49025072370"
+      }
+    },
     {
       "number": 1515,
       "title": "docs: registra riscontri su contenuti Joomla e routing docente",
@@ -350,9 +370,9 @@
       "milestone": "1.0.0",
       "headSha": "655f8eaedbfe2e2193a6523afb88d7aee1c9211e",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49002099302"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1688,26 +1708,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "519f98d4611b01e241542015c49735b04f0254f6",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1398,
-      "title": "docs: chiude il collaudo ISC-08 e registra il blocco ACL",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1398",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-11T12:27:40Z",
-      "mergedAt": "2026-12-11T12:27:38Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "ea6e71bf7d81b59760314cc6cc59208fc674026e",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -5738,13 +5738,49 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#voce-nativa-docente-e-breadcrumb-bilingue",
         "evidence_note": "Joomla 6.2.2/JD Learn 0.74.38-dev, template Cassiopeia con SEF Joomla. Docente sintetico pubblicato, associato a corso e alla voce Teacher page con alias qa-docente-menu. Il nome del docente nella scheda corso e nella card del catalogo punta in entrambi i casi alla voce /index.php/qa-docente-menu; l’apertura dal collegamento mostra il profilo e il breadcrumb contiene il nome una sola volta anche quando il titolo della voce coincide con quello del docente. Stesso URL aperto direttamente dopo cambio del frontend a it-IT: breadcrumb localizzato e nome presente una sola volta. Ripristinato en-GB predefinito. Non equivale all'accettazione CORE-13 completa (restano le altre integrazioni menu/moduli e le combinazioni previste)."
+      },
+      {
+        "id": "QA-UI-07438-CERTIFICATES-PAGINATION-FULL",
+        "requirement_ids": [
+          "UI-15"
+        ],
+        "title": "Accettazione UI-15: paginazione degli attestati",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#accettazione-ui-15-paginazione-degli-attestati",
+        "evidence_note": "AC-142, Joomla 6.2.2, candidata 0.74.38-dev. Il discente sintetico Registered completa da frontend 21 corsi distinti, ognuno pubblicato con lezione obbligatoria e attestati abilitati. Tutti arrivano al 100%; la vista My certificates è raggiunta tramite una voce di menu Joomla Registered. A Cassiopeia la prima pagina contiene 20 attestati in ordine dal 21 al 02; la seconda contiene solo il più vecchio, 01. Nessun duplicato fra le due pagine. Il ritorno alla prima mantiene lo stesso ordine. Il primo attestato cambia da Pending generation a Available dopo Generate PDF. Scaricato una seconda volta da pagina 2 con Download PDF: entrambi PDF 1.4 a una pagina e hash SHA-256 identico, 86d5c1e624c530567b214c0401e3514817056c56907e67b580d2217aedf3be33. Da ospite la voce Registered non compare. Integra i riscontri già registrati in QA-CERT-07438-ISSUE-DOWNLOAD-AND-RESTORE e QA-UI-07438-CERTIFICATES-CASSIOPEIA: SVG locali, griglia desktop, mobile a 420 px con template indipendente, titoli/data/stati, elenco vuoto per altro utente, download riservato e nessuna azione amministrativa. Account sintetico disattivato; coda email invariata, due sole righe preesistenti con zero tentativi."
+      },
+      {
+        "id": "QA-CERT-07438-CONCURRENT-IMMUTABILITY-FULL",
+        "requirement_ids": [
+          "CERT-04"
+        ],
+        "title": "Accettazione CERT-04: emissione concorrente e PDF immutabile",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#accettazione-cert-04-emissione-concorrente-e-pdf-immutabile",
+        "evidence_note": "Joomla 6.2.2/JD Learn 0.74.38-dev. Il registro del discente sintetico contiene 22 attestati per 22 corsi completati, tutti con codice univoco. Sul corso 22, due schede già aperte del discente inviano la normale azione Mark lesson as completed in parallelo: risultato persistito 100% e una sola riga PDF pending. Sul corso 20, due schede inviano contemporaneamente Generate PDF per lo stesso attestato in attesa: entrambe scaricano il PDF, registro con una sola riga Available e stesso codice. Poi si cambia il titolo del corso, si modifica la lezione e si pubblica la v2 senza migrare gli iscritti. Il registro mantiene titolo certificato, codice e data originali. Dal dettaglio admin, Regenerate certificate PDF con motivazione e conferma produce un unico PDF a partire dai dati storici e registra l’azione, senza creare righe. I primi due PDF e quello rigenerato dopo la v2 sono byte per byte identici (SHA-256 af071a3e27182870d941fd441cd73eb978b851342a5656c2a2ae182ea7981a17). Conferma i riscontri storici QA-07418-CERT-ISSUE e QA-CERT-07438-SINGLE-REGENERATION. Account sintetico disattivato, 22 attestati ancora distinti, coda email invariata, zero tentativi di invio. Recupero massivo ed errori storage appartengono a prove distinte, non attestati da questo caso."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.38-dev",
-    "createdAt": "2026-12-12T20:52:16Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49024129742/artifacts/16637694681"
+    "createdAt": "2026-12-12T21:02:21Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49025072370/artifacts/16638399191"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

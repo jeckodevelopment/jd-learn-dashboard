@@ -2347,10 +2347,10 @@
     "area": "CERT",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "300;568;1207;1208;1209;1210;1211;1212;1213;1214",
     "todo": "Nessuno nel perimetro software 1.0.0; entrambi i criteri riconciliati con codice e CI integrate.",
-    "tests": "Verificata rigenerazione puntuale senza nuova emissione; restano concorrenza, retry e scenari di immutabilità non coperti.",
+    "tests": "Nessuna per serial e race: emissione concorrente, retry e conservazione del PDF dopo nuova versione verificati su Joomla.",
     "criteria": "Codice univoco, stabile, non riutilizzato; emissione idempotente anche per eventi/richieste concorrenti. Persistenza di identità corso, studente, versione didattica e data, senza rigenerazioni spurie."
   },
   {
@@ -2820,10 +2820,10 @@
     "area": "UI",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "1317",
     "todo": "Nessuno nel perimetro software approvato del candidato; CI richiesta prima del merge.",
-    "tests": "AC-142: resta la paginazione oltre 20 record. Verificati Cassiopeia, template indipendente a 420 px, stati, ordine, download e pagina vuota.",
+    "tests": "Nessuna per AC-142 nel perimetro 1.0.0: paginazione 20+1, stato e download reali dalla seconda pagina verificati.",
     "criteria": "I miei attestati. Griglia adattiva con grafica vettoriale locale neutra, titolo, data e codice. Stati effettivi di emissione/disponibilità, ordinamento e paginazione supportati. Download proprio protetto, stato vuoto e assenza di azioni amministrative."
   },
   {
