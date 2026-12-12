@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-12T01:22:05.117325+00:00",
+  "generatedAt": "2026-12-12T02:23:10.913795+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "4440911cedd42e56680f81e5e5a13c0f4fe8d2c1",
+  "sourceCommit": "93815da19545b9c2f1c19c1f08a9d6e6058daf65",
   "progress": 97.07,
   "developmentProgress": 97.07,
   "manualAcceptanceProgress": 39.32,
@@ -129,12 +129,50 @@
   "progressBasis": "Criterion-based evidence floor with equal weight per in-scope requirement; unverifiable and unassessed criteria count as zero. Manual acceptance is calculated independently from REQUIREMENTS_STATUS.csv.",
   "counts": {
     "requirements": 269,
-    "prOpen": 0,
-    "issuesOpen": 20,
+    "prOpen": 1,
+    "issuesOpen": 18,
     "p0": 0,
-    "p1": 1
+    "p1": 0
   },
   "prs": [
+    {
+      "number": 1459,
+      "title": "test(scheduler): riproduce il salvataggio del task JD Learn disabilitato",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1459",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-12T02:11:49Z",
+      "mergedAt": null,
+      "labels": [
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "6cde2eae09228ce0d89488c011ad147cc2bcb020",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48917668432"
+      }
+    },
+    {
+      "number": 1460,
+      "title": "fix(curriculum): separa le azioni dell’editor lezione",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1460",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-12T02:22:52Z",
+      "mergedAt": "2026-12-12T02:22:49Z",
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "7773f24ff63451ae4a05bda4ac37a135b6de7262",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48917928726"
+      }
+    },
     {
       "number": 1458,
       "title": "fix(iscrizioni): mostra l’esito di rifiuto senza riaprire la richiesta",
@@ -226,9 +264,9 @@
       "milestone": "1.0.0",
       "headSha": "fd25a500d2cf9d5606fa76cefa907f4b38fadcc9",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48897044293"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -246,9 +284,9 @@
       "milestone": "1.0.0",
       "headSha": "e53babdbf50703b710f89420c5c730b47ef2c4cb",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48895797909"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -266,9 +304,9 @@
       "milestone": "1.0.0",
       "headSha": "6a0d5e9e8523657b5cd1576abba2846dce709aa1",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48893753818"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -286,9 +324,9 @@
       "milestone": "1.0.0",
       "headSha": "60553765ca2b657d23ec284afc18b4f4c0bea227",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48891881907"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -306,9 +344,9 @@
       "milestone": "1.0.0",
       "headSha": "75c9397fbc09b71c408333a502aa22d07f5e8f34",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48889380895"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1712,26 +1750,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1348,
-      "title": "docs(DOC-02): registra evidenze post-merge e pacchetto",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1348",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-09T12:02:26Z",
-      "mergedAt": "2026-12-09T12:02:23Z",
-      "labels": [
-        "documentation",
-        "P0"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "2e1ee489a6c8c8246ebe721348ce4cca6a11463c",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1914,17 +1932,6 @@
       "milestone": "1.0.0"
     },
     {
-      "number": 1435,
-      "title": "Permessi docenti: Edit Own e Edit State mostrano chiavi non tradotte",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1435",
-      "priority": "P2",
-      "labels": [
-        "P2"
-      ],
-      "updated": "2026-12-12T01:14:58Z",
-      "milestone": "1.0.0"
-    },
-    {
       "number": 1438,
       "title": "Upload MP4: spiegare i prerequisiti mancanti nella lezione invece della pagina 503",
       "url": "https://github.com/jeckodevelopment/jd_learn/issues/1438",
@@ -1944,18 +1951,6 @@
         "P2"
       ],
       "updated": "2026-12-12T01:14:41Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1387,
-      "title": "Pulsanti sovrapposti",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1387",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-10T21:39:11Z",
       "milestone": "1.0.0"
     }
   ],
@@ -4298,9 +4293,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.74.22-dev",
-    "createdAt": "2026-12-12T01:19:19Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48911330776/artifacts/16588079967"
+    "name": "JD-Learn-0.74.23-dev",
+    "createdAt": "2026-12-12T02:20:19Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48917928726/artifacts/16591827186"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
