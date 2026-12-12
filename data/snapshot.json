@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-12T20:44:10.640618+00:00",
+  "generatedAt": "2026-12-12T20:54:00.397962+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "c18df0c45bff8579b03dee488921afd72c740b20",
+  "sourceCommit": "658bf9b3cd8de7a973db810a6ca9b669b3ce5e0c",
   "progress": 97.07,
   "developmentProgress": 97.07,
   "manualAcceptanceProgress": 47.86,
@@ -135,6 +135,26 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1515,
+      "title": "docs: registra riscontri su contenuti Joomla e routing docente",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1515",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-12T20:53:32Z",
+      "mergedAt": "2026-12-12T20:53:29Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "f49029f6ab52fbb909ffed3b1a470d862cf1c6b9",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49024129742"
+      }
+    },
     {
       "number": 1513,
       "title": "docs: registra runner Lazy e collaudo bozza editoriale",
@@ -350,9 +370,9 @@
       "milestone": "1.0.0",
       "headSha": "80584ee0c0da2d2b7985b9c3f9157fee6a93aee2",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48999584225"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1688,26 +1708,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "ea6e71bf7d81b59760314cc6cc59208fc674026e",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1396,
-      "title": "docs: chiude il collaudo CAT-03 e registra iscrizioni e banca domande",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1396",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-11T12:04:28Z",
-      "mergedAt": "2026-12-11T12:04:26Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "c8c343dedcb110600a2f9e6bcc98d55b4c121f9a",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -5701,13 +5701,50 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#copia-di-lavoro-con-ruolo-editoriale-separato",
         "evidence_note": "Joomla 6.2.2, candidata 0.74.38-dev. Il gruppo sintetico editor (figlio di Manager) può aprire JD Learn e ha Create e Edit del componente, con Edit State negato. Per il corso sintetico QA Paginazione 2 consulta v1 Published; Edit curriculum appare ma mostra un diniego generico e non crea una bozza (#1512). L’amministratore avvia v2 Draft. Tornando come editor si può aggiungere e salvare una nuova lezione nella v2; non sono proposte transizioni di pubblicazione. Visita da ospite alla scheda promozionale: il programma v1 resta accessibile e mostra le due lezioni iniziali, non quella della bozza. Account editor bloccato dopo il collaudo. L’amministratore apre Editorial preview della v2 e la nuova lezione: testo visibile, iscrizioni zero prima e dopo (conteggio del registro). Non verificati separatamente tentativi/sessioni, flussi interattivi in anteprima o ruolo revisore; nessuna accettazione integrale."
+      },
+      {
+        "id": "QA-CORE-07438-NATIVE-CONTENT-PREPARE",
+        "requirement_ids": [
+          "CORE-11",
+          "AUT-03"
+        ],
+        "title": "Integrazione nativa dei contenuti Joomla",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#integrazione-nativa-dei-contenuti-joomla",
+        "evidence_note": "Joomla 6.2.2/JD Learn 0.74.38-dev. Il plugin Joomla nativo interpreta {loadposition qa-core11-inline}, con un modulo Custom pubblicato in una posizione non usata dal template; controllo home senza marcatore. Con TinyMCE e campo biografia, testo elaborato come visitatore nella descrizione del corso, nella categoria dei corsi, nella biografia docente e nella descrizione del percorso; nell’anteprima pubblica della lezione un solo marcatore. In aula, a iscrizione reale su v2, il corpo della lezione visualizza un solo marcatore a 0%. Campi personalizzati Joomla di tipo Editor: nel pubblico il campo del corso aggiunge esattamente un marcatore a quello della descrizione; con nuova iscrizione v3 il campo Editor della lezione compare in aula e aggiunge esattamente un marcatore a quello del corpo. La pubblicazione blocca correttamente l’anteprima individuale se Public lesson previews è No, ma il preflight e il messaggio non spiegano la causa (#1514); a Yes la v2 viene pubblicata. Account sintetici bloccati, coda invariata a due righe preesistenti (zero tentativi). Restano trascrizioni e altre combinazioni di contesti; non attribuire accettazione CORE-11 né promuovere AUT-03."
+      },
+      {
+        "id": "QA-CORE-07438-TEACHER-ROUTE-BREADCRUMB",
+        "requirement_ids": [
+          "CORE-13"
+        ],
+        "title": "Voce nativa docente e breadcrumb bilingue",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#voce-nativa-docente-e-breadcrumb-bilingue",
+        "evidence_note": "Joomla 6.2.2/JD Learn 0.74.38-dev, template Cassiopeia con SEF Joomla. Docente sintetico pubblicato, associato a corso e alla voce Teacher page con alias qa-docente-menu. Il nome del docente nella scheda corso e nella card del catalogo punta in entrambi i casi alla voce /index.php/qa-docente-menu; l’apertura dal collegamento mostra il profilo e il breadcrumb contiene il nome una sola volta anche quando il titolo della voce coincide con quello del docente. Stesso URL aperto direttamente dopo cambio del frontend a it-IT: breadcrumb localizzato e nome presente una sola volta. Ripristinato en-GB predefinito. Non equivale all'accettazione CORE-13 completa (restano le altre integrazioni menu/moduli e le combinazioni previste)."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.38-dev",
-    "createdAt": "2026-12-12T20:40:42Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49023088885/artifacts/16637796795"
+    "createdAt": "2026-12-12T20:52:16Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49024129742/artifacts/16637694681"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
