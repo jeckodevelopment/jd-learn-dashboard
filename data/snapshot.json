@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-12T21:09:03.730630+00:00",
+  "generatedAt": "2026-12-12T21:37:06.447789+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "7a94180080a06dd5de704eec186564001318e42f",
+  "sourceCommit": "1d6aa95ffbecdb586f958564110235306fe05a6e",
   "progress": 97.07,
   "developmentProgress": 97.07,
   "manualAcceptanceProgress": 47.86,
@@ -135,6 +135,26 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1517,
+      "title": "docs: registra trascrizione video e finestre quiz su Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1517",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-12T21:36:42Z",
+      "mergedAt": "2026-12-12T21:36:40Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "9375b13e0c20dfcfd8c34ab62ebeab6ac7903931",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49027601218"
+      }
+    },
     {
       "number": 1516,
       "title": "docs: accetta paginazione e immutabilità degli attestati Joomla",
@@ -350,9 +370,9 @@
       "milestone": "1.0.0",
       "headSha": "0c05ab706d27e972407c1441cbe3b1c9bc2dbd14",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49003768959"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1688,26 +1708,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "d4a5be25e0d4b69a48e301d6df3dc75ae44a3589",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1399,
-      "title": "docs: chiude il collaudo PRO-02 e registra la migrazione non quiz",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1399",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-11T12:36:25Z",
-      "mergedAt": "2026-12-11T12:36:22Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "519f98d4611b01e241542015c49735b04f0254f6",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -5774,13 +5774,49 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#accettazione-cert-04-emissione-concorrente-e-pdf-immutabile",
         "evidence_note": "Joomla 6.2.2/JD Learn 0.74.38-dev. Il registro del discente sintetico contiene 22 attestati per 22 corsi completati, tutti con codice univoco. Sul corso 22, due schede già aperte del discente inviano la normale azione Mark lesson as completed in parallelo: risultato persistito 100% e una sola riga PDF pending. Sul corso 20, due schede inviano contemporaneamente Generate PDF per lo stesso attestato in attesa: entrambe scaricano il PDF, registro con una sola riga Available e stesso codice. Poi si cambia il titolo del corso, si modifica la lezione e si pubblica la v2 senza migrare gli iscritti. Il registro mantiene titolo certificato, codice e data originali. Dal dettaglio admin, Regenerate certificate PDF con motivazione e conferma produce un unico PDF a partire dai dati storici e registra l’azione, senza creare righe. I primi due PDF e quello rigenerato dopo la v2 sono byte per byte identici (SHA-256 af071a3e27182870d941fd441cd73eb978b851342a5656c2a2ae182ea7981a17). Conferma i riscontri storici QA-07418-CERT-ISSUE e QA-CERT-07438-SINGLE-REGENERATION. Account sintetico disattivato, 22 attestati ancora distinti, coda email invariata, zero tentativi di invio. Recupero massivo ed errori storage appartengono a prove distinte, non attestati da questo caso."
+      },
+      {
+        "id": "QA-CORE-07438-YOUTUBE-TRANSCRIPT",
+        "requirement_ids": [
+          "CORE-11"
+        ],
+        "title": "Trascrizione video in aula",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#trascrizione-video-in-aula",
+        "evidence_note": "Joomla 6.2.2/JD Learn 0.74.38-dev. Su corso sintetico, plugin YouTube e riproduzione SDK abilitati temporaneamente; policy Show player when the lesson opens per il solo ambiente di prova. Il player SDK di YouTube rileva durata di 1.344 s nel backend per il video d’esempio ufficiale Google Developers; pubblicazione della lezione video confermata. Il discente iscritto apre la trascrizione nell’aula: il tag Joomla viene elaborato, il marcatore del modulo compare una volta. Dopo Play il player non avanza da 0:00; nessuna riproduzione effettiva verificata. Non assumere un difetto del componente né attribuire LCM-01 (non provato il pre/post archivio con playback). Plugin nuovamente disattivato, riproduzione SDK disattivata, policy Blocked ripristinata; coda invariata. Restano trascrizione audio e ulteriori contesti per CORE-11."
+      },
+      {
+        "id": "QA-STA-07438-COURSE-WINDOWS-END-TO-END",
+        "requirement_ids": [
+          "STA-02"
+        ],
+        "title": "Scadenze del corso e tentativo quiz",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#scadenze-del-corso-e-tentativo-quiz",
+        "evidence_note": "Joomla 6.2.2, candidata 0.74.38-dev. Il discente Registered entra in un corso sintetico con quiz da 60 secondi e 0/3 tentativi. Con la sola fine finestra didattica (Learning ends) impostata a 21:00:07 UTC, la UI indica 60 richiesti e 41 disponibili; con la sola fine pubblicazione (Publication ends) a 21:00:19 UTC indica 60 richiesti e 45 disponibili. In entrambi i casi manca il pulsante di avvio, nessun troncamento e 0/3. Rimosse entrambe le date, il quiz si avvia con deadline 21:00:53 UTC. Reimpostata la sola fine erogazione alle 21:00:26 UTC a tentativo già aperto, la deadline resta 21:00:53 e il discente consegna alle 21:00:31 circa dopo la chiusura del corso: Passed 1/1, Submitted e 1/3. Finestra ripristinata e discente sintetico bloccato. Non provati confine esatto, finestra individuale e della singola lezione da UI. Resta parziale; nessun tentativo fuori dalla UI ordinaria."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.38-dev",
-    "createdAt": "2026-12-12T21:02:21Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49025072370/artifacts/16638399191"
+    "createdAt": "2026-12-12T21:26:39Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49027601218/artifacts/16639294745"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
