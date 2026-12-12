@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-12T20:18:02.316164+00:00",
+  "generatedAt": "2026-12-12T20:33:49.134890+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "14c44590d1a82f0a3009d1ec0b0f95edbcebe095",
+  "sourceCommit": "24aa22025ccc76a84af12e3f56fc4c77a3cdab2b",
   "progress": 97.07,
   "developmentProgress": 97.07,
   "manualAcceptanceProgress": 47.86,
   "manualAcceptance": {
     "requirements_with_recorded_result": 112,
     "requirements_not_run": 122,
-    "requirements_partial": 78,
-    "requirements_passed": 33,
+    "requirements_partial": 77,
+    "requirements_passed": 34,
     "requirements_failed": 1,
     "coverage_percent": 47.86,
-    "fully_accepted_percent": 14.1
+    "fully_accepted_percent": 14.53
   },
   "macroareas": [
     {
@@ -23,7 +23,7 @@
       "weight_percent": 18.38,
       "development_evidence_floor_percent": 100.0,
       "manual_acceptance_coverage_percent": 69.77,
-      "manual_fully_accepted_percent": 30.23,
+      "manual_fully_accepted_percent": 32.56,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -130,11 +130,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 17,
+    "issuesOpen": 18,
     "p0": 0,
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1511,
+      "title": "docs: registra il collaudo integrale del catalogo CAT-01",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1511",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-12T20:33:21Z",
+      "mergedAt": "2026-12-12T20:33:19Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "87d878603ab904f8c42860571785b1608adb7b56",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49021483272"
+      }
+    },
     {
       "number": 1510,
       "title": "docs: collauda installazione pulita e runner Scheduler su Joomla",
@@ -350,9 +370,9 @@
       "milestone": "1.0.0",
       "headSha": "dda49005895044989b6edab89a3f4df26d373313",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48997117475"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1693,29 +1713,21 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1393,
-      "title": "docs: registra il collaudo di percorsi formativi e Scheduler",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1393",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-11T11:44:23Z",
-      "mergedAt": "2026-12-11T11:44:21Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "2fe2559029130cf6c0444d2d13eb09041bae179d",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1512,
+      "title": "Programma: «Edit curriculum» proposto all’editor anche quando la creazione della bozza è negata",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1512",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-12T20:25:19Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1506,
       "title": "[P2] MAT-01: sfogliare i materiali di una lezione azzera la pagina dei materiali del corso",
@@ -5622,13 +5634,31 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#installazione-pulita-e-primo-corso",
         "evidence_note": "Su Joomla 6.2.2 senza JD Learn, Send Mail impostato su No prima dell’installazione. Extensions → Install accetta lo ZIP ufficiale della candidata e conferma Installation of the package was successful. Nella UI inglese sono stati creati categoria con alias esplicito, corso con descrizione completa tramite editor, modulo e lezione testuale obbligatoria. Approve and publish porta la versione 1 a Published; Editorial preview apre la lezione e mostra il testo salvato con l’editor Joomla. Non è stato svolto l’intero walkthrough della guida IT/EN; non provati upgrade via feed, backup/ripristino, content plugin o trascrizioni. Nessun requisito promosso ad accettato."
+      },
+      {
+        "id": "QA-CAT-07438-CAT01-FULL",
+        "requirement_ids": [
+          "CAT-01"
+        ],
+        "title": "Catalogo: accettazione integrale CAT-01",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#catalogo-accettazione-integrale-cat-01",
+        "evidence_note": "Joomla 6.2.2, candidata 0.74.38-dev. Il caso QA-CAT-07438-CATALOG-MULTIFILTER documenta griglia/elenco, due pagine, filtri categoria/docente/percorso/difficoltà/durata/tag combinati e controllo della scheda riservata. Nel nuovo lotto: (1) ordinamento per titolo con Alfabetico → Fondamenti → Zeta, per durata con 15 → 75 → non specificata, e filtro 61–120 che seleziona il corso da 75 minuti. (2) In assenza del filtro sono consultabili i quattro corsi autorizzati; con le quattro combinazioni ammissioni/erogazione torna solo aperte/attiva. Categoria + ricerca Zeta + disponibilità non dà risultati; Clear filters fa tornare il corso, e la scheda promozionale sospesa è consultabile senza comandi di avvio per il discente. (3) Il catalogo en-GB esclude il corso it-IT, il catalogo it-IT esclude en-GB; il corso Tutte compare in entrambi. Riattivando la didattica del corso it-IT, compare nel filtro italiano ma non in quello inglese. Locale predefinito en-GB ripristinato. (4) Sette corsi corrispondenti: sei sulla prima pagina e uno sulla seconda, con disponibilità ancora attiva sia da ospite sia da Registered. Disabilitando i filtri nella voce Joomla, il collegamento precedente non restringe più i risultati; impostazione ripristinata. (5) Ricerca per titolo e per parola presente solo nella sintesi: zero risultati da ospite per la scheda Registered, il corso corretto come Registered. La categoria resa temporaneamente Registered nasconde tutti i corsi all’ospite anche con filtro attivo; ripristinata Public, i risultati riappaiono. Pubblicazione futura sul corso di controllo lo esclude dalla ricerca con filtro attivo; ripristinata la data, il risultato torna. Il discente risulta nuovamente disattivato e la coda resta invariata, senza nuovi accodamenti."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.38-dev",
-    "createdAt": "2026-12-12T20:16:18Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49020424139/artifacts/16636707943"
+    "createdAt": "2026-12-12T20:25:22Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49021483272/artifacts/16636941999"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
