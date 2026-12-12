@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-12T21:53:53.406456+00:00",
+  "generatedAt": "2026-12-12T22:08:36.565653+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "c0bbba3a38b027e2604beb09d735ff22bb8d76e4",
+  "sourceCommit": "8df8d1d64e1978bb1ea38fd7a73d16bab7b0c303",
   "progress": 97.07,
   "developmentProgress": 97.07,
-  "manualAcceptanceProgress": 48.29,
+  "manualAcceptanceProgress": 48.72,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 113,
-    "requirements_not_run": 121,
-    "requirements_partial": 76,
+    "requirements_with_recorded_result": 114,
+    "requirements_not_run": 120,
+    "requirements_partial": 77,
     "requirements_passed": 36,
     "requirements_failed": 1,
-    "coverage_percent": 48.29,
+    "coverage_percent": 48.72,
     "fully_accepted_percent": 15.38
   },
   "macroareas": [
@@ -94,7 +94,7 @@
       "requirements": 38,
       "weight_percent": 16.24,
       "development_evidence_floor_percent": 100.0,
-      "manual_acceptance_coverage_percent": 50.0,
+      "manual_acceptance_coverage_percent": 52.63,
       "manual_fully_accepted_percent": 5.26,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
@@ -140,18 +140,38 @@
       "title": "fix: ripristina la paginazione del registro iscritti",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1519",
       "status": "open",
-      "draft": true,
-      "updated": "2026-12-12T21:49:41Z",
+      "draft": false,
+      "updated": "2026-12-12T22:00:28Z",
       "mergedAt": null,
       "labels": [
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "fdaa1acdb38c4e8e3d17fa5947456526583485cd",
+      "headSha": "166db27c7f1ccfc22d78231de3a76f941781994c",
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49030632947"
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49031685059"
+      }
+    },
+    {
+      "number": 1520,
+      "title": "docs(qa): registra la copertina dal Media Manager Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1520",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-12T22:08:16Z",
+      "mergedAt": "2026-12-12T22:08:13Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "50e5a91a0cc56a2203a7b7a75877169c5559eb17",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49031575884"
       }
     },
     {
@@ -349,9 +369,9 @@
       "milestone": "1.0.0",
       "headSha": "4f741a7c876615dff01e563497ad9dc982b3936e",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49008659689"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1707,26 +1727,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "9ea6eee7df44126e7d9f2669dad84e239517c44b",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1401,
-      "title": "Accetta PRO-01 e UI-19 su Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1401",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-11T13:31:42Z",
-      "mergedAt": "2026-12-11T13:31:39Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "134ee6ffb2e7a7561205cea37d8b07d71982d427",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -5883,13 +5883,31 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#fuso-orario-della-pubblicazione-nel-catalogo",
         "evidence_note": "Joomla 6.2.2/JD Learn 0.74.38-dev. Il sito usa UTC e la scheda pubblica del corso sintetico è inizialmente nel catalogo guest. Nella scheda amministrativa Access and publication selezionato Rome come Entry/display time zone. Il valore 2026-12-12 23:00:00 è conservato al salvataggio e il corso sparisce dal catalogo ricaricato, perché corrisponde a 22:00 UTC e la prova è prima di tale ora. Con 22:00:00 di Roma, pari a 21:00 UTC già trascorse, il corso riappare e il link apre la scheda guest. Il semplice confronto con l'ora di sito, senza conversione, avrebbe tenuto nascosto il secondo caso. Ripristinati Use global e il valore originale del campo (19:59:48 UTC); il catalogo torna al risultato iniziale. Non verificati cambio ora legale, soglie video, notifica reale o tutte le regole di precedenza; nessuna accettazione integrale."
+      },
+      {
+        "id": "QA-CORE-07438-MEDIA-MANAGER-COVER",
+        "requirement_ids": [
+          "CORE-12"
+        ],
+        "title": "Copertina pubblica da Joomla Media Manager",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#copertina-pubblica-da-joomla-media-manager",
+        "evidence_note": "Nel corso sintetico, Course cover > Select apre il selettore nativo Joomla Media Manager; scelto il PNG locale di esempio joomla_black.png e inserito un testo alternativo. Dopo Save, Course saved; Joomla Media Manager ha fornito un riferimento con frammento di metadati, salvato come percorso locale images/joomla_black.png. Ospite: nella scheda pubblica il PNG risulta complete e naturalWidth > 0, sul percorso /images/joomla_black.png, con il testo alternativo impostato. Clear + testo alternativo vuoto + Save hanno ripristinato il corso; verificata l’assenza dell’immagine nella scheda pubblica. Con lo stesso PNG, il salvataggio senza testo alternativo e senza modalità decorativa è stato respinto con indicazione esplicita; selezionando Yes con tastiera, il salvataggio è riuscito e la scheda pubblica ha caricato il PNG con alt=\"\", non con un testo surrogato. Alla fine Clear, modalità decorativa No, Save e ricarica ospite hanno verificato il ripristino senza immagine. Restano provider effettivi configurati e verifiche di consegna privata/hosting AC-02/67; nessuna accettazione integrale."
       }
     ]
   },
   "package": {
-    "name": "JD-Learn-0.74.38-dev",
-    "createdAt": "2026-12-12T21:52:18Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49030013875/artifacts/16640951327"
+    "name": "JD-Learn-0.74.39-dev",
+    "createdAt": "2026-12-12T22:06:53Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49031685059/artifacts/16641114478"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
