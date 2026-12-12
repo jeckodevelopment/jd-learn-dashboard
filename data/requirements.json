@@ -84,7 +84,7 @@
     "manual": "Parziale",
     "prs": "65;183;192;861;863;920;927;928;1469",
     "todo": "Nessuno: non vi sono residui implementativi AUT-04 nel perimetro software approvato 1.0.0; i cinque criteri risultano implementati con evidenza CI. Non equivale a collaudo Joomla.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-10; AC-48; AC-71; AC-119; AC-120; AC-125; docs/QA_TESTBOOK.md. Accettazione manuale Joomla ancora Non eseguita: comprendere ripristino database e file privati con chiave originale, comportamento sullo specifico hosting e download degli attestati storici. Limiti della precedente evidenza (da applicare al solo core): Migrazioni esplicite con equivalenze, collaudo completo del recupero con tutti i ruoli/risorse e AC-119/120/125. Collaudo del confronto editoriale riuscito, Restore della sola revisione precedente termina con 500 Layout default not found e non cambia il titolo: correggere e riprovare, distinto dal ripristino infrastrutturale.",
+    "tests": "La regressione 500 di Restore non si riproduce e le due versioni sono conservate. Restano ripristino di struttura diversa, ruoli e attestati storici; non attestati backup e restore infrastrutturali.",
     "criteria": "Versioni.  La revisione editoriale usa Joomla Content History, con confronto e ripristino autorizzati. Il normale salvataggio dei dati promozionali di un corso pubblicato aggiorna la scheda corrente e conserva lo stato pubblicato. Il percorso di modifica distingue chiaramente dati editoriali e programma didattico, senza una classificazione aggiuntiva obbligatoria per ogni normale salvataggio. Modifiche di struttura, lezioni, materiali, obbligatorietà o valutazione si preparano in una copia di lavoro completa del programma corrente e si pubblicano come nuova versione didattica, con conferma dell’impatto. Gli iscritti esistenti restano sulla versione assegnata; i nuovi usano la versione attiva. Migrazione degli iscritti solo esplicita, con anteprima dell’impatto e mappatura delle equivalenze. Un aggiornamento o un ripristino editoriale non revoca attestati, non azzera risultati e non sovrascrive contenuti didattici storici."
   },
   {
@@ -953,7 +953,7 @@
     "manual": "Parziale",
     "prs": "204;1034;1036;1037;1099;1325;1468",
     "todo": "Nessuno nel perimetro software approvato 1.0.0; l’accettazione manuale Smart Search/plug-in reali resta separata. I residui SEO sono tracciati in CAT-04 e non appartengono a CORE-14.",
-    "tests": "AC-41/69: restano da verificare la separazione fra due lingue realmente attive e la rimozione dell’entità corso, distinti dalla ricostruzione selettiva e dallo stato della categoria già verificati. Correggere e ricollaudare l’assenza dall’indice alla prima pubblicazione immediata. Non accettato integralmente. Ripetere il collaudo dopo il ripristino dall’archivio, che riassegna una data iniziale e lascia la scheda pubblica fuori dall’indice.",
+    "tests": "AC-41/69: rimozione immediata con fruizione Registered e presenza con entrambi gli accessi Public osservate con data di pubblicazione automatica. Restano separazione fra due lingue attive e rimozione permanente dell’entità corso.",
     "criteria": "Smart Search / com_finder; Plugin Finder, contesti e aggiornamento dell'indice su modifica/stato/accesso/lingua; indicizzare solo schede o parti di contenuto autorizzate"
   },
   {
@@ -972,10 +972,10 @@
     "area": "CORE",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "183;192;1083;1084;1091;1102;1103;1113;1162",
     "todo": "Nessuno; il requisito è coperto da implementazione e regressioni automatiche per corsi, docenti e percorsi.",
-    "tests": "Eseguire e registrare AC-23; AC-71; AC-119; AC-125 secondo docs/QA_TESTBOOK.md. La CI automatica non attesta l'accettazione sull'installazione Joomla reale.",
+    "tests": "Restore editoriale del titolo verificato sul corso pubblicato. Restano profili e altre entità, check-in concorrente, ruoli, recupero di struttura didattica diversa e risultati storici.",
     "criteria": "Content History e blocco modifica;  Storico editoriale Joomla su corsi, profili docente e altre entità editoriali supportate, con confronto e ripristino autorizzati e check-in/check-out contro sovrascritture concorrenti. Un corso pubblicato rimane modificabile con i normali comandi. Il ripristino editoriale conserva stato, versione didattica attiva, iscrizioni e risultati; il recupero di una struttura didattica differente prepara una nuova versione di lavoro, senza mutare la versione assegnata agli iscritti."
   },
   {
@@ -1280,10 +1280,10 @@
     "area": "ACL",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "162;177;179;183",
     "todo": "Nessuno nella preview editoriale read-only dei contenuti core.",
-    "tests": "AC-01/49: anteprima testo e quiz senza avanzamento; vero avvio frontend e registro attestati verificati. Restano ruolo escluso e verifica diretta di tentativi/statistiche.",
+    "tests": "Nessuna per AC-01/49 nel perimetro specifico dell’anteprima; gli altri requisiti AC-49 sono distinti.",
     "criteria": "L'anteprima amministrativa è contrassegnata e non genera progressi reali, tentativi valutativi, attestati o statistiche dello studente. Un amministratore che vuole frequentare realmente segue lo stesso flusso autorizzato degli altri studenti"
   },
   {
@@ -1764,10 +1764,10 @@
     "area": "EDGE",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "70;162;187;1266",
     "todo": "Nessuno nel perimetro core; collaudo Joomla e integrazioni terze separati.",
-    "tests": "Collaudo Joomla AC-82; integrazioni terze e dipendenze non dichiarate fuori dal perimetro core.",
+    "tests": "Nessuna per AC-82 nel perimetro core; integrazioni terze e dipendenze non dichiarate escluse.",
     "criteria": "Corsi ritirati.  Due azioni distinte: Chiudi nuove iscrizioni mantiene l'aula agli iscritti aventi diritto; Sospendi erogazione blocca l'aula anche agli iscritti. Entrambe richiedono motivo e riepilogo. Per una sospensione di erogazione il quiz segue EDGE-05 come blocco di fruizione; uno già concluso resta storico. Il ritiro dal catalogo e il termine della pubblicazione della scheda non sostituiscono queste scelte. Ripristino dal cestino in bozza e controllo di tutte le dipendenze. Versioni storiche non vengono eliminate automaticamente quando si pubblica la successiva"
   },
   {
@@ -2702,7 +2702,7 @@
     "manual": "Parziale",
     "prs": "613;614;615;625;903;953;1461;1470",
     "todo": "Nessuno nel core LCM-02: filtri, toolbar, transizioni, purge di un corso vuoto, ACL e protezione delle dipendenze note sono implementati. Nessuna garanzia per riferimenti non dichiarati di estensioni terze.",
-    "tests": "Verificati toolbar, filtro, dipendenze, restore conservativo e progresso. Restano ruoli ridotti, azioni massive miste, eliminazione senza dipendenze e correzione della chiave Restore e del percorso di ripubblicazione diretta dopo il ripristino.",
+    "tests": "Verificati toolbar, filtro, dipendenze, Restore localizzato, ripristino conservativo, progresso e ripubblicazione esplicita della stessa versione. Restano ruoli ridotti, azioni massive miste ed eliminazione senza dipendenze.",
     "criteria": "Corsi: toolbar e filtri Joomla, cestinazione/ripristino, eliminazione fisica vietata in presenza di utenti o dipendenze storiche"
   },
   {

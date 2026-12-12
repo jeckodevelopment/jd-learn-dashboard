@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-12T15:22:40.300842+00:00",
+  "generatedAt": "2026-12-12T15:40:17.408643+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "9faca8939d6229c2ed66524ddc6e4c2219d001e3",
+  "sourceCommit": "e77f56e72bdf2d18f6617411a4c54a37db1e5901",
   "progress": 97.07,
   "developmentProgress": 97.07,
-  "manualAcceptanceProgress": 39.74,
+  "manualAcceptanceProgress": 40.17,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 93,
-    "requirements_not_run": 141,
-    "requirements_partial": 74,
-    "requirements_passed": 19,
+    "requirements_with_recorded_result": 94,
+    "requirements_not_run": 140,
+    "requirements_partial": 73,
+    "requirements_passed": 21,
     "requirements_failed": 0,
-    "coverage_percent": 39.74,
-    "fully_accepted_percent": 8.12
+    "coverage_percent": 40.17,
+    "fully_accepted_percent": 8.97
   },
   "macroareas": [
     {
@@ -94,8 +94,8 @@
       "requirements": 38,
       "weight_percent": 16.24,
       "development_evidence_floor_percent": 100.0,
-      "manual_acceptance_coverage_percent": 44.74,
-      "manual_fully_accepted_percent": 0.0,
+      "manual_acceptance_coverage_percent": 47.37,
+      "manual_fully_accepted_percent": 2.63,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -107,7 +107,7 @@
       "weight_percent": 21.79,
       "development_evidence_floor_percent": 99.78,
       "manual_acceptance_coverage_percent": 11.76,
-      "manual_fully_accepted_percent": 5.88,
+      "manual_fully_accepted_percent": 7.84,
       "missing_criteria": 0,
       "unverifiable_criteria": 1,
       "unassessed_criteria": 0
@@ -129,7 +129,7 @@
   "progressBasis": "Criterion-based evidence floor with equal weight per in-scope requirement; unverifiable and unassessed criteria count as zero. Manual acceptance is calculated independently from REQUIREMENTS_STATUS.csv.",
   "counts": {
     "requirements": 269,
-    "prOpen": 1,
+    "prOpen": 0,
     "issuesOpen": 2,
     "p0": 0,
     "p1": 0
@@ -137,22 +137,22 @@
   "prs": [
     {
       "number": 1482,
-      "title": "Registra l’accettazione EDGE-09 e il ripristino editoriale Joomla",
+      "title": "Registra le accettazioni EDGE-09 e ACL-DET-03 su Joomla",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1482",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-12T15:22:36Z",
-      "mergedAt": null,
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-12T15:39:49Z",
+      "mergedAt": "2026-12-12T15:39:47Z",
       "labels": [
         "documentation",
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "b0bcfe294106ed11ae13de7e413ed4c84f2dcd8f",
+      "headSha": "5c9ec463fb3ddc864187e604bb8f75c9f98a0827",
       "ci": {
-        "status": "queued",
-        "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48991024585"
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48991483410"
       }
     },
     {
@@ -344,9 +344,9 @@
       "milestone": "1.0.0",
       "headSha": "e4e9b3b91316b0a4e60fd547acdcaf5f4d79599d",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48952619652"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1711,28 +1711,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "9bf10c7b9bfce12502dd521258d0419abeb6e7de",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1373,
-      "title": "Configura i link Categorie e Percorsi nel catalogo corsi",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1373",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-09T22:40:11Z",
-      "mergedAt": "2026-12-09T22:40:09Z",
-      "labels": [
-        "enhancement",
-        "UX",
-        "P1",
-        "frontend"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "03a967aaa33454317a959f3bcdee75ed4bceaf88",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -4279,13 +4257,140 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#scheduler-intervallo-unico-per-la-scadenza-quiz",
         "evidence_note": "Joomla 6.2.2, Scheduled Tasks: il nuovo task JD Learn: close expired quizzes mostra un solo Interval in Minutes e nessun duplicato in Advanced. Impostando 5 minuti e Disabled il task viene creato. Riaprendolo, intervallo 5 e Disabled sono mantenuti. Nessun task avviato o invio email eseguito. Conferma manuale del salvataggio corretto in #1475, non copre cron, ritardi o diagnostica di esecuzione."
+      },
+      {
+        "id": "QA-EDGE-07438-COURSE-RESTORE",
+        "requirement_ids": [
+          "EDGE-09"
+        ],
+        "title": "Ripristino corso con versioni, iscrizione e percorsi",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#ripristino-corso-con-versioni-iscrizione-e-percorsi",
+        "evidence_note": "Joomla 6.2.2. Pubblicato il programma V2 con conferma esplicita: l’iscrizione preesistente resta sulla V1. Il corso viene cestinato; l’anteprima di cancellazione permanente censisce due versioni, una iscrizione e tre riferimenti da percorsi, e non permette la cancellazione. Restore è tradotto e riporta il corso a Unpublished, con V2 ancora nello storico e l’iscrizione V1 conservata con lo stesso stato e percentuale. Approve and publish ripubblica esplicitamente la stessa V2 e il corso riappare nel catalogo; non viene creata una V3. Dopo la ripubblicazione, ammissioni ed erogazione risultano ancora chiuse: le due anteprime mostrano un’iscrizione da preservare; Resume learning delivery presenta una motivazione obbligatoria e una conferma distinta, non applicata in questo passaggio."
+      },
+      {
+        "id": "QA-EDGE-07438-EDGE09-FULL",
+        "requirement_ids": [
+          "EDGE-09"
+        ],
+        "title": "Accettazione EDGE-09 nel perimetro 1.0.0",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#accettazione-edge-09-nel-perimetro-100",
+        "evidence_note": "AC-82: QA-EDGE-07418-COURSE-OPERATIONS distingue chiusura ammissioni, che mantiene l’aula agli iscritti e respinge nuove iscrizioni, e sospensione dell’erogazione, che blocca l’aula. QA-EDGE-07418-OPEN-QUIZ-PAUSE verifica il quiz in corso, conservando risposta, tentativo e storico. QA-STA-07418-PROMOTION-END-EXISTING-LEARNER mostra che il semplice ritiro della pagina promozionale non ha lo stesso effetto. QA-LCM-07418-COURSE-TRASH e QA-EDGE-07438-COURSE-RESTORE documentano tutela delle dipendenze, ripristino non pubblicato e conservazione delle versioni e dello storico, anche dopo la nuova pubblicazione. Integrazioni terze e dipendenze non dichiarate restano fuori dal solo perimetro di AC-82."
+      },
+      {
+        "id": "QA-CORE-07438-HISTORY-RESTORE",
+        "requirement_ids": [
+          "AUT-04",
+          "CORE-16"
+        ],
+        "title": "Ripristino editoriale conservativo dalla finestra Versions",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#ripristino-editoriale-conservativo-dalla-finestra-versions",
+        "evidence_note": "Dopo la ripubblicazione V2, si modifica il titolo promozionale e si salva. In Versions si seleziona la sola revisione precedente e si usa Restore. Nessuna pagina 500: titolo originario ripristinato nell’editor e nel catalogo ospite, V2 ancora pubblicata e quiz ancora presente, iscrizione V1 con stesso stato e percentuale. Verifica anche CORE-16. Non provati ripristino di struttura diversa, attestati preesistenti o concorrenza fra operatori."
+      },
+      {
+        "id": "QA-ACL-07438-EDITORIAL-PREVIEW-DENIED",
+        "requirement_ids": [
+          "ACL-DET-03"
+        ],
+        "title": "Anteprima editoriale negata al revisore",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#anteprima-editoriale-negata-al-revisore",
+        "evidence_note": "Il revisore sintetico conserva accesso amministrativo al componente e alla banca domande. Su quel solo gruppo Edit e Edit Own sono Denied; l’URL originale dell’anteprima del corso restituisce 403 e non mostra il contenuto. L’account viene nuovamente bloccato dopo il controllo. Persistono i limiti QA-ACL-07438-EDITORIAL-PREVIEW sul riscontro diretto di tentativi e statistiche."
+      },
+      {
+        "id": "QA-ACL-07438-PREVIEW-ATTEMPT-CONTROL",
+        "requirement_ids": [
+          "ACL-DET-03"
+        ],
+        "title": "Tentativo assente in anteprima e presente in aula",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#tentativo-assente-in-anteprima-e-presente-in-aula",
+        "evidence_note": "Joomla 6.2.2, corso sintetico. Un nuovo utente solo Registered si iscrive dal frontend e riceve V2; l’iscrizione preesistente resta V1. Dopo l’anteprima amministrativa del quiz, il registro Quiz attempt review è vuoto per il discente e il frontend mostra Attempts 0/3. Dopo l’avvio reale dall’aula, il registro mostra esattamente #1 Open e il contatore 1/3. Ripetendo l’anteprima, restano lo stesso unico tentativo e progresso 0%; non risultano attestati o nuove iscrizioni. Controllo sintetico terminato con logout e blocco dei due account QA. Coda email senza messaggi."
+      },
+      {
+        "id": "QA-ACL-07438-DET03-FULL",
+        "requirement_ids": [
+          "ACL-DET-03"
+        ],
+        "title": "Accettazione ACL-DET-03 nel perimetro 1.0.0",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#accettazione-acl-det-03-nel-perimetro-100",
+        "evidence_note": "AC-01/49, limitatamente all’anteprima editoriale: QA-ACL-07438-EDITORIAL-PREVIEW verifica l’avviso, il testo in sola lettura, l’assenza di iscrizione automatica, i risultati invariati e il registro attestati vuoto. L’amministratore entra realmente come gli altri passando da Enroll and start. QA-ACL-07438-EDITORIAL-PREVIEW-DENIED verifica il 403 con revisore autenticato escluso. QA-ACL-07438-PREVIEW-ATTEMPT-CONTROL verifica il contatore e il registro tentativi con controllo positivo dall’aula. Nessun effetto didattico o statistico attribuito alla preview; non estende l’accettazione ad altri requisiti di AC-49."
+      },
+      {
+        "id": "QA-CORE-07438-FINDER-ACCESS-LEVELS",
+        "requirement_ids": [
+          "CORE-14"
+        ],
+        "title": "Smart Search distingue corso interamente pubblico e sola promozione pubblica",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#smart-search-distingue-corso-interamente-pubblico-e-sola-promozione-pubblica",
+        "evidence_note": "Joomla 6.2.2: il plugin Finder è attivo. Con pagina promozionale Public e fruizione Public, il corso appare nell’indice anche con data di pubblicazione automatica già raggiunta; ripristinando fruizione Registered il corso sparisce immediatamente e l’articolo pubblico di controllo resta. Il catalogo JD Learn conserva la scheda promozionale pubblica. Coerente con il filtro intenzionale del plugin Finder per corsi interamente pubblici; non prova due lingue o rimozione permanente e non decide la policy di Tagged Items (#1479)."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.38-dev",
-    "createdAt": "2026-12-12T15:21:50Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48990059711/artifacts/16624220392"
+    "createdAt": "2026-12-12T15:33:47Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48991483410/artifacts/16623683794"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
