@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-12T22:09:04.093469+00:00",
+  "generatedAt": "2026-12-12T22:22:56.915576+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "a6e37aa7b439334a6803a5700574823a86842bdb",
+  "sourceCommit": "c366f99e2d02aace9174d0bd88f39586917e9328",
   "progress": 97.07,
   "developmentProgress": 97.07,
   "manualAcceptanceProgress": 48.72,
   "manualAcceptance": {
     "requirements_with_recorded_result": 114,
     "requirements_not_run": 120,
-    "requirements_partial": 77,
-    "requirements_passed": 36,
+    "requirements_partial": 76,
+    "requirements_passed": 37,
     "requirements_failed": 1,
     "coverage_percent": 48.72,
-    "fully_accepted_percent": 15.38
+    "fully_accepted_percent": 15.81
   },
   "macroareas": [
     {
@@ -107,7 +107,7 @@
       "weight_percent": 21.79,
       "development_evidence_floor_percent": 99.78,
       "manual_acceptance_coverage_percent": 15.69,
-      "manual_fully_accepted_percent": 11.76,
+      "manual_fully_accepted_percent": 13.73,
       "missing_criteria": 0,
       "unverifiable_criteria": 1,
       "unassessed_criteria": 0
@@ -130,11 +130,30 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 18,
+    "issuesOpen": 17,
     "p0": 0,
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1521,
+      "title": "fix: salva i percorsi Joomla senza corsi",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1521",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-12T22:22:39Z",
+      "mergedAt": "2026-12-12T22:22:37Z",
+      "labels": [
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "59de8f6056785eac6dab214f31134f3a26e23790",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49033056313"
+      }
+    },
     {
       "number": 1519,
       "title": "fix: ripristina la paginazione del registro iscritti",
@@ -329,9 +348,9 @@
       "milestone": "1.0.0",
       "headSha": "a94715499542990028b17753f8f21bc9210de88d",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49011192910"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -349,9 +368,9 @@
       "milestone": "1.0.0",
       "headSha": "30dd5df06f67e0a66645d6c67b88c904f0c17676",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49010135876"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1692,26 +1711,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1403,
-      "title": "Registra collaudo parziale DAT-02",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1403",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-11T13:47:29Z",
-      "mergedAt": "2026-12-11T13:47:27Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "cef196ccfbac2102e1c8d7eb5e94b017aa57c9d3",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1882,17 +1881,6 @@
         "P2"
       ],
       "updated": "2026-12-12T16:06:59Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1480,
-      "title": "L’editor non salva un percorso senza corsi e mostra un errore generico",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1480",
-      "priority": "P2",
-      "labels": [
-        "P2"
-      ],
-      "updated": "2026-12-12T15:12:55Z",
       "milestone": "1.0.0"
     },
     {
@@ -5870,13 +5858,30 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#copertina-pubblica-da-joomla-media-manager",
         "evidence_note": "Nel corso sintetico, Course cover > Select apre il selettore nativo Joomla Media Manager; scelto il PNG locale di esempio joomla_black.png e inserito un testo alternativo. Dopo Save, Course saved; Joomla Media Manager ha fornito un riferimento con frammento di metadati, salvato come percorso locale images/joomla_black.png. Ospite: nella scheda pubblica il PNG risulta complete e naturalWidth > 0, sul percorso /images/joomla_black.png, con il testo alternativo impostato. Clear + testo alternativo vuoto + Save hanno ripristinato il corso; verificata l’assenza dell’immagine nella scheda pubblica. Con lo stesso PNG, il salvataggio senza testo alternativo e senza modalità decorativa è stato respinto con indicazione esplicita; selezionando Yes con tastiera, il salvataggio è riuscito e la scheda pubblica ha caricato il PNG con alt=\"\", non con un testo surrogato. Alla fine Clear, modalità decorativa No, Save e ricarica ospite hanno verificato il ripristino senza immagine. Restano provider effettivi configurati e verifiche di consegna privata/hosting AC-02/67; nessuna accettazione integrale."
+      },
+      {
+        "id": "QA-PATH-07440-EDGE04-FULL",
+        "requirement_ids": [
+          "EDGE-04"
+        ],
+        "title": "Accettazione EDGE-04: aggregato e percorso senza corsi",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.40-dev",
+          "local_package_sha256": "3d6189f754660af52edd7fc6a92504f9bd25c279061504c69f00f1b5c1d82bc8",
+          "source_base": "166db27c7f1ccfc22d78231de3a76f941781994c"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.40_2026-12-12.md#accettazione-edge-04-aggregato-e-percorso-senza-corsi",
+        "evidence_note": "AC-79, Joomla 6.2.2, candidata locale 0.74.40-dev. Nel backend con categoria pubblicata, nuovo percorso di test salvato Unpublished con zero righe e ID persistente; successiva pubblicazione con zero righe riuscita. Aggiunto e salvato un corso verificando la selezione persistente; rimossa l’unica riga, salvato nuovamente senza errore e riaperto il programma con zero righe mantenendo Published. Scheda del percorso aperta da catalogo ospite e da un diverso discente sintetico solo Registered: This pathway has no required courses yet. Nessuna percentuale, nessun completamento, attestato o azione di iscrizione esposti. Disattivato il discente e riportato il percorso in Unpublished. Nessuna email inviata né accodata. Completa i casi precedenti QA-EDGE-07438-EDGE04-DENOMINATOR, QA-PATH-07418-SCR04-FULL e QA-PATH-07418-CAT03-FULL: 100/100 dà 100%; con base completa e secondo corso iscritto non iniziato o visibile ma sospeso l’aggregato è 50%; se manca l’iscrizione oppure il corso è nascosto non c’è aggregato, il titolo riservato resta anonimo e compare l’indicazione di indisponibilità dove applicabile. I percorsi non emettono attestati e l’associazione non cambia gruppi, livelli o iscrizioni. Supera il precedente rilievo QA-PATH-07438-EDGE04-EMPTY-EDITOR (#1480)."
       }
     ]
   },
   "package": {
-    "name": "JD-Learn-0.74.39-dev",
-    "createdAt": "2026-12-12T22:06:53Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49031685059/artifacts/16641114478"
+    "name": "JD-Learn-0.74.40-dev",
+    "createdAt": "2026-12-12T22:21:56Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49033056313/artifacts/16641144729"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
