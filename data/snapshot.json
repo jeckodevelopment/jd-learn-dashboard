@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-12T17:20:29.553390+00:00",
+  "generatedAt": "2026-12-12T17:36:38.441970+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "7682805f892eb2ccddcd90c518b7bdc7c818caac",
+  "sourceCommit": "240c63c8a17444c081d9e2b8e3218f99b77a5f66",
   "progress": 97.07,
   "developmentProgress": 97.07,
   "manualAcceptanceProgress": 43.16,
   "manualAcceptance": {
     "requirements_with_recorded_result": 101,
     "requirements_not_run": 133,
-    "requirements_partial": 71,
-    "requirements_passed": 29,
+    "requirements_partial": 68,
+    "requirements_passed": 32,
     "requirements_failed": 1,
     "coverage_percent": 43.16,
-    "fully_accepted_percent": 12.39
+    "fully_accepted_percent": 13.68
   },
   "macroareas": [
     {
@@ -23,7 +23,7 @@
       "weight_percent": 18.38,
       "development_evidence_floor_percent": 100.0,
       "manual_acceptance_coverage_percent": 65.12,
-      "manual_fully_accepted_percent": 27.91,
+      "manual_fully_accepted_percent": 30.23,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -71,7 +71,7 @@
       "weight_percent": 7.26,
       "development_evidence_floor_percent": 97.06,
       "manual_acceptance_coverage_percent": 64.71,
-      "manual_fully_accepted_percent": 5.88,
+      "manual_fully_accepted_percent": 11.76,
       "missing_criteria": 0,
       "unverifiable_criteria": 1,
       "unassessed_criteria": 0
@@ -107,7 +107,7 @@
       "weight_percent": 21.79,
       "development_evidence_floor_percent": 99.78,
       "manual_acceptance_coverage_percent": 11.76,
-      "manual_fully_accepted_percent": 7.84,
+      "manual_fully_accepted_percent": 9.8,
       "missing_criteria": 0,
       "unverifiable_criteria": 1,
       "unassessed_criteria": 0
@@ -130,11 +130,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 10,
+    "issuesOpen": 12,
     "p0": 0,
     "p1": 0
   },
   "prs": [
+    {
+      "number": 1497,
+      "title": "Accetta CERT-01, SCR-05 ed EDGE-03 dai collaudi Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1497",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-12T17:36:11Z",
+      "mergedAt": "2026-12-12T17:36:09Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "0c05ab706d27e972407c1441cbe3b1c9bc2dbd14",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49003768959"
+      }
+    },
     {
       "number": 1496,
       "title": "Registra l’accettazione di I miei corsi e i collaudi attestati e multilingua",
@@ -369,9 +389,9 @@
       "milestone": "1.0.0",
       "headSha": "de8a4830331b27448151db02b72d7d2515551732",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48965662121"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1693,29 +1713,27 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1383,
-      "title": "Correggi link ai docenti e messaggi all’avvio video",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1383",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-10T15:06:51Z",
-      "mergedAt": "2026-12-10T15:06:48Z",
-      "labels": [
-        "bug",
-        "P0"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "14676f477da92a7f8d08821f2a649106bef89391",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1499,
+      "title": "Chiarire che la policy video «Explicit load (legacy setting)» non consente la pubblicazione",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1499",
+      "priority": "Non assegnata",
+      "labels": [],
+      "updated": "2026-12-12T17:33:02Z",
+      "milestone": null
+    },
+    {
+      "number": 1498,
+      "title": "Programma didattico: un corso archiviato è etichettato «Unpublished»",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1498",
+      "priority": "Non assegnata",
+      "labels": [],
+      "updated": "2026-12-12T17:29:39Z",
+      "milestone": null
+    },
     {
       "number": 1495,
       "title": "Recupero attestati: Calcola anteprima torna alla dashboard senza risultati",
@@ -5115,13 +5133,105 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#accettazione-ui-14-area-i-miei-corsi",
         "evidence_note": "AC-141. visual_01: QA-UI-07438-MYCOURSES-FILTER-RESUME verifica filtri, stato vuoto e collegamento catalogo; QA-UI-07438-MYCOURSES-PAGINATION-ACTIVITY verifica ordine decrescente di attività, due pagine senza righe duplicate. visual_02: QA-UI-07438-MYCOURSES-TEMPLATES-MOBILE verifica Cassiopeia, template indipendente, viewport 420 px e fallback; una nuova iscrizione ad una versione con copertina 640 × 360 mostra l’immagine con testo alternativo, stato, progresso semantico e il link del docente che apre la scheda corretta. visual_03: documentati Resume, Review, PDF del titolare e stato vuoto; su un altro corso completato, revocando temporaneamente il livello didattico, storico e data restano al 100%, con avviso testuale e senza Review. Ripristinando il livello ritorna Review. L’ospite non vede dati della lista. Controllo negativo aggiuntivo: il corso che eredita attestati disattivati raggiunge 100% senza emettere un attestato. Account bloccato dopo logout, coda email vuota. Accettazione della vista personale, non dei flussi di emissione o ripristino PDF."
+      },
+      {
+        "id": "QA-CERT-07438-CERT01-FULL",
+        "requirement_ids": [
+          "CERT-01"
+        ],
+        "title": "Accettazione CERT-01: default, override e conservazione",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#accettazione-cert-01-default-override-e-conservazione",
+        "evidence_note": "Joomla 6.2.2, AC-09/47 limitatamente alla decisione di emissione. preferences: con default globale No due corsi con override Yes emettono dopo il 100% (QA-CERT-07438-ISSUE-DOWNLOAD-AND-RESTORE); attivando il default globale Yes, una nuova versione con Use global setting emette al 100%, il PDF è generato e resta disponibile dopo ripristino del default No, senza nuova emissione. negative: una seconda versione pubblicata nello stesso momento con override No mostra nessun attestato ed è completata al 100% senza emissione; stesso esito del corso che eredita il default No. QA-PRO-07418-PRO02-FULL copre anche il corso di sola consultazione con override Yes, senza completamento o attestato. Il cambio di default è stato riportato al valore iniziale; account bloccato, coda mail vuota. Nessuna estensione dell’esito al recupero massivo, agli header di download o ai backup."
+      },
+      {
+        "id": "QA-CERT-07438-SINGLE-REGENERATION",
+        "requirement_ids": [
+          "CERT-02",
+          "CERT-04",
+          "CERT-06"
+        ],
+        "title": "Rigenerazione PDF puntuale senza nuova emissione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#rigenerazione-pdf-puntuale-senza-nuova-emissione",
+        "evidence_note": "Joomla 6.2.2. Nel dettaglio del solo attestato sintetico già disponibile, inserita motivazione e conferma esplicita per Regenerate certificate PDF. Il componente comunica Certificate PDF regenerated; action recorded. Il registro conserva l’attestato, il codice, la data d’emissione originale e le altre due righe; il PDF A4 scaricato dopo l’azione è identico byte per byte. Coda email vuota. Nessuna prova di concorrenza o recupero di storage danneggiato; recupero massivo distinto e bloccato da #1495."
+      },
+      {
+        "id": "QA-UI-07438-CERTIFICATES-CASSIOPEIA",
+        "requirement_ids": [
+          "UI-15"
+        ],
+        "title": "I miei attestati: griglia Cassiopeia e SVG locali",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#i-miei-attestati-griglia-cassiopeia-e-svg-locali",
+        "evidence_note": "AC-142. Con il titolare autenticato e Cassiopeia confermato dagli asset Joomla, tre attestati sulla stessa riga desktop, tre SVG locali e stati/azioni personali. Integra la sessione a 420 px con template indipendente, due card impilate senza overflow, titoli, data e stato. Voce, sessione e blocco account ripristinati. Resta la prova di paginazione oltre 20 attestati e non viene attribuita accettazione piena."
+      },
+      {
+        "id": "QA-SCR-07438-SCR05-FULL",
+        "requirement_ids": [
+          "SCR-05"
+        ],
+        "title": "Accettazione SCR-05: storico, accesso e azioni dal catalogo personale",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#accettazione-scr-05-storico-accesso-e-azioni-dal-catalogo-personale",
+        "evidence_note": "AC-26/47, perimetro core. QA-SCR-07418-MY-COURSES e QA-UI-07438-UI14-FULL documentano filtri, seconda pagina e azioni Resume/Review, certificato del titolare e stato vuoto. Nel nuovo test, per lo stesso account sintetico e nella stessa sessione, si rimuove solo Author (Registered conservato) da un corso con accesso Special. La riga resta Completed 100% e mantiene la data storica, mostra un avviso testuale e non offre Review; nessun contenuto protetto è nella scheda della lista. Il PDF già emesso resta scaricabile dal titolare. Ripristinando Author, torna Review verso la stessa iscrizione con 100%, senza nuovo login o nuova edizione. Il menu funziona sia via URL SEF sia sulla rotta Joomla con option/view/Itemid; filtrando lo stato senza risultati, il collegamento apre il catalogo autorizzato. Account e livello ripristinati; nessuna mail inviata o accodata. Non è accettazione del recupero PDF o dei timer/provider."
+      },
+      {
+        "id": "QA-EDGE-07438-EDGE03-FULL",
+        "requirement_ids": [
+          "EDGE-03"
+        ],
+        "title": "Accettazione EDGE-03: sequenza e prerequisiti espliciti",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#accettazione-edge-03-sequenza-e-prerequisiti-espliciti",
+        "evidence_note": "AC-43 e parte didattica di AC-79. Due corsi Joomla 6.2.2 con A e B obbligatorie, C facoltativa con prerequisito esplicito A, D obbligatoria con B. Nell’editor sequenziale viene proposto B perché è l’ultima attività obbligatoria; per C l’autore sostituisce la proposta con A. Dopo A, entrambi al 33%: C è apribile in Libera, non in Sequenziale finché B non è completata. Dopo B entrambe C e D sono apribili al 66% nella versione sequenziale. Completare D senza svolgere C dà 100%, C resta Not started. Riprodotto anche il confronto A+B+C con C al 50% senza link fino al completamento di B. QA-STU-07418-SEQUENCE-FULL documenta il precedente obbligatorio proposto, il blocco con data futura senza ridurre il denominatore, e la pubblicazione irraggiungibile impedita. QA-DAT-07418-CROSS-MODULE e QA-DAT-07418-STRUCTURE-ISOLATION completano dipendenza esplicita, indicazione in aula e rifiuto dei cicli. La divergenza QA-EDGE-07418-SEQUENCE-DIVERGENCE coincide con la regola approvata in #1476, ora verificata in entrambi i modi su Joomla. Nessuna mail inviata o accodata."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.38-dev",
-    "createdAt": "2026-12-12T17:17:59Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49002099302/artifacts/16627924352"
+    "createdAt": "2026-12-12T17:35:01Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49003768959/artifacts/16629313583"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

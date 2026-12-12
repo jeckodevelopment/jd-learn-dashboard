@@ -1379,10 +1379,10 @@
     "area": "SCR",
     "state": "Completata",
     "scope": "Misto",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "138;667;1466",
     "todo": "Nessuno nel perimetro software approvato 1.0.0: 5/5 criteri implemented. Collaudo Joomla separato.",
-    "tests": "AC-26/47: provare storico, filtri, paginazione, revoca e ripristino, azioni Riprendi/Rivedi e collegamento al catalogo vuoto con ACL e SEF/non-SEF. Nessun esito manuale attribuito.",
+    "tests": "Nessuna per l’area personale core SCR-05 nel perimetro 1.0.0.",
     "criteria": "Area personale e ripresa dei corsi core."
   },
   {
@@ -1698,10 +1698,10 @@
     "area": "EDGE",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "138;141;143;183;187;1138;1201;1476",
     "todo": "Nessuno per i sette criteri implementativi della baseline; il collaudo Joomla resta distinto.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-43; AC-79; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): PR #138 (0.41.36-dev) integrata; PR #141 / 0.41.37-dev integra le finestre assolute; CI 4/4 superata, collaudo Joomla pendente. Il rilascio relativo e il controllo di raggiungibilità in ammissione sono integrati in 0.41.38-dev / PR #143; CI 4/4, collaudo Joomla pendente.",
+    "tests": "Nessuna per AC-43 e parte didattica AC-79 nel perimetro 1.0.0.",
     "criteria": "Sequenza e rilascio delle lezioni.  In modalità sequenziale sommare il precedente obbligatorio ai prerequisiti dichiarati, anche per le lezioni facoltative; una facoltativa non crea blocchi automatici per le lezioni successive; alla creazione proporre la precedente attività obbligatoria come prerequisito. L'autore conferma la catena e il sistema impedisce cicli. In modalità libera sono comunque possibili prerequisiti espliciti, segnalati nella scheda. Una lezione futura obbligatoria resta nel denominatore del progresso e non permette completamenti anticipati. Scadenze di corso e lezioni non possono rendere irraggiungibile un requisito: validazione bloccante prima della pubblicazione"
   },
   {
@@ -2314,10 +2314,10 @@
     "area": "CERT",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "300;475;556;1463",
     "todo": "Nessuno nel perimetro software 1.0.0 (2/2 criteri implemented).",
-    "tests": "Verificati override Yes con default No, soglia di completamento, emissione e conservazione storica; restano tutte le combinazioni di override, consultazione e ruoli.",
+    "tests": "Nessuna per configurazione ed emissione CERT-01 nel perimetro 1.0.0.",
     "criteria": "Opzione globale e per corso per abilitare gli attestati; per default nessuna emissione su corsi non abilitati. I permessi sono applicati server-side."
   },
   {
@@ -2328,7 +2328,7 @@
     "manual": "Parziale",
     "prs": "300;556;557;559;568;1207;1208;1209;1210;1211;1212;1213;1214",
     "todo": "Nessuno nel perimetro software 1.0.0; entrambi i criteri riconciliati con codice e CI integrate.",
-    "tests": "Ritestare #1495 e collaudare generatori, recupero e idempotenza nei diversi percorsi.",
+    "tests": "Restano generatori/scenari concorrenti, recupero massivo #1495 e file/storage danneggiati.",
     "criteria": "Emissione automatica di un attestato solo dopo il completamento effettivo e persistito di un corso in modalità apprendimento, secondo le regole di completamento core. Mai su salvataggio editoriale, anteprima, corso non completato o sola consultazione."
   },
   {
@@ -2350,7 +2350,7 @@
     "manual": "Parziale",
     "prs": "300;568;1207;1208;1209;1210;1211;1212;1213;1214",
     "todo": "Nessuno nel perimetro software 1.0.0; entrambi i criteri riconciliati con codice e CI integrate.",
-    "tests": "Collaudo manuale Joomla secondo docs/QA_TESTBOOK.md e docs/CERTIFICATES_1.0.0.md: completamento, replay, recupero con ACL/CSRF, concorrenza, storico e PDF su sito reale. Nessuna accettazione dichiarata.",
+    "tests": "Verificata rigenerazione puntuale senza nuova emissione; restano concorrenza, retry e scenari di immutabilità non coperti.",
     "criteria": "Codice univoco, stabile, non riutilizzato; emissione idempotente anche per eventi/richieste concorrenti. Persistenza di identità corso, studente, versione didattica e data, senza rigenerazioni spurie."
   },
   {
@@ -2372,7 +2372,7 @@
     "manual": "Parziale",
     "prs": "304;475;479;481;549;568;1228;1237;1238;1240;1307",
     "todo": "Nessuno: 3/3 criteri implemented.",
-    "tests": "Restano PDF alterato, mancante o non autenticabile, storage indisponibile, limite di dieci righe e recupero puntuale.",
+    "tests": "Restano PDF alterato, mancante o non autenticabile, storage indisponibile e limite di dieci righe; recupero puntuale positivo.",
     "criteria": "Vista amministrativa per ricerca, consultazione e download degli attestati emessi, con ACL coerenti con Joomla e limitazione dei dati visibili."
   },
   {
@@ -2823,7 +2823,7 @@
     "manual": "Parziale",
     "prs": "1317",
     "todo": "Nessuno nel perimetro software approvato del candidato; CI richiesta prima del merge.",
-    "tests": "AC-142: restano template Cassiopeia con le schede e paginazione oltre 20 record. Verificati 420 px, stati, ordine, download e pagina vuota.",
+    "tests": "AC-142: resta la paginazione oltre 20 record. Verificati Cassiopeia, template indipendente a 420 px, stati, ordine, download e pagina vuota.",
     "criteria": "I miei attestati. Griglia adattiva con grafica vettoriale locale neutra, titolo, data e codice. Stati effettivi di emissione/disponibilità, ordinamento e paginazione supportati. Download proprio protetto, stato vuoto e assenza di azioni amministrative."
   },
   {
