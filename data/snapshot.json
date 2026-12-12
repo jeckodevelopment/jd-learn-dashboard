@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-12T17:49:48.621565+00:00",
+  "generatedAt": "2026-12-12T18:02:12.746477+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "0fd822ee5e64e1616f8b29495fa79e4abbc92563",
+  "sourceCommit": "c05ec6feba5a8dc3dccd1844a2f393f8d6b27512",
   "progress": 97.07,
   "developmentProgress": 97.07,
-  "manualAcceptanceProgress": 44.02,
+  "manualAcceptanceProgress": 45.73,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 103,
-    "requirements_not_run": 131,
-    "requirements_partial": 70,
+    "requirements_with_recorded_result": 107,
+    "requirements_not_run": 127,
+    "requirements_partial": 74,
     "requirements_passed": 32,
     "requirements_failed": 1,
-    "coverage_percent": 44.02,
+    "coverage_percent": 45.73,
     "fully_accepted_percent": 13.68
   },
   "macroareas": [
@@ -22,7 +22,7 @@
       "requirements": 43,
       "weight_percent": 18.38,
       "development_evidence_floor_percent": 100.0,
-      "manual_acceptance_coverage_percent": 65.12,
+      "manual_acceptance_coverage_percent": 69.77,
       "manual_fully_accepted_percent": 30.23,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
@@ -34,7 +34,7 @@
       "requirements": 20,
       "weight_percent": 8.55,
       "development_evidence_floor_percent": 100.0,
-      "manual_acceptance_coverage_percent": 60.0,
+      "manual_acceptance_coverage_percent": 65.0,
       "manual_fully_accepted_percent": 20.0,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
@@ -46,7 +46,7 @@
       "requirements": 19,
       "weight_percent": 8.12,
       "development_evidence_floor_percent": 92.11,
-      "manual_acceptance_coverage_percent": 63.16,
+      "manual_acceptance_coverage_percent": 68.42,
       "manual_fully_accepted_percent": 26.32,
       "missing_criteria": 0,
       "unverifiable_criteria": 4,
@@ -130,11 +130,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 13,
+    "issuesOpen": 15,
     "p0": 0,
     "p1": 0
   },
   "prs": [
+    {
+      "number": 1502,
+      "title": "Registra collaudi dashboard, aula e conservazione corsi",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1502",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-12T18:01:55Z",
+      "mergedAt": "2026-12-12T18:01:53Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "9606c970bbf3c466c5fc9b14179089f76fe297fd",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49006488508"
+      }
+    },
     {
       "number": 1500,
       "title": "Registra collaudi percorsi, archivio, video e limiti editoriali",
@@ -389,9 +409,9 @@
       "milestone": "1.0.0",
       "headSha": "2e3f9c18e7905ef65cf09af7d4a2fe0e40b8a146",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48969022326"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1693,29 +1713,33 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1385,
-      "title": "Fix video progress save on page exit",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1385",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-10T17:47:25Z",
-      "mergedAt": "2026-12-10T17:47:22Z",
-      "labels": [
-        "bug",
-        "P0"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "3312e6b6f6fdf931566e1f7cb55bcf18f5ab4ff0",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1504,
+      "title": "[P2] LIFE-01: l’anteprima di eliminazione mostra i nomi delle tabelle invece di etichette",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1504",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-12T17:51:55Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 1503,
+      "title": "[P2] CAT-02: la scheda mostra una soglia di visione anche se il corso non ha video obbligatori",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1503",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-12T17:51:22Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1501,
       "title": "[P2] UI-13: il selettore dei tipi di voce Joomla non distingue la dashboard da I miei corsi",
@@ -5327,13 +5351,68 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#dati-editoriali-limiti-alias-e-ordinamento-delle-date",
         "evidence_note": "Joomla 6.2.2, bozza sintetica. Il titolo di soli spazi è rifiutato. La descrizione breve da 501 caratteri viene respinta dal server con indicazione esplicita di 500, senza troncamento né creazione. Il controllo nativo segnala durata -1 sotto il minimo di 1. Un alias già usato nella categoria e lingua è rifiutato con messaggio esplicito. Con alias distinto, titolo da 255 caratteri, descrizione breve da 500 e durata 45 si salvano integralmente. Una data di fine pubblicazione antecedente all’inizio è rifiutata con messaggio; dopo Cancel e riapertura, entrambe le date restano vuote. Nessuna pubblicazione o iscrizione. Restano combinazioni di lingua/categoria/accesso non disponibili, altri limiti server e loro effetti sui contenuti storici."
+      },
+      {
+        "id": "QA-UI-07438-DASHBOARD-COUNTERS-RESUME",
+        "requirement_ids": [
+          "UI-13"
+        ],
+        "title": "Dashboard studente: contatori, ripresa e separazione per account",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#dashboard-studente-contatori-ripresa-e-separazione-per-account",
+        "evidence_note": "Joomla 6.2.2, candidata 0.74.38-dev, tre account sintetici e sessione ospite. Dal percorso diretto un primo account vede 2 corsi In progress, 0 Not started, 6 Completed e 3 attestati; un altro vede 2/0/1 e nessun attestato. I tre contatori corsi aprono ciascuno il filtro corrispondente; Not started mostra lo stato vuoto. Il contatore attestati apre i 3 record del primo account e l’anteprima ne mostra 2. Il primo Riprendi apre la lezione di un corso in consultazione senza accreditare progresso; per il secondo, il box mostra una lezione diversa, il relativo docente e una barra con progresso 0%. Su un nuovo studente senza iscrizioni compaiono 0/0/0/0, nessuna scheda di ripresa e il messaggio You have no enrolled courses yet. In un wrapper da 420 px la pagina occupa i 405 px disponibili senza overflow orizzontale. Il blocco dell’account nella sessione e l’accesso da ospite restituiscono un diniego senza dati personali. Nel selettore dei tipi di voce Joomla non compare una voce distinta per la dashboard, mentre My courses seleziona l’elenco (#1501). Restano titolo e navigazione su menu dedicato dopo la correzione, e anteprima con corsi da iniziare."
+      },
+      {
+        "id": "QA-LIFE-07438-PURGE-IMPACT-AND-RESTORE",
+        "requirement_ids": [
+          "LIFE-01"
+        ],
+        "title": "Corsi: verifica impatto, ripristino e purga della sola bozza vuota",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#corsi-verifica-impatto-ripristino-e-purga-della-sola-bozza-vuota",
+        "evidence_note": "Joomla 6.2.2, candidata 0.74.38-dev. Il corso sintetico con storico, portato a Trashed, mostra quattro versioni, un’iscrizione e 20 revisioni nella verifica di impatto: non compare il comando di conferma. Restore lo riporta Unpublished; iscrizione attiva sulla stessa v4 e completamento 100% invariati. Ripubblicazione esplicita sulla medesima v4. Per una diversa bozza sintetica mai usata, tutti i conteggi delle dipendenze erano a zero e una revisione editoriale era indicata esplicitamente come interessata. Solo per quella bozza è apparso Confirm permanent deletion; dopo la conferma la bozza non compare più nel Cestino, gli altri due corsi cestinati sono ancora presenti. Operazioni da amministratore, interfaccia en-GB. Nessun messaggio accodato."
+      },
+      {
+        "id": "QA-UI-07438-CLASSROOM-OUTLINE-NAVIGATION",
+        "requirement_ids": [
+          "STU-02",
+          "UI-11"
+        ],
+        "title": "Aula: programma da tastiera, navigazione e viewport stretto",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#aula-programma-da-tastiera-navigazione-e-viewport-stretto",
+        "evidence_note": "Joomla 6.2.2, candidata 0.74.38-dev, corso sintetico con una lezione di testo e un quiz già completati. Sul desktop il programma è aperto; Invio chiude e riapre il pannello, aggiornando aria-expanded e lasciando valido aria-controls. Dal quiz il link Previous lesson apre la lezione di testo; Next lesson ritorna al quiz con modulo, stati Completed e progresso persistito del 100%. Nei materiali della lezione senza allegati appare lo stato vuoto. Nel wrapper con viewport effettivo di 420 px nessun overflow orizzontale: il programma parte chiuso, il comando è raggiungibile da tastiera, lo apre e il titolo della lezione resta visibile. Nessuna misurazione di riproduzione, navigazione con lezioni bloccate, allegati riservati o fallimento di un salvataggio."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.38-dev",
-    "createdAt": "2026-12-12T17:48:56Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49005293404/artifacts/16630675286"
+    "createdAt": "2026-12-12T17:59:19Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49006488508/artifacts/16630636831"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

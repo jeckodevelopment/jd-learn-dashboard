@@ -334,10 +334,10 @@
     "area": "STU",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "185;187;190;1282;1377",
     "todo": "Nessuno nel perimetro approvato 1.0.0.",
-    "tests": "AC-16/32/90: provare aula testo/audio/documento/video, moduli e lezioni, navigazione e materiali, stati e blocchi; viewport e template Joomla reali, tastiera, zoom e indice mobile.",
+    "tests": "AC-16/32/90: aula testo/quiz e programma desktop/stretto verificati. Restano audio/documento/video, materiali autorizzati/negati nel medesimo flusso, lezioni bloccate e compatibilità su più template.",
     "criteria": "Aula.  Contenuto centrale, indice di moduli e lezioni, stato delle attività, navigazione precedente/successiva e materiali contestuali. Su smartphone l'indice è apribile senza sottrarre spazio costante al contenuto; su PC si evita di costringere a scorrere l'intera pagina per cambiare lezione"
   },
   {
@@ -1511,10 +1511,10 @@
     "area": "LIFE",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "120;490;726",
     "todo": "Nessuno dei quattro criteri tecnici LIFE-01 è rimasto scoperto dopo l'anteprima di impatto e la conferma di purga conservativa. Eventuali difetti rilevati dai collaudi manuali saranno tracciati separatamente.",
-    "tests": "Collaudo Joomla su corso vuoto/non vuoto, ACL, CSRF, revisione concorrente, nuove dipendenze, history Joomla, lingua IT/EN e accessibilità; registrare esiti e build secondo docs/QA_TESTBOOK.md.",
+    "tests": "Provati anteprima con e senza dipendenze, ripristino e purga selettiva. Restano ACL a ruolo delegato, concorrenza, verifiche del controllo di revisione, IT/EN e accessibilità estesa.",
     "criteria": "Dipendenze.  Un corso con iscrizioni, tentativi o attestati non è eliminabile definitivamente con un normale comando editoriale. Cestinamento/archiviazione e cancellazione dei dati sono operazioni diverse. La purga è soggetta a permessi, politica di conservazione e riepilogo dell'impatto. Nessuna eliminazione a cascata non dichiarata"
   },
   {
@@ -2776,10 +2776,10 @@
     "area": "UI",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "1316",
     "todo": "Nessuno nel perimetro software approvato del candidato; CI richiesta prima del merge.",
-    "tests": "Eseguire AC-138 e registrare esito Joomla separatamente.",
+    "tests": "AC-138: testo/quiz, programma e navigazione, esiti persistiti e mobile verificati. Restano video/audio/documento, materiali, accessi o lezioni bloccate e riscontri di errore reale.",
     "criteria": "Aula didattica. Intestazione compatta e progresso didattico distinto dal playback. Contenuto sinistro e programma destro sticky richiudibile, mobile inizialmente chiuso. Modulo corrente aperto, stati e navigazione manuale autorizzata. Contenuto multimediale/testuale/quiz e materiali con accessi esistenti. Feedback salvataggio reale, errori persistenti e hook preservati."
   },
   {
@@ -2798,10 +2798,10 @@
     "area": "UI",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "1317",
     "todo": "Nessuno nel perimetro software approvato del candidato; CI richiesta prima del merge.",
-    "tests": "Eseguire AC-140 e registrare esito Joomla separatamente.",
+    "tests": "AC-140: contatori, filtri, anteprima attestati e ripresa verificati; verificati stato vuoto, revoca in sessione e viewport stretto. Restano voce e titolo di menu dedicati (#1501) e anteprima con corsi da iniziare.",
     "criteria": "Dashboard della formazione. Titolo menu, quattro contatori e destinazioni autorizzate con dati reali. Ripresa dell'ultimo corso accessibile con docente, lezione e progresso. Anteprima corsi da iniziare e ultimi attestati disponibili; percorsi se proiettati. Stati vuoti condizionali e layout adattivo senza statistiche inventate."
   },
   {
