@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-12T15:08:50.875102+00:00",
+  "generatedAt": "2026-12-12T15:22:40.300842+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "1ed7c00cd11b77f8f4f82eff34fa044f9db0c753",
+  "sourceCommit": "9faca8939d6229c2ed66524ddc6e4c2219d001e3",
   "progress": 97.07,
   "developmentProgress": 97.07,
-  "manualAcceptanceProgress": 39.32,
+  "manualAcceptanceProgress": 39.74,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 92,
-    "requirements_not_run": 142,
+    "requirements_with_recorded_result": 93,
+    "requirements_not_run": 141,
     "requirements_partial": 74,
-    "requirements_passed": 18,
+    "requirements_passed": 19,
     "requirements_failed": 0,
-    "coverage_percent": 39.32,
-    "fully_accepted_percent": 7.69
+    "coverage_percent": 39.74,
+    "fully_accepted_percent": 8.12
   },
   "macroareas": [
     {
@@ -23,7 +23,7 @@
       "weight_percent": 18.38,
       "development_evidence_floor_percent": 100.0,
       "manual_acceptance_coverage_percent": 58.14,
-      "manual_fully_accepted_percent": 11.63,
+      "manual_fully_accepted_percent": 13.95,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -94,7 +94,7 @@
       "requirements": 38,
       "weight_percent": 16.24,
       "development_evidence_floor_percent": 100.0,
-      "manual_acceptance_coverage_percent": 42.11,
+      "manual_acceptance_coverage_percent": 44.74,
       "manual_fully_accepted_percent": 0.0,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
@@ -129,12 +129,52 @@
   "progressBasis": "Criterion-based evidence floor with equal weight per in-scope requirement; unverifiable and unassessed criteria count as zero. Manual acceptance is calculated independently from REQUIREMENTS_STATUS.csv.",
   "counts": {
     "requirements": 269,
-    "prOpen": 0,
+    "prOpen": 1,
     "issuesOpen": 2,
     "p0": 0,
     "p1": 0
   },
   "prs": [
+    {
+      "number": 1482,
+      "title": "Registra l’accettazione EDGE-09 e il ripristino editoriale Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1482",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-12T15:22:36Z",
+      "mergedAt": null,
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "b0bcfe294106ed11ae13de7e413ed4c84f2dcd8f",
+      "ci": {
+        "status": "queued",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48991024585"
+      }
+    },
+    {
+      "number": 1481,
+      "title": "Registra l’accettazione UI-18 e gli esiti Joomla residui",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1481",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-12T15:22:22Z",
+      "mergedAt": "2026-12-12T15:22:20Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "35a82505857f0685b95f2260fda7fc61852b8756",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48990059711"
+      }
+    },
     {
       "number": 1478,
       "title": "Registra il collaudo Joomla e l’accettazione QUI-02",
@@ -323,9 +363,9 @@
       "milestone": "1.0.0",
       "headSha": "047a5b0d3118d04a5bd4ea88a4373ceecd81d115",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48949619490"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1698,26 +1738,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1372,
-      "title": "Carica a lotti i dati della campagna JD Learn",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1372",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-09T22:03:43Z",
-      "mergedAt": "2026-12-09T22:03:40Z",
-      "labels": [
-        "documentation",
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "1ffb3ae7ed39b8de49e29fa1a76992559586f572",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1729,7 +1749,7 @@
       "labels": [
         "P2"
       ],
-      "updated": "2026-12-12T15:01:46Z",
+      "updated": "2026-12-12T15:12:55Z",
       "milestone": "1.0.0"
     },
     {
@@ -1740,7 +1760,7 @@
       "labels": [
         "P2"
       ],
-      "updated": "2026-12-12T15:00:40Z",
+      "updated": "2026-12-12T15:12:27Z",
       "milestone": "1.0.0"
     }
   ],
@@ -4115,13 +4135,157 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#accettazione-qui-02-nel-perimetro-100",
         "evidence_note": "AC-131, amministrazione della banca domande in scope 1.0.0: i casi QA-QUIZ-07418-BANK, QA-QUIZ-07418-BANK-REVISIONS, QA-QUIZ-07418-BANK-TRASH documentano lista separata dal form, creazione, rifiuto della risposta non valida, duplicazione senza alterare l’originale, revisione, conservazione del tentativo storico, cestinazione/ripristino ed eliminazione di una copia autonoma con protezione della domanda in uso. QA-QUIZ-07438-BANK-ACL completa la prova con ruolo senza diritto di eliminazione e sostituisce il precedente blocco QA-QUIZ-07418-BANK-ACL, lasciandolo a storico. Nessuna estensione del perimetro ai processi di rivalutazione o ad altri scenari didattici."
+      },
+      {
+        "id": "QA-UI-07438-PATHWAY-GRID",
+        "requirement_ids": [
+          "UI-18"
+        ],
+        "title": "Catalogo percorsi: tre, due e una colonna",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#catalogo-percorsi-tre-due-e-una-colonna",
+        "evidence_note": "Joomla 6.2.2, Cassiopeia, tre schede pubbliche senza immagini. A viewport 1363 px con moduli laterali, griglia 983 px e due colonne da 480 px; nella stessa vista standard senza sidebar, griglia 1200 px e tre colonne da 384 px, tutte sulla stessa riga. Nel wrapper Joomla di 420 px, griglia 373 px e una colonna: le tre schede hanno la stessa ascissa e non si sovrappongono. Titolo dal menu, categoria, segnaposto senza immagini rotte e CTA aprono il dettaglio. Nel dettaglio ospite è visibile il corso pubblico e non appare un’azione di iscrizione cumulativa. Ripristinati entrambi i moduli laterali."
+      },
+      {
+        "id": "QA-UI-07438-UI18-FULL",
+        "requirement_ids": [
+          "UI-18"
+        ],
+        "title": "Accettazione UI-18 nel perimetro 1.0.0",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#accettazione-ui-18-nel-perimetro-100",
+        "evidence_note": "AC-145: QA-UI-07438-PATHWAY-GRID completa il layout 3/2/1 di QA-UI-07418-PATHWAY-FALLBACK-GRID. QA-UI-07418-PATHWAY-EMPTY documenta la copertina locale, la sintesi, il conteggio dei corsi visibili, il titolo menu, lo stato vuoto ritirando l’unica scheda e il suo ripristino. QA-PATH-07418-GUEST verifica la riservatezza del titolo del corso nascosto. Il tipo Learning pathways non espone filtri configurabili, quindi il caso condizionale non si applica. Non si dichiara accettazione del salvataggio backend di un percorso senza corsi (EDGE-04)."
+      },
+      {
+        "id": "QA-CORE-07438-COURSE-TAGS-EDITOR",
+        "requirement_ids": [
+          "CORE-09"
+        ],
+        "title": "Assegnazione e rimozione dei tag nel corso",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#assegnazione-e-rimozione-dei-tag-nel-corso",
+        "evidence_note": "Il campo Tags della candidata mostra un tag pubblicato esistente. Assegnazione, rimozione e nuova associazione persistono dopo salvataggio e ricarica. Il test supera l’anomalia precedente del selettore mancante; non dimostra l’esposizione nel frontend."
+      },
+      {
+        "id": "QA-CORE-07438-COURSE-TAGGED-ITEMS",
+        "requirement_ids": [
+          "CORE-09"
+        ],
+        "title": "Corso assente dalla voce Tagged Items",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#corso-assente-dalla-voce-tagged-items",
+        "evidence_note": "Il corso è pubblicato, lingua All, pagina promozionale Public e fruizione Registered. Per l’ospite la voce nativa Tagged Items non lo mostra, sia senza filtro tipo sia con JD Learn course; riassociare il tag dopo pubblicazione non cambia l’esito. Controllo positivo: con lo stesso tag e livello Public un articolo pubblicato compare nella stessa voce senza filtro tipo. GitHub #1479. Non provato il filtro del catalogo JD Learn."
+      },
+      {
+        "id": "QA-PATH-07438-EDGE04-EMPTY-EDITOR",
+        "requirement_ids": [
+          "EDGE-04"
+        ],
+        "title": "Salvataggio da editor di un percorso senza corsi",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#salvataggio-da-editor-di-un-percorso-senza-corsi",
+        "evidence_note": "Da editor Joomla, titolo valido e categoria pubblicata: salvare il percorso senza corsi fallisce sia in bozza sia pubblicato. Aggiungere un corso mantenendo invariati gli altri dati permette di salvare e ottenere un ID. Rimuovere la sola riga del corso dallo stesso percorso riproduce l’errore generico. GitHub #1480. La verifica del modello nella #1477 non attesta questo passaggio da UI."
+      },
+      {
+        "id": "QA-ACL-07438-EDITORIAL-PREVIEW",
+        "requirement_ids": [
+          "ACL-DET-03"
+        ],
+        "title": "Anteprima editoriale del testo e del quiz senza progresso",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#anteprima-editoriale-del-testo-e-del-quiz-senza-progresso",
+        "evidence_note": "L’anteprima editoriale mostra il proprio avviso. La lezione testuale è visibile e il registro iscritti resta vuoto. L’amministratore entra realmente solo dal frontend tramite Enroll and start: una sola iscrizione attiva, versione 1, con 0% di avanzamento. In anteprima di una bozza distinta, il quiz mostra solo un avviso di sola lettura, senza comandi di avvio o risposte. Tornando al registro, resta la stessa iscrizione v1 con 0% e medesima ultima attività; il registro attestati è vuoto. Nessuna notifica inviata. Restano prova con ruolo escluso e verifica diretta del registro tentativi/statistiche."
+      },
+      {
+        "id": "QA-CORE-07438-JDLEARN-TAG-FILTER",
+        "requirement_ids": [
+          "CORE-09"
+        ],
+        "title": "Filtro tag del catalogo JD Learn",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#filtro-tag-del-catalogo-jd-learn",
+        "evidence_note": "La voce di menu JD Learn course catalogue espone il tag. Scegliendo il tag e applicando il filtro, il corso pubblico compare. Riaprendo lo stesso URL dopo il logout, il filtro resta selezionato e il corso è ancora presente. Il difetto #1479 è circoscritto alla voce nativa Tagged Items per le configurazioni osservate."
+      },
+      {
+        "id": "QA-JOO-07438-SCHEDULER-QUIZ-INTERVAL",
+        "requirement_ids": [
+          "JOO-04"
+        ],
+        "title": "Scheduler: intervallo unico per la scadenza quiz",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-12",
+        "build": {
+          "version": "0.74.38-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48963050066/artifacts/16612760132",
+          "pr": 1475,
+          "commit": "95b9deefeee429e987a4a13cea68b99e077b06d7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.38_2026-12-12.md#scheduler-intervallo-unico-per-la-scadenza-quiz",
+        "evidence_note": "Joomla 6.2.2, Scheduled Tasks: il nuovo task JD Learn: close expired quizzes mostra un solo Interval in Minutes e nessun duplicato in Advanced. Impostando 5 minuti e Disabled il task viene creato. Riaprendolo, intervallo 5 e Disabled sono mantenuti. Nessun task avviato o invio email eseguito. Conferma manuale del salvataggio corretto in #1475, non copre cron, ritardi o diagnostica di esecuzione."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.38-dev",
-    "createdAt": "2026-12-12T15:06:10Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48988683353/artifacts/16623470276"
+    "createdAt": "2026-12-12T15:21:50Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/48990059711/artifacts/16624220392"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
