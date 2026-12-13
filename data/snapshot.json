@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-13T22:03:43.242852+00:00",
+  "generatedAt": "2026-12-13T22:22:11.281525+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "dea1e4ffaecf8dbf82a6452cb55048242c0d4e4a",
+  "sourceCommit": "53d37265423db5cb7269917d765b16c24d97c9d8",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 58.55,
   "manualAcceptance": {
     "requirements_with_recorded_result": 137,
     "requirements_not_run": 97,
-    "requirements_partial": 80,
-    "requirements_passed": 56,
+    "requirements_partial": 79,
+    "requirements_passed": 57,
     "requirements_failed": 1,
     "coverage_percent": 58.55,
-    "fully_accepted_percent": 23.93
+    "fully_accepted_percent": 24.36
   },
   "macroareas": [
     {
@@ -75,7 +75,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 9,
       "manual_acceptance_coverage_percent": 27.78,
-      "manual_fully_accepted_percent": 5.56,
+      "manual_fully_accepted_percent": 11.11,
       "missing_criteria": 0,
       "unverifiable_criteria": 9,
       "unassessed_criteria": 0
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 7,
+    "issuesOpen": 9,
     "p0": 0,
-    "p1": 3
+    "p1": 5
   },
   "prs": [
+    {
+      "number": 1597,
+      "title": "docs(qa): accetta PVD-01 e registra i collaudi Joomla della 0.74.47",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1597",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-13T22:21:51Z",
+      "mergedAt": "2026-12-13T22:21:49Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "61105148f87a4e9dcc87be43a2c08ceefcd37e63",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49170370903"
+      }
+    },
     {
       "number": 1593,
       "title": "fix(enrollment): rispettare la fine formativa per i nuovi ingressi",
@@ -1746,28 +1766,33 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1475,
-      "title": "Evita i campi intervallo duplicati nei task Scheduler di JD Learn",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1475",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-12T10:33:28Z",
-      "mergedAt": "2026-12-12T10:33:25Z",
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "95b9deefeee429e987a4a13cea68b99e077b06d7",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1596,
+      "title": "[AUT-01] Un docente già associato e non pubblicato blocca modifiche indipendenti al corso",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1596",
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-13T22:13:44Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 1595,
+      "title": "[ISC-01] Una richiesta pendente scompare dalla scheda dopo un cambio di modalità d’iscrizione",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1595",
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-13T22:13:29Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1594,
       "title": "[ISC-02] Il pannello propone una sospensione dopo l’annullamento terminale dell’iscrizione",
@@ -1777,7 +1802,7 @@
         "bug",
         "P2"
       ],
-      "updated": "2026-12-13T21:53:36Z",
+      "updated": "2026-12-13T22:03:43Z",
       "milestone": "1.0.0"
     },
     {
@@ -7539,13 +7564,198 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_CATEGORIES_TEACHERS_PRIVACY_2026-12-13.md#nuova-iscrizione-dopo-la-fine-didattica",
         "evidence_note": "Joomla 6.2.2, candidata 0.74.44-dev, corso e discente sintetici. Learning ends (excluded) viene salvato e visualizzato alle 20:40 UTC mentre pubblicazione e ammissioni restano aperte. Alle 20:43:07 UTC un discente nuovo usa Enroll and start: il backend registra una nuova iscrizione V4 e l’utente accede all’aula allo 0%. Segnalato in [#1588](https://github.com/jeckodevelopment/jd_learn/issues/1588), distinto dal comando Review su un’iscrizione preesistente (#1571). Le attività JD Learn non sono state eseguite nella prova: una attività manuale di prova era disabilitata e la seconda cestinata; non si formula alcuna conclusione sul cron dell’hosting. Ripristinata la data finale vuota."
+      },
+      {
+        "id": "QA-PVD-07447-BUNDLED-PROVIDER-REGISTRY-FULL",
+        "requirement_ids": [
+          "PVD-01"
+        ],
+        "title": "Quattro provider distribuiti e registro estendibile",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.47-dev"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_PROVIDER_REGISTRY_AND_EDITORIAL_2026-12-13.md#quattro-provider-distribuiti-e-registro-estendibile",
+        "evidence_note": "Joomla 6.2.2, 0.74.47-dev. AC-97. Joomla 6.2.2, candidata 0.74.47-dev, ZIP SHA-256 3a0d93070b27159f87e376bb26fecc4297dfc1789e7cdec4d76c4942120bfd0a, dopo la sequenza di upgrade 0.74.41 → 0.74.42 → 0.74.43 → 0.74.44 → 0.74.45 → 0.74.46 → 0.74.47. Nella gestione nativa dei plugin, il filtro jlmsvideo mostra distintamente YouTube, Vimeo, Cloudflare Stream e HTML5, tutti disabilitati. Abilitando un solo plugin per volta, il selettore Enabled video provider di una lezione video in bozza mostra esclusivamente il suo identificatore: youtube, vimeo, cloudflarestream o html5. Dopo ciascuna disabilitazione la relativa opzione scompare; al termine le opzioni sono zero e tutti i plugin sono disabilitati. Le quattro schede native espongono parametri distinti: YouTube (SDK, lingua e privacy), Vimeo (SDK e lingua), Cloudflare Stream (playback e durata token), HTML5 (playback e lingua). Nessun parametro modificato e lezione non salvata. QA-PVD-07418-NATIVE-TOGGLES documenta i quattro plugin appartenenti al pacchetto base. QA-PVD-07438-CONTRACT-SAMPLE mostra che il plugin dimostrativo compatibile si registra tramite il contratto versionato senza patch al componente, appare e scompare seguendo lo stato Joomla, rifiuta una sorgente priva di adapter senza alterare la fruizione pubblicata; la fixture viene poi disinstallata. Coperti i tre criteri PVD-01. Riproduzione di video/provider reali, progressi ed end-to-end con quinto adapter non attestati: AC-99, PVD-02/05/06 non cambiano."
+      },
+      {
+        "id": "QA-LCM-07447-TEACHER-TRASH-PROTECTED-UNLINK",
+        "requirement_ids": [
+          "LCM-04"
+        ],
+        "title": "Cestino e collegamento account dei docenti",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.47-dev"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_PROVIDER_REGISTRY_AND_EDITORIAL_2026-12-13.md#cestino-e-collegamento-account-dei-docenti",
+        "evidence_note": "Joomla 6.2.2, 0.74.47-dev. Un docente non pubblicato, collegato a un solo corso e non raggiungibile dalla directory pubblica, viene cestinato. La conferma Delete è bloccata dal messaggio relativo a corsi e snapshot. Restore recupera lo stesso profilo come Unpublished, con una sola assegnazione invariata. Un secondo docente sintetico, senza corsi, è collegato a un account Joomla di prova già bloccato. La conferma Delete dal cestino è negata esplicitamente per il collegamento utente. Dopo Restore, Select User → No User e Save & Close nell’editor, Trash e Delete rimuovono il secondo profilo dal cestino. Joomla Users mostra ancora lo stesso account, sempre bloccato e nello stesso gruppo Registered; il primo docente mantiene il corso assegnato. Il caso non prova i riferimenti di estensioni esterne né ripete la protezione con zero assegnazioni correnti e soli snapshot storici, già provata in QA-LCM-07418-TEACHER-REFERENCES."
+      },
+      {
+        "id": "QA-STA-07447-QUIZ-60S-OPEN-PAGE",
+        "requirement_ids": [
+          "STA-02",
+          "JOO-04"
+        ],
+        "title": "Quiz e finestre di disponibilità",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.47-dev"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_PROVIDER_REGISTRY_AND_EDITORIAL_2026-12-13.md#quiz-e-finestre-di-disponibilità",
+        "evidence_note": "Joomla 6.2.2, 0.74.47-dev. Quiz da 60 secondi, una domanda, un tentativo ammesso: risposta corretta salvata con Save answers, nessun Submit e nessun task quiz configurato. La pagina aperta passa al termine a Time expired, Passed 1/1 ed Expired 1/1; il registro passa dallo 0% al 100% esattamente all’UTC della scadenza. Ricaricando si vede ancora un solo tentativo 1/1. Con 43 secondi di pubblicazione residua prima dell’avvio, Start è assente, l’aula spiega 60 secondi richiesti/43 disponibili e rimangono 0/1 tentativi; tolto il limite torna Start con 60 secondi. Dopo Start e Save answers, una fine pubblicazione già raggiunta (20:53:21 UTC) toglie il corso dal catalogo ma non cambia la scadenza del tentativo (20:54:15 UTC); a scadenza la risposta resta 1/1 senza Submit e non cambia ricaricando. Caso distinto senza timer: nuova iscrizione V2, pubblicazione originariamente sino alle 20:56:12 UTC. Il discente apre il tentativo e salva una risposta. Dopo l’avvio il termine è prorogato alle 20:58:58; superate le 20:56:12, entrambi i radio e Save/Submit sono disattivati e il messaggio avvisa della finestra. Ricaricando compare 403 anche dopo aver rimosso la data; il registro conserva V2 aperta allo 0% e due V1 precedenti invariate al 100%. Localizzazione verificata: «La frequenza non rientra nella finestra didattica consentita», blocco video «Questo sito non consente la riproduzione di video da fornitori esterni» e «Esecuzione manuale» con exit 0. Preferenze lingua solo temporanee, task ridisabilitato, account sintetici bloccati, coda email vuota. Nessuna prova del cron o di elaborazione senza visite."
+      },
+      {
+        "id": "QA-AUT-07447-DRAFT-LESSON-DUPLICATE-REORDER",
+        "requirement_ids": [
+          "AUT-01"
+        ],
+        "title": "Copia, rinomina e ordinamento della lezione in bozza",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.47-dev"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_PROVIDER_REGISTRY_AND_EDITORIAL_2026-12-13.md#copia-rinomina-e-ordinamento-della-lezione-in-bozza",
+        "evidence_note": "Joomla 6.2.2, 0.74.47-dev. Da un corso con V4 pubblicata, Edit curriculum apre una nuova V5 in bozza. Si duplica la lezione di testo obbligatoria e la copia resta obbligatoria. Move up seguito da Change order sposta solo la copia tra l’originale e il video; ricaricando l’ordine persiste. Rinominando soltanto la copia con Save & Close e ricaricando il programma compaiono originale, copia con il nuovo titolo e video nello stesso ordine; V5 resta Draft e non è stata pubblicata. Non provati archiviazione/trasferimento di moduli, ACL, lingue o altri tipi di lezione."
+      },
+      {
+        "id": "QA-CORE-07447-PATHWAY-NATIVE-RESTORE-FAILED",
+        "requirement_ids": [
+          "CORE-16"
+        ],
+        "title": "Ripristino nativo della revisione del percorso",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.47-dev"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_PROVIDER_REGISTRY_AND_EDITORIAL_2026-12-13.md#ripristino-nativo-della-revisione-del-percorso",
+        "evidence_note": "Joomla 6.2.2, 0.74.47-dev. Salvata la revisione A di un percorso sintetico con due corsi in ordine; la B cambia titolo e descrizione e mantiene un solo corso. In Versions, Restore sulla riga storica A avvia la normale azione pathway.loadhistory e restituisce JERROR_LAYOUT_PAGE_NOT_FOUND. Riaprendo l’editor, titolo e descrizione B e un solo corso risultano ancora invariati. [#1591](https://github.com/jeckodevelopment/jd_learn/issues/1591). Il risultato riguarda soltanto la revisione del percorso; non sostituisce le prove del ripristino di un corso o del singolo docente e non cambia lo stato complessivo CORE-16."
+      },
+      {
+        "id": "QA-LCM-07447-PATHWAY-CONSERVATIVE-RESTORE",
+        "requirement_ids": [
+          "LCM-03"
+        ],
+        "title": "Ripristino conservativo di un percorso con due corsi",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.47-dev"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_PROVIDER_REGISTRY_AND_EDITORIAL_2026-12-13.md#ripristino-conservativo-di-un-percorso-con-due-corsi",
+        "evidence_note": "Joomla 6.2.2, 0.74.47-dev. Un percorso pubblicato con due corsi sintetici viene archiviato, quindi spostato nel cestino. La purga esplicita è rifiutata con «associated courses or protected dependencies». Restore restituisce il percorso in stato Unpublished con entrambi i corsi nello stesso ordine. Entrambi i corsi restano Published e il registro del primo conserva cinque iscrizioni, con tre completamenti al 100% su V1, V2 e V4. È il ripristino conservativo dal cestino, distinto dal ripristino di una revisione storica in Versions (#1591). Non collaudato l’upgrade con un percorso già popolato."
+      },
+      {
+        "id": "QA-SCR-07447-EXPLICIT-MIGRATION-ONE-COMPLETION",
+        "requirement_ids": [
+          "SCR-15"
+        ],
+        "title": "Migrazione esplicita di un completamento",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.47-dev"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_PROVIDER_REGISTRY_AND_EDITORIAL_2026-12-13.md#migrazione-esplicita-di-un-completamento",
+        "evidence_note": "Joomla 6.2.2, 0.74.47-dev. Registro del corso sintetico inizialmente con cinque iscrizioni. Controllo di filtro complementare alla già accettata REP-02: Completed restituisce tre righe; restringendo alla V5 in bozza non ne trova, con V1 ne trova una al 100%. Prova separata: migrazione esplicita di una differente iscrizione V2 → V4 appartenente a un account sintetico già bloccato. L’anteprima propone zero trasferimenti per default. Selezionata la lezione di testo obbligatoria omologa e usato Refresh preview, compare esattamente un completamento trasferibile. La conferma richiede motivazione e casella; appare una sola iscrizione V4 al 100%, l’originale V2 diventa Migrated e rimane al 100%. L’account resta bloccato in entrambe le righe e il totale passa da cinque a sei. Tornare indietro alla pagina già usata mostra This enrollment cannot be migrated; il registro resta a sei. È un controllo della pagina dopo la transizione, non un secondo submit. Nella vista amministrativa Certificates del solo discente migrato compaiono due righe con codici distinti e stato PDF pending: V2 conserva il tempo originario di completamento, V4 riporta il tempo del completamento migrato. Non collaudati generazione, consegna o byte dei PDF, tentativi quiz, doppio submit o cambi concorrenti. Coda posta vuota e task disattivato; nessun invio."
+      },
+      {
+        "id": "QA-SCR-07447-SUSPENSION-STALE-CONFIRMATION",
+        "requirement_ids": [
+          "SCR-15"
+        ],
+        "title": "Seconda conferma di sospensione da scheda obsoleta",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.47-dev"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_PROVIDER_REGISTRY_AND_EDITORIAL_2026-12-13.md#seconda-conferma-di-sospensione-da-scheda-obsoleta",
+        "evidence_note": "Joomla 6.2.2, 0.74.47-dev. AC-83. Per un’altra iscrizione sintetica già completata, due schede ottengono la stessa anteprima Active → Suspended e vengono compilate tramite la UI ordinaria. Il primo Confirm suspension registra un evento. Nella seconda scheda, ormai obsoleta, la stessa conferma restituisce 409, «Transition unavailable for the current state or safety limit reached». Ricaricata la scheda valida, l’audit mostra ancora un solo Active → Suspended; la riattivazione intenzionale produce il secondo evento, e rimangono esattamente due eventi totali (sospensione e ripristino). Coda email a zero. Non provati tentativi quiz aperti, ogni ruolo o altre transizioni. Prova distinta dalla migrazione V2 → V4: non attesta un doppio submit di migrazione."
+      },
+      {
+        "id": "QA-ISC-07447-MANUAL-ADMISSION-STALE-ACCOUNT",
+        "requirement_ids": [
+          "ISC-01",
+          "SCR-15"
+        ],
+        "title": "Ammissione manuale dopo il blocco account",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.47-dev"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_PROVIDER_REGISTRY_AND_EDITORIAL_2026-12-13.md#ammissione-manuale-dopo-il-blocco-account",
+        "evidence_note": "Joomla 6.2.2, 0.74.47-dev. In Joomla 6.2.2, candidata 0.74.47-dev, un account sintetico Registered non ancora iscritto al corso viene sbloccato per creare un’anteprima di ammissione manuale in en-GB: V4/edizione 4 ammessa, senza preassegnazione. Da una seconda scheda si riblocca l’account prima di confermare. L’invio ordinario della precedente anteprima, con motivo e checkbox, restituisce 403: nessuna nuova riga e registro ancora a sei iscrizioni. L’account resta bloccato. Non è revoca selettiva del livello Joomla e non copre capienza, richiesta pendente o ruoli ridotti."
+      },
+      {
+        "id": "QA-ISC-07447-CANCELLATION-PRESERVES-ENROLMENT",
+        "requirement_ids": [
+          "ISC-01",
+          "ISC-02",
+          "SCR-15"
+        ],
+        "title": "Annullamento dell’iscrizione senza rimuoverne lo storico",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.47-dev"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_PROVIDER_REGISTRY_AND_EDITORIAL_2026-12-13.md#annullamento-dell’iscrizione-senza-rimuoverne-lo-storico",
+        "evidence_note": "Joomla 6.2.2, 0.74.47-dev. In Joomla 6.2.2, candidata 0.74.47-dev, per un discente sintetico già migrato all’edizione corrente, l’ammissione manuale con preassegnazione attiva riconosce already enrolled: nessuna nuova conferma e stato/progresso invariati. L’occupazione iniziale dell’edizione è 3, No configured limit. Su un altro discente allo 0% senza quiz aperti, Cancel enrollment con motivazione e casella registra esattamente un Active → Cancelled. Il registro conserva sei righe, compresa la riga Cancelled allo 0%; l’account Joomla resta bloccato e Registered, e l’occupazione scende da 3 a 2. Coda posta vuota e nessun invio. Dopo il successo, la UI mostra erroneamente Cancelled → Suspended e Transition unavailable… senza azione; nel registro rimane visibile Suspension and reactivation. L’anomalia è separata e tracciata in [#1594](https://github.com/jeckodevelopment/jd_learn/issues/1594). Non provati edizione piena, quiz aperti o tutti i ruoli; nessun cambio al database al di fuori della UI ordinaria. ISC-02 era già accettato e non viene promosso né retrocesso."
+      },
+      {
+        "id": "QA-ISC-07447-PENDING-ADMISSION-MODE-SWITCH",
+        "requirement_ids": [
+          "ISC-01",
+          "SCR-15"
+        ],
+        "title": "Richiesta pendente dopo cambio modalità di iscrizione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.47-dev"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_PROVIDER_REGISTRY_AND_EDITORIAL_2026-12-13.md#richiesta-pendente-dopo-cambio-modalità-di-iscrizione",
+        "evidence_note": "Joomla 6.2.2, 0.74.47-dev. In Joomla 6.2.2/.47, account sintetico Registered su un secondo corso. Request with approval crea una sola richiesta pendente, tre iscrizioni iniziali in registro. Passando ad automatico e manuale la richiesta e il conteggio persistono. In modalità automatica appare indebitamente Enroll and start, che risponde 409 awaiting approval; in modalità manuale sparisce il testo di attesa. L’approvazione da vecchia scheda e l’anteprima di preassegnazione manuale sono respinte con 409 (undecided request). Tornando a Request with approval, l’approvazione esplicita funziona una sola volta e il registro passa a quattro. La presentazione incoerente è tracciata in [#1595](https://github.com/jeckodevelopment/jd_learn/issues/1595); la prova positiva è limitata alla conservazione della richiesta e all’assenza di doppie ammissioni."
+      },
+      {
+        "id": "QA-SCR-07447-OPEN-QUIZ-ENROLMENT-TRANSITIONS",
+        "requirement_ids": [
+          "SCR-15"
+        ],
+        "title": "Sospensione e ripristino con un quiz aperto",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.47-dev"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_PROVIDER_REGISTRY_AND_EDITORIAL_2026-12-13.md#sospensione-e-ripristino-con-un-quiz-aperto",
+        "evidence_note": "Joomla 6.2.2, 0.74.47-dev. Lo stesso discente sintetico in V2 senza timer apre il tentativo 1/1 e salva Prima opzione. Il pannello annullamento segnala un quiz aperto e non offre conferma. La sospensione esplicita è registrata nell’audit e il quiz in frontend restituisce 403. La riattivazione esplicita recupera il medesimo tentativo 1/1 e Prima opzione ancora selezionata. Non provati salvataggio mentre sospeso, timer o ruoli ridotti. Account di prova disconnesso e bloccato, modalità d’iscrizione iniziale ripristinata e outbox vuota."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.47-dev",
-    "createdAt": "2026-12-13T22:02:22Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49169133566/artifacts/16699442910"
+    "createdAt": "2026-12-13T22:13:45Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49170370903/artifacts/16699648361"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
