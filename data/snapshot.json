@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-13T01:47:37.687151+00:00",
+  "generatedAt": "2026-12-13T01:58:50.971093+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "115946c3b454816cca77371558ff6b1da8f27077",
+  "sourceCommit": "8eee7947cdcdffc2b560bd099bf6b48e65448154",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 52.56,
@@ -165,12 +165,192 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 0,
+    "prOpen": 8,
     "issuesOpen": 24,
     "p0": 0,
     "p1": 0
   },
   "prs": [
+    {
+      "number": 1549,
+      "title": "fix: chiarisce etichette e stati di JD Learn",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1549",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-13T01:58:38Z",
+      "mergedAt": null,
+      "labels": [
+        "bug",
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "7a40d1971415387fe2f7c9f1653afa6a5100eed6",
+      "ci": {
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49053900069"
+      }
+    },
+    {
+      "number": 1555,
+      "title": "fix(tags): mostra i corsi visibili in Tagged Items di Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1555",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-13T01:57:14Z",
+      "mergedAt": null,
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "b3efe91d2fdf069f5fd2b8b37022f58a1291a5ee",
+      "ci": {
+        "status": "completed",
+        "conclusion": "cancelled",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49053787630"
+      }
+    },
+    {
+      "number": 1554,
+      "title": "Corregge disponibilità quiz, campi lezione e preflight anteprime",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1554",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-12-13T01:56:56Z",
+      "mergedAt": null,
+      "labels": [
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "acae257fa3b53123ccce4e143d7c2e62bcee3dee",
+      "ci": {
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49053761534"
+      }
+    },
+    {
+      "number": 1552,
+      "title": "fix: chiarisci anteprima degli accessi e disponibilità della bozza",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1552",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-12-13T01:56:42Z",
+      "mergedAt": null,
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "455532ac9777497399dbc89e539a5b38f5cd81c1",
+      "ci": {
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49053743622"
+      }
+    },
+    {
+      "number": 1553,
+      "title": "fix(site): chiarisce completamento e navigazione dei corsi",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1553",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-12-13T01:56:27Z",
+      "mergedAt": null,
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "1af5052e7cc18f29afaeb63f86aac9d423028c13",
+      "ci": {
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49053722139"
+      }
+    },
+    {
+      "number": 1551,
+      "title": "fix: corregge i flussi materiali, recupero attestati e anteprima cancellazione",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1551",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-12-13T01:55:58Z",
+      "mergedAt": null,
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "ef0f20ae27b584ec9e839fbfefb2643abc920a34",
+      "ci": {
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49053681765"
+      }
+    },
+    {
+      "number": 1550,
+      "title": "fix(joomla): traduce i workflow e ripristina le associazioni pubblicate",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1550",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-12-13T01:55:29Z",
+      "mergedAt": null,
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "898d07daa82f7bbd7fd440e34f2ab5ae4cbb0918",
+      "ci": {
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49053640971"
+      }
+    },
+    {
+      "number": 1548,
+      "title": "fix: correggi i falsi allarmi della diagnostica",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1548",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-12-13T01:53:39Z",
+      "mergedAt": null,
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "cafaa7abf889e673e601db7b38257bc3f876fc7b",
+      "ci": {
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49053482717"
+      }
+    },
+    {
+      "number": 1547,
+      "title": "docs(qa): registra la chiusura della sessione di collaudo",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1547",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-13T01:58:33Z",
+      "mergedAt": "2026-12-13T01:58:31Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "7542159c5fb22fd202e26b52489038832a013af0",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49053222466"
+      }
+    },
     {
       "number": 1544,
       "title": "docs(qa): registra l’accettazione del ciclo editoriale",
@@ -246,9 +426,9 @@
       "milestone": "1.0.0",
       "headSha": "8ba8eba6e25bd4183191edcb5bad034e8faca419",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49049140664"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -266,9 +446,9 @@
       "milestone": "1.0.0",
       "headSha": "7b233c7f0bd91f263c36b2d4872c938f59172877",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49048186304"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -286,9 +466,9 @@
       "milestone": "1.0.0",
       "headSha": "ce40528c2301a8f3e8e88683a9e7d270d801ef6a",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49047558789"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -306,9 +486,9 @@
       "milestone": "1.0.0",
       "headSha": "b9f556aa58d0e229d349f385433b8504aab73c69",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49047306140"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -326,9 +506,9 @@
       "milestone": "1.0.0",
       "headSha": "80d1540905d293ae7917f9cf095ead873656696d",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49045856667"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -346,9 +526,9 @@
       "milestone": "1.0.0",
       "headSha": "3a35717e840b3b76359ca27f4d3653ad3c5066cf",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49045107179"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -366,9 +546,9 @@
       "milestone": "1.0.0",
       "headSha": "158e067cb90320c33e3bb8b2cc3d270212a4ab19",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49043992264"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -386,9 +566,9 @@
       "milestone": "1.0.0",
       "headSha": "a18020b2b69f0263c32a03d6a3938a61cc07bebd",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49042057408"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1721,26 +1901,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "5be849ac8ba362de701d1f18e3e0398384a4e646",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1436,
-      "title": "Registra il collaudo del quiz senza timer e collega le issue",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1436",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-11T19:00:08Z",
-      "mergedAt": "2026-12-11T19:00:05Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "5309dfc2b5c65a631a9a6bd346ed502aa8ecbeca",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -6447,13 +6607,69 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#ciclo-editoriale-con-revisore-delegato-e-conservazione-delle-versioni",
         "evidence_note": "Joomla 6.2.2/JD Learn 0.74.41-dev. L’amministratore invia la bozza v3 di un corso sintetico alla revisione e le modifiche sono bloccate. Un altro account, assegnato unicamente al gruppo QA Curriculum Reviewers figlio di Manager, ha sul componente Access Administration Interface, Edit, Edit State ed Execute Transition, senza Super Users e con Delete Denied. In una nuova sessione il revisore trova la bozza In review, vede le azioni Return to draft e Approve and publish, esamina il confronto v2→v3 e conferma esplicitamente la pubblicazione. V3 risulta Published con il titolo di lezione aggiornato. Le due iscrizioni storiche conservano v1 al 100% (stessa data) e v2 allo 0%, senza assegnazioni automatiche a v3. Disconnesso e bloccato l’account QA; Joomla ha impedito l’email di creazione, nessun invio. Accettazione integrata dei 4 criteri 1.0.0: ciclo e archivio (QA-LCM-07418-COURSE-ARCHIVE, QA-LCM-07438-DELEGATED-WORKFLOW-AND-VIDEO), autorizzazione positiva del revisore e negativa dell’editor (QA-AUT-07438-WORKING-COPY-EDITOR), date facoltative (QA-AUT-07418-PUBLICATION-VERSUS-LEARNING), anteprima senza alterazione delle statistiche (QA-AUT-07441-READONLY-QUIZ-PREVIEW), copia di lavoro e confronto obsoleto (QA-AUT-07441-PUBLISH-UPDATE-COEXISTENCE, QA-AUT-07441-STALE-PUBLICATION-REVIEW). CORE-15 non chiuso: altre entità e transizioni restano separate."
+      },
+      {
+        "id": "QA-CORE-07441-TEACHER-STATE-TRANSITIONS",
+        "requirement_ids": [
+          "CORE-15",
+          "LCM-04"
+        ],
+        "title": "Stati nativi della scheda docente",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.41-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49034723496/artifacts/16642049877",
+          "pr": 1522,
+          "commit": "4dbfee801b5b332d0f4e5b229804537f9f17bb38"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#stati-nativi-della-scheda-docente",
+        "evidence_note": "Joomla 6.2.2/JD Learn 0.74.41-dev, backend en-GB. Creata una sola scheda sintetica senza account o corsi collegati, inizialmente Unpublished alla revisione 1. Dalla lista, Publish porta a Published revisione 2, Unpublish a Unpublished revisione 3, Trash a Trashed revisione 4. Dal Cestino, apertura della stessa scheda e salvataggio dello stato Unpublished la ripristinano come non pubblicata, revisione 5, stesso identificativo e zero corsi associati. Poi pubblicato di nuovo il docente e associato a una sola bozza di corso sintetico; la lista indica un corso collegato. Cestinato, l’eliminazione definitiva è rifiutata con 403 Cannot delete this teacher: the profile is assigned to courses or referenced by frozen teaching versions. All records have been preserved. La riga resta cestinata alla stessa revisione 7, con un corso; riportata a Unpublished, revisione 8, mantiene il corso collegato. Successivamente pubblicata la versione 1 del corso sintetico mentre il docente era assegnato; rimossa l’assegnazione corrente dall’editor, il conteggio torna a zero. Cestinato di nuovo il docente (revisione 10), il tentativo di eliminazione definitiva viene ancora rifiutato con lo stesso avviso. La riga a zero corsi correnti rimane alla stessa revisione e il programma del corso resta Version 1 Published con due moduli e tre lezioni. Ripristino del profilo come Unpublished, revisione 11, zero corsi correnti. Nessuna eliminazione definitiva o invio. Alla creazione e al ripristino l’avviso di conferma dice Course saved. anziché riferirsi al docente (#1545). Esito parziale CORE-15/LCM-04: restano integrità dopo upgrade e altre configurazioni di workflow."
+      },
+      {
+        "id": "QA-CORE-07441-PATHWAY-EDITORIAL-STATES",
+        "requirement_ids": [
+          "CORE-15",
+          "LCM-03"
+        ],
+        "title": "Stati editoriali del percorso con il corso associato",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.41-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49034723496/artifacts/16642049877",
+          "pr": 1522,
+          "commit": "4dbfee801b5b332d0f4e5b229804537f9f17bb38"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#stati-editoriali-del-percorso-con-il-corso-associato",
+        "evidence_note": "Joomla 6.2.2/JD Learn 0.74.41-dev, backend en-GB. Percorso sintetico inizialmente Unpublished in revisione 9, con un corso associato: Publish passa a Published (10), Archive a Archived (11). Riaprendo l’editor, il corso è ancora selezionato. Impostato Unpublished e salvato: stessa riga alla revisione 12. Il registro del corso associato mostra v3 pubblicata e le due iscrizioni storiche immutate (v1 100% con data invariata, v2 allo 0%); nessuna iscrizione nuova. Nel pannello nativo Course: Categories, una categoria nuova senza corsi è stata creata non pubblicata, pubblicata e di nuovo non pubblicata dai controlli di riga; Archive ha mostrato Category archived e lo stato Archived nell’editor. Riportata a Unpublished conservando identificativo e contatori a zero. Nessun invio o eliminazione. Esito parziale CORE-15/LCM-03: restano le ulteriori configurazioni di workflow e, per LCM-03, l’upgrade effettivo."
+      },
+      {
+        "id": "QA-CORE-07441-CUSTOM-NATIVE-PUBLISH-TRANSITION",
+        "requirement_ids": [
+          "CORE-15"
+        ],
+        "title": "Transizione personalizzata nel workflow nativo Joomla",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.41-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49034723496/artifacts/16642049877",
+          "pr": 1522,
+          "commit": "4dbfee801b5b332d0f4e5b229804537f9f17bb38"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#transizione-personalizzata-nel-workflow-nativo-joomla",
+        "evidence_note": "Joomla 6.2.2/JD Learn 0.74.41-dev, backend en-GB. In Workflows Joomla per i corsi JD Learn il workflow predefinito è abilitato, con quattro fasi e nove transizioni. Alcune fasi e transizioni native mostrano le chiavi lingua (#1546). Aggiunta una sola transizione sintetica dalla fase Draft a Published, con azione Publishing State Published e notifiche esplicitamente No. Il programma di una copia di corso sintetica in v1 Draft mostra la transizione col nome impostato; eseguendola si ottiene successo, corso pubblicato e Version 1 Published. Poi disattivata la sola transizione sintetica verificando il comando Enable, e tolta dal catalogo la copia con Unpublish senza riscrivere la versione pubblicata. Nessun invio o accodamento. Verifica ACL: dopo aver riabilitato la transizione sintetica, è stato negato Execute Transition al solo gruppo sintetico dei revisori. Sul programma di una seconda copia in v1 Draft, l’amministratore vede la transizione personalizzata; il revisore non superutente non la vede, ma vede ancora Approve and publish e Send for review. La seconda copia resta v1 Draft, senza mutazioni. Il revisore è uscito dalla sessione. Il rifiuto è stato verificato dalla toolbar; non è stata tentata l’esecuzione diretta. La disattivazione finale dell’utenza e della transizione non è stata verificata."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.41-dev",
-    "createdAt": "2026-12-13T01:42:53Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49052027125/artifacts/16650086044"
+    "createdAt": "2026-12-13T01:56:44Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49053222466/artifacts/16650248454"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
