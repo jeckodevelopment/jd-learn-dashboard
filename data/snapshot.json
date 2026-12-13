@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-13T03:41:26.692952+00:00",
+  "generatedAt": "2026-12-13T14:21:43.175250+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "f4b29593d98f76871e57b9e42bde79a49d351ecb",
+  "sourceCommit": "5b3299082a0e594625a5f37edcd616d3f69efd26",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 52.56,
   "manualAcceptance": {
     "requirements_with_recorded_result": 123,
     "requirements_not_run": 111,
-    "requirements_partial": 82,
-    "requirements_passed": 40,
+    "requirements_partial": 81,
+    "requirements_passed": 41,
     "requirements_failed": 1,
     "coverage_percent": 52.56,
-    "fully_accepted_percent": 17.09
+    "fully_accepted_percent": 17.52
   },
   "macroareas": [
     {
@@ -27,7 +27,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 74.42,
-      "manual_fully_accepted_percent": 37.21,
+      "manual_fully_accepted_percent": 39.53,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -171,6 +171,26 @@
     "p1": 0
   },
   "prs": [
+    {
+      "number": 1556,
+      "title": "docs(qa): accettazione UI-13 della dashboard studente",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1556",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-13T14:21:24Z",
+      "mergedAt": "2026-12-13T14:21:22Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "fa5b47cf198da34a3c4528bfc8bbd2ee74a8d2ac",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49119323554"
+      }
+    },
     {
       "number": 1554,
       "title": "Corregge disponibilità quiz, campi lezione e preflight anteprime",
@@ -1726,32 +1746,12 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1447,
-      "title": "docs(qa): registra il collaudo di archivio con quiz aperto",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1447",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-11T22:26:11Z",
-      "mergedAt": "2026-12-11T22:26:09Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "a149d8c74bc67fedc3aa95eeabd25c8293a0f8dd",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [],
   "manualQa": {
     "schema": 1,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "cases": [
       {
         "id": "QA-CERT-EXISTING-PDF-001",
@@ -6246,13 +6246,31 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#transizione-personalizzata-nel-workflow-nativo-joomla",
         "evidence_note": "Joomla 6.2.2/JD Learn 0.74.41-dev, backend en-GB. In Workflows Joomla per i corsi JD Learn il workflow predefinito è abilitato, con quattro fasi e nove transizioni. Alcune fasi e transizioni native mostrano le chiavi lingua (#1546). Aggiunta una sola transizione sintetica dalla fase Draft a Published, con azione Publishing State Published e notifiche esplicitamente No. Il programma di una copia di corso sintetica in v1 Draft mostra la transizione col nome impostato; eseguendola si ottiene successo, corso pubblicato e Version 1 Published. Poi disattivata la sola transizione sintetica verificando il comando Enable, e tolta dal catalogo la copia con Unpublish senza riscrivere la versione pubblicata. Nessun invio o accodamento. Verifica ACL: dopo aver riabilitato la transizione sintetica, è stato negato Execute Transition al solo gruppo sintetico dei revisori. Sul programma di una seconda copia in v1 Draft, l’amministratore vede la transizione personalizzata; il revisore non superutente non la vede, ma vede ancora Approve and publish e Send for review. La seconda copia resta v1 Draft, senza mutazioni. Il revisore è uscito dalla sessione. Il rifiuto è stato verificato dalla toolbar; non è stata tentata l’esecuzione diretta. La disattivazione finale dell’utenza e della transizione non è stata verificata."
+      },
+      {
+        "id": "QA-UI-07441-DASHBOARD-MENU-UPCOMING-FULL",
+        "requirement_ids": [
+          "UI-13"
+        ],
+        "title": "Accettazione UI-13: menu e anteprima da iniziare",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.41-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49061832406/artifacts/16654074355",
+          "pr": 1554,
+          "commit": "58e4dc7f90a8cc5b1a1fc535c2dfd7bf5badcf4e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#accettazione-ui-13-menu-e-anteprima-da-iniziare",
+        "evidence_note": "AC-140; Joomla 6.2.2, Cassiopeia en-GB, candidata 0.74.41-dev. Pubblicati due corsi sintetici con lezioni testuali obbligatorie e due voci Joomla distinte: My learning e JD Learn course catalogue. La dashboard usa il titolo personalizzato della prima voce e collega il catalogo alla seconda. Discente Registered senza iscrizioni: 0 in tutti e quattro i contatori e messaggio vuoto. Avviato il corso A, quindi assegnato manualmente il corso B senza aprirlo: 1 In progress, 1 Not started, 0 Completed, 0 attestati. Ripresa con titolo della lezione A; anteprima Not started del solo corso B, Start apre la sua lezione al 0%. Tornando in dashboard il corso B è l’ultima attività e Resume riapre la stessa lezione. Completata la lezione B, il corso va al 100%, il contatore Completed sale a 1 e il filtro restituisce soltanto B. My certificates apre l’elenco correttamente vuoto. Invio posta Joomla disabilitato. La prova chiude i due residui del precedente verbale QA-UI-07438-DASHBOARD-COUNTERS-RESUME, che documenta anche filtri, anteprima attestati popolata, dati isolati per account, revoca e layout a 420 px."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.41-dev",
-    "createdAt": "2026-12-13T03:36:36Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49061832406/artifacts/16654074355"
+    "createdAt": "2026-12-13T14:14:46Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49119323554/artifacts/16678721452"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
