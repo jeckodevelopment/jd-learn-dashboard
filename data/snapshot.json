@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-13T00:56:31.709924+00:00",
+  "generatedAt": "2026-12-13T01:03:24.461834+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "76b0dee0f994247e938501e542ee84c6668fc4e1",
+  "sourceCommit": "32ea929cbba054dd1b3d3f28d2cd4eb3ebb59867",
   "progress": 100,
   "developmentProgress": 100,
   "manualAcceptanceProgress": 52.56,
@@ -165,7 +165,7 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 1,
+    "prOpen": 0,
     "issuesOpen": 22,
     "p0": 0,
     "p1": 0
@@ -175,10 +175,10 @@
       "number": 1540,
       "title": "docs(qa): registra il ripristino delegato dei percorsi",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1540",
-      "status": "open",
+      "status": "merged",
       "draft": false,
-      "updated": "2026-12-13T00:54:27Z",
-      "mergedAt": null,
+      "updated": "2026-12-13T01:02:59Z",
+      "mergedAt": "2026-12-13T01:02:58Z",
       "labels": [
         "documentation",
         "P2"
@@ -186,8 +186,8 @@
       "milestone": "1.0.0",
       "headSha": "7b233c7f0bd91f263c36b2d4872c938f59172877",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
+        "status": "completed",
+        "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49048186304"
       }
     },
@@ -1741,26 +1741,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "0322fc1a8a156dff69573e05cad3e179a0a256b4",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1416,
-      "title": "Accetta SCR-04 e PRO-03 nel collaudo Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1416",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-11T16:40:17Z",
-      "mergedAt": "2026-12-11T16:40:13Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "f17e7549ba0f153fcc21bd24f8d04cf799cb78a1",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -6335,13 +6315,31 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#annullamento-della-revisione-e-guida-contestuale",
         "evidence_note": "Joomla 6.2.2/JD Learn 0.74.41-dev, backend en-GB. Aperta una copia v2 del corso sintetico già pubblicato, rinominata una lezione facoltativa, poi aperta la schermata Review programme update. L’anteprima distingue v1 e v2, conta una sola iscrizione esistente che resta su v1 e non ne mostra l’identità. Help apre la guida Publication review; il pulsante nel documento apre il manuale amministrativo al capitolo omonimo. Con Cancel, v2 resta Draft con il titolo modificato, v1 resta Published con il titolo originario e il registro conferma la stessa iscrizione v1, Active e Completed 100%. Nessuna conferma di pubblicazione o invio. Esito parziale: non provati altri ruoli, revisione divenuta obsoleta, la guida in italiano, accessibilità con lettore di schermo e aggiornamento."
+      },
+      {
+        "id": "QA-LCM-07441-PATHWAY-DELEGATED-RESTORE",
+        "requirement_ids": [
+          "LCM-03"
+        ],
+        "title": "Ripristino di un percorso con operatore senza diritto di eliminazione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.41-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49034723496/artifacts/16642049877",
+          "pr": 1522,
+          "commit": "4dbfee801b5b332d0f4e5b229804537f9f17bb38"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#ripristino-di-un-percorso-con-operatore-delegato",
+        "evidence_note": "Joomla 6.2.2/JD Learn 0.74.41-dev. Gruppo sintetico figlio di Manager, solo gruppo assegnato al profilo di prova; su JD Learn, Access Administration Interface, Manage pathways ed Edit State Allowed, Delete Denied. L’amministratore cestina il percorso sintetico con un corso associato. Entrando in backend con l’account delegato, il percorso è visibile nel Cestino in revisione 8; la toolbar offre Restore e non espone Delete. Usando Restore, il percorso lascia il Cestino e risulta Unpublished in revisione 9, non Published. Logout e successivo blocco dell’account verificati come amministratore. Joomla ha esplicitamente impedito l’email di creazione; nessuna notifica inviata. Esito parziale LCM-03: resta l’integrità dopo un aggiornamento effettivo del pacchetto."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.41-dev",
-    "createdAt": "2026-12-13T00:55:35Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49047558789/artifacts/16648351763"
+    "createdAt": "2026-12-13T01:02:33Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49048186304/artifacts/16648019091"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

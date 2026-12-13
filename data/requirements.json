@@ -2713,7 +2713,7 @@
     "manual": "Parziale",
     "prs": "575;576;577;881;883;885;887;955;956;1461",
     "todo": "Nessuno nel contratto core/FK: archiviazione, cestinazione, ripristino, purga condizionata e blocco FK di terze parti implementati. Nessuna garanzia per riferimenti senza FK.",
-    "tests": "Da collaudare: purga singola effettiva di un percorso vuoto, blocco su dipendenze dichiarate, ruoli e integrità dopo upgrade. Verificato il rollback del lotto con un elemento cestinato dopo la selezione.",
+    "tests": "Verificati ripristino massivo, rollback del lotto, eliminazione definitiva di un percorso vuoto, blocco con corso associato e ripristino con operatore delegato privo di Delete. Resta l’integrità dei dati dopo un aggiornamento effettivo.",
     "criteria": "Percorsi: archiviazione, cestinazione/ripristino ed eliminazione condizionata senza alterare corsi aggregati; storico preservato"
   },
   {
