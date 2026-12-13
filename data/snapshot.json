@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-13T21:00:33.883995+00:00",
+  "generatedAt": "2026-12-13T21:19:59.657816+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "90a352a55d3ac00e0b224d0747e072df811f90d4",
+  "sourceCommit": "9719cbb066ca85b8eaa33c527e67bf93757f00e5",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 58.55,
@@ -171,6 +171,26 @@
     "p1": 5
   },
   "prs": [
+    {
+      "number": 1590,
+      "title": "fix(teacher): ripristinare lo storico editoriale dalla finestra Versioni",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1590",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-13T21:19:42Z",
+      "mergedAt": "2026-12-13T21:19:39Z",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "b6144af5419a8a25decf3a9800139dc16a381344",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49164191914"
+      }
+    },
     {
       "number": 1589,
       "title": "docs(qa): registra i collaudi Joomla su lifecycle, permessi e diagnostica",
@@ -346,9 +366,9 @@
       "milestone": "1.0.0",
       "headSha": "ec558680513bd42895d01383228ef1f0aa579a51",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49135362051"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1743,28 +1763,21 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1472,
-      "title": "Invia l’opt-in di preassegnazione dal checkbox Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1472",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-12T08:57:28Z",
-      "mergedAt": "2026-12-12T08:57:25Z",
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "c10f9ba960f809de9d12545c031791ba5826757b",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1591,
+      "title": "[CORE-16] Il ripristino da Versioni di un percorso restituisce JERROR_LAYOUT_PAGE_NOT_FOUND",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1591",
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-13T21:13:01Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1586,
       "title": "Aula: distinguere video bloccato dal sito da consenso mancante",
@@ -1788,18 +1801,6 @@
         "P1"
       ],
       "updated": "2026-12-13T20:50:48Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1567,
-      "title": "[CORE-16] Il ripristino di una revisione docente da Versions restituisce 500",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1567",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-13T20:40:03Z",
       "milestone": "1.0.0"
     },
     {
@@ -7553,9 +7554,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.74.44-dev",
-    "createdAt": "2026-12-13T20:58:06Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49162285670/artifacts/16696442225"
+    "name": "JD-Learn-0.74.45-dev",
+    "createdAt": "2026-12-13T21:17:19Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49164191914/artifacts/16696734559"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
