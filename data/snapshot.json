@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-13T21:52:09.453329+00:00",
+  "generatedAt": "2026-12-13T22:03:43.242852+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "7ab305f463e71403709c8ce0fd1081f4346e08b7",
+  "sourceCommit": "dea1e4ffaecf8dbf82a6452cb55048242c0d4e4a",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 58.55,
@@ -168,9 +168,29 @@
     "prOpen": 0,
     "issuesOpen": 7,
     "p0": 0,
-    "p1": 4
+    "p1": 3
   },
   "prs": [
+    {
+      "number": 1593,
+      "title": "fix(enrollment): rispettare la fine formativa per i nuovi ingressi",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1593",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-13T22:03:20Z",
+      "mergedAt": "2026-12-13T22:03:18Z",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "fb3bd6e253b5bdf07d50a4c5d7195e6ff137f0f4",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49169133566"
+      }
+    },
     {
       "number": 1592,
       "title": "fix(video): distinguere il blocco del sito dal consenso mancante",
@@ -346,9 +366,9 @@
       "milestone": "1.0.0",
       "headSha": "5a694373849c0bf8fb8a0c574c4dd7078e281f77",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49142718477"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1745,28 +1765,21 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1474,
-      "title": "Spiega i prerequisiti MP4 nell’editor della lezione",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1474",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-12T10:04:03Z",
-      "mergedAt": "2026-12-12T10:04:01Z",
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "e0535f33dcf8e8788724b1cf09d4aef0897506b8",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1594,
+      "title": "[ISC-02] Il pannello propone una sospensione dopo l’annullamento terminale dell’iscrizione",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1594",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-13T21:53:36Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1591,
       "title": "[CORE-16] Il ripristino da Versioni di un percorso restituisce JERROR_LAYOUT_PAGE_NOT_FOUND",
@@ -1777,18 +1790,6 @@
         "P1"
       ],
       "updated": "2026-12-13T21:13:01Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1588,
-      "title": "Una nuova iscrizione automatica è ancora possibile dopo la fine didattica",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1588",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-13T20:50:48Z",
       "milestone": "1.0.0"
     },
     {
@@ -7542,9 +7543,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.74.46-dev",
-    "createdAt": "2026-12-13T21:34:10Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49165935466/artifacts/16698650239"
+    "name": "JD-Learn-0.74.47-dev",
+    "createdAt": "2026-12-13T22:02:22Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49169133566/artifacts/16699442910"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

@@ -786,7 +786,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Parziale",
-    "prs": "202;718;1309;1475;1585",
+    "prs": "202;718;1309;1475;1585;1593",
     "todo": "Nessuno dei due criteri tecnici JOO-04; eventuali bug emersi dai collaudi saranno tracciati separatamente.",
     "tests": "CLI nativa, Lazy Scheduler ed esecuzione manuale della scadenza quiz verificate. Recupero attestati CLI provato con PDF integro, mancante e rigenerazione completa, anche alla ripetizione. Restano cron del provider, routine di pulizia/posta e condizioni di ritardo pertinenti.",
     "criteria": "Attività pianificate per notifiche, scadenze e pulizie, con diagnostica dell'ultima esecuzione. Le autorizzazioni e le scadenze sono comunque controllate al momento dell'accesso: un task in ritardo non deve lasciare aperto un corso scaduto"
@@ -1325,7 +1325,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Parziale",
-    "prs": "13;1275",
+    "prs": "13;1275;1593",
     "todo": "Nessuno nel perimetro software 1.0.0; CI candidata e collaudo manuale distinti.",
     "tests": "AC-51/59: distinti revoca, corso sospeso, fine edizione, fine pubblicazione e timer; restano finestre di iscrizione/lezione, verifica delle combinazioni e riscontri IT/EN. Nessuna accettazione integrale.",
     "criteria": "Revoca dell'accesso, indisponibilità del corso, scadenza formativa e timer quiz hanno cause e messaggi diversi. La revoca di autorizzazione prevale sull'invio di nuove risposte; una chiusura automatica sulle risposte già autorizzate segue ISC-07"
