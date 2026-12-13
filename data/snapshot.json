@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-13T16:36:26.298531+00:00",
+  "generatedAt": "2026-12-13T16:47:16.645201+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "5c0acf78f47d369c367b7ed20faa9b19ebf43977",
+  "sourceCommit": "1fa9d5283dd412c5397b12b9b0a9a21bc20cdd80",
   "progress": 100.0,
   "developmentProgress": 100.0,
-  "manualAcceptanceProgress": 53.42,
+  "manualAcceptanceProgress": 53.85,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 125,
-    "requirements_not_run": 109,
-    "requirements_partial": 68,
+    "requirements_with_recorded_result": 126,
+    "requirements_not_run": 108,
+    "requirements_partial": 69,
     "requirements_passed": 56,
     "requirements_failed": 1,
-    "coverage_percent": 53.42,
+    "coverage_percent": 53.85,
     "fully_accepted_percent": 23.93
   },
   "macroareas": [
@@ -58,7 +58,7 @@
       "software_missing_criteria": 0,
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 4,
-      "manual_acceptance_coverage_percent": 78.95,
+      "manual_acceptance_coverage_percent": 84.21,
       "manual_fully_accepted_percent": 36.84,
       "missing_criteria": 0,
       "unverifiable_criteria": 4,
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 6,
+    "issuesOpen": 7,
     "p0": 0,
     "p1": 3
   },
   "prs": [
+    {
+      "number": 1576,
+      "title": "docs(qa): ricollaudi preferenze, area personale e campi Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1576",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-13T16:46:53Z",
+      "mergedAt": "2026-12-13T16:46:50Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "ec558680513bd42895d01383228ef1f0aa579a51",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49135362051"
+      }
+    },
     {
       "number": 1574,
       "title": "docs(qa): registra ricollaudi aula, timer e categorie Joomla",
@@ -406,9 +426,9 @@
       "milestone": "1.0.0",
       "headSha": "65e449a12848c4f5a7cab8e1be87f8379aef6ca8",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49121064650"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1734,28 +1754,20 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1463,
-      "title": "fix(certificates): mantiene un solo selettore per corso",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1463",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-12T02:57:41Z",
-      "mergedAt": "2026-12-12T02:57:38Z",
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "c6f0413aadcfbadd3a1e7066dc693915344ce2c0",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1575,
+      "title": "Collaudo 1.0.0: verificare feed e changelog nel gestore aggiornamenti Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1575",
+      "priority": "P2",
+      "labels": [
+        "P2"
+      ],
+      "updated": "2026-12-13T16:36:27Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1573,
       "title": "[LCM-04] «Unpublish» del docente apre il filtro Cestino",
@@ -7057,13 +7069,86 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#associazione-nativa-joomla-di-categorie-it-ed-en",
         "evidence_note": "Joomla 6.2.2, candidata 0.74.41-dev. In com_categories, nel contesto nativo delle categorie corso JD Learn, create due categorie sintetiche pubbliche e pubblicate, assegnate rispettivamente a it-IT ed en-GB. Dalla scheda Associations della categoria italiana, il selettore per l’inglese consente il risultato nella lingua prevista e la scelta viene salvata. Riaprendo Associations dalla categoria inglese compare la categoria italiana originaria; la lista Joomla mostra reciprocamente le associazioni it-IT ed en-GB. Create poi due voci menu pubbliche native Course Category, collegate alle rispettive categorie e associate tra le due lingue. Lo switcher standard Joomla porta dalla categoria inglese alla propria voce italiana e ritorna alla voce inglese, con URL SEF e titoli corretti. Impostando a Registered solo la categoria italiana, con voce menu ancora Public, la pagina inglese continua a offrire il link, ma in italiano Joomla risponde 404 senza mostrare la categoria. Ripristinando categoria Public, il link riapre il titolo italiano corretto. Il passaggio da menu pubblico a categoria privata è osservato, non giudicato come filtro riuscito; non provati selettore frontend e conservazione dello storico. CORE-07 resta parziale."
+      },
+      {
+        "id": "QA-UI-07441-PREFERENCES-KEYBOARD-VALIDATION",
+        "requirement_ids": [
+          "UI-16"
+        ],
+        "title": "Preferenze: ordine da tastiera e validazione del consenso",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.41-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49061832406/artifacts/16654074355",
+          "pr": 1554,
+          "commit": "58e4dc7f90a8cc5b1a1fc535c2dfd7bf5badcf4e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#ricollaudi-delle-preferenze-e-dellarea-personale",
+        "evidence_note": "Joomla 6.2.2, candidata 0.74.41-dev, dati sintetici. Il discente autenticato nel gruppo Registered apre la voce di menu nativa per le preferenze: il titolo della voce coincide con H1 e il modulo è su una colonna. Gli annunci facoltativi sono distinti dai messaggi operativi; la casella ha un’etichetta accessibile e l’ordine di tabulazione va dalla casella a Request subscription. Con la casella non selezionata, premendo Invio su Request subscription il browser resta sulla pagina, indica il campo obbligatorio (valueMissing) e sposta il focus sulla casella senza inviare il modulo. La selezione da tastiera, seguita da navigazione e ricarica senza invio, non persiste. Non eseguito l’invio con casella selezionata né il flusso di conferma della sottoscrizione; nessuna email inviata o accodata."
+      },
+      {
+        "id": "QA-STU-07441-MY-COURSES-STATES-BLOCKS",
+        "requirement_ids": [
+          "STU-01",
+          "SCR-05"
+        ],
+        "title": "Area personale: stati, ripresa e blocchi localizzati",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.41-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49061832406/artifacts/16654074355",
+          "pr": 1554,
+          "commit": "58e4dc7f90a8cc5b1a1fc535c2dfd7bf5badcf4e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#ricollaudi-delle-preferenze-e-dellarea-personale",
+        "evidence_note": "Joomla 6.2.2, candidata 0.74.41-dev, dati sintetici. Un nuovo discente attivo nel gruppo Registered apre la voce nativa I miei corsi e vede lo stato vuoto. Dopo l’assegnazione manuale senza notifica di un corso alla versione didattica 7, vede Not started al 0% e Start. Avviando realmente il quiz, vede In progress al 0% e Resume apre il quiz corretto nella stessa aula. L’invio con risultato 1/1 porta a Completed al 100%; Review torna alla stessa versione. Verifiche svolte nelle interfacce IT ed EN. In prove distinte nella stessa sessione, la sospensione dell’iscrizione e la successiva riattivazione aggiornano la disponibilità senza alterare il 100%: quando sospesa, la riga mostra motivo e indicazione di contatto nelle lingue osservate, senza azione di accesso. Impostando temporaneamente il livello di fruizione da Registered a Super Users, la riga resta al 100% ma non offre accesso; motivo e indicazione di contattare l’amministratore sono localizzati in italiano e inglese. Tornando a Registered riappare subito Review con lo stesso 100%. La sospensione dell’erogazione del corso, distinta dalla sospensione dell’iscrizione e dal livello di fruizione, mostra Course delivery suspended / Erogazione del corso sospesa: nessuna azione Review/Rivedi, 100% invariato. Riattivando l’erogazione, l’azione torna nella stessa sessione. Con l’unico corso completato, i filtri Not started e In progress restituiscono lo stato vuoto; Completed conserva l’unica scheda al 100% con Review. Restano fuori da questa prova le altre cause di blocco e la paginazione; nessuna email inviata o accodata."
+      },
+      {
+        "id": "QA-STU-07441-MY-COURSES-FRESH-SESSION",
+        "requirement_ids": [
+          "STU-03"
+        ],
+        "title": "Area personale: storico dopo un nuovo accesso",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.41-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49061832406/artifacts/16654074355",
+          "pr": 1554,
+          "commit": "58e4dc7f90a8cc5b1a1fc535c2dfd7bf5badcf4e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#ricollaudi-delle-preferenze-e-dellarea-personale",
+        "evidence_note": "Joomla 6.2.2, candidata 0.74.41-dev, dati sintetici. Logout, quindi nuovo login dalla pagina pubblica nativa: al rientro in I miei corsi restano 100% e l’azione Review sul corso completato. Verificata una nuova sessione Joomla nello stesso browser, non la ripresa dopo un errore di rete o da un altro dispositivo. Al termine logout e blocco dell’account sintetico."
+      },
+      {
+        "id": "QA-CORE-07441-COURSE-CUSTOM-FIELD-LANGUAGE-ACCESS",
+        "requirement_ids": [
+          "CORE-10"
+        ],
+        "title": "Campi personalizzati dei corsi: lingua e visibilità",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.41-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49061832406/artifacts/16654074355",
+          "pr": 1554,
+          "commit": "58e4dc7f90a8cc5b1a1fc535c2dfd7bf5badcf4e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#ricollaudi-delle-preferenze-e-dellarea-personale",
+        "evidence_note": "Joomla 6.2.2, candidata 0.74.41-dev, dati sintetici. Nel contesto nativo Joomla dei campi personalizzati dei corsi è stato creato un campo Testo en-GB e il valore è stato salvato nell’editor di un corso sintetico inglese pubblicato. Con campo Public, la scheda pubblica del corso mostra etichetta e valore. Cambiando solo l’accesso del campo in Registered, da ospite la scheda e il titolo del corso restano visibili senza etichetta né valore; lo stesso corso mostra entrambi dopo il login di un account sintetico Registered. L’editor del corso italiano di controllo non espone la scheda Custom Fields né il campo inglese. Al termine il campo resta Registered e l’account sintetico è disconnesso e bloccato. Non inclusi gruppi di campi, altri tipi, snapshot delle lezioni o storico."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.41-dev",
-    "createdAt": "2026-12-13T16:33:58Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49134189328/artifacts/16685031780"
+    "createdAt": "2026-12-13T16:45:15Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49135362051/artifacts/16685761026"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
