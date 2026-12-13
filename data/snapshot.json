@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-13T14:58:09.512700+00:00",
+  "generatedAt": "2026-12-13T15:17:59.302633+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "7398a4bbcf4ea3c8bb0877f861d3e633c2cc7b13",
+  "sourceCommit": "2d3c9941eba4e0ed257ec842624c5d963a09f662",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 52.56,
   "manualAcceptance": {
     "requirements_with_recorded_result": 123,
     "requirements_not_run": 111,
-    "requirements_partial": 80,
-    "requirements_passed": 42,
+    "requirements_partial": 79,
+    "requirements_passed": 43,
     "requirements_failed": 1,
     "coverage_percent": 52.56,
-    "fully_accepted_percent": 17.95
+    "fully_accepted_percent": 18.38
   },
   "macroareas": [
     {
@@ -27,7 +27,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 74.42,
-      "manual_fully_accepted_percent": 41.86,
+      "manual_fully_accepted_percent": 44.19,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -166,29 +166,49 @@
   "counts": {
     "requirements": 269,
     "prOpen": 1,
-    "issuesOpen": 1,
+    "issuesOpen": 2,
     "p0": 0,
     "p1": 1
   },
   "prs": [
     {
-      "number": 1562,
-      "title": "docs(qa): accettazione SCR-02 categorie e accesso",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1562",
+      "number": 1564,
+      "title": "docs(qa): accettazione CAT-02, REP-02 e UI-09 su Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1564",
       "status": "open",
-      "draft": false,
-      "updated": "2026-12-13T14:57:14Z",
+      "draft": true,
+      "updated": "2026-12-13T15:15:39Z",
       "mergedAt": null,
       "labels": [
         "documentation",
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "39a0e3c5b2fe4f3f2686857f11aa2d1c523f0b89",
+      "headSha": "a77fda4aec9258f715fabed6b31fa671f1a320d8",
       "ci": {
         "status": "completed",
-        "conclusion": "failure",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49124594137"
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49126555005"
+      }
+    },
+    {
+      "number": 1562,
+      "title": "docs(qa): accettazione SCR-02 categorie e accesso",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1562",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-13T15:17:40Z",
+      "mergedAt": "2026-12-13T15:17:38Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "10f61f97865cdba8033dbadf26ec4160d8c75bd0",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49125916629"
       }
     },
     {
@@ -1746,29 +1766,21 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1454,
-      "title": "docs(qa): registra sospensione corso e fine pubblicazione",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1454",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-11T23:29:23Z",
-      "mergedAt": "2026-12-11T23:29:21Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "fd25a500d2cf9d5606fa76cefa907f4b38fadcc9",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1563,
+      "title": "Il preflight segnala un video non supportato, ma la stessa bozza si pubblica",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1563",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-13T15:03:04Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1558,
       "title": "AUT-05: Save Target rifiuta la modifica di un corso pubblicato nelle associazioni Joomla",
@@ -6515,13 +6527,31 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#scheda-italiana-pulsanti-stima-anteprima-e-attestato",
         "evidence_note": "AC-41/42/121/124. Joomla 6.2.2, Cassiopeia, candidata 0.74.41-dev. Su corso sintetico italiano la scheda pubblica riporta obiettivi, destinatari, prerequisiti, livello Intermedio e 73 minuti (stima). Da ospite Accedi per iniziare rientra nella stessa scheda dopo login; il discente Registered non iscritto vede Richiedi iscrizione. Dopo richiesta la scheda mostra attesa e il registro ha una riga pendente senza nuova iscrizione; dopo approvazione il registro mostra la nuova iscrizione a 0% e la scheda Inizia. Aprire senza completare porta a Riprendi; completare la lezione porta a 100% e Rivedi, con la durata sempre etichettata come stima. La V1 annuncia che non prevede attestato; la V2, pubblicata dopo conferma per sole nuove iscrizioni, annuncia l’attestato e apre una lezione testuale come Anteprima pubblica in sola consultazione, senza pulsante di completamento. Il caso con video obbligatorio e soglia positiva non è stato pubblicato: il preflight bloccava l’assetto del provider/consenso della temporanea. Ripristinati plugin e consenso, discente disconnesso e bloccato. Tutte le notifiche del corso disattivate prima della richiesta: la coda non ha aggiunto notifiche del flusso. Nell’outbox erano presenti quattro record sintetici pendenti precedenti, tutti con zero tentativi; task di invio disabilitato, nessuna email inviata."
+      },
+      {
+        "id": "QA-SCR-07441-CATEGORY-ACCESS-DELEGATION-FULL",
+        "requirement_ids": [
+          "SCR-02"
+        ],
+        "title": "Accettazione SCR-02: categoria, fruizione e delega",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.41-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49061832406/artifacts/16654074355",
+          "pr": 1554,
+          "commit": "58e4dc7f90a8cc5b1a1fc535c2dfd7bf5badcf4e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#accettazione-scr-02-categoria-fruizione-e-delega",
+        "evidence_note": "AC-60/85. Joomla 6.2.2, Cassiopeia, candidata 0.74.41-dev. Categoria pubblica e scheda pubblica: un corso resta elencato quando il livello per la fruizione passa da Registered a Special. Il discente Registered già iscritto vede il corso e la sola anteprima autorizzata, ma non trova accesso all’aula o azioni Inizia/Riprendi/Rivedi; il frontend indica il livello richiesto. Ripristinando Registered torna Rivedi, con la stessa iscrizione alla V1 al 100% nel registro. Backend: un Manager sintetico con accesso al componente, Edit ed Edit State, ma Delete negato, apre le categorie, modifica e ripristina il titolo di una categoria con due corsi senza cambiarne il conteggio. Sul filtro Trashed la categoria vuota è visibile e il delegato può ripubblicarla, ma non dispone di Empty Trash o Delete. Al termine ripristinati i permessi iniziali e disconnessi e bloccati gli account sintetici. Integrato con QA-SCR-07418-CATEGORY-HIERARCHY (titolo, descrizione, gerarchia e assenza di titoli/conteggi delle figlie riservate) e QA-SCR-07418-CATEGORY-REASSIGN (riepilogo dipendenze, conteggi diretti/discendenti, blocco con riferimenti, ricollocazione e purga vuota da ruolo autorizzato)."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.41-dev",
-    "createdAt": "2026-12-13T14:56:33Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49123753632/artifacts/16680630981"
+    "createdAt": "2026-12-13T15:17:16Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49125916629/artifacts/16680888348"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
