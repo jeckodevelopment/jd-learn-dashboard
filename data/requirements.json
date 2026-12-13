@@ -18,7 +18,7 @@
     "manual": "Parziale",
     "prs": "162;207;468;500;522;686;738;893;895;1465;1553",
     "todo": "Nessuno nel perimetro software core CAT-02 della release 1.0.0: 5/5 criteri implemented. Restano solo verifiche di accettazione Joomla e integrazioni non incluse o non verificabili.",
-    "tests": "Completare AC-41/42/121/124 nel perimetro core; verificato ritorno dal login con livello didattico negato e nessuna iscrizione; da correggere e ricollaudare la soglia senza video obbligatori (#1503).",
+    "tests": "La soglia video non compare sul corso senza video obbligatori (#1503, ricollaudo positivo). Completare AC-41/42/121/124 nel perimetro core, incluso il ramo con video obbligatorio e gli altri stati scheda.",
     "criteria": "Scheda e azioni di accesso/avvio/ripresa, docenti e programma non quiz."
   },
   {
@@ -95,7 +95,7 @@
     "manual": "Fallita",
     "prs": "15;192;1550",
     "todo": "Nessuno nel modello di traduzioni con iscrizioni separate.",
-    "tests": "AC-20/48: l’editor associazioni Joomla nega la modifica per corsi JD Learn (#1493). Ricollaudare associazione bilingue e iscrizioni/progressi separati dopo correzione. Restano categorie associate, combinazioni di visibilità e destinazioni non applicabili, e conservazione di versioni, iscrizioni e progressi con studenti già iscritti. L’editor affiancato nativo dei corsi pubblicati resta tracciato in #1493.",
+    "tests": "AC-20/48: l’editor Joomla ora apre i due corsi e Save Reference conserva l’associazione con link frontend funzionante. Resta bloccato Save Target sul corso pubblicato (#1558); descrizione invariata, iscrizione e 100% conservati. Restano categorie associate, combinazioni di visibilità, destinazioni non applicabili e collaudo integrale delle iscrizioni/progressi separati.",
     "criteria": "Lingue.  Interfaccia traducibile e contenuti con lingua assegnata. Nella prima versione le traduzioni dei corsi hanno iscrizioni distinte; la condivisione dei progressi tra traduzioni è un'opzione futura da progettare"
   },
   {
@@ -2919,10 +2919,10 @@
     "area": "UI",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "1320;1553",
     "todo": "Nessuno nel perimetro software approvato del candidato; CI richiesta prima del merge.",
-    "tests": "AC-151: foto, persistenza, anteprima dopo la riapertura, testo semplice e messaggi corretti verificati in Cassiopeia desktop. Resta il collaudo con viewport stretto.",
+    "tests": "Nessuna per AC-151 nel perimetro 1.0.0; foto, feedback e salvataggio Cassiopeia a 390 px, persistenza, validazione e diritti del titolare verificati.",
     "criteria": "Modifica profilo docente. Form Joomla per nome pubblico/biografia e foto se autorizzata. Anteprima, valida/salva/annulla e feedback contestuali. Accesso limitato al profilo autorizzato; sanitizzazione e nessuna gestione account/corsi."
   },
   {

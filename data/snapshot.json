@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-13T14:32:13.348173+00:00",
+  "generatedAt": "2026-12-13T14:41:56.361167+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "a9642e6b67f803cc7fbb242619b0d5fff3090a6c",
+  "sourceCommit": "fce9ea455c44d11d577c3be628cdb0873910c3f1",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 52.56,
   "manualAcceptance": {
     "requirements_with_recorded_result": 123,
     "requirements_not_run": 111,
-    "requirements_partial": 81,
-    "requirements_passed": 41,
+    "requirements_partial": 80,
+    "requirements_passed": 42,
     "requirements_failed": 1,
     "coverage_percent": 52.56,
-    "fully_accepted_percent": 17.52
+    "fully_accepted_percent": 17.95
   },
   "macroareas": [
     {
@@ -27,7 +27,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 74.42,
-      "manual_fully_accepted_percent": 39.53,
+      "manual_fully_accepted_percent": 41.86,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -171,6 +171,26 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1559,
+      "title": "docs(qa): accettazione UI-24 e ricollaudi multilingue e quiz",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1559",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-13T14:41:34Z",
+      "mergedAt": "2026-12-13T14:41:31Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "5469c121570e400d80af9ad801de730150818a95",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49122107389"
+      }
+    },
     {
       "number": 1557,
       "title": "docs(qa): registra i riscontri su profilo docente e tag nativi",
@@ -1726,26 +1746,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1449,
-      "title": "docs(qa): registra catalogo percorsi senza copertina",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1449",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-11T22:53:11Z",
-      "mergedAt": "2026-12-11T22:53:08Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "60553765ca2b657d23ec284afc18b4f4c0bea227",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1758,7 +1758,7 @@
         "bug",
         "P1"
       ],
-      "updated": "2026-12-13T14:28:44Z",
+      "updated": "2026-12-13T14:38:03Z",
       "milestone": "1.0.0"
     }
   ],
@@ -6313,13 +6313,139 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#tagged-items-nativi-scheda-pubblica-e-categoria-riservata",
         "evidence_note": "AC-19/64. Joomla 6.2.2, Cassiopeia en-GB, candidata 0.74.41-dev. Creato un tag Joomla pubblico, associato a un solo corso pubblicato. Una voce nativa Tags > Tagged Items con quel tag mostra a un ospite il corso associato, non il secondo corso senza tag. Il link apre la scheda pubblica e propone Sign in to start: il tag non rende fruibile l’aula Registered. Portando la categoria dei corsi da Public a Registered, la stessa pagina tag per l’ospite mostra No matching items were found; ripristinando Public, il corso riappare. Esito positivo del ricollaudo della segnalazione #1479; questa prova non copre upgrade, isolamento per lingua, duplicazione e cancellazione del tag."
+      },
+      {
+        "id": "QA-AUT-07441-NATIVE-SAVE-TARGET-RETEST",
+        "requirement_ids": [
+          "AUT-05"
+        ],
+        "title": "Associazioni Joomla: salvataggio del target pubblicato",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.41-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49061832406/artifacts/16654074355",
+          "pr": 1554,
+          "commit": "58e4dc7f90a8cc5b1a1fc535c2dfd7bf5badcf4e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#associazioni-joomla-salvataggio-del-target-pubblicato",
+        "evidence_note": "AC-20/48. Joomla 6.2.2, lingua contenuto EN e IT, Super User, due corsi pubblicati. In Multilingual Associations l’editor affiancato apre il corso inglese e seleziona il corso italiano pubblicato. Save Target rifiuta la variazione della descrizione breve con «Invalid course translation» sia prima sia dopo Save Reference. Alla riapertura, la descrizione italiana è invariata. Save Reference riesce e il selettore frontend da IT apre il corso inglese associato. Il registro del corso italiano conserva una sola iscrizione, stessa versione pubblicata e progresso 100%. Esito del flusso Save Target: fallito (#1558); non è più il diniego di apertura dell’editor di #1493."
+      },
+      {
+        "id": "QA-CAT-07441-CATEGORY-FILTER-SEF",
+        "requirement_ids": [
+          "UI-21"
+        ],
+        "title": "Filtri categoria su menu localizzati",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.41-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49061832406/artifacts/16654074355",
+          "pr": 1554,
+          "commit": "58e4dc7f90a8cc5b1a1fc535c2dfd7bf5badcf4e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#filtri-categoria-su-menu-localizzati",
+        "evidence_note": "Joomla 6.2.2, Cassiopeia, SEF e Language Filter nativi; voci Course category distinte (en-GB e it-IT). Su categoria pubblica con due corsi sintetici, ricerca per singolo titolo combinata con disponibilità: entrambe restituiscono il solo corso atteso conservando percorso e voce attiva con prefissi /en/ e /it/. Nessun 404 nella prova manuale. Riscontro supplementare, senza cambiare lo stato di accettazione UI-21."
+      },
+      {
+        "id": "QA-CAT-07441-TEXT-ONLY-COMPLETION-PRESENTATION",
+        "requirement_ids": [
+          "CAT-02"
+        ],
+        "title": "Scheda di testo senza soglia video",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.41-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49061832406/artifacts/16654074355",
+          "pr": 1554,
+          "commit": "58e4dc7f90a8cc5b1a1fc535c2dfd7bf5badcf4e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#scheda-di-testo-senza-soglia-video",
+        "evidence_note": "AC-41/42/121/124, riscontro mirato #1503. Scheda pubblica italiana di un corso con una lezione testuale obbligatoria e senza video: mostra regole di completamento, programma, calendario e Accedi per iniziare; non compare alcuna soglia video. Non prova il ramo con video obbligatorio né l'intera scheda CAT-02."
+      },
+      {
+        "id": "QA-STA-07441-QUIZ-EDITOR-WINDOW",
+        "requirement_ids": [
+          "STA-02"
+        ],
+        "title": "Persistenza della finestra didattica del quiz",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.41-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49061832406/artifacts/16654074355",
+          "pr": 1554,
+          "commit": "58e4dc7f90a8cc5b1a1fc535c2dfd7bf5badcf4e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#persistenza-della-finestra-didattica-del-quiz",
+        "evidence_note": "AC-51, ricollaudo #1534. Su una copia didattica in bozza, aggiunto un quiz con una revisione di domanda e apertura alle 08:00, fine alle 10:00. Dopo salvataggio e ricarica entrambi i valori restano. Tentato fine alle 07:00 con apertura invariata: la nuova fine non persiste e dopo ricarica rimane 10:00. La bozza resta separata dalla versione pubblicata. Non provati azzeramento e passaggio della finestra nel frontend o un tentativo aperto."
+      },
+      {
+        "id": "QA-DOC-07441-EDITOR-TYPE-SWITCH",
+        "requirement_ids": [
+          "DOC-06"
+        ],
+        "title": "Campi dell’editor al cambio tipo di lezione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.41-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49061832406/artifacts/16654074355",
+          "pr": 1554,
+          "commit": "58e4dc7f90a8cc5b1a1fc535c2dfd7bf5badcf4e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#campi-delleditor-al-cambio-tipo-di-lezione",
+        "evidence_note": "Ricollaudo #1530. Nell’editor nuova lezione in bozza, Video espone provider e durata; i controlli video spariscono e sono disabilitati passando a Testo e Audio. Il calendario resta visibile. Ritornando a Video riappare il valore sintetico inserito prima del cambio. Verificata anche la selezione Documento. Nessuna variazione al corso pubblicato o esecuzione dei media."
+      },
+      {
+        "id": "QA-AUT-07441-PUBLIC-PREVIEW-PREFLIGHT",
+        "requirement_ids": [
+          "AUT-03"
+        ],
+        "title": "Preflight con anteprima incoerente",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.41-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49061832406/artifacts/16654074355",
+          "pr": 1554,
+          "commit": "58e4dc7f90a8cc5b1a1fc535c2dfd7bf5badcf4e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#preflight-con-anteprima-incoerente",
+        "evidence_note": "AC-78/86, ricollaudo #1514. Nella bozza V2 di un corso pubblicato, una lezione di testo ha il flag anteprima attivo e la regola del corso Public lesson previews è impostata su No. Il preflight elenca la lezione per titolo e indica le due correzioni possibili. Dopo il tentativo di transizione la V2 resta in bozza. Spento il flag sulla lezione, il preflight non segnala più il conflitto; la bozza non è stata pubblicata. Esito limitato alla combinazione anteprima testuale."
+      },
+      {
+        "id": "QA-UI-07441-TEACHER-SELF-EDIT-FULL",
+        "requirement_ids": [
+          "UI-24"
+        ],
+        "title": "Accettazione UI-24: editor docente a 390 px",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.41-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49061832406/artifacts/16654074355",
+          "pr": 1554,
+          "commit": "58e4dc7f90a8cc5b1a1fc535c2dfd7bf5badcf4e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#accettazione-ui-24-editor-docente-a-390-px",
+        "evidence_note": "AC-151. Joomla 6.2.2, Cassiopeia en-GB, candidata 0.74.41-dev. Con un wrapper Joomla nativo riservato, l’editor docente è stato aperto in un viewport effettivo di 390 px: documento largo 375 px, contenuto e form 343 px, nessun overflow orizzontale. Ritratto caricato, pulsanti Save e Cancel interamente visibili. Il titolare sintetico con Edit Own modifica la biografia dal frame, riceve Teacher profile saved. e alla riapertura dello stesso editor ritrova il valore salvato. Wrapper poi non pubblicato, permessi temporanei ripristinati, account disconnesso e bloccato. Completa QA-UI-07441-TEACHER-SELF-EDIT-PORTRAIT (foto, alt, feedback, testo semplice e assenza di modifica per ospite in Cassiopeia) e QA-UI-07438-TEACHER-SELF-EDIT (controllo del titolare sull’altro profilo, campi limitati, validazione titolo obbligatorio e annullamento)."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.41-dev",
-    "createdAt": "2026-12-13T14:31:03Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49121064650/artifacts/16679726392"
+    "createdAt": "2026-12-13T14:40:57Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49122107389/artifacts/16680200366"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
