@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-13T22:22:11.281525+00:00",
+  "generatedAt": "2026-12-13T22:39:24.794388+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "53d37265423db5cb7269917d765b16c24d97c9d8",
+  "sourceCommit": "9f8dafc013c1c3042b9af36a5e85dee82d92a3b9",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 58.55,
   "manualAcceptance": {
     "requirements_with_recorded_result": 137,
     "requirements_not_run": 97,
-    "requirements_partial": 79,
-    "requirements_passed": 57,
+    "requirements_partial": 78,
+    "requirements_passed": 58,
     "requirements_failed": 1,
     "coverage_percent": 58.55,
-    "fully_accepted_percent": 24.36
+    "fully_accepted_percent": 24.79
   },
   "macroareas": [
     {
@@ -43,7 +43,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 80.0,
-      "manual_fully_accepted_percent": 30.0,
+      "manual_fully_accepted_percent": 35.0,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -171,6 +171,26 @@
     "p1": 5
   },
   "prs": [
+    {
+      "number": 1598,
+      "title": "docs(qa): accetta LCM-03 dopo aggiornamento nativo Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1598",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-13T22:39:06Z",
+      "mergedAt": "2026-12-13T22:39:04Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "400e5072f366366299caa45925f297c9d175a257",
+      "ci": {
+        "status": "completed",
+        "conclusion": "cancelled",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49172843623"
+      }
+    },
     {
       "number": 1597,
       "title": "docs(qa): accetta PVD-01 e registra i collaudi Joomla della 0.74.47",
@@ -1741,26 +1761,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "2e3f9c18e7905ef65cf09af7d4a2fe0e40b8a146",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1476,
-      "title": "Documenta e verifica i prerequisiti delle lezioni facoltative",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1476",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-12T11:02:57Z",
-      "mergedAt": "2026-12-12T11:02:54Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "de8a4830331b27448151db02b72d7d2515551732",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -7749,13 +7749,64 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_PROVIDER_REGISTRY_AND_EDITORIAL_2026-12-13.md#sospensione-e-ripristino-con-un-quiz-aperto",
         "evidence_note": "Joomla 6.2.2, 0.74.47-dev. Lo stesso discente sintetico in V2 senza timer apre il tentativo 1/1 e salva Prima opzione. Il pannello annullamento segnala un quiz aperto e non offre conferma. La sospensione esplicita è registrata nell’audit e il quiz in frontend restituisce 403. La riattivazione esplicita recupera il medesimo tentativo 1/1 e Prima opzione ancora selezionata. Non provati salvataggio mentre sospeso, timer o ruoli ridotti. Account di prova disconnesso e bloccato, modalità d’iscrizione iniziale ripristinata e outbox vuota."
+      },
+      {
+        "id": "QA-LCM-07447-PATHWAY-NATIVE-UPGRADE-FULL",
+        "requirement_ids": [
+          "LCM-03"
+        ],
+        "title": "Aggiornamento nativo con percorso popolato",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.47-dev",
+          "pr": 1593,
+          "commit": "dea1e4ffaecf8dbf82a6452cb55048242c0d4e4a"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_PATHWAY_UPGRADE_2026-12-13.md#aggiornamento-nativo-con-percorso-popolato",
+        "evidence_note": "In un Joomla 6.2.2 locale isolato, PHP 8.4.28 e MariaDB 11.8.9, installato il pacchetto collaudato 0.74.46-dev (SHA-256 `2cd561dc2c8bb037803c0304d223ffee647b8b62403fe4cb219a1cbf3ef0a799`). Creata sulla .46 una categoria nativa con un percorso pubblicato e due corsi pubblicati nell’ordine 1, 3 tramite i modelli Joomla. Il discente sintetico è iscritto al primo con avanzamento 100%; la scheda del percorso restituisce entrambi i corsi con avanzamenti 100% e 0%. Eseguito un aggiornamento in-place con il comando nativo Joomla CLI `extension:install`, senza disinstallare né ripristinare file o database, verso lo ZIP 0.74.47-dev (SHA-256 `3a0d93070b27159f87e376bb26fecc4297dfc1789e7cdec4d76c4942120bfd0a`). Il manifest passa da 0.74.46 a 0.74.47. I due snapshot coincidono byte per byte (SHA-256 `eabe3a902b47e66fe022bf99c351491dcf2faf64dafacfecddd9b9c52c768276`): identità, titolo, categoria, lingua, livello, revisione e stato pubblicato del percorso, due associazioni nello stesso ordine, stato e categoria dei corsi, identità dell’iscrizione e versione/edizione assegnata, progresso originale a 100% nell’aula, stessi corsi e progressi 100%/0% nella vista del discente. Questa è la prova nativa dell’upgrade; il ciclo operativo nel browser è documentato nei casi QA-LCM-07418-PATHWAY-ARCHIVE-RESTORE, QA-LCM-07438-PATHWAY-MIXED-ARCHIVE-RESTORE, QA-LCM-07441-PATHWAY-CONSERVATIVE-RESTORE, QA-LCM-07441-PATHWAY-BULK-ROLLBACK, QA-LCM-07441-PATHWAY-DELEGATED-RESTORE e QA-LCM-07447-PATHWAY-CONSERVATIVE-RESTORE. I riferimenti esterni dichiarati seguono il contratto supportato in [LCM03_EXTERNAL_REFERENCE_CONTRACT.md](LCM03_EXTERNAL_REFERENCE_CONTRACT.md); non sono attestati riferimenti opachi, ripristino su hosting o ripristino editoriale da Versions (issue #1591)."
+      },
+      {
+        "id": "QA-STA-07447-QUIZ-LESSON-WINDOW-ADMIN",
+        "requirement_ids": [
+          "STA-02"
+        ],
+        "title": "Finestra lezione quiz nel programma",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.47-dev",
+          "pr": 1593,
+          "commit": "dea1e4ffaecf8dbf82a6452cb55048242c0d4e4a"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_PATHWAY_UPGRADE_2026-12-13.md#finestra-lezione-quiz-nel-programma",
+        "evidence_note": "Nel browser Joomla 6.2.2/.47, in una copia di lavoro V3, timer di un minuto. Una chiusura anteriore all’apertura viene respinta, senza perdere date, titolo o timer nel modulo. Date valide salvate e persistenti al rientro; svuotati e risalvati entrambi i campi, alla riapertura restano vuoti e il timer resta a un minuto. La bozza non è pubblicata. Il caso non attesta il blocco all’avvio frontend dovuto specificamente al termine di lezione."
+      },
+      {
+        "id": "QA-AUT-07447-UNPUBLISHED-TEACHER-BLOCKS-SAVE",
+        "requirement_ids": [
+          "AUT-01"
+        ],
+        "title": "Salvataggio con docente già assegnato non pubblicato",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.47-dev",
+          "pr": 1593,
+          "commit": "dea1e4ffaecf8dbf82a6452cb55048242c0d4e4a"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_PATHWAY_UPGRADE_2026-12-13.md#salvataggio-con-docente-già-assegnato-non-pubblicato",
+        "evidence_note": "Nel browser Joomla 6.2.2/.47, un docente già assegnato a un solo corso è non pubblicato. Cambiare soltanto Difficulty da Not specified a Beginner restituisce Check the teacher profile, availability and selected IDs; la modifica non è persistita. Ripubblicando temporaneamente il docente senza riassociare, la stessa modifica viene salvata. Difficoltà e stato del profilo sono ripristinati. [#1596](https://github.com/jeckodevelopment/jd_learn/issues/1596)."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.47-dev",
-    "createdAt": "2026-12-13T22:13:45Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49170370903/artifacts/16699648361"
+    "createdAt": "2026-12-13T22:36:38Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49172843426/artifacts/16701485148"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
