@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-13T15:37:37.033521+00:00",
+  "generatedAt": "2026-12-13T15:47:49.485287+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "8bf3cbff9e6cee4afbd6ad1da3a9f23d843b2ccc",
+  "sourceCommit": "b610f8aa6f6ccd9849e1bcf7be31156096104ba5",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 52.56,
   "manualAcceptance": {
     "requirements_with_recorded_result": 123,
     "requirements_not_run": 111,
-    "requirements_partial": 74,
-    "requirements_passed": 48,
+    "requirements_partial": 73,
+    "requirements_passed": 49,
     "requirements_failed": 1,
     "coverage_percent": 52.56,
-    "fully_accepted_percent": 20.51
+    "fully_accepted_percent": 20.94
   },
   "macroareas": [
     {
@@ -43,7 +43,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 65.0,
-      "manual_fully_accepted_percent": 25.0,
+      "manual_fully_accepted_percent": 30.0,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -166,26 +166,49 @@
   "counts": {
     "requirements": 269,
     "prOpen": 1,
-    "issuesOpen": 2,
+    "issuesOpen": 3,
     "p0": 0,
-    "p1": 1
+    "p1": 2
   },
   "prs": [
+    {
+      "number": 1568,
+      "title": "docs(qa): accettazione MAT-01 e ricollaudi materiali/docenti",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1568",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-13T15:46:31Z",
+      "mergedAt": null,
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "1a4cb8c94796c5f1452ec6f366834fe120bc91d7",
+      "ci": {
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49129794331"
+      }
+    },
     {
       "number": 1566,
       "title": "docs(qa): accettazione AUT-04 e ricollaudo dell’aula",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1566",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-13T15:37:32Z",
-      "mergedAt": null,
-      "labels": [],
-      "milestone": null,
-      "headSha": "e7254529e775f4b9e1dd32f6085306da1dc9578f",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-13T15:47:24Z",
+      "mergedAt": "2026-12-13T15:47:22Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "170f6e4b888a6efdef3d59d72a935b56105ea35d",
       "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49128887166"
       }
     },
     {
@@ -1746,28 +1769,21 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1457,
-      "title": "fix(quiz): conserva il modulo se il numero di domande da estrarre non è valido",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1457",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-12T01:04:03Z",
-      "mergedAt": "2026-12-12T01:04:01Z",
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "d66e1161afd79147b9bc4263c654838024503eb0",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1567,
+      "title": "[CORE-16] Il ripristino di una revisione docente da Versions restituisce 500",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1567",
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-13T15:41:25Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1563,
       "title": "Il preflight segnala un video non supportato, ma la stessa bozza si pubblica",
@@ -6634,13 +6650,72 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#accettazione-core-09-ciclo-dei-tag-nativi-joomla",
         "evidence_note": "AC-19/64, per il solo perimetro dei tag. Joomla 6.2.2, candidata 0.74.41-dev. In Tags è stato creato un tag sintetico Public, esplicitamente en-GB. Nell’editor JD Learn è stato assegnato a un corso en-GB già pubblicato con un altro tag; dopo salvataggio e riapertura entrambi erano ancora presenti. Tagged Items nell’amministrazione Joomla contava un solo elemento per il tag nuovo. Nel catalogo nativo JD Learn in inglese il filtro selezionava solo il corso associato. Rinominando il tag in Joomla, alias, ID e conteggio sono rimasti invariati e il filtro ha aggiornato l’etichetta mantenendo il risultato; il catalogo italiano non offriva il tag inglese. Da Joomla si è cestinato e poi eliminato definitivamente solo il tag sintetico. Nell’editor del corso non è rimasto un riferimento orfano e l’altro tag era ancora presente. Il catalogo inglese normale mostra il corso; il tag eliminato è assente dal selettore e l’URL del vecchio filtro mostra lo stato vuoto, da cui Clear filters riapre il catalogo. Completano l’evidenza QA-CORE-07418-NATIVE-TAG-MAPPING (assegnazione e rimozione nei contesti docente e percorso e pagina Joomla) e QA-CORE-07441-NATIVE-TAGGED-ITEMS-ACCESS (proiezione dei corsi nella pagina Tagged Items nativa, ACL categoria per ospite e separazione della scheda dall’accesso didattico, #1555). Non provati aggiornamento installato, duplicazione dei corsi o comportamenti AC-19 non relativi ai tag."
+      },
+      {
+        "id": "QA-AUT-07441-EDITORIAL-VERSION-HISTORY-FULL",
+        "requirement_ids": [
+          "AUT-04"
+        ],
+        "title": "Accettazione AUT-04: cronologia editoriale e versioni didattiche",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.41-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49061832406/artifacts/16654074355",
+          "pr": 1554,
+          "commit": "58e4dc7f90a8cc5b1a1fc535c2dfd7bf5badcf4e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#accettazione-aut-04-cronologia-editoriale-e-versioni-didattiche",
+        "evidence_note": "Joomla 6.2.2, candidata 0.74.41-dev, dati sintetici. Nel primo corso, un discente della V1 supera il quiz (1/1), genera e scarica l’attestato Available. Nella bozza V2 si aggiorna un modulo e si carica un PDF privato Ready. L’anteprima di impatto separata V1→V2 conta un iscritto esistente che resta su V1; la conferma pubblica V2 per i nuovi iscritti. L’iscritto originario conserva V1, 100%, gli stessi timestamp e il proprio attestato Available. La bozza V3, derivata da V2, contiene il modulo, il quiz obbligatorio con la domanda fissata a revisione 1 e un punto, e lo stesso titolo e dimensione del PDF privato Ready (1.378 byte) con un collegamento distinto. Rimuovere il solo collegamento nella V3 non modifica il PDF Ready né il collegamento in V2. Con consegna PHP disabilitata il download del nuovo materiale non è dimostrato: nessuna verifica dei suoi byte. Il recupero esplicito di V1, confermato come nuova bozza, crea V4 Draft con il modulo originale, lasciando V3 Draft, V2 Published corrente e V1 Published storica. Con il corso in blocco di modifica Joomla detenuto dall’amministratore, un Manager autorizzato alla modifica del solo corso vede la vista in sola lettura e il messaggio di blocco; dopo lo sblocco dello stesso corso può usare Save & Close. Ruoli e account ripristinati. In un secondo corso, pubblicare V4 lascia l’iscritto già attivo su V3 al 50%. L’anteprima senza equivalenze conserva il solo dato sorgente; selezionata l’equivalenza di una lezione testuale completata, l’anteprima indica una mappatura. Motivazione e conferma esplicita creano V4 Active al 50% e V3 Migrated al 50%; gli altri discenti restano su V1. Il frontend riprende dalla lezione video di V4 al 50%, senza nuovi crediti video. QA-CORE-07438-HISTORY-RESTORE e QA-CERT-07438-ISSUE-DOWNLOAD-AND-RESTORE documentano anche il ripristino editoriale senza cambio della versione didattica e un attestato preesistente con PDF identico byte per byte dopo Restore. Backup, aggiornamento e pubblicazione su produzione non sono stati collaudati."
+      },
+      {
+        "id": "QA-SCR-07441-SEQUENCE-QUIZ-ACCESS-RETEST",
+        "requirement_ids": [
+          "SCR-06",
+          "STU-02",
+          "UI-11"
+        ],
+        "title": "Prerequisito in aula e ripresa del quiz dopo revoca",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.41-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49061832406/artifacts/16654074355",
+          "pr": 1554,
+          "commit": "58e4dc7f90a8cc5b1a1fc535c2dfd7bf5badcf4e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#prerequisito-in-aula-e-ripresa-del-quiz-dopo-revoca",
+        "evidence_note": "Joomla 6.2.2, candidata 0.74.41-dev. Nel corso sequenziale, il discente sintetico assegnato alla V3 apre il testo allo 0% senza completarlo. Il quiz bloccato è testo non cliccabile sia nel programma sia in Next; entrambi indicano la stessa lezione iniziale e il collegamento Open prerequisite torna al testo allo 0% (ricollaudo #1536). Mark lesson as completed porta al 50% e abilita Next verso il quiz. L’apertura del quiz crea un solo tentativo. Cambiando Learning content access da Registered a Special nella stessa sessione, riaprire l’URL del quiz precedentemente raggiunto restituisce 403; la scheda pubblica resta visibile senza Start né Resume e spiega che serve il livello di accesso. Ripristinando Registered, Resume riapre lo stesso tentativo al 50% senza duplicarlo. La risposta A salvata esplicitamente permane dopo ricarica. Dopo conferma dell’invio, il registro mostra l’unica iscrizione V3 attiva al 100%; la distinta iscrizione storica V1 resta al 100%. Account sintetico disconnesso e bloccato, ACL originaria ripristinata. Restano da provare il ritorno alternativo quando l’ultima attività non è più disponibile e le varianti media prima dell’accettazione integrale."
+      },
+      {
+        "id": "QA-VIDEO-07441-PUBLIC-PROGRAM-AND-TRACKING-BOUNDARY",
+        "requirement_ids": [
+          "UI-11",
+          "STU-02",
+          "SCR-06",
+          "SCR-03"
+        ],
+        "title": "Programma pubblico e protezione del tracciamento video",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.41-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49061832406/artifacts/16654074355",
+          "pr": 1554,
+          "commit": "58e4dc7f90a8cc5b1a1fc535c2dfd7bf5badcf4e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#programma-pubblico-e-protezione-del-tracciamento-video",
+        "evidence_note": "Joomla 6.2.2, candidata 0.74.41-dev. Da ospite il programma mostra soltanto titolo della lezione video obbligatoria e soglia, senza link media, iframe o sorgente. Con iscrizione effettiva alla V3, la lezione di testo porta al 50%. Con la durata manuale errata il widget video è visibile: l’interfaccia segnala che il video resta guardabile ma il tracciamento è disabilitato. Nella V4 l’anteprima automatica rileva 19 secondi e salvataggio e pubblicazione riescono. La migrazione esplicita conserva il 50%; sul video tracciato non è disponibile il completamento manuale. Play e Riprova nell’embed, e la prova diretta sullo stesso video pubblico del provider, restano a 0:00 nel browser utilizzato. Non è stabilito se la causa sia del provider o del prodotto; non è dimostrata la riproduzione, non sono stati attribuiti crediti e i progressi salvati al 50% sono rimasti intatti. Nessun media è stato esposto nella scheda ospite. Impostazioni di prova del provider ripristinate, nessuna email inviata."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.41-dev",
-    "createdAt": "2026-12-13T15:35:15Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49127960967/artifacts/16681488672"
+    "createdAt": "2026-12-13T15:44:12Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49128887166/artifacts/16682945152"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
