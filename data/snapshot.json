@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-13T15:47:49.485287+00:00",
+  "generatedAt": "2026-12-13T15:57:08.248887+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "b610f8aa6f6ccd9849e1bcf7be31156096104ba5",
+  "sourceCommit": "ff03d3f6c5758d3d789166fe269e0591101027cc",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 52.56,
   "manualAcceptance": {
     "requirements_with_recorded_result": 123,
     "requirements_not_run": 111,
-    "requirements_partial": 73,
-    "requirements_passed": 49,
+    "requirements_partial": 72,
+    "requirements_passed": 50,
     "requirements_failed": 1,
     "coverage_percent": 52.56,
-    "fully_accepted_percent": 20.94
+    "fully_accepted_percent": 21.37
   },
   "macroareas": [
     {
@@ -91,7 +91,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 1,
       "manual_acceptance_coverage_percent": 88.24,
-      "manual_fully_accepted_percent": 17.65,
+      "manual_fully_accepted_percent": 23.53,
       "missing_criteria": 0,
       "unverifiable_criteria": 1,
       "unassessed_criteria": 0
@@ -165,8 +165,8 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 1,
-    "issuesOpen": 3,
+    "prOpen": 0,
+    "issuesOpen": 4,
     "p0": 0,
     "p1": 2
   },
@@ -175,20 +175,20 @@
       "number": 1568,
       "title": "docs(qa): accettazione MAT-01 e ricollaudi materiali/docenti",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1568",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-13T15:46:31Z",
-      "mergedAt": null,
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-13T15:56:45Z",
+      "mergedAt": "2026-12-13T15:56:43Z",
       "labels": [
         "documentation",
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "1a4cb8c94796c5f1452ec6f366834fe120bc91d7",
+      "headSha": "bffe8817cced44ec5256d7778879ed1e50e41d8d",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49129794331"
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49129943477"
       }
     },
     {
@@ -446,9 +446,9 @@
       "milestone": "1.0.0",
       "headSha": "2bbecf43db145c1fe0e9f776779226d27da89fb6",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49057488576"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -466,9 +466,9 @@
       "milestone": "1.0.0",
       "headSha": "a73d381e2566a70ba2c615c87ec565d0d35a3c52",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49056790400"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1750,28 +1750,21 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1458,
-      "title": "fix(iscrizioni): mostra l’esito di rifiuto senza riaprire la richiesta",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1458",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-12T01:21:36Z",
-      "mergedAt": "2026-12-12T01:21:34Z",
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "a14a35bed2812dcb2e975d15baea24cc00cbcf8b",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1569,
+      "title": "[CORE-17] Il registro Joomla mostra il segnaposto {username} nel recupero programma",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1569",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-13T15:53:57Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1567,
       "title": "[CORE-16] Il ripristino di una revisione docente da Versions restituisce 500",
@@ -6709,13 +6702,68 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#programma-pubblico-e-protezione-del-tracciamento-video",
         "evidence_note": "Joomla 6.2.2, candidata 0.74.41-dev. Da ospite il programma mostra soltanto titolo della lezione video obbligatoria e soglia, senza link media, iframe o sorgente. Con iscrizione effettiva alla V3, la lezione di testo porta al 50%. Con la durata manuale errata il widget video è visibile: l’interfaccia segnala che il video resta guardabile ma il tracciamento è disabilitato. Nella V4 l’anteprima automatica rileva 19 secondi e salvataggio e pubblicazione riescono. La migrazione esplicita conserva il 50%; sul video tracciato non è disponibile il completamento manuale. Play e Riprova nell’embed, e la prova diretta sullo stesso video pubblico del provider, restano a 0:00 nel browser utilizzato. Non è stabilito se la causa sia del provider o del prodotto; non è dimostrata la riproduzione, non sono stati attribuiti crediti e i progressi salvati al 50% sono rimasti intatti. Nessun media è stato esposto nella scheda ospite. Impostazioni di prova del provider ripristinate, nessuna email inviata."
+      },
+      {
+        "id": "QA-MAT-07441-INDEPENDENT-PAGINATION-FULL",
+        "requirement_ids": [
+          "MAT-01"
+        ],
+        "title": "Accettazione MAT-01: materiali distinti e paginazione indipendente",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.41-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49061832406/artifacts/16654074355",
+          "pr": 1554,
+          "commit": "58e4dc7f90a8cc5b1a1fc535c2dfd7bf5badcf4e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#accettazione-mat-01-materiali-distinti-e-paginazione-indipendente",
+        "evidence_note": "AC-100. Joomla 6.2.2, candidata 0.74.41-dev. Nella bozza V4 sono caricati 42 piccoli file TXT privati Ready: 21 generali e 21 associati alla sola lezione quiz. I filtri amministrativi mostrano separatamente 21 risultati ciascuno, 20 in prima pagina e il ventunesimo del solo ambito corretto in seconda, senza commistioni. L’anteprima di pubblicazione indica 42 nuovi materiali; la conferma preserva le assegnazioni V1 e V3. Ospite e utente autenticato non ancora iscritto non vedono i file privati nella scheda del corso. Un nuovo discente V4 apre il pannello dei materiali in aula: dalla pagina 1/1 dei due elenchi passa alla pagina 2 del corso (solo il suo ventunesimo file, ancora 20 della lezione) e poi alla pagina 2 della lezione (entrambi i ventunesimi). Previous nella lezione torna a 20 file della lezione mantenendo il ventunesimo del corso. Tornato alla pagina 2 della lezione, Previous nel corso mostra di nuovo 20 file del corso conservando il ventunesimo della lezione. Avanzamento V4 allo 0% durante la navigazione e nel registro; V1 e V3 restano al 100%. Account sintetico disconnesso e bloccato. QA-MAT-07438-TWO-SCOPES-AND-DOWNLOAD e QA-MAT-07438-PAGING-LIMITS-PUBLIC-SAMPLE documentano download autorizzati e distinti, anteprima ospite esplicitamente autorizzata, rifiuto della dimensione eccessiva nei due ambiti e il precedente difetto di paginazione #1506. Non si attestano intestazioni HTTP né altri ambienti di hosting."
+      },
+      {
+        "id": "QA-CORE-07441-TEACHER-REVISION-RESTORE-500",
+        "requirement_ids": [
+          "CORE-16"
+        ],
+        "title": "Ripristino della revisione docente non riuscito",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.41-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49061832406/artifacts/16654074355",
+          "pr": 1554,
+          "commit": "58e4dc7f90a8cc5b1a1fc535c2dfd7bf5badcf4e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#ripristino-della-revisione-docente-non-riuscito",
+        "evidence_note": "Joomla 6.2.2, candidata 0.74.41-dev, Super User. Un docente sintetico non pubblicato senza account o corsi collegati viene salvato con una prima biografia e poi con una seconda. Versions elenca entrambe le revisioni e Compare mostra le due biografie. Selezionando la sola revisione precedente, Restore restituisce HTTP 500 con «Layout default not found.». Riaprendo l’editor, la seconda biografia è ancora presente: il ripristino non è avvenuto. Il difetto è tracciato in [#1567](https://github.com/jeckodevelopment/jd_learn/issues/1567). Le prove precedenti hanno dimostrato il ripristino nativo del corso; questa prova non riguarda i percorsi. CORE-16 resta parziale."
+      },
+      {
+        "id": "QA-MAT-07441-WINDOW-VALIDATION-RETRY",
+        "requirement_ids": [
+          "MAT-02",
+          "MAT-08"
+        ],
+        "title": "Ricollaudo finestra di pubblicazione dei materiali",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.41-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49061832406/artifacts/16654074355",
+          "pr": 1554,
+          "commit": "58e4dc7f90a8cc5b1a1fc535c2dfd7bf5badcf4e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#ricollaudo-finestra-di-pubblicazione-dei-materiali",
+        "evidence_note": "Joomla 6.2.2, candidata 0.74.41-dev. In V5 Draft, copiata con 42 materiali, è stato selezionato un piccolo TXT e tentato il caricamento con inizio pubblicazione 12 dicembre alle 10:00 UTC e fine 11 dicembre alle 10:00 UTC. Il messaggio nella stessa pagina Materials dice «Each end must follow its start, and publication and learning windows must overlap. Choose the file again before resubmitting.». Il totale resta 42; titolo, descrizione e le due date inserite restano nel modulo. Impostando la fine al 14 dicembre alle 10:00 UTC e selezionando di nuovo il file, il totale passa esattamente a 43: un solo nuovo allegato valido. V5 non è stata pubblicata. Ricollaudo puntuale del difetto #1527; non verifica scanner, altri ambienti di hosting o l’accettazione integrale dei due requisiti."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.41-dev",
-    "createdAt": "2026-12-13T15:44:12Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49128887166/artifacts/16682945152"
+    "createdAt": "2026-12-13T15:55:25Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49129943477/artifacts/16682478933"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
