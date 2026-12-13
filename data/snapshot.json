@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-13T22:47:37.309443+00:00",
+  "generatedAt": "2026-12-13T22:58:13.440496+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "e12d58ad4861f73a459167b1d638c3d70ccc99f2",
+  "sourceCommit": "81c45920faeeabc37aa67ac9daa7654c69a89772",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 58.55,
@@ -171,6 +171,26 @@
     "p1": 5
   },
   "prs": [
+    {
+      "number": 1601,
+      "title": "docs(qa): registra finestra del quiz e valutazione a scelta multipla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1601",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-13T22:57:55Z",
+      "mergedAt": "2026-12-13T22:57:54Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "f39b6ca1ba6460943ce2c3ec40870ccef0554801",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49174765343"
+      }
+    },
     {
       "number": 1599,
       "title": "docs(qa): accetta CERT-05 e CERT-06 su Joomla",
@@ -386,9 +406,9 @@
       "milestone": "1.0.0",
       "headSha": "18b1dc900ecbffc88903c979e224203f2023a9b9",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49150412608"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1742,25 +1762,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "256d3aaeb4e6595e038f361e3de8db4e4709ce70",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1459,
-      "title": "test(scheduler): riproduce il salvataggio del task JD Learn disabilitato",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1459",
-      "status": "closed",
-      "draft": true,
-      "updated": "2026-12-12T14:21:07Z",
-      "mergedAt": null,
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "6cde2eae09228ce0d89488c011ad147cc2bcb020",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -7845,13 +7846,83 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_CERTIFICATE_ADMIN_INTEGRITY_2026-12-13.md#download-del-discente-e-protezione-del-file",
         "evidence_note": "Joomla 6.2.2/.47 in copia locale isolata, dati e account sintetici, richieste HTTP native verso il solo loopback. Il proprietario entra con il normale login Joomla in My certificates e segue il link del proprio attestato. GET 200 restituisce il PDF. HEAD 200 restituisce lo stesso Content-Type application/pdf, Content-Length ed ETag, senza corpo; entrambe le risposte hanno Cache-Control private, no-store. Il secondo GET restituisce gli stessi byte (SHA-256 `18103fbe7534847dacb776d3aa8d683fa61fbe90bc2d049fecee09b301bc0bcf`). ID del certificato e del documento, revisione, seriale e hash dell’asset restano identici prima e dopo. Nella stessa installazione il visitatore anonimo riceve 401 su GET e HEAD; un altro discente Registered riceve 404 su entrambi, senza PDF e con no-store. Il file protetto separato della sola fixture non è distribuibile direttamente: 404 senza corpo su GET e HEAD per titolare, altro discente e ospite. Il documento è accessibile soltanto passando dal normale controllo Joomla. Il caso completa la precedente prova browser di download del proprietario, diniego ad altro account/ospite e PDF invariato. Non rappresenta una verifica di proxy/CDN o della configurazione di produzione."
+      },
+      {
+        "id": "QA-STA-07447-QUIZ-LESSON-WINDOW-MINIMUM-START",
+        "requirement_ids": [
+          "STA-02"
+        ],
+        "title": "Avvio di 60 secondi negato a 57 secondi dalla chiusura della sola lezione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.47-dev",
+          "commit": "dea1e4ffaecf8dbf82a6452cb55048242c0d4e4a",
+          "pr": 1593
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_QUIZ_WINDOW_AND_GRADING_2026-12-13.md#blocco-prima-della-chiusura-della-lezione",
+        "evidence_note": "V3 resta assegnata dopo V4. Avvio disponibile alle 22:39:07 UTC, negato alle 22:42:26 con 57 secondi residui e alle 22:43:25 dopo il termine; sempre 0/1 tentativi. Il messaggio post-chiusura non distingue l’origine del vincolo. Non copre il confine esatto o una proroga."
+      },
+      {
+        "id": "QA-QUI-07447-EXACT-CHOICE-AND-FEEDBACK",
+        "requirement_ids": [
+          "QUI-01",
+          "QUI-04",
+          "QUI-07"
+        ],
+        "title": "Valutazione esatta della scelta multipla e feedback al termine",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.47-dev",
+          "commit": "dea1e4ffaecf8dbf82a6452cb55048242c0d4e4a",
+          "pr": 1593
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_QUIZ_WINDOW_AND_GRADING_2026-12-13.md#corrispondenza-esatta-e-stabilit%C3%A0-del-risultato",
+        "evidence_note": "Joomla 6.2.2/.47: punteggi 0/1 per un sottoinsieme corretto, 0/1 per un sovrainsieme con un’opzione errata, 1/1 per l’insieme esatto. Feedback nascosto fino a superamento/esaurimento simultanei; aula 100%. Nessuna rivalutazione o prova separata dei singoli trigger."
+      },
+      {
+        "id": "QA-QUI-07447-QUESTION-REVISION-HISTORICAL-RESULT",
+        "requirement_ids": [
+          "QUI-06"
+        ],
+        "title": "Lo storico non cambia dopo una nuova revisione della domanda",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.47-dev",
+          "commit": "dea1e4ffaecf8dbf82a6452cb55048242c0d4e4a",
+          "pr": 1593
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_QUIZ_WINDOW_AND_GRADING_2026-12-13.md#corrispondenza-esatta-e-stabilit%C3%A0-del-risultato",
+        "evidence_note": "Cambiata la combinazione di risposte corrette nella nuova revisione v2. Quiz già consegnato conserva esiti (1/1, 0/1, 0/1), miglior risultato e feedback con le risposte originali v1. Non copre i tentativi ancora aperti. Account bloccati; outbox a zero."
+      },
+      {
+        "id": "QA-STA-07447-UNTIMED-ACTIVE-LESSON-CLOSE",
+        "requirement_ids": [
+          "STA-02"
+        ],
+        "title": "La chiusura della sola lezione blocca il quiz senza timer già aperto",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.47-dev",
+          "commit": "dea1e4ffaecf8dbf82a6452cb55048242c0d4e4a",
+          "pr": 1593
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_QUIZ_WINDOW_AND_GRADING_2026-12-13.md#chiusura-della-lezione-durante-un-quiz-senza-timer",
+        "evidence_note": "Iscrizione V5 attiva senza date proprie. Avvio 1/3 alle 22:46:14, salvataggio persistente alle 22:46:18. Termine della sola lezione 22:47:45 UTC; UI in sola lettura alle 22:47:47 e ricarica alle 22:47:54 bloccata con 403 lezione non disponibile. Voto finale e worker non verificati. Account bloccato, outbox vuota."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.47-dev",
-    "createdAt": "2026-12-13T22:46:31Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49173897166/artifacts/16700608989"
+    "createdAt": "2026-12-13T22:55:28Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49174765343/artifacts/16702190996"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
