@@ -16,7 +16,7 @@
     "state": "Completata",
     "scope": "Misto",
     "manual": "Parziale",
-    "prs": "162;207;468;500;522;686;738;893;895;1465",
+    "prs": "162;207;468;500;522;686;738;893;895;1465;1553",
     "todo": "Nessuno nel perimetro software core CAT-02 della release 1.0.0: 5/5 criteri implemented. Restano solo verifiche di accettazione Joomla e integrazioni non incluse o non verificabili.",
     "tests": "Completare AC-41/42/121/124 nel perimetro core; verificato ritorno dal login con livello didattico negato e nessuna iscrizione; da correggere e ricollaudare la soglia senza video obbligatori (#1503).",
     "criteria": "Scheda e azioni di accesso/avvio/ripresa, docenti e programma non quiz."
@@ -1391,7 +1391,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Parziale",
-    "prs": "132;187;190;1061;1062;1383;1384;1385",
+    "prs": "132;187;190;1061;1062;1383;1384;1385;1553",
     "todo": "Nessuno nel perimetro software SCR-06: la soglia video predefinita e l’eccezione manuale esplicita sono implementate e coperte da test Joomla. Collaudo manuale/provider reale resta separato.",
     "tests": "Evidenza parziale SCR-06. Da ricollaudare il collegamento al prerequisito (#1536), navigazione con materiali e altri tipi di lezione, soglia video/CMP, alternativa di ripresa e revoca. Non sono state esercitate modifiche alle versioni didattiche pubblicate o notifiche.",
     "criteria": "Aula.  Indice moduli/lezioni, titolo, contenuto, materiali, avanzamento, precedente/successiva e indicatore salvataggio. Aprire una lezione non la completa; per testi/documenti/audio, pulsante Segna come completata. Per video richiesti il pulsante non sostituisce la soglia, salvo scelta editoriale esplicita di regola manuale. In sequenziale, clic su attività bloccata mostra prerequisito e link all'attività da completare. La ripresa preferisce l'ultima attività iniziata ancora disponibile, altrimenti la prima obbligatoria non completata; nessun reindirizzamento a contenuto revocato"
@@ -2755,7 +2755,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Parziale",
-    "prs": "1315;1319",
+    "prs": "1315;1319;1553",
     "todo": "Nessuno nel perimetro software approvato del candidato; CI richiesta prima del merge.",
     "tests": "Verificati desktop, titoli, accordion, paginazione, metadati, risultato combinato e modalità elenco. Resta continuità del contesto menu e stile dopo Apply (#1487); restano CTA/stati e griglia su viewport ulteriori.",
     "criteria": "Catalogo dei corsi. Titolo da menu, ricerca e filtri in accordion con parametri e paginazione Joomla. Griglia 3/2/1 in funzione del contenitore e variante elenco preservata. Schede con cover 16:9 o fallback, categoria, titolo, sintesi, docente e metadati disponibili. CTA allineate e stati vuoti/filtri attivi; routing e ACL preservati."
@@ -2920,7 +2920,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Parziale",
-    "prs": "1320",
+    "prs": "1320;1553",
     "todo": "Nessuno nel perimetro software approvato del candidato; CI richiesta prima del merge.",
     "tests": "AC-151: correggere #1489 e verificare la modifica della foto, Cassiopeia, viewport stretto e feedback aggiornato.",
     "criteria": "Modifica profilo docente. Form Joomla per nome pubblico/biografia e foto se autorizzata. Anteprima, valida/salva/annulla e feedback contestuali. Accesso limitato al profilo autorizzato; sanitizzazione e nessuna gestione account/corsi."
