@@ -755,7 +755,7 @@
     "manual": "Parziale",
     "prs": "1;110;128;203;236;243;249;734;1286",
     "todo": "Nessuno nel perimetro approvato (3/3 criteri implemented).",
-    "tests": "AC-14; AC-76: installazione, upgrade tramite update server, compatibilità, configurazione HTTPS/FTPS e restore del sito reale; nessuna accettazione promossa.",
+    "tests": "AC-14; AC-76: installazione, upgrade tramite update server, compatibilità, configurazione HTTPS/FTPS e restore del sito reale; nessuna accettazione promossa. Upgrade tramite ZIP verificato su Joomla 6.2.2; non equivale a prova del feed o del ripristino.",
     "criteria": "Pacchetto installabile contenente componente principale, estensioni necessarie e moduli di visualizzazione opzionali. Usare utenti, ACL, editor, lingue, menu, routing e aggiornamenti Joomla; nessuna modifica al core. Nome tecnico e marchio da definire"
   },
   {
@@ -777,7 +777,7 @@
     "manual": "Parziale",
     "prs": "1;110;128;203;1286",
     "todo": "Nessuno nel perimetro 1.0.0 (2/2 criteri implemented); restore reale resta collaudo.",
-    "tests": "AC-14; AC-76: ripristino coerente DB/files/configurazione, reinstallazione, dati storici, storage e ACL su ambiente isolato; accettazione non eseguita.",
+    "tests": "Upgrade applicativo con dati e PDF preservati; reinstallazione dopo rimozione conservativa fallita (#1577). Restano ricollaudo nativo e backup/ripristino coerente DB, file, configurazione, storage e ACL.",
     "criteria": "Installazione pulita, aggiornamenti del database preservando i dati, preflight dei requisiti, backup e procedura di ripristino verificata. La disinstallazione deve dichiarare chiaramente se conserva i dati; cancellazione definitiva separata e intenzionale"
   },
   {
@@ -1041,7 +1041,7 @@
     "manual": "Parziale",
     "prs": "1;110;128;203;236;243;249;1340",
     "todo": "Nessuno nel perimetro software approvato 1.0.0.",
-    "tests": "Eseguire e registrare AC-14/76 su Joomla candidato: rilevamento e upgrade nativo dell’intero package con dati/configurazioni/plug-in persistenti, casi di feed/ZIP non disponibili o incompatibili, backup e ripristino in ambiente isolato. Collaudo update server e recovery su hosting variabili ancora in attesa. Per US-07, verificare su Joomla che il pulsante apra le note della versione proposta senza avviare l’aggiornamento.",
+    "tests": "Eseguire e registrare AC-14/76 su Joomla candidato: rilevamento e upgrade nativo dell’intero package con dati/configurazioni/plug-in persistenti, casi di feed/ZIP non disponibili o incompatibili, backup e ripristino in ambiente isolato. Collaudo update server e recovery su hosting variabili ancora in attesa. Per US-07, verificare su Joomla che il pulsante apra le note della versione proposta senza avviare l’aggiornamento. Upgrade tramite ZIP verificato su Joomla 6.2.2; non equivale a prova del feed o del ripristino.",
     "criteria": "Installazione e aggiornamenti; Manifest, update server, gestione dipendenze e migrazioni supportate; messaggi post-installazione dove necessari; US-07: visualizzare il changelog della versione stabile proposta nella schermata nativa Aggiornamenti prima di installarla."
   },
   {
@@ -1940,10 +1940,10 @@
     "area": "REL",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "1364",
     "todo": "Nessuno nel software del perimetro approvato; nessun gate di approvazione rimosso.",
-    "tests": "AC-93: installazione/upgrade e guide della candidata sulla patch verificata, procedura di recovery reale e consegna stabile approvata.",
+    "tests": "AC-93: installazione/upgrade e guide della candidata sulla patch verificata, procedura di recovery reale e consegna stabile approvata. Upgrade tramite ZIP verificato su Joomla 6.2.2; non equivale a prova del feed o del ripristino.",
     "criteria": "Documentazione del rilascio.  Consegnare ZIP installabile, checksum, changelog, guida amministrazione/autore/studente, guida personalizzazione, mappa permessi e istruzioni task/storage/provider. La documentazione è parte della verifica, non un'attività facoltativa successiva"
   },
   {
@@ -2526,7 +2526,7 @@
     "manual": "Parziale",
     "prs": "1346",
     "todo": "Nessuno nel perimetro documentale approvato. CI candidata obbligatoria.",
-    "tests": "Restano walkthrough completo IT/EN, upgrade con dati e ripristino coerente su clone.",
+    "tests": "Restano walkthrough completo IT/EN, upgrade con dati e ripristino coerente su clone. Upgrade tramite ZIP verificato su Joomla 6.2.2; non equivale a prova del feed o del ripristino.",
     "criteria": "Guida installazione, requisiti Joomla/PHP/DB, primo avvio, upgrade, rollback e backup; prove di installazione pulita e upgrade con dati."
   },
   {

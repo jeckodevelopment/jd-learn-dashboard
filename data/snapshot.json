@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-13T16:47:16.645201+00:00",
+  "generatedAt": "2026-12-13T17:44:17.668481+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "1fa9d5283dd412c5397b12b9b0a9a21bc20cdd80",
+  "sourceCommit": "1c1bd04e6926572fb4c6ef69f1efbef6f3a63f7c",
   "progress": 100.0,
   "developmentProgress": 100.0,
-  "manualAcceptanceProgress": 53.85,
+  "manualAcceptanceProgress": 54.27,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 126,
-    "requirements_not_run": 108,
-    "requirements_partial": 69,
+    "requirements_with_recorded_result": 127,
+    "requirements_not_run": 107,
+    "requirements_partial": 70,
     "requirements_passed": 56,
     "requirements_failed": 1,
-    "coverage_percent": 53.85,
+    "coverage_percent": 54.27,
     "fully_accepted_percent": 23.93
   },
   "macroareas": [
@@ -154,7 +154,7 @@
       "software_missing_criteria": 0,
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 8,
-      "manual_acceptance_coverage_percent": 53.33,
+      "manual_acceptance_coverage_percent": 60.0,
       "manual_fully_accepted_percent": 20.0,
       "missing_criteria": 5,
       "unverifiable_criteria": 3,
@@ -165,12 +165,52 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 0,
-    "issuesOpen": 7,
+    "prOpen": 1,
+    "issuesOpen": 9,
     "p0": 0,
-    "p1": 3
+    "p1": 5
   },
   "prs": [
+    {
+      "number": 1579,
+      "title": "fix(install): conservare categorie e ACL nella rimozione nativa",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1579",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-13T17:42:16Z",
+      "mergedAt": null,
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "6ec1a06cac0aa0f3f0ff168396676f5a86f00356",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49142112936"
+      }
+    },
+    {
+      "number": 1578,
+      "title": "docs(qa): registra upgrade pacchetto e reinstallazione conservativa",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1578",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-13T17:43:57Z",
+      "mergedAt": "2026-12-13T17:43:55Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "6cd32f13744d082981f7bc9a0318b582655e35bb",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49141428929"
+      }
+    },
     {
       "number": 1576,
       "title": "docs(qa): ricollaudi preferenze, area personale e campi Joomla",
@@ -386,9 +426,9 @@
       "milestone": "1.0.0",
       "headSha": "2ae46b26bf70e334e2badbbcf91db8f9165d9918",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49123043834"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -406,9 +446,9 @@
       "milestone": "1.0.0",
       "headSha": "5469c121570e400d80af9ad801de730150818a95",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49122107389"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1735,28 +1775,32 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1464,
-      "title": "fix(courses): salva la rimozione dell’ultimo docente",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1464",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-12T03:41:47Z",
-      "mergedAt": "2026-12-12T03:41:45Z",
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "f0106b31b28183cae211f194b24b82d0f31be9ad",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1580,
+      "title": "Il feed di rilascio non associa l’aggiornamento al pacchetto Joomla installato",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1580",
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-13T17:42:49Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 1577,
+      "title": "La disinstallazione conservativa lascia JD Learn parzialmente installato e la reinstallazione fallisce",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1577",
+      "priority": "P1",
+      "labels": [
+        "P1"
+      ],
+      "updated": "2026-12-13T17:37:42Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1575,
       "title": "Collaudo 1.0.0: verificare feed e changelog nel gestore aggiornamenti Joomla",
@@ -7142,13 +7186,53 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#ricollaudi-delle-preferenze-e-dellarea-personale",
         "evidence_note": "Joomla 6.2.2, candidata 0.74.41-dev, dati sintetici. Nel contesto nativo Joomla dei campi personalizzati dei corsi è stato creato un campo Testo en-GB e il valore è stato salvato nell’editor di un corso sintetico inglese pubblicato. Con campo Public, la scheda pubblica del corso mostra etichetta e valore. Cambiando solo l’accesso del campo in Registered, da ospite la scheda e il titolo del corso restano visibili senza etichetta né valore; lo stesso corso mostra entrambi dopo il login di un account sintetico Registered. L’editor del corso italiano di controllo non espone la scheda Custom Fields né il campo inglese. Al termine il campo resta Registered e l’account sintetico è disconnesso e bloccato. Non inclusi gruppi di campi, altri tipi, snapshot delle lezioni o storico."
+      },
+      {
+        "id": "QA-JOO-07441-PACKAGE-UPGRADE-PRESERVES-DATA",
+        "requirement_ids": [
+          "JOO-01",
+          "JOO-03",
+          "CORE-22",
+          "DOC-01",
+          "REL-03"
+        ],
+        "title": "Upgrade in-place via pacchetto con completamento PDF persistito",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.41-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49135362051/artifacts/16685761026",
+          "pr": 1576,
+          "commit": "ec558680513bd42895d01383228ef1f0aa579a51"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#upgrade-via-pacchetto-e-reinstallazione-conservativa",
+        "evidence_note": "Su Joomla 6.2.2 isolato, installazione pulita di JD Learn 0.74.38-dev e upgrade via Extensions → Install a 0.74.41-dev, senza disinstallare. Dati esclusivamente sintetici; Send Mail No e tutte le notifiche del corso su No. Prima: corso pubblicato, una lezione testuale obbligatoria completata in aula da Registered, iscrizione attiva assegnata a versione/edizione 1 con 100%, attestato generato e scaricato. Dopo: stesso corso/lezione, stesso record con date e progresso invariati, stessa identità dell’attestato e PDF identico byte per byte; Maintenance → Database mostra manifest 0.74.41 e No Problems senza riparazioni. Migrazione via ZIP soltanto: non prova rilevamento tramite feed, changelog nativo, backup/ripristino, varianti di hosting o consegna della stabile."
+      },
+      {
+        "id": "QA-JOO-07441-CONSERVATIVE-REINSTALL-FAILURE",
+        "requirement_ids": [
+          "JOO-03"
+        ],
+        "title": "Disinstallazione conservativa e reinstallazione dello stesso ZIP",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.41-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49135362051/artifacts/16685761026",
+          "pr": 1576,
+          "commit": "ec558680513bd42895d01383228ef1f0aa579a51"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#upgrade-via-pacchetto-e-reinstallazione-conservativa",
+        "evidence_note": "Dopo avere verificato e registrato l’upgrade, selezionato e disinstallato soltanto il Site Package JD Learn 0.74.41 nell’istanza isolata. Joomla ha mostrato «JD Learn component ACL root is unavailable.», avviso che com_jlms.zip non era stato rimosso correttamente e «Package Uninstall: Errors were detected, manifest file not removed!», insieme a un messaggio di successo del package. Il componente è rimasto nell’inventario, il package è scomparso. Reinstallando lo stesso ZIP tramite l’installer nativo, l’operazione è fallita con «Duplicate column name 'admissions_open'» e «Error installing package». In seguito il registro e la voce frontend degli attestati non erano accessibili: non si conclude che i dati siano stati eliminati. Nessun intervento su SQL, nessuna cancellazione definitiva. Difetto #1577, non confondere con il collaudo del feed #1575."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.41-dev",
-    "createdAt": "2026-12-13T16:45:15Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49135362051/artifacts/16685761026"
+    "createdAt": "2026-12-13T17:42:52Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49141428929/artifacts/16687444735"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
