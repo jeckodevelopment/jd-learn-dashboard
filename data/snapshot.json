@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-13T15:57:08.248887+00:00",
+  "generatedAt": "2026-12-13T16:16:00.574631+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "ff03d3f6c5758d3d789166fe269e0591101027cc",
+  "sourceCommit": "2485cd900248456f1a28dfe66d8d084512aca500",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 52.56,
   "manualAcceptance": {
     "requirements_with_recorded_result": 123,
     "requirements_not_run": 111,
-    "requirements_partial": 72,
-    "requirements_passed": 50,
+    "requirements_partial": 70,
+    "requirements_passed": 52,
     "requirements_failed": 1,
     "coverage_percent": 52.56,
-    "fully_accepted_percent": 21.37
+    "fully_accepted_percent": 22.22
   },
   "macroareas": [
     {
@@ -91,7 +91,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 1,
       "manual_acceptance_coverage_percent": 88.24,
-      "manual_fully_accepted_percent": 23.53,
+      "manual_fully_accepted_percent": 29.41,
       "missing_criteria": 0,
       "unverifiable_criteria": 1,
       "unassessed_criteria": 0
@@ -155,7 +155,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 8,
       "manual_acceptance_coverage_percent": 53.33,
-      "manual_fully_accepted_percent": 13.33,
+      "manual_fully_accepted_percent": 20.0,
       "missing_criteria": 5,
       "unverifiable_criteria": 3,
       "unassessed_criteria": 0
@@ -165,12 +165,52 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 0,
-    "issuesOpen": 4,
+    "prOpen": 1,
+    "issuesOpen": 6,
     "p0": 0,
-    "p1": 2
+    "p1": 3
   },
   "prs": [
+    {
+      "number": 1572,
+      "title": "docs(qa): accettazione STU-02 e CORE-11, collaudo parziale EDGE-01",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1572",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-13T16:15:22Z",
+      "mergedAt": null,
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "cef6e60c4a41f0499ffc62ac9771705852ce38fe",
+      "ci": {
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49132854815"
+      }
+    },
+    {
+      "number": 1570,
+      "title": "docs(qa): accettazione DOC-07 e CERT-02 su Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1570",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-13T16:15:39Z",
+      "mergedAt": "2026-12-13T16:15:36Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "c88113ec0053f2a75fda259d22f1931092fa7643",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49131414378"
+      }
+    },
     {
       "number": 1568,
       "title": "docs(qa): accettazione MAT-01 e ricollaudi materiali/docenti",
@@ -385,9 +425,9 @@
       "milestone": "1.0.0",
       "headSha": "58e4dc7f90a8cc5b1a1fc535c2dfd7bf5badcf4e",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49061832419"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -405,9 +445,9 @@
       "milestone": "1.0.0",
       "headSha": "02b624e5734645cf4c9efe61cd753ae5ece84cc0",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49061039960"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -425,9 +465,9 @@
       "milestone": "1.0.0",
       "headSha": "f44a6e021163fb6f463694a828d0ecdfcb95d429",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49058177891"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1731,28 +1771,33 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1460,
-      "title": "fix(curriculum): separa le azioni dell’editor lezione",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1460",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-12T02:22:52Z",
-      "mergedAt": "2026-12-12T02:22:49Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "7773f24ff63451ae4a05bda4ac37a135b6de7262",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1573,
+      "title": "[LCM-04] «Unpublish» del docente apre il filtro Cestino",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1573",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-13T16:11:21Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 1571,
+      "title": "[EDGE-01] La scheda continua a proporre Review dopo la fine della finestra didattica",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1571",
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-13T16:06:08Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1569,
       "title": "[CORE-17] Il registro Joomla mostra il segnaposto {username} nel recupero programma",
@@ -1762,7 +1807,7 @@
         "bug",
         "P2"
       ],
-      "updated": "2026-12-13T15:53:57Z",
+      "updated": "2026-12-13T15:57:10Z",
       "milestone": "1.0.0"
     },
     {
@@ -6757,13 +6802,105 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#ricollaudo-finestra-di-pubblicazione-dei-materiali",
         "evidence_note": "Joomla 6.2.2, candidata 0.74.41-dev. In V5 Draft, copiata con 42 materiali, è stato selezionato un piccolo TXT e tentato il caricamento con inizio pubblicazione 12 dicembre alle 10:00 UTC e fine 11 dicembre alle 10:00 UTC. Il messaggio nella stessa pagina Materials dice «Each end must follow its start, and publication and learning windows must overlap. Choose the file again before resubmitting.». Il totale resta 42; titolo, descrizione e le due date inserite restano nel modulo. Impostando la fine al 14 dicembre alle 10:00 UTC e selezionando di nuovo il file, il totale passa esattamente a 43: un solo nuovo allegato valido. V5 non è stata pubblicata. Ricollaudo puntuale del difetto #1527; non verifica scanner, altri ambienti di hosting o l’accettazione integrale dei due requisiti."
+      },
+      {
+        "id": "QA-DOC-07441-DOC07-SAFE-DIAGNOSTICS-FULL",
+        "requirement_ids": [
+          "DOC-07"
+        ],
+        "title": "Accettazione DOC-07: diagnostica guidata e sicura",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.41-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49061832406/artifacts/16654074355",
+          "pr": 1554,
+          "commit": "58e4dc7f90a8cc5b1a1fc535c2dfd7bf5badcf4e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#accettazione-doc-07-diagnostica-guidata-e-sicura",
+        "evidence_note": "Joomla 6.2.2, candidata 0.74.41-dev. In inglese e in italiano le verifiche di configurazione e il recupero massivo sono chiusi all’apertura e le azioni sono etichettate. La diagnostica italiana indica «Modelli email Joomla — OK — Modelli di base presenti» (ricollaudo #1523); stati non configurati o disattivati sono distinti e orientano l’amministratore autorizzato alle verifiche in Joomla. Con la consegna protetta PHP disattivata, il materiale riservato restituisce il 503 esplicito: verificare l’hosting e abilitare l’opzione del solo componente se necessaria. Le procedure coprono storage e backup, posta, attestati, pubblicazione e Scheduler, senza soluzioni che aggirino i controlli. Con il solo accesso amministrativo al componente, un Manager vede le informazioni di sola lettura sulle attività pianificate, ma non le azioni di integrità o recupero degli attestati né l’anteprima di cancellazione account. Il recupero attestati con anteprima, conferma e Scheduler è documentato separatamente nel caso QA-CERT-07441-BULK-RECOVERY-RETEST; con QA-DOC-07441-DOC07-DIAGNOSTICS completa i tre criteri DOC-07. Ripristinate ACL e lingua, account di prova bloccato. Nessuna email: task posta disabilitato e mai eseguito. Non collaudati SMTP o storage danneggiato."
+      },
+      {
+        "id": "QA-CERT-07441-BULK-RECOVERY-RETEST",
+        "requirement_ids": [
+          "CERT-02",
+          "CERT-06"
+        ],
+        "title": "Ricollaudo recupero massivo e integrità degli attestati",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.41-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49061832406/artifacts/16654074355",
+          "pr": 1554,
+          "commit": "58e4dc7f90a8cc5b1a1fc535c2dfd7bf5badcf4e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#ricollaudo-recupero-massivo-e-integrita-degli-attestati",
+        "evidence_note": "Joomla 6.2.2, candidata 0.74.41-dev. Il controllo di integrità di sola lettura distingue, prima della prova, un attestato sintetico con PDF Intact e storico Verified da un altro ancora Pending rendering con storico Verified. Sul solo ID del primo attestato, le anteprime del recupero selettivo e completo indicano esattamente un elemento e conservano la motivazione. Nessun job prima di Confirm & queue. Avviata manualmente solo l’attività Scheduler per il recupero attestati: Selective e poi Full risultano Completed 1/1; la terza esecuzione non aggiunge job ai due presenti. Il PDF dopo il recupero completo ha SHA-256 uguale al precedente, con codice, stato e versione didattica invariati. Al Manager senza permesso specifico non sono esposte le azioni di integrità e recupero. Ricollaudo puntuale di #1495; non riproduce storage danneggiato, perdita del PDF o SMTP. CERT-02 e CERT-06 restano parziali."
+      },
+      {
+        "id": "QA-CERT-07441-SERVER-ISSUANCE-AND-RECOVERY-FULL",
+        "requirement_ids": [
+          "CERT-02"
+        ],
+        "title": "Accettazione CERT-02: emissione server e recupero del PDF",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.41-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49061832406/artifacts/16654074355",
+          "pr": 1554,
+          "commit": "58e4dc7f90a8cc5b1a1fc535c2dfd7bf5badcf4e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#accettazione-cert-02-emissione-server-e-recupero-del-pdf",
+        "evidence_note": "AC-09/47. Joomla 6.2.2, candidata 0.74.41-dev. Un’iscrizione sintetica V5 allo 0% non ha attestato. Il discente avvia il primo tentativo del quiz obbligatorio con limite di 60 secondi e salva esplicitamente la risposta. Il tentativo scade al termine autorevole, senza Submit manuale e con il task quiz Scheduler mai eseguito: esito 1/1 e avanzamento persistito al 100%, alla scadenza server. Per il discente risulta un solo attestato in attesa di PDF. Dalla pagina My certificates, una directory privata di prova volutamente indisponibile fa fallire la generazione con il 503 controllato «Protect storage unavailable» e lascia intatto il codice dell’unico attestato in attesa. Ripristinata e verificata subito l’impostazione di storage privato gestito (campo vuoto), lo stesso comando del discente rende Available l’unico record con lo stesso codice; gli altri attestati storici restano invariati. I primi due download del titolare hanno lo stesso SHA-256. Impostando temporaneamente il livello didattico del corso da Registered a Special, l’azione per accedere al corso è negata ma il PDF storico personale resta scaricabile e il terzo SHA-256 è uguale. Ripristinato Registered; discente disconnesso e bloccato. Opzioni di notifica del corso a No, task posta Disabled e Never. Completano la prova QA-07418-CERT-ISSUE, QA-CERT-07438-CONCURRENT-IMMUTABILITY-FULL (concorrenza), QA-CERT-07438-ISSUE-DOWNLOAD-AND-RESTORE (nessuna emissione al 50% e conservazione al ripristino) e QA-CERT-07441-BULK-RECOVERY-RETEST (recupero selettivo e completo). L’emissione è legata al completamento didattico effettivo, non alla sola modifica, anteprima o consultazione. Non dimostrati tutte le casistiche amministrative CERT-06 o SMTP."
+      },
+      {
+        "id": "QA-SCHED-07441-OVERDUE-QUIZ-RECOVERY-BACKOFF",
+        "requirement_ids": [
+          "JOO-04",
+          "CORE-19"
+        ],
+        "title": "Scheduler Joomla: ritardo, scadenza quiz e recupero dopo errore",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.41-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49061832406/artifacts/16654074355",
+          "pr": 1554,
+          "commit": "58e4dc7f90a8cc5b1a1fc535c2dfd7bf5badcf4e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#scheduler-joomla-ritardo-scadenza-quiz-e-recupero-dopo-errore",
+        "evidence_note": "Joomla 6.2.2, candidata 0.74.41-dev. La diagnostica iniziale mostra quattro righe: quiz, pulizia e attestati non configurati; posta Disabled/Never. Con due task quiz disabilitati compare Duplicate; cestinandone uno, resta Disabled senza contare la voce nel cestino (#1491). Abilitando l’esecuzione Manual compare Schedule cannot be determined; due esecuzioni manuali terminano Completed con uscita 0 e l’ultimo timestamp. Su un task separato a intervallo di un minuto, con Lazy temporaneamente disattivato, la scadenza 15:49:07 UTC resta Awaiting prima di dieci minuti e diventa Overdue oltre la soglia. Il comando manuale Run Quiz termina Completed alle 15:59:18 UTC, uscita 0, prossima esecuzione 16:00:18 UTC e diagnostica Last execution succeeded. Senza esecuzioni del task quiz, un vero tentativo V5 da 60 secondi con risposta corretta già salvata scade al rientro nel quiz, senza invio manuale: stesso tentativo 1/1 e unica iscrizione V5 al 100%, alla scadenza esatta 15:53:40 UTC. Rendendo indisponibile la directory privata solo per la prova di recupero attestati, il task nativo risulta Terminated con uscita 5, diagnostica Last execution failed, e l’unico job resta accodato a 0/1. Ripristinata subito la directory, il tentativo prima dell’intervallo di attesa non processa il job; trascorso l’intervallo, la stessa richiesta termina 1/1 con uscita 0. Task sintetici cestinati, Lazy ripristinato a Enabled/300 secondi, configurazione originaria ripristinata. Task posta Disabled/Never e quattro sole voci storiche pendenti, a zero tentativi; nessuna nuova riga. Non eseguiti CLI/cron, pulizia reale o invio di posta: JOO-04 e CORE-19 restano parziali."
+      },
+      {
+        "id": "QA-CORE-07441-NATIVE-LOG-RECOVERY-NAME",
+        "requirement_ids": [
+          "CORE-17"
+        ],
+        "title": "Registro azioni Joomla: pubblicazione, migrazione e recupero",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.41-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49061832406/artifacts/16654074355",
+          "pr": 1554,
+          "commit": "58e4dc7f90a8cc5b1a1fc535c2dfd7bf5badcf4e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#registro-azioni-joomla-pubblicazione-migrazione-e-recupero",
+        "evidence_note": "Joomla 6.2.2, candidata 0.74.41-dev. In User Actions Log, con filtro per estensione JD Learn, sono presenti le righe per la pubblicazione, la migrazione di un solo completamento e il recupero V1→V4. La colonna separata Name individua l’autore corretto, ma la descrizione del recupero mostra letteralmente il segnaposto {username}, difetto tracciato in [#1569](https://github.com/jeckodevelopment/jd_learn/issues/1569). La presenza delle righe è verificata; non si attesta la correttezza di quella descrizione, né si accetta integralmente CORE-17."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.41-dev",
-    "createdAt": "2026-12-13T15:55:25Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49129943477/artifacts/16682478933"
+    "createdAt": "2026-12-13T16:14:06Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49131414378/artifacts/16683149627"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

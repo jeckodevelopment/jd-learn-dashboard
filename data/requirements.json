@@ -2325,10 +2325,10 @@
     "area": "CERT",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "300;556;557;559;568;1207;1208;1209;1210;1211;1212;1213;1214",
     "todo": "Nessuno nel perimetro software 1.0.0; entrambi i criteri riconciliati con codice e CI integrate.",
-    "tests": "Restano generatori/scenari concorrenti, recupero massivo #1495 e file/storage danneggiati.",
+    "tests": "Nessuna per AC-09/47 nel perimetro di emissione persistita e recupero del PDF di CERT-02.",
     "criteria": "Emissione automatica di un attestato solo dopo il completamento effettivo e persistito di un corso in modalità apprendimento, secondo le regole di completamento core. Mai su salvataggio editoriale, anteprima, corso non completato o sola consultazione."
   },
   {
@@ -2589,10 +2589,10 @@
     "area": "DOC",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "740;758;760;787;789;816;836;1173;1175;1308;1548",
     "todo": "Nessuno nel perimetro implementativo: procedure sicure e diagnostica configurativa per Scheduler e provider video con rimedi localizzati e gate ACL/assenza side effect; collaudo reale e prove degradate esterne ancora da eseguire.",
-    "tests": "Restano la correzione e la verifica delle anteprime con risultati, altri ruoli, lingua IT, operazioni autorizzate e ulteriori condizioni reali. Esito parziale, non prova del buon esito dei job.",
+    "tests": "Nessuna per i tre criteri DOC-07: procedure guidate, messaggi specifici e rispetto dei permessi nella diagnostica Joomla.",
     "criteria": "Procedure guidate, test di configurazione e messaggi attuabili per operazioni ad alto rischio."
   },
   {
