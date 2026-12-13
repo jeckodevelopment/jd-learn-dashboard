@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-13T20:07:31.020182+00:00",
+  "generatedAt": "2026-12-13T20:28:38.377220+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "e15a1278c90f2feb1b8a16ea656a654cb01f7113",
+  "sourceCommit": "f53c04f85f3eb027b0c7cb31e2f74eaed331034d",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 54.7,
@@ -172,23 +172,43 @@
   },
   "prs": [
     {
+      "number": 1585,
+      "title": "fix(scheduler): distingue l’esecuzione manuale nella diagnostica",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1585",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-13T20:19:34Z",
+      "mergedAt": null,
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "1d1c3836dc747561679dcc6a85f5d5d04f90b029",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49158840089"
+      }
+    },
+    {
       "number": 1579,
       "title": "fix(install): conservare categorie e ACL nella rimozione nativa",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1579",
-      "status": "open",
+      "status": "merged",
       "draft": false,
-      "updated": "2026-12-13T18:58:00Z",
-      "mergedAt": null,
+      "updated": "2026-12-13T20:28:17Z",
+      "mergedAt": "2026-12-13T20:28:14Z",
       "labels": [
         "bug",
         "P1"
       ],
       "milestone": "1.0.0",
-      "headSha": "4823769ac42391331eba1d97328ada0b72f58d85",
+      "headSha": "62b77b8b59440cc354837a2e13e73b685f98ca83",
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49150127206"
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49158732026"
       }
     },
     {
@@ -346,9 +366,9 @@
       "milestone": "1.0.0",
       "headSha": "c88113ec0053f2a75fda259d22f1931092fa7643",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49131414378"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -366,9 +386,9 @@
       "milestone": "1.0.0",
       "headSha": "bffe8817cced44ec5256d7778879ed1e50e41d8d",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49129943477"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1759,37 +1779,19 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1468,
-      "title": "Indicizza in Smart Search i corsi già aperti",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1468",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-12T05:39:38Z",
-      "mergedAt": "2026-12-12T05:39:35Z",
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "4e6709420dd39e4cb98bace6a8b3ecd21baea8c7",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
     {
-      "number": 1577,
-      "title": "La disinstallazione conservativa lascia JD Learn parzialmente installato e la reinstallazione fallisce",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1577",
+      "number": 1584,
+      "title": "Diagnostica Scheduler: distinguere esecuzione manuale da pianificazione indeterminata",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1584",
       "priority": "P1",
       "labels": [
+        "bug",
         "P1"
       ],
-      "updated": "2026-12-13T18:55:53Z",
+      "updated": "2026-12-13T20:23:42Z",
       "milestone": "1.0.0"
     },
     {
@@ -1800,7 +1802,19 @@
       "labels": [
         "P2"
       ],
-      "updated": "2026-12-13T17:51:29Z",
+      "updated": "2026-12-13T20:23:09Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 1563,
+      "title": "Il preflight segnala un video non supportato, ma la stessa bozza si pubblica",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1563",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-13T20:21:50Z",
       "milestone": "1.0.0"
     },
     {
@@ -1849,18 +1863,6 @@
         "P1"
       ],
       "updated": "2026-12-13T15:41:25Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1563,
-      "title": "Il preflight segnala un video non supportato, ma la stessa bozza si pubblica",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1563",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-13T15:20:54Z",
       "milestone": "1.0.0"
     },
     {
@@ -7311,13 +7313,31 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#recupero-attestati-con-scheduler-cli-nativo-sulla-candidata-100",
         "evidence_note": "Joomla 6.2.1 / PHP 8.4.28 / MariaDB 11.8.9, installazione locale isolata, candidata 1.0.0 non pubblicata. In tre varianti, l’anteprima e l’API amministrativa di JD Learn mettono in coda un solo attestato sintetico prima dell’esecuzione del task nativo da CLI (scheduler:run). Recupero selettivo su PDF integro: 1/1, skipped_intact; documento, progresso e byte del PDF del discente restano identici. Recupero completo: 1/1, regenerated; una sola revisione del documento, stesso ID, seriale, snapshot di identità e modello, stesso progresso e PDF rigenerato leggibile dal discente originario. Recupero selettivo con PDF mancante: rimosso appositamente un solo file nella copia isolata, conservandolo privatamente; il task termina 1/1, regenerated e crea una sola revisione. Restano invariati ID, seriale, snapshot e progresso; il proprietario originario ottiene il nuovo PDF valido. Una seconda esecuzione dopo ciascun job lascia stato e revisione invariati e non produce un’ulteriore rigenerazione. Non provati PDF alterato o non autenticabile, cron del provider, invio posta, browser o hosting remoto. Il caso è parziale e non modifica il conteggio delle accettazioni."
+      },
+      {
+        "id": "QA-JOO-07442-CONSERVATIVE-REINSTALL-NATIVE-UI",
+        "requirement_ids": [
+          "JOO-03"
+        ],
+        "title": "Ricollaudo browser nativo del ciclo conservativo 0.74.42-dev",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.42-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49150127206/artifacts/16691880748",
+          "pr": 1579,
+          "commit": "4823769ac42391331eba1d97328ada0b72f58d85"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#ricollaudo-nativo-della-reinstallazione-07442",
+        "evidence_note": "Joomla 6.2.2, PHP 8.4 e MariaDB 11.4, istanza di prova pulita e dati sintetici. Installata 0.74.41-dev, pubblicati un corso V1 in categoria nativa e una lezione, completata in aula da Registered al 100%, scaricato il PDF storico di una pagina. Eseguito upgrade a 0.74.42-dev, poi disinstallato soltanto il pacchetto da Joomla: successo, nessun avviso e nessuna estensione JD Learn visibile nell’inventario filtrato. Reinstallato lo stesso ZIP: successo, Maintenance → Database senza problemi, voci di menu esistenti ancora operative senza ricrearle, stesso corso V1, aula e progresso 100%, stesso seriale e PDF di 1572 byte identico con confronto binario. Non è stato tentato il recupero di un sito già disinstallato parzialmente, né il ripristino tramite servizi di hosting; JOO-03 resta parziale."
       }
     ]
   },
   "package": {
-    "name": "JD-Learn-0.74.41-dev",
-    "createdAt": "2026-12-13T19:08:05Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49150412608/artifacts/16692375071"
+    "name": "JD-Learn-0.74.42-dev",
+    "createdAt": "2026-12-13T20:26:58Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49158732026/artifacts/16695700344"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

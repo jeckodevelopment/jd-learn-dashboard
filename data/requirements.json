@@ -775,9 +775,9 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Parziale",
-    "prs": "1;110;128;203;1286",
+    "prs": "1;110;128;203;1286;1579",
     "todo": "Nessuno nel perimetro 1.0.0 (2/2 criteri implemented); restore reale resta collaudo.",
-    "tests": "AC-14/76: upgrade ZIP e ripristino coerente a freddo di database, file, configurazione, storico e PDF verificati in ambiente isolato. Restano verifica del backup dell’hosting e ricollaudo della disinstallazione/reinstallazione dopo la correzione #1577.",
+    "tests": "AC-14/76: upgrade ZIP, ripristino coerente a freddo e, dopo #1577, disinstallazione/reinstallazione nativa sullo stesso ZIP con ripristino operativo delle voci esistenti, corso, progresso e PDF verificati in ambienti isolati. Resta la prova del backup e ripristino tramite i servizi dell’hosting; nessuna accettazione integrale.",
     "criteria": "Installazione pulita, aggiornamenti del database preservando i dati, preflight dei requisiti, backup e procedura di ripristino verificata. La disinstallazione deve dichiarare chiaramente se conserva i dati; cancellazione definitiva separata e intenzionale"
   },
   {
