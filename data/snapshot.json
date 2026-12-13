@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-13T15:17:59.302633+00:00",
+  "generatedAt": "2026-12-13T15:28:53.147878+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "2d3c9941eba4e0ed257ec842624c5d963a09f662",
+  "sourceCommit": "d38e23df23f9854e8f5fd1908f7ec9d323bc39b5",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 52.56,
   "manualAcceptance": {
     "requirements_with_recorded_result": 123,
     "requirements_not_run": 111,
-    "requirements_partial": 79,
-    "requirements_passed": 43,
+    "requirements_partial": 76,
+    "requirements_passed": 46,
     "requirements_failed": 1,
     "coverage_percent": 52.56,
-    "fully_accepted_percent": 18.38
+    "fully_accepted_percent": 19.66
   },
   "macroareas": [
     {
@@ -27,7 +27,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 74.42,
-      "manual_fully_accepted_percent": 44.19,
+      "manual_fully_accepted_percent": 48.84,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -155,7 +155,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 8,
       "manual_acceptance_coverage_percent": 53.33,
-      "manual_fully_accepted_percent": 0.0,
+      "manual_fully_accepted_percent": 6.67,
       "missing_criteria": 5,
       "unverifiable_criteria": 3,
       "unassessed_criteria": 0
@@ -172,23 +172,43 @@
   },
   "prs": [
     {
-      "number": 1564,
-      "title": "docs(qa): accettazione CAT-02, REP-02 e UI-09 su Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1564",
+      "number": 1565,
+      "title": "docs(qa): accettazione DOC-05 e CORE-09 su Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1565",
       "status": "open",
       "draft": true,
-      "updated": "2026-12-13T15:15:39Z",
+      "updated": "2026-12-13T15:25:39Z",
       "mergedAt": null,
       "labels": [
         "documentation",
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "a77fda4aec9258f715fabed6b31fa671f1a320d8",
+      "headSha": "0db0ec631117bba3ddf790bdb7c980f48a3d1ec9",
+      "ci": {
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "number": 1564,
+      "title": "docs(qa): accettazione CAT-02, REP-02 e UI-09 su Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1564",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-13T15:28:33Z",
+      "mergedAt": "2026-12-13T15:28:30Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "3cb592fbb57ace39471ce9fed8a90bd34d730965",
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49126555005"
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49126977388"
       }
     },
     {
@@ -426,9 +446,9 @@
       "milestone": "1.0.0",
       "headSha": "934b111501402aac8e0ecda7c24b9e04e1771de3",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49055918471"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1747,25 +1767,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1455,
-      "title": "fix(acl): conserva i permessi ereditati nelle opzioni di JD Learn",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1455",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-11T23:50:58Z",
-      "mergedAt": "2026-12-11T23:50:56Z",
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "2fec9ffb75c57769af4bd7bf0e3cc83438ec058e",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1778,7 +1779,7 @@
         "bug",
         "P2"
       ],
-      "updated": "2026-12-13T15:03:04Z",
+      "updated": "2026-12-13T15:20:54Z",
       "milestone": "1.0.0"
     },
     {
@@ -6545,13 +6546,67 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#accettazione-scr-02-categoria-fruizione-e-delega",
         "evidence_note": "AC-60/85. Joomla 6.2.2, Cassiopeia, candidata 0.74.41-dev. Categoria pubblica e scheda pubblica: un corso resta elencato quando il livello per la fruizione passa da Registered a Special. Il discente Registered già iscritto vede il corso e la sola anteprima autorizzata, ma non trova accesso all’aula o azioni Inizia/Riprendi/Rivedi; il frontend indica il livello richiesto. Ripristinando Registered torna Rivedi, con la stessa iscrizione alla V1 al 100% nel registro. Backend: un Manager sintetico con accesso al componente, Edit ed Edit State, ma Delete negato, apre le categorie, modifica e ripristina il titolo di una categoria con due corsi senza cambiarne il conteggio. Sul filtro Trashed la categoria vuota è visibile e il delegato può ripubblicarla, ma non dispone di Empty Trash o Delete. Al termine ripristinati i permessi iniziali e disconnessi e bloccati gli account sintetici. Integrato con QA-SCR-07418-CATEGORY-HIERARCHY (titolo, descrizione, gerarchia e assenza di titoli/conteggi delle figlie riservate) e QA-SCR-07418-CATEGORY-REASSIGN (riepilogo dipendenze, conteggi diretti/discendenti, blocco con riferimenti, ricollocazione e purga vuota da ruolo autorizzato)."
+      },
+      {
+        "id": "QA-CAT-07441-COURSE-PRESENTATION-FULL",
+        "requirement_ids": [
+          "CAT-02"
+        ],
+        "title": "Accettazione CAT-02: scheda, accesso e soglia video",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.41-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49061832406/artifacts/16654074355",
+          "pr": 1554,
+          "commit": "58e4dc7f90a8cc5b1a1fc535c2dfd7bf5badcf4e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#accettazione-cat-02-scheda-accesso-e-soglia-video",
+        "evidence_note": "AC-41/42/121/124. Joomla 6.2.2, Cassiopeia, candidata 0.74.41-dev. Ricollaudato il ramo positivo della soglia video: in una nuova versione sintetica con YouTube e SDK configurati e aula Special, lezione video obbligatoria con soglia esplicita 83% (default 90%). La pubblicazione finale riesce; la scheda promozionale dell’ospite mostra programma, video obbligatorio e soglia 83%, non il default, senza accesso al player. Nella variante solo testo non compare alcuna soglia video. Ritirata la variante e ripristinate le impostazioni del provider e dell’accesso. Il preflight aveva segnalato una configurazione non supportata nonostante la validazione finale positiva: difetto distinto AUT-03, #1563. Con QA-CAT-07441-COURSE-CTA-PREVIEW-CERTIFICATE sono coperti obiettivi, destinatari, prerequisiti, stima 73 minuti invariata a completamento, richiesta/attesa/avvio/ripresa/revisione, anteprima in sola consultazione e dicitura attestato sì/no. QA-CAT-07441-TEACHER-LOCALIZED-MENU e QA-07418-TEACHER-ROUTES coprono i rimandi ai profili e ai corsi visibili, compresa la voce docente specifica. Le prove precedenti coprono accesso/avvio automatici e ammissione non disponibile. L’accettazione riguarda solo la scheda e le azioni nel perimetro core; non la riproduzione, l’erogazione dei quiz o l’emissione dell’attestato."
+      },
+      {
+        "id": "QA-REP-07441-ROSTER-CORE-FULL",
+        "requirement_ids": [
+          "REP-02"
+        ],
+        "title": "Accettazione REP-02: registro iscritti per corso",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.41-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49061832406/artifacts/16654074355",
+          "pr": 1554,
+          "commit": "58e4dc7f90a8cc5b1a1fc535c2dfd7bf5badcf4e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#accettazione-rep-02-registro-iscritti-per-corso",
+        "evidence_note": "AC-128. Joomla 6.2.2, candidata 0.74.41-dev, dati sintetici. Il Manager di prova con accesso amministrativo al componente e Manage enrolments sul solo corso assegnato apre il registro, trova l’iscrizione esatta con la ricerca per discente e legge versione didattica 1, stato Active, Completed al 100%, prima e ultima attività e data di completamento in UTC. Sospende e riattiva la sola iscrizione selezionata tramite l’interfaccia, con motivazione e conferma esplicita per entrambe le transizioni: lo storico le registra e la riapertura del registro mostra lo stesso 100% e le stesse date. Per un altro corso, l’URL ordinario del registro restituisce 403 allo stesso operatore. Il discente ha effettivamente superato il quiz con 1/1 e generato e scaricato il proprio PDF: il registro del delegato non espone punteggio, attestato o azione di download, coerentemente con AC-128 per la 1.0.0 (viste separate e funzionalità di report esteso fuori perimetro). Completano l’evidenza QA-REP-07418-ROSTER-CORE-DATES (iscritti 0% e 100%, filtri e date) e QA-SCR-07438-ROSTER-DELEGATION (perimetro amministrativo per corso e ammissione singola). Tutte le opzioni di notifica del corso a No; nessuna email inviata."
+      },
+      {
+        "id": "QA-UI-07441-CATALOG-NATIVE-MENU-FULL",
+        "requirement_ids": [
+          "UI-09"
+        ],
+        "title": "Accettazione UI-09: catalogo, contesto menu e adattamento",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.41-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49061832406/artifacts/16654074355",
+          "pr": 1554,
+          "commit": "58e4dc7f90a8cc5b1a1fc535c2dfd7bf5badcf4e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#accettazione-ui-09-catalogo-contesto-menu-e-adattamento",
+        "evidence_note": "Joomla 6.2.2, candidata 0.74.41-dev, Cassiopeia. Da ospite, due voci catalogo native con alias, titoli e opzioni distinti. La prima presenta entrambi i corsi sintetici, con copertina o segnaposto e sintesi. Applicando il termine Foundation dalla ricerca e filtri, la pagina mantiene titolo e Itemid della prima voce e mostra un solo corso; il passaggio da griglia a elenco e una nuova applicazione mantengono la classe della variante elenco. Clear filters ripristina le due schede senza cambiare alias. La seconda voce mantiene la propria configurazione senza copertine né sintesi; una ricerca senza corrispondenze azzera le schede e Clear filters ripristina entrambe sulla stessa voce, ancora senza copertine. Lo stesso markup di griglia adatta le colonne da una (viewport 390 px, contenitore 343 px) a due (820/773 px) a tre (contenitore desktop 1.200 px, senza la barra laterale del template), senza overflow orizzontale nei due formati stretti. Sul desktop le CTA delle due schede sono allineate nella parte bassa. I link ospite a corso e categoria conservano il contesto SEF del menu. Completa QA-CAT-07438-CATALOG-MULTIFILTER per seconda pagina, filtri combinati, copertina 16:9 e metadati, rimozione e ricomparsa del corso con variazione ACL. Il nuovo riscontro sostituisce la precedente perdita del contesto menu registrata da QA-UI-07438-CATALOG-FILTER-MENU e corretta da #1553."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.41-dev",
-    "createdAt": "2026-12-13T15:17:16Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49125916629/artifacts/16680888348"
+    "createdAt": "2026-12-13T15:28:06Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49126977388/artifacts/16682230677"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

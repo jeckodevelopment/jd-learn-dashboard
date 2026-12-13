@@ -15,10 +15,10 @@
     "area": "CAT",
     "state": "Completata",
     "scope": "Misto",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "162;207;468;500;522;686;738;893;895;1465;1553",
     "todo": "Nessuno nel perimetro software core CAT-02 della release 1.0.0: 5/5 criteri implemented. Restano solo verifiche di accettazione Joomla e integrazioni non incluse o non verificabili.",
-    "tests": "AC-41/42/121/124: verificati scheda e presentazione, durata stimata, profilo docente, CTA nelle transizioni e anteprima/attestato. Resta il caso di soglia positiva con video obbligatorio su istanza con provider e consenso funzionanti, insieme alle combinazioni non ancora documentate.",
+    "tests": "Nessuna per AC-41/42/121/124 nella scheda core 1.0.0; verificati anche soglia video esplicita e assenza nella variante solo testo. Il preflight video è distinto e tracciato in #1563.",
     "criteria": "Scheda e azioni di accesso/avvio/ripresa, docenti e programma non quiz."
   },
   {
@@ -609,10 +609,10 @@
     "area": "REP",
     "state": "Completata",
     "scope": "Misto",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "94",
     "todo": "Nessuno nel roster operativo AC-128; ricerca aggiunta da #94 non è un nuovo gate.",
-    "tests": "Provati ambito per corso e operatore limitato. Restano visibilità di risultati e attestati nel perimetro e paginazione utente (#1484 per il registro).",
+    "tests": "Nessuna per il registro core AC-128. Esiti quiz, attestati e report esteso non appartengono al registro 1.0.0.",
     "criteria": "Roster per corso con stato, avanzamento, date e ambito ACL (AC-128)."
   },
   {
@@ -2754,10 +2754,10 @@
     "area": "UI",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "1315;1319;1553",
     "todo": "Nessuno nel perimetro software approvato del candidato; CI richiesta prima del merge.",
-    "tests": "Verificati desktop, titoli, accordion, paginazione, metadati, risultato combinato e modalità elenco. Resta continuità del contesto menu e stile dopo Apply (#1487); restano CTA/stati e griglia su viewport ulteriori.",
+    "tests": "Nessuna per i quattro criteri visual del catalogo 1.0.0. Verificati contesto menu, parametri distinti, griglia 3/2/1, elenco, stati vuoti e ripristino filtri.",
     "criteria": "Catalogo dei corsi. Titolo da menu, ricerca e filtri in accordion con parametri e paginazione Joomla. Griglia 3/2/1 in funzione del contenitore e variante elenco preservata. Schede con cover 16:9 o fallback, categoria, titolo, sintesi, docente e metadati disponibili. CTA allineate e stati vuoti/filtri attivi; routing e ACL preservati."
   },
   {
