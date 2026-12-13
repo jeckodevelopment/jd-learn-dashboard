@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-13T17:44:17.668481+00:00",
+  "generatedAt": "2026-12-13T17:56:58.288565+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "1c1bd04e6926572fb4c6ef69f1efbef6f3a63f7c",
+  "sourceCommit": "d2b9b2c1d5b41a53af2e7e75ad31aca398533127",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 54.27,
@@ -166,9 +166,9 @@
   "counts": {
     "requirements": 269,
     "prOpen": 1,
-    "issuesOpen": 9,
+    "issuesOpen": 8,
     "p0": 0,
-    "p1": 5
+    "p1": 4
   },
   "prs": [
     {
@@ -176,19 +176,39 @@
       "title": "fix(install): conservare categorie e ACL nella rimozione nativa",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1579",
       "status": "open",
-      "draft": true,
-      "updated": "2026-12-13T17:42:16Z",
+      "draft": false,
+      "updated": "2026-12-13T17:52:33Z",
       "mergedAt": null,
       "labels": [
         "bug",
         "P1"
       ],
       "milestone": "1.0.0",
-      "headSha": "6ec1a06cac0aa0f3f0ff168396676f5a86f00356",
+      "headSha": "f1daa5edbd784f98d430216a4868d68613e0101a",
+      "ci": {
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49143198734"
+      }
+    },
+    {
+      "number": 1581,
+      "title": "fix(release): collega l’update Joomla al package installato",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1581",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-13T17:56:31Z",
+      "mergedAt": "2026-12-13T17:56:29Z",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "5a694373849c0bf8fb8a0c574c4dd7078e281f77",
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49142112936"
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49142718477"
       }
     },
     {
@@ -386,9 +406,9 @@
       "milestone": "1.0.0",
       "headSha": "10f61f97865cdba8033dbadf26ec4160d8c75bd0",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49125916629"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -406,9 +426,9 @@
       "milestone": "1.0.0",
       "headSha": "c68adb9e9204f789555d086acca22230d26df812",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49123753632"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1756,40 +1776,9 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1465,
-      "title": "Corregge le azioni del corso con ammissioni chiuse",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1465",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-12T04:06:29Z",
-      "mergedAt": "2026-12-12T04:06:27Z",
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "b29f238cf178aff86bdc1ef2f6d2886927bc65b8",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
-    {
-      "number": 1580,
-      "title": "Il feed di rilascio non associa l’aggiornamento al pacchetto Joomla installato",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1580",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-13T17:42:49Z",
-      "milestone": "1.0.0"
-    },
     {
       "number": 1577,
       "title": "La disinstallazione conservativa lascia JD Learn parzialmente installato e la reinstallazione fallisce",
@@ -1798,7 +1787,7 @@
       "labels": [
         "P1"
       ],
-      "updated": "2026-12-13T17:37:42Z",
+      "updated": "2026-12-13T17:51:30Z",
       "milestone": "1.0.0"
     },
     {
@@ -1809,7 +1798,7 @@
       "labels": [
         "P2"
       ],
-      "updated": "2026-12-13T16:36:27Z",
+      "updated": "2026-12-13T17:51:29Z",
       "milestone": "1.0.0"
     },
     {
@@ -7231,8 +7220,8 @@
   },
   "package": {
     "name": "JD-Learn-0.74.41-dev",
-    "createdAt": "2026-12-13T17:42:52Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49141428929/artifacts/16687444735"
+    "createdAt": "2026-12-13T17:55:12Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49142718477/artifacts/16688298650"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
