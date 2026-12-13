@@ -37,10 +37,10 @@
     "area": "CAT",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "162;204;207;208;482;520;522;524;526;528;905;907;908;1471",
     "todo": "Nessuno nel perimetro implementativo core CAT-04 1.0.0: 5/5 criteri implemented. Le verifiche manuali di combinazioni menu, lingue, breadcrumb e risultati Finder sono separate.",
-    "tests": "Provati HTML e metadati social, robots delle aree personali e rimozione SEO per contenuto riservato. Allineare il canonical tra voci e ricollaudare intestazioni, lingue, breadcrumb e tutte le combinazioni AC-69/85.",
+    "tests": "Nessuna per i cinque criteri CAT-04 nel loro perimetro 1.0.0. Verifiche HTTP e infrastrutturali non attestate da questo collaudo.",
     "criteria": "Ricerca Joomla e SEO.  Voci di menu, URL leggibili, metadati, immagini social per schede pubbliche; integrazione Smart Search. Area personale, risultati e contenuti protetti esclusi dall'indicizzazione. Il motore di ricerca applica gli stessi vincoli di accesso della navigazione"
   },
   {
@@ -334,10 +334,10 @@
     "area": "STU",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "185;187;190;1282;1377",
     "todo": "Nessuno nel perimetro approvato 1.0.0.",
-    "tests": "Testo, quiz, documento, audio e programma desktop/stretto verificati in parte. Restano video, lezioni bloccate e compatibilità su più template.",
+    "tests": "Nessuna per i tre criteri STU-02 in 1.0.0: indice, navigazione, materiali contestuali e adattamento. La riproduzione video resta distinta.",
     "criteria": "Aula.  Contenuto centrale, indice di moduli e lezioni, stato delle attività, navigazione precedente/successiva e materiali contestuali. Su smartphone l'indice è apribile senza sottrarre spazio costante al contenuto; su PC si evita di costringere a scorrere l'intera pagina per cambiare lezione"
   },
   {
@@ -917,10 +917,10 @@
     "area": "CORE",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "183;1036;1104;1106;1109;1118;1127;1128;1131;1148;1150;1324;1554",
     "todo": "Nessuno: nessun contesto software documentato CORE-11 resta escluso dalla matrice 1.0.0. L’accettazione manuale di AC-66 con plugin content reali e ruoli/installazioni Joomla differenti resta distinta.",
-    "tests": "Verificata anche la trascrizione audio visibile nel frontend. Restano combinazioni di contesti, ruoli e profili, con effettiva riproduzione video dove necessaria.",
+    "tests": "Nessuna per i due criteri CORE-11 nei contesti Joomla documentati. La riproduzione dei media e le verifiche di sicurezza restano distinte.",
     "criteria": "Editor e content plugin; Editor selezionato in Joomla; applicare gli eventi di preparazione contenuto nei contesti documentati, rispettando filtri e autorizzazioni"
   },
   {
@@ -939,10 +939,10 @@
     "area": "CORE",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "68;120;162;202;208;368;1039;1043;1070;1107;1108;1137;1155;1160;1156;1168;1169;1172;1177;1182;1251;1252;1253;1254;1383;1384",
     "todo": "Nessuno nel perimetro software AC-68/124; eventuali difetti emersi dal collaudo saranno tracciati separatamente.",
-    "tests": "Eseguire e registrare AC-68; AC-124 secondo docs/QA_TESTBOOK.md sul sito reale: menu, moduli, template, lingue, SEF, breadcrumb, accessi diretti e ACL.",
+    "tests": "Nessuna per AC-68/124 nella baseline CORE-13: menu e routing Joomla, lingua, breadcrumb, accesso diretto e ACL. Il redirect del vecchio alias non fa parte di questo esito.",
     "criteria": "Menu, moduli e routing;  Voci menu native per catalogo, categoria, percorso, corso, area personale, Pagina docente e Corsi di un docente; selezione del profilo, parametri, breadcrumbs, URL SEF e associazioni lingua. Le viste docente rispettano pubblicazione, lingua e accesso di profilo, campi e corsi, anche su URL diretto."
   },
   {
@@ -1676,10 +1676,10 @@
     "area": "EDGE",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "187;693;1264",
     "todo": "Nessuno nel perimetro software candidato; subordinato a CI completa.",
-    "tests": "AC-60/61 su ruoli e livelli reali, antenati, finestre, prerequisiti e URL diretti, account bloccato e attestato.",
+    "tests": "AC-60/61 su ruoli e livelli reali, antenati, finestre, prerequisiti e URL diretti, account bloccato e attestato. Review ancora visibile dopo la fine didattica per un discente già completato (#1571).",
     "criteria": "Catena di accesso.  Verificare disponibilità di corso/versione, stato e accesso delle categorie applicabili, account, livello del corso, iscrizione didattica e prerequisiti. Il livello della scheda riguarda soltanto la presentazione promozionale. Le categorie limitano la visibilità secondo le proprie regole e non concedono mai accesso alle lezioni. L'implementazione deve verificare esplicitamente le categorie ascendenti: il viewing access level non va confuso con l'ereditarietà dei permessi di modifica. Una voce di menu nascosta non protegge una risorsa; un URL diretto applica gli stessi controlli del servizio. Un account Joomla bloccato non scarica attestati tramite vecchi collegamenti"
   },
   {

@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-13T16:16:00.574631+00:00",
+  "generatedAt": "2026-12-13T16:27:34.268728+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "2485cd900248456f1a28dfe66d8d084512aca500",
+  "sourceCommit": "ed25206fc7333620317190026cb10bf871e20e9c",
   "progress": 100.0,
   "developmentProgress": 100.0,
-  "manualAcceptanceProgress": 52.56,
+  "manualAcceptanceProgress": 52.99,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 123,
-    "requirements_not_run": 111,
-    "requirements_partial": 70,
-    "requirements_passed": 52,
+    "requirements_with_recorded_result": 124,
+    "requirements_not_run": 110,
+    "requirements_partial": 67,
+    "requirements_passed": 56,
     "requirements_failed": 1,
-    "coverage_percent": 52.56,
-    "fully_accepted_percent": 22.22
+    "coverage_percent": 52.99,
+    "fully_accepted_percent": 23.93
   },
   "macroareas": [
     {
@@ -27,7 +27,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 74.42,
-      "manual_fully_accepted_percent": 48.84,
+      "manual_fully_accepted_percent": 51.16,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -59,7 +59,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 4,
       "manual_acceptance_coverage_percent": 78.95,
-      "manual_fully_accepted_percent": 31.58,
+      "manual_fully_accepted_percent": 36.84,
       "missing_criteria": 0,
       "unverifiable_criteria": 4,
       "unassessed_criteria": 0
@@ -123,7 +123,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 57.89,
-      "manual_fully_accepted_percent": 7.89,
+      "manual_fully_accepted_percent": 13.16,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -138,7 +138,7 @@
       "software_missing_criteria": 0,
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
-      "manual_acceptance_coverage_percent": 15.69,
+      "manual_acceptance_coverage_percent": 17.65,
       "manual_fully_accepted_percent": 13.73,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
@@ -165,7 +165,7 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 1,
+    "prOpen": 0,
     "issuesOpen": 6,
     "p0": 0,
     "p1": 3
@@ -173,22 +173,22 @@
   "prs": [
     {
       "number": 1572,
-      "title": "docs(qa): accettazione STU-02 e CORE-11, collaudo parziale EDGE-01",
+      "title": "docs(qa): accettazione aula, contenuti, rotte e metadati Joomla",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1572",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-13T16:15:22Z",
-      "mergedAt": null,
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-13T16:27:15Z",
+      "mergedAt": "2026-12-13T16:27:13Z",
       "labels": [
         "documentation",
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "cef6e60c4a41f0499ffc62ac9771705852ce38fe",
+      "headSha": "b7655c42248cff8b41c94d7c5c983ecb6112696e",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49132854815"
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49133153890"
       }
     },
     {
@@ -1752,25 +1752,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1461,
-      "title": "fix(l10n): traduce cestinazione e ripristino nel backend",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1461",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-12T02:34:14Z",
-      "mergedAt": "2026-12-12T02:34:11Z",
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "a35782c8e88863029b79e07f7213bf8fdbfc4a2e",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1783,7 +1764,7 @@
         "bug",
         "P2"
       ],
-      "updated": "2026-12-13T16:11:21Z",
+      "updated": "2026-12-13T16:20:39Z",
       "milestone": "1.0.0"
     },
     {
@@ -6894,13 +6875,121 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#registro-azioni-joomla-pubblicazione-migrazione-e-recupero",
         "evidence_note": "Joomla 6.2.2, candidata 0.74.41-dev. In User Actions Log, con filtro per estensione JD Learn, sono presenti le righe per la pubblicazione, la migrazione di un solo completamento e il recupero V1→V4. La colonna separata Name individua l’autore corretto, ma la descrizione del recupero mostra letteralmente il segnaposto {username}, difetto tracciato in [#1569](https://github.com/jeckodevelopment/jd_learn/issues/1569). La presenza delle righe è verificata; non si attesta la correttezza di quella descrizione, né si accetta integralmente CORE-17."
+      },
+      {
+        "id": "QA-STU-07441-CLASSROOM-NAVIGATION-MOBILE-FULL",
+        "requirement_ids": [
+          "STU-02"
+        ],
+        "title": "Accettazione STU-02: navigazione in aula su mobile e tablet",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.41-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49061832406/artifacts/16654074355",
+          "pr": 1554,
+          "commit": "58e4dc7f90a8cc5b1a1fc535c2dfd7bf5badcf4e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#accettazione-stu-02-navigazione-in-aula-su-mobile-e-tablet",
+        "evidence_note": "Joomla 6.2.2, candidata 0.74.41-dev, Cassiopeia. Un discente effettivamente iscritto alla V3 ha già completato il testo e il quiz. Con un wrapper nativo Joomla, a viewport di 390 px larghezza del documento e area di scorrimento orizzontale sono entrambe di 375 px. Il programma parte chiuso (aria-expanded=false); Invio lo apre senza spostare il focus, le due attività risultano completate e il quiz corrente è identificato da aria-current=page. Previous apre la lezione di testo con la propria regione dei materiali; Next torna al quiz. Il progresso al 100% permane in entrambi i passaggi. A 820 px il programma parte aperto e i materiali sono visibili; documento e area di scorrimento misurano entrambi 805 px, senza overflow orizzontale. Ripristinato il wrapper, bloccato l’account sintetico. Completano la prova QA-UI-07438-CLASSROOM-OUTLINE-NAVIGATION (desktop, 420 px e due schede), QA-SCR-07441-SEQUENCE-QUIZ-ACCESS-RETEST (Next bloccato e link al prerequisito), QA-MAT-07438-REQUIRED-DOCUMENT-EXPLICIT-CREDIT e QA-AUDIO-07441-CLASSROOM (Documento e Audio), QA-MAT-07441-INDEPENDENT-PAGINATION-FULL (materiali di corso e lezione separati, pagine 20+1). L’accettazione riguarda indice, navigazione, materiali visibili nel contesto e adattamento, non riproduzione video né accettazione integrale UI-11/SCR-06."
+      },
+      {
+        "id": "QA-EDGE-07441-CATEGORY-ACCOUNT-ACCESS-CHAIN",
+        "requirement_ids": [
+          "EDGE-01"
+        ],
+        "title": "Catena di accesso: categoria antenata, account bloccato e disponibilità",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.41-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49061832406/artifacts/16654074355",
+          "pr": 1554,
+          "commit": "58e4dc7f90a8cc5b1a1fc535c2dfd7bf5badcf4e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#catena-di-accesso-categoria-antenata-account-bloccato-e-disponibilita",
+        "evidence_note": "Joomla 6.2.2, candidata 0.74.41-dev. Con categoria antenata sintetica Registered e sottocategoria Public, il catalogo ospite omette il corso; i normali collegamenti già esistenti a corso e categoria figlia restituiscono 404. Il discente Registered già iscritto può usare Review al 100%. Bloccando l’account sintetico in Joomla senza terminare prima la sua sessione frontend, il precedente link personale al PDF e quello all’aula restituiscono entrambi 401, senza consegna del contenuto protetto. Ripristinando l’accesso della categoria antenata, il corso torna visibile al pubblico. Con Display in Menu su No per la voce catalogo ancora pubblicata, il suo normale alias resta raggiungibile nel rispetto dell’accesso; impostazione ripristinata. In una configurazione separata, un discente legittimo già completato continua a vedere Review dopo il salvataggio e la conferma di Learning ends nel passato, in UTC: osservazione registrata in [#1571](https://github.com/jeckodevelopment/jd_learn/issues/1571), senza dedurre il comportamento di altre estensioni. Non tutti i casi della catena di accesso sono superati; EDGE-01 resta non accettato."
+      },
+      {
+        "id": "QA-CORE-07441-JOOMLA-CONTENT-PREPARE-FULL",
+        "requirement_ids": [
+          "CORE-11"
+        ],
+        "title": "Accettazione CORE-11: editor e preparazione dei contenuti Joomla",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.41-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49061832406/artifacts/16654074355",
+          "pr": 1554,
+          "commit": "58e4dc7f90a8cc5b1a1fc535c2dfd7bf5badcf4e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#accettazione-core-11-editor-e-preparazione-dei-contenuti-joomla",
+        "evidence_note": "Joomla 6.2.2, candidata 0.74.41-dev. Un modulo Joomla Custom con testo sintetico è collocato in una posizione non usata dal template. Con TinyMCE si inserisce nella trascrizione di una lezione audio facoltativa il tag nativo {loadposition ...}; si associa un solo file audio/mpeg privato e Ready e si pubblica V6 dopo la revisione. Nel programma promozionale ospite compare soltanto il titolo, senza il marcatore. Il discente sintetico iscritto a V6 apre la lezione allo 0% ed espande Audio transcript: il marcatore compare esattamente una volta nella trascrizione e nel documento, senza il tag grezzo. Dopo logout, il precedente link ordinario dell’aula restituisce 401 senza il marcatore, assente anche dalla home. Account sintetico bloccato. QA-CORE-07438-NATIVE-CONTENT-PREPARE copre descrizioni di corso, docente, categoria e percorso, anteprima pubblica autorizzata, corpo protetto e campi Editor di corso e lezione. QA-CORE-07438-YOUTUBE-TRANSCRIPT copre la preparazione della trascrizione video indipendentemente dal playback. QA-CORE-07438-JOOMLA-EDITOR-AND-CONTENT copre la scelta dell’editor Joomla, il campo Editor del docente con Safe HTML e accesso Registered, e il filtro del markup innocuo fuori lista nella biografia. Insieme attestano i due criteri e i contesti di preparazione documentati. Questa prova non attesta riproduzione audio/video, player esterni o analisi di sicurezza dell’HTML."
+      },
+      {
+        "id": "QA-CORE-07441-NATIVE-TEACHER-ROUTES-FULL",
+        "requirement_ids": [
+          "CORE-13"
+        ],
+        "title": "Accettazione CORE-13: menu Joomla e rotte dei docenti",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.41-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49061832406/artifacts/16654074355",
+          "pr": 1554,
+          "commit": "58e4dc7f90a8cc5b1a1fc535c2dfd7bf5badcf4e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#accettazione-core-13-menu-joomla-e-rotte-dei-docenti",
+        "evidence_note": "AC-68/124. Joomla 6.2.2, candidata 0.74.41-dev. Per lo stesso docente pubblico sintetico si aprono quattro voci Joomla native: Teacher page e Courses by teacher, ciascuna in en-GB e it-IT, con alias SEF correnti, lingua attesa, breadcrumb corretti e un solo H1 per vista. La vista profilo contiene la biografia, quella dei soli corsi no; l’email dell’account Joomla collegato non compare. Un corso pubblico assegnato temporaneamente è visibile in tutte le quattro viste; passando il livello promozionale a Registered scompare da ospite e torna riportandolo a Public. Togliendo dalla pubblicazione il solo docente, tutte e quattro le rotte note negano o non mostrano il profilo; ripubblicandolo, tornano accessibili. Con SEF disattivato, i moduli menu Joomla in entrambe le lingue emettono normali link con Itemid e tutte e quattro le voci aprono lo stesso profilo o il suo corso. Ripristinato SEF. Cambiando temporaneamente l’alias inglese Teacher page, il link al docente nella scheda del corso punta al nuovo alias esatto e apre il breadcrumb corretto senza duplicati; ripristinando l’alias ricompare il link originario. Non provato il reindirizzamento del vecchio alias. Completano la prova QA-CORE-07438-TEACHER-ROUTE-BREADCRUMB, QA-CAT-07441-TEACHER-LOCALIZED-MENU, QA-UI-07438-UI20-FULL e QA-CORE-07441-NATIVE-TAGGED-ITEMS-ACCESS per categorie e ACL, e QA-PATH-07418-GUEST per la rotta di percorso. Assegnazione docente e ACL del corso ripristinate, notifiche No."
+      },
+      {
+        "id": "QA-LCM-07441-TEACHER-UNPUBLISH-FILTER",
+        "requirement_ids": [
+          "LCM-04"
+        ],
+        "title": "Stato docente dopo ritiro e filtro del registro",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.41-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49061832406/artifacts/16654074355",
+          "pr": 1554,
+          "commit": "58e4dc7f90a8cc5b1a1fc535c2dfd7bf5badcf4e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#stato-docente-dopo-ritiro-e-filtro-del-registro",
+        "evidence_note": "Joomla 6.2.2, candidata 0.74.41-dev. Il ritiro del solo docente sintetico applica correttamente lo stato Unpublished e impedisce l’accesso dalle quattro rotte note. La toolbar torna però al filtro Trashed, per cui il profilo non appare finché l’operatore non sceglie Unpublished; lo stato persistito è corretto. La ripubblicazione ripristina le rotte. Difetto di navigazione tracciato in [#1573](https://github.com/jeckodevelopment/jd_learn/issues/1573). Alcune transizioni sono verificate; non accettato integralmente LCM-04."
+      },
+      {
+        "id": "QA-CAT-07441-SEO-ROUTES-AND-INDEXING-FULL",
+        "requirement_ids": [
+          "CAT-04"
+        ],
+        "title": "Accettazione CAT-04: rotte, metadati e indicizzazione",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.41-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49061832406/artifacts/16654074355",
+          "pr": 1554,
+          "commit": "58e4dc7f90a8cc5b1a1fc535c2dfd7bf5badcf4e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#accettazione-cat-04-rotte-metadati-e-indicizzazione",
+        "evidence_note": "AC-69/85 per il perimetro CAT-04. Joomla 6.2.2, candidata 0.74.41-dev. Con promozione e fruizione Public per il corso sintetico, si segue il link reale da catalogo e categoria in entrambe le lingue: quattro percorsi caricati, con breadcrumb localizzati. Nella stessa lingua, le due diverse voci di menu emettono esattamente lo stesso canonical e un og:url uguale al canonical. La destinazione canonica neutra del componente varia solo per la lingua. Questo supera il difetto precedente di QA-CAT-07418-SEO-CANONICAL-ROUTES. Ripristinando la fruizione Registered con scheda promozionale ancora pubblica, scompaiono canonical e og:url e il meta robots HTML riporta noindex, nofollow. QA-CAT-07418-SEO-METADATA documenta titolo personalizzato, descrizione, Open Graph con immagine locale e noindex/nofollow per l’aula e My certificates, senza metadati di condivisione. QA-CORE-07438-CORE14-FULL attesta l’aggiornamento dell’indice nativo Finder al variare di categoria, stato, lingua e livello di fruizione, con segregazione IT/EN. QA-CORE-07441-NATIVE-TEACHER-ROUTES-FULL e QA-UI-07441-CATALOG-NATIVE-MENU-FULL completano i riscontri su menu nativi, configurazioni SEF, contesto e ACL. L’accettazione riguarda le rotte e l’indicizzazione del perimetro SEO del prodotto: non misura intestazioni HTTP, CDN o motori di ricerca esterni."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.41-dev",
-    "createdAt": "2026-12-13T16:14:06Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49131414378/artifacts/16683149627"
+    "createdAt": "2026-12-13T16:26:46Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49133153890/artifacts/16684129513"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
