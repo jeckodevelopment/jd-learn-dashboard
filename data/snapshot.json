@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-13T01:14:16.610742+00:00",
+  "generatedAt": "2026-12-13T01:21:54.014894+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "e7df2b7e396a1a9a37dd23bca25191b96a899e04",
+  "sourceCommit": "e45aeee0821c8dd7d69bc08ebec255a088bc1c47",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 52.56,
@@ -171,6 +171,26 @@
     "p1": 0
   },
   "prs": [
+    {
+      "number": 1542,
+      "title": "docs(qa): registra la pubblicazione con versioni coesistenti",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1542",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-13T01:21:38Z",
+      "mergedAt": "2026-12-13T01:21:36Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "a66d0daee33931454489477434534900c24c82f7",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49050004726"
+      }
+    },
     {
       "number": 1541,
       "title": "docs(qa): accetta il registro iscritti essenziale",
@@ -386,9 +406,9 @@
       "milestone": "1.0.0",
       "headSha": "5f9cf51afc243cc47d92c9e183a8fd40db423811",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49037928668"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1721,26 +1741,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "7a908aefb02bd62b1c6b15731ff5daaf15643eaa",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1418,
-      "title": "Registra la scadenza didattica con iscrizione attiva",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1418",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-11T17:02:28Z",
-      "mergedAt": "2026-12-11T17:02:25Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "41dd21aaf32e5a90167654c33a1d4892d5d7f3de",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -6351,13 +6351,32 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#registro-iscritti-paginazione-e-accettazione-del-perimetro-essenziale",
         "evidence_note": "Joomla 6.2.2/JD Learn 0.74.41-dev, backend en-GB. Enrolment roster di un corso sintetico, due iscrizioni Active: 0% Not started e 100% Completed, account distinti. La seconda è stata aggiunta con ammissione singola, verifica di anteprima, motivo e conferma; account nuovamente bloccato. Ricerca e filtri combinati versione, discente, stato Active e avanzamento Completed restituiscono solo la riga attesa; In progress restituisce zero e il messaggio vuoto. Impostato un record per pagina: clic sul numero 2 e sui comandi Avanti e Indietro sposta la pagina conservando Active, le righe sono diverse; prima/ultima e attivazione da tastiera verificate. Dopo aver raggiunto pagina 2, filtro Completed riporta al solo risultato corretto; limite standard ripristinato. In un tentativo concatenato l’azione non ha cambiato subito pagina; usando la schermata a caricamento concluso i controlli si sono ripetuti con esito positivo. Copertura integrata dei 3 criteri 1.0.0 AC-128: registro per il solo corso autorizzato, lettura e filtri, azioni singole autorizzate con audit, già verificati in QA-SCR-07418-ROSTER-FILTERS e QA-SCR-07438-ROSTER-DELEGATION, e paginazione ora ricollaudata dopo #1519. Dashboard KPI, export e operazioni massive non compresi. Nessuna notifica inviata."
+      },
+      {
+        "id": "QA-AUT-07441-PUBLISH-UPDATE-COEXISTENCE",
+        "requirement_ids": [
+          "AUT-02",
+          "CORE-15"
+        ],
+        "title": "Revisione e pubblicazione di un aggiornamento con versioni coesistenti",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.41-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49034723496/artifacts/16642049877",
+          "pr": 1522,
+          "commit": "4dbfee801b5b332d0f4e5b229804537f9f17bb38"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#revisione-e-pubblicazione-di-un-aggiornamento-con-versioni-coesistenti",
+        "evidence_note": "Joomla 6.2.2/JD Learn 0.74.41-dev. Sul corso sintetico sequenziale con una sola iscrizione esistente a v1 al 100%, la bozza v2 contiene il titolo rivisto della lezione facoltativa. Send for review porta v2 a In review, blocca le modifiche, v1 del corso rimane pubblicata. Approve and publish apre il confronto v1→v2 e indica una sola iscrizione che rimane su v1, senza identità. Confermato esplicitamente Publish update: v2 è Published con titolo rivisto. Prima della nuova assegnazione il registro conserva la stessa iscrizione v1, edizione originale, Active, Completed 100%, stesso timestamp di completamento. Una seconda ammissione amministrativa sintetica apre l’anteprima su v2 e, confermata, crea la nuova riga v2 con edizione distinta, Active, Not started 0%. Le due righe coesistono; nessuna migrazione o perdita di progresso. Il secondo utente è stato nuovamente bloccato; nessun invio e coda vuota con tutti gli stati e i tipi selezionati. Esito parziale: non provati revisore distinto, conflitti tra anteprima e conferma, altri tipi di lezione o interazione frontend delle due versioni."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.41-dev",
-    "createdAt": "2026-12-13T01:13:02Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49049140664/artifacts/16649325687"
+    "createdAt": "2026-12-13T01:20:35Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49050004726/artifacts/16648409292"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
