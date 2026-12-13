@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-13T02:29:47.655051+00:00",
+  "generatedAt": "2026-12-13T02:39:17.488893+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "d9679239f99e9cff545cbc5aceacece0d1b1ad51",
+  "sourceCommit": "433e3ad35641f5c6fcfb5210e748a05f960f9ec4",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 52.56,
@@ -165,59 +165,19 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 5,
-    "issuesOpen": 16,
+    "prOpen": 4,
+    "issuesOpen": 14,
     "p0": 0,
     "p1": 4
   },
   "prs": [
-    {
-      "number": 1555,
-      "title": "fix(tags): mostra i corsi visibili in Tagged Items di Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1555",
-      "status": "open",
-      "draft": false,
-      "updated": "2026-12-13T02:24:02Z",
-      "mergedAt": null,
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "2374db1899f5b0d0c38b277fb3bde20a620661e7",
-      "ci": {
-        "status": "in_progress",
-        "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49056135753"
-      }
-    },
-    {
-      "number": 1552,
-      "title": "fix: chiarisci anteprima degli accessi e disponibilità della bozza",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1552",
-      "status": "open",
-      "draft": false,
-      "updated": "2026-12-13T02:22:01Z",
-      "mergedAt": null,
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "c07c4bb95815d93bbe9aa7d7eb7c956921a1e9a1",
-      "ci": {
-        "status": "in_progress",
-        "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49055961323"
-      }
-    },
     {
       "number": 1549,
       "title": "fix: chiarisce etichette e stati di JD Learn",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1549",
       "status": "open",
       "draft": false,
-      "updated": "2026-12-13T02:21:37Z",
+      "updated": "2026-12-13T02:30:39Z",
       "mergedAt": null,
       "labels": [
         "bug",
@@ -225,11 +185,31 @@
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "2c822067fd74d886ad8b436b6ea4846292867c89",
+      "headSha": "aded956bf35b755c5de2f22134038912c760650b",
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49055927099"
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49056714877"
+      }
+    },
+    {
+      "number": 1555,
+      "title": "fix(tags): mostra i corsi visibili in Tagged Items di Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1555",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-12-13T02:30:31Z",
+      "mergedAt": null,
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "3c3106132f11a8a7e2fbccf3c78168c703a56e25",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49056702024"
       }
     },
     {
@@ -269,6 +249,26 @@
         "status": "completed",
         "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49053722139"
+      }
+    },
+    {
+      "number": 1552,
+      "title": "fix: chiarisci anteprima degli accessi e disponibilità della bozza",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1552",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-13T02:38:58Z",
+      "mergedAt": "2026-12-13T02:38:56Z",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "a73d381e2566a70ba2c615c87ec565d0d35a3c52",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49056790400"
       }
     },
     {
@@ -326,9 +326,9 @@
       "milestone": "1.0.0",
       "headSha": "cafaa7abf889e673e601db7b38257bc3f876fc7b",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49053482717"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1826,26 +1826,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1442,
-      "title": "Registra collaudi Joomla su modelli email e anteprima senza invio",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1442",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-11T20:35:14Z",
-      "mergedAt": "2026-12-11T20:35:11Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "097ffa32166da8c1bcfe092e85845799ea85a86a",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1942,17 +1922,6 @@
       "milestone": "1.0.0"
     },
     {
-      "number": 1532,
-      "title": "[P2] Anteprima editoriale: «Can access course content» è fuorviante su un corso non pubblicato",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1532",
-      "priority": "P2",
-      "labels": [
-        "P2"
-      ],
-      "updated": "2026-12-12T23:48:20Z",
-      "milestone": "1.0.0"
-    },
-    {
       "number": 1530,
       "title": "[P2] Editor lezioni: i campi video restano attivi per una lezione Testo",
       "url": "https://github.com/jeckodevelopment/jd_learn/issues/1530",
@@ -1973,18 +1942,6 @@
         "P2"
       ],
       "updated": "2026-12-12T20:38:21Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1512,
-      "title": "Programma: «Edit curriculum» proposto all’editor anche quando la creazione della bozza è negata",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1512",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-12T20:25:19Z",
       "milestone": "1.0.0"
     },
     {
@@ -6536,8 +6493,8 @@
   },
   "package": {
     "name": "JD-Learn-0.74.41-dev",
-    "createdAt": "2026-12-13T02:28:19Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49055961323/artifacts/16652085915"
+    "createdAt": "2026-12-13T02:38:37Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49056702024/artifacts/16652002877"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
