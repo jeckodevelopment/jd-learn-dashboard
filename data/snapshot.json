@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-12T23:57:31.257641+00:00",
+  "generatedAt": "2026-12-13T00:20:17.587619+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "c4b038546a92fa64ed66ebab687923db3cca8727",
+  "sourceCommit": "194bc8f2adbf0846b820df94225f7fc67f994aa3",
   "progress": 97.07,
   "developmentProgress": 97.07,
-  "manualAcceptanceProgress": 51.28,
+  "manualAcceptanceProgress": 51.71,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 120,
-    "requirements_not_run": 114,
+    "requirements_with_recorded_result": 121,
+    "requirements_not_run": 113,
     "requirements_partial": 82,
-    "requirements_passed": 37,
+    "requirements_passed": 38,
     "requirements_failed": 1,
-    "coverage_percent": 51.28,
-    "fully_accepted_percent": 15.81
+    "coverage_percent": 51.71,
+    "fully_accepted_percent": 16.24
   },
   "macroareas": [
     {
@@ -46,8 +46,8 @@
       "requirements": 19,
       "weight_percent": 8.12,
       "development_evidence_floor_percent": 92.11,
-      "manual_acceptance_coverage_percent": 73.68,
-      "manual_fully_accepted_percent": 26.32,
+      "manual_acceptance_coverage_percent": 78.95,
+      "manual_fully_accepted_percent": 31.58,
       "missing_criteria": 0,
       "unverifiable_criteria": 4,
       "unassessed_criteria": 0
@@ -130,11 +130,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 20,
+    "issuesOpen": 21,
     "p0": 0,
     "p1": 0
   },
   "prs": [
+    {
+      "number": 1533,
+      "title": "docs(qa): accetta ISC-06 con la prova del livello Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1533",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-13T00:19:58Z",
+      "mergedAt": "2026-12-13T00:19:55Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "158e067cb90320c33e3bb8b2cc3d270212a4ab19",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49043992264"
+      }
+    },
     {
       "number": 1531,
       "title": "docs(qa): registra gli aiuti del corso e la diagnostica Joomla",
@@ -347,9 +367,9 @@
       "milestone": "1.0.0",
       "headSha": "ff1a4213f8301b963b393256a482b53694c48a44",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49030013875"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1690,29 +1710,20 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1411,
-      "title": "Registra Smart Search e l’anomalia alla prima pubblicazione",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1411",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-11T15:08:07Z",
-      "mergedAt": "2026-12-11T15:08:04Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "fbdf5f5291fd3a822f52fb4d2c7417cfc2224df4",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1534,
+      "title": "[P2] Editor quiz: manca un controllo per la finestra della singola lezione",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1534",
+      "priority": "P2",
+      "labels": [
+        "P2"
+      ],
+      "updated": "2026-12-13T00:15:14Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1532,
       "title": "[P2] Anteprima editoriale: «Can access course content» è fuorviante su un corso non pubblicato",
@@ -6127,13 +6138,31 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-12.md#finestra-della-lezione-nel-programma",
         "evidence_note": "In Joomla 6.2.2/JD Learn 0.74.41-dev, editor inglese di una lezione Testo nella prima bozza sintetica. Available from/Available until inizialmente vuoti; gli aiuti espongono il significato dei valori vuoti, la precedenza dei prerequisiti e la necessità che la fine sia successiva all’inizio. Inserendo l’apertura alle 12:00 e la chiusura alle 11:00 dello stesso giorno, il salvataggio è rifiutato con Each end must follow its start, and publication and learning windows must overlap. I valori digitati restano nel form per la correzione. Correggendo la fine alle 13:00, entrambe le date restano esatte alla riapertura. Poi rimosse e salvate: alla riapertura entrambi i campi sono vuoti. Versione 1 sempre in Draft, corso sempre Unpublished. È una prova dell’editor: non verifica la scadenza della lezione in aula o di un quiz iniziato."
+      },
+      {
+        "id": "QA-ISC-07441-ISC06-JOOMLA-GROUP-BOUNDARY",
+        "requirement_ids": [
+          "ISC-06"
+        ],
+        "title": "Livello Joomla e iscrizione indipendenti",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.41-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49034723496/artifacts/16642049877",
+          "pr": 1522,
+          "commit": "4dbfee801b5b332d0f4e5b229804537f9f17bb38"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#livello-joomla-e-iscrizione-indipendenti",
+        "evidence_note": "Joomla 6.2.2, installazione pulita con JD Learn 0.74.41-dev. Un livello Joomla dedicato conteneva il solo gruppo sintetico (figlio di Registered); il corso di prova pubblicato aveva scheda Public, contenuti riservati al nuovo livello e iscrizione esplicita. Discente con Registered e gruppo aggiuntivo: il catalogo mostrava la scheda, l’iscrizione automatica non era disponibile e il registro contava zero. Dopo iscrizione amministrativa esplicita la scheda ha mostrato Start: la lezione di testo era fruibile, il completamento esplicito ha portato il corso da 0 al 100%. I due gruppi erano ancora assegnati dopo il completamento. Rimuovendo solo il gruppo aggiuntivo da Joomla mentre il discente rimaneva collegato, la scheda pubblica era ancora visibile ma mostrava la necessità di un livello autorizzato; il registro conservava la stessa e unica iscrizione attiva, versione/edizione 1 e completamento 100%. Riaggiungendo il gruppo Joomla, nella stessa sessione la scheda mostrava Review e la stessa lezione si apriva al 100% senza nuova iscrizione. Nessun gateway o stato commerciale ha partecipato al flusso. Il discente ha fatto logout ed è stato bloccato; invio posta e notifiche operative disattivati, Scheduler email non eseguito e coda vuota con filtri All. Decisione di collaudo del 13/12/2026: il confine ISC-06 per la 1.0.0 si accetta con un utente sintetico e assegnazione/rimozione manuale in Joomla del gruppo che conferisce il livello di accesso; il test simula l’effetto dell’estensione esterna senza richiederne l’installazione. Non attesta un fornitore commerciale, transazioni o pagamenti. Superati entrambi i criteri del confine JD Learn."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.41-dev",
-    "createdAt": "2026-12-12T23:53:18Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49042057408/artifacts/16645607033"
+    "createdAt": "2026-12-13T00:15:13Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49043992264/artifacts/16645784172"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

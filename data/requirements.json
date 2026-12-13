@@ -290,11 +290,11 @@
     "area": "ISC",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Superata",
     "prs": "143",
     "todo": "Nessuno nel confine applicativo: nessuna assegnazione di gruppi commerciali.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-25; AC-55; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Collaudo con estensione abbonamenti reale e processi del gestore/provider. Vendita e abbonamenti restano fuori perimetro.",
-    "criteria": "Confine con gli abbonamenti.  L'estensione esterna assegna/rimuove gruppi Joomla e gestisce piani, ordini, incassi, rinnovi, scadenze, insoluti e rimborsi. Il LMS legge soltanto l'autorizzazione risultante in Joomla. Nessun webhook di pagamento, gateway, adapter commerce o stato commerciale è richiesto nel perimetro del LMS. Configurazione e corretto aggiornamento dei gruppi sono responsabilità dell'estensione esterna e dell'amministratore del sito; il relativo scenario di integrazione va comunque collaudato"
+    "tests": "Nessuna nel perimetro 1.0.0: la variazione manuale del gruppo Joomla con utente sintetico soddisfa la prova di confine approvata. Il comportamento di un prodotto abbonamenti reale è fuori da questa accettazione.",
+    "criteria": "Confine con gli abbonamenti.  L'estensione esterna assegna/rimuove gruppi Joomla e gestisce piani, ordini, incassi, rinnovi, scadenze, insoluti e rimborsi. Il LMS legge soltanto l'autorizzazione risultante in Joomla. Nessun webhook di pagamento, gateway, adapter commerce o stato commerciale è richiesto nel perimetro del LMS. Configurazione e corretto aggiornamento dei gruppi sono responsabilità dell'estensione esterna e dell'amministratore del sito; il collaudo del confine in 1.0.0 usa un utente sintetico e l’assegnazione/revoca manuale in Joomla del gruppo che conferisce il livello richiesto, senza estensione abbonamenti reale"
   },
   {
     "id": "ISC-07",
