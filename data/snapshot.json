@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-13T00:41:35.965098+00:00",
+  "generatedAt": "2026-12-13T00:54:20.544916+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "f1f2a80b004bb8b1fbda0296a7487d8159e81b51",
+  "sourceCommit": "6fd8a77e6194790d468e9433ae3613aedefdaca3",
   "progress": 97.07,
   "developmentProgress": 97.07,
   "manualAcceptanceProgress": 52.56,
@@ -129,12 +129,52 @@
   "progressBasis": "Criterion-based evidence floor with equal weight per in-scope requirement; unverifiable and unassessed criteria count as zero. Manual acceptance is calculated independently from REQUIREMENTS_STATUS.csv.",
   "counts": {
     "requirements": 269,
-    "prOpen": 0,
+    "prOpen": 1,
     "issuesOpen": 22,
     "p0": 0,
     "p1": 0
   },
   "prs": [
+    {
+      "number": 1539,
+      "title": "docs(audit): separa sviluppo implementativo e gate di accettazione 1.0.0",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1539",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-12-13T00:47:25Z",
+      "mergedAt": null,
+      "labels": [
+        "documentation",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "ce40528c2301a8f3e8e88683a9e7d270d801ef6a",
+      "ci": {
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49047558789"
+      }
+    },
+    {
+      "number": 1538,
+      "title": "docs(qa): registra ciclo percorsi e revisione didattica",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1538",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-13T00:54:03Z",
+      "mergedAt": "2026-12-13T00:54:01Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "b9f556aa58d0e229d349f385433b8504aab73c69",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49047306140"
+      }
+    },
     {
       "number": 1537,
       "title": "docs(qa): registra la sequenza didattica e le finestre dei materiali",
@@ -329,9 +369,9 @@
       "milestone": "1.0.0",
       "headSha": "4dbfee801b5b332d0f4e5b229804537f9f17bb38",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49034723496"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -348,9 +388,9 @@
       "milestone": "1.0.0",
       "headSha": "59de8f6056785eac6dab214f31134f3a26e23790",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49033056313"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1685,26 +1725,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "f4c5a104bc4e4a113a176da712767591756e614c",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1414,
-      "title": "Registra il collaudo di tag, campi nativi e metadati Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1414",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-11T16:08:30Z",
-      "mergedAt": "2026-12-11T16:08:27Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "f130ac0df5aef8dcc297fa8149f9faa49150b294",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -6241,13 +6261,51 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#spostamento-di-una-lezione-tra-moduli-in-bozza",
         "evidence_note": "Joomla 6.2.2/JD Learn 0.74.41-dev, backend en-GB. In una nuova copia in bozza del corso sequenziale, creato un secondo modulo vuoto. La lezione facoltativa nel primo modulo ha un prerequisito esplicito, la prima obbligatoria. Usando Move to another module e selezionando il secondo modulo, il programma mostra due lezioni nel modulo sorgente e una in quello di destinazione. Alla riapertura, la lezione conserva lo stesso identificativo della copia, il testo, il flag Optional e il prerequisito esplicito; il secondo modulo è selezionato. Il corso sorgente resta pubblicato con un modulo e tre lezioni nel programma originale. La copia resta non pubblicata, Version 1 Draft. Esito parziale SCR-13. Non provati i riferimenti di quiz o materiali durante lo spostamento, riordino con altri controlli, ruoli delegati, altre lingue o pubblicazione della copia."
+      },
+      {
+        "id": "QA-LCM-07441-PATHWAY-BULK-ROLLBACK",
+        "requirement_ids": [
+          "LCM-03"
+        ],
+        "title": "Ripristino massivo e rollback dei percorsi",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.41-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49034723496/artifacts/16642049877",
+          "pr": 1522,
+          "commit": "4dbfee801b5b332d0f4e5b229804537f9f17bb38"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#ripristino-massivo-e-rollback-dei-percorsi",
+        "evidence_note": "Joomla 6.2.2/JD Learn 0.74.41-dev. Nella stessa categoria di prova creati due percorsi sintetici vuoti, uno Published e uno Archived. Selezionati entrambi e applicato Archive: il primo diventa Archived e avanza di una revisione, quello già Archived conserva revisione e stato. Trash li porta entrambi nel Cestino; Restore massivo li riporta a Unpublished, senza pubblicare. Controllo in due schede: in A sono selezionati entrambi mentre Unpublished; in B si cestina soltanto quello con ID maggiore. In A, Publish sulla selezione non aggiornata viene rifiutato con pagina Joomla 403 e messaggio generico. Ricaricando i filtri, quello con ID minore resta Unpublished alla stessa revisione e quello con ID maggiore resta Trashed alla revisione conseguente al solo cestinamento. Non c’è pubblicazione parziale del lotto. Ripristinato il secondo singolarmente; entrambi terminano Unpublished. Nessun dato esterno o versione didattica pubblicata modificati. In una prova separata, cestinato nuovamente solo il percorso vuoto con ID maggiore. Delete mostra una conferma esplicita, limitata ai percorsi vuoti nel Cestino; con Yes il Cestino passa da una riga a zero. Tolti i filtri, quello con ID minore resta Unpublished alla stessa revisione 4. Il percorso superstite viene poi associato a un corso sintetico esistente e cestinato: Delete con conferma è rifiutato con il messaggio Cannot permanently delete this pathway: associated courses or protected dependencies are present. Rimane Trashed alla stessa revisione; Restore lo rimette Unpublished e l’editor mostra ancora il corso associato. Esito parziale LCM-03: non provati ruoli delegati e upgrade."
+      },
+      {
+        "id": "QA-AUT-07441-PUBLICATION-REVIEW-CANCEL",
+        "requirement_ids": [
+          "AUT-02",
+          "CORE-15",
+          "DOC-05"
+        ],
+        "title": "Annullamento della revisione di pubblicazione e Guida contestuale",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.41-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49034723496/artifacts/16642049877",
+          "pr": 1522,
+          "commit": "4dbfee801b5b332d0f4e5b229804537f9f17bb38"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#annullamento-della-revisione-e-guida-contestuale",
+        "evidence_note": "Joomla 6.2.2/JD Learn 0.74.41-dev, backend en-GB. Aperta una copia v2 del corso sintetico già pubblicato, rinominata una lezione facoltativa, poi aperta la schermata Review programme update. L’anteprima distingue v1 e v2, conta una sola iscrizione esistente che resta su v1 e non ne mostra l’identità. Help apre la guida Publication review; il pulsante nel documento apre il manuale amministrativo al capitolo omonimo. Con Cancel, v2 resta Draft con il titolo modificato, v1 resta Published con il titolo originario e il registro conferma la stessa iscrizione v1, Active e Completed 100%. Nessuna conferma di pubblicazione o invio. Esito parziale: non provati altri ruoli, revisione divenuta obsoleta, la guida in italiano, accessibilità con lettore di schermo e aggiornamento."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.41-dev",
-    "createdAt": "2026-12-13T00:35:34Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49045856667/artifacts/16646828014"
+    "createdAt": "2026-12-13T00:50:56Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49047306140/artifacts/16647987183"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
