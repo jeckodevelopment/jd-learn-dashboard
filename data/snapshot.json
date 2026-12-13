@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-13T18:46:05.102854+00:00",
+  "generatedAt": "2026-12-13T20:07:31.020182+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "cdfa62f179b13b9ae2d2607b0d0ab63415a3f09e",
+  "sourceCommit": "e15a1278c90f2feb1b8a16ea656a654cb01f7113",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 54.7,
@@ -177,18 +177,38 @@
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1579",
       "status": "open",
       "draft": false,
-      "updated": "2026-12-13T18:00:23Z",
+      "updated": "2026-12-13T18:58:00Z",
       "mergedAt": null,
       "labels": [
         "bug",
         "P1"
       ],
       "milestone": "1.0.0",
-      "headSha": "8b8c739c8ece3976bcd7182f4aa2fb093db0af14",
+      "headSha": "4823769ac42391331eba1d97328ada0b72f58d85",
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49144005836"
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49150127206"
+      }
+    },
+    {
+      "number": 1583,
+      "title": "docs(qa): recupero attestati con Scheduler CLI nativo",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1583",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-13T20:07:06Z",
+      "mergedAt": "2026-12-13T20:07:04Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "18b1dc900ecbffc88903c979e224203f2023a9b9",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49150412608"
       }
     },
     {
@@ -366,9 +386,9 @@
       "milestone": "1.0.0",
       "headSha": "170f6e4b888a6efdef3d59d72a935b56105ea35d",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49128887166"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -386,9 +406,9 @@
       "milestone": "1.0.0",
       "headSha": "51af6645cc63043258e3ba24a0ce7582febf2d4b",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49127960967"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1758,25 +1778,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1467,
-      "title": "Ripristina i tag Joomla nell’editor dei corsi",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1467",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-12T05:05:45Z",
-      "mergedAt": "2026-12-12T05:05:43Z",
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "17561c4b8640cfff2166b88ad0c56bde4e27b516",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1788,7 +1789,7 @@
       "labels": [
         "P1"
       ],
-      "updated": "2026-12-13T17:51:30Z",
+      "updated": "2026-12-13T18:55:53Z",
       "milestone": "1.0.0"
     },
     {
@@ -7291,13 +7292,32 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#collaudi-locali-nativi-scheduler-ripristino-e-aggiornamento",
         "evidence_note": "Riprodotti in locale i passi del solo job prepare dal workflow di rilascio del commit d2b9b2c1d5b41a53af2e7e75ad31aca398533127. Generati lo ZIP pkg_jlms-1.0.0.zip, il checksum SHA-256 f9b66ad8515165336ac6d1e1bfccc1452e41ad4db01275bc9d84a39351a0a333, feed, changelog nativo, ZIP delle guide e attestazione JSON candidate_not_approved. Versione 1.0.0 coerente nei 12 manifest dei costituenti; checksum verificato. Due suite FTPS con simulazione, 5 e 7 prove superate; nessuna connessione FTPS reale. Su una copia locale isolata Joomla 6.2.1 / PHP 8.4.28 / MariaDB 11.8.9, il feed generato con i soli URL delle risorse adattati a HTTPS locale propone 1.0.0 a pkg_jlms (client_id=0). Il modello nativo legge il changelog prima dell’aggiornamento; l’Updater installa lo ZIP 1.0.0 esatto da 0.74.41. Restano invariati corso/versione 1, iscrizione al 100%, documento, PDF, configurazione Joomla e blob protetto. In una seconda copia isolata, un feed con piattaforma incompatibile non offre l’aggiornamento; un feed compatibile con ZIP intenzionalmente assente (404) offre 1.0.0 e il changelog ma l’upgrade fallisce senza cambiare 0.74.41. Entrambi lasciano invariati identificativi, configurazione, completamento al 100% e PDF. Nessun workflow GitHub Actions avviato, nessun accesso al feed pubblico, nessuna pubblicazione o prova del browser di hosting. Il collaudo della release resta incompleto."
+      },
+      {
+        "id": "QA-CERT-100-NATIVE-CLI-RECOVERY",
+        "requirement_ids": [
+          "JOO-04",
+          "CORE-19",
+          "CERT-06",
+          "CERT-08"
+        ],
+        "title": "Recupero attestati con Scheduler CLI nativo sulla candidata 1.0.0",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "1.0.0",
+          "commit": "d2b9b2c1d5b41a53af2e7e75ad31aca398533127"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#recupero-attestati-con-scheduler-cli-nativo-sulla-candidata-100",
+        "evidence_note": "Joomla 6.2.1 / PHP 8.4.28 / MariaDB 11.8.9, installazione locale isolata, candidata 1.0.0 non pubblicata. In tre varianti, l’anteprima e l’API amministrativa di JD Learn mettono in coda un solo attestato sintetico prima dell’esecuzione del task nativo da CLI (scheduler:run). Recupero selettivo su PDF integro: 1/1, skipped_intact; documento, progresso e byte del PDF del discente restano identici. Recupero completo: 1/1, regenerated; una sola revisione del documento, stesso ID, seriale, snapshot di identità e modello, stesso progresso e PDF rigenerato leggibile dal discente originario. Recupero selettivo con PDF mancante: rimosso appositamente un solo file nella copia isolata, conservandolo privatamente; il task termina 1/1, regenerated e crea una sola revisione. Restano invariati ID, seriale, snapshot e progresso; il proprietario originario ottiene il nuovo PDF valido. Una seconda esecuzione dopo ciascun job lascia stato e revisione invariati e non produce un’ulteriore rigenerazione. Non provati PDF alterato o non autenticabile, cron del provider, invio posta, browser o hosting remoto. Il caso è parziale e non modifica il conteggio delle accettazioni."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.41-dev",
-    "createdAt": "2026-12-13T18:37:06Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49147017041/artifacts/16690850104"
+    "createdAt": "2026-12-13T19:08:05Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49150412608/artifacts/16692375071"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
