@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-13T15:28:53.147878+00:00",
+  "generatedAt": "2026-12-13T15:37:37.033521+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "d38e23df23f9854e8f5fd1908f7ec9d323bc39b5",
+  "sourceCommit": "8bf3cbff9e6cee4afbd6ad1da3a9f23d843b2ccc",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 52.56,
   "manualAcceptance": {
     "requirements_with_recorded_result": 123,
     "requirements_not_run": 111,
-    "requirements_partial": 76,
-    "requirements_passed": 46,
+    "requirements_partial": 74,
+    "requirements_passed": 48,
     "requirements_failed": 1,
     "coverage_percent": 52.56,
-    "fully_accepted_percent": 19.66
+    "fully_accepted_percent": 20.51
   },
   "macroareas": [
     {
@@ -123,7 +123,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 57.89,
-      "manual_fully_accepted_percent": 5.26,
+      "manual_fully_accepted_percent": 7.89,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -155,7 +155,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 8,
       "manual_acceptance_coverage_percent": 53.33,
-      "manual_fully_accepted_percent": 6.67,
+      "manual_fully_accepted_percent": 13.33,
       "missing_criteria": 5,
       "unverifiable_criteria": 3,
       "unassessed_criteria": 0
@@ -172,23 +172,40 @@
   },
   "prs": [
     {
+      "number": 1566,
+      "title": "docs(qa): accettazione AUT-04 e ricollaudo dell’aula",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1566",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-13T15:37:32Z",
+      "mergedAt": null,
+      "labels": [],
+      "milestone": null,
+      "headSha": "e7254529e775f4b9e1dd32f6085306da1dc9578f",
+      "ci": {
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
       "number": 1565,
       "title": "docs(qa): accettazione DOC-05 e CORE-09 su Joomla",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1565",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-13T15:25:39Z",
-      "mergedAt": null,
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-13T15:37:13Z",
+      "mergedAt": "2026-12-13T15:37:10Z",
       "labels": [
         "documentation",
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "0db0ec631117bba3ddf790bdb7c980f48a3d1ec9",
+      "headSha": "51af6645cc63043258e3ba24a0ce7582febf2d4b",
       "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49127960967"
       }
     },
     {
@@ -1743,25 +1760,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "d66e1161afd79147b9bc4263c654838024503eb0",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1456,
-      "title": "fix(docenti): indica quando scollegare l’account Joomla prima di eliminare il profilo",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1456",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-12T00:21:06Z",
-      "mergedAt": "2026-12-12T00:21:03Z",
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "e094500bd6721983c852b1a41bd18a9be354dc19",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -6600,13 +6598,49 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#accettazione-ui-09-catalogo-contesto-menu-e-adattamento",
         "evidence_note": "Joomla 6.2.2, candidata 0.74.41-dev, Cassiopeia. Da ospite, due voci catalogo native con alias, titoli e opzioni distinti. La prima presenta entrambi i corsi sintetici, con copertina o segnaposto e sintesi. Applicando il termine Foundation dalla ricerca e filtri, la pagina mantiene titolo e Itemid della prima voce e mostra un solo corso; il passaggio da griglia a elenco e una nuova applicazione mantengono la classe della variante elenco. Clear filters ripristina le due schede senza cambiare alias. La seconda voce mantiene la propria configurazione senza copertine né sintesi; una ricerca senza corrispondenze azzera le schede e Clear filters ripristina entrambe sulla stessa voce, ancora senza copertine. Lo stesso markup di griglia adatta le colonne da una (viewport 390 px, contenitore 343 px) a due (820/773 px) a tre (contenitore desktop 1.200 px, senza la barra laterale del template), senza overflow orizzontale nei due formati stretti. Sul desktop le CTA delle due schede sono allineate nella parte bassa. I link ospite a corso e categoria conservano il contesto SEF del menu. Completa QA-CAT-07438-CATALOG-MULTIFILTER per seconda pagina, filtri combinati, copertina 16:9 e metadati, rimozione e ricomparsa del corso con variazione ACL. Il nuovo riscontro sostituisce la precedente perdita del contesto menu registrata da QA-UI-07438-CATALOG-FILTER-MENU e corretta da #1553."
+      },
+      {
+        "id": "QA-DOC-07441-CONTEXTUAL-HELP-29-VIEWS-FULL",
+        "requirement_ids": [
+          "DOC-05"
+        ],
+        "title": "Accettazione DOC-05: guida contestuale italiana e inglese",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.41-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49061832406/artifacts/16654074355",
+          "pr": 1554,
+          "commit": "58e4dc7f90a8cc5b1a1fc535c2dfd7bf5badcf4e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#accettazione-doc-05-guida-contestuale-italiana-e-inglese",
+        "evidence_note": "Joomla 6.2.2, candidata 0.74.41-dev. Dalla pagina di proroga del tentativo sintetico già aperto (quizextend), Invio sul pulsante nativo Help/Aiuto apre il popup locale corretto in inglese e in italiano; il collegamento raggiunge il capitolo #quizextend del manuale nella stessa lingua. Nella vera anteprima italiana di pubblicazione V1→V2, Invio sul pulsante Aiuto apre la guida it-IT e il suo collegamento raggiunge #publicationreview. L’anteprima è stata annullata senza pubblicare; la variante inglese è attestata da QA-AUT-07441-PUBLICATION-REVIEW-CANCEL. Il Manager con gestione iscritti del solo corso delegato apre il registro autorizzato e, premendo Invio su Help, l’aiuto en-GB e il capitolo manuale #enrollments, senza estensione dei permessi. Insieme a QA-DOC-07441-CONTEXTUAL-HELP-27-VIEWS e QA-DOC-07438-BILINGUAL-CONTEXT-HELP sono così coperte 29 viste Joomla effettive e i collegamenti ai relativi capitoli nelle due lingue. Ripristinate lingua amministrativa, ACL e account di prova. Nessuna email. Non sono stati eseguiti prove con lettore di schermo, viewport mobile o aggiornamento: verifiche distinte dai tre criteri DOC-05."
+      },
+      {
+        "id": "QA-CORE-07441-NATIVE-TAG-LIFECYCLE-FULL",
+        "requirement_ids": [
+          "CORE-09"
+        ],
+        "title": "Accettazione CORE-09: ciclo dei tag nativi Joomla",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.41-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49061832406/artifacts/16654074355",
+          "pr": 1554,
+          "commit": "58e4dc7f90a8cc5b1a1fc535c2dfd7bf5badcf4e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#accettazione-core-09-ciclo-dei-tag-nativi-joomla",
+        "evidence_note": "AC-19/64, per il solo perimetro dei tag. Joomla 6.2.2, candidata 0.74.41-dev. In Tags è stato creato un tag sintetico Public, esplicitamente en-GB. Nell’editor JD Learn è stato assegnato a un corso en-GB già pubblicato con un altro tag; dopo salvataggio e riapertura entrambi erano ancora presenti. Tagged Items nell’amministrazione Joomla contava un solo elemento per il tag nuovo. Nel catalogo nativo JD Learn in inglese il filtro selezionava solo il corso associato. Rinominando il tag in Joomla, alias, ID e conteggio sono rimasti invariati e il filtro ha aggiornato l’etichetta mantenendo il risultato; il catalogo italiano non offriva il tag inglese. Da Joomla si è cestinato e poi eliminato definitivamente solo il tag sintetico. Nell’editor del corso non è rimasto un riferimento orfano e l’altro tag era ancora presente. Il catalogo inglese normale mostra il corso; il tag eliminato è assente dal selettore e l’URL del vecchio filtro mostra lo stato vuoto, da cui Clear filters riapre il catalogo. Completano l’evidenza QA-CORE-07418-NATIVE-TAG-MAPPING (assegnazione e rimozione nei contesti docente e percorso e pagina Joomla) e QA-CORE-07441-NATIVE-TAGGED-ITEMS-ACCESS (proiezione dei corsi nella pagina Tagged Items nativa, ACL categoria per ospite e separazione della scheda dall’accesso didattico, #1555). Non provati aggiornamento installato, duplicazione dei corsi o comportamenti AC-19 non relativi ai tag."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.41-dev",
-    "createdAt": "2026-12-13T15:28:06Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49126977388/artifacts/16682230677"
+    "createdAt": "2026-12-13T15:35:15Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49127960967/artifacts/16681488672"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
