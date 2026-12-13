@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-13T22:58:13.440496+00:00",
+  "generatedAt": "2026-12-13T23:26:01.825014+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "81c45920faeeabc37aa67ac9daa7654c69a89772",
+  "sourceCommit": "8e6025caff6238ef6ac92689cc43b4a968cdae1f",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 58.55,
@@ -165,12 +165,110 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 0,
-    "issuesOpen": 10,
+    "prOpen": 4,
+    "issuesOpen": 8,
     "p0": 0,
-    "p1": 5
+    "p1": 4
   },
   "prs": [
+    {
+      "number": 1606,
+      "title": "fix: ripristina storico dei percorsi e registro recuperi",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1606",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-13T23:13:34Z",
+      "mergedAt": null,
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "13545dbc04d3cdb4edfa61f3e7ddbf9df9530286",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49177375192"
+      }
+    },
+    {
+      "number": 1602,
+      "title": "fix(teachers): mostra i docenti non pubblicati dopo Unpublish",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1602",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-13T23:13:33Z",
+      "mergedAt": null,
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "b58800034f347b4e94c71ef3997a364ff500c887",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49177373992"
+      }
+    },
+    {
+      "number": 1603,
+      "title": "fix(enrollment): mostra richieste pendenti e storico annullato",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1603",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-13T23:11:50Z",
+      "mergedAt": null,
+      "labels": [
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "be31a626165db2cbb91ef9aff51334f70d2e8359",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49177193300"
+      }
+    },
+    {
+      "number": 1605,
+      "title": "fix(authoring): conserva docenti assegnati e salva il target Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1605",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-13T23:09:13Z",
+      "mergedAt": null,
+      "labels": [
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "006760f1146b9db4c329b491f7a13320b7c0440a",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49176912438"
+      }
+    },
+    {
+      "number": 1604,
+      "title": "fix: distingue la chiusura del quiz e della finestra del corso",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1604",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-13T23:25:36Z",
+      "mergedAt": "2026-12-13T23:25:34Z",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "dcbd2495615f329f7ea2eca13b84c390ca288729",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49177761292"
+      }
+    },
     {
       "number": 1601,
       "title": "docs(qa): registra finestra del quiz e valutazione a scelta multipla",
@@ -286,9 +384,9 @@
       "milestone": "1.0.0",
       "headSha": "b854fa057c124501af7d5eac440c7df4e8ffa79c",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49165935466"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -306,9 +404,9 @@
       "milestone": "1.0.0",
       "headSha": "b6144af5419a8a25decf3a9800139dc16a381344",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49164191914"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -326,9 +424,9 @@
       "milestone": "1.0.0",
       "headSha": "c7d8731011901b50472019249eeebf208067341b",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49162285670"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -346,9 +444,9 @@
       "milestone": "1.0.0",
       "headSha": "f69a5858c12d63b01cfc04f771e7fd419d757444",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49161331866"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -366,9 +464,9 @@
       "milestone": "1.0.0",
       "headSha": "c30bf3a0cbcb716b03981f62ed44d4232d8ff360",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49160102387"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -386,9 +484,9 @@
       "milestone": "1.0.0",
       "headSha": "62b77b8b59440cc354837a2e13e73b685f98ca83",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49158732026"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1747,40 +1845,9 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1478,
-      "title": "Registra il collaudo Joomla e l’accettazione QUI-02",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1478",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-12T15:08:26Z",
-      "mergedAt": "2026-12-12T15:08:24Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "256d3aaeb4e6595e038f361e3de8db4e4709ce70",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
-    {
-      "number": 1600,
-      "title": "[P2] Quiz: distinguere la chiusura della lezione dalla finestra d’iscrizione",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1600",
-      "priority": "P2",
-      "labels": [
-        "P2"
-      ],
-      "updated": "2026-12-13T22:47:11Z",
-      "milestone": "1.0.0"
-    },
     {
       "number": 1596,
       "title": "[AUT-01] Un docente già associato e non pubblicato blocca modifiche indipendenti al corso",
@@ -1850,18 +1917,6 @@
         "P2"
       ],
       "updated": "2026-12-13T16:20:39Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1571,
-      "title": "[EDGE-01] La scheda continua a proporre Review dopo la fine della finestra didattica",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1571",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-13T16:06:08Z",
       "milestone": "1.0.0"
     },
     {
@@ -7920,9 +7975,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.74.47-dev",
-    "createdAt": "2026-12-13T22:55:28Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49174765343/artifacts/16702190996"
+    "name": "JD-Learn-0.74.48-dev",
+    "createdAt": "2026-12-13T23:24:43Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49177761292/artifacts/16702997568"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
