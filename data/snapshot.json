@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-13T16:27:34.268728+00:00",
+  "generatedAt": "2026-12-13T16:36:26.298531+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "ed25206fc7333620317190026cb10bf871e20e9c",
+  "sourceCommit": "5c0acf78f47d369c367b7ed20faa9b19ebf43977",
   "progress": 100.0,
   "developmentProgress": 100.0,
-  "manualAcceptanceProgress": 52.99,
+  "manualAcceptanceProgress": 53.42,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 124,
-    "requirements_not_run": 110,
-    "requirements_partial": 67,
+    "requirements_with_recorded_result": 125,
+    "requirements_not_run": 109,
+    "requirements_partial": 68,
     "requirements_passed": 56,
     "requirements_failed": 1,
-    "coverage_percent": 52.99,
+    "coverage_percent": 53.42,
     "fully_accepted_percent": 23.93
   },
   "macroareas": [
@@ -138,7 +138,7 @@
       "software_missing_criteria": 0,
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
-      "manual_acceptance_coverage_percent": 17.65,
+      "manual_acceptance_coverage_percent": 19.61,
       "manual_fully_accepted_percent": 13.73,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
@@ -171,6 +171,26 @@
     "p1": 3
   },
   "prs": [
+    {
+      "number": 1574,
+      "title": "docs(qa): registra ricollaudi aula, timer e categorie Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1574",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-13T16:36:08Z",
+      "mergedAt": "2026-12-13T16:36:06Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "cab3ffbd86edaec0d8511fc8f6dab3439cf7108e",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49134189328"
+      }
+    },
     {
       "number": 1572,
       "title": "docs(qa): accettazione aula, contenuti, rotte e metadati Joomla",
@@ -406,9 +426,9 @@
       "milestone": "1.0.0",
       "headSha": "fa5b47cf198da34a3c4528bfc8bbd2ee74a8d2ac",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49119323554"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1728,25 +1748,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "c6f0413aadcfbadd3a1e7066dc693915344ce2c0",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1462,
-      "title": "fix(enrolment): descrive la richiesta con approvazione",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1462",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-12T02:46:04Z",
-      "mergedAt": "2026-12-12T02:46:02Z",
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "23e0633a4d9e0393573cfe0a579cfb829275d02a",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -6983,13 +6984,86 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#accettazione-cat-04-rotte-metadati-e-indicizzazione",
         "evidence_note": "AC-69/85 per il perimetro CAT-04. Joomla 6.2.2, candidata 0.74.41-dev. Con promozione e fruizione Public per il corso sintetico, si segue il link reale da catalogo e categoria in entrambe le lingue: quattro percorsi caricati, con breadcrumb localizzati. Nella stessa lingua, le due diverse voci di menu emettono esattamente lo stesso canonical e un og:url uguale al canonical. La destinazione canonica neutra del componente varia solo per la lingua. Questo supera il difetto precedente di QA-CAT-07418-SEO-CANONICAL-ROUTES. Ripristinando la fruizione Registered con scheda promozionale ancora pubblica, scompaiono canonical e og:url e il meta robots HTML riporta noindex, nofollow. QA-CAT-07418-SEO-METADATA documenta titolo personalizzato, descrizione, Open Graph con immagine locale e noindex/nofollow per l’aula e My certificates, senza metadati di condivisione. QA-CORE-07438-CORE14-FULL attesta l’aggiornamento dell’indice nativo Finder al variare di categoria, stato, lingua e livello di fruizione, con segregazione IT/EN. QA-CORE-07441-NATIVE-TEACHER-ROUTES-FULL e QA-UI-07441-CATALOG-NATIVE-MENU-FULL completano i riscontri su menu nativi, configurazioni SEF, contesto e ACL. L’accettazione riguarda le rotte e l’indicizzazione del perimetro SEO del prodotto: non misura intestazioni HTTP, CDN o motori di ricerca esterni."
+      },
+      {
+        "id": "QA-SCR-07441-RESUME-UNAVAILABLE-AND-MANUAL-VIDEO",
+        "requirement_ids": [
+          "SCR-06"
+        ],
+        "title": "Ripresa con ultima attività scaduta e video manuale",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.41-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49061832406/artifacts/16654074355",
+          "pr": 1554,
+          "commit": "58e4dc7f90a8cc5b1a1fc535c2dfd7bf5badcf4e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#ripresa-con-ultima-attivita-scaduta-e-video-manuale",
+        "evidence_note": "Joomla 6.2.2, candidata 0.74.41-dev. In un corso sintetico, V7 ha come prima attività un quiz obbligatorio con timer e, dopo, un audio facoltativo la cui disponibilità termina alle 16:18 UTC. L’iscrizione V7 è creata tramite migrazione esplicita da V6 al 0%, con lo storico V6 conservato separatamente. Prima del termine, Resume riapre l’ultima lezione audio iniziata allo 0%; dopo il termine apre invece il primo quiz obbligatorio disponibile, sempre allo 0%, e il titolo dell’audio non è azionabile. In un corso separato, V5 prevede un video obbligatorio con conferma manuale del discente e una lezione di testo. Dopo approvazione amministrativa, l’apertura del video non assegna alcun credito. Il pulsante nativo di completamento manuale torna alla stessa lezione senza errore 403; nel registro V5 risulta In progress al 50%, testo non completato. Non è stato attribuito alcun credito da tracciamento del player né è stata verificata la riproduzione; il video già provato si fermava a 0:00 anche fuori dall’aula. SCR-06 resta parziale."
+      },
+      {
+        "id": "QA-STA-07441-ALLOWANCE-FROZEN-DEADLINE",
+        "requirement_ids": [
+          "CFG-01",
+          "STA-02"
+        ],
+        "title": "Tempo individuale, scadenza del tentativo e revoca",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.41-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49061832406/artifacts/16654074355",
+          "pr": 1554,
+          "commit": "58e4dc7f90a8cc5b1a1fc535c2dfd7bf5badcf4e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#tempo-individuale-scadenza-del-tentativo-e-revoca",
+        "evidence_note": "Joomla 6.2.2, candidata 0.74.41-dev. Nel corso sintetico V7 il tempo base è 60 secondi. Il tempo individuale aggiuntivo di due minuti, salvato con motivazione, è registrato come revisione 1; il frontend espone 120 secondi aggiuntivi e 180 effettivi. Avviato il primo tentativo dei tre consentiti. Azzerando l’estensione per i tentativi futuri e salvando con motivazione (revisione 2), durata e scadenza del tentativo già aperto non cambiano; il prossimo tentativo è indicato a 60 secondi. Dopo revoca e ripristino temporanei del livello Joomla, si ritrova lo stesso tentativo e la risposta A già salvata. Invio manuale alle 16:19:24 UTC prima della scadenza originale delle 16:21:50 UTC: Passed 1/1; il registro V7 mostra Completed al 100%, con un solo tentativo. Prova circoscritta alla precedenza del tempo individuale e alla tenuta del tentativo; non dimostra tutte le precedenze di configurazione o il preavviso di troncamento prima dell’avvio."
+      },
+      {
+        "id": "QA-EDGE-07441-QUIZ-STALE-TAB-REJECTED",
+        "requirement_ids": [
+          "EDGE-08"
+        ],
+        "title": "Tentativo quiz in due schede e salvataggio obsoleto",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.41-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49061832406/artifacts/16654074355",
+          "pr": 1554,
+          "commit": "58e4dc7f90a8cc5b1a1fc535c2dfd7bf5badcf4e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#tentativo-quiz-in-due-schede-e-salvataggio-obsoleto",
+        "evidence_note": "Joomla 6.2.2, candidata 0.74.41-dev. Lo stesso discente apre lo stesso tentativo quiz in due schede. Salvata esplicitamente la risposta A nella scheda principale; il tentativo di salvare B nella scheda obsoleta mostra «The attempt changed in another tab. Reload before continuing» e disabilita i controlli in quella scheda. Alla ricarica compare soltanto A e resta un solo tentativo con la stessa scadenza. Non collaudati dispositivi distinti, interruzione di rete o avanzamento video; EDGE-08 resta parziale. Account sintetico disconnesso e bloccato; invio posta Joomla disabilitato, nessun invio."
+      },
+      {
+        "id": "QA-CORE-07441-CATEGORY-NATIVE-LANGUAGE-ASSOCIATION",
+        "requirement_ids": [
+          "CORE-07"
+        ],
+        "title": "Associazione nativa Joomla di categorie IT ed EN",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.41-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49061832406/artifacts/16654074355",
+          "pr": 1554,
+          "commit": "58e4dc7f90a8cc5b1a1fc535c2dfd7bf5badcf4e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#associazione-nativa-joomla-di-categorie-it-ed-en",
+        "evidence_note": "Joomla 6.2.2, candidata 0.74.41-dev. In com_categories, nel contesto nativo delle categorie corso JD Learn, create due categorie sintetiche pubbliche e pubblicate, assegnate rispettivamente a it-IT ed en-GB. Dalla scheda Associations della categoria italiana, il selettore per l’inglese consente il risultato nella lingua prevista e la scelta viene salvata. Riaprendo Associations dalla categoria inglese compare la categoria italiana originaria; la lista Joomla mostra reciprocamente le associazioni it-IT ed en-GB. Create poi due voci menu pubbliche native Course Category, collegate alle rispettive categorie e associate tra le due lingue. Lo switcher standard Joomla porta dalla categoria inglese alla propria voce italiana e ritorna alla voce inglese, con URL SEF e titoli corretti. Impostando a Registered solo la categoria italiana, con voce menu ancora Public, la pagina inglese continua a offrire il link, ma in italiano Joomla risponde 404 senza mostrare la categoria. Ripristinando categoria Public, il link riapre il titolo italiano corretto. Il passaggio da menu pubblico a categoria privata è osservato, non giudicato come filtro riuscito; non provati selettore frontend e conservazione dello storico. CORE-07 resta parziale."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.41-dev",
-    "createdAt": "2026-12-13T16:26:46Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49133153890/artifacts/16684129513"
+    "createdAt": "2026-12-13T16:33:58Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49134189328/artifacts/16685031780"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
