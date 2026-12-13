@@ -755,7 +755,7 @@
     "manual": "Parziale",
     "prs": "1;110;128;203;236;243;249;734;1286",
     "todo": "Nessuno nel perimetro approvato (3/3 criteri implemented).",
-    "tests": "AC-14; AC-76: installazione, upgrade tramite update server, compatibilità, configurazione HTTPS/FTPS e restore del sito reale; nessuna accettazione promossa. Upgrade tramite ZIP verificato su Joomla 6.2.2; non equivale a prova del feed o del ripristino.",
+    "tests": "AC-14/76: rilevamento/upgrade nativo, changelog e controllo checksum verificati su HTTPS locale per due build di sviluppo. Restano feed pubblico, configurazione FTPS/HTTPS reale, compatibilità e consegna stabile.",
     "criteria": "Pacchetto installabile contenente componente principale, estensioni necessarie e moduli di visualizzazione opzionali. Usare utenti, ACL, editor, lingue, menu, routing e aggiornamenti Joomla; nessuna modifica al core. Nome tecnico e marchio da definire"
   },
   {
@@ -777,7 +777,7 @@
     "manual": "Parziale",
     "prs": "1;110;128;203;1286",
     "todo": "Nessuno nel perimetro 1.0.0 (2/2 criteri implemented); restore reale resta collaudo.",
-    "tests": "Upgrade applicativo con dati e PDF preservati; reinstallazione dopo rimozione conservativa fallita (#1577). Restano ricollaudo nativo e backup/ripristino coerente DB, file, configurazione, storage e ACL.",
+    "tests": "AC-14/76: upgrade ZIP e ripristino coerente a freddo di database, file, configurazione, storico e PDF verificati in ambiente isolato. Restano verifica del backup dell’hosting e ricollaudo della disinstallazione/reinstallazione dopo la correzione #1577.",
     "criteria": "Installazione pulita, aggiornamenti del database preservando i dati, preflight dei requisiti, backup e procedura di ripristino verificata. La disinstallazione deve dichiarare chiaramente se conserva i dati; cancellazione definitiva separata e intenzionale"
   },
   {
@@ -788,7 +788,7 @@
     "manual": "Parziale",
     "prs": "202;718;1309;1475",
     "todo": "Nessuno dei due criteri tecnici JOO-04; eventuali bug emersi dai collaudi saranno tracciati separatamente.",
-    "tests": "Restano CLI/cron, ritardi, ulteriori tipi di task e ricollaudo di #1491. Già verificati Lazy Scheduler e i tre passaggi manuali della scadenza quiz.",
+    "tests": "CLI nativa, Lazy Scheduler ed esecuzione manuale della scadenza quiz verificate; osservate esecuzione anticipata, scadenza e ripetizione in locale. Restano cron del provider, altre routine e ulteriori condizioni di ritardo.",
     "criteria": "Attività pianificate per notifiche, scadenze e pulizie, con diagnostica dell'ultima esecuzione. Le autorizzazioni e le scadenze sono comunque controllate al momento dell'accesso: un task in ritardo non deve lasciare aperto un corso scaduto"
   },
   {
@@ -1008,7 +1008,7 @@
     "manual": "Parziale",
     "prs": "202;1040;1041;1043;1071;1246;1249;1548",
     "todo": "Nessuno nel perimetro core delle quattro routine; notifiche e code avanzate differite restano fase 2.",
-    "tests": "Non provati cron/CLI reali, condizioni di ritardo, ruoli ridotti o i flussi degli altri task; nessuna accettazione integrale. Qui si prova la scadenza del timer, non la chiusura della finestra didattica della singola lezione.",
+    "tests": "Scadenza del timer quiz verificata in CLI nativa locale prima/dopo il termine e alla ripetizione. Non provati cron del provider, ruoli ridotti o altri task; nessuna accettazione integrale.",
     "criteria": "Criteri baseline applicabili ai flussi core definiti in RELEASE_SCOPE_MATRIX.md."
   },
   {
@@ -1041,7 +1041,7 @@
     "manual": "Parziale",
     "prs": "1;110;128;203;236;243;249;1340",
     "todo": "Nessuno nel perimetro software approvato 1.0.0.",
-    "tests": "Eseguire e registrare AC-14/76 su Joomla candidato: rilevamento e upgrade nativo dell’intero package con dati/configurazioni/plug-in persistenti, casi di feed/ZIP non disponibili o incompatibili, backup e ripristino in ambiente isolato. Collaudo update server e recovery su hosting variabili ancora in attesa. Per US-07, verificare su Joomla che il pulsante apra le note della versione proposta senza avviare l’aggiornamento. Upgrade tramite ZIP verificato su Joomla 6.2.2; non equivale a prova del feed o del ripristino. Nella fixture HTTPS locale, con client site, i modelli nativi Joomla 6.2.1 associano il package installato, mostrano le note proposte prima di installare e aggiornano a 0.74.41. Restano la navigazione reale del backend, un feed staging separato, preservazione dati in quella prova e backup/ripristino; #1575 resta aperta.",
+    "tests": "AC-14/76: rilevamento, changelog e aggiornamento nativo verificati con un feed HTTPS locale, sia tra build di sviluppo sia verso la candidata 1.0.0 non pubblicata. Rifiuto del checksum errato verificato sulle build di sviluppo. Restano compatibilità, feed reale, browser e accettazione su hosting.",
     "criteria": "Installazione e aggiornamenti; Manifest, update server, gestione dipendenze e migrazioni supportate; messaggi post-installazione dove necessari; US-07: visualizzare il changelog della versione stabile proposta nella schermata nativa Aggiornamenti prima di installarla."
   },
   {
@@ -1932,7 +1932,7 @@
     "manual": "Parziale",
     "prs": "1363",
     "todo": "Nessuno per la raccolta software 1.0.0; accettazione finale separata.",
-    "tests": "Restano upgrade e ripristino, accessibilità, sicurezza e provider su browser/hosting; nessuna decisione di rilascio derivata.",
+    "tests": "Upgrade e ripristino coerente a freddo verificati su un campione locale con PDF protetto. Restano prove su hosting di destinazione e ulteriori riscontri di accessibilità, sicurezza e provider; nessuna decisione di rilascio derivata.",
     "criteria": "Accettazione non funzionale.  Prove accessibilità automatiche e manuali, controllo ID unici, test sicurezza degli oggetti e dei ruoli, carico misto e picco, aggiornamento con dati esistenti e ripristino. Il report prestazionale contiene l'ambiente e i risultati reali, non solo il numero di utenti virtuali impostato. Testare i provider reali su browser supportati con contenuti autorizzati"
   },
   {
@@ -1943,7 +1943,7 @@
     "manual": "Parziale",
     "prs": "1364",
     "todo": "Nessuno nel software del perimetro approvato; nessun gate di approvazione rimosso.",
-    "tests": "AC-93: installazione/upgrade e guide della candidata sulla patch verificata, procedura di recovery reale e consegna stabile approvata. Upgrade tramite ZIP verificato su Joomla 6.2.2; non equivale a prova del feed o del ripristino.",
+    "tests": "AC-93: installazione e upgrade verificati in ambiente di prova tramite ZIP e tramite feed HTTPS locale; ripristino a freddo verificato localmente. Restano ambiente di destinazione, verifica completa delle guide e consegna stabile approvata.",
     "criteria": "Documentazione del rilascio.  Consegnare ZIP installabile, checksum, changelog, guida amministrazione/autore/studente, guida personalizzazione, mappa permessi e istruzioni task/storage/provider. La documentazione è parte della verifica, non un'attività facoltativa successiva"
   },
   {
@@ -2622,10 +2622,10 @@
     "area": "DOC",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "904;911;1074",
     "todo": "Nessuno per DOC-10: legame note/changelog/versione/artefatti implementato e verificato.",
-    "tests": "Preparare una candidata publish=false sul main aggiornato e registrare artefatto, versione, checksum e commit. Collaudo Joomla, compatibilità e approvazione della release restano attività manuali distinte.",
+    "tests": "Preparazione locale e aggiornamento nativo su copia isolata verificati, con feed, changelog, guide, checksum e attestazione candidata. Restano dry run separato su GitHub con publish=false, browser/hosting e approvazione della release.",
     "criteria": "Note di rilascio, changelog, incompatibilità, limiti noti e riferimenti al package coerenti con la versione candidata."
   },
   {

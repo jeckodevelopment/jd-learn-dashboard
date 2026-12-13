@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-13T17:56:58.288565+00:00",
+  "generatedAt": "2026-12-13T18:46:05.102854+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "d2b9b2c1d5b41a53af2e7e75ad31aca398533127",
+  "sourceCommit": "cdfa62f179b13b9ae2d2607b0d0ab63415a3f09e",
   "progress": 100.0,
   "developmentProgress": 100.0,
-  "manualAcceptanceProgress": 54.27,
+  "manualAcceptanceProgress": 54.7,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 127,
-    "requirements_not_run": 107,
-    "requirements_partial": 70,
+    "requirements_with_recorded_result": 128,
+    "requirements_not_run": 106,
+    "requirements_partial": 71,
     "requirements_passed": 56,
     "requirements_failed": 1,
-    "coverage_percent": 54.27,
+    "coverage_percent": 54.7,
     "fully_accepted_percent": 23.93
   },
   "macroareas": [
@@ -154,7 +154,7 @@
       "software_missing_criteria": 0,
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 8,
-      "manual_acceptance_coverage_percent": 60.0,
+      "manual_acceptance_coverage_percent": 66.67,
       "manual_fully_accepted_percent": 20.0,
       "missing_criteria": 5,
       "unverifiable_criteria": 3,
@@ -177,18 +177,38 @@
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1579",
       "status": "open",
       "draft": false,
-      "updated": "2026-12-13T17:52:33Z",
+      "updated": "2026-12-13T18:00:23Z",
       "mergedAt": null,
       "labels": [
         "bug",
         "P1"
       ],
       "milestone": "1.0.0",
-      "headSha": "f1daa5edbd784f98d430216a4868d68613e0101a",
+      "headSha": "8b8c739c8ece3976bcd7182f4aa2fb093db0af14",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49143198734"
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49144005836"
+      }
+    },
+    {
+      "number": 1582,
+      "title": "docs(qa): registra Scheduler CLI, ripristino a freddo e updater Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1582",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-13T18:45:45Z",
+      "mergedAt": "2026-12-13T18:45:43Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "7ffc2d19b3199477cf2b558ccadad04045e97aee",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49147017041"
       }
     },
     {
@@ -386,9 +406,9 @@
       "milestone": "1.0.0",
       "headSha": "3cb592fbb57ace39471ce9fed8a90bd34d730965",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49126977388"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1752,25 +1772,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "17561c4b8640cfff2166b88ad0c56bde4e27b516",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1466,
-      "title": "Allinea I miei corsi alla sospensione dell’erogazione",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1466",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-12T04:20:23Z",
-      "mergedAt": "2026-12-12T04:20:22Z",
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "1a2a6f39741916f6e8c6099d864577ea6ba947a3",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -7215,13 +7216,88 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#upgrade-via-pacchetto-e-reinstallazione-conservativa",
         "evidence_note": "Dopo avere verificato e registrato l’upgrade, selezionato e disinstallato soltanto il Site Package JD Learn 0.74.41 nell’istanza isolata. Joomla ha mostrato «JD Learn component ACL root is unavailable.», avviso che com_jlms.zip non era stato rimosso correttamente e «Package Uninstall: Errors were detected, manifest file not removed!», insieme a un messaggio di successo del package. Il componente è rimasto nell’inventario, il package è scomparso. Reinstallando lo stesso ZIP tramite l’installer nativo, l’operazione è fallita con «Duplicate column name 'admissions_open'» e «Error installing package». In seguito il registro e la voce frontend degli attestati non erano accessibili: non si conclude che i dati siano stati eliminati. Nessun intervento su SQL, nessuna cancellazione definitiva. Difetto #1577, non confondere con il collaudo del feed #1575."
+      },
+      {
+        "id": "QA-JOO-07441-CLI-QUIZ-EXPIRY",
+        "requirement_ids": [
+          "JOO-04",
+          "CORE-19"
+        ],
+        "title": "Scheduler nativo CLI: scadenza quiz e ripetizione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.41-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49135362051/artifacts/16685761026",
+          "pr": 1576,
+          "commit": "ec558680513bd42895d01383228ef1f0aa579a51"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#collaudi-locali-nativi-scheduler-ripristino-e-aggiornamento",
+        "evidence_note": "Joomla 6.2.1, PHP 8.4.28 e MariaDB 11.8.9, ambiente locale con dati sintetici. Task nativo Scheduler di scadenza quiz, tentativo da 60 secondi e una risposta già salvata. Prima della scadenza, l’esecuzione tramite CLI Joomla lascia il tentativo aperto e il corso non completato. Dopo la scadenza, la seconda esecuzione chiude il tentativo come expired al termine previsto, valuta la risposta già salvata (1/1) e registra il completamento del corso. La terza esecuzione non cambia stato, punteggio né date. Task sintetico disattivato al termine. Non provati cron del provider, altri task o invii email."
+      },
+      {
+        "id": "QA-JOO-07441-COLD-RECOVERY-PDF",
+        "requirement_ids": [
+          "JOO-03",
+          "REL-02"
+        ],
+        "title": "Ripristino a freddo di database, file, configurazione e PDF protetto",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.41-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49135362051/artifacts/16685761026",
+          "pr": 1576,
+          "commit": "ec558680513bd42895d01383228ef1f0aa579a51"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#collaudi-locali-nativi-scheduler-ripristino-e-aggiornamento",
+        "evidence_note": "Joomla 6.2.1, PHP 8.4.28 e MariaDB 11.8.9, ambiente locale isolato con dati sintetici. Arresto regolare del database, copia coerente a freddo di database e file, poi ripartenza da directory distinte. Ritrovati lo stesso corso e la versione didattica 1, la stessa iscrizione completata al 100% e lo stesso documento storico. Checksum di configurazione Joomla e blob cifrato identici; il titolare ottiene nuovamente il PDF protetto con gli stessi byte. Non è verifica della procedura di backup del provider, del ripristino sotto carico o della ricostruzione dopo una disinstallazione già incompleta."
+      },
+      {
+        "id": "QA-US-07441-NATIVE-UPDATER-CHANGELOG-CHECKSUM",
+        "requirement_ids": [
+          "JOO-01",
+          "CORE-22",
+          "REL-03"
+        ],
+        "title": "Updater Joomla: feed locale, changelog prima dell’installazione e checksum",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.41-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49135362051/artifacts/16685761026",
+          "pr": 1576,
+          "commit": "ec558680513bd42895d01383228ef1f0aa579a51"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#collaudi-locali-nativi-scheduler-ripristino-e-aggiornamento",
+        "evidence_note": "Joomla 6.2.1, PHP 8.4.28 e MariaDB 11.8.9, ambiente locale isolato con HTTPS locale e dati sintetici. Il feed prodotto dal generatore aggiornato in #1581 identifica esplicitamente il client site. Il rilevamento nativo propone il pacchetto 0.74.41 sopra 0.74.38. Il modello nativo del changelog carica le note della versione proposta prima di installarla: rimane 0.74.38. Con SHA-256 deliberatamente errato l’aggiornamento nativo viene respinto e la versione non cambia. Ripristinato il checksum corretto, Joomla installa 0.74.41 e conserva il corso, il completamento, l’attestato e il PDF storico identico. Nessuna prova del feed pubblico, di FTPS o del lancio della stabile."
+      },
+      {
+        "id": "QA-DOC-100-LOCAL-RELEASE-PREPARE",
+        "requirement_ids": [
+          "DOC-10",
+          "CORE-22"
+        ],
+        "title": "Preparazione e aggiornamento locale alla candidata 1.0.0, senza pubblicazione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "1.0.0",
+          "commit": "d2b9b2c1d5b41a53af2e7e75ad31aca398533127"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#collaudi-locali-nativi-scheduler-ripristino-e-aggiornamento",
+        "evidence_note": "Riprodotti in locale i passi del solo job prepare dal workflow di rilascio del commit d2b9b2c1d5b41a53af2e7e75ad31aca398533127. Generati lo ZIP pkg_jlms-1.0.0.zip, il checksum SHA-256 f9b66ad8515165336ac6d1e1bfccc1452e41ad4db01275bc9d84a39351a0a333, feed, changelog nativo, ZIP delle guide e attestazione JSON candidate_not_approved. Versione 1.0.0 coerente nei 12 manifest dei costituenti; checksum verificato. Due suite FTPS con simulazione, 5 e 7 prove superate; nessuna connessione FTPS reale. Su una copia locale isolata Joomla 6.2.1 / PHP 8.4.28 / MariaDB 11.8.9, il feed generato con i soli URL delle risorse adattati a HTTPS locale propone 1.0.0 a pkg_jlms (client_id=0). Il modello nativo legge il changelog prima dell’aggiornamento; l’Updater installa lo ZIP 1.0.0 esatto da 0.74.41. Restano invariati corso/versione 1, iscrizione al 100%, documento, PDF, configurazione Joomla e blob protetto. In una seconda copia isolata, un feed con piattaforma incompatibile non offre l’aggiornamento; un feed compatibile con ZIP intenzionalmente assente (404) offre 1.0.0 e il changelog ma l’upgrade fallisce senza cambiare 0.74.41. Entrambi lasciano invariati identificativi, configurazione, completamento al 100% e PDF. Nessun workflow GitHub Actions avviato, nessun accesso al feed pubblico, nessuna pubblicazione o prova del browser di hosting. Il collaudo della release resta incompleto."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.41-dev",
-    "createdAt": "2026-12-13T17:55:12Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49142718477/artifacts/16688298650"
+    "createdAt": "2026-12-13T18:37:06Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49147017041/artifacts/16690850104"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
