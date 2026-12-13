@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-13T20:39:49.820749+00:00",
+  "generatedAt": "2026-12-13T20:50:32.013241+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "0c6a56fee07cde9cc933c3355f3132466c13543c",
+  "sourceCommit": "7f968cec1a457a994c17a4684cdf90ce4b5155a7",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 54.7,
@@ -171,6 +171,26 @@
     "p1": 3
   },
   "prs": [
+    {
+      "number": 1587,
+      "title": "fix(publication): allinea la verifica preliminare delle lezioni video",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1587",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-13T20:50:13Z",
+      "mergedAt": "2026-12-13T20:50:10Z",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "f69a5858c12d63b01cfc04f771e7fd419d757444",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49161331866"
+      }
+    },
     {
       "number": 1585,
       "title": "fix(scheduler): distingue l’esecuzione manuale nella diagnostica",
@@ -346,9 +366,9 @@
       "milestone": "1.0.0",
       "headSha": "b7655c42248cff8b41c94d7c5c983ecb6112696e",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49133153890"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1741,28 +1761,30 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1470,
-      "title": "Ripubblica la versione corrente dopo il ripristino dal cestino",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1470",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-12T08:06:54Z",
-      "mergedAt": "2026-12-12T08:06:51Z",
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "047a5b0d3118d04a5bd4ea88a4373ceecd81d115",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1588,
+      "title": "Una nuova iscrizione automatica è ancora possibile dopo la fine didattica",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1588",
+      "priority": "Non assegnata",
+      "labels": [],
+      "updated": "2026-12-13T20:44:02Z",
+      "milestone": null
+    },
+    {
+      "number": 1567,
+      "title": "[CORE-16] Il ripristino di una revisione docente da Versions restituisce 500",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1567",
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-13T20:40:03Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1586,
       "title": "Aula: distinguere video bloccato dal sito da consenso mancante",
@@ -1781,18 +1803,6 @@
         "P2"
       ],
       "updated": "2026-12-13T20:23:09Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1563,
-      "title": "Il preflight segnala un video non supportato, ma la stessa bozza si pubblica",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1563",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-13T20:21:50Z",
       "milestone": "1.0.0"
     },
     {
@@ -1829,18 +1839,6 @@
         "P2"
       ],
       "updated": "2026-12-13T15:57:10Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1567,
-      "title": "[CORE-16] Il ripristino di una revisione docente da Versions restituisce 500",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1567",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-13T15:41:25Z",
       "milestone": "1.0.0"
     },
     {
@@ -7326,13 +7324,46 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_SCHEDULER_MANUAL_2026-12-13.md",
         "evidence_note": "Joomla 6.2.2, candidata 0.74.42-dev, dati sintetici. Due task di recupero attestati disabilitati fanno comparire Duplicate tasks; dopo il cestinamento di uno resta Disabled, senza duplicato (ricollaudo #1491). Abilitando l’altro con la regola Joomla Manual Execution, la prossima esecuzione è intenzionalmente assente: prima e dopo l’avvio manuale la diagnostica mostra impropriamente Schedule cannot be determined, osservazione tracciata in #1584. Dalla UI amministrativa l’anteprima indica un solo attestato e il recupero selettivo del PDF sano e quello completo terminano entrambi 1/1. Il task nativo espone ultimo codice 0 e zero esecuzioni fallite. Dopo il recupero completo, il controllo di integrità mostra un PDF Intact e storico Verified. Il titolare ottiene lo stesso codice e un PDF identico byte per byte prima e dopo il recupero completo. Ripristinato il task a Disabled; il secondo task resta cestinato. Nessuna email inviata. Non provati cron del provider, filesystem mancante dalla UI o altri ambienti. La prova positiva del recupero è parziale; la correzione della classificazione va ricollaudata sulla build corretta."
+      },
+      {
+        "id": "QA-AUT-07444-VIDEO-PREFLIGHT-PUBLICATION-RETEST",
+        "requirement_ids": [
+          "AUT-03",
+          "CAT-02"
+        ],
+        "title": "Coerenza del preflight tra video manuale e tracciato",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.44-dev",
+          "pr": 1587
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_VIDEO_PREFLIGHT_2026-12-13.md#retest-preliminare-e-pubblicazione-sulla-07444-dev",
+        "evidence_note": "Joomla 6.2.2, PHP 8.4.28, MariaDB 11.4.12. Pacchetto 0.74.44-dev SHA-256 8386c44054892e2034f564a3f56b4d95f35e45d341a80383ac0e39bf01511a46. V3 video manuale con durata memorizzata senza falsi blocchi; vincolo distinto del docente non pubblicato rilevato correttamente e V3 pubblicata dopo sua riattivazione. V4 video tracciato con durata rilevata 1.344 secondi: nessun blocco indebito; plugin disattivato blocca per configurazione e riattivato consente la pubblicazione. Roster V1/100% e V2/100% e 0% invariato. Ripristinati Blocked e plugin disattivato, senza email. Nessuna prova della riproduzione o del credito automatico."
+      },
+      {
+        "id": "QA-LCM-07442-VIDEO-ARCHIVE-RESTORE-REACTIVATE",
+        "requirement_ids": [
+          "LCM-01"
+        ],
+        "title": "Archivio e ripristino esplicito di un corso con video",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.42-dev",
+          "commit": "62b77b8b59440cc354837a2e13e73b685f98ca83"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_VIDEO_PREFLIGHT_2026-12-13.md",
+        "evidence_note": "Joomla 6.2.2, candidata 0.74.42-dev. Un corso archiviato blocca l’aula video senza iframe; il solo ripristino lascia l’aula 403, quindi una riattivazione esplicita e tracciata riapre la stessa lezione. Completamento manuale del video facoltativo lascia il corso allo 0%. Il player restava 0:00 sia incorporato sia sul sito del provider: nessuna prova della riproduzione o della causa."
       }
     ]
   },
   "package": {
-    "name": "JD-Learn-0.74.43-dev",
-    "createdAt": "2026-12-13T20:37:55Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49160102387/artifacts/16695587890"
+    "name": "JD-Learn-0.74.44-dev",
+    "createdAt": "2026-12-13T20:48:52Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49161331866/artifacts/16695538340"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
