@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-13T02:02:11.417801+00:00",
+  "generatedAt": "2026-12-13T02:12:05.313224+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "7efb6f58090fc6530a37955b5c25cf65b21c1b54",
+  "sourceCommit": "2994e50ee8f8abe0fbf6cd2175f21541cec9b585",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 52.56,
@@ -165,12 +165,52 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 7,
-    "issuesOpen": 22,
+    "prOpen": 6,
+    "issuesOpen": 20,
     "p0": 0,
-    "p1": 0
+    "p1": 4
   },
   "prs": [
+    {
+      "number": 1555,
+      "title": "fix(tags): mostra i corsi visibili in Tagged Items di Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1555",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-12-13T02:11:47Z",
+      "mergedAt": null,
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "5bff39543917b95a9aae437a746d5517e0f53824",
+      "ci": {
+        "status": "completed",
+        "conclusion": "failure",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49054373382"
+      }
+    },
+    {
+      "number": 1552,
+      "title": "fix: chiarisci anteprima degli accessi e disponibilità della bozza",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1552",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-12-13T02:04:10Z",
+      "mergedAt": null,
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "aee449b8d6a7049481a6429d7585ea0fbbd2c055",
+      "ci": {
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49054393774"
+      }
+    },
     {
       "number": 1549,
       "title": "fix: chiarisce etichette e stati di JD Learn",
@@ -187,29 +227,9 @@
       "milestone": "1.0.0",
       "headSha": "7a40d1971415387fe2f7c9f1653afa6a5100eed6",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
+        "status": "completed",
+        "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49054082679"
-      }
-    },
-    {
-      "number": 1555,
-      "title": "fix(tags): mostra i corsi visibili in Tagged Items di Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1555",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-13T02:00:11Z",
-      "mergedAt": null,
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "21f9a0a684e80abc8410c73947af6b15b9d8c2ff",
-      "ci": {
-        "status": "in_progress",
-        "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49054032799"
       }
     },
     {
@@ -232,26 +252,6 @@
       }
     },
     {
-      "number": 1552,
-      "title": "fix: chiarisci anteprima degli accessi e disponibilità della bozza",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1552",
-      "status": "open",
-      "draft": false,
-      "updated": "2026-12-13T01:59:09Z",
-      "mergedAt": null,
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "dc18d382283e8cd9ed1b132f7f92bf87e29201e8",
-      "ci": {
-        "status": "in_progress",
-        "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49053940281"
-      }
-    },
-    {
       "number": 1553,
       "title": "fix(site): chiarisce completamento e navigazione dei corsi",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1553",
@@ -266,8 +266,8 @@
       "milestone": "1.0.0",
       "headSha": "1af5052e7cc18f29afaeb63f86aac9d423028c13",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
+        "status": "completed",
+        "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49053722139"
       }
     },
@@ -286,8 +286,8 @@
       "milestone": "1.0.0",
       "headSha": "ef0f20ae27b584ec9e839fbfefb2643abc920a34",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
+        "status": "completed",
+        "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49053681765"
       }
     },
@@ -295,20 +295,20 @@
       "number": 1550,
       "title": "fix(joomla): traduce i workflow e ripristina le associazioni pubblicate",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1550",
-      "status": "open",
+      "status": "merged",
       "draft": false,
-      "updated": "2026-12-13T01:55:29Z",
-      "mergedAt": null,
+      "updated": "2026-12-13T02:11:48Z",
+      "mergedAt": "2026-12-13T02:11:45Z",
       "labels": [
         "bug",
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "898d07daa82f7bbd7fd440e34f2ab5ae4cbb0918",
+      "headSha": "35c3eea1e8c62249ec7d28207e49c0d9a96d54f9",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49053640971"
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49054309965"
       }
     },
     {
@@ -346,9 +346,9 @@
       "milestone": "1.0.0",
       "headSha": "7542159c5fb22fd202e26b52489038832a013af0",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49053222466"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -366,9 +366,9 @@
       "milestone": "1.0.0",
       "headSha": "fc313be734b0eb279703abad192ef7cdc645a517",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49052027125"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1866,38 +1866,77 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1439,
-      "title": "Registra il rifiuto MP4 senza storage e riconcilia PBASE-01",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1439",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-11T19:25:33Z",
-      "mergedAt": "2026-12-11T19:25:31Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "fcdea5c8c555a80dc98f1b32d04083c87f772a87",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
     {
-      "number": 1546,
-      "title": "Workflow Joomla: fasi e transizioni JD Learn mostrate come chiavi di lingua",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1546",
+      "number": 1499,
+      "title": "Chiarire che la policy video «Explicit load (legacy setting)» non consente la pubblicazione",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1499",
+      "priority": "P1",
+      "labels": [
+        "UX",
+        "P1"
+      ],
+      "updated": "2026-12-13T02:10:38Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 1498,
+      "title": "Programma didattico: un corso archiviato è etichettato «Unpublished»",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1498",
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-13T02:10:09Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 1495,
+      "title": "Recupero attestati: Calcola anteprima torna alla dashboard senza risultati",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1495",
+      "priority": "Non assegnata",
+      "labels": [
+        "bug"
+      ],
+      "updated": "2026-12-13T02:09:45Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 1494,
+      "title": "Docenti: il pulsante di ripristino mostra JTOOLBAR_RESTORE in inglese",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1494",
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-13T02:09:11Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 1489,
+      "title": "Profilo docente frontend: tradurre il form e rendere coerente il salvataggio della biografia",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1489",
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-13T02:08:38Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 1487,
+      "title": "Applicare i filtri del catalogo perde il contesto della voce di menu",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1487",
       "priority": "P2",
       "labels": [
         "P2"
       ],
-      "updated": "2026-12-13T01:41:34Z",
+      "updated": "2026-12-13T02:06:28Z",
       "milestone": "1.0.0"
     },
     {
@@ -2036,71 +2075,6 @@
         "P2"
       ],
       "updated": "2026-12-12T17:42:40Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1499,
-      "title": "Chiarire che la policy video «Explicit load (legacy setting)» non consente la pubblicazione",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1499",
-      "priority": "Non assegnata",
-      "labels": [],
-      "updated": "2026-12-12T17:33:02Z",
-      "milestone": null
-    },
-    {
-      "number": 1498,
-      "title": "Programma didattico: un corso archiviato è etichettato «Unpublished»",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1498",
-      "priority": "Non assegnata",
-      "labels": [],
-      "updated": "2026-12-12T17:29:39Z",
-      "milestone": null
-    },
-    {
-      "number": 1495,
-      "title": "Recupero attestati: Calcola anteprima torna alla dashboard senza risultati",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1495",
-      "priority": "Non assegnata",
-      "labels": [],
-      "updated": "2026-12-12T16:56:08Z",
-      "milestone": null
-    },
-    {
-      "number": 1494,
-      "title": "Docenti: il pulsante di ripristino mostra JTOOLBAR_RESTORE in inglese",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1494",
-      "priority": "Non assegnata",
-      "labels": [],
-      "updated": "2026-12-12T16:49:16Z",
-      "milestone": null
-    },
-    {
-      "number": 1493,
-      "title": "Associazioni multilingua: Joomla mostra «Edit not permitted» sui corsi JD Learn",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1493",
-      "priority": "Non assegnata",
-      "labels": [],
-      "updated": "2026-12-12T16:46:14Z",
-      "milestone": null
-    },
-    {
-      "number": 1489,
-      "title": "Profilo docente frontend: tradurre il form e rendere coerente il salvataggio della biografia",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1489",
-      "priority": "Non assegnata",
-      "labels": [],
-      "updated": "2026-12-12T16:22:37Z",
-      "milestone": null
-    },
-    {
-      "number": 1487,
-      "title": "Applicare i filtri del catalogo perde il contesto della voce di menu",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1487",
-      "priority": "P2",
-      "labels": [
-        "P2"
-      ],
-      "updated": "2026-12-12T16:12:28Z",
       "milestone": "1.0.0"
     },
     {
@@ -6628,8 +6602,8 @@
   },
   "package": {
     "name": "JD-Learn-0.74.41-dev",
-    "createdAt": "2026-12-13T02:00:03Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49053482717/artifacts/16650498301"
+    "createdAt": "2026-12-13T02:11:08Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49054309965/artifacts/16650674892"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
