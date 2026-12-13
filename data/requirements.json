@@ -1390,10 +1390,10 @@
     "area": "SCR",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "132;187;190;1061;1062;1383;1384;1385",
     "todo": "Nessuno nel perimetro software SCR-06: la soglia video predefinita e l’eccezione manuale esplicita sono implementate e coperte da test Joomla. Collaudo manuale/provider reale resta separato.",
-    "tests": "Eseguire e registrare AC-43, AC-44 e AC-89 secondo docs/QA_TESTBOOK.md. Verificare esperienza aula completa, stati di navigazione e feedback, e configurazioni reali di provider/CMP.",
+    "tests": "Evidenza parziale SCR-06. Da ricollaudare il collegamento al prerequisito (#1536), navigazione con materiali e altri tipi di lezione, soglia video/CMP, alternativa di ripresa e revoca. Non sono state esercitate modifiche alle versioni didattiche pubblicate o notifiche.",
     "criteria": "Aula.  Indice moduli/lezioni, titolo, contenuto, materiali, avanzamento, precedente/successiva e indicatore salvataggio. Aprire una lezione non la completa; per testi/documenti/audio, pulsante Segna come completata. Per video richiesti il pulsante non sostituisce la soglia, salvo scelta editoriale esplicita di regola manuale. In sequenziale, clic su attività bloccata mostra prerequisito e link all'attività da completare. La ripresa preferisce l'ultima attività iniziata ancora disponibile, altrimenti la prima obbligatoria non completata; nessun reindirizzamento a contenuto revocato"
   },
   {
@@ -2042,7 +2042,7 @@
     "manual": "Parziale",
     "prs": "86;202;465;1271;1273",
     "todo": "Nessuno nel perimetro software 1.0.0; verifiche automatiche e collaudo ambientale sono distinti.",
-    "tests": "Da collaudare: scanner effettivo, pubblicazione e disponibilità in frontend con finestre attive/scadute e sostituzione di file sotto gli altri ruoli, override CSS e ambiente hosting. Evidenza parziale; #1527 da correggere e ricollaudare.",
+    "tests": "Restano scanner effettivo, sostituzione e combinazioni con altri ruoli, override CSS e ambienti storage; finestra e download del solo TXT provati. #1527 da correggere e ricollaudare.",
     "criteria": "Campi.  Materiale con ID, ambito/proprietario, titolo obbligatorio, descrizione, asset/revisione, nome file sanificato, formato/MIME, dimensione, ordine, stato, date e pubblicabilita esplicita. Il proprietario e il corso sono ricavati e validati dal server. File in staging non visibili nel frontend"
   },
   {
@@ -2108,7 +2108,7 @@
     "manual": "Parziale",
     "prs": "86;202;217;219;229;465;1273",
     "todo": "Nessuno nel perimetro software 1.0.0; verifiche automatiche e collaudo ambientale sono distinti.",
-    "tests": "Da collaudare: scanner effettivo, pubblicazione e disponibilità in frontend con finestre attive/scadute e sostituzione di file sotto gli altri ruoli, override CSS e ambiente hosting. Evidenza parziale; #1527 da correggere e ricollaudare.",
+    "tests": "Restano scanner effettivo, sostituzione e combinazioni con altri ruoli, override CSS e ambienti storage; finestra e download del solo TXT provati. #1527 da correggere e ricollaudare.",
     "criteria": "Editor e personalizzazione.  Gestione materiali nelle schede del corso e della lezione: upload, metadati, ordine, stato, sostituzione e rimozione con i permessi pertinenti. CSS pubblico #jlms-course-materials, #jlms-lesson-resources e classi .jlms-material, __title, __meta, __action; override Joomla. Nessuna cartella pubblica come ripiego per file riservati"
   },
   {

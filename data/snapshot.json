@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-13T00:28:46.963592+00:00",
+  "generatedAt": "2026-12-13T00:41:35.965098+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "b76a6cd7562b6c22bc61aff9391c2c61623a7dc9",
+  "sourceCommit": "f1f2a80b004bb8b1fbda0296a7487d8159e81b51",
   "progress": 97.07,
   "developmentProgress": 97.07,
-  "manualAcceptanceProgress": 52.14,
+  "manualAcceptanceProgress": 52.56,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 122,
-    "requirements_not_run": 112,
-    "requirements_partial": 83,
+    "requirements_with_recorded_result": 123,
+    "requirements_not_run": 111,
+    "requirements_partial": 84,
     "requirements_passed": 38,
     "requirements_failed": 1,
-    "coverage_percent": 52.14,
+    "coverage_percent": 52.56,
     "fully_accepted_percent": 16.24
   },
   "macroareas": [
@@ -22,7 +22,7 @@
       "requirements": 43,
       "weight_percent": 18.38,
       "development_evidence_floor_percent": 100.0,
-      "manual_acceptance_coverage_percent": 72.09,
+      "manual_acceptance_coverage_percent": 74.42,
       "manual_fully_accepted_percent": 34.88,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
@@ -135,6 +135,26 @@
     "p1": 0
   },
   "prs": [
+    {
+      "number": 1537,
+      "title": "docs(qa): registra la sequenza didattica e le finestre dei materiali",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1537",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-13T00:41:10Z",
+      "mergedAt": "2026-12-13T00:41:07Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "80d1540905d293ae7917f9cf095ead873656696d",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49045856667"
+      }
+    },
     {
       "number": 1535,
       "title": "docs(qa): registra la scadenza quiz con Joomla Scheduler",
@@ -347,9 +367,9 @@
       "milestone": "1.0.0",
       "headSha": "166db27c7f1ccfc22d78231de3a76f941781994c",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49031685059"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1685,26 +1705,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "f130ac0df5aef8dcc297fa8149f9faa49150b294",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1413,
-      "title": "Registra archiviazione e cestino corsi nel collaudo Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1413",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-11T15:27:06Z",
-      "mergedAt": "2026-12-11T15:27:03Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "dadf2478f66e2c746fec358405320269de6a3a4e",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -6186,13 +6186,68 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#scadenza-quiz-con-esecuzione-manuale-e-ripetizione",
         "evidence_note": "Joomla 6.2.2, JD Learn 0.74.41-dev. Task nativo di scadenza quiz configurato con intervallo 60 minuti, limite 2 e stato Disabled per non attivare esecuzioni automatiche. Su corso sintetico separato, discente Registered avvia il primo tentativo (60 s) e salva la risposta corretta. Scadenza mostrata: 00:13:18 UTC. Discente lascia il quiz. Primo Run Task manuale 00:12:32 UTC: codice 0, tentativo ancora aperto con risposta conservata; registro attivo a 0%. Secondo Run Task alle 00:13:51 UTC dopo il termine, senza richiedere la pagina del quiz: codice 0, secondo passaggio nello storico, registro al 100%, completamento registrato alle 00:13:18 UTC. Terzo Run Task manuale: Completed, stessa iscrizione unica e stessi 100% e timestamp del termine. Solo dopo si riapre il quiz: un tentativo, Expired, 1/1; risultato positivo e Time expired coesistono, risposta in sola lettura. Diagnostica: task quiz ancora Disabled, ultima esecuzione visibile, ultimo codice 0 e zero errori; task email Disabled e Never, coda vuota con filtri All. Discente disconnesso e bloccato. Non provati cron/CLI reali, condizioni di ritardo, ruoli ridotti o i flussi degli altri task; nessuna accettazione integrale. Qui si prova la scadenza del timer, non la chiusura della finestra didattica della singola lezione."
+      },
+      {
+        "id": "QA-SCR-07441-SEQUENTIAL-PATH-AND-RESUME",
+        "requirement_ids": [
+          "SCR-06"
+        ],
+        "title": "Sequenza, attività facoltativa e ripresa",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.41-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49034723496/artifacts/16642049877",
+          "pr": 1522,
+          "commit": "4dbfee801b5b332d0f4e5b229804537f9f17bb38"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#sequenza-attività-facoltativa-e-ripresa",
+        "evidence_note": "Joomla 6.2.2/JD Learn 0.74.41-dev, Cassiopeia en-GB. Corso sintetico Sequential, lezioni Testo: obbligatoria iniziale, facoltativa intermedia e obbligatoria finale. Il discente Registered si iscrive e apre la prima: progresso 0%, In progress, lezione non completata. Entrambe le attività successive restano non apribili: l’indice e la navigazione Successiva mostrano una ragione generica, senza identificare o collegare il prerequisito (#1536). Marcando la prima come completata, 50%; si sbloccano sia la facoltativa sia l’ultima. Aperta l’ultima senza toccare la facoltativa, tornando alla scheda Resume riapre la stessa ultima lezione iniziata. Completata l’ultima, il 100% resta dopo ricarica e compare Review; nel programma la facoltativa resta Not started. Backend: una sola iscrizione attiva, Completed 100%, data di completamento presente. Account sintetico disconnesso e bloccato. AC-43, caso ciclo: in una copia separata non pubblicata è salvata la dipendenza dell’ultima lezione dalla prima. Creare la dipendenza inversa viene rifiutato con Prerequisites cannot contain cycles e l’input rimane visibile. Dopo Cancel e riapertura, la prima non ha prerequisiti e l’ultima mantiene la dipendenza valida. La copia resta Draft; la versione pubblicata originaria non è stata modificata. Evidenza parziale SCR-06. Da ricollaudare il collegamento al prerequisito (#1536), navigazione con materiali e altri tipi di lezione, soglia video/CMP, alternativa di ripresa e revoca. Non sono state esercitate modifiche alle versioni didattiche pubblicate o notifiche."
+      },
+      {
+        "id": "QA-MAT-07441-PUBLISHED-WINDOW-DOWNLOAD",
+        "requirement_ids": [
+          "MAT-02",
+          "MAT-08"
+        ],
+        "title": "Download del materiale privato nella finestra attiva",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.41-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49034723496/artifacts/16642049877",
+          "pr": 1522,
+          "commit": "4dbfee801b5b332d0f4e5b229804537f9f17bb38"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#download-del-materiale-privato-nella-finestra-attiva",
+        "evidence_note": "Joomla 6.2.2/JD Learn 0.74.41-dev. Nella nuova copia sintetica sono caricati due TXT Course materials, entrambi Ready, Private material e non di anteprima; salvate una finestra corrente e una terminata prima della prova. Dopo pubblicazione, l’ospite nella scheda non vede alcuno dei due. In aula, un discente Registered iscritto apre Course materials: compare soltanto il file nella finestra attiva, non quello scaduto. Con Enable PHP material delivery al valore iniziale No, il link al file attivo dà HTTP 503 e la ragione esplicita che occorre abilitare la consegna PHP. Abilitata temporaneamente la consegna nell’istanza di prova, il discente scarica il TXT attivo; i 73 byte sono identici all’originale, SHA-256 bc7e31547c98fa3e3752d3b8730b8faf53d6e56231e23e9e267645c0f8ef6f78. Poi logout, account bloccato e opzione di consegna ripristinata a No. Nessuna modifica a versioni didattiche precedentemente pubblicate. Prova parziale MAT-02/MAT-08 su finestra e consegna su un solo hosting e per un tipo file. Non provati scanner, sostituzione di file, ruoli delegati, storage e template differenti, né download diretto del file scaduto."
+      },
+      {
+        "id": "QA-SCR-07441-MOVE-DRAFT-LESSON-DEPS",
+        "requirement_ids": [
+          "SCR-13"
+        ],
+        "title": "Spostamento di una lezione tra moduli in bozza",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.41-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49034723496/artifacts/16642049877",
+          "pr": 1522,
+          "commit": "4dbfee801b5b332d0f4e5b229804537f9f17bb38"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#spostamento-di-una-lezione-tra-moduli-in-bozza",
+        "evidence_note": "Joomla 6.2.2/JD Learn 0.74.41-dev, backend en-GB. In una nuova copia in bozza del corso sequenziale, creato un secondo modulo vuoto. La lezione facoltativa nel primo modulo ha un prerequisito esplicito, la prima obbligatoria. Usando Move to another module e selezionando il secondo modulo, il programma mostra due lezioni nel modulo sorgente e una in quello di destinazione. Alla riapertura, la lezione conserva lo stesso identificativo della copia, il testo, il flag Optional e il prerequisito esplicito; il secondo modulo è selezionato. Il corso sorgente resta pubblicato con un modulo e tre lezioni nel programma originale. La copia resta non pubblicata, Version 1 Draft. Esito parziale SCR-13. Non provati i riferimenti di quiz o materiali durante lo spostamento, riordino con altri controlli, ruoli delegati, altre lingue o pubblicazione della copia."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.41-dev",
-    "createdAt": "2026-12-13T00:26:25Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49045107179/artifacts/16647530707"
+    "createdAt": "2026-12-13T00:35:34Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49045856667/artifacts/16646828014"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
