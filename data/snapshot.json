@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-13T14:49:01.940813+00:00",
+  "generatedAt": "2026-12-13T14:57:09.530314+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "3d250b8b6525f2ab2c003d06f06ca5704f3099cb",
+  "sourceCommit": "7398a4bbcf4ea3c8bb0877f861d3e633c2cc7b13",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 52.56,
@@ -165,7 +165,7 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 1,
+    "prOpen": 0,
     "issuesOpen": 1,
     "p0": 0,
     "p1": 1
@@ -175,17 +175,20 @@
       "number": 1561,
       "title": "docs(qa): collaudo della scheda italiana e delle CTA",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1561",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-13T14:48:57Z",
-      "mergedAt": null,
-      "labels": [],
-      "milestone": null,
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-13T14:56:50Z",
+      "mergedAt": "2026-12-13T14:56:47Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
       "headSha": "c68adb9e9204f789555d086acca22230d26df812",
       "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49123753632"
       }
     },
     {
@@ -403,9 +406,9 @@
       "milestone": "1.0.0",
       "headSha": "35c3eea1e8c62249ec7d28207e49c0d9a96d54f9",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49054309965"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1738,26 +1741,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "fd25a500d2cf9d5606fa76cefa907f4b38fadcc9",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1453,
-      "title": "docs(qa): accetta EDGE-05 e registra categorie e docenti",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1453",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-11T23:20:28Z",
-      "mergedAt": "2026-12-11T23:20:25Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "e53babdbf50703b710f89420c5c730b47ef2c4cb",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -6493,13 +6476,32 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#scheda-corso-profilo-docente-con-voce-italiana-dedicata",
         "evidence_note": "AC-121/124. Joomla 6.2.2, Cassiopeia, SEF e Language Filter nativi. A un corso pubblicato in italiano aggiunto un docente pubblico dopo aver disattivato la notifica di assegnazione. Con una voce Joomla Teacher page specifica, pubblica e it-IT, il link al docente dalla scheda del corso punta all’alias italiano configurato, non alla rotta generica del componente; il profilo apre Corsi del docente, mostra il corso assegnato e non mostra il corso inglese non assegnato. Non è accettazione integrale di CAT-02 o CORE-13."
+      },
+      {
+        "id": "QA-CAT-07441-COURSE-CTA-PREVIEW-CERTIFICATE",
+        "requirement_ids": [
+          "CAT-02",
+          "SCR-03"
+        ],
+        "title": "Scheda italiana: pulsanti, stima, anteprima e attestato",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.41-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49061832406/artifacts/16654074355",
+          "pr": 1554,
+          "commit": "58e4dc7f90a8cc5b1a1fc535c2dfd7bf5badcf4e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#scheda-italiana-pulsanti-stima-anteprima-e-attestato",
+        "evidence_note": "AC-41/42/121/124. Joomla 6.2.2, Cassiopeia, candidata 0.74.41-dev. Su corso sintetico italiano la scheda pubblica riporta obiettivi, destinatari, prerequisiti, livello Intermedio e 73 minuti (stima). Da ospite Accedi per iniziare rientra nella stessa scheda dopo login; il discente Registered non iscritto vede Richiedi iscrizione. Dopo richiesta la scheda mostra attesa e il registro ha una riga pendente senza nuova iscrizione; dopo approvazione il registro mostra la nuova iscrizione a 0% e la scheda Inizia. Aprire senza completare porta a Riprendi; completare la lezione porta a 100% e Rivedi, con la durata sempre etichettata come stima. La V1 annuncia che non prevede attestato; la V2, pubblicata dopo conferma per sole nuove iscrizioni, annuncia l’attestato e apre una lezione testuale come Anteprima pubblica in sola consultazione, senza pulsante di completamento. Il caso con video obbligatorio e soglia positiva non è stato pubblicato: il preflight bloccava l’assetto del provider/consenso della temporanea. Ripristinati plugin e consenso, discente disconnesso e bloccato. Tutte le notifiche del corso disattivate prima della richiesta: la coda non ha aggiunto notifiche del flusso. Nell’outbox erano presenti quattro record sintetici pendenti precedenti, tutti con zero tentativi; task di invio disabilitato, nessuna email inviata."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.41-dev",
-    "createdAt": "2026-12-13T14:48:09Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49123043834/artifacts/16679824155"
+    "createdAt": "2026-12-13T14:56:33Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49123753632/artifacts/16680630981"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
