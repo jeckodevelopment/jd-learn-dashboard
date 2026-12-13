@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-13T22:39:24.794388+00:00",
+  "generatedAt": "2026-12-13T22:47:37.309443+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "9f8dafc013c1c3042b9af36a5e85dee82d92a3b9",
+  "sourceCommit": "e12d58ad4861f73a459167b1d638c3d70ccc99f2",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 58.55,
   "manualAcceptance": {
     "requirements_with_recorded_result": 137,
     "requirements_not_run": 97,
-    "requirements_partial": 78,
-    "requirements_passed": 58,
+    "requirements_partial": 76,
+    "requirements_passed": 60,
     "requirements_failed": 1,
     "coverage_percent": 58.55,
-    "fully_accepted_percent": 24.79
+    "fully_accepted_percent": 25.64
   },
   "macroareas": [
     {
@@ -91,7 +91,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 1,
       "manual_acceptance_coverage_percent": 88.24,
-      "manual_fully_accepted_percent": 29.41,
+      "manual_fully_accepted_percent": 41.18,
       "missing_criteria": 0,
       "unverifiable_criteria": 1,
       "unassessed_criteria": 0
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 9,
+    "issuesOpen": 10,
     "p0": 0,
     "p1": 5
   },
   "prs": [
+    {
+      "number": 1599,
+      "title": "docs(qa): accetta CERT-05 e CERT-06 su Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1599",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-13T22:47:17Z",
+      "mergedAt": "2026-12-13T22:47:14Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "cab4f976dc36dc741f5ad022a7f02a511aa569e9",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49173897166"
+      }
+    },
     {
       "number": 1598,
       "title": "docs(qa): accetta LCM-03 dopo aggiornamento nativo Joomla",
@@ -386,9 +406,9 @@
       "milestone": "1.0.0",
       "headSha": "7ffc2d19b3199477cf2b558ccadad04045e97aee",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49147017041"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1746,29 +1766,20 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1477,
-      "title": "Distingue progresso zero da mancanza di base nei percorsi",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1477",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-12T11:39:29Z",
-      "mergedAt": "2026-12-12T11:39:26Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "2e3f9c18e7905ef65cf09af7d4a2fe0e40b8a146",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1600,
+      "title": "[P2] Quiz: distinguere la chiusura della lezione dalla finestra d’iscrizione",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1600",
+      "priority": "P2",
+      "labels": [
+        "P2"
+      ],
+      "updated": "2026-12-13T22:47:11Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1596,
       "title": "[AUT-01] Un docente già associato e non pubblicato blocca modifiche indipendenti al corso",
@@ -7800,13 +7811,47 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_PATHWAY_UPGRADE_2026-12-13.md#salvataggio-con-docente-già-assegnato-non-pubblicato",
         "evidence_note": "Nel browser Joomla 6.2.2/.47, un docente già assegnato a un solo corso è non pubblicato. Cambiare soltanto Difficulty da Not specified a Beginner restituisce Check the teacher profile, availability and selected IDs; la modifica non è persistita. Ripubblicando temporaneamente il docente senza riassociare, la stessa modifica viene salvata. Difficoltà e stato del profilo sono ripristinati. [#1596](https://github.com/jeckodevelopment/jd_learn/issues/1596)."
+      },
+      {
+        "id": "QA-CERT-07447-ADMIN-INTEGRITY-FULL",
+        "requirement_ids": [
+          "CERT-06"
+        ],
+        "title": "Amministrazione e integrità degli attestati",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.47-dev",
+          "pr": 1593,
+          "commit": "dea1e4ffaecf8dbf82a6452cb55048242c0d4e4a"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_CERTIFICATE_ADMIN_INTEGRITY_2026-12-13.md#amministrazione-e-integrità-degli-attestati",
+        "evidence_note": "AC-87. Joomla 6.2.2, candidata 0.74.47-dev, dati sintetici. Nel browser sull’istanza di collaudo, l’amministratore apre l’elenco, consulta il dettaglio e scarica via UI un attestato storico disponibile; PDF di 1572 byte invariato rispetto al riscontro precedente (SHA-256 `aeb3df409c0a5a312c37a7c2011ce5a5dc78e9b363ee0108bdf7d771cb39332c`). Nella copia Joomla locale isolata (PHP 8.4.28 e MariaDB 11.8.9), undici utenti sintetici completano normalmente un corso di prova e generano undici registrazioni di attestato, senza accodare email. La ricerca amministrativa del corso trova 11 risultati, la prima pagina ne restituisce 10, il dettaglio espone il nome e il corso congelati senza indirizzo email, e il download autorizzato rende un PDF valido. Il ruolo Joomla Manager con accesso al componente e permesso attestati usa correttamente ricerca, dettaglio, download e diagnostica; senza il solo permesso attestati riceve quattro dinieghi 403. Il permesso attestati senza accesso al componente è a sua volta insufficiente; anche la precedente identità autorizzata non scarica più dopo il blocco del suo account. L’utente Registered senza privilegi ottiene 403 sulle stesse quattro azioni. ACL di prova ripristinate. La diagnostica restituisce 10 e 2 righe (totale 12 includendo il certificato preesistente). Nel clone, un PDF sintetico integro è marcato `intact`; una copia alterata viene rilevata come `authentication_failed`, con snapshot verificabile e recuperabilità, senza rigenerazione o modifica dei byte alterati. Con la directory protetta del solo clone temporaneamente indisponibile, il riscontro è `storage_unavailable` senza ricreare cartelle. Al ripristino del file e della directory la diagnosi torna identica. Nessuna mutazione di certificati/documenti, audit diagnostico o nuovo messaggio in coda. Non collaudati qui browser del discente, HEAD/cache (CERT-05) o backup e rigenerazione su hosting di destinazione."
+      },
+      {
+        "id": "QA-CERT-07447-OWNER-DOWNLOAD-AND-ASSET-FULL",
+        "requirement_ids": [
+          "CERT-05"
+        ],
+        "title": "Download del discente e protezione del file",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.47-dev",
+          "pr": 1593,
+          "commit": "dea1e4ffaecf8dbf82a6452cb55048242c0d4e4a"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_CERTIFICATE_ADMIN_INTEGRITY_2026-12-13.md#download-del-discente-e-protezione-del-file",
+        "evidence_note": "Joomla 6.2.2/.47 in copia locale isolata, dati e account sintetici, richieste HTTP native verso il solo loopback. Il proprietario entra con il normale login Joomla in My certificates e segue il link del proprio attestato. GET 200 restituisce il PDF. HEAD 200 restituisce lo stesso Content-Type application/pdf, Content-Length ed ETag, senza corpo; entrambe le risposte hanno Cache-Control private, no-store. Il secondo GET restituisce gli stessi byte (SHA-256 `18103fbe7534847dacb776d3aa8d683fa61fbe90bc2d049fecee09b301bc0bcf`). ID del certificato e del documento, revisione, seriale e hash dell’asset restano identici prima e dopo. Nella stessa installazione il visitatore anonimo riceve 401 su GET e HEAD; un altro discente Registered riceve 404 su entrambi, senza PDF e con no-store. Il file protetto separato della sola fixture non è distribuibile direttamente: 404 senza corpo su GET e HEAD per titolare, altro discente e ospite. Il documento è accessibile soltanto passando dal normale controllo Joomla. Il caso completa la precedente prova browser di download del proprietario, diniego ad altro account/ospite e PDF invariato. Non rappresenta una verifica di proxy/CDN o della configurazione di produzione."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.47-dev",
-    "createdAt": "2026-12-13T22:36:38Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49172843426/artifacts/16701485148"
+    "createdAt": "2026-12-13T22:46:31Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49173897166/artifacts/16700608989"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

@@ -2358,10 +2358,10 @@
     "area": "CERT",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "302;490;510;561;563;565;566;1221",
     "todo": "Nessuno nel perimetro software 1.0.0 (3/3 criteri implemented).",
-    "tests": "Positivi download ripetuto e invariato, ospite 401 e altro account 404; restano HEAD, header di cache e ACL sugli asset separati.",
+    "tests": "Nessuna nel perimetro 1.0.0 CERT-05: download autenticato ripetibile, HEAD senza corpo, cache privata e dinieghi sull’asset separato. Proxy/CDN e hosting di destinazione non attestati.",
     "criteria": "Download autenticato dall'area personale dello studente esclusivamente dei propri attestati; ACL e protezione accesso ai PDF, senza URL pubblici non autorizzati."
   },
   {
@@ -2369,10 +2369,10 @@
     "area": "CERT",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "304;475;479;481;549;568;1228;1237;1238;1240;1307",
     "todo": "Nessuno: 3/3 criteri implemented.",
-    "tests": "Il recupero selettivo di un PDF mancante e il recupero completo sono riusciti via Scheduler CLI locale; su PDF integro la modalità selettiva non rigenera. Restano PDF alterato o non autenticabile, diagnosi amministrativa dello storage indisponibile e limite di dieci righe.",
+    "tests": "Nessuna per AC-87 nel perimetro 1.0.0 CERT-06: amministrazione, ACL, integrità non mutativa e limite pagina verificati. CERT-05 e ripristino hosting restano separati.",
     "criteria": "Vista amministrativa per ricerca, consultazione e download degli attestati emessi, con ACL coerenti con Joomla e limitazione dei dati visibili."
   },
   {
