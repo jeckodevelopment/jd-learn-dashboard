@@ -1006,7 +1006,7 @@
     "state": "Completata",
     "scope": "Misto",
     "manual": "Parziale",
-    "prs": "202;1040;1041;1043;1071;1246;1249",
+    "prs": "202;1040;1041;1043;1071;1246;1249;1548",
     "todo": "Nessuno nel perimetro core delle quattro routine; notifiche e code avanzate differite restano fase 2.",
     "tests": "Non provati cron/CLI reali, condizioni di ritardo, ruoli ridotti o i flussi degli altri task; nessuna accettazione integrale. Qui si prova la scadenza del timer, non la chiusura della finestra didattica della singola lezione.",
     "criteria": "Criteri baseline applicabili ai flussi core definiti in RELEASE_SCOPE_MATRIX.md."
@@ -1501,7 +1501,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Parziale",
-    "prs": "124;867;869;870;873;874;875;876;877;878;879;1308",
+    "prs": "124;867;869;870;873;874;875;876;877;878;879;1308;1548",
     "todo": "Nessuno nel perimetro core SCR-16; ogni ulteriore test con provider remoti e ambienti terzi appartiene alla verifica di installazione o al collaudo esplicito.",
     "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-53; AC-73; AC-84; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Diagnostica operativa completa, code/lease/ultime esecuzioni e dimensionamento dell’hosting. Restano passaggi di stato dei task e della coda, controlli con provider reali, correlazione completa con Mail Templates, verifiche operative dell’hosting e dei ruoli autorizzati. Non costituisce accettazione integrale.",
     "criteria": "Configurazione/diagnostica.  Parametri globali, valori ereditati, provider, template email, task, storage e controlli iniziali. Mostrare funzionalità non configurate con ragione e istruzioni; nessuna credenziale leggibile. Il controllo connessione non deve pubblicare video, alterare gruppi o inviare messaggi reali senza azione esplicita dell'operatore"
@@ -2590,7 +2590,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Parziale",
-    "prs": "740;758;760;787;789;816;836;1173;1175;1308",
+    "prs": "740;758;760;787;789;816;836;1173;1175;1308;1548",
     "todo": "Nessuno nel perimetro implementativo: procedure sicure e diagnostica configurativa per Scheduler e provider video con rimedi localizzati e gate ACL/assenza side effect; collaudo reale e prove degradate esterne ancora da eseguire.",
     "tests": "Restano la correzione e la verifica delle anteprime con risultati, altri ruoli, lingua IT, operazioni autorizzate e ulteriori condizioni reali. Esito parziale, non prova del buon esito dei job.",
     "criteria": "Procedure guidate, test di configurazione e messaggi attuabili per operazioni ad alto rischio."
