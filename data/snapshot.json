@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-13T01:32:51.745136+00:00",
+  "generatedAt": "2026-12-13T01:47:37.687151+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "670846baab96ad1e9846619573a61195b10a40e2",
+  "sourceCommit": "115946c3b454816cca77371558ff6b1da8f27077",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 52.56,
   "manualAcceptance": {
     "requirements_with_recorded_result": 123,
     "requirements_not_run": 111,
-    "requirements_partial": 83,
-    "requirements_passed": 39,
+    "requirements_partial": 82,
+    "requirements_passed": 40,
     "requirements_failed": 1,
     "coverage_percent": 52.56,
-    "fully_accepted_percent": 16.67
+    "fully_accepted_percent": 17.09
   },
   "macroareas": [
     {
@@ -43,7 +43,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 65.0,
-      "manual_fully_accepted_percent": 20.0,
+      "manual_fully_accepted_percent": 25.0,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 22,
+    "issuesOpen": 24,
     "p0": 0,
     "p1": 0
   },
   "prs": [
+    {
+      "number": 1544,
+      "title": "docs(qa): registra l’accettazione del ciclo editoriale",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1544",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-13T01:47:12Z",
+      "mergedAt": "2026-12-13T01:47:10Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "fc313be734b0eb279703abad192ef7cdc645a517",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49052027125"
+      }
+    },
     {
       "number": 1543,
       "title": "docs(qa): registra anteprima quiz e confronto superato",
@@ -386,9 +406,9 @@
       "milestone": "1.0.0",
       "headSha": "1c7c49c5e105a5942b28fdedb8c0f52316d92fda",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49040675711"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1726,29 +1746,31 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1420,
-      "title": "Registra la consegna del quiz oltre il termine didattico",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1420",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-11T17:49:22Z",
-      "mergedAt": "2026-12-11T17:49:19Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "7c151c222ac8d187b7c9b207ab13df72f8174756",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1546,
+      "title": "Workflow Joomla: fasi e transizioni JD Learn mostrate come chiavi di lingua",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1546",
+      "priority": "P2",
+      "labels": [
+        "P2"
+      ],
+      "updated": "2026-12-13T01:41:34Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 1545,
+      "title": "Backend docenti: dopo il salvataggio appare «Course saved.»",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1545",
+      "priority": "P2",
+      "labels": [
+        "P2"
+      ],
+      "updated": "2026-12-13T01:35:30Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1536,
       "title": "[P2] Aula sequenziale: sulle lezioni bloccate manca il collegamento al prerequisito",
@@ -6407,13 +6429,31 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#rifiuto-della-conferma-su-un-confronto-di-pubblicazione-superato",
         "evidence_note": "Joomla 6.2.2/JD Learn 0.74.41-dev, backend en-GB. Con v2 pubblicata, creata una nuova copia v3 Draft. In una scheda aperto il confronto v2→v3 con una iscrizione conservata su ciascuna v1/v2. In una seconda scheda rinominata una lezione facoltativa della sola v3; il salvataggio è riuscito. Inviando la conferma dalla vecchia scheda il sistema ha rifiutato la pubblicazione, con messaggio The course was changed elsewhere. Reload before saving. La bozza conserva il nuovo titolo e resta Draft. Un nuovo confronto torna disponibile, indica ancora v2 come corrente e le due iscrizioni conservate e richiede una nuova conferma. Non confermato il nuovo confronto; lista finale v1 e v2 Published, v3 Draft. Esito parziale: manca una prova con revisore distinto non superutente e altre transizioni editoriali per CORE-15."
+      },
+      {
+        "id": "QA-AUT-07441-EDITORIAL-WORKFLOW-FULL",
+        "requirement_ids": [
+          "AUT-02"
+        ],
+        "title": "Ciclo editoriale con revisore delegato e conservazione delle versioni",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.41-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49034723496/artifacts/16642049877",
+          "pr": 1522,
+          "commit": "4dbfee801b5b332d0f4e5b229804537f9f17bb38"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#ciclo-editoriale-con-revisore-delegato-e-conservazione-delle-versioni",
+        "evidence_note": "Joomla 6.2.2/JD Learn 0.74.41-dev. L’amministratore invia la bozza v3 di un corso sintetico alla revisione e le modifiche sono bloccate. Un altro account, assegnato unicamente al gruppo QA Curriculum Reviewers figlio di Manager, ha sul componente Access Administration Interface, Edit, Edit State ed Execute Transition, senza Super Users e con Delete Denied. In una nuova sessione il revisore trova la bozza In review, vede le azioni Return to draft e Approve and publish, esamina il confronto v2→v3 e conferma esplicitamente la pubblicazione. V3 risulta Published con il titolo di lezione aggiornato. Le due iscrizioni storiche conservano v1 al 100% (stessa data) e v2 allo 0%, senza assegnazioni automatiche a v3. Disconnesso e bloccato l’account QA; Joomla ha impedito l’email di creazione, nessun invio. Accettazione integrata dei 4 criteri 1.0.0: ciclo e archivio (QA-LCM-07418-COURSE-ARCHIVE, QA-LCM-07438-DELEGATED-WORKFLOW-AND-VIDEO), autorizzazione positiva del revisore e negativa dell’editor (QA-AUT-07438-WORKING-COPY-EDITOR), date facoltative (QA-AUT-07418-PUBLICATION-VERSUS-LEARNING), anteprima senza alterazione delle statistiche (QA-AUT-07441-READONLY-QUIZ-PREVIEW), copia di lavoro e confronto obsoleto (QA-AUT-07441-PUBLISH-UPDATE-COEXISTENCE, QA-AUT-07441-STALE-PUBLICATION-REVIEW). CORE-15 non chiuso: altre entità e transizioni restano separate."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.41-dev",
-    "createdAt": "2026-12-13T01:28:32Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49050712347/artifacts/16649706845"
+    "createdAt": "2026-12-13T01:42:53Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49052027125/artifacts/16650086044"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
