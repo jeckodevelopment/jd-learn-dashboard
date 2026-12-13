@@ -788,7 +788,7 @@
     "manual": "Parziale",
     "prs": "202;718;1309;1475",
     "todo": "Nessuno dei due criteri tecnici JOO-04; eventuali bug emersi dai collaudi saranno tracciati separatamente.",
-    "tests": "Lazy Scheduler verificato; restano CLI, ritardi, ulteriori tipi di task e ricollaudo di #1491.",
+    "tests": "Restano CLI/cron, ritardi, ulteriori tipi di task e ricollaudo di #1491. Già verificati Lazy Scheduler e i tre passaggi manuali della scadenza quiz.",
     "criteria": "Attività pianificate per notifiche, scadenze e pulizie, con diagnostica dell'ultima esecuzione. Le autorizzazioni e le scadenze sono comunque controllate al momento dell'accesso: un task in ritardo non deve lasciare aperto un corso scaduto"
   },
   {
@@ -1005,10 +1005,10 @@
     "area": "CORE",
     "state": "Completata",
     "scope": "Misto",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "202;1040;1041;1043;1071;1246;1249",
     "todo": "Nessuno nel perimetro core delle quattro routine; notifiche e code avanzate differite restano fase 2.",
-    "tests": "Eseguire AC-18 e AC-73 sul sito Joomla, con cron reale, SMTP, ruoli e configurazioni effettivi. La CI disposable non costituisce accettazione manuale.",
+    "tests": "Non provati cron/CLI reali, condizioni di ritardo, ruoli ridotti o i flussi degli altri task; nessuna accettazione integrale. Qui si prova la scadenza del timer, non la chiusura della finestra didattica della singola lezione.",
     "criteria": "Criteri baseline applicabili ai flussi core definiti in RELEASE_SCOPE_MATRIX.md."
   },
   {

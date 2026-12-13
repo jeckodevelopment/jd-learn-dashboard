@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-13T00:20:17.587619+00:00",
+  "generatedAt": "2026-12-13T00:28:46.963592+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "194bc8f2adbf0846b820df94225f7fc67f994aa3",
+  "sourceCommit": "b76a6cd7562b6c22bc61aff9391c2c61623a7dc9",
   "progress": 97.07,
   "developmentProgress": 97.07,
-  "manualAcceptanceProgress": 51.71,
+  "manualAcceptanceProgress": 52.14,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 121,
-    "requirements_not_run": 113,
-    "requirements_partial": 82,
+    "requirements_with_recorded_result": 122,
+    "requirements_not_run": 112,
+    "requirements_partial": 83,
     "requirements_passed": 38,
     "requirements_failed": 1,
-    "coverage_percent": 51.71,
+    "coverage_percent": 52.14,
     "fully_accepted_percent": 16.24
   },
   "macroareas": [
@@ -94,7 +94,7 @@
       "requirements": 38,
       "weight_percent": 16.24,
       "development_evidence_floor_percent": 100.0,
-      "manual_acceptance_coverage_percent": 55.26,
+      "manual_acceptance_coverage_percent": 57.89,
       "manual_fully_accepted_percent": 5.26,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
@@ -130,11 +130,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 21,
+    "issuesOpen": 22,
     "p0": 0,
     "p1": 0
   },
   "prs": [
+    {
+      "number": 1535,
+      "title": "docs(qa): registra la scadenza quiz con Joomla Scheduler",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1535",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-13T00:28:30Z",
+      "mergedAt": "2026-12-13T00:28:28Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "3a35717e840b3b76359ca27f4d3653ad3c5066cf",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49045107179"
+      }
+    },
     {
       "number": 1533,
       "title": "docs(qa): accetta ISC-06 con la prova del livello Joomla",
@@ -347,9 +367,9 @@
       "milestone": "1.0.0",
       "headSha": "50e5a91a0cc56a2203a7b7a75877169c5559eb17",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49031575884"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1690,29 +1710,20 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1412,
-      "title": "Registra workflow, cronologia editoriale e singola categoria",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1412",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-11T15:17:35Z",
-      "mergedAt": "2026-12-11T15:17:33Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "6c1dced138ef326add04f512fda0efd95e88bc25",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1536,
+      "title": "[P2] Aula sequenziale: sulle lezioni bloccate manca il collegamento al prerequisito",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1536",
+      "priority": "P2",
+      "labels": [
+        "P2"
+      ],
+      "updated": "2026-12-13T00:22:35Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1534,
       "title": "[P2] Editor quiz: manca un controllo per la finestra della singola lezione",
@@ -6156,13 +6167,32 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#livello-joomla-e-iscrizione-indipendenti",
         "evidence_note": "Joomla 6.2.2, installazione pulita con JD Learn 0.74.41-dev. Un livello Joomla dedicato conteneva il solo gruppo sintetico (figlio di Registered); il corso di prova pubblicato aveva scheda Public, contenuti riservati al nuovo livello e iscrizione esplicita. Discente con Registered e gruppo aggiuntivo: il catalogo mostrava la scheda, l’iscrizione automatica non era disponibile e il registro contava zero. Dopo iscrizione amministrativa esplicita la scheda ha mostrato Start: la lezione di testo era fruibile, il completamento esplicito ha portato il corso da 0 al 100%. I due gruppi erano ancora assegnati dopo il completamento. Rimuovendo solo il gruppo aggiuntivo da Joomla mentre il discente rimaneva collegato, la scheda pubblica era ancora visibile ma mostrava la necessità di un livello autorizzato; il registro conservava la stessa e unica iscrizione attiva, versione/edizione 1 e completamento 100%. Riaggiungendo il gruppo Joomla, nella stessa sessione la scheda mostrava Review e la stessa lezione si apriva al 100% senza nuova iscrizione. Nessun gateway o stato commerciale ha partecipato al flusso. Il discente ha fatto logout ed è stato bloccato; invio posta e notifiche operative disattivati, Scheduler email non eseguito e coda vuota con filtri All. Decisione di collaudo del 13/12/2026: il confine ISC-06 per la 1.0.0 si accetta con un utente sintetico e assegnazione/rimozione manuale in Joomla del gruppo che conferisce il livello di accesso; il test simula l’effetto dell’estensione esterna senza richiederne l’installazione. Non attesta un fornitore commerciale, transazioni o pagamenti. Superati entrambi i criteri del confine JD Learn."
+      },
+      {
+        "id": "QA-SCHED-07441-QUIZ-EXPIRY-REPEAT",
+        "requirement_ids": [
+          "CORE-19",
+          "JOO-04"
+        ],
+        "title": "Scadenza quiz con esecuzione manuale e ripetizione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.41-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49034723496/artifacts/16642049877",
+          "pr": 1522,
+          "commit": "4dbfee801b5b332d0f4e5b229804537f9f17bb38"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#scadenza-quiz-con-esecuzione-manuale-e-ripetizione",
+        "evidence_note": "Joomla 6.2.2, JD Learn 0.74.41-dev. Task nativo di scadenza quiz configurato con intervallo 60 minuti, limite 2 e stato Disabled per non attivare esecuzioni automatiche. Su corso sintetico separato, discente Registered avvia il primo tentativo (60 s) e salva la risposta corretta. Scadenza mostrata: 00:13:18 UTC. Discente lascia il quiz. Primo Run Task manuale 00:12:32 UTC: codice 0, tentativo ancora aperto con risposta conservata; registro attivo a 0%. Secondo Run Task alle 00:13:51 UTC dopo il termine, senza richiedere la pagina del quiz: codice 0, secondo passaggio nello storico, registro al 100%, completamento registrato alle 00:13:18 UTC. Terzo Run Task manuale: Completed, stessa iscrizione unica e stessi 100% e timestamp del termine. Solo dopo si riapre il quiz: un tentativo, Expired, 1/1; risultato positivo e Time expired coesistono, risposta in sola lettura. Diagnostica: task quiz ancora Disabled, ultima esecuzione visibile, ultimo codice 0 e zero errori; task email Disabled e Never, coda vuota con filtri All. Discente disconnesso e bloccato. Non provati cron/CLI reali, condizioni di ritardo, ruoli ridotti o i flussi degli altri task; nessuna accettazione integrale. Qui si prova la scadenza del timer, non la chiusura della finestra didattica della singola lezione."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.41-dev",
-    "createdAt": "2026-12-13T00:15:13Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49043992264/artifacts/16645784172"
+    "createdAt": "2026-12-13T00:26:25Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49045107179/artifacts/16647530707"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
