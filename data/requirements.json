@@ -898,7 +898,7 @@
     "manual": "Parziale",
     "prs": "222;1040;1081;1467;1555",
     "todo": "Nessuno nel perimetro core di registrazione/esposizione dei tag per le entità editoriali previste: corsi, docenti e percorsi. Ricerca/ACL sul sito installato e accettazione Joomla sono verifiche manuali.",
-    "tests": "AC-19/64: selettore, assegnazione, rimozione e riassociazione sul corso e filtro catalogo verificati. Il corso non compare in Tagged Items (#1479); restano eliminazione tag, duplicazione e controlli lingua/ACL/upgrade.",
+    "tests": "AC-19/64: Native Tagged Items e visibilità della categoria verificati dopo #1555, oltre alle prove già registrate di selettore, assegnazione, rimozione, riassociazione e filtro catalogo. Restano upgrade, combinazioni lingua/ACL non provate, duplicazione ed eliminazione tag.",
     "criteria": "Associazione nativa tag Joomla ai corsi; le altre entità editoriali restano fuori da questa PR."
   },
   {
@@ -2922,7 +2922,7 @@
     "manual": "Parziale",
     "prs": "1320;1553",
     "todo": "Nessuno nel perimetro software approvato del candidato; CI richiesta prima del merge.",
-    "tests": "AC-151: correggere #1489 e verificare la modifica della foto, Cassiopeia, viewport stretto e feedback aggiornato.",
+    "tests": "AC-151: foto, persistenza, anteprima dopo la riapertura, testo semplice e messaggi corretti verificati in Cassiopeia desktop. Resta il collaudo con viewport stretto.",
     "criteria": "Modifica profilo docente. Form Joomla per nome pubblico/biografia e foto se autorizzata. Anteprima, valida/salva/annulla e feedback contestuali. Accesso limitato al profilo autorizzato; sanitizzazione e nessuna gestione account/corsi."
   },
   {
