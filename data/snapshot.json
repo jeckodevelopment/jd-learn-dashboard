@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-13T20:50:32.013241+00:00",
+  "generatedAt": "2026-12-13T21:00:33.883995+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "7f968cec1a457a994c17a4684cdf90ce4b5155a7",
+  "sourceCommit": "90a352a55d3ac00e0b224d0747e072df811f90d4",
   "progress": 100.0,
   "developmentProgress": 100.0,
-  "manualAcceptanceProgress": 54.7,
+  "manualAcceptanceProgress": 58.55,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 128,
-    "requirements_not_run": 106,
-    "requirements_partial": 71,
+    "requirements_with_recorded_result": 137,
+    "requirements_not_run": 97,
+    "requirements_partial": 80,
     "requirements_passed": 56,
     "requirements_failed": 1,
-    "coverage_percent": 54.7,
+    "coverage_percent": 58.55,
     "fully_accepted_percent": 23.93
   },
   "macroareas": [
@@ -26,7 +26,7 @@
       "software_missing_criteria": 0,
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
-      "manual_acceptance_coverage_percent": 74.42,
+      "manual_acceptance_coverage_percent": 76.74,
       "manual_fully_accepted_percent": 51.16,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
@@ -42,7 +42,7 @@
       "software_missing_criteria": 0,
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
-      "manual_acceptance_coverage_percent": 65.0,
+      "manual_acceptance_coverage_percent": 80.0,
       "manual_fully_accepted_percent": 30.0,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
@@ -122,7 +122,7 @@
       "software_missing_criteria": 0,
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
-      "manual_acceptance_coverage_percent": 57.89,
+      "manual_acceptance_coverage_percent": 63.16,
       "manual_fully_accepted_percent": 13.16,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
@@ -138,7 +138,7 @@
       "software_missing_criteria": 0,
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
-      "manual_acceptance_coverage_percent": 19.61,
+      "manual_acceptance_coverage_percent": 25.49,
       "manual_fully_accepted_percent": 13.73,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
@@ -168,9 +168,29 @@
     "prOpen": 0,
     "issuesOpen": 8,
     "p0": 0,
-    "p1": 3
+    "p1": 5
   },
   "prs": [
+    {
+      "number": 1589,
+      "title": "docs(qa): registra i collaudi Joomla su lifecycle, permessi e diagnostica",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1589",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-13T21:00:10Z",
+      "mergedAt": "2026-12-13T21:00:07Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "c7d8731011901b50472019249eeebf208067341b",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49162285670"
+      }
+    },
     {
       "number": 1587,
       "title": "fix(publication): allinea la verifica preliminare delle lezioni video",
@@ -346,9 +366,9 @@
       "milestone": "1.0.0",
       "headSha": "cab3ffbd86edaec0d8511fc8f6dab3439cf7108e",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49134189328"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1742,36 +1762,33 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1471,
-      "title": "Stabilizza l’URL canonico della scheda corso",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1471",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-12T08:39:30Z",
-      "mergedAt": "2026-12-12T08:39:28Z",
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "e4e9b3b91316b0a4e60fd547acdcaf5f4d79599d",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
     {
+      "number": 1586,
+      "title": "Aula: distinguere video bloccato dal sito da consenso mancante",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1586",
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "UX",
+        "P1"
+      ],
+      "updated": "2026-12-13T20:51:09Z",
+      "milestone": "1.0.0"
+    },
+    {
       "number": 1588,
       "title": "Una nuova iscrizione automatica è ancora possibile dopo la fine didattica",
       "url": "https://github.com/jeckodevelopment/jd_learn/issues/1588",
-      "priority": "Non assegnata",
-      "labels": [],
-      "updated": "2026-12-13T20:44:02Z",
-      "milestone": null
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-13T20:50:48Z",
+      "milestone": "1.0.0"
     },
     {
       "number": 1567,
@@ -1784,15 +1801,6 @@
       ],
       "updated": "2026-12-13T20:40:03Z",
       "milestone": "1.0.0"
-    },
-    {
-      "number": 1586,
-      "title": "Aula: distinguere video bloccato dal sito da consenso mancante",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1586",
-      "priority": "Non assegnata",
-      "labels": [],
-      "updated": "2026-12-13T20:30:41Z",
-      "milestone": null
     },
     {
       "number": 1575,
@@ -7357,13 +7365,197 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_VIDEO_PREFLIGHT_2026-12-13.md",
         "evidence_note": "Joomla 6.2.2, candidata 0.74.42-dev. Un corso archiviato blocca l’aula video senza iframe; il solo ripristino lascia l’aula 403, quindi una riattivazione esplicita e tracciata riapre la stessa lezione. Completamento manuale del video facoltativo lascia il corso allo 0%. Il player restava 0:00 sia incorporato sia sul sito del provider: nessuna prova della riproduzione o della causa."
+      },
+      {
+        "id": "QA-LIFE-07442-NATIVE-CATEGORY-REASSIGNMENT-AND-TEACHER",
+        "requirement_ids": [
+          "LIFE-02",
+          "CORE-01"
+        ],
+        "title": "Ricollocazione di categorie e ritiro docente",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.42-dev"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_CATEGORIES_TEACHERS_PRIVACY_2026-12-13.md#ricollocazione-di-categorie-e-ritiro-docente",
+        "evidence_note": "Joomla 6.2.2, PHP 8.4.28, MariaDB 11.4.12, candidata 0.74.42-dev, clone usa-e-getta con dati sintetici. Una categoria con un corso pubblicato viene cestinata e sparisce dal catalogo. Il comando Joomla Delete rifiuta l’eliminazione per riferimenti: categoria, corso e dati immutati. Category dependencies propone come destinazioni solo categorie corso idonee nella fixture, senza la sorgente o la categoria tecnica docenti. La conferma ricolloca un solo corso; il contatore della sorgente scende a zero, il corso torna nel catalogo e solo allora l’eliminazione della categoria vuota riesce. Nel registro restano stessi identificativi e orari di V1 al 100% e V2 allo 0%. Caso gerarchico separato: il genitore cestinato non ha riferimenti diretti, ma la figlia ha un corso. Delete del genitore è negato e conserva entrambe le categorie. Ripubblicandole, il corso torna nel catalogo. Un nuovo docente sintetico, creato senza campo categoria, è assegnato al corso pubblicato e appare nella scheda promozionale senza ripubblicare la versione. Ritirare il profilo lo toglie dal frontend, ma nel backend rimane Unpublished con un corso associato; il corso e i due progressi restano immutati. Non provati i permessi sulla destinazione, collisioni di alias, altri tipi di categoria o un attestato storico con nome docente; nessuna accettazione integrale."
+      },
+      {
+        "id": "QA-PRI-07442-ERASURE-PREVIEW-DOCUMENT-BOUNDARY",
+        "requirement_ids": [
+          "PRI-01",
+          "PRI-02"
+        ],
+        "title": "Anteprima non distruttiva di rimozione account",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.42-dev"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_CATEGORIES_TEACHERS_PRIVACY_2026-12-13.md#anteprima-non-distruttiva-di-rimozione-account",
+        "evidence_note": "Joomla 6.2.2, PHP 8.4.28, MariaDB 11.4.12, candidata 0.74.42-dev, clone usa-e-getta con dati sintetici. L’anteprima amministrativa di cancellazione account per un profilo sintetico con attestato segnala un documento che impedisce la rimozione; indica una iscrizione e un soggetto. L’anteprima di controllo per un altro account sintetico senza dati mostra zero per tutte le dipendenze, senza messaggio di blocco. Nessun account o contenuto è stato rimosso; non sono stati eseguiti export, richieste privacy con replay o invio effettivo. La coda email è vuota. Esito limitato all’anteprima non distruttiva, senza accettazione integrale."
+      },
+      {
+        "id": "QA-LIFE-07442-ACCOUNT-IDENTITY-AND-HISTORICAL-CERTIFICATE",
+        "requirement_ids": [
+          "LIFE-03"
+        ],
+        "title": "Identità storica dopo cambio profilo e nuovo account",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.42-dev"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_CATEGORIES_TEACHERS_PRIVACY_2026-12-13.md#identità-storica-dopo-cambio-profilo-e-nuovo-account",
+        "evidence_note": "Joomla 6.2.2, PHP 8.4.28, MariaDB 11.4.12, candidata 0.74.42-dev, clone usa-e-getta con dati sintetici. Il cambio di nome e indirizzo email di un discente con corso completato non cambia ID o soggetto dell’iscrizione. Dopo un nuovo login il profilo mostra il nuovo nome, mentre lo stesso codice attestato e il PDF originale restano invariati (SHA-256 identico). Un secondo discente ha una propria iscrizione V2 e ha completato una lezione facoltativa; dopo il logout è eliminato il solo account Joomla e ne viene ricreato uno con lo stesso nome utente e la stessa email, ma nuovo ID. L’account nuovo non vede attestati né il pulsante Resume. Le ammissioni, rimaste chiuse dopo ripristino e riattivazione, sono riaperte esplicitamente; Enroll and start crea un’iscrizione con ID distinto, entrambe le lezioni Not started e avanzamento 0%. Il registro conserva le due righe originarie e mostra la nuova. Non esercitati anonimizzazione, cancellazione guidata privacy, permessi delegati o altri flussi di trasferimento identità; EDGE-13 non cambia."
+      },
+      {
+        "id": "QA-SCHED-07443-MANUAL-STATE-UI-RETEST",
+        "requirement_ids": [
+          "JOO-04",
+          "CORE-19"
+        ],
+        "title": "Retest della modalità manuale nella candidata corretta",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.43-dev",
+          "pr": 1585,
+          "commit": "c30bf3a0cbcb716b03981f62ed44d4232d8ff360"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_SCHEDULER_MANUAL_2026-12-13.md#retest-della-modalità-manuale-nella-candidata-corretta",
+        "evidence_note": "Joomla 6.2.2, candidata 0.74.43-dev da ZIP verificato SHA-256 11a3ec780a3e29151be1ab6402a475cb1ff0eac4b3237929023ec7c22891b89b. Con un solo task attivo in modalità Manual Execution, la diagnostica mostra Manual execution con indicazione dedicata, codice dell’ultima esecuzione 0 e nessuna prossima esecuzione. Ripristinare un secondo task disabilitato produce Duplicate tasks: investigate. Cestinarlo di nuovo riporta Manual execution; disabilitare il task rimanente mostra Disabled senza alterare lo storico. Il primo task è lasciato disabilitato, il secondo cestinato. Non è stato eseguito alcun nuovo invio email o collaudo cron in questo retest."
+      },
+      {
+        "id": "QA-LIFE-07443-PATHWAY-QUESTION-CATEGORY-REASSIGNMENT",
+        "requirement_ids": [
+          "LIFE-02"
+        ],
+        "title": "Ricollocazione nativa di percorsi e domande",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.43-dev",
+          "pr": 1585,
+          "commit": "c30bf3a0cbcb716b03981f62ed44d4232d8ff360"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_CATEGORIES_TEACHERS_PRIVACY_2026-12-13.md#ricollocazione-nativa-di-percorsi-e-domande",
+        "evidence_note": "In Joomla 6.2.2, candidata 0.74.43-dev, l’eliminazione nativa di una categoria percorsi cestinata è bloccata quando ospita un percorso sintetico. Lo strumento propone come destinazione solo un’altra categoria percorsi e ricolloca un elemento; la categoria d’origine vuota viene quindi eliminata e il percorso conserva lo stesso ID nella destinazione. Nella banca domande lo strumento propone una categoria domande, con un riferimento all’origine prima e zero dopo; stessa domanda e ID nella destinazione. Non verificati l’eliminazione nativa della categoria domande, la sua revisione, le collisioni di alias e i permessi delegati."
+      },
+      {
+        "id": "QA-PRI-07443-VIDEO-BLOCKED-ALTERNATIVE",
+        "requirement_ids": [
+          "SCR-08",
+          "PRI-03"
+        ],
+        "title": "Lezione alternativa con video bloccato",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.43-dev",
+          "pr": 1585,
+          "commit": "c30bf3a0cbcb716b03981f62ed44d4232d8ff360"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_CATEGORIES_TEACHERS_PRIVACY_2026-12-13.md#lezione-alternativa-con-video-bloccato",
+        "evidence_note": "In Joomla 6.2.2, candidata 0.74.43-dev, con policy Blocked e plugin disattivato il DOM dell’aula V2 non contiene iframe o script remoti del player. Il link alternativo apre la lezione testuale, che si può completare senza attribuire completamento al video. Il messaggio Video consent is required suggerisce un consenso non previsto in questa configurazione; tracciato in #1586. Non sono stati verificati il traffico di rete, l’integrazione con una piattaforma di consenso o l’invio di email."
+      },
+      {
+        "id": "QA-ACL-07444-DELEGATED-MANAGER-SCOPE",
+        "requirement_ids": [
+          "ACL-DET-01",
+          "ACL-DET-02",
+          "ISC-01"
+        ],
+        "title": "Separazione delle funzioni amministrative",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.44-dev"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_CATEGORIES_TEACHERS_PRIVACY_2026-12-13.md#separazione-delle-funzioni-amministrative",
+        "evidence_note": "Joomla 6.2.2, candidata 0.74.44-dev, dati sintetici. Il gruppo figlio di Manager ha accesso al backend e Manage enrolments Allowed, ma Manage certificates, Edit State e Delete Denied. L’utente, senza Registered, vede il menu JD Learn, il registro con progresso e Manual enrollment; non vede le opzioni e la scorciatoia attestati. Il Curriculum V4 indica You do not have permission to change this course state e non offre la transizione. Logout e blocco dell’account. Nessun invio, export, richieste dirette o controllo delle credenziali dei provider effettuato."
+      },
+      {
+        "id": "QA-VIDEO-07444-TRACKED-BLOCKED-NO-MANUAL-CREDIT",
+        "requirement_ids": [
+          "SCR-08",
+          "PRO-05"
+        ],
+        "title": "Nessun completamento manuale del video tracciato bloccato",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.44-dev"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_CATEGORIES_TEACHERS_PRIVACY_2026-12-13.md#nessun-completamento-manuale-del-video-tracciato-bloccato",
+        "evidence_note": "Joomla 6.2.2, candidata 0.74.44-dev, dati sintetici. Una nuova iscrizione V4 parte allo 0% con policy Blocked e plugin disattivato. Nel DOM non sono presenti iframe o script remoti del player e non compare un comando di completamento manuale per il video tracciato. La lezione testuale alternativa si apre e non accredita il video. Il testo inappropriato della richiesta di consenso resta separatamente tracciato in #1586. Non sono stati verificati il traffico di rete, l’integrazione con una piattaforma di consenso o la visione oltre soglia."
+      },
+      {
+        "id": "QA-CORE-07444-USER-ACTIONS-LOG-PRESERVATION",
+        "requirement_ids": [
+          "CORE-17"
+        ],
+        "title": "Cronologia Joomla dopo tre candidate",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.44-dev"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_CATEGORIES_TEACHERS_PRIVACY_2026-12-13.md#cronologia-joomla-dopo-tre-candidate",
+        "evidence_note": "Joomla 6.2.2, candidate 0.74.42-dev, 0.74.43-dev e 0.74.44-dev, dati sintetici. Dopo gli aggiornamenti, User Actions Log filtrato per JD Learn conserva le pubblicazioni V1/V2/V3/V4, l’archiviazione e il ripristino della V2 e due cambi di disponibilità. Le righe osservate mostrano attore, data, ID, versione e operazione; non espongono dati dei discenti. Non è un audit completo dei log né una prova di esportazione o conservazione a lungo termine."
+      },
+      {
+        "id": "QA-CORE-07444-TEACHER-REVISION-RESTORE-500-RETEST",
+        "requirement_ids": [
+          "CORE-16"
+        ],
+        "title": "Ripristino della revisione docente ancora non riuscito",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.44-dev",
+          "pr": 1587,
+          "commit": "f69a5858c12d63b01cfc04f771e7fd419d757444"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_CATEGORIES_TEACHERS_PRIVACY_2026-12-13.md#ripristino-della-revisione-docente-ancora-non-riuscito",
+        "evidence_note": "Joomla 6.2.2, candidata 0.74.44-dev, profilo docente sintetico. Nuovo retest della revisione docente: Restore restituisce HTTP 500 Layout default not found e la biografia precedente non è ripristinata. Difetto ancora aperto [#1567](https://github.com/jeckodevelopment/jd_learn/issues/1567#issuecomment-7679961962), distinto dalla prova sulla 0.74.41-dev. Non ripetuti in questo caso il ripristino di corsi o percorsi; CORE-16 resta parziale."
+      },
+      {
+        "id": "QA-STA-07444-ENROLMENT-AFTER-LEARNING-END",
+        "requirement_ids": [
+          "STA-03",
+          "JOO-04",
+          "EDGE-01"
+        ],
+        "title": "Nuova iscrizione dopo la fine didattica",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.44-dev",
+          "pr": 1587,
+          "commit": "f69a5858c12d63b01cfc04f771e7fd419d757444"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_CATEGORIES_TEACHERS_PRIVACY_2026-12-13.md#nuova-iscrizione-dopo-la-fine-didattica",
+        "evidence_note": "Joomla 6.2.2, candidata 0.74.44-dev, corso e discente sintetici. Learning ends (excluded) viene salvato e visualizzato alle 20:40 UTC mentre pubblicazione e ammissioni restano aperte. Alle 20:43:07 UTC un discente nuovo usa Enroll and start: il backend registra una nuova iscrizione V4 e l’utente accede all’aula allo 0%. Segnalato in [#1588](https://github.com/jeckodevelopment/jd_learn/issues/1588), distinto dal comando Review su un’iscrizione preesistente (#1571). Le attività JD Learn non sono state eseguite nella prova: una attività manuale di prova era disabilitata e la seconda cestinata; non si formula alcuna conclusione sul cron dell’hosting. Ripristinata la data finale vuota."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.44-dev",
-    "createdAt": "2026-12-13T20:48:52Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49161331866/artifacts/16695538340"
+    "createdAt": "2026-12-13T20:58:06Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49162285670/artifacts/16696442225"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
