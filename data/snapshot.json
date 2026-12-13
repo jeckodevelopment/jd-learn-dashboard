@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-13T23:26:01.825014+00:00",
+  "generatedAt": "2026-12-13T23:37:04.236424+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "8e6025caff6238ef6ac92689cc43b4a968cdae1f",
+  "sourceCommit": "2450ac0134bae647f72ef411411f238835d3e9e7",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 58.55,
@@ -165,10 +165,10 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 4,
-    "issuesOpen": 8,
+    "prOpen": 3,
+    "issuesOpen": 6,
     "p0": 0,
-    "p1": 4
+    "p1": 3
   },
   "prs": [
     {
@@ -212,25 +212,6 @@
       }
     },
     {
-      "number": 1603,
-      "title": "fix(enrollment): mostra richieste pendenti e storico annullato",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1603",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-13T23:11:50Z",
-      "mergedAt": null,
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "be31a626165db2cbb91ef9aff51334f70d2e8359",
-      "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49177193300"
-      }
-    },
-    {
       "number": 1605,
       "title": "fix(authoring): conserva docenti assegnati e salva il target Joomla",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1605",
@@ -247,6 +228,25 @@
         "status": "completed",
         "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49176912438"
+      }
+    },
+    {
+      "number": 1603,
+      "title": "fix(enrollment): mostra richieste pendenti e storico annullato",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1603",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-13T23:36:47Z",
+      "mergedAt": "2026-12-13T23:36:45Z",
+      "labels": [
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "f4e7beba007f07c8ad36a963c212da3391b0f177",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49178909064"
       }
     },
     {
@@ -1825,26 +1825,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1481,
-      "title": "Registra l’accettazione UI-18 e gli esiti Joomla residui",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1481",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-12T15:22:22Z",
-      "mergedAt": "2026-12-12T15:22:20Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "35a82505857f0685b95f2260fda7fc61852b8756",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1858,30 +1838,6 @@
         "P1"
       ],
       "updated": "2026-12-13T22:13:44Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1595,
-      "title": "[ISC-01] Una richiesta pendente scompare dalla scheda dopo un cambio di modalità d’iscrizione",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1595",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-13T22:13:29Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1594,
-      "title": "[ISC-02] Il pannello propone una sospensione dopo l’annullamento terminale dell’iscrizione",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1594",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-13T22:03:43Z",
       "milestone": "1.0.0"
     },
     {
@@ -7975,9 +7931,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.74.48-dev",
-    "createdAt": "2026-12-13T23:24:43Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49177761292/artifacts/16702997568"
+    "name": "JD-Learn-0.74.49-dev",
+    "createdAt": "2026-12-13T23:36:30Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49178909064/artifacts/16704005254"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
