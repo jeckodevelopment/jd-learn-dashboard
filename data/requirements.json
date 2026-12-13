@@ -1512,7 +1512,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Parziale",
-    "prs": "120;490;726",
+    "prs": "120;490;726;1551",
     "todo": "Nessuno dei quattro criteri tecnici LIFE-01 è rimasto scoperto dopo l'anteprima di impatto e la conferma di purga conservativa. Eventuali difetti rilevati dai collaudi manuali saranno tracciati separatamente.",
     "tests": "Provati anteprima con e senza dipendenze, ripristino e purga selettiva. Restano ACL a ruolo delegato, concorrenza, verifiche del controllo di revisione, IT/EN e accessibilità estesa.",
     "criteria": "Dipendenze.  Un corso con iscrizioni, tentativi o attestati non è eliminabile definitivamente con un normale comando editoriale. Cestinamento/archiviazione e cancellazione dei dati sono operazioni diverse. La purga è soggetta a permessi, politica di conservazione e riepilogo dell'impatto. Nessuna eliminazione a cascata non dichiarata"
@@ -2029,7 +2029,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Parziale",
-    "prs": "86;202;1183;1271;1273",
+    "prs": "86;202;1183;1271;1273;1551",
     "todo": "Nessuno nel perimetro software 1.0.0; verifiche automatiche e collaudo ambientale sono distinti.",
     "tests": "Verificati ambiti distinti, anteprima in scheda, upload sotto/sopra soglia e paginazione in backend e in aula. Indipendenza delle pagine in aula da correggere e ricollaudare (#1506); restano combinazioni di permessi e hosting.",
     "criteria": "Due ambiti.  Ogni versione di corso puo avere materiali generali e ogni lezione materiali propri, senza limite funzionale di un solo allegato. Nell'aula mostrare gruppi separati Materiali del corso e Materiali della lezione; nella scheda corso regione #jlms-course-materials. Liste paginate e limiti di upload reali configurati"
@@ -2040,7 +2040,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Parziale",
-    "prs": "86;202;465;1271;1273",
+    "prs": "86;202;465;1271;1273;1551",
     "todo": "Nessuno nel perimetro software 1.0.0; verifiche automatiche e collaudo ambientale sono distinti.",
     "tests": "Restano scanner effettivo, sostituzione e combinazioni con altri ruoli, override CSS e ambienti storage; finestra e download del solo TXT provati. #1527 da correggere e ricollaudare.",
     "criteria": "Campi.  Materiale con ID, ambito/proprietario, titolo obbligatorio, descrizione, asset/revisione, nome file sanificato, formato/MIME, dimensione, ordine, stato, date e pubblicabilita esplicita. Il proprietario e il corso sono ricavati e validati dal server. File in staging non visibili nel frontend"
@@ -2106,7 +2106,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Parziale",
-    "prs": "86;202;217;219;229;465;1273",
+    "prs": "86;202;217;219;229;465;1273;1551",
     "todo": "Nessuno nel perimetro software 1.0.0; verifiche automatiche e collaudo ambientale sono distinti.",
     "tests": "Restano scanner effettivo, sostituzione e combinazioni con altri ruoli, override CSS e ambienti storage; finestra e download del solo TXT provati. #1527 da correggere e ricollaudare.",
     "criteria": "Editor e personalizzazione.  Gestione materiali nelle schede del corso e della lezione: upload, metadati, ordine, stato, sostituzione e rimozione con i permessi pertinenti. CSS pubblico #jlms-course-materials, #jlms-lesson-resources e classi .jlms-material, __title, __meta, __action; override Joomla. Nessuna cartella pubblica come ripiego per file riservati"
@@ -2392,7 +2392,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Parziale",
-    "prs": "302;304;473;477;490;563;565;566;1218;1221;1223;1228;1232;1233;1234;1237;1235;1236",
+    "prs": "302;304;473;477;490;563;565;566;1218;1221;1223;1228;1232;1233;1234;1237;1235;1236;1551",
     "todo": "Nessuno: 7/7 criteri implemented.",
     "tests": "Collaudo Joomla reale di backup e ripristino coordinati, cambio secret, ACL/CSRF, Scheduler e risorse storiche; registrare esiti e build.",
     "criteria": "Lifecycle affidabile: upgrade non elimina attestati; rigenerazione del PDF, se necessaria per problemi tecnici, non muta codice o dati certificati; audit minimo ed error handling con protezione dei dati. Definire e collaudare backup/ripristino."
