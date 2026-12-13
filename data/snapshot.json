@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-13T14:41:56.361167+00:00",
+  "generatedAt": "2026-12-13T14:49:01.940813+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "fce9ea455c44d11d577c3be628cdb0873910c3f1",
+  "sourceCommit": "3d250b8b6525f2ab2c003d06f06ca5704f3099cb",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 52.56,
@@ -165,12 +165,49 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 0,
+    "prOpen": 1,
     "issuesOpen": 1,
     "p0": 0,
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1561,
+      "title": "docs(qa): collaudo della scheda italiana e delle CTA",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1561",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-13T14:48:57Z",
+      "mergedAt": null,
+      "labels": [],
+      "milestone": null,
+      "headSha": "c68adb9e9204f789555d086acca22230d26df812",
+      "ci": {
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "number": 1560,
+      "title": "docs(qa): collaudo frontend delle finestre quiz e del link al docente",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1560",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-13T14:48:36Z",
+      "mergedAt": "2026-12-13T14:48:35Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "2ae46b26bf70e334e2badbbcf91db8f9165d9918",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49123043834"
+      }
+    },
     {
       "number": 1559,
       "title": "docs(qa): accettazione UI-24 e ricollaudi multilingue e quiz",
@@ -1721,26 +1758,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "e53babdbf50703b710f89420c5c730b47ef2c4cb",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1451,
-      "title": "docs(qa): registra preflight consultazione e pool quiz",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1451",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-11T23:06:55Z",
-      "mergedAt": "2026-12-11T23:06:52Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "6a0d5e9e8523657b5cd1576abba2846dce709aa1",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -6439,13 +6456,50 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#accettazione-ui-24-editor-docente-a-390-px",
         "evidence_note": "AC-151. Joomla 6.2.2, Cassiopeia en-GB, candidata 0.74.41-dev. Con un wrapper Joomla nativo riservato, l’editor docente è stato aperto in un viewport effettivo di 390 px: documento largo 375 px, contenuto e form 343 px, nessun overflow orizzontale. Ritratto caricato, pulsanti Save e Cancel interamente visibili. Il titolare sintetico con Edit Own modifica la biografia dal frame, riceve Teacher profile saved. e alla riapertura dello stesso editor ritrova il valore salvato. Wrapper poi non pubblicato, permessi temporanei ripristinati, account disconnesso e bloccato. Completa QA-UI-07441-TEACHER-SELF-EDIT-PORTRAIT (foto, alt, feedback, testo semplice e assenza di modifica per ospite in Cassiopeia) e QA-UI-07438-TEACHER-SELF-EDIT (controllo del titolare sull’altro profilo, campi limitati, validazione titolo obbligatorio e annullamento)."
+      },
+      {
+        "id": "QA-STA-07441-FRONTEND-QUIZ-AVAILABILITY-WINDOW",
+        "requirement_ids": [
+          "STA-02"
+        ],
+        "title": "Finestre quiz nella nuova versione pubblicata",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.41-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49061832406/artifacts/16654074355",
+          "pr": 1554,
+          "commit": "58e4dc7f90a8cc5b1a1fc535c2dfd7bf5badcf4e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#finestre-quiz-nella-nuova-versione-pubblicata",
+        "evidence_note": "AC-51, Joomla 6.2.2, candidata 0.74.41-dev. Pubblicato il programma V2 per nuove iscrizioni dopo conferma esplicita, mantenendo le precedenti assegnazioni. Nella stessa nuova aula un quiz con apertura futura (08:00 del 14/12) compare solo come riga non cliccabile con l’orario di apertura; il quiz di confronto con finestra già aperta è cliccabile. La pagina del quiz aperto mostra 0/3 tentativi, chiusura per nuovi tentativi alle 10:00 UTC e nessun timer; Start a new attempt apre un solo tentativo con la domanda e il contatore a 1/3. Account sintetico disconnesso e bloccato, invio posta Joomla disabilitato. Non è stato osservato il passaggio effettivo oltre la chiusura di un tentativo aperto, né verificato l’intero perimetro STA-02. Pubblicata poi la V3 con una chiusura più vicina per lo stesso quiz: dopo nuovo login e Resume, la V2 riapre lo stesso tentativo 1 (contatore sempre 1/3) e consente ancora di rispondere, senza ricreare l’iscrizione. Il registro conferma l’iscrizione unica del discente ancora ancorata alla V2. Non è stato osservato il superamento temporale della nuova chiusura, né riletta l’ora di scadenza dalla testata del tentativo aperto."
+      },
+      {
+        "id": "QA-CAT-07441-TEACHER-LOCALIZED-MENU",
+        "requirement_ids": [
+          "CAT-02",
+          "CORE-13"
+        ],
+        "title": "Scheda corso: profilo docente con voce italiana dedicata",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.41-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49061832406/artifacts/16654074355",
+          "pr": 1554,
+          "commit": "58e4dc7f90a8cc5b1a1fc535c2dfd7bf5badcf4e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#scheda-corso-profilo-docente-con-voce-italiana-dedicata",
+        "evidence_note": "AC-121/124. Joomla 6.2.2, Cassiopeia, SEF e Language Filter nativi. A un corso pubblicato in italiano aggiunto un docente pubblico dopo aver disattivato la notifica di assegnazione. Con una voce Joomla Teacher page specifica, pubblica e it-IT, il link al docente dalla scheda del corso punta all’alias italiano configurato, non alla rotta generica del componente; il profilo apre Corsi del docente, mostra il corso assegnato e non mostra il corso inglese non assegnato. Non è accettazione integrale di CAT-02 o CORE-13."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.41-dev",
-    "createdAt": "2026-12-13T14:40:57Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49122107389/artifacts/16680200366"
+    "createdAt": "2026-12-13T14:48:09Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49123043834/artifacts/16679824155"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
