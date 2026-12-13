@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-13T20:28:38.377220+00:00",
+  "generatedAt": "2026-12-13T20:39:49.820749+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "f53c04f85f3eb027b0c7cb31e2f74eaed331034d",
+  "sourceCommit": "0c6a56fee07cde9cc933c3355f3132466c13543c",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 54.7,
@@ -165,30 +165,30 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 1,
+    "prOpen": 0,
     "issuesOpen": 8,
     "p0": 0,
-    "p1": 4
+    "p1": 3
   },
   "prs": [
     {
       "number": 1585,
       "title": "fix(scheduler): distingue l’esecuzione manuale nella diagnostica",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1585",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-13T20:19:34Z",
-      "mergedAt": null,
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-13T20:39:31Z",
+      "mergedAt": "2026-12-13T20:39:29Z",
       "labels": [
         "bug",
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "1d1c3836dc747561679dcc6a85f5d5d04f90b029",
+      "headSha": "c30bf3a0cbcb716b03981f62ed44d4232d8ff360",
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49158840089"
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49160102387"
       }
     },
     {
@@ -1760,39 +1760,17 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1469,
-      "title": "Ripristina le revisioni editoriali dei corsi da Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1469",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-12T07:15:34Z",
-      "mergedAt": "2026-12-12T07:15:32Z",
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "d4550ffd41b31475ac6e4ac384ce81ee45f3d983",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
     {
-      "number": 1584,
-      "title": "Diagnostica Scheduler: distinguere esecuzione manuale da pianificazione indeterminata",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1584",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-13T20:23:42Z",
-      "milestone": "1.0.0"
+      "number": 1586,
+      "title": "Aula: distinguere video bloccato dal sito da consenso mancante",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1586",
+      "priority": "Non assegnata",
+      "labels": [],
+      "updated": "2026-12-13T20:30:41Z",
+      "milestone": null
     },
     {
       "number": 1575,
@@ -7331,13 +7309,30 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.41_2026-12-13.md#ricollaudo-nativo-della-reinstallazione-07442",
         "evidence_note": "Joomla 6.2.2, PHP 8.4 e MariaDB 11.4, istanza di prova pulita e dati sintetici. Installata 0.74.41-dev, pubblicati un corso V1 in categoria nativa e una lezione, completata in aula da Registered al 100%, scaricato il PDF storico di una pagina. Eseguito upgrade a 0.74.42-dev, poi disinstallato soltanto il pacchetto da Joomla: successo, nessun avviso e nessuna estensione JD Learn visibile nell’inventario filtrato. Reinstallato lo stesso ZIP: successo, Maintenance → Database senza problemi, voci di menu esistenti ancora operative senza ricrearle, stesso corso V1, aula e progresso 100%, stesso seriale e PDF di 1572 byte identico con confronto binario. Non è stato tentato il recupero di un sito già disinstallato parzialmente, né il ripristino tramite servizi di hosting; JOO-03 resta parziale."
+      },
+      {
+        "id": "QA-SCHED-07442-MANUAL-CERTIFICATE-UI",
+        "requirement_ids": [
+          "JOO-04",
+          "CORE-19",
+          "CERT-08"
+        ],
+        "title": "Attività manuale e recupero attestati nel backend Joomla",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-13",
+        "build": {
+          "version": "0.74.42-dev"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_SCHEDULER_MANUAL_2026-12-13.md",
+        "evidence_note": "Joomla 6.2.2, candidata 0.74.42-dev, dati sintetici. Due task di recupero attestati disabilitati fanno comparire Duplicate tasks; dopo il cestinamento di uno resta Disabled, senza duplicato (ricollaudo #1491). Abilitando l’altro con la regola Joomla Manual Execution, la prossima esecuzione è intenzionalmente assente: prima e dopo l’avvio manuale la diagnostica mostra impropriamente Schedule cannot be determined, osservazione tracciata in #1584. Dalla UI amministrativa l’anteprima indica un solo attestato e il recupero selettivo del PDF sano e quello completo terminano entrambi 1/1. Il task nativo espone ultimo codice 0 e zero esecuzioni fallite. Dopo il recupero completo, il controllo di integrità mostra un PDF Intact e storico Verified. Il titolare ottiene lo stesso codice e un PDF identico byte per byte prima e dopo il recupero completo. Ripristinato il task a Disabled; il secondo task resta cestinato. Nessuna email inviata. Non provati cron del provider, filesystem mancante dalla UI o altri ambienti. La prova positiva del recupero è parziale; la correzione della classificazione va ricollaudata sulla build corretta."
       }
     ]
   },
   "package": {
-    "name": "JD-Learn-0.74.42-dev",
-    "createdAt": "2026-12-13T20:26:58Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49158732026/artifacts/16695700344"
+    "name": "JD-Learn-0.74.43-dev",
+    "createdAt": "2026-12-13T20:37:55Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49160102387/artifacts/16695587890"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

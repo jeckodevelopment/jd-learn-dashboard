@@ -786,7 +786,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Parziale",
-    "prs": "202;718;1309;1475",
+    "prs": "202;718;1309;1475;1585",
     "todo": "Nessuno dei due criteri tecnici JOO-04; eventuali bug emersi dai collaudi saranno tracciati separatamente.",
     "tests": "CLI nativa, Lazy Scheduler ed esecuzione manuale della scadenza quiz verificate. Recupero attestati CLI provato con PDF integro, mancante e rigenerazione completa, anche alla ripetizione. Restano cron del provider, routine di pulizia/posta e condizioni di ritardo pertinenti.",
     "criteria": "Attività pianificate per notifiche, scadenze e pulizie, con diagnostica dell'ultima esecuzione. Le autorizzazioni e le scadenze sono comunque controllate al momento dell'accesso: un task in ritardo non deve lasciare aperto un corso scaduto"
@@ -1006,7 +1006,7 @@
     "state": "Completata",
     "scope": "Misto",
     "manual": "Parziale",
-    "prs": "202;1040;1041;1043;1071;1246;1249;1548",
+    "prs": "202;1040;1041;1043;1071;1246;1249;1548;1585",
     "todo": "Nessuno nel perimetro core delle quattro routine; notifiche e code avanzate differite restano fase 2.",
     "tests": "Scadenza del timer quiz e recupero attestati verificati in CLI nativa locale, compresa la ripetizione. Non provati cron del provider, tutti i ruoli ridotti o i task di pulizia/posta; nessuna accettazione integrale.",
     "criteria": "Criteri baseline applicabili ai flussi core definiti in RELEASE_SCOPE_MATRIX.md."
