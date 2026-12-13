@@ -5,7 +5,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Superata",
-    "prs": "209;210;211;213;418;496;498;524;684;742;1139;1140;1142;1144;1373;1376",
+    "prs": "209;210;211;213;418;496;498;524;684;742;1139;1140;1142;1144;1373;1376;1549",
     "todo": "Nessuno nel perimetro di implementazione core CAT-01 1.0.0: 5/5 criteri implemented. Rimangono i casi di accettazione Joomla, anche per filtri combinati, ACL e associazioni.",
     "tests": "Nessuna per CAT-01 nel perimetro dei cinque criteri 1.0.0. Regola di disponibilità: ammissioni aperte ed erogazione abilitata.",
     "criteria": "Catalogo.  Viste a schede ed elenco, paginazione, ricerca per titolo e descrizione; filtri per categoria, percorso, docente, difficoltà, lingua e durata. Filtro sui tag e sui corsi disponibili. Non esporre titoli o descrizioni di contenuti riservati salvo scheda promozionale esplicitamente pubblica"
@@ -1633,7 +1633,7 @@
     "state": "Completata",
     "scope": "Misto",
     "manual": "Non eseguita",
-    "prs": "21;1295",
+    "prs": "21;1295;1549",
     "todo": "Nessuno nel perimetro implementativo 1.0.0.",
     "tests": "Collaudo manuale Joomla: AC-30; AC-52; AC-84; docs/QA_TESTBOOK.md. Verifica automatica del candidato separata.",
     "criteria": "Criteri baseline applicabili ai flussi core definiti in RELEASE_SCOPE_MATRIX.md."
@@ -2579,7 +2579,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Parziale",
-    "prs": "724;1154;1351",
+    "prs": "724;1154;1351;1549",
     "todo": "Nessuno per i tre criteri implementativi.",
     "tests": "Restano altri form e opzioni, campi condizionali, ruoli delegati, viewport mobile e uso con lettore di schermo. Non equivale ad accettazione integrale.",
     "criteria": "Descrizioni e tooltip localizzati per campi e azioni non ovvie, con scopo, formato, limiti, effetti e avvertenze."
@@ -2689,7 +2689,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Parziale",
-    "prs": "617;619;622;625;950;951",
+    "prs": "617;619;622;625;950;951;1549",
     "todo": "Nessuno nel core LCM-01: archiviazione e blocco di ingressi didattici diretti e retry e conservazione storico e ripristino con gate chiusi dimostrati da test Joomla. Integrazioni terze e browser/hosting reali restano da collaudare.",
     "tests": "Verificati archivio delegato, storia e blocco URL video. Resta riproduzione video effettiva con prima/dopo; etichetta #1498.",
     "criteria": "Archiviazione corsi: blocco nuove iscrizioni e fruizione anche da endpoint diretti; preservare storico personale, frequenze, progressi e attestati; riattivazione senza riapertura automatica"
@@ -2722,7 +2722,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Parziale",
-    "prs": "578;579;885;889;958;960;1456",
+    "prs": "578;579;885;889;958;960;1456;1549",
     "todo": "Nessuno: sviluppo core LCM-04 completato; integrazioni prive di FK esterne al contratto richiedono verifiche proprie; accettazione Joomla reale separata",
     "tests": "Verificato ripristino con delega e senza Delete. Restano audit riferimenti esterni e correzione della chiave di lingua #1494.",
     "criteria": "Docenti: non pubblicazione, cestinazione/ripristino, cancellazione condizionata; mantenere account Joomla e riferimenti storici"
@@ -2799,7 +2799,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Parziale",
-    "prs": "1317",
+    "prs": "1317;1549",
     "todo": "Nessuno nel perimetro software approvato del candidato; CI richiesta prima del merge.",
     "tests": "AC-140: contatori, filtri, anteprima attestati e ripresa verificati; verificati stato vuoto, revoca in sessione e viewport stretto. Restano voce e titolo di menu dedicati (#1501) e anteprima con corsi da iniziare.",
     "criteria": "Dashboard della formazione. Titolo menu, quattro contatori e destinazioni autorizzate con dati reali. Ripresa dell'ultimo corso accessibile con docente, lezione e progresso. Anteprima corsi da iniziare e ultimi attestati disponibili; percorsi se proiettati. Stati vuoti condizionali e layout adattivo senza statistiche inventate."

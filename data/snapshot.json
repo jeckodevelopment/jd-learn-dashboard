@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-13T02:39:17.488893+00:00",
+  "generatedAt": "2026-12-13T02:47:29.394794+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "433e3ad35641f5c6fcfb5210e748a05f960f9ec4",
+  "sourceCommit": "571d9f24c692c7128a2aa9cec7f6b84a8cbb68f1",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 52.56,
@@ -165,33 +165,12 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 4,
-    "issuesOpen": 14,
+    "prOpen": 3,
+    "issuesOpen": 8,
     "p0": 0,
-    "p1": 4
+    "p1": 1
   },
   "prs": [
-    {
-      "number": 1549,
-      "title": "fix: chiarisce etichette e stati di JD Learn",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1549",
-      "status": "open",
-      "draft": false,
-      "updated": "2026-12-13T02:30:39Z",
-      "mergedAt": null,
-      "labels": [
-        "bug",
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "aded956bf35b755c5de2f22134038912c760650b",
-      "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49056714877"
-      }
-    },
     {
       "number": 1555,
       "title": "fix(tags): mostra i corsi visibili in Tagged Items di Joomla",
@@ -249,6 +228,27 @@
         "status": "completed",
         "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49053722139"
+      }
+    },
+    {
+      "number": 1549,
+      "title": "fix: chiarisce etichette e stati di JD Learn",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1549",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-13T02:47:09Z",
+      "mergedAt": "2026-12-13T02:47:07Z",
+      "labels": [
+        "bug",
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "2bbecf43db145c1fe0e9f776779226d27da89fb6",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49057488576"
       }
     },
     {
@@ -1806,65 +1806,9 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1443,
-      "title": "Registra collaudi area personale e sottocategorie [SCR-02, SCR-05]",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1443",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-11T20:44:58Z",
-      "mergedAt": "2026-12-11T20:44:56Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "2776b4317840c159b1bee4937d64440d74f1858c",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
-    {
-      "number": 1499,
-      "title": "Chiarire che la policy video «Explicit load (legacy setting)» non consente la pubblicazione",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1499",
-      "priority": "P1",
-      "labels": [
-        "UX",
-        "P1"
-      ],
-      "updated": "2026-12-13T02:10:38Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1498,
-      "title": "Programma didattico: un corso archiviato è etichettato «Unpublished»",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1498",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-13T02:10:09Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1494,
-      "title": "Docenti: il pulsante di ripristino mostra JTOOLBAR_RESTORE in inglese",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1494",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-13T02:09:11Z",
-      "milestone": "1.0.0"
-    },
     {
       "number": 1489,
       "title": "Profilo docente frontend: tradurre il form e rendere coerente il salvataggio della biografia",
@@ -1886,17 +1830,6 @@
         "P2"
       ],
       "updated": "2026-12-13T02:06:28Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1545,
-      "title": "Backend docenti: dopo il salvataggio appare «Course saved.»",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1545",
-      "priority": "P2",
-      "labels": [
-        "P2"
-      ],
-      "updated": "2026-12-13T01:35:30Z",
       "milestone": "1.0.0"
     },
     {
@@ -1954,29 +1887,6 @@
         "P2"
       ],
       "updated": "2026-12-12T17:51:22Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1501,
-      "title": "[P2] UI-13: il selettore dei tipi di voce Joomla non distingue la dashboard da I miei corsi",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1501",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-12T17:42:40Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1486,
-      "title": "Usare il singolare per il conteggio di un solo corso visibile",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1486",
-      "priority": "P2",
-      "labels": [
-        "P2"
-      ],
-      "updated": "2026-12-12T16:06:59Z",
       "milestone": "1.0.0"
     },
     {
@@ -6493,8 +6403,8 @@
   },
   "package": {
     "name": "JD-Learn-0.74.41-dev",
-    "createdAt": "2026-12-13T02:38:37Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49056702024/artifacts/16652002877"
+    "createdAt": "2026-12-13T02:46:48Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49057488576/artifacts/16652421863"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
