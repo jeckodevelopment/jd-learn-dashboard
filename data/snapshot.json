@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-13T21:19:59.657816+00:00",
+  "generatedAt": "2026-12-13T21:52:09.453329+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "9719cbb066ca85b8eaa33c527e67bf93757f00e5",
+  "sourceCommit": "7ab305f463e71403709c8ce0fd1081f4346e08b7",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 58.55,
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 8,
+    "issuesOpen": 7,
     "p0": 0,
-    "p1": 5
+    "p1": 4
   },
   "prs": [
+    {
+      "number": 1592,
+      "title": "fix(video): distinguere il blocco del sito dal consenso mancante",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1592",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-13T21:51:46Z",
+      "mergedAt": "2026-12-13T21:51:43Z",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "b854fa057c124501af7d5eac440c7df4e8ffa79c",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49165935466"
+      }
+    },
     {
       "number": 1590,
       "title": "fix(teacher): ripristinare lo storico editoriale dalla finestra Versioni",
@@ -346,9 +366,9 @@
       "milestone": "1.0.0",
       "headSha": "6cd32f13744d082981f7bc9a0318b582655e35bb",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49141428929"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1744,25 +1764,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1473,
-      "title": "Usa la durata pubblicata in filtro e ordine del catalogo",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1473",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-12T09:30:02Z",
-      "mergedAt": "2026-12-12T09:30:00Z",
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "35956ba3425741978ebaeb93ec1e8388606a1021",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1776,19 +1777,6 @@
         "P1"
       ],
       "updated": "2026-12-13T21:13:01Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1586,
-      "title": "Aula: distinguere video bloccato dal sito da consenso mancante",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1586",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "UX",
-        "P1"
-      ],
-      "updated": "2026-12-13T20:51:09Z",
       "milestone": "1.0.0"
     },
     {
@@ -7554,9 +7542,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.74.45-dev",
-    "createdAt": "2026-12-13T21:17:19Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49164191914/artifacts/16696734559"
+    "name": "JD-Learn-0.74.46-dev",
+    "createdAt": "2026-12-13T21:34:10Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49165935466/artifacts/16698650239"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
