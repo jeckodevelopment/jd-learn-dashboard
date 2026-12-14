@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-14T15:36:04.678125+00:00",
+  "generatedAt": "2026-12-14T15:48:02.229478+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "b691759717eff260b46edabf695c32d41bb2580c",
+  "sourceCommit": "6e67840264b983e7111cbf23b69a76f8e9942850",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 62.39,
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 10,
+    "issuesOpen": 11,
     "p0": 0,
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1643,
+      "title": "docs: collaudo quiz a tempo, categorie e storico",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1643",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-14T15:47:41Z",
+      "mergedAt": "2026-12-14T15:47:38Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "6fe556aa3d5f82efb6e90fbb53c0236524c1c5fc",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49324138205"
+      }
+    },
     {
       "number": 1642,
       "title": "docs: collaudo di accesso, calendario e integrazione Joomla",
@@ -446,9 +466,9 @@
       "milestone": "1.0.0",
       "headSha": "4a0c682ca8f2713358114229fd010a9ce75f1b23",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49275912643"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1748,29 +1768,21 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1533,
-      "title": "docs(qa): accetta ISC-06 con la prova del livello Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1533",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-13T00:19:58Z",
-      "mergedAt": "2026-12-13T00:19:55Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "158e067cb90320c33e3bb8b2cc3d270212a4ab19",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1644,
+      "title": "Proroga quiz: il pulsante di anteprima dice «Cancellation impact»",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1644",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-14T15:40:53Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1641,
       "title": "Calendario corso: il testo sulla fine di pubblicazione non distingue catalogo e aula già assegnata",
@@ -9363,13 +9375,91 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_EVENING_ACCESS_CALENDAR_PRIVACY.md",
         "evidence_note": "L’amministratore salva e riapre due campi Text. Registered e ospite vedono label e valore Public, non quelli Special, anche nel DOM; questo esito riguarda solo il corso."
+      },
+      {
+        "id": "QA-CORE-07452-EVENING-FIELD-HISTORY-RESTORE",
+        "requirement_ids": [
+          "CORE-16",
+          "CORE-10"
+        ],
+        "title": "Ripristino editoriale del campo senza migrazione didattica",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_EVENING_HISTORY_CATEGORY.md",
+        "evidence_note": "Valore Public ripristinato dalla revisione precedente, Special preservato; registro V1 100%, V2 100% e V2 0% invariato. Nessuna prova concorrente o su tutte le entità."
+      },
+      {
+        "id": "QA-CORE-07452-EVENING-ANCESTOR-STATE-AND-ACCESS",
+        "requirement_ids": [
+          "CORE-01",
+          "EDGE-01"
+        ],
+        "title": "Categorie Joomla: stato e accesso del genitore",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_EVENING_HISTORY_CATEGORY.md",
+        "evidence_note": "Dispubblicazione figlia o genitore rende l’aula non accessibile; Joomla propaga lo stato al figlio. Con figlia pubblicata/Public e solo genitore Special, discente Registered non accede. Ripristino conserva 100%."
+      },
+      {
+        "id": "QA-CORE-07452-EVENING-ROSTER-ITALIAN",
+        "requirement_ids": [
+          "CORE-06"
+        ],
+        "title": "Registro iscrizioni nel backend italiano",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_EVENING_HISTORY_CATEGORY.md",
+        "evidence_note": "Pacchetto nativo it-IT, stati e comandi del registro tradotti e tre iscrizioni con progresso invariato; ripristinato Admin en-GB. Non attesta tutti i moduli né invii."
+      },
+      {
+        "id": "QA-QUIZ-07452-EVENING-PREREQ-EXPIRE-PASS",
+        "requirement_ids": [
+          "AUT-03",
+          "STA-02",
+          "SCR-06",
+          "PRO-01",
+          "PRO-02"
+        ],
+        "title": "Prerequisito e quiz 60s: insufficiente, scaduto, superato",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_EVENING_TIMED_QUIZ.md",
+        "evidence_note": "0% con prerequisito e link, 50% dopo orientamento; 1/2 insufficiente, 1/2 dopo scadenza con sola risposta salvata, 2/2 all’ultimo tentativo e 100% in aula. Niente troncamento o override individuali."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.52-dev",
-    "createdAt": "2026-12-14T15:32:05Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49321285254/artifacts/16772126845"
+    "createdAt": "2026-12-14T15:44:35Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49324138205/artifacts/16771949848"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
