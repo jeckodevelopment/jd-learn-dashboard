@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-14T23:20:19.240027+00:00",
+  "generatedAt": "2026-12-14T23:28:51.653988+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "030d79bcfdd90cc6fe154a165a96fab8fd808d13",
+  "sourceCommit": "15c67f867eca91fd764ba84a0687af3804f352b0",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 69.66,
@@ -165,70 +165,190 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 6,
-    "issuesOpen": 24,
+    "prOpen": 11,
+    "issuesOpen": 23,
     "p0": 0,
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1690,
+      "title": "fix(materials): non offrire anteprime senza consegna PHP",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1690",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-12-14T23:28:29Z",
+      "mergedAt": null,
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "4723bf5cb95234b355f1c30ae28dbfdac5aee79d",
+      "ci": {
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49419681662"
+      }
+    },
+    {
+      "number": 1691,
+      "title": "fix(classroom): mostra lo stato delle lezioni già completate",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1691",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-14T23:28:28Z",
+      "mergedAt": null,
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "1cbfd281b18b6994c52861b3681258b7f50d4592",
+      "ci": {
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "number": 1700,
+      "title": "fix(enrolment): indirizza al flusso di approvazione",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1700",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-14T23:28:10Z",
+      "mergedAt": null,
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "40eebe3cfe85e4db4e7be5034972d3864c3b7f31",
+      "ci": {
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49419632504"
+      }
+    },
+    {
+      "number": 1699,
+      "title": "fix(preview): spiega i blocchi e completa i dati dell’anteprima",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1699",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-14T23:27:09Z",
+      "mergedAt": null,
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "84aa0f95ebcc9cc5ca1ff2027930381411bd15aa",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49419466518"
+      }
+    },
+    {
+      "number": 1698,
+      "title": "fix(admin): ripristina navigazione e messaggi degli editor",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1698",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-14T23:25:56Z",
+      "mergedAt": null,
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "e04d02331c13908b951c34db443d43039c117d29",
+      "ci": {
+        "status": "completed",
+        "conclusion": "failure",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49419260335"
+      }
+    },
+    {
+      "number": 1697,
+      "title": "fix(ui): chiarisci calendario, proroga e nomi dei campi",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1697",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-14T23:24:49Z",
+      "mergedAt": null,
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "3d60a40ee5962abed51614f3384b2b6993642cd4",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49419064134"
+      }
+    },
+    {
+      "number": 1696,
+      "title": "fix(audio): cancella l'avviso al recupero del player",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1696",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-14T23:23:43Z",
+      "mergedAt": null,
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "f840b3f421e9a8e878383483cd61afb7cf6b6a7b",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49418877976"
+      }
+    },
+    {
+      "number": 1695,
+      "title": "fix(learning): mostra le richieste pendenti in I miei corsi",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1695",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-14T23:22:10Z",
+      "mergedAt": null,
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "399db0cfe12ba6ee2637e113e545cecd55a34d15",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49418615251"
+      }
+    },
     {
       "number": 1694,
       "title": "fix(certificates): distingui i controlli colonne Joomla",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1694",
       "status": "open",
       "draft": true,
-      "updated": "2026-12-14T23:20:07Z",
+      "updated": "2026-12-14T23:20:25Z",
       "mergedAt": null,
       "labels": [
         "bug",
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "21d15b5bb11c4f2b7e52246941f4943459037284",
-      "ci": {
-        "status": "in_progress",
-        "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49418256230"
-      }
-    },
-    {
-      "number": 1689,
-      "title": "fix(admin): nomina la griglia permessi del corso",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1689",
-      "status": "open",
-      "draft": false,
-      "updated": "2026-12-14T23:19:14Z",
-      "mergedAt": null,
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "69953b88b2a9711e824e1e9a201a7afe831bec92",
-      "ci": {
-        "status": "in_progress",
-        "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49418098689"
-      }
-    },
-    {
-      "number": 1690,
-      "title": "fix(materials): non offrire anteprime senza consegna PHP",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1690",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-14T23:18:53Z",
-      "mergedAt": null,
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "da8fac2c7ee1943f7168705227b4505a51adb132",
+      "headSha": "1f5e41b8dcfac86ee4c620497d433b09cb1bbd46",
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49418046828"
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49418315595"
       }
     },
     {
@@ -252,26 +372,6 @@
       }
     },
     {
-      "number": 1691,
-      "title": "fix(classroom): mostra lo stato delle lezioni già completate",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1691",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-14T23:18:49Z",
-      "mergedAt": null,
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "1cbfd281b18b6994c52861b3681258b7f50d4592",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
       "number": 1693,
       "title": "fix(enrolment): non proporre approvazioni con ammissioni chiuse",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1693",
@@ -286,9 +386,29 @@
       "milestone": "1.0.0",
       "headSha": "34859c54d745983d4ae3a0a239013af1092f112b",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
+        "status": "completed",
+        "conclusion": "failure",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49418024023"
+      }
+    },
+    {
+      "number": 1689,
+      "title": "fix(admin): nomina la griglia permessi del corso",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1689",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-14T23:28:26Z",
+      "mergedAt": "2026-12-14T23:28:22Z",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "69953b88b2a9711e824e1e9a201a7afe831bec92",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49418098689"
       }
     },
     {
@@ -326,9 +446,9 @@
       "milestone": "1.0.0",
       "headSha": "9cc10da478b6958e3e9730163ba2ff00d3449fe1",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49411229139"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -346,9 +466,9 @@
       "milestone": "1.0.0",
       "headSha": "0a0c8962207d3aff0e31eae585c5cf1f9095ad67",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49409597544"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -366,9 +486,9 @@
       "milestone": "1.0.0",
       "headSha": "fe330640a7a46e80a711d9d4c176edee1bfd6060",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49408015694"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -386,9 +506,9 @@
       "milestone": "1.0.0",
       "headSha": "98fe167a64263344ab05d6fb40a86db761871c06",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49405764788"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -406,9 +526,9 @@
       "milestone": "1.0.0",
       "headSha": "b44ef93c89f8700b437fee34219d82206cac8078",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49403740540"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1868,41 +1988,9 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1576,
-      "title": "docs(qa): ricollaudi preferenze, area personale e campi Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1576",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-13T16:46:53Z",
-      "mergedAt": "2026-12-13T16:46:50Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "ec558680513bd42895d01383228ef1f0aa579a51",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
-    {
-      "number": 1688,
-      "title": "Editor corso: l’etichetta Permessi punta a un ID assente",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1688",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-14T22:55:06Z",
-      "milestone": "1.0.0"
-    },
     {
       "number": 1677,
       "title": "Il roster offre l’iscrizione manuale per corsi su approvazione e conduce a una pagina 409",
@@ -11315,9 +11403,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.74.52-dev",
-    "createdAt": "2026-12-14T22:59:45Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49413263692/artifacts/16818638270"
+    "name": "JD-Learn-0.74.53-dev",
+    "createdAt": "2026-12-14T23:28:00Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49418098689/artifacts/16822891477"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
