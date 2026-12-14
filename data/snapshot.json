@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-14T11:38:43.281912+00:00",
+  "generatedAt": "2026-12-14T11:49:49.437329+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "1eceb9016994fb8123a6e9b43b54290cae1a7afb",
+  "sourceCommit": "cf6c1157fae5f87713e6fe25caae3fa24680425f",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 60.26,
@@ -171,6 +171,26 @@
     "p1": 0
   },
   "prs": [
+    {
+      "number": 1624,
+      "title": "docs(qa): registra copia, preflight e ciclo di vita Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1624",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-14T11:49:28Z",
+      "mergedAt": "2026-12-14T11:49:26Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "2f74ecee20d1eaaedf59796364dba9e32ce28fb4",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49277824721"
+      }
+    },
     {
       "number": 1622,
       "title": "docs(qa): registra completamento a due schede e ripristino campo Joomla",
@@ -446,9 +466,9 @@
       "milestone": "1.0.0",
       "headSha": "963aa080b2dcbbab590cf23c8c6a6dc1daa02624",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49224216691"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1740,26 +1760,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "9375b13e0c20dfcfd8c34ab62ebeab6ac7903931",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1516,
-      "title": "docs: accetta paginazione e immutabilità degli attestati Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1516",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-12T21:08:40Z",
-      "mergedAt": "2026-12-12T21:08:37Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "365446411a8d91cf2a7e9086b071ad68012d83d9",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -8420,13 +8420,121 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_TWO_TABS.md#core-10-e-core-16-ripristino-di-un-campo-nativo-con-copia-di-lavoro-aperta",
         "evidence_note": "Versions ripristina il valore del campo di corso, V6 Draft mantiene il suo modulo non pubblicato. Il corso rimane Published. Non copre checkout concorrente o ruoli."
+      },
+      {
+        "id": "QA-AUT-07452-DUPLICATE-PUBLISHED-COURSE",
+        "requirement_ids": [
+          "AUT-01"
+        ],
+        "title": "Copia editoriale senza storico degli iscritti",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_COPY_PREFLIGHT.md#aut-01-copia-senza-storico-degli-iscritti",
+        "evidence_note": "Duplicazione da V6 pubblicata a nuovo corso Version 1 Draft, due moduli e quattro lezioni, nessuna iscrizione nella copia, catalogo e registro originale invariati. Non attestati permessi ereditati, docenti o materiali."
+      },
+      {
+        "id": "QA-AUT-07452-PREFLIGHT-EMPTY-MODULE",
+        "requirement_ids": [
+          "AUT-03"
+        ],
+        "title": "Correzione di un errore preliminare su una bozza",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_COPY_PREFLIGHT.md#aut-03-modulo-incompleto-correzione-e-anteprima",
+        "evidence_note": "Il modulo vuoto produce un blocco; aggiungendo una lezione il blocco scompare. Anteprima leggibile, copia resta bozza, registro zero. Non provato il controllo finale sulla copia."
+      },
+      {
+        "id": "QA-LIFE-07452-REASSIGN-BEFORE-CATEGORY-DELETE",
+        "requirement_ids": [
+          "LIFE-02"
+        ],
+        "title": "Ricollocazione prima della cancellazione nativa di una categoria",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_COPY_PREFLIGHT.md#life-02-e-core-01-cancellazione-nativa-dopo-ricollocazione-esplicita",
+        "evidence_note": "Joomla impedisce Delete finché la categoria cestinata ha una copia di corso associata. Dopo ricollocazione esplicita, elimina solo la categoria vuota; entrambi i corsi restano. Non attestati docente o attestato storico."
+      },
+      {
+        "id": "QA-CORE-07452-REASSIGN-BEFORE-CATEGORY-DELETE",
+        "requirement_ids": [
+          "CORE-01"
+        ],
+        "title": "Categoria nativa non eliminabile con corso associato",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_COPY_PREFLIGHT.md#life-02-e-core-01-cancellazione-nativa-dopo-ricollocazione-esplicita",
+        "evidence_note": "Eseguiti cestino, diniego, ripubblicazione, ricollocazione esplicita e rimozione della sola categoria vuota. Nessuna cancellazione in cascata. Gerarchia, lingua e ACL delegati esclusi."
+      },
+      {
+        "id": "QA-DAT-07452-EDITORIAL-FIELD-BOUNDARIES",
+        "requirement_ids": [
+          "DAT-01"
+        ],
+        "title": "Limiti visibili e salvataggio dati editoriali",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_COPY_PREFLIGHT.md#dat-01-input-ai-limiti-nel-normale-editor-joomla",
+        "evidence_note": "Titolo composto da spazi e durata negativa respinti. La descrizione di 501 caratteri è rifiutata e resta nel form, 500 caratteri salvati interamente. Dati della bozza ripristinati."
+      },
+      {
+        "id": "QA-LCM-07452-ARCHIVE-RESTORE-DELIVERY",
+        "requirement_ids": [
+          "LCM-01"
+        ],
+        "title": "Archiviazione e riapertura separata di erogazione e ammissioni",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_COPY_PREFLIGHT.md#lcm-01-archiviazione-e-riapertura-esplicita",
+        "evidence_note": "Archivio nasconde la scheda, attestato conservato. Restore ripristina la scheda ma non erogazione e ammissioni. Riapertura esplicita e registrata; l’aula V5 riappare al 100%."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.52-dev",
-    "createdAt": "2026-12-14T11:35:04Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49275912643/artifacts/16746875589"
+    "createdAt": "2026-12-14T11:48:14Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49277824721/artifacts/16746867592"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
