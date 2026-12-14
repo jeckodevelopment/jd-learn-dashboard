@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-14T18:52:27.576529+00:00",
+  "generatedAt": "2026-12-14T19:37:17.457052+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "b0925353030856968dc9b106260c94ec8d156deb",
+  "sourceCommit": "7e22fc38789d623bfda99e10230229731081aff5",
   "progress": 100.0,
   "developmentProgress": 100.0,
-  "manualAcceptanceProgress": 68.8,
+  "manualAcceptanceProgress": 69.23,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 161,
-    "requirements_not_run": 73,
-    "requirements_partial": 95,
+    "requirements_with_recorded_result": 162,
+    "requirements_not_run": 72,
+    "requirements_partial": 96,
     "requirements_passed": 66,
     "requirements_failed": 0,
-    "coverage_percent": 68.8,
+    "coverage_percent": 69.23,
     "fully_accepted_percent": 28.21
   },
   "macroareas": [
@@ -138,7 +138,7 @@
       "software_missing_criteria": 0,
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
-      "manual_acceptance_coverage_percent": 31.37,
+      "manual_acceptance_coverage_percent": 33.33,
       "manual_fully_accepted_percent": 13.73,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
@@ -171,6 +171,26 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1670,
+      "title": "docs(qa): prima configurazione e scheduler manuale su 0.74.52-dev",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1670",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-14T19:36:48Z",
+      "mergedAt": "2026-12-14T19:36:45Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "693096a5744a1a559f24c6c1f8e933ce64c14b5c",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49372025170"
+      }
+    },
     {
       "number": 1669,
       "title": "docs(qa): audio, template, provider e accesso Joomla su 0.74.52-dev",
@@ -446,9 +466,9 @@
       "milestone": "1.0.0",
       "headSha": "49dbb52fe516c8a06c04357402dd7c407cae5862",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49332739188"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1747,29 +1767,21 @@
         "conclusion": null,
         "url": null
       }
-    },
+    }
+  ],
+  "issues": [
     {
-      "number": 1553,
-      "title": "fix(site): chiarisce completamento e navigazione dei corsi",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1553",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-13T03:29:33Z",
-      "mergedAt": "2026-12-13T03:29:31Z",
+      "number": 1634,
+      "title": "Il registro delle richieste propone Approve enrollment anche con ammissioni già chiuse",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1634",
+      "priority": "P2",
       "labels": [
         "bug",
         "P2"
       ],
-      "milestone": "1.0.0",
-      "headSha": "02b624e5734645cf4c9efe61cd753ae5ece84cc0",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    }
-  ],
-  "issues": [
+      "updated": "2026-12-14T19:27:13Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1668,
       "title": "Aula audio: avviso «file non disponibile» rimane durante una riproduzione riuscita",
@@ -1779,7 +1791,7 @@
         "bug",
         "P2"
       ],
-      "updated": "2026-12-14T18:27:00Z",
+      "updated": "2026-12-14T19:07:16Z",
       "milestone": "1.0.0"
     },
     {
@@ -1924,18 +1936,6 @@
         "P2"
       ],
       "updated": "2026-12-14T17:18:32Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1634,
-      "title": "Il registro delle richieste propone Approve enrollment anche con ammissioni già chiuse",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1634",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-14T17:18:24Z",
       "milestone": "1.0.0"
     },
     {
@@ -10548,13 +10548,31 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_EVENING_AUDIO_TEMPLATE_PROVIDERS.md",
         "evidence_note": "Solo nomi dei campi dei quattro form Joomla disattivati; verificati manifest e documentazione in ogni sotto-ZIP. Nessuna credenziale, richiesta esterna o riproduzione."
+      },
+      {
+        "id": "QA-DAT08-07452-CLEAN-SETUP",
+        "requirement_ids": [
+          "DAT-08"
+        ],
+        "title": "Prima configurazione, corso testuale e task Joomla manuale",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_CLEAN_SETUP.md",
+        "evidence_note": "Installazione pulita, default disattivati, corso testuale completo e task quiz manuale con exit 0. Non eseguiti storage riservato reale, cambio lingua e contatto, cron o recapito email."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.52-dev",
-    "createdAt": "2026-12-14T18:44:53Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49362723644/artifacts/16795414876"
+    "createdAt": "2026-12-14T19:31:08Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49372025170/artifacts/16800567232"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
