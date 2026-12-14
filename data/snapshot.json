@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-14T22:00:30.424302+00:00",
+  "generatedAt": "2026-12-14T22:11:29.276602+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "031a925b6ed365339d9177aa472842d2e5c17b25",
+  "sourceCommit": "f1b8a31a194f4f4413b1356b142f90f0bd1a25de",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 69.23,
   "manualAcceptance": {
     "requirements_with_recorded_result": 162,
     "requirements_not_run": 72,
-    "requirements_partial": 94,
-    "requirements_passed": 68,
+    "requirements_partial": 93,
+    "requirements_passed": 69,
     "requirements_failed": 0,
     "coverage_percent": 69.23,
-    "fully_accepted_percent": 29.06
+    "fully_accepted_percent": 29.49
   },
   "macroareas": [
     {
@@ -59,7 +59,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 4,
       "manual_acceptance_coverage_percent": 84.21,
-      "manual_fully_accepted_percent": 36.84,
+      "manual_fully_accepted_percent": 42.11,
       "missing_criteria": 0,
       "unverifiable_criteria": 4,
       "unassessed_criteria": 0
@@ -171,6 +171,26 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1682,
+      "title": "docs(qa): registra l’accettazione Joomla STA-03",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1682",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-14T22:11:03Z",
+      "mergedAt": "2026-12-14T22:11:01Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "b44ef93c89f8700b437fee34219d82206cac8078",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49403740540"
+      }
+    },
     {
       "number": 1681,
       "title": "docs(qa): accettazione Joomla CORE-15",
@@ -446,9 +466,9 @@
       "milestone": "1.0.0",
       "headSha": "925ca5228c5fe2fcab9db283488fc90758ea9f4a",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49352517237"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1743,26 +1763,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "170f6e4b888a6efdef3d59d72a935b56105ea35d",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1565,
-      "title": "docs(qa): accettazione DOC-05 e CORE-09 su Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1565",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-13T15:37:13Z",
-      "mergedAt": "2026-12-13T15:37:10Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "51af6645cc63043258e3ba24a0ce7582febf2d4b",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -10909,13 +10909,67 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_ISC01_DELEGATED_ADMISSION.md",
         "evidence_note": "Solo corso autorizzato: una riga per la nuova V3, audit del gestore, replay senza conferma, storico intatto; il registro dell’altro corso restituisce 403. Capienza con limite non provata."
+      },
+      {
+        "id": "QA-STA-07452-QUIZ-ACCESS-EXPIRY-ACCEPTANCE",
+        "requirement_ids": [
+          "STA-03"
+        ],
+        "title": "Motivi distinti, revoca e scadenza di quiz a tempo e senza timer",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_EVENING_QUIZ_ACCESS_EXPIRY.md",
+        "evidence_note": "AC-51/59: revoca prioritaria; task scadenza idempotente sulle sole risposte salvate; apertura, salvataggio, tentativo e registro coerenti. Finestre di iscrizione/edizione provate sul clone nativo; nuova UI en-GB."
+      },
+      {
+        "id": "QA-ISC-07452-WORKER-CLOSE-BLOCKED-LEARNER",
+        "requirement_ids": [
+          "ISC-07"
+        ],
+        "title": "Chiusura del quiz scaduto con discente bloccato",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_EVENING_QUIZ_ACCESS_EXPIRY.md",
+        "evidence_note": "Il task manuale chiude al limite congelato sulla risposta già salvata, con un solo risultato stabile al rilancio. Non copre gli altri scenari ISC-07."
+      },
+      {
+        "id": "QA-LIFE-07452-ARCHIVE-TRASH-RESTORE-HISTORY",
+        "requirement_ids": [
+          "LIFE-01"
+        ],
+        "title": "Archivio, cestino e ripristino conservano versioni e iscrizioni",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_EVENING_COURSE_RETENTION.md",
+        "evidence_note": "Rimozione definitiva non disponibile in anteprima su corso con cinque iscrizioni; ripristino Unpublished, cinque completamenti invariati."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.52-dev",
-    "createdAt": "2026-12-14T21:55:36Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49401395581/artifacts/16811414878"
+    "createdAt": "2026-12-14T22:07:40Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49403740540/artifacts/16815736509"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
