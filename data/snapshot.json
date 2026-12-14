@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-14T12:27:42.768665+00:00",
+  "generatedAt": "2026-12-14T12:40:38.867840+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "f287b90d8167948ba0cdfd202b86c4657d26c076",
+  "sourceCommit": "572fc878f2ade9eaf33f9075c32d659ed565a78b",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 60.26,
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 5,
+    "issuesOpen": 6,
     "p0": 0,
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1629,
+      "title": "docs: verbale Joomla su purga, cambio chiave PDF e scadenza quiz",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1629",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-14T12:40:16Z",
+      "mergedAt": "2026-12-14T12:40:13Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "c0a873aeead2fde4c7f6b3a0cce61d65277f9a61",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49286880171"
+      }
+    },
     {
       "number": 1628,
       "title": "docs(qa): verifica sostituzione allegati e finestra della lezione",
@@ -446,9 +466,9 @@
       "milestone": "1.0.0",
       "headSha": "0b06622d3602bb0195e5d036a662c2f780952318",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49238654683"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1746,28 +1766,21 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1519,
-      "title": "fix: ripristina la paginazione del registro iscritti",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1519",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-12T22:08:43Z",
-      "mergedAt": "2026-12-12T22:08:40Z",
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "166db27c7f1ccfc22d78231de3a76f941781994c",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1630,
+      "title": "La conferma di pubblicazione nasconde il motivo quando manca il file della lezione documento",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1630",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-14T12:38:52Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1625,
       "title": "La lista Docenti va in errore per un Manager senza Manage teachers",
@@ -8666,13 +8679,67 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_MATERIAL_REPLACEMENT.md",
         "evidence_note": "V3 con chiusura solo lezione; il quiz richiede 1800 secondi contro 636 residui, niente Start a new attempt e contatore 0/1. Nessun troncamento né migrazione delle iscrizioni V1/V2."
+      },
+      {
+        "id": "QA-LIFE-07452-TRASH-DELETE-ACL",
+        "requirement_ids": [
+          "LIFE-01"
+        ],
+        "title": "Anteprima di purga e controllo del permesso Delete",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_PURGE_QUIZ_CERT.md",
+        "evidence_note": "Copia cestinata e ripristinata; anteprima Admin con una versione e zero iscrizioni, purga comunque bloccata. L’operatore Manager con Delete negato non vede l’azione. Nessuna eliminazione fisica o prova di concorrenza."
+      },
+      {
+        "id": "QA-CERT-07452-KEY-ROTATION-PDF-RECOVERY",
+        "requirement_ids": [
+          "CERT-08"
+        ],
+        "title": "Rigenerazione PDF con cambio di chiave in clone isolato",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_PURGE_QUIZ_CERT.md",
+        "evidence_note": "La rotazione in memoria rende il vecchio asset non autenticabile; rigenerazione nativa con audit preserva identità, snapshot e byte del PDF senza logo esterno. Restano asset storici e backup sulla destinazione."
+      },
+      {
+        "id": "QA-STA-07452-LESSON-DEADLINE-OPEN-UNTIMED",
+        "requirement_ids": [
+          "STA-03"
+        ],
+        "title": "Chiusura della singola lezione con quiz aperto e senza timer",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_PURGE_QUIZ_CERT.md",
+        "evidence_note": "Con risposta già salvata, alla chiusura il normale Save mostra This lesson is no longer available e disabilita risposta, salvataggio e consegna. A ricarica 403 specifico; attività storica invariata e nessun completamento. Evidenza IT/EN e combinazioni non integrali."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.52-dev",
-    "createdAt": "2026-12-14T12:24:29Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49284456628/artifacts/16749773294"
+    "createdAt": "2026-12-14T12:38:35Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49286880171/artifacts/16750494643"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
