@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-14T22:11:29.276602+00:00",
+  "generatedAt": "2026-12-14T22:21:04.377497+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "f1b8a31a194f4f4413b1356b142f90f0bd1a25de",
+  "sourceCommit": "894523ac195c3a40eeaa04c474f58327df3894b3",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 69.23,
   "manualAcceptance": {
     "requirements_with_recorded_result": 162,
     "requirements_not_run": 72,
-    "requirements_partial": 93,
-    "requirements_passed": 69,
+    "requirements_partial": 91,
+    "requirements_passed": 71,
     "requirements_failed": 0,
     "coverage_percent": 69.23,
-    "fully_accepted_percent": 29.49
+    "fully_accepted_percent": 30.34
   },
   "macroareas": [
     {
@@ -43,7 +43,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 90.0,
-      "manual_fully_accepted_percent": 45.0,
+      "manual_fully_accepted_percent": 50.0,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -59,7 +59,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 4,
       "manual_acceptance_coverage_percent": 84.21,
-      "manual_fully_accepted_percent": 42.11,
+      "manual_fully_accepted_percent": 47.37,
       "missing_criteria": 0,
       "unverifiable_criteria": 4,
       "unassessed_criteria": 0
@@ -171,6 +171,26 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1683,
+      "title": "docs(qa): registra le accettazioni Joomla STA-02 e LIFE-01",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1683",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-14T22:20:43Z",
+      "mergedAt": "2026-12-14T22:20:41Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "98fe167a64263344ab05d6fb40a86db761871c06",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49405764788"
+      }
+    },
     {
       "number": 1682,
       "title": "docs(qa): registra l’accettazione Joomla STA-03",
@@ -446,9 +466,9 @@
       "milestone": "1.0.0",
       "headSha": "a21b787a6ac1f1d7b9a0bf1fc9256eee62dd8ed9",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49354707828"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1743,26 +1763,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "bffe8817cced44ec5256d7778879ed1e50e41d8d",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1566,
-      "title": "docs(qa): accettazione AUT-04 e ricollaudo dell’aula",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1566",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-13T15:47:24Z",
-      "mergedAt": "2026-12-13T15:47:22Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "170f6e4b888a6efdef3d59d72a935b56105ea35d",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -10963,13 +10963,49 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_EVENING_COURSE_RETENTION.md",
         "evidence_note": "Rimozione definitiva non disponibile in anteprima su corso con cinque iscrizioni; ripristino Unpublished, cinque completamenti invariati."
+      },
+      {
+        "id": "QA-LIFE-07452-COURSE-RETENTION-ACCEPTANCE",
+        "requirement_ids": [
+          "LIFE-01"
+        ],
+        "title": "Conservazione dello storico e cancellazione selettiva",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_RETENTION_TIMERS_ACCEPTANCE.md",
+        "evidence_note": "AC-50/54: archivio/cestino/ripristino con storico, blocco e impatto IT/EN, ACL delegata e revisione concorrente da verbali precedenti, eliminazione della sola bozza; record quiz e attestati verificati in clone."
+      },
+      {
+        "id": "QA-STA-07452-TIMER-WINDOWS-ACCEPTANCE",
+        "requirement_ids": [
+          "STA-02"
+        ],
+        "title": "Timer intero, finestre congelate e proroghe tracciate",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_RETENTION_TIMERS_ACCEPTANCE.md",
+        "evidence_note": "AC-51: 120 s richiesti/63 disponibili in IT, 2/3 invariati, anteprima en-GB, confini 599/600 s su iscrizione ed edizione nel clone, scadenze immutate e proroga autorizzata con audit nei verbali."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.52-dev",
-    "createdAt": "2026-12-14T22:07:40Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49403740540/artifacts/16815736509"
+    "createdAt": "2026-12-14T22:20:16Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49405764788/artifacts/16817160278"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
