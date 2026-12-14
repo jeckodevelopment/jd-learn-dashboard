@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-14T12:02:39.036819+00:00",
+  "generatedAt": "2026-12-14T12:14:41.262418+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "3da3adfaece33f9b9dfd7dfb28e1d54b6ff4fd1a",
+  "sourceCommit": "3b8cb5e6c761e27b4be5f6d01f31e4e8f2bb6971",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 60.26,
   "manualAcceptance": {
     "requirements_with_recorded_result": 141,
     "requirements_not_run": 93,
-    "requirements_partial": 79,
-    "requirements_passed": 62,
+    "requirements_partial": 78,
+    "requirements_passed": 63,
     "requirements_failed": 0,
     "coverage_percent": 60.26,
-    "fully_accepted_percent": 26.5
+    "fully_accepted_percent": 26.92
   },
   "macroareas": [
     {
@@ -123,7 +123,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 68.42,
-      "manual_fully_accepted_percent": 15.79,
+      "manual_fully_accepted_percent": 18.42,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -171,6 +171,26 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1627,
+      "title": "docs(qa): accetta CFG-02 dopo il collaudo di upgrade Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1627",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-14T12:14:08Z",
+      "mergedAt": "2026-12-14T12:14:05Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "901253d239ff4565db845321e9f0c0a94bebc0d5",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49281736305"
+      }
+    },
     {
       "number": 1626,
       "title": "docs(qa): registra recupero programmi e check-out fra operatori",
@@ -446,9 +466,9 @@
       "milestone": "1.0.0",
       "headSha": "951e4bc665f9724a5b752b6d4d2f518651445baa",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49229646171"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1740,26 +1760,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "50e5a91a0cc56a2203a7b7a75877169c5559eb17",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1518,
-      "title": "docs(qa): registra override lingua, migrazione e fuso pubblicazione",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1518",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-12T21:53:32Z",
-      "mergedAt": "2026-12-12T21:53:31Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "ff1a4213f8301b963b393256a482b53694c48a44",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -8558,13 +8558,67 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_RECOVERY_CHECKOUT.md#checkout-e-rilascio-del-blocco-con-due-ruoli",
         "evidence_note": "Due programmi storici recuperati in due bozze, attiva V6 e assegnazione V5 al 100% invariate. Check-out della copia in corso rispettato dal Manager, modifica possibile dopo Cancel da Admin. Docente associato e percorso ripristinati come Admin. Verifica delegata docenti bloccata da #1625, percorso 403 con i soli permessi assegnati. Privilegi e account temporaneo ripristinati."
+      },
+      {
+        "id": "QA-CFG-07452-ASSIGNMENT-SNAPSHOTS-UPGRADE",
+        "requirement_ids": [
+          "CFG-02"
+        ],
+        "title": "Versioni assegnate e storico invariato da cambio globale e aggiornamento nativo",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_CFG02_ACCEPTED.md",
+        "evidence_note": "AC-48/71. Su Joomla il docente pubblica versioni con lezioni e regole quiz difformi; gli iscritti storici conservano versione, esiti e attestati. Il PDF conserva dati, titolo e hash anche dopo modifica globale e rigenerazione. Upgrade Joomla CLI reale da 0.74.47-dev a 0.74.52-dev su clone popolato: 7 versioni, 16 iscrizioni, 15 progressi, 3 tentativi e 12 snapshot certificato invariati, due PDF intatti. Non è verifica del feed pubblico."
+      },
+      {
+        "id": "QA-MAT-07452-PHP-PUBLIC-AND-PRIVATE",
+        "requirement_ids": [
+          "MAT-05"
+        ],
+        "title": "Consegna PHP di anteprima e PDF riservato",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_MATERIALS_DELIVERY.md",
+        "evidence_note": "Dopo abilitazione esplicita di PHP delivery, TXT pubblico e PDF di lezione riservata scaricati byte-identici. Il PDF non compare prima dell'iscrizione. Impostazione ripristinata. Niente Range, inline o hosting differenti."
+      },
+      {
+        "id": "QA-MAT-07452-DOWNLOAD-NO-CREDIT",
+        "requirement_ids": [
+          "MAT-07"
+        ],
+        "title": "Download PDF riservato senza accredito",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_MATERIALS_DELIVERY.md",
+        "evidence_note": "Dopo download e ricarica dell'aula, corso ancora a 0% e completamento manuale ancora disponibile. Non attesta policy retention o tutti i formati."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.52-dev",
-    "createdAt": "2026-12-14T12:00:29Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49280135639/artifacts/16748815610"
+    "createdAt": "2026-12-14T12:10:40Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49281736305/artifacts/16749097919"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
