@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-14T08:29:13.087239+00:00",
+  "generatedAt": "2026-12-14T08:47:27.478875+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "12da0d8af3c9fa5d0ecce72d612accbb8abe51e2",
+  "sourceCommit": "e651a74b8c1517f9e1448115b7037406430c6ceb",
   "progress": 100.0,
   "developmentProgress": 100.0,
-  "manualAcceptanceProgress": 58.97,
+  "manualAcceptanceProgress": 59.4,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 138,
-    "requirements_not_run": 96,
-    "requirements_partial": 76,
+    "requirements_with_recorded_result": 139,
+    "requirements_not_run": 95,
+    "requirements_partial": 77,
     "requirements_passed": 62,
     "requirements_failed": 0,
-    "coverage_percent": 58.97,
+    "coverage_percent": 59.4,
     "fully_accepted_percent": 26.5
   },
   "macroareas": [
@@ -106,7 +106,7 @@
       "software_missing_criteria": 0,
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
-      "manual_acceptance_coverage_percent": 38.46,
+      "manual_acceptance_coverage_percent": 46.15,
       "manual_fully_accepted_percent": 0.0,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
@@ -171,6 +171,26 @@
     "p1": 0
   },
   "prs": [
+    {
+      "number": 1616,
+      "title": "docs(qa): registra prove sui modelli e sulle preferenze email",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1616",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-14T08:47:05Z",
+      "mergedAt": "2026-12-14T08:47:03Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "9903b2e94b76b9c7ee1c19f7e24e597e6bb78968",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49245830670"
+      }
+    },
     {
       "number": 1615,
       "title": "docs(qa): accetta i manuali e le guide distribuiti",
@@ -404,9 +424,9 @@
       "milestone": "1.0.0",
       "headSha": "dcbd2495615f329f7ea2eca13b84c390ca288729",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49177761292"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1740,26 +1760,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "30dd5df06f67e0a66645d6c67b88c904f0c17676",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1505,
-      "title": "Registra collaudi materiali privati e scheda corso",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1505",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-12T18:22:44Z",
-      "mergedAt": "2026-12-12T18:22:41Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "4f741a7c876615dff01e563497ad9dc982b3936e",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -8138,13 +8138,49 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_MANUALS.md#override-del-catalogo-con-default-globale-no",
         "evidence_note": "Valore globale dei due link catalogo temporaneamente No: Use Global li nasconde, Yes nella voce li fa riapparire, Use Global li nasconde di nuovo. Ripristinati i due valori globali Yes e l'eredità della voce; il corso resta sempre visibile. Non conclude altre precedenze."
+      },
+      {
+        "id": "QA-MAIL-07452-NATIVE-TEMPLATES",
+        "requirement_ids": [
+          "MAIL-01"
+        ],
+        "title": "Modelli email nativi e segnaposto",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_MAIL.md#mail-01-modelli-nativi",
+        "evidence_note": "Corrispondenza esatta fra 17 ID nella guida e nei Mail Templates Joomla; oggetto EN modificato, verificato al riaprire, ripristinato manualmente e ricontrollato. Nessun upgrade del modello o invio SMTP."
+      },
+      {
+        "id": "QA-MAIL-07452-COURSE-PREFERENCES",
+        "requirement_ids": [
+          "MAIL-05"
+        ],
+        "title": "Preferenze email del corso",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_MAIL.md#mail-05-preferenze-operative",
+        "evidence_note": "Persistenza dei 15 override No e successivo ripristino a Use site setting, senza cambi globali né invii o accodamenti avviati. Effetti sulle transizioni non verificati."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.52-dev",
-    "createdAt": "2026-12-14T08:23:47Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49242666051/artifacts/16730796571"
+    "createdAt": "2026-12-14T08:43:39Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49245830670/artifacts/16731643672"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
