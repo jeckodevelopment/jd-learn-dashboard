@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-14T17:59:22.767705+00:00",
+  "generatedAt": "2026-12-14T18:09:21.550197+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "6c151102a4c6646d0d04cd7ea710b6c32929a986",
+  "sourceCommit": "e49922cdf7cb32f4c2d6bf01cda5aec27cf5dce2",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 65.38,
@@ -171,6 +171,26 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1665,
+      "title": "docs: registra override lingua Joomla e identità dell’attestato",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1665",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-14T18:08:57Z",
+      "mergedAt": "2026-12-14T18:08:54Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "a21b787a6ac1f1d7b9a0bf1fc9256eee62dd8ed9",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49354707828"
+      }
+    },
     {
       "number": 1664,
       "title": "docs: registra scadenza quiz da Scheduler e misure di contrasto",
@@ -446,9 +466,9 @@
       "milestone": "1.0.0",
       "headSha": "918039978876e9e0f9db2ccc21a371b546e8a2ea",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49321285254"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1748,26 +1768,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1551,
-      "title": "fix: corregge i flussi materiali, recupero attestati e anteprima cancellazione",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1551",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-13T02:29:30Z",
-      "mergedAt": "2026-12-13T02:29:28Z",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "934b111501402aac8e0ecda7c24b9e04e1771de3",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1900,7 +1900,7 @@
         "bug",
         "P2"
       ],
-      "updated": "2026-12-14T17:18:38Z",
+      "updated": "2026-12-14T18:06:56Z",
       "milestone": "1.0.0"
     },
     {
@@ -10330,13 +10330,49 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_EVENING_SCHEDULER_VISUAL.md",
         "evidence_note": "Su scheda corso e My courses, titoli 15,23:1 e azione Resume 14,40:1 nei colori misurati. Focus da tastiera sul campione. Non è un audit o una certificazione."
+      },
+      {
+        "id": "QA-CORE-07452-EVENING-JOOMLA-LANG-OVERRIDES",
+        "requirement_ids": [
+          "CORE-06"
+        ],
+        "title": "Override lingua Joomla Site IT/EN",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_EVENING_LANGUAGE_IDENTITY.md",
+        "evidence_note": "Una traduzione nativa per lingua sulla stessa chiave. Dopo login nella lingua pertinente e dopo rimozione, link localizzato e fallback verificati. Non attestati backend, upgrade o template mail."
+      },
+      {
+        "id": "QA-LIFE-07452-EVENING-IDENTITY-CERT-SNAPSHOT",
+        "requirement_ids": [
+          "LIFE-03"
+        ],
+        "title": "Cambio profilo e riuso indirizzo con attestato storico",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_EVENING_LANGUAGE_IDENTITY.md",
+        "evidence_note": "Storico al 100% e data immutati; PDF con nome originario scaricato anche durante archivio, stessa impronta. Nuovo utente Registered con indirizzo sintetico riutilizzato non eredita iscrizioni. Eliminazione/anonimizzazione del precedente titolare non provata."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.52-dev",
-    "createdAt": "2026-12-14T17:57:56Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49352517237/artifacts/16791867830"
+    "createdAt": "2026-12-14T18:07:01Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49354707828/artifacts/16792461936"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
