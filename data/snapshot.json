@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-14T21:06:50.446579+00:00",
+  "generatedAt": "2026-12-14T21:22:22.480485+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "bf6172a5505bf1d00d9a39b5bd7cfb2c3f05b144",
+  "sourceCommit": "1fcd93b2e59a4443afa1844e4ae304b4c5701f4a",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 69.23,
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 22,
+    "issuesOpen": 23,
     "p0": 0,
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1678,
+      "title": "docs(qa): registra filtri iscritti e ammissione manuale",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1678",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-14T21:22:02Z",
+      "mergedAt": "2026-12-14T21:22:00Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "66e6e25155aed1a1dec8dfcf6bc76abec6b72806",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49393963080"
+      }
+    },
     {
       "number": 1676,
       "title": "docs(qa): registra ordinamento categorie e revisione del quiz in aula",
@@ -446,9 +466,9 @@
       "milestone": "1.0.0",
       "headSha": "15fabc5b76c209e8da634e0a2cf730d10bf8a66f",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49343373760"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1748,29 +1768,21 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1560,
-      "title": "docs(qa): collaudo frontend delle finestre quiz e del link al docente",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1560",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-13T14:48:36Z",
-      "mergedAt": "2026-12-13T14:48:35Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "2ae46b26bf70e334e2badbbcf91db8f9165d9918",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1677,
+      "title": "Il roster offre l’iscrizione manuale per corsi su approvazione e conduce a una pagina 409",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1677",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-14T21:11:09Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1675,
       "title": "Categorie della banca domande: il link sul conteggio apre una vista backend inesistente",
@@ -10753,13 +10765,67 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_CATEGORY_ORDER_AND_QUIZ_REVISION.md",
         "evidence_note": "V6 resta selezionata con v7 disponibile; quiz pubblicato mostra la risposta v6, Passed 1/1 persistito e corso completato 100%. Evidenza supplementare, non copre estrazione casuale."
+      },
+      {
+        "id": "QA-REP-07452-ROSTER-STATE-PROGRESS-FILTERS",
+        "requirement_ids": [
+          "REP-02"
+        ],
+        "title": "Filtri indipendenti di stato e progresso su due corsi",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_ROSTER_AND_MANUAL_ADMISSION.md",
+        "evidence_note": "Filtri Active/Not started/In progress/Completed e ricerca per discente; due iscrizioni dello stesso discente con progressi distinti."
+      },
+      {
+        "id": "QA-ISC-07452-MANUAL-ROSTER-CONFIRM",
+        "requirement_ids": [
+          "ISC-01"
+        ],
+        "title": "Conferma e anteprima ripetuta di iscrizione singola",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_ROSTER_AND_MANUAL_ADMISSION.md",
+        "evidence_note": "Conferma singola auditata; ristampa dell’anteprima non consente duplicato, progresso altrui conservato. Capienza non limitata."
+      },
+      {
+        "id": "QA-ISC-07452-APPROVAL-ROSTER-MANUAL-1677",
+        "requirement_ids": [
+          "ISC-01"
+        ],
+        "title": "Pulsante di iscrizione manuale visibile in modalità approvazione",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_ROSTER_AND_MANUAL_ADMISSION.md",
+        "evidence_note": "Regola applicata, ma l’anteprima apre la pagina Joomla 409 anziché mostrare il workflow corretto; issue #1677."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.52-dev",
-    "createdAt": "2026-12-14T20:42:04Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49386551389/artifacts/16805149902"
+    "createdAt": "2026-12-14T21:19:35Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49393963080/artifacts/16810892659"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
