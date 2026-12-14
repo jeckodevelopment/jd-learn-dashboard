@@ -235,10 +235,10 @@
     "area": "ISC",
     "state": "Completata",
     "scope": "Misto",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "70;143;187;449;452;457;1276;1458;1462;1472;1603",
     "todo": "Nessuno nel perimetro software 1.0.0; verifiche automatiche e collaudo manuale distinti.",
-    "tests": "Verificati anche gestore limitato a un solo corso e accesso negato al registro dell’altro. Restano capienza con un limite configurato e completamento dei casi trasversali pertinenti; #1677 separata.",
+    "tests": "Nessuna nel perimetro applicativo del requisito. La configurazione della capienza nel verbale è di fixture, non una verifica di una UI di gestione edizioni.",
     "criteria": "Inizia automatico e ammissione manuale singola con controllo livello Joomla."
   },
   {
@@ -873,10 +873,10 @@
     "area": "CORE",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "223;224;1037;1067;1323",
     "todo": "Nessuno nel perimetro software del requisito CORE; CI candidata e collaudo restano assi separati.",
-    "tests": "AC-20/48: corsi e categorie navigabili da menu e selettore lingua in entrambe le direzioni, SEF attivo/disattivo, cataloghi distinti e fallback a home su destinazione ritirata o riservata. Restano filtro dei candidati titolo/ID con inventario ampio, ruoli e altri assetti di accesso/configurazione.",
+    "tests": "Nessuna nel perimetro applicativo del requisito: menu e associazioni IT/EN, ACL e checkout del selettore verificati.",
     "criteria": "Multilingua e associazioni; Lingua dei contenuti, filtro lingua e associazioni fra traduzioni di corsi/categorie secondo i contesti supportati; rispetto delle voci menu multilingua"
   },
   {
@@ -1830,10 +1830,10 @@
     "area": "DAT",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "183;1330",
     "todo": "Nessuno.",
-    "tests": "Restano input lingua/categoria/accesso non disponibili, limiti server non esercitati e conservazione dei dati storici.",
+    "tests": "Nessuna nel perimetro applicativo AC-80.",
     "criteria": "Dati editoriali.  Verificare titolo vuoto, spazi, limite 255; descrizione breve 500; durate positive; alias duplicato; lingua/categoria/accesso inesistenti; date invertite. I limiti non troncano silenziosamente. Le descrizioni sono sanificate secondo configurazione Joomla; i campi custom conservano i vincoli definiti nel core"
   },
   {
@@ -2094,10 +2094,10 @@
     "area": "MAT",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "86;202;1273",
     "todo": "Nessuno nel perimetro software 1.0.0; verifiche automatiche e collaudo ambientale sono distinti.",
-    "tests": "Verificati download extra senza credito e documento obbligatorio con completamento esplicito. Restano apertura su tutti i tipi e policy dei log/retention del titolare e del server.",
+    "tests": "Nessuna per il requisito applicativo. Conservazione dei log HTTP del titolare fuori dal componente.",
     "criteria": "Completamento.  I materiali extra sono supporti facoltativi: apertura, download o aggiunta di un file non cambiano la percentuale del corso. Un documento obbligatorio deve essere una lezione con una regola propria. Non raccogliere un registro indefinito dei download senza una finalita e conservazione configurate"
   },
   {

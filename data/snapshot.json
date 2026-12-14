@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-14T22:50:02.708151+00:00",
+  "generatedAt": "2026-12-14T23:00:34.498268+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "d4ef8b4623b936737c384cd19a265075a12b3409",
+  "sourceCommit": "030d79bcfdd90cc6fe154a165a96fab8fd808d13",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 69.66,
   "manualAcceptance": {
     "requirements_with_recorded_result": 163,
     "requirements_not_run": 71,
-    "requirements_partial": 89,
-    "requirements_passed": 74,
+    "requirements_partial": 85,
+    "requirements_passed": 78,
     "requirements_failed": 0,
     "coverage_percent": 69.66,
-    "fully_accepted_percent": 31.62
+    "fully_accepted_percent": 33.33
   },
   "macroareas": [
     {
@@ -59,7 +59,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 4,
       "manual_acceptance_coverage_percent": 84.21,
-      "manual_fully_accepted_percent": 47.37,
+      "manual_fully_accepted_percent": 52.63,
       "missing_criteria": 0,
       "unverifiable_criteria": 4,
       "unassessed_criteria": 0
@@ -91,7 +91,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 1,
       "manual_acceptance_coverage_percent": 88.24,
-      "manual_fully_accepted_percent": 47.06,
+      "manual_fully_accepted_percent": 52.94,
       "missing_criteria": 0,
       "unverifiable_criteria": 1,
       "unassessed_criteria": 0
@@ -123,7 +123,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 84.21,
-      "manual_fully_accepted_percent": 23.68,
+      "manual_fully_accepted_percent": 26.32,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -139,7 +139,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 33.33,
-      "manual_fully_accepted_percent": 15.69,
+      "manual_fully_accepted_percent": 17.65,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -166,29 +166,49 @@
   "counts": {
     "requirements": 269,
     "prOpen": 1,
-    "issuesOpen": 23,
+    "issuesOpen": 24,
     "p0": 0,
     "p1": 1
   },
   "prs": [
     {
-      "number": 1687,
-      "title": "docs(qa): registra le accettazioni MAT-07, CORE-07 e ISC-01",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1687",
+      "number": 1689,
+      "title": "fix(admin): nomina la griglia permessi del corso",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1689",
       "status": "open",
-      "draft": false,
-      "updated": "2026-12-14T22:49:45Z",
+      "draft": true,
+      "updated": "2026-12-14T23:00:12Z",
       "mergedAt": null,
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "0b0fec4c8fac0cff2e6596fd3c424ba5c6b43002",
+      "ci": {
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49414715340"
+      }
+    },
+    {
+      "number": 1687,
+      "title": "docs(qa): registra quattro accettazioni Joomla 0.74.52",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1687",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-14T23:00:03Z",
+      "mergedAt": "2026-12-14T23:00:02Z",
       "labels": [
         "documentation",
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "3ef70d90646b1ca0f78114cacffb1e4f5c0273cf",
+      "headSha": "1580b70437bd92f729f6869abc6b9a5505dda573",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49412863338"
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49413263692"
       }
     },
     {
@@ -446,9 +466,9 @@
       "milestone": "1.0.0",
       "headSha": "ca007996a9aa7f8412fc0e5f8b48488b6c76cc4a",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49375072398"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1768,29 +1788,21 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1574,
-      "title": "docs(qa): registra ricollaudi aula, timer e categorie Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1574",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-13T16:36:08Z",
-      "mergedAt": "2026-12-13T16:36:06Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "cab3ffbd86edaec0d8511fc8f6dab3439cf7108e",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1688,
+      "title": "Editor corso: l’etichetta Permessi punta a un ID assente",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1688",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-14T22:55:06Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1677,
       "title": "Il roster offre l’iscrizione manuale per corsi su approvazione e conduce a una pagina 409",
@@ -11127,13 +11139,85 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_PRIVACY_RETENTION_AND_ASSOCIATIONS.md",
         "evidence_note": "Opzioni del corso: 21 candidati italiani, ricerca per titolo/ID, scollegamento senza risultati, campo inglese indipendente, associazione reciproca persistente e rimossa. Ruolo limitato e check-out altrui non esercitati."
+      },
+      {
+        "id": "QA-MAT-07452-MANDATORY-DOCUMENT-AND-NO-DOWNLOAD-LEDGER",
+        "requirement_ids": [
+          "MAT-07"
+        ],
+        "title": "Completamento esplicito e nessun registro download applicativo",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_MATERIALS_COMPLETION_ACCEPTANCE.md",
+        "evidence_note": "AC-102 e AC-89: allegati pubblici e riservati senza credito, documento obbligatorio con conferma esplicita, cinque letture autorizzate con SHA verificato e nessuna scrittura a iscrizioni, progressi, sessioni, Action Logs o outbox. Log HTTP operativi fuori dal componente."
+      },
+      {
+        "id": "QA-CORE-07452-MULTILINGUAL-AND-DELEGATED-SELECTOR",
+        "requirement_ids": [
+          "CORE-07"
+        ],
+        "title": "Associazioni native, menu bilingue, filtri e checkout del selettore",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_MULTILINGUAL_ACCEPTANCE.md",
+        "evidence_note": "AC-20/48: menu IT/EN e fallback SEF/non-SEF, filtro di 21 candidati, salvataggio reciproco e nativo. Nel form Joomla con delega, opzioni senza permesso o in checkout altrui assenti, opzione sbloccata nuovamente selezionabile."
+      },
+      {
+        "id": "QA-ISC-07452-SINGLE-ADMISSION-AND-SHARED-CAPACITY",
+        "requirement_ids": [
+          "ISC-01"
+        ],
+        "title": "Livelli Joomla, ammissione singola e capienza condivisa",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_ADMISSION_CAPACITY_ACCEPTANCE.md",
+        "evidence_note": "AC-40/55: evidenze cumulative Joomla su livelli, doppio avvio, gestione delegata, richieste pendenti e chiusura. Clone a 1/2 posti: capienza condivisa tra auto e manuale; due righe e una ricevuta, gruppi e coda email invariati."
+      },
+      {
+        "id": "QA-DAT-07452-NATIVE-EDITORIAL-VALIDATION-FULL",
+        "requirement_ids": [
+          "DAT-01"
+        ],
+        "title": "Limiti editoriali, vincoli nativi e storico immutato",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_EDITORIAL_DATA_ACCEPTANCE.md",
+        "evidence_note": "AC-80: casi cumulativi nei form Joomla e su modello nativo: limiti senza troncamento, alias duplicato, date invertite, durata negativa, riferimenti obsoleti, campo richiesto e filtro HTML. Il corso dopo i rifiuti e lo storico anche dopo il salvataggio valido sono invariati."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.52-dev",
-    "createdAt": "2026-12-14T22:48:55Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49411229139/artifacts/16817344432"
+    "createdAt": "2026-12-14T22:59:45Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49413263692/artifacts/16818638270"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
