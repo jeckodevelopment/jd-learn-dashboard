@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-14T13:19:11.774154+00:00",
+  "generatedAt": "2026-12-14T13:33:55.595011+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "481cb7b93c9c19e0d11965cdf48f0629d739aadc",
+  "sourceCommit": "da91f95067e9d7587b07825606114a1e3aa20c09",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 60.26,
@@ -171,6 +171,26 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1635,
+      "title": "docs: verbali Joomla su ammissioni, audit e recupero attestati",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1635",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-14T13:33:30Z",
+      "mergedAt": "2026-12-14T13:33:28Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "ae4fbff56227462fa9de129efb84c9eb3b44c646",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49296953246"
+      }
+    },
     {
       "number": 1633,
       "title": "docs: accettazione CERT-03 e verifica purga concorrente",
@@ -446,9 +466,9 @@
       "milestone": "1.0.0",
       "headSha": "03203d0efd681ec089640ac0a0a8d550f350ed09",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49252245803"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1743,26 +1763,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "5f9cf51afc243cc47d92c9e183a8fd40db423811",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1525,
-      "title": "docs(qa): registra 27 guide Joomla bilingui",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1525",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-12T23:02:50Z",
-      "mergedAt": "2026-12-12T23:02:48Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "43143c2842ea05239dee30e21f116763573c0114",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -8909,13 +8909,104 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_PURGE_CONCURRENCY.md",
         "evidence_note": "Due schede Joomla: nel cestino la conferma sulla vecchia revisione è respinta senza eliminazione, quindi anteprima fresca con conteggi zero e purga del solo corso mai usato. Non comprensivo di tutte le lingue e delle altre combinazioni."
+      },
+      {
+        "id": "QA-ISC-07452-APPROVAL-ADMISSIONS-GATE",
+        "requirement_ids": [
+          "ISC-01",
+          "STA-03"
+        ],
+        "title": "Richiesta pendente conservata con ammissioni chiuse",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_ADMISSION_WINDOW.md",
+        "evidence_note": "Con ammissioni chiuse l’approvazione è negata e la richiesta resta pendente. Dopo riapertura un’unica iscrizione V1 a 0% e Start apre l’aula."
+      },
+      {
+        "id": "QA-ISC-07452-ADMISSIONS-CLOSED-BACKEND-FEEDBACK",
+        "requirement_ids": [
+          "ISC-01"
+        ],
+        "title": "Azione di approvazione offerta nonostante ammissioni chiuse",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_ADMISSION_WINDOW.md",
+        "evidence_note": "Il registro aggiornato espone Approve enrollment ma la decisione è rifiutata con pagina 409. Issue #1634. Nessuna iscrizione o modifica alla richiesta."
+      },
+      {
+        "id": "QA-CORE-07452-ACTIONLOG-ITALIAN-TRANSITIONS",
+        "requirement_ids": [
+          "CORE-17"
+        ],
+        "title": "Registro Joomla in italiano per transizioni e ammissioni",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_ACTIONLOG_IT.md",
+        "evidence_note": "Due righe di pubblicazione/ritiro riportano solo corso, azione, versione e workflow. Due cambi ammissioni e una sola decisione riuscita, nessuna duplicazione per rifiuto 409. Locale ripristinato."
+      },
+      {
+        "id": "QA-CERT-07452-COLD-RESTORE-ROTATION-LOGO",
+        "requirement_ids": [
+          "CERT-08"
+        ],
+        "title": "Backup coerente e recupero dopo cambio chiave su clone con logo storico",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_CERT_COLD_RESTORE.md",
+        "evidence_note": "Clone nativo ripristinato a freddo, attestato/dati/audit/secret e file intatti; dopo cambio in memoria l’asset non si autentica, rigenerazione con solo logo storico restituisce lo stesso PDF. Provato storage lab esterno con PDF separati dai materiali. Non è backup del provider."
+      },
+      {
+        "id": "QA-LCM-07452-YOUTUBE-COMPARISON-NO-PLAYBACK",
+        "requirement_ids": [
+          "LCM-01"
+        ],
+        "title": "Riproduzione del video e confronto esterno non completati",
+        "result": "blocked",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_VIDEO_COMPARISON.md",
+        "evidence_note": "Il player incorporato e lo stesso video sul sito ufficiale si fermano a 0:00 / 0:19. Nessuna causa attribuita o riproduzione/completamento accettati."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.52-dev",
-    "createdAt": "2026-12-14T13:13:28Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49293278925/artifacts/16754766358"
+    "createdAt": "2026-12-14T13:32:47Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49296953246/artifacts/16755688762"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
