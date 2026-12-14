@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-14T11:26:43.202353+00:00",
+  "generatedAt": "2026-12-14T11:38:43.281912+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "80f13b3fe731d4f6d58b8b669db15620a0956244",
+  "sourceCommit": "1eceb9016994fb8123a6e9b43b54290cae1a7afb",
   "progress": 100.0,
   "developmentProgress": 100.0,
-  "manualAcceptanceProgress": 59.83,
+  "manualAcceptanceProgress": 60.26,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 140,
-    "requirements_not_run": 94,
-    "requirements_partial": 78,
+    "requirements_with_recorded_result": 141,
+    "requirements_not_run": 93,
+    "requirements_partial": 79,
     "requirements_passed": 62,
     "requirements_failed": 0,
-    "coverage_percent": 59.83,
+    "coverage_percent": 60.26,
     "fully_accepted_percent": 26.5
   },
   "macroareas": [
@@ -42,7 +42,7 @@
       "software_missing_criteria": 0,
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
-      "manual_acceptance_coverage_percent": 80.0,
+      "manual_acceptance_coverage_percent": 85.0,
       "manual_fully_accepted_percent": 40.0,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 3,
+    "issuesOpen": 4,
     "p0": 0,
     "p1": 0
   },
   "prs": [
+    {
+      "number": 1622,
+      "title": "docs(qa): registra completamento a due schede e ripristino campo Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1622",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-14T11:38:16Z",
+      "mergedAt": "2026-12-14T11:38:15Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "4a0c682ca8f2713358114229fd010a9ce75f1b23",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49275912643"
+      }
+    },
     {
       "number": 1621,
       "title": "docs(qa): registra storico corso e Scheduler Joomla",
@@ -446,9 +466,9 @@
       "milestone": "1.0.0",
       "headSha": "e809cd8922170e0931fe13601ce5258a2f009b12",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1745,29 +1765,21 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1515,
-      "title": "docs: registra riscontri su contenuti Joomla e routing docente",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1515",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-12T20:53:32Z",
-      "mergedAt": "2026-12-12T20:53:29Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "f49029f6ab52fbb909ffed3b1a470d862cf1c6b9",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1623,
+      "title": "Campi corso: fallback accessibile al titolo quando Label è vuota",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1623",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-14T11:30:33Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1609,
       "title": "Preferenze personali: il titolo del browser ignora Browser Page Title della voce di menu",
@@ -8354,13 +8366,67 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_HISTORY_SCHEDULER.md#joo-04-e-core-19-esecuzione-manuale-di-unattività-di-pulizia",
         "evidence_note": "Completed e ultima/prossima esecuzione in Joomla. Task disabilitato a fine prova, nessun invio o accodamento. Nessuna attestazione di file eliminati, cron o ritardi."
+      },
+      {
+        "id": "QA-PRO-07452-TWO-TABS",
+        "requirement_ids": [
+          "PRO-06"
+        ],
+        "title": "Due schede senza duplicazione di avanzamento, tentativo o attestato",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_TWO_TABS.md#pro-06-progressi-quiz-e-completamento-con-due-schede",
+        "evidence_note": "Due schede della stessa sessione: primo completamento 33%, un solo tentativo con stessa scadenza, risposta persistita, due conferme verso il medesimo esito Passed, 100% e un attestato. Non provati due dispositivi o video e rete reale."
+      },
+      {
+        "id": "QA-CORE-07452-NATIVE-FIELD-HISTORY",
+        "requirement_ids": [
+          "CORE-10"
+        ],
+        "title": "Ripristino del campo Joomla con bozza aperta",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_TWO_TABS.md#core-10-e-core-16-ripristino-di-un-campo-nativo-con-copia-di-lavoro-aperta",
+        "evidence_note": "Il campo nativo Text torna ad A dopo ripristino con V6 Draft; il modulo della bozza rimane, corso Published, attestato visibile. Non copre ruoli e altri tipi."
+      },
+      {
+        "id": "QA-CORE-07452-FIELD-HISTORY-DRAFT",
+        "requirement_ids": [
+          "CORE-16"
+        ],
+        "title": "Ripristino editoriale senza sovrascrivere la bozza",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_TWO_TABS.md#core-10-e-core-16-ripristino-di-un-campo-nativo-con-copia-di-lavoro-aperta",
+        "evidence_note": "Versions ripristina il valore del campo di corso, V6 Draft mantiene il suo modulo non pubblicato. Il corso rimane Published. Non copre checkout concorrente o ruoli."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.52-dev",
-    "createdAt": "2026-12-14T11:23:51Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49273846642/artifacts/16744677323"
+    "createdAt": "2026-12-14T11:35:04Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49275912643/artifacts/16746875589"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
