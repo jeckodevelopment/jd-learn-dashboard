@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-14T18:38:12.426256+00:00",
+  "generatedAt": "2026-12-14T18:52:27.576529+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "ad534e91ec8d93e8b31e4ee618f20d450eb7faa1",
+  "sourceCommit": "b0925353030856968dc9b106260c94ec8d156deb",
   "progress": 100.0,
   "developmentProgress": 100.0,
-  "manualAcceptanceProgress": 67.09,
+  "manualAcceptanceProgress": 68.8,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 157,
-    "requirements_not_run": 77,
-    "requirements_partial": 91,
+    "requirements_with_recorded_result": 161,
+    "requirements_not_run": 73,
+    "requirements_partial": 95,
     "requirements_passed": 66,
     "requirements_failed": 0,
-    "coverage_percent": 67.09,
+    "coverage_percent": 68.8,
     "fully_accepted_percent": 28.21
   },
   "macroareas": [
@@ -26,7 +26,7 @@
       "software_missing_criteria": 0,
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
-      "manual_acceptance_coverage_percent": 88.37,
+      "manual_acceptance_coverage_percent": 93.02,
       "manual_fully_accepted_percent": 51.16,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
@@ -74,7 +74,7 @@
       "software_missing_criteria": 0,
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 9,
-      "manual_acceptance_coverage_percent": 33.33,
+      "manual_acceptance_coverage_percent": 38.89,
       "manual_fully_accepted_percent": 11.11,
       "missing_criteria": 0,
       "unverifiable_criteria": 9,
@@ -154,7 +154,7 @@
       "software_missing_criteria": 0,
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 8,
-      "manual_acceptance_coverage_percent": 66.67,
+      "manual_acceptance_coverage_percent": 73.33,
       "manual_fully_accepted_percent": 20.0,
       "missing_criteria": 5,
       "unverifiable_criteria": 3,
@@ -171,6 +171,26 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1669,
+      "title": "docs(qa): audio, template, provider e accesso Joomla su 0.74.52-dev",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1669",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-14T18:52:03Z",
+      "mergedAt": "2026-12-14T18:52:00Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "27116796cd309ae9c231b7e1fe222cf2db89d2f6",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49362723644"
+      }
+    },
     {
       "number": 1667,
       "title": "docs: registra reinstall con override e proroga del quiz",
@@ -446,9 +466,9 @@
       "milestone": "1.0.0",
       "headSha": "b945b6a82ecafebf0b964ee97666c444f11af1dd",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49330933820"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1742,26 +1762,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "02b624e5734645cf4c9efe61cd753ae5ece84cc0",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1555,
-      "title": "fix(tags): mostra i corsi visibili in Tagged Items di Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1555",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-13T03:07:27Z",
-      "mergedAt": "2026-12-13T03:07:25Z",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "f44a6e021163fb6f463694a828d0ecdfcb95d429",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -10471,13 +10471,90 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_EVENING_REINSTALL_TIMED.md",
         "evidence_note": "Avvio negato quando la finestra non accoglie il timer ordinario o individuale, senza nuovo tentativo. Proroga corrente +60 s tracciata con risposta salvata; il ripristino del tempo futuro non altera quello in corso."
+      },
+      {
+        "id": "QA-LES-07452-EVENING-PLAYBACK-LOCAL-OGG",
+        "requirement_ids": [
+          "LES-01",
+          "SCR-06",
+          "STU-03"
+        ],
+        "title": "Audio privato OGG, trascrizione e ripresa",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_EVENING_AUDIO_TEMPLATE_PROVIDERS.md",
+        "evidence_note": "Playback reale fino a fine, completamento manuale 0%→100%; in una sessione nuova dello stesso secondo discente riprende a 4,294 s senza credito. Ospite negato. Avviso transitorio incoerente #1668."
+      },
+      {
+        "id": "QA-UI-07452-EVENING-INDEPENDENT-TEMPLATE-FIVE",
+        "requirement_ids": [
+          "UI-01",
+          "UI-26",
+          "UI-02",
+          "JOO-02"
+        ],
+        "title": "Cinque viste su un secondo template Joomla indipendente",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_EVENING_AUDIO_TEMPLATE_PROVIDERS.md",
+        "evidence_note": "Catalogo, dettaglio, docente, area personale e aula: root e titoli attesi, zero ID duplicati nel campione, niente overflow desktop. Filtro da tastiera; layout ripristinato dopo prova."
+      },
+      {
+        "id": "QA-REL-07452-EVENING-JOOMLA-GROUP-ACCESS",
+        "requirement_ids": [
+          "REL-04"
+        ],
+        "title": "Accesso didattico tramite assegnazione manuale del gruppo Joomla",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_EVENING_AUDIO_TEMPLATE_PROVIDERS.md",
+        "evidence_note": "Stessa sessione: diniego → aula disponibile → diniego, mantenendo iscrizione e progresso. Nessun componente commerciale. Verifica parziale del requisito."
+      },
+      {
+        "id": "QA-PROVIDER-07452-EVENING-NATIVE-FORMS-FOUR",
+        "requirement_ids": [
+          "PBASE-02"
+        ],
+        "title": "Quattro form provider e README del pacchetto",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_EVENING_AUDIO_TEMPLATE_PROVIDERS.md",
+        "evidence_note": "Solo nomi dei campi dei quattro form Joomla disattivati; verificati manifest e documentazione in ogni sotto-ZIP. Nessuna credenziale, richiesta esterna o riproduzione."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.52-dev",
-    "createdAt": "2026-12-14T18:30:44Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49359252247/artifacts/16795281849"
+    "createdAt": "2026-12-14T18:44:53Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49362723644/artifacts/16795414876"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

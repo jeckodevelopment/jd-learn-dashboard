@@ -1060,10 +1060,10 @@
     "area": "UI",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "177;190;1146;1283",
     "todo": "Nessuno nel perimetro approvato 1.0.0.",
-    "tests": "AC-32/93: verificare i contratti DOM, l'override Joomla e la resa delle viste native con due template indipendenti; accettazione manuale pendente.",
+    "tests": "Verificate radici e card in cinque viste Joomla nel template minimale indipendente, con confronto Cassiopeia. Restano AC-32/93 su tutte le viste, layout alternativi e override/viewport estesi.",
     "criteria": "Copertura.  Ogni regione significativa ha un ID documentato; contenitori e componenti ripetuti espongono classi semantiche stabili, ad esempio `.jlms-course-card`, `.jlms-course-card__title`, `.jlms-category-card`, `.jlms-button`, `.jlms-progress`, `.jlms-notice`. La specifica delle schermate completerà la tabella con tutti i selettori, gli stati vuoti, gli errori, le anteprime e le viste riservate accessibili dal frontend"
   },
   {
@@ -1951,10 +1951,10 @@
     "area": "REL",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "1364",
     "todo": "Nessuno nel software del perimetro approvato; nessun gate di approvazione rimosso.",
-    "tests": "AC-25/30/63: collaudo effettivo con estensione di abbonamento se adottata, provider reali, hosting, revoca dei livelli e recupero; nessuna nuova integrazione commerciale.",
+    "tests": "Assegnazione/revoca del gruppo Joomla con discente sintetico completata nella stessa sessione. Restano AC-25/30/63 su confini di servizio, provider reali, hosting, consensi e recupero; nessuna integrazione commerciale richiesta.",
     "criteria": "Separazione delle responsabilità.  Prodotto: identità Joomla, livelli, fruizione, progressi, valutazione e attestati. Estensione abbonamenti: assegnazione/revoca gruppi e flussi commerciali. Gestore sito: configurazione ambientale, informative/consensi e conservazione. Provider video: disponibilità e distribuzione secondo contratto. Nessun errore esterno deve generare dati didattici falsi o aprire contenuti protetti"
   },
   {
@@ -2281,10 +2281,10 @@
     "area": "PBASE",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "203;228;756;814",
     "todo": "Nessuno nel perimetro implementativo delle specifiche dei quattro plugin base; le guide locali sono allineate ai manifest mediante gate di packaging e fixture negative. Collaudi Cloudflare/SDK/browser, upgrade e backup restano verifiche manuali, non implementazione mancante.",
-    "tests": "Eseguire i controlli manuali dei quattro provider previsti in docs/QA_TESTBOOK.md; registrare il testbook Cloudflare con account reale, aggiornamento plugin, configurazione conservata e riproduzione/rinnovo con consenso.",
+    "tests": "Confrontati i form nativi in sola lettura dei quattro plugin e le chiavi documentate nel pacchetto. Restano AC-97/98 con configurazioni, sorgenti e provider effettivi.",
     "criteria": "Specifiche per singolo plugin.  Documentare per ciascuno identita/versione, prerequisiti, manifest/dipendenze, parametri con tipi/default/obblighi, formati sorgente, dati lezione, capacita, player/eventi, ripresa/completamento, privacy/consenso, errori, prestazioni, limitazioni, aggiornamento/disattivazione/rimozione e collaudi. Il solo contratto astratto non e documentazione sufficiente dei quattro plugin"
   },
   {
@@ -2941,10 +2941,10 @@
     "area": "UI",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "1321",
     "todo": "Nessuno nel perimetro software approvato del candidato; CI richiesta prima del merge.",
-    "tests": "Eseguire AC-153 e registrare esito Joomla separatamente.",
+    "tests": "Campione desktop di cinque viste con template Joomla indipendente: radici, card, asset, titoli e filtro da tastiera. Restano AC-153 su tutte le 17 viste, teacher/courses, altre larghezze e ruoli.",
     "criteria": "Coerenza grafica trasversale. Riuso effettivo delle primitive in tutte le viste distribuite e layout alternativo. Titoli, testi localizzati, azioni, stati, spazi e gerarchie coerenti. Nessun elemento proprietario globale o asset decorativo remoto; contratti DOM/JS/ACL preservati."
   },
   {
