@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-14T19:37:17.457052+00:00",
+  "generatedAt": "2026-12-14T19:51:44.419709+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "7e22fc38789d623bfda99e10230229731081aff5",
+  "sourceCommit": "8e4e1e273d1158866e411387b8a38394d13e2b3f",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 69.23,
@@ -171,6 +171,26 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1671,
+      "title": "docs(qa): richieste pendenti e riattivazione su 0.74.52-dev",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1671",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-14T19:51:25Z",
+      "mergedAt": "2026-12-14T19:51:22Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "ca007996a9aa7f8412fc0e5f8b48488b6c76cc4a",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49375072398"
+      }
+    },
     {
       "number": 1670,
       "title": "docs(qa): prima configurazione e scheduler manuale su 0.74.52-dev",
@@ -446,9 +466,9 @@
       "milestone": "1.0.0",
       "headSha": "551845770b9f7fe1ed5d8bbcffd2ff188504927e",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49334576588"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1743,25 +1763,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "fa5b47cf198da34a3c4528bfc8bbd2ee74a8d2ac",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1554,
-      "title": "Corregge disponibilità quiz, campi lezione e preflight anteprime",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1554",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-13T03:41:05Z",
-      "mergedAt": "2026-12-13T03:41:04Z",
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "58e4dc7f90a8cc5b1a1fc535c2dfd7bf5badcf4e",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -10566,13 +10567,49 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_CLEAN_SETUP.md",
         "evidence_note": "Installazione pulita, default disattivati, corso testuale completo e task quiz manuale con exit 0. Non eseguiti storage riservato reale, cambio lingua e contatto, cron o recapito email."
+      },
+      {
+        "id": "QA-ISC-07452-REQUEST-MODE-APPROVAL",
+        "requirement_ids": [
+          "ISC-01"
+        ],
+        "title": "Richiesta pendente dopo cambio modalità e approvazione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_APPROVAL_STATE.md",
+        "evidence_note": "Persistenza della richiesta nel frontend; backend propone approvazione non applicabile e restituisce 409, già documentato in #1634. Ripristinata la modalità, la stessa richiesta apre l’aula allo 0% e l’altro discente conserva il 100%. Nessuna accettazione integrale."
+      },
+      {
+        "id": "QA-ISC-07452-SUSPEND-REACTIVATE-LATE",
+        "requirement_ids": [
+          "ISC-02"
+        ],
+        "title": "Sospensione e riattivazione con due transizioni registrate",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_APPROVAL_STATE.md",
+        "evidence_note": "Sospensione in My courses senza Resume; dopo riattivazione Resume apre la stessa lezione allo 0%. Evidenza supplementare rispetto all’accettazione esistente; nessun quiz attivo o timer verificato."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.52-dev",
-    "createdAt": "2026-12-14T19:31:08Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49372025170/artifacts/16800567232"
+    "createdAt": "2026-12-14T19:46:55Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49375072398/artifacts/16802860098"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
