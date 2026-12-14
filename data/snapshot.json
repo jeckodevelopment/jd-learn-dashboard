@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-14T11:13:49.652530+00:00",
+  "generatedAt": "2026-12-14T11:26:43.202353+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "35f8e13e4985ada0f3ba1e3d2aceca1d3987d6c2",
+  "sourceCommit": "80f13b3fe731d4f6d58b8b669db15620a0956244",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 59.83,
@@ -171,6 +171,26 @@
     "p1": 0
   },
   "prs": [
+    {
+      "number": 1621,
+      "title": "docs(qa): registra storico corso e Scheduler Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1621",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-14T11:26:20Z",
+      "mergedAt": "2026-12-14T11:26:18Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "9f8627c2f5b5198ef40982c195c680c2eccb0b93",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49273846642"
+      }
+    },
     {
       "number": 1620,
       "title": "docs(qa): registra separazione delle identità e rigenerazione PDF",
@@ -445,9 +465,9 @@
       "milestone": "1.0.0",
       "headSha": "00482e0c989756aa3f8e99940032018353b4c253",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49184942966"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1740,26 +1760,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "f49029f6ab52fbb909ffed3b1a470d862cf1c6b9",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1513,
-      "title": "docs: registra runner Lazy e collaudo bozza editoriale",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1513",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-12T20:43:52Z",
-      "mergedAt": "2026-12-12T20:43:50Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "6a5a5cbc820742d09627c8346b76e16209749d96",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -8300,13 +8300,67 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_LIFECYCLE_PDF.md#cfg-02-rigenerazione-sotto-un-modello-globale-diverso",
         "evidence_note": "Modificato e ripristinato il titolo globale. Regenerate certificate PDF mantiene i dati certificati, il titolo originale e lo stesso SHA-256 dell'emissione; evento admin_regenerate presente. Nessun aggiornamento del pacchetto."
+      },
+      {
+        "id": "QA-CORE-07452-COURSE-HISTORY-RESTORE",
+        "requirement_ids": [
+          "CORE-16"
+        ],
+        "title": "Ripristino editoriale del corso pubblicato",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_HISTORY_SCHEDULER.md#core-16-ripristino-editoriale-del-corso-pubblicato",
+        "evidence_note": "Versions → Restore ripristina il titolo; programma V5 Published, cinque iscrizioni e progressi invariati. Concorrenza, permessi delegati e struttura diversa non provati."
+      },
+      {
+        "id": "QA-JOO-07452-MANUAL-MATERIAL-SCHEDULER",
+        "requirement_ids": [
+          "JOO-04"
+        ],
+        "title": "Attività di pulizia avviata manualmente",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_HISTORY_SCHEDULER.md#joo-04-e-core-19-esecuzione-manuale-di-unattività-di-pulizia",
+        "evidence_note": "Completed e ultima/prossima esecuzione in Joomla. Task disabilitato a fine prova, nessun invio o accodamento. Nessuna attestazione di file eliminati, cron o ritardi."
+      },
+      {
+        "id": "QA-CORE-07452-MANUAL-MATERIAL-SCHEDULER",
+        "requirement_ids": [
+          "CORE-19"
+        ],
+        "title": "Attività di pulizia avviata manualmente",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_HISTORY_SCHEDULER.md#joo-04-e-core-19-esecuzione-manuale-di-unattività-di-pulizia",
+        "evidence_note": "Completed e ultima/prossima esecuzione in Joomla. Task disabilitato a fine prova, nessun invio o accodamento. Nessuna attestazione di file eliminati, cron o ritardi."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.52-dev",
-    "createdAt": "2026-12-14T11:10:22Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49271531479/artifacts/16742133814"
+    "createdAt": "2026-12-14T11:23:51Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49273846642/artifacts/16744677323"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
