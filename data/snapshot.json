@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-14T18:09:21.550197+00:00",
+  "generatedAt": "2026-12-14T18:20:39.353739+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "e49922cdf7cb32f4c2d6bf01cda5aec27cf5dce2",
+  "sourceCommit": "0fa52f96573bbf30254f55f98ba7c53dc2b73c40",
   "progress": 100.0,
   "developmentProgress": 100.0,
-  "manualAcceptanceProgress": 65.38,
+  "manualAcceptanceProgress": 66.67,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 153,
-    "requirements_not_run": 81,
-    "requirements_partial": 87,
+    "requirements_with_recorded_result": 156,
+    "requirements_not_run": 78,
+    "requirements_partial": 90,
     "requirements_passed": 66,
     "requirements_failed": 0,
-    "coverage_percent": 65.38,
+    "coverage_percent": 66.67,
     "fully_accepted_percent": 28.21
   },
   "macroareas": [
@@ -74,7 +74,7 @@
       "software_missing_criteria": 0,
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 9,
-      "manual_acceptance_coverage_percent": 27.78,
+      "manual_acceptance_coverage_percent": 33.33,
       "manual_fully_accepted_percent": 11.11,
       "missing_criteria": 0,
       "unverifiable_criteria": 9,
@@ -122,7 +122,7 @@
       "software_missing_criteria": 0,
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
-      "manual_acceptance_coverage_percent": 78.95,
+      "manual_acceptance_coverage_percent": 81.58,
       "manual_fully_accepted_percent": 21.05,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
@@ -138,7 +138,7 @@
       "software_missing_criteria": 0,
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
-      "manual_acceptance_coverage_percent": 29.41,
+      "manual_acceptance_coverage_percent": 31.37,
       "manual_fully_accepted_percent": 13.73,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
@@ -171,6 +171,26 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1666,
+      "title": "docs: collauda registro provider, asset frontend e logout Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1666",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-14T18:20:16Z",
+      "mergedAt": "2026-12-14T18:20:13Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "7fec4e44cb2a1115be9eef3bd90cc6853ac561a6",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49356794736"
+      }
+    },
     {
       "number": 1665,
       "title": "docs: registra override lingua Joomla e identità dell’attestato",
@@ -446,9 +466,9 @@
       "milestone": "1.0.0",
       "headSha": "6fe556aa3d5f82efb6e90fbb53c0236524c1c5fc",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49324138205"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1748,29 +1768,21 @@
         "conclusion": null,
         "url": null
       }
-    },
+    }
+  ],
+  "issues": [
     {
-      "number": 1552,
-      "title": "fix: chiarisci anteprima degli accessi e disponibilità della bozza",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1552",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-13T02:38:58Z",
-      "mergedAt": "2026-12-13T02:38:56Z",
+      "number": 1639,
+      "title": "Aula: il logout da una lezione riporta alla stessa pagina e mostra un errore 401",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1639",
+      "priority": "P2",
       "labels": [
         "bug",
         "P2"
       ],
-      "milestone": "1.0.0",
-      "headSha": "a73d381e2566a70ba2c615c87ec565d0d35a3c52",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    }
-  ],
-  "issues": [
+      "updated": "2026-12-14T18:06:56Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1661,
       "title": "Editor docente: il checkout negato lascia aperto un form che non può salvare",
@@ -1889,18 +1901,6 @@
         "P2"
       ],
       "updated": "2026-12-14T17:18:47Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1639,
-      "title": "Aula: il logout da una lezione riporta alla stessa pagina e mostra un errore 401",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1639",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-14T18:06:56Z",
       "milestone": "1.0.0"
     },
     {
@@ -10366,13 +10366,68 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_EVENING_LANGUAGE_IDENTITY.md",
         "evidence_note": "Storico al 100% e data immutati; PDF con nome originario scaricato anche durante archivio, stessa impronta. Nuovo utente Registered con indirizzo sintetico riutilizzato non eredita iscrizioni. Eliminazione/anonimizzazione del precedente titolare non provata."
+      },
+      {
+        "id": "QA-PROVIDER-07452-EVENING-INDEPENDENT-REGISTRATION",
+        "requirement_ids": [
+          "CORE-23",
+          "PBASE-03"
+        ],
+        "title": "Registrazione di un plugin di esempio nativo",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_EVENING_PROVIDER_ASSETS_LOGOUT.md",
+        "evidence_note": "ZIP dai quattro file immutati dello scheletro ufficiale. Installa disabilitato; attivato è visibile in diagnostica e nel selettore bozza; rimosso; quattro core invariati. Nessun playback né provider reale."
+      },
+      {
+        "id": "QA-PERF-07452-EVENING-WAM-SAMPLE",
+        "requirement_ids": [
+          "PERF-09"
+        ],
+        "title": "Campione di asset frontend per vista",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_EVENING_PROVIDER_ASSETS_LOGOUT.md",
+        "evidence_note": "CSS locali versionati su quattro viste. Script outline/progresso nella sola aula testuale, immagine decorativa lazy nel catalogo; nessun iframe esterno o player osservato. Non è un benchmark."
+      },
+      {
+        "id": "QA-CFG-07452-EVENING-LOGOUT-REDIRECT-NATIVE",
+        "requirement_ids": [
+          "CFG-03"
+        ],
+        "title": "Redirect esplicito Joomla dopo logout",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_EVENING_PROVIDER_ASSETS_LOGOUT.md",
+        "evidence_note": "Da My courses, fallback predefinito 404 Joomla come ospite; #1639. Con destinazione pubblica nel modulo Login, My courses e aula tornano al pubblico senza errori. Ripristinata opzione originale. Nessun fix runtime."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.52-dev",
-    "createdAt": "2026-12-14T18:07:01Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49354707828/artifacts/16792461936"
+    "createdAt": "2026-12-14T18:16:39Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49356794736/artifacts/16792793899"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

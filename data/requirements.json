@@ -1049,10 +1049,10 @@
     "area": "CORE",
     "state": "Completata",
     "scope": "Misto",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "1;177;183;1243",
     "todo": "Nessuno nel perimetro core; registry e contratto pubblico workflow implementati. Quinto plugin e nuovi provider sono fase 2.",
-    "tests": "Eseguire AC-77 sul sito Joomla con plugin terzo fidato e ruoli effettivi. La CI disposable non costituisce accettazione manuale.",
+    "tests": "Registrazione, selettore e ciclo install/enable/uninstall dello scheletro v1 verificati su Joomla. Resta AC-77 su eventi documentati, ruoli e controllo autorizzazioni con plugin terzo operativo.",
     "criteria": "Criteri baseline applicabili ai flussi core definiti in RELEASE_SCOPE_MATRIX.md."
   },
   {
@@ -1225,10 +1225,10 @@
     "area": "PERF",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "1360",
     "todo": "Nessuno nel perimetro approvato. Le misure effettive sono collaudo, non implementazione.",
-    "tests": "AC-75: acquisire byte, layout, cache e player su Joomla reale.",
+    "tests": "AC-75: verificati CSS/JS locali versionati, lazy su immagine e assenza player dove non applicabile in quattro viste. Restano traffico/byte cache e CDN, altre viste, budget e player effettivi.",
     "criteria": "Frontend.  Asset versionati e caricati per vista tramite Web Asset Manager; player inizializzato solo nell'aula o nell'anteprima attivata, non un iframe per ogni scheda del catalogo. Immagini responsive e lazy loading ove opportuno; paginazione obbligatoria per elenchi grandi. Nessun polling continuo di tutte le lezioni o ricaricamento completo dell'aula per salvare il progresso"
   },
   {
@@ -2292,10 +2292,10 @@
     "area": "PBASE",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "203;762;764;766;1260",
     "todo": "Nessuno nel perimetro implementativo PBASE-03; eventuali difetti di collaudo saranno tracciati separatamente.",
-    "tests": "Eseguire e registrare AC-118 secondo docs/QA_TESTBOOK.md, matrice provider e guide: installazione, configurazione, ruoli, parametri, consenso, playback, upgrade e ripristino su Joomla reale; l'esempio resta solo contratto di registrazione.",
+    "tests": "Installazione, registro, diagnostica e rimozione dello scheletro provider verificati in Joomla. Restano AC-118: provider operativo, configurazione, ruoli, consenso, riproduzione, upgrade e ripristino.",
     "criteria": "Guide e contratti.  Il documento Sviluppo_sicuro_e_specifiche_plugin_video_1.0.md contiene le schede e i dizionari dei parametri; Servizi_endpoint_LMS_Joomla_1.0.md il contratto comune. Consegnare guide amministratore/autore/sviluppatore ed esempio di estensione compatibile. Contratto, manuali, changelog e test seguono ogni modifica; assenza di documentazione di un plugin base blocca l'accettazione del pacchetto"
   },
   {
