@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-14T17:45:42.725272+00:00",
+  "generatedAt": "2026-12-14T17:59:22.767705+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "36abeffae650b82a18d101b04053ef433ff78398",
+  "sourceCommit": "6c151102a4c6646d0d04cd7ea710b6c32929a986",
   "progress": 100.0,
   "developmentProgress": 100.0,
-  "manualAcceptanceProgress": 64.96,
+  "manualAcceptanceProgress": 65.38,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 152,
-    "requirements_not_run": 82,
-    "requirements_partial": 86,
+    "requirements_with_recorded_result": 153,
+    "requirements_not_run": 81,
+    "requirements_partial": 87,
     "requirements_passed": 66,
     "requirements_failed": 0,
-    "coverage_percent": 64.96,
+    "coverage_percent": 65.38,
     "fully_accepted_percent": 28.21
   },
   "macroareas": [
@@ -26,7 +26,7 @@
       "software_missing_criteria": 0,
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
-      "manual_acceptance_coverage_percent": 86.05,
+      "manual_acceptance_coverage_percent": 88.37,
       "manual_fully_accepted_percent": 51.16,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
@@ -171,6 +171,26 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1664,
+      "title": "docs: registra scadenza quiz da Scheduler e misure di contrasto",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1664",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-14T17:58:53Z",
+      "mergedAt": "2026-12-14T17:58:51Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "925ca5228c5fe2fcab9db283488fc90758ea9f4a",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49352517237"
+      }
+    },
     {
       "number": 1663,
       "title": "Collaudo Joomla: revoca materiali, migrazione e stile essenziale",
@@ -446,9 +466,9 @@
       "milestone": "1.0.0",
       "headSha": "100961759e229727b1f5f9dac856b74c0c7a91e9",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49319268506"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1743,26 +1763,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "934b111501402aac8e0ecda7c24b9e04e1771de3",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1550,
-      "title": "fix(joomla): traduce i workflow e ripristina le associazioni pubblicate",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1550",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-13T02:11:48Z",
-      "mergedAt": "2026-12-13T02:11:45Z",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "35c3eea1e8c62249ec7d28207e49c0d9a96d54f9",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -10291,13 +10291,52 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_EVENING_REVOCATION_MIGRATION_ESSENTIAL.md",
         "evidence_note": "Joomla figlio Cassiopeia con override: essential.css resta, site.css assente. Focus, ricerca, reset e 3 schede restano a 390 px, senza overflow. Ripristinato Use Default."
+      },
+      {
+        "id": "QA-JOO-07452-EVENING-NATIVE-SCHEDULER-EXPIRY",
+        "requirement_ids": [
+          "JOO-04",
+          "CORE-19"
+        ],
+        "title": "Scadenza del quiz tramite Scheduler Joomla",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_EVENING_SCHEDULER_VISUAL.md",
+        "evidence_note": "Vedere il verbale per risposta confermata, scadenza, avvio manuale del solo task quiz e comportamento finale. Nessuna prova del cron del provider o della posta."
+      },
+      {
+        "id": "QA-UI-07452-EVENING-VISUAL-CONTRAST-SAMPLE",
+        "requirement_ids": [
+          "UI-08",
+          "UI-27",
+          "UI-02"
+        ],
+        "title": "Campione di focus e contrasto su Cassiopeia",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_EVENING_SCHEDULER_VISUAL.md",
+        "evidence_note": "Su scheda corso e My courses, titoli 15,23:1 e azione Resume 14,40:1 nei colori misurati. Focus da tastiera sul campione. Non è un audit o una certificazione."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.52-dev",
-    "createdAt": "2026-12-14T17:43:24Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49349857761/artifacts/16792105449"
+    "createdAt": "2026-12-14T17:57:56Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49352517237/artifacts/16791867830"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
