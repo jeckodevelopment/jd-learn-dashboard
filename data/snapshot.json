@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-14T09:26:44.889826+00:00",
+  "generatedAt": "2026-12-14T10:34:12.069968+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "da787096764a0a607d8efb5acbf8764faec3a5e8",
+  "sourceCommit": "1b1b4bc994a54d2c9e3a3708b700f92f869e9244",
   "progress": 100.0,
   "developmentProgress": 100.0,
-  "manualAcceptanceProgress": 59.4,
+  "manualAcceptanceProgress": 59.83,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 139,
-    "requirements_not_run": 95,
-    "requirements_partial": 77,
+    "requirements_with_recorded_result": 140,
+    "requirements_not_run": 94,
+    "requirements_partial": 78,
     "requirements_passed": 62,
     "requirements_failed": 0,
-    "coverage_percent": 59.4,
+    "coverage_percent": 59.83,
     "fully_accepted_percent": 26.5
   },
   "macroareas": [
@@ -122,7 +122,7 @@
       "software_missing_criteria": 0,
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
-      "manual_acceptance_coverage_percent": 65.79,
+      "manual_acceptance_coverage_percent": 68.42,
       "manual_fully_accepted_percent": 15.79,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
@@ -171,6 +171,26 @@
     "p1": 0
   },
   "prs": [
+    {
+      "number": 1618,
+      "title": "docs(qa): confronta le versioni assegnate dopo pubblicazione",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1618",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-14T10:33:47Z",
+      "mergedAt": "2026-12-14T10:33:45Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "f86cabcd604036df4e0c93087230810d26dd549e",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49263791167"
+      }
+    },
     {
       "number": 1617,
       "title": "docs(qa): registra navigazione, registro operazioni e modello IT",
@@ -1740,26 +1760,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "524b3ccd15bb8228fbaeae89b3ece7c87aff4a6a",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1509,
-      "title": "Registra l’accettazione EDGE-13 su identità e iscrizioni",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1509",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-12T18:48:02Z",
-      "mergedAt": "2026-12-12T18:48:00Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "a94715499542990028b17753f8f21bc9210de88d",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -8228,13 +8228,31 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_NAVIGATION.md#mail-01-variante-italiana",
         "evidence_note": "Aperta la variante it-IT dalla riga Course completed: oggetto e corpo italiani, con tag COURSE_TITLE. Nessuna modifica o consegna."
+      },
+      {
+        "id": "QA-CFG-07452-ASSIGNED-V1-V2",
+        "requirement_ids": [
+          "CFG-02"
+        ],
+        "title": "Due iscrizioni su versioni didattiche diverse",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_VERSIONS.md#cfg-02-ac-48--evidenza-parziale",
+        "evidence_note": "Joomla: discente iscritto prima dell'aggiornamento resta a 100% sulla V1 con una lezione; il nuovo iscritto apre la V2 a 0% con due lezioni richieste. Non verifica snapshot di quiz/PDF dopo upgrade o cambi globali."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.52-dev",
-    "createdAt": "2026-12-14T09:22:24Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49252245803/artifacts/16734681874"
+    "createdAt": "2026-12-14T10:27:46Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49263791167/artifacts/16740341719"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
