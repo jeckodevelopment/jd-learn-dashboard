@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-14T06:54:18.634119+00:00",
+  "generatedAt": "2026-12-14T07:27:22.930578+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "c3f8ed3db3e909fe82a1716b4ca42a96b18adf49",
+  "sourceCommit": "67f8beef982ced521300ee97450d16d309816205",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 58.55,
   "manualAcceptance": {
     "requirements_with_recorded_result": 137,
     "requirements_not_run": 97,
-    "requirements_partial": 76,
+    "requirements_partial": 77,
     "requirements_passed": 60,
-    "requirements_failed": 1,
+    "requirements_failed": 0,
     "coverage_percent": 58.55,
     "fully_accepted_percent": 25.64
   },
@@ -171,6 +171,26 @@
     "p1": 0
   },
   "prs": [
+    {
+      "number": 1612,
+      "title": "Registra il ricollaudo di Save Target sui corsi pubblicati",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1612",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-14T07:27:02Z",
+      "mergedAt": "2026-12-14T07:26:59Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "b51b2a67fc1834e9d525053dea1810548067e906",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49234135833"
+      }
+    },
     {
       "number": 1611,
       "title": "Registra ricollaudi di persistenza e archiviazione dei percorsi",
@@ -1740,26 +1760,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "0c05ab706d27e972407c1441cbe3b1c9bc2dbd14",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1496,
-      "title": "Registra l’accettazione di I miei corsi e i collaudi attestati e multilingua",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1496",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-12T17:20:10Z",
-      "mergedAt": "2026-12-12T17:20:08Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "655f8eaedbfe2e2193a6523afb88d7aee1c9211e",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -8011,13 +8011,32 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_LOT3.md#archiviazione-e-ripubblicazione-del-percorso-senza-effetti-sul-catalogo-corsi",
         "evidence_note": "Archiviato dall’editor un percorso pubblico contenente due corsi pubblicati. Il backend mostra Archived; la voce menu frontend non elenca più il percorso, ma entrambi i corsi restano nel proprio catalogo. Ripubblicando il percorso riappare la scheda con entrambi i corsi nell’ordine originario. Ricollaudo puntuale di un requisito già accettato, senza ripetere upgrade, altri ruoli o tutte le transizioni."
+      },
+      {
+        "id": "QA-AUT-07452-NATIVE-SAVE-TARGET-PUBLISHED",
+        "requirement_ids": [
+          "AUT-05",
+          "CORE-07"
+        ],
+        "title": "Ricollaudo di Save Target per un corso pubblicato",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_ASSOCIATIONS.md",
+        "evidence_note": "Su Joomla 6.2.2 con JD Learn 0.74.52-dev, installata la lingua italiana dal gestore Joomla, pubblicato it-IT come lingua dei contenuti e abilitati il filtro lingua e le associazioni. Nei corsi JD Learn erano presenti un corso pubblicato en-GB e uno it-IT. In Multilingual Associations, aperto il corso inglese come Reference e scelto il corso italiano pubblicato come Target. Cambiata solo la descrizione breve nel pannello italiano; Save Target ha mostrato “Course saved.”. Dopo la riapertura, il selettore puntava allo stesso Target, la descrizione italiana aggiornata persisteva e quella inglese restava invariata. Il precedente errore #1558 non si è ripresentato. Non sono stati verificati cambio lingua dei menu, associazioni di categorie, varianti di accesso o indipendenza delle iscrizioni e dei progressi."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.52-dev",
-    "createdAt": "2026-12-14T06:52:18Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49229646171/artifacts/16725145856"
+    "createdAt": "2026-12-14T07:25:21Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49234135833/artifacts/16726976022"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

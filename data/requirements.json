@@ -92,10 +92,10 @@
     "area": "AUT",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Fallita",
+    "manual": "Parziale",
     "prs": "15;192;1550;1605",
     "todo": "Nessuno nel modello di traduzioni con iscrizioni separate.",
-    "tests": "AC-20/48: l’editor Joomla ora apre i due corsi e Save Reference conserva l’associazione con link frontend funzionante. Il precedente esito negativo di Save Target (#1558) resta registrato. Retest manuale da ripetere su 0.74.51-dev (#1605), verificando descrizione persistente, iscrizione e avanzamento invariati. Restano categorie associate, combinazioni di visibilità, destinazioni non applicabili e collaudo integrale delle iscrizioni/progressi separati.",
+    "tests": "AC-20/48: Save Reference già verificato; Save Target sul corso pubblicato ora superato in Joomla (#1558), con descrizione e associazione persistenti, Reference invariato. Restano categorie, menu multilingua, combinazioni di visibilità, destinazioni non applicabili e iscrizioni/progressi separati.",
     "criteria": "Lingue.  Interfaccia traducibile e contenuti con lingua assegnata. Nella prima versione le traduzioni dei corsi hanno iscrizioni distinte; la condivisione dei progressi tra traduzioni è un'opzione futura da progettare"
   },
   {
@@ -876,7 +876,7 @@
     "manual": "Parziale",
     "prs": "223;224;1037;1067;1323",
     "todo": "Nessuno nel perimetro software del requisito CORE; CI candidata e collaudo restano assi separati.",
-    "tests": "Eseguire e registrare AC-20/AC-48 in Joomla, inclusi ricerca titolo/ID, combinazioni multi-lingua e conservazione di versioni/iscrizioni/progressi. Restano categorie associate, combinazioni di visibilità e destinazioni non applicabili, e conservazione di versioni, iscrizioni e progressi con studenti già iscritti. L’editor affiancato nativo dei corsi pubblicati resta tracciato in #1493.",
+    "tests": "AC-20/48: Save Target su corso pubblicato superato in Joomla. Restano ricerca titolo/ID, categorie associate, combinazioni di visibilità, destinazioni non applicabili, menu e conservazione di versioni, iscrizioni e progressi.",
     "criteria": "Multilingua e associazioni; Lingua dei contenuti, filtro lingua e associazioni fra traduzioni di corsi/categorie secondo i contesti supportati; rispetto delle voci menu multilingua"
   },
   {
