@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-14T11:02:22.289045+00:00",
+  "generatedAt": "2026-12-14T11:13:49.652530+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "07631f7c354c6a15981c01805661ce5e2237541a",
+  "sourceCommit": "35f8e13e4985ada0f3ba1e3d2aceca1d3987d6c2",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 59.83,
@@ -171,6 +171,26 @@
     "p1": 0
   },
   "prs": [
+    {
+      "number": 1620,
+      "title": "docs(qa): registra separazione delle identità e rigenerazione PDF",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1620",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-14T11:13:29Z",
+      "mergedAt": "2026-12-14T11:13:27Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "0cd676d6e914e81bd6a49d7e4bfc329a3672967a",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49271531479"
+      }
+    },
     {
       "number": 1619,
       "title": "docs(qa): registra storico di quiz e attestati",
@@ -445,9 +465,9 @@
       "milestone": "1.0.0",
       "headSha": "8e74dbc764e6fc2a9c7653caffc8eec33cc888d0",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49182968271"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1745,26 +1765,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1511,
-      "title": "docs: registra il collaudo integrale del catalogo CAT-01",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1511",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-12T20:33:21Z",
-      "mergedAt": "2026-12-12T20:33:19Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "87d878603ab904f8c42860571785b1608adb7b56",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1777,7 +1777,7 @@
         "bug",
         "P2"
       ],
-      "updated": "2026-12-14T06:09:05Z",
+      "updated": "2026-12-14T11:05:51Z",
       "milestone": "1.0.0"
     },
     {
@@ -1789,7 +1789,7 @@
         "bug",
         "P2"
       ],
-      "updated": "2026-12-14T06:06:05Z",
+      "updated": "2026-12-14T11:05:37Z",
       "milestone": "1.0.0"
     },
     {
@@ -8264,13 +8264,49 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_SNAPSHOTS.md#cfg-02-tentativi-e-attestati",
         "evidence_note": "Il tentativo V3 conserva esito/risposta/soglia/timer dopo una revisione della banca e la V4 con nuove regole. V5 completa e genera un PDF di una pagina; il modello globale cambia ma il PDF rimane identico byte per byte dopo il riscarico. Titolo ripristinato. Upgrade pacchetto non verificato per questo insieme."
+      },
+      {
+        "id": "QA-LIFE-07452-RECREATED-ACCOUNT",
+        "requirement_ids": [
+          "LIFE-03"
+        ],
+        "title": "Riuso dei recapiti senza passaggio dello storico",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_LIFECYCLE_PDF.md#life-03-riuso-dei-recapiti-senza-passaggio-dello-storico",
+        "evidence_note": "Account sintetico V2 al 50% rimosso; nuovo ID Joomla con lo stesso nome utente e la stessa email parte senza attestati e da 0% dopo nuova iscrizione V5. Storico V2 al 50% separato nel registro. Non attesta Joomla Privacy."
+      },
+      {
+        "id": "QA-CFG-07452-REGENERATE-HISTORICAL-SNAPSHOT",
+        "requirement_ids": [
+          "CFG-02"
+        ],
+        "title": "Rigenerazione dell'attestato da dati storici",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_LIFECYCLE_PDF.md#cfg-02-rigenerazione-sotto-un-modello-globale-diverso",
+        "evidence_note": "Modificato e ripristinato il titolo globale. Regenerate certificate PDF mantiene i dati certificati, il titolo originale e lo stesso SHA-256 dell'emissione; evento admin_regenerate presente. Nessun aggiornamento del pacchetto."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.52-dev",
-    "createdAt": "2026-12-14T10:57:37Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49268901525/artifacts/16742193703"
+    "createdAt": "2026-12-14T11:10:22Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49271531479/artifacts/16742133814"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
