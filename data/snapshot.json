@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-14T06:37:38.189143+00:00",
+  "generatedAt": "2026-12-14T06:54:18.634119+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "af15763b7ac149d480ce281105df245ece7b86c7",
+  "sourceCommit": "c3f8ed3db3e909fe82a1716b4ca42a96b18adf49",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 58.55,
@@ -171,6 +171,26 @@
     "p1": 0
   },
   "prs": [
+    {
+      "number": 1611,
+      "title": "Registra ricollaudi di persistenza e archiviazione dei percorsi",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1611",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-14T06:53:58Z",
+      "mergedAt": "2026-12-14T06:53:56Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "951e4bc665f9724a5b752b6d4d2f518651445baa",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49229646171"
+      }
+    },
     {
       "number": 1610,
       "title": "Registra il secondo lotto di ricollaudi su 0.74.52-dev",
@@ -1740,26 +1760,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "655f8eaedbfe2e2193a6523afb88d7aee1c9211e",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1492,
-      "title": "Registra collaudi Scheduler, editor Joomla e guida contestuale",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1492",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-12T16:56:20Z",
-      "mergedAt": "2026-12-12T16:56:18Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "80584ee0c0da2d2b7985b9c3f9157fee6a93aee2",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -7975,13 +7975,49 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_LOT2.md#ui-16-preferenze-dalla-voce-nativa-e-riscontro-di-validazione",
         "evidence_note": "Come discente Registered con voce di menu JD Learn preferences: titolo H1 personalizzato; label della checkbox e separazione esplicita fra messaggi opzionali e operativi. Space seleziona e deseleziona. Con campo non selezionato, richiesta bloccata dal controllo nativo, focus sul checkbox e URL invariato. Nessuna prova del consenso positivo per il vincolo di coda/posta disattivate. Il titolo della scheda non usa l'impostazione Browser Page Title se distinta dal Page Heading: registrato in #1609, valori verificati anche dopo riapertura backend."
+      },
+      {
+        "id": "QA-STU-07452-PATHWAY-PROGRESS-FRESH-LOGIN",
+        "requirement_ids": [
+          "STU-03"
+        ],
+        "title": "Progressi del percorso dopo una nuova autenticazione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_LOT3.md#progressi-del-percorso-dopo-una-nuova-autenticazione",
+        "evidence_note": "Su Cassiopeia, il discente sintetico vede il primo corso completato al 100% e il secondo non iscritto. Dopo il logout, la scheda pubblica resta consultabile ma non mostra il progresso personale. Accedendo di nuovo come lo stesso discente, tornano lo stato completato e il 100% per il primo corso; il secondo resta non iscritto. La prova copre due sessioni nello stesso browser, non la ripresa da dispositivo diverso, conflitti, retry o salvataggi non riusciti."
+      },
+      {
+        "id": "QA-LCM-07452-PATHWAY-ARCHIVE-REPUBLISH",
+        "requirement_ids": [
+          "LCM-03"
+        ],
+        "title": "Archiviazione e ripubblicazione del percorso senza effetti sul catalogo corsi",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_LOT3.md#archiviazione-e-ripubblicazione-del-percorso-senza-effetti-sul-catalogo-corsi",
+        "evidence_note": "Archiviato dall’editor un percorso pubblico contenente due corsi pubblicati. Il backend mostra Archived; la voce menu frontend non elenca più il percorso, ma entrambi i corsi restano nel proprio catalogo. Ripubblicando il percorso riappare la scheda con entrambi i corsi nell’ordine originario. Ricollaudo puntuale di un requisito già accettato, senza ripetere upgrade, altri ruoli o tutte le transizioni."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.52-dev",
-    "createdAt": "2026-12-14T06:21:49Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49225566660/artifacts/16722852582"
+    "createdAt": "2026-12-14T06:52:18Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49229646171/artifacts/16725145856"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
