@@ -271,7 +271,7 @@
     "manual": "Parziale",
     "prs": "136;187;484;486;1171;1276",
     "todo": "Nessuno nel perimetro software 1.0.0; verifiche automatiche e collaudo manuale distinti.",
-    "tests": "AC-02/60: collaudare account, livello, lingua, parent, prerequisiti, finestra, anteprima Testo/Documento e assenza di effetti. Vedere docs/QA_TESTBOOK.md. Nessun esito manuale attribuito.",
+    "tests": "AC-02/60: verificati anteprima Documento, file pubblico e nessuna iscrizione da ospite, 401 sul download privato e 0% dopo il solo download in aula. Restano combinazioni di account, lingua, parent, prerequisiti, finestre e altri scenari.",
     "criteria": "Precedenza.  Per fruire di una lezione servono account abilitato, corso/versione disponibile, visibilità autorizzata, iscrizione valida quando richiesta e prerequisiti soddisfatti. Un'anteprima pubblica costituisce un'eccezione esplicita per la sola consultazione; non produce attestati anonimi"
   },
   {
@@ -2064,7 +2064,7 @@
     "manual": "Parziale",
     "prs": "86;136;202;465;1272;1273",
     "todo": "Nessuno nel perimetro software 1.0.0; verifiche automatiche e collaudo ambientale sono distinti.",
-    "tests": "AC-101: collaudare ruoli, revoca catalogo/livello di accesso, prerequisiti e scambio ID tra ambiti anche con HEAD/Range. Vedere docs/QA_TESTBOOK.md. Nessun esito manuale attribuito.",
+    "tests": "AC-101: riscontro positivo del solo TXT riservato da titolare, 401 da ospite, anteprima pubblica separata. #1649 riguarda la CTA con consegna PHP disattivata. Restano ruoli, revoca catalogo/livello, prerequisiti, HEAD/Range e storage.",
     "criteria": "Controlli di accesso.  Materiali generali subordinati al corso/versione, account, livello Joomla e iscrizione attiva; materiali della lezione anche alla sua disponibilita e ai prerequisiti. Pubblicabilita in anteprima soltanto esplicita, senza apertura implicita della libreria. Download rivalida ogni volta l'oggetto proprietario; nessun accesso mediante ID manipolato o path dal client"
   },
   {

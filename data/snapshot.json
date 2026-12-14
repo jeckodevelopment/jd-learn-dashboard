@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-14T16:25:45.574377+00:00",
+  "generatedAt": "2026-12-14T16:34:38.223581+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "139be6886bbbfbbbcf6fea52808f617dcf083e16",
+  "sourceCommit": "a49c5ae740f7b57ee57d081cf8dc38ab873b7dfc",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 62.82,
@@ -165,8 +165,8 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 1,
-    "issuesOpen": 13,
+    "prOpen": 0,
+    "issuesOpen": 14,
     "p0": 0,
     "p1": 1
   },
@@ -175,17 +175,20 @@
       "number": 1650,
       "title": "Collaudo Joomla: anteprime e byte dei materiali per versione",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1650",
-      "status": "open",
+      "status": "merged",
       "draft": false,
-      "updated": "2026-12-14T16:25:36Z",
-      "mergedAt": null,
-      "labels": [],
-      "milestone": null,
+      "updated": "2026-12-14T16:34:13Z",
+      "mergedAt": "2026-12-14T16:34:10Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
       "headSha": "551845770b9f7fe1ed5d8bbcffd2ff188504927e",
       "ci": {
-        "status": "queued",
-        "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49334575507"
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49334576588"
       }
     },
     {
@@ -1765,29 +1768,21 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1539,
-      "title": "docs(audit): separa sviluppo implementativo e gate di accettazione 1.0.0",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1539",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-13T00:56:11Z",
-      "mergedAt": "2026-12-13T00:56:09Z",
-      "labels": [
-        "documentation",
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "ce40528c2301a8f3e8e88683a9e7d270d801ef6a",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1651,
+      "title": "I miei corsi non mostra una richiesta di iscrizione in attesa di approvazione",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1651",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-14T16:32:52Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1649,
       "title": "L’anteprima pubblica mostra un link di download che restituisce 503 con la consegna PHP disattivata",
@@ -9664,13 +9659,73 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_EVENING_HISTORY_ACCESS.md",
         "evidence_note": "Dopo rinomina della definizione nativa, il valore B del corso è salvato e poi ripristinato ad A da Versions. Titolo della definizione resta il nuovo; campo Special immutato; registro V1 100%, V2 100% e V2 0%. Non osservati i byte degli snapshot dei campi. Recupero strutturale distinto: V1 copiata in V3 bozza, V2 rimane pubblicata con due lezioni, discente V1 ancora 100%."
+      },
+      {
+        "id": "QA-MAT-07452-EVENING-GUEST-AND-EXPLICIT-DOCUMENT",
+        "requirement_ids": [
+          "MAT-04",
+          "MAT-07",
+          "ISC-04",
+          "UI-12",
+          "AUT-03"
+        ],
+        "title": "Anteprime, download privato e completamento esplicito",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_EVENING_DOCUMENT_MATERIALS.md",
+        "evidence_note": "Preflight blocca anteprima Documento finché non abilitata la regola di versione. Ospite scarica il solo TXT pubblico con SHA invariato, vede introduzione non file privato, e sul normale link privato riceve 401. Nuovo Registered V3 scarica il TXT privato, rimane a 0% dopo reload; comando esplicito porta a 50%."
+      },
+      {
+        "id": "QA-MAT-07452-EVENING-DELIVERY-DISABLED-CTA",
+        "requirement_ids": [
+          "MAT-04",
+          "UI-12"
+        ],
+        "title": "Anteprima offerta con consegna PHP non attiva",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_EVENING_DOCUMENT_MATERIALS.md",
+        "evidence_note": "Con la consegna PHP disattivata come da default, la scheda pubblica espone il link che rimanda a 503. Configurando PHP delivery il file si scarica. Segnalata #1649; il diniego a backend disattivato resta corretto."
+      },
+      {
+        "id": "QA-MAT-07452-EVENING-REPLACEMENT-BY-ASSIGNED-VERSION",
+        "requirement_ids": [
+          "MAT-06",
+          "MAT-07"
+        ],
+        "title": "SHA dei due file dopo sostituzione versionata",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_EVENING_DOCUMENT_MATERIALS.md",
+        "evidence_note": "V4 sostituisce la copia riservata: la nuova iscrizione V4 ottiene SHA diverso e rimane a 0% dopo download, mentre V3 riscarica l’identico file originale e conserva 50%. Registro preservato e consegna PHP riportata a No. Nessuna prova fisica/backup/upgrade."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.52-dev",
-    "createdAt": "2026-12-14T16:24:16Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49332739188/artifacts/16781200804"
+    "createdAt": "2026-12-14T16:34:00Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49334576588/artifacts/16780162976"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
