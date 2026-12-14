@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-14T07:27:22.930578+00:00",
+  "generatedAt": "2026-12-14T07:59:40.759942+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "67f8beef982ced521300ee97450d16d309816205",
+  "sourceCommit": "2b22a1af27cdc1ca7311291213747c6fca77dd4b",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 58.55,
   "manualAcceptance": {
     "requirements_with_recorded_result": 137,
     "requirements_not_run": 97,
-    "requirements_partial": 77,
-    "requirements_passed": 60,
+    "requirements_partial": 76,
+    "requirements_passed": 61,
     "requirements_failed": 0,
     "coverage_percent": 58.55,
-    "fully_accepted_percent": 25.64
+    "fully_accepted_percent": 26.07
   },
   "macroareas": [
     {
@@ -43,7 +43,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 80.0,
-      "manual_fully_accepted_percent": 35.0,
+      "manual_fully_accepted_percent": 40.0,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -171,6 +171,26 @@
     "p1": 0
   },
   "prs": [
+    {
+      "number": 1613,
+      "title": "docs(qa): accetta le traduzioni multilingua dei corsi",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1613",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-14T07:59:09Z",
+      "mergedAt": "2026-12-14T07:59:08Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "0b06622d3602bb0195e5d036a662c2f780952318",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49238654683"
+      }
+    },
     {
       "number": 1612,
       "title": "Registra il ricollaudo di Save Target sui corsi pubblicati",
@@ -1740,26 +1760,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "bbbc9d3ee24be631cbab2233831d3dbdb0613fe5",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1497,
-      "title": "Accetta CERT-01, SCR-05 ed EDGE-03 dai collaudi Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1497",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-12T17:36:11Z",
-      "mergedAt": "2026-12-12T17:36:09Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "0c05ab706d27e972407c1441cbe3b1c9bc2dbd14",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -8030,13 +8030,49 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_ASSOCIATIONS.md",
         "evidence_note": "Su Joomla 6.2.2 con JD Learn 0.74.52-dev, installata la lingua italiana dal gestore Joomla, pubblicato it-IT come lingua dei contenuti e abilitati il filtro lingua e le associazioni. Nei corsi JD Learn erano presenti un corso pubblicato en-GB e uno it-IT. In Multilingual Associations, aperto il corso inglese come Reference e scelto il corso italiano pubblicato come Target. Cambiata solo la descrizione breve nel pannello italiano; Save Target ha mostrato “Course saved.”. Dopo la riapertura, il selettore puntava allo stesso Target, la descrizione italiana aggiornata persisteva e quella inglese restava invariata. Il precedente errore #1558 non si è ripresentato. Non sono stati verificati cambio lingua dei menu, associazioni di categorie, varianti di accesso o indipendenza delle iscrizioni e dei progressi."
+      },
+      {
+        "id": "QA-AUT-07452-INDEPENDENT-LANGUAGE-COURSES",
+        "requirement_ids": [
+          "AUT-05"
+        ],
+        "title": "Traduzioni native e iscrizioni indipendenti",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_MULTILINGUAL.md#aut-05-traduzioni-dei-corsi-con-iscrizioni-indipendenti",
+        "evidence_note": "AC-20 e AC-48: corsi pubblicati en-GB e it-IT con interfaccia e contenuti nelle rispettive lingue; Save Target e associazione reciproca da backend; selettore Joomla EN → IT → EN con voci dedicate. Il registro EN ha il discente attivo al 100%, il registro IT è vuoto: nessuna iscrizione o progresso copiato."
+      },
+      {
+        "id": "QA-CORE-07452-COURSE-LANGUAGE-MENU-ROUTES",
+        "requirement_ids": [
+          "CORE-07"
+        ],
+        "title": "Cambio lingua su due menu corso dedicati",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_MULTILINGUAL.md#core-07-menu-delle-schede-corso-nelle-due-lingue",
+        "evidence_note": "Coppia di menu Course details su due lingue con home distinte e Language Switcher core: EN → IT → EN con alias e ID corso corretti; SEF con index.php. Non conclude le varianti delle categorie o di visibilità."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.52-dev",
-    "createdAt": "2026-12-14T07:25:21Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49234135833/artifacts/16726976022"
+    "createdAt": "2026-12-14T07:56:25Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49238654683/artifacts/16729205154"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
