@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-14T17:27:00.220298+00:00",
+  "generatedAt": "2026-12-14T17:35:51.776275+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "d1d05619d946c54b42d548c792ee252592cd4613",
+  "sourceCommit": "48484b7e6c736c0daf90a9409977d46b832faead",
   "progress": 100.0,
   "developmentProgress": 100.0,
-  "manualAcceptanceProgress": 64.1,
+  "manualAcceptanceProgress": 64.53,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 150,
-    "requirements_not_run": 84,
-    "requirements_partial": 84,
+    "requirements_with_recorded_result": 151,
+    "requirements_not_run": 83,
+    "requirements_partial": 85,
     "requirements_passed": 66,
     "requirements_failed": 0,
-    "coverage_percent": 64.1,
+    "coverage_percent": 64.53,
     "fully_accepted_percent": 28.21
   },
   "macroareas": [
@@ -26,7 +26,7 @@
       "software_missing_criteria": 0,
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
-      "manual_acceptance_coverage_percent": 81.4,
+      "manual_acceptance_coverage_percent": 83.72,
       "manual_fully_accepted_percent": 51.16,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
@@ -171,6 +171,26 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1662,
+      "title": "Collaudo Joomla: checkout del docente e cinque viste a 390 px",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1662",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-14T17:35:24Z",
+      "mergedAt": "2026-12-14T17:35:21Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "83209969f59ef13330194748711b7ccd311048db",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49347976246"
+      }
+    },
     {
       "number": 1660,
       "title": "Collaudo Joomla: copia del corso, apertura programmata e anteprima annuncio",
@@ -446,9 +466,9 @@
       "milestone": "1.0.0",
       "headSha": "8d47f74547288299d9e3939170cebbfd22813d66",
       "ci": {
-        "status": "completed",
-        "conclusion": "cancelled",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49299052186"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1743,26 +1763,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "cafaa7abf889e673e601db7b38257bc3f876fc7b",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1547,
-      "title": "docs(qa): registra la chiusura della sessione di collaudo",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1547",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-13T01:58:33Z",
-      "mergedAt": "2026-12-13T01:58:31Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "7542159c5fb22fd202e26b52489038832a013af0",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -10174,13 +10174,71 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_EVENING_COPY_WINDOW_ANNOUNCEMENT.md",
         "evidence_note": "Con corso interamente pubblico, soggetto corretto e zero destinatari ma quattro token letterali nel corpo HTML. Outbox 0, nessun invio, registro separato dal template SMTP. #1659."
+      },
+      {
+        "id": "QA-CORE-07452-EVENING-TEACHER-REAL-CHECKOUT",
+        "requirement_ids": [
+          "CORE-16",
+          "UI-24"
+        ],
+        "title": "Checkout con amministratore e docente titolare",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_EVENING_TEACHER_CHECKOUT_RESPONSIVE.md",
+        "evidence_note": "Il salvataggio del secondo editor è rifiutato, biografia immutata. Dopo rilascio del primo editor, il titolare salva e ripristina. Gruppo e permessi temporanei rimossi."
+      },
+      {
+        "id": "QA-UI-07452-EVENING-TEACHER-LOCK-EDITOR-STILL-OPEN",
+        "requirement_ids": [
+          "CORE-16",
+          "UI-24"
+        ],
+        "title": "Editor docente ancora attivo dopo checkout negato",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_EVENING_TEACHER_CHECKOUT_RESPONSIVE.md",
+        "evidence_note": "Il checkout fallisce ma mostra Save attivo e campi modificabili. Il salvataggio resta bloccato; #1661."
+      },
+      {
+        "id": "QA-UI-07452-EVENING-NARROW-FOUR-VIEWS",
+        "requirement_ids": [
+          "UI-27",
+          "UI-11",
+          "STU-02"
+        ],
+        "title": "Cinque viste Cassiopeia in frame reale a 390 px",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_EVENING_TEACHER_CHECKOUT_RESPONSIVE.md",
+        "evidence_note": "Catalogo, scheda corso, My courses, aula e quiz: scrollWidth 375 identico al clientWidth. Curriculum da tastiera con aria-expanded false→true; quiz con timer/scadenza, salvataggio, conferma e Passed 2/2. Wrapper ritirato."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.52-dev",
-    "createdAt": "2026-12-14T17:22:31Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49345447468/artifacts/16785513719"
+    "createdAt": "2026-12-14T17:34:08Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49347976246/artifacts/16789258181"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

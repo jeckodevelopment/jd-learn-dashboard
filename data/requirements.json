@@ -975,7 +975,7 @@
     "manual": "Parziale",
     "prs": "183;192;1083;1084;1091;1102;1103;1113;1162;1590;1606",
     "todo": "Nessuno; il requisito è coperto da implementazione e regressioni automatiche per corsi, docenti e percorsi.",
-    "tests": "Verificati ripristino biografia docente, confronto tra due revisioni di percorso, ripristino di titolo e ordine con due corsi e progresso conservato. Restano ruoli, check-in concorrente, modifica strutturale e conservazione dei risultati storici in tutti i casi.",
+    "tests": "Verificati ripristino biografia docente, confronto tra due revisioni di percorso, ripristino di titolo e ordine con due corsi e progresso conservato. Restano ruoli, check-in concorrente, modifica strutturale e conservazione dei risultati storici in tutti i casi. Verificato blocco effettivo con due editor sul docente; il frontend presenta comunque Save attivo (#1661).",
     "criteria": "Content History e blocco modifica;  Storico editoriale Joomla su corsi, profili docente e altre entità editoriali supportate, con confronto e ripristino autorizzati e check-in/check-out contro sovrascritture concorrenti. Un corso pubblicato rimane modificabile con i normali comandi. Il ripristino editoriale conserva stato, versione didattica attiva, iscrizioni e risultati; il recupero di una struttura didattica differente prepara una nuova versione di lavoro, senza mutare la versione assegnata agli iscritti."
   },
   {
@@ -2952,10 +2952,10 @@
     "area": "UI",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "1322",
     "todo": "Nessuno nel perimetro software approvato del candidato; CI richiesta prima del merge.",
-    "tests": "Eseguire AC-154 e registrare esito Joomla separatamente.",
+    "tests": "Cinque viste Cassiopeia misurate a 390 px e parte della navigazione da tastiera. Restano altri layout, zoom, contrasto, testo lungo, lingua, viewport e lettori di schermo.",
     "criteria": "Responsive, accessibilità e regressioni. Layout adattivi al contenitore e viewport stretti senza overflow; contenuti lunghi e stati minimi. Focus, tastiera, semantica, contrasto e stati non affidati al solo colore. Compatibilità Cassiopeia, template indipendente, override e stile essenziale. Gate automatici di regressione UI e fixture per 17 viste e layout alternativo; manuale distinto."
   }
 ]
