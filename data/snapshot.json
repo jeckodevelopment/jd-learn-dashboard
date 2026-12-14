@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-14T15:48:02.229478+00:00",
+  "generatedAt": "2026-12-14T16:01:05.843383+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "6e67840264b983e7111cbf23b69a76f8e9942850",
+  "sourceCommit": "44cff098c4218fca3103732ba2a9848c73a50cc1",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 62.39,
@@ -171,6 +171,26 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1645,
+      "title": "Collaudo Joomla: precedenza timer e chiusura del quiz",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1645",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-14T16:00:32Z",
+      "mergedAt": "2026-12-14T16:00:29Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "c138f90949feecdbc922895ede27bd9bb4a8c813",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49327199077"
+      }
+    },
     {
       "number": 1643,
       "title": "docs: collaudo quiz a tempo, categorie e storico",
@@ -446,9 +466,9 @@
       "milestone": "1.0.0",
       "headSha": "2f74ecee20d1eaaedf59796364dba9e32ce28fb4",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49277824721"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1743,26 +1763,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "80d1540905d293ae7917f9cf095ead873656696d",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1535,
-      "title": "docs(qa): registra la scadenza quiz con Joomla Scheduler",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1535",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-13T00:28:30Z",
-      "mergedAt": "2026-12-13T00:28:28Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "3a35717e840b3b76359ca27f4d3653ad3c5066cf",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -9453,13 +9453,51 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_EVENING_TIMED_QUIZ.md",
         "evidence_note": "0% con prerequisito e link, 50% dopo orientamento; 1/2 insufficiente, 1/2 dopo scadenza con sola risposta salvata, 2/2 all’ultimo tentativo e 100% in aula. Niente troncamento o override individuali."
+      },
+      {
+        "id": "QA-STA-07452-EVENING-FUTURE-AND-CURRENT-EXTENSIONS",
+        "requirement_ids": [
+          "STA-02",
+          "CFG-01"
+        ],
+        "title": "Tempo individuale futuro e proroga del tentativo corrente",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_EVENING_QUIZ_DEADLINES.md",
+        "evidence_note": "Su V1, fuori dal tentativo il tempo va da 60 a 120 secondi e torna a 60 senza alterare deadline dei tentativi già aperti. Proroga puntuale +60 secondi registrata con motivazione; consegna 2/2 oltre deadline originaria. Etichetta dell’anteprima tracciata in #1644."
+      },
+      {
+        "id": "QA-STA-07452-EVENING-LESSON-CUTOFF",
+        "requirement_ids": [
+          "STA-02",
+          "STA-03"
+        ],
+        "title": "Finestra quiz: blocco preventivo e consegna oltre il termine",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_EVENING_QUIZ_DEADLINES.md",
+        "evidence_note": "In V2 il quiz di 600 s non parte con 274 s disponibili (0/3) e informa che non tronca. In V3 il tentativo a tempo conserva le risposte e si consegna dopo la chiusura della sola lezione grazie a una proroga motivata di 300 s; pass 2/2, nessun nuovo avvio (2/3). Precedenti assegnazioni intatte."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.52-dev",
-    "createdAt": "2026-12-14T15:44:35Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49324138205/artifacts/16771949848"
+    "createdAt": "2026-12-14T15:59:49Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49327199077/artifacts/16776131907"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
