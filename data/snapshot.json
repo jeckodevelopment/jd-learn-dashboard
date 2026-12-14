@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-14T22:31:47.966766+00:00",
+  "generatedAt": "2026-12-14T22:40:49.382358+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "4dbd9a20867bc37787b33601dd7bf56bcda0c522",
+  "sourceCommit": "2ff77a19f6b49df02b5aa6dee77f03636fa588f3",
   "progress": 100.0,
   "developmentProgress": 100.0,
-  "manualAcceptanceProgress": 69.23,
+  "manualAcceptanceProgress": 69.66,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 162,
-    "requirements_not_run": 72,
+    "requirements_with_recorded_result": 163,
+    "requirements_not_run": 71,
     "requirements_partial": 90,
-    "requirements_passed": 72,
+    "requirements_passed": 73,
     "requirements_failed": 0,
-    "coverage_percent": 69.23,
-    "fully_accepted_percent": 30.77
+    "coverage_percent": 69.66,
+    "fully_accepted_percent": 31.2
   },
   "macroareas": [
     {
@@ -42,8 +42,8 @@
       "software_missing_criteria": 0,
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
-      "manual_acceptance_coverage_percent": 90.0,
-      "manual_fully_accepted_percent": 55.0,
+      "manual_acceptance_coverage_percent": 95.0,
+      "manual_fully_accepted_percent": 60.0,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -165,12 +165,52 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 0,
+    "prOpen": 1,
     "issuesOpen": 23,
     "p0": 0,
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1686,
+      "title": "docs(qa): registra l’accettazione Joomla PRI-01",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1686",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-12-14T22:40:42Z",
+      "mergedAt": null,
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "9cc10da478b6958e3e9730163ba2ff00d3449fe1",
+      "ci": {
+        "status": "queued",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49411229139"
+      }
+    },
+    {
+      "number": 1685,
+      "title": "docs(qa): registra l’accettazione Joomla LIFE-03",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1685",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-14T22:40:31Z",
+      "mergedAt": "2026-12-14T22:40:28Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "0a0c8962207d3aff0e31eae585c5cf1f9095ad67",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49409597544"
+      }
+    },
     {
       "number": 1684,
       "title": "docs(qa): registra l’accettazione Joomla LIFE-02",
@@ -426,9 +466,9 @@
       "milestone": "1.0.0",
       "headSha": "27116796cd309ae9c231b7e1fe222cf2db89d2f6",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49362723644"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -446,9 +486,9 @@
       "milestone": "1.0.0",
       "headSha": "5aa5f9cd4564033454f37a9d56415cecafd309e9",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49359252247"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1743,26 +1783,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "b7655c42248cff8b41c94d7c5c983ecb6112696e",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1570,
-      "title": "docs(qa): accettazione DOC-07 e CERT-02 su Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1570",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-13T16:15:39Z",
-      "mergedAt": "2026-12-13T16:15:36Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "c88113ec0053f2a75fda259d22f1931092fa7643",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -11017,13 +11037,49 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_TEACHER_RETENTION_ACCEPTANCE.md",
         "evidence_note": "AC-54/121/125 nel perimetro LIFE-02: categoria nativa con ricollocazione esplicita e ACL, profilo docente e ritiro senza perdita di storico, PDF rigenerato byte per byte identico. Il totale AC-125 resta distinto."
+      },
+      {
+        "id": "QA-LIFE-07452-IDENTITY-TRANSITIONS-ACCEPTANCE",
+        "requirement_ids": [
+          "LIFE-03"
+        ],
+        "title": "Transizioni core, identità Joomla e storico conservato",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_LIFECYCLE_PRIVACY_ACCEPTANCE.md",
+        "evidence_note": "AC-54: copertura cumulativa delle transizioni, ulteriore conferma di pubblicazione obsoleta respinta con tre iscrizioni V1 immutate, identità dissociata tramite modello Privacy Joomla e nuovo account senza storico."
+      },
+      {
+        "id": "QA-LIFE-07452-NATIVE-PRIVACY-REMOVAL",
+        "requirement_ids": [
+          "LIFE-09"
+        ],
+        "title": "Dissociazione e ritenzione nel modello Privacy Joomla",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_LIFECYCLE_PRIVACY_ACCEPTANCE.md",
+        "evidence_note": "AC-63: richiesta non confermata e attestato sottoposto a conservazione rifiutati; rimozione confermata conserva punteggio e dissocia identità; oggetti SMTP/job/backup non collaudati."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.52-dev",
-    "createdAt": "2026-12-14T22:30:08Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49408015694/artifacts/16816017701"
+    "createdAt": "2026-12-14T22:38:35Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49409597544/artifacts/16818006580"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
