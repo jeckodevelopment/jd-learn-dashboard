@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-14T17:05:41.463687+00:00",
+  "generatedAt": "2026-12-14T17:15:32.499971+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "fd1fc646306dea3c03f8f505abc3765b26ec3011",
+  "sourceCommit": "7094c1f15bfb951af98a8877c19fdcadf45794bc",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 64.1,
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 16,
+    "issuesOpen": 18,
     "p0": 0,
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1657,
+      "title": "Collaudo Joomla: sequenze, versioni assegnate e Smart Search",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1657",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-14T17:15:00Z",
+      "mergedAt": "2026-12-14T17:14:58Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "15fabc5b76c209e8da634e0a2cf730d10bf8a66f",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49343373760"
+      }
+    },
     {
       "number": 1655,
       "title": "Collaudo Joomla: configurazioni rimosse e blocco del discente",
@@ -446,9 +466,9 @@
       "milestone": "1.0.0",
       "headSha": "e08f98802066beb90774a74402110b7e779510a5",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49293278925"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1748,29 +1768,33 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1543,
-      "title": "docs(qa): registra anteprima quiz e confronto superato",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1543",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-13T01:32:33Z",
-      "mergedAt": "2026-12-13T01:32:30Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "3c6aaceeb226a3f4a38eae96b5a8dba16f7c8c89",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1659,
+      "title": "Anteprima annuncio corso: variabili letterali nel corpo HTML",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1659",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-14T17:12:44Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 1658,
+      "title": "Preflight: manca il motivo quando nessuna lezione obbligatoria è disponibile dal giorno 0",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1658",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-14T17:09:40Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1656,
       "title": "Aula: «Mark lesson as completed» resta attivo per una lezione testuale già completata",
@@ -9987,13 +10011,89 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_EVENING_INVALID_REFERENCES.md",
         "evidence_note": "Dopo il blocco Joomla la sessione preesistente non vede più la pagina personale (404); dopo sblocco e nuova autenticazione ritornano l’iscrizione annullata e il corso al 100% con Review."
+      },
+      {
+        "id": "QA-STU-07452-EVENING-GUIDED-REQUIRED-OPTIONAL",
+        "requirement_ids": [
+          "STU-04",
+          "SCR-06",
+          "UI-11"
+        ],
+        "title": "Sequenza guidata e attività facoltativa",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_EVENING_GUIDED_SEQUENCE_FINDER.md",
+        "evidence_note": "Da Registered, B e C bloccate a 0% con link ad A. A sblocca entrambe al 50%; C completa il corso al 100% lasciando B non iniziata. Review e registro mantengono lo stato."
+      },
+      {
+        "id": "QA-UI-07452-EVENING-REVIEW-COMPLETED-ACTION",
+        "requirement_ids": [
+          "UI-11"
+        ],
+        "title": "Comando di completamento ancora attivo in Review",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_EVENING_GUIDED_SEQUENCE_FINDER.md",
+        "evidence_note": "Pulsante visibile e abilitato sulla lezione testuale già completata. Un secondo invio non cambia data o numero di iscrizioni; rilievo #1656, non errore 403."
+      },
+      {
+        "id": "QA-AUT-07452-EVENING-NAVIGATION-V2-SNAPSHOT",
+        "requirement_ids": [
+          "AUT-04",
+          "CFG-01",
+          "STU-04"
+        ],
+        "title": "Cambio da Sequential a Free nella nuova versione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_EVENING_GUIDED_SEQUENCE_FINDER.md",
+        "evidence_note": "V1 Completed 100% con data immutata; V2 Free consente B e C prima di A. B sola non dà credito; C porta V2 al 50%; registro mantiene due assegnazioni distinte."
+      },
+      {
+        "id": "QA-CORE-07452-EVENING-FINDER-ONE-COURSE-TWO-VERSIONS",
+        "requirement_ids": [
+          "CORE-14"
+        ],
+        "title": "Indice Finder: una scheda con due edizioni",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_EVENING_GUIDED_SEQUENCE_FINDER.md",
+        "evidence_note": "Una sola scheda quando la fruizione è Public con due edizioni; nessuna lezione indicizzata. Ritorno a Registered rimuove l’indice ma il catalogo conserva la scheda promozionale."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.52-dev",
-    "createdAt": "2026-12-14T17:03:50Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49341501167/artifacts/16784547928"
+    "createdAt": "2026-12-14T17:12:38Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49343373760/artifacts/16785582542"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
