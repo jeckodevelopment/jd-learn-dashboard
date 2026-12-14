@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-14T13:46:04.276666+00:00",
+  "generatedAt": "2026-12-14T13:58:29.261302+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "8d874a4220701284aef4fcdacec1ccc3b2d06f71",
+  "sourceCommit": "f718a0a9b95b338e7c47d8a3d096a8fa10c35acf",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 61.54,
@@ -171,6 +171,26 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1638,
+      "title": "docs: verbale finale sulle descrizioni e sui riferimenti DOM",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1638",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-14T13:57:59Z",
+      "mergedAt": "2026-12-14T13:57:56Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "1c6ca5a6b9b60b249fa94010e3d079de0978e1d5",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49300712906"
+      }
+    },
     {
       "number": 1636,
       "title": "docs: accettazione CORE-17 e collaudi template e Scheduler",
@@ -446,9 +466,9 @@
       "milestone": "1.0.0",
       "headSha": "25e5e8e66fd841e8661c1cd9e778abfd33883e64",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49268901525"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1748,26 +1768,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1528,
-      "title": "docs(qa): registra i materiali Joomla nelle bozze",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1528",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-12T23:29:17Z",
-      "mergedAt": "2026-12-12T23:29:15Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "3e25c4baaec61a54855996396195e43e6730dce4",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1780,7 +1780,7 @@
         "bug",
         "P2"
       ],
-      "updated": "2026-12-14T13:42:24Z",
+      "updated": "2026-12-14T13:47:43Z",
       "milestone": "1.0.0"
     },
     {
@@ -9138,13 +9138,67 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_PREFERENCES_TITLE.md",
         "evidence_note": "Browser Page Title e H1 persistono distinti nel menu, ma il frontend usa H1 anche come title su Cassiopeia e figlio. Consenso non attivato. #1609 ricollaudata."
+      },
+      {
+        "id": "QA-DOC-07452-QUESTION-OPTIONS-HELP-IT-EN",
+        "requirement_ids": [
+          "DOC-06"
+        ],
+        "title": "Guida bilingue della banca domande e di sei schede opzioni",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_DOC06_QUESTION_AND_OPTIONS.md",
+        "evidence_note": "Su Atum IT/EN verificati i suggerimenti per tipo/punti/risposte e spiegazione, più 17 controlli descritti per lingua in sei schede selezionate con Enter senza riferimenti mancanti. Nessuna domanda o opzione salvata; non copre tutti i ruoli, moduli o lettori di schermo."
+      },
+      {
+        "id": "QA-UI-07452-ADMIN-DOM-REFERENCE-KEYBOARD",
+        "requirement_ids": [
+          "UI-02"
+        ],
+        "title": "Riferimenti DOM e tastiera nelle viste di gestione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_ADMIN_DOM_REFERENCES.md",
+        "evidence_note": "47 riferimenti senza destinazioni mancanti in cinque viste; quattro senza ID duplicati. In Certificates i due menu colonne si aprono e chiudono singolarmente con Enter/Escape."
+      },
+      {
+        "id": "QA-UI-07452-DUPLICATED-CERTIFICATE-COLUMNLIST",
+        "requirement_ids": [
+          "UI-02"
+        ],
+        "title": "ID di menu colonne duplicato nella vista attestati",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_ADMIN_DOM_REFERENCES.md",
+        "evidence_note": "Nella stessa pagina gli elenchi colonne della tabella attestati e della sezione corsi completati senza attestato hanno ID columnList identico. Nessuna regressione funzionale osservata nel controllo da tastiera. #1637."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.52-dev",
-    "createdAt": "2026-12-14T13:44:01Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49299051792/artifacts/16758171587"
+    "createdAt": "2026-12-14T13:54:10Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49300712906/artifacts/16759957718"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
