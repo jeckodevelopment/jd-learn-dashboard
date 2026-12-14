@@ -763,10 +763,10 @@
     "area": "JOO",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "177;190;403;1258",
     "todo": "Nessuno nel perimetro implementativo JOO-02; eventuali difetti di collaudo saranno tracciati.",
-    "tests": "Eseguire AC-21; AC-32; AC-34 e FE12-04/05/08: tutte le viste con i template reali, viewport e zoom 200%, tastiera, accessibilità, IT/EN, ACL, override e moduli. La prova Chromium copre il catalogo in tre viewport con due template; non certifica tutte le personalizzazioni.",
+    "tests": "Due override indipendenti catalogo/aula in un figlio Cassiopeia, stile essenziale, focus e reinstall in-place verificati. Restano AC-21/32/34 e FE12-04/05/08: template indipendenti, tutte le viste, viewport, zoom, IT/EN e accessibilità estesa.",
     "criteria": "Frontend con layout sovrascrivibili, ID pubblici stabili e CSS circoscritto al componente, come specificato in 17.3. Funzionamento verificato con template standard e template personalizzato; palette, tipografia, spaziature e presentazione configurabili senza alterare le regole didattiche. Nessuna dipendenza obbligatoria da un template o marchio"
   },
   {
@@ -1316,7 +1316,7 @@
     "manual": "Parziale",
     "prs": "13;730;1275;1554;1604",
     "todo": "Nessuno nel perimetro software 1.0.0; CI candidata e collaudo manuale distinti.",
-    "tests": "AC-51: precedenza delle tre chiusure pubblicazione, erogazione e lezione; consegna del quiz a tempo oltre fine lezione e oltre fine pubblicazione; preservato il termine originale per un tentativo senza timer anche dopo estensione. Restano scadenze specifiche di iscrizione/edizione, combinazioni ulteriori e collaudo IT/EN e accessibilità completo.",
+    "tests": "AC-51: finestre lezione, pubblicazione ed erogazione; riscontrati no-troncamento di 180/300 s, nessun tentativo consumato, proroga +60 s e audit, regole/timer immutabili ai cambi futuri. Restano finestre individuali iscrizione/edizione, exact-boundary, ruoli e IT/mobile/lettore di schermo. #1644 per la sola etichetta.",
     "criteria": "Le finestre già applicate al tentativo sono congelate; proroghe individuali devono essere autorizzate e tracciate. Se un quiz ha una data finale di disponibilità, non consentire un avvio che dia meno tempo del limite previsto; modalità alternativa di troncamento a scadenza solo esplicita e mostrata prima di iniziare"
   },
   {

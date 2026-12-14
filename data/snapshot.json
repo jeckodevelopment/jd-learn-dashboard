@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-14T18:20:39.353739+00:00",
+  "generatedAt": "2026-12-14T18:38:12.426256+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "0fa52f96573bbf30254f55f98ba7c53dc2b73c40",
+  "sourceCommit": "ad534e91ec8d93e8b31e4ee618f20d450eb7faa1",
   "progress": 100.0,
   "developmentProgress": 100.0,
-  "manualAcceptanceProgress": 66.67,
+  "manualAcceptanceProgress": 67.09,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 156,
-    "requirements_not_run": 78,
-    "requirements_partial": 90,
+    "requirements_with_recorded_result": 157,
+    "requirements_not_run": 77,
+    "requirements_partial": 91,
     "requirements_passed": 66,
     "requirements_failed": 0,
-    "coverage_percent": 66.67,
+    "coverage_percent": 67.09,
     "fully_accepted_percent": 28.21
   },
   "macroareas": [
@@ -122,7 +122,7 @@
       "software_missing_criteria": 0,
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
-      "manual_acceptance_coverage_percent": 81.58,
+      "manual_acceptance_coverage_percent": 84.21,
       "manual_fully_accepted_percent": 21.05,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 19,
+    "issuesOpen": 20,
     "p0": 0,
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1667,
+      "title": "docs: registra reinstall con override e proroga del quiz",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1667",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-14T18:37:42Z",
+      "mergedAt": "2026-12-14T18:37:40Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "5aa5f9cd4564033454f37a9d56415cecafd309e9",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49359252247"
+      }
+    },
     {
       "number": 1666,
       "title": "docs: collauda registro provider, asset frontend e logout Joomla",
@@ -446,9 +466,9 @@
       "milestone": "1.0.0",
       "headSha": "c138f90949feecdbc922895ede27bd9bb4a8c813",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49327199077"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1747,30 +1767,21 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1549,
-      "title": "fix: chiarisce etichette e stati di JD Learn",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1549",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-13T02:47:09Z",
-      "mergedAt": "2026-12-13T02:47:07Z",
-      "labels": [
-        "bug",
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "2bbecf43db145c1fe0e9f776779226d27da89fb6",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1668,
+      "title": "Aula audio: avviso «file non disponibile» rimane durante una riproduzione riuscita",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1668",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-14T18:27:00Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1639,
       "title": "Aula: il logout da una lezione riporta alla stessa pagina e mostra un errore 401",
@@ -10421,13 +10432,52 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_EVENING_PROVIDER_ASSETS_LOGOUT.md",
         "evidence_note": "Da My courses, fallback predefinito 404 Joomla come ospite; #1639. Con destinazione pubblica nel modulo Login, My courses e aula tornano al pubblico senza errori. Ripristinata opzione originale. Nessun fix runtime."
+      },
+      {
+        "id": "QA-JOO-07452-EVENING-TWO-OVERRIDES-REINSTALL",
+        "requirement_ids": [
+          "JOO-02",
+          "CORE-05",
+          "UI-05",
+          "JOO-03"
+        ],
+        "title": "Due override nativi preservati dal reinstall in-place",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_EVENING_REINSTALL_TIMED.md",
+        "evidence_note": "Override catalogo e aula separati nel figlio. Al reinstall del medesimo ZIP persistono colore/hook, 100% e PDF con stessa impronta. Ospite negato e template predefinito ripristinato. Non è upgrade di versione."
+      },
+      {
+        "id": "QA-STA-07452-EVENING-NO-TRUNCATION-EXTENSION",
+        "requirement_ids": [
+          "STA-02"
+        ],
+        "title": "Nessun troncamento e proroga esplicita tracciata",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_EVENING_REINSTALL_TIMED.md",
+        "evidence_note": "Avvio negato quando la finestra non accoglie il timer ordinario o individuale, senza nuovo tentativo. Proroga corrente +60 s tracciata con risposta salvata; il ripristino del tempo futuro non altera quello in corso."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.52-dev",
-    "createdAt": "2026-12-14T18:16:39Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49356794736/artifacts/16792793899"
+    "createdAt": "2026-12-14T18:30:44Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49359252247/artifacts/16795281849"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
