@@ -49,7 +49,7 @@
     "state": "Completata",
     "scope": "Misto",
     "manual": "Parziale",
-    "prs": "60;65;104;122;138;169;183;192;388;391;935",
+    "prs": "60;65;104;122;138;169;183;192;388;391;935;1605",
     "todo": "Nessuno nel perimetro software AUT-01 1.0.0: editor corso e programma recuperano input dopo validazioni respinte e revisioni obsolete e modifiche ai campi Joomla nativi; i test controllano l’invariabilità dei dati. Le verifiche manuali di ruoli e browser e hosting e integrazioni terze restano distinte.",
     "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-96; AC-80; AC-119; AC-120; AC-121; AC-126; AC-127; AC-130; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Completare regole avanzate/attestato e campi/snapshot pertinenti e dipendenze M02/M03/M08/M10; collaudo integrale AC-96/119/120/121/126/127 su ruoli, risorse, browser/mobile/tastiera e accessibilità. R-06: collaudo completo su SDK/browser/account reali, live e configurazioni restanti; flusso ordinario implementato nella0.39 e in verifica. Vista elenco docenti da rifare secondo un pattern standard Joomla, con form separato e navigazione coerente (AC-130). AC-133: collaudare conteggi e link nel perimetro ACL, filtro combinato e traduzione titolo secondo issue #117.",
     "criteria": "Authoring corso/programma non quiz, duplicazione, riordino e salvataggi nativi."
@@ -93,9 +93,9 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Fallita",
-    "prs": "15;192;1550",
+    "prs": "15;192;1550;1605",
     "todo": "Nessuno nel modello di traduzioni con iscrizioni separate.",
-    "tests": "AC-20/48: l’editor Joomla ora apre i due corsi e Save Reference conserva l’associazione con link frontend funzionante. Resta bloccato Save Target sul corso pubblicato (#1558); descrizione invariata, iscrizione e 100% conservati. Restano categorie associate, combinazioni di visibilità, destinazioni non applicabili e collaudo integrale delle iscrizioni/progressi separati.",
+    "tests": "AC-20/48: l’editor Joomla ora apre i due corsi e Save Reference conserva l’associazione con link frontend funzionante. Il precedente esito negativo di Save Target (#1558) resta registrato. Retest manuale da ripetere su 0.74.51-dev (#1605), verificando descrizione persistente, iscrizione e avanzamento invariati. Restano categorie associate, combinazioni di visibilità, destinazioni non applicabili e collaudo integrale delle iscrizioni/progressi separati.",
     "criteria": "Lingue.  Interfaccia traducibile e contenuti con lingua assegnata. Nella prima versione le traduzioni dei corsi hanno iscrizioni distinte; la condivisione dei progressi tra traduzioni è un'opzione futura da progettare"
   },
   {

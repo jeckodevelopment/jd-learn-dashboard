@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-14T00:22:52.021137+00:00",
+  "generatedAt": "2026-12-14T00:34:13.092618+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "a697948385a5e16c915ecab7623baacc5f733b71",
+  "sourceCommit": "5d7803d14f540d07dc4afe1f2b1a1027cce383bc",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 58.55,
@@ -165,10 +165,10 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 2,
-    "issuesOpen": 4,
+    "prOpen": 1,
+    "issuesOpen": 2,
     "p0": 0,
-    "p1": 2
+    "p1": 0
   },
   "prs": [
     {
@@ -177,37 +177,37 @@
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1602",
       "status": "open",
       "draft": true,
-      "updated": "2026-12-13T23:13:33Z",
+      "updated": "2026-12-14T00:34:03Z",
       "mergedAt": null,
       "labels": [
         "bug",
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "b58800034f347b4e94c71ef3997a364ff500c887",
+      "headSha": "a865b35bb25d03b07e882cbd6d621f551bfc37c7",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49177373992"
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49185858989"
       }
     },
     {
       "number": 1605,
       "title": "fix(authoring): conserva docenti assegnati e salva il target Joomla",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1605",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-13T23:09:13Z",
-      "mergedAt": null,
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-14T00:33:45Z",
+      "mergedAt": "2026-12-14T00:33:42Z",
       "labels": [
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "006760f1146b9db4c329b491f7a13320b7c0440a",
+      "headSha": "00482e0c989756aa3f8e99940032018353b4c253",
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49176912438"
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49184942966"
       }
     },
     {
@@ -304,9 +304,9 @@
       "milestone": "1.0.0",
       "headSha": "cab4f976dc36dc741f5ad022a7f02a511aa569e9",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49173897166"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1785,41 +1785,9 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1483,
-      "title": "Registra l’accettazione Joomla del lifecycle corsi LCM-02",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1483",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-12T16:03:36Z",
-      "mergedAt": "2026-12-12T16:03:34Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "411aef1583ef484743b2107c5b727d51ea6ad829",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
-    {
-      "number": 1596,
-      "title": "[AUT-01] Un docente già associato e non pubblicato blocca modifiche indipendenti al corso",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1596",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-13T22:13:44Z",
-      "milestone": "1.0.0"
-    },
     {
       "number": 1575,
       "title": "Collaudo 1.0.0: verificare feed e changelog nel gestore aggiornamenti Joomla",
@@ -1841,18 +1809,6 @@
         "P2"
       ],
       "updated": "2026-12-13T16:20:39Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1558,
-      "title": "AUT-05: Save Target rifiuta la modifica di un corso pubblicato nelle associazioni Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1558",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-13T14:38:03Z",
       "milestone": "1.0.0"
     }
   ],
@@ -7887,9 +7843,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.74.50-dev",
-    "createdAt": "2026-12-14T00:15:08Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49182968271/artifacts/16705315927"
+    "name": "JD-Learn-0.74.51-dev",
+    "createdAt": "2026-12-14T00:33:11Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49184942966/artifacts/16705946929"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
