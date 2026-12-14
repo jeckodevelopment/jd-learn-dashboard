@@ -1613,7 +1613,7 @@
     "manual": "Parziale",
     "prs": "13;1295",
     "todo": "Nessuno nel perimetro implementativo 1.0.0.",
-    "tests": "AC-61/80: override di menu dei link categorie/percorsi e ripristino Use Global verificati. Restano precedenze di ACL, snapshot/regole temporali, attestati e preferenze, con ruoli distinti.",
+    "tests": "Verificati override Yes/No e ritorno a Use Global nel catalogo anche cambiando temporaneamente il default globale. Restano precedenze di ACL, snapshot/regole temporali, attestati e preferenze, con ruoli distinti.",
     "criteria": "Precedenza.  Vincoli di sicurezza e permessi prevalgono sempre. Fra opzioni compatibili: override individuale autorizzato (ad esempio tempo aggiuntivo quiz), regola dell'attività, regola del corso/versione, default globale. L'ereditarietà deve essere visibile nel form con il valore effettivo; nessuna stringa vuota ambigua. I parametri del menu cambiano presentazione e filtri, non soglie, autorizzazioni o criteri didattici"
   },
   {
@@ -1643,10 +1643,10 @@
     "area": "CFG",
     "state": "Completata",
     "scope": "Misto",
-    "manual": "Non eseguita",
+    "manual": "Superata",
     "prs": "203;1294;1295",
     "todo": "Nessuno nel perimetro implementativo 1.0.0.",
-    "tests": "Collaudo manuale Joomla: AC-93; docs/QA_TESTBOOK.md. Verifica automatica del candidato separata.",
+    "tests": "Nessuna per AC-93 nel perimetro documentale 1.0.0; i collaudi runtime e di ripristino sono distinti.",
     "criteria": "Criteri baseline applicabili ai flussi core definiti in RELEASE_SCOPE_MATRIX.md."
   },
   {

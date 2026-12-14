@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-14T08:16:37.110398+00:00",
+  "generatedAt": "2026-12-14T08:29:13.087239+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "4f36350efd422d4b3f0e3d57ec8b8e1797e28b71",
+  "sourceCommit": "12da0d8af3c9fa5d0ecce72d612accbb8abe51e2",
   "progress": 100.0,
   "developmentProgress": 100.0,
-  "manualAcceptanceProgress": 58.55,
+  "manualAcceptanceProgress": 58.97,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 137,
-    "requirements_not_run": 97,
+    "requirements_with_recorded_result": 138,
+    "requirements_not_run": 96,
     "requirements_partial": 76,
-    "requirements_passed": 61,
+    "requirements_passed": 62,
     "requirements_failed": 0,
-    "coverage_percent": 58.55,
-    "fully_accepted_percent": 26.07
+    "coverage_percent": 58.97,
+    "fully_accepted_percent": 26.5
   },
   "macroareas": [
     {
@@ -122,8 +122,8 @@
       "software_missing_criteria": 0,
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
-      "manual_acceptance_coverage_percent": 63.16,
-      "manual_fully_accepted_percent": 13.16,
+      "manual_acceptance_coverage_percent": 65.79,
+      "manual_fully_accepted_percent": 15.79,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -171,6 +171,26 @@
     "p1": 0
   },
   "prs": [
+    {
+      "number": 1615,
+      "title": "docs(qa): accetta i manuali e le guide distribuiti",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1615",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-14T08:28:47Z",
+      "mergedAt": "2026-12-14T08:28:45Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "411a45993757798cddd277042f1e8e6b4b0effb0",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49242666051"
+      }
+    },
     {
       "number": 1614,
       "title": "docs(qa): registra menu multilingua e precedenza catalogo",
@@ -1740,26 +1760,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "4f741a7c876615dff01e563497ad9dc982b3936e",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1502,
-      "title": "Registra collaudi dashboard, aula e conservazione corsi",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1502",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-12T18:01:55Z",
-      "mergedAt": "2026-12-12T18:01:53Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "9606c970bbf3c466c5fc9b14179089f76fe297fd",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -8102,13 +8102,49 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_MENU_MATRIX.md#cfg-01-precedenza-delle-opzioni-catalogo",
         "evidence_note": "Opzioni dei link categorie e percorsi passano da Use Global a No e tornano a Use Global nella voce catalogo EN. No persiste e nasconde solo i link, il corso resta visibile; il ripristino fa riapparire i link."
+      },
+      {
+        "id": "QA-CFG-07452-MANUALS-DISTRIBUTED",
+        "requirement_ids": [
+          "CFG-04"
+        ],
+        "title": "Manuali bilingui e guide dei provider della candidata",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_MANUALS.md",
+        "evidence_note": "AC-93. Due manuali installati con 39 collegamenti validi ciascuno, 10 capitoli aperti con Invio per lingua: autore, discente, ACL, override, hosting e task, backup e recupero, video e comunicazioni. Guide dei quattro provider presenti e lette nel medesimo ZIP. Collaudo della documentazione, non dei servizi o del ripristino reale."
+      },
+      {
+        "id": "QA-CFG-07452-CATALOG-OVERRIDES-GLOBAL-NO",
+        "requirement_ids": [
+          "CFG-01"
+        ],
+        "title": "Override catalogo esplicito sopra un No globale",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_MANUALS.md#override-del-catalogo-con-default-globale-no",
+        "evidence_note": "Valore globale dei due link catalogo temporaneamente No: Use Global li nasconde, Yes nella voce li fa riapparire, Use Global li nasconde di nuovo. Ripristinati i due valori globali Yes e l'eredità della voce; il corso resta sempre visibile. Non conclude altre precedenze."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.52-dev",
-    "createdAt": "2026-12-14T08:15:36Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49241057873/artifacts/16729173172"
+    "createdAt": "2026-12-14T08:23:47Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49242666051/artifacts/16730796571"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
