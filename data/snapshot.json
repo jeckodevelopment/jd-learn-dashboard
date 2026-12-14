@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-14T08:47:27.478875+00:00",
+  "generatedAt": "2026-12-14T09:26:44.889826+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "e651a74b8c1517f9e1448115b7037406430c6ceb",
+  "sourceCommit": "da787096764a0a607d8efb5acbf8764faec3a5e8",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 59.4,
@@ -171,6 +171,26 @@
     "p1": 0
   },
   "prs": [
+    {
+      "number": 1617,
+      "title": "docs(qa): registra navigazione, registro operazioni e modello IT",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1617",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-14T09:26:26Z",
+      "mergedAt": "2026-12-14T09:26:23Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "03203d0efd681ec089640ac0a0a8d550f350ed09",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49252245803"
+      }
+    },
     {
       "number": 1616,
       "title": "docs(qa): registra prove sui modelli e sulle preferenze email",
@@ -404,9 +424,9 @@
       "milestone": "1.0.0",
       "headSha": "f4e7beba007f07c8ad36a963c212da3391b0f177",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49178909064"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1740,26 +1760,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "a94715499542990028b17753f8f21bc9210de88d",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1508,
-      "title": "Registra collaudi materiali storici e lezioni documento e audio",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1508",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-12T18:36:19Z",
-      "mergedAt": "2026-12-12T18:36:16Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "30dd5df06f67e0a66645d6c67b88c904f0c17676",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -8174,13 +8174,67 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_MAIL.md#mail-05-preferenze-operative",
         "evidence_note": "Persistenza dei 15 override No e successivo ripristino a Use site setting, senza cambi globali né invii o accodamenti avviati. Effetti sulle transizioni non verificati."
+      },
+      {
+        "id": "QA-UI-07452-PUBLIC-DOM",
+        "requirement_ids": [
+          "UI-02"
+        ],
+        "title": "ID, riferimenti e filtri nelle viste pubbliche",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_NAVIGATION.md#ui-02-riferimenti-nelle-viste-pubbliche",
+        "evidence_note": "Su sei pagine pubbliche, zero ID duplicati e zero riferimenti orfani rilevati nel componente. Dieci etichette nel catalogo; Enter apre e richiude. Il percorso mostra il segnaposto del corso non disponibile senza ID di record."
+      },
+      {
+        "id": "QA-CORE-07452-LOG-WORKFLOW-FILTER",
+        "requirement_ids": [
+          "CORE-17"
+        ],
+        "title": "Transizioni nel registro Joomla",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_NAVIGATION.md#core-17-azioni-nel-registro-nativo",
+        "evidence_note": "Extension JD Learn e Date Today mostrano quattro eventi di fixture già prodotti: tre pubblicazioni e un ritiro, tutti con corso, versione, workflow, data e attore."
+      },
+      {
+        "id": "QA-MAIL-07452-IT-NATIVE-TEMPLATE",
+        "requirement_ids": [
+          "MAIL-01"
+        ],
+        "title": "Modello italiano nell'editor Joomla",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_NAVIGATION.md#mail-01-variante-italiana",
+        "evidence_note": "Aperta la variante it-IT dalla riga Course completed: oggetto e corpo italiani, con tag COURSE_TITLE. Nessuna modifica o consegna."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.52-dev",
-    "createdAt": "2026-12-14T08:43:39Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49245830670/artifacts/16731643672"
+    "createdAt": "2026-12-14T09:22:24Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49252245803/artifacts/16734681874"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
