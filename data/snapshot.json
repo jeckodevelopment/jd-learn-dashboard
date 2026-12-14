@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-14T06:15:13.475258+00:00",
+  "generatedAt": "2026-12-14T06:37:38.189143+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "ff29a0e19dd9f8a5195c80e908f66bf8940f3a38",
+  "sourceCommit": "af15763b7ac149d480ce281105df245ece7b86c7",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 58.55,
@@ -171,6 +171,26 @@
     "p1": 0
   },
   "prs": [
+    {
+      "number": 1610,
+      "title": "Registra il secondo lotto di ricollaudi su 0.74.52-dev",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1610",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-14T06:37:13Z",
+      "mergedAt": "2026-12-14T06:37:12Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "0141c8ede66749032c343c630c882b2c0ab7b4b4",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49225566660"
+      }
+    },
     {
       "number": 1607,
       "title": "Registra i ricollaudi docenti e percorsi su 0.74.52-dev",
@@ -1740,26 +1760,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "80584ee0c0da2d2b7985b9c3f9157fee6a93aee2",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1490,
-      "title": "Registra l’accettazione della scheda corso e i collaudi delle viste personali",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1490",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-12T16:42:22Z",
-      "mergedAt": "2026-12-12T16:42:20Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "5ea84279d187b4e79ab3c728d03ac3e6096c60d5",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -7885,13 +7885,103 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14.md#ripristino-nativo-del-titolo-del-percorso",
         "evidence_note": "Creata una categoria nativa dei percorsi e un percorso sintetico in bozza; salvato un secondo titolo e ripristinata la prima revisione da Versions. Joomla ha mostrato “The selected pathway version was restored.” L’editor ha conservato la categoria e mostrato il titolo originale. Ricollaudo punto #1591/#1606: non sono stati usati corsi associati o campi aggiuntivi, né rieseguiti sul browser i casi di ordinamento, struttura didattica e concorrenza."
+      },
+      {
+        "id": "QA-CORE-07452-PATHWAY-TWO-COURSE-COMPARE-RESTORE",
+        "requirement_ids": [
+          "CORE-16"
+        ],
+        "title": "CORE-16: ripristino di un percorso con due corsi",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_LOT2.md#core-16-ripristino-di-un-percorso-con-due-corsi",
+        "evidence_note": "Versione A: titoli e relazioni di due corsi A e B pubblicati, posizioni configurate 1/3, ordine dopo il salvataggio A,B. Modifica: posizioni 9/1, ordine dopo il salvataggio B,A. Ripristino della revisione precedente da Versions di Joomla: conferma esplicita, titolo precedente, associazioni originali e ordine A,B. Pubblicato il percorso, aperto dal menu nativo con un discente sintetico. La scheda mostra A prima di B, A completato al 100%, B non iscritto. La funzione Compare nativa di Joomla ha mostrato le due revisioni con titolo diverso e i due ID corso invertiti, mantenendo le posizioni normalizzate 0/1. Evidenza parziale; non attesta concorrenza, ruoli delegati o tutti i campi aggiuntivi."
+      },
+      {
+        "id": "QA-AUT-07452-RETIRED-TEACHER-COURSE-SAVE",
+        "requirement_ids": [
+          "AUT-01"
+        ],
+        "title": "Salvataggio del corso con docente ritirato",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_LOT2.md#salvataggio-del-corso-con-docente-ritirato",
+        "evidence_note": "Assegnato al corso A pubblicato un docente sintetico pubblicato. Ritirato il docente dalla pubblicazione, riaperto il corso, mantenuta nel selettore l'assegnazione preesistente segnalata indisponibile. Modificata la breve descrizione e salvato senza errori. Riapertura: descrizione aggiornata e medesima assegnazione ancora presente. Non verificata selezione di un diverso docente non disponibile."
+      },
+      {
+        "id": "QA-CORE-07452-NATIVE-ACTION-LOG-PUBLISH",
+        "requirement_ids": [
+          "CORE-17"
+        ],
+        "title": "CORE-17: messaggio nel registro nativo",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_LOT2.md#core-17-messaggio-nel-registro-nativo",
+        "evidence_note": "Dopo la pubblicazione del corso A, nel User Actions Log di Joomla compare la riga di transizione con riferimento corso/versione/workflow, colonna Name con l'operatore corrente, nessun segnaposto letterale. Solo backend inglese e questa transizione; restano altri eventi, italiano e ruoli."
+      },
+      {
+        "id": "QA-EDGE-07452-COMPLETED-REVIEW-CUTOFF",
+        "requirement_ids": [
+          "EDGE-01"
+        ],
+        "title": "EDGE-01: azione di ripasso dopo la fine didattica",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_LOT2.md#edge-01-azione-di-ripasso-dopo-la-fine-didattica",
+        "evidence_note": "Iscrizione sintetica, completamento manuale della lezione di testo, frontend al 100%; la scheda pubblica espone Review. Impostata la fine della finestra didattica e superata l'ora registrata in UTC: la scheda resta visibile e Review non viene più offerto. Non implica blocco generalizzato delle consultazioni storiche: il collegamento dell'aula già noto continua a mostrare il risultato al 100%; nessun nuovo invio di completamento effettuato. Ripristinata la finestra senza scadenza per gli altri casi."
+      },
+      {
+        "id": "QA-UI-07452-PREFERENCES-KEYBOARD-VALIDATION",
+        "requirement_ids": [
+          "UI-16"
+        ],
+        "title": "UI-16: preferenze dalla voce nativa e riscontro di validazione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_LOT2.md#ui-16-preferenze-dalla-voce-nativa-e-riscontro-di-validazione",
+        "evidence_note": "Come discente Registered con voce di menu JD Learn preferences: titolo H1 personalizzato; label della checkbox e separazione esplicita fra messaggi opzionali e operativi. Space seleziona e deseleziona. Con campo non selezionato, richiesta bloccata dal controllo nativo, focus sul checkbox e URL invariato. Nessuna prova del consenso positivo per il vincolo di coda/posta disattivate. Il titolo della scheda non usa l'impostazione Browser Page Title se distinta dal Page Heading: registrato in #1609, valori verificati anche dopo riapertura backend."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.52-dev",
-    "createdAt": "2026-12-14T06:14:06Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49224216691/artifacts/16721808655"
+    "createdAt": "2026-12-14T06:21:49Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49225566660/artifacts/16722852582"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

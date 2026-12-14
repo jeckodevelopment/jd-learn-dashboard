@@ -975,7 +975,7 @@
     "manual": "Parziale",
     "prs": "183;192;1083;1084;1091;1102;1103;1113;1162;1590;1606",
     "todo": "Nessuno; il requisito è coperto da implementazione e regressioni automatiche per corsi, docenti e percorsi.",
-    "tests": "Ripristinati in Joomla la biografia docente e il titolo del percorso in bozza. Restano l’accettazione integrale del confronto e dei ruoli, check-in concorrente, modifica strutturale e conservazione dei risultati storici.",
+    "tests": "Verificati ripristino biografia docente, confronto tra due revisioni di percorso, ripristino di titolo e ordine con due corsi e progresso conservato. Restano ruoli, check-in concorrente, modifica strutturale e conservazione dei risultati storici in tutti i casi.",
     "criteria": "Content History e blocco modifica;  Storico editoriale Joomla su corsi, profili docente e altre entità editoriali supportate, con confronto e ripristino autorizzati e check-in/check-out contro sovrascritture concorrenti. Un corso pubblicato rimane modificabile con i normali comandi. Il ripristino editoriale conserva stato, versione didattica attiva, iscrizioni e risultati; il recupero di una struttura didattica differente prepara una nuova versione di lavoro, senza mutare la versione assegnata agli iscritti."
   },
   {
@@ -1679,7 +1679,7 @@
     "manual": "Parziale",
     "prs": "187;693;1264;1604",
     "todo": "Nessuno nel perimetro software candidato; subordinato a CI completa.",
-    "tests": "AC-60/61 su ruoli e livelli reali, antenati, finestre, prerequisiti e URL diretti, account bloccato e attestato. Review ancora visibile dopo la fine didattica per un discente già completato (#1571).",
+    "tests": "AC-60/61 su ruoli e livelli reali, antenati, finestre, prerequisiti e URL diretti, account bloccato e attestato. Review non più visibile nella scheda dopo la fine didattica (#1571, ricollaudo 0.74.52-dev); la prova non attesta il blocco generalizzato della consultazione storica.",
     "criteria": "Catena di accesso.  Verificare disponibilità di corso/versione, stato e accesso delle categorie applicabili, account, livello del corso, iscrizione didattica e prerequisiti. Il livello della scheda riguarda soltanto la presentazione promozionale. Le categorie limitano la visibilità secondo le proprie regole e non concedono mai accesso alle lezioni. L'implementazione deve verificare esplicitamente le categorie ascendenti: il viewing access level non va confuso con l'ereditarietà dei permessi di modifica. Una voce di menu nascosta non protegge una risorsa; un URL diretto applica gli stessi controlli del servizio. Un account Joomla bloccato non scarica attestati tramite vecchi collegamenti"
   },
   {
@@ -2834,7 +2834,7 @@
     "manual": "Parziale",
     "prs": "1317",
     "todo": "Nessuno nel perimetro software approvato del candidato; CI richiesta prima del merge.",
-    "tests": "Eseguire AC-143 e registrare esito Joomla separatamente.",
+    "tests": "AC-143: titolo H1, consenso da tastiera e validazione del campo obbligatorio verificati su Cassiopeia. Restano salvataggio positivo, persistenza, viewport e distinzione del titolo browser (#1609).",
     "criteria": "Preferenze personali. Titolo menu e form a colonna singola con controlli accessibili. Consensi facoltativi distinti dai messaggi operativi; salvataggio esplicito. Feedback ed errori contestuali senza duplicare account o introdurre preferenze."
   },
   {
