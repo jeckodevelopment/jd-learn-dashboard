@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-14T23:45:47.044472+00:00",
+  "generatedAt": "2026-12-14T23:53:29.367174+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "697c2abfc48bebb2459e951efc163cf1e5e2e838",
+  "sourceCommit": "4fa26d8ebf76770c9db3c278edebcbec4532a4cc",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 69.66,
@@ -165,30 +165,30 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 11,
-    "issuesOpen": 21,
+    "prOpen": 10,
+    "issuesOpen": 20,
     "p0": 0,
     "p1": 1
   },
   "prs": [
     {
-      "number": 1692,
-      "title": "fix(preferences): separa titolo browser e intestazione Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1692",
+      "number": 1694,
+      "title": "fix(certificates): distingui i controlli colonne Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1694",
       "status": "open",
-      "draft": false,
-      "updated": "2026-12-14T23:45:23Z",
+      "draft": true,
+      "updated": "2026-12-14T23:53:07Z",
       "mergedAt": null,
       "labels": [
         "bug",
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "c5f7dfe218e1fa2c46a5e7c3428363366db8bcc3",
+      "headSha": "f68f3b4ee60f95afcb3a774fe3be709ce7c5dbcf",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49422500958"
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49419800675"
       }
     },
     {
@@ -196,19 +196,19 @@
       "title": "fix(enrolment): non proporre approvazioni con ammissioni chiuse",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1693",
       "status": "open",
-      "draft": true,
-      "updated": "2026-12-14T23:45:22Z",
+      "draft": false,
+      "updated": "2026-12-14T23:53:07Z",
       "mergedAt": null,
       "labels": [
         "bug",
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "dd60cf89470c7ab7c2b6292fac3ba2326bc3a7d9",
+      "headSha": "8006631f77713012935a81634dc1ca59d3bdf1a1",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49419799113"
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49423752701"
       }
     },
     {
@@ -372,23 +372,23 @@
       }
     },
     {
-      "number": 1694,
-      "title": "fix(certificates): distingui i controlli colonne Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1694",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-14T23:29:12Z",
-      "mergedAt": null,
+      "number": 1692,
+      "title": "fix(preferences): separa titolo browser e intestazione Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1692",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-14T23:53:06Z",
+      "mergedAt": "2026-12-14T23:53:02Z",
       "labels": [
         "bug",
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "f68f3b4ee60f95afcb3a774fe3be709ce7c5dbcf",
+      "headSha": "c5f7dfe218e1fa2c46a5e7c3428363366db8bcc3",
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49419800675"
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49422500958"
       }
     },
     {
@@ -446,9 +446,9 @@
       "milestone": "1.0.0",
       "headSha": "69953b88b2a9711e824e1e9a201a7afe831bec92",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49418098689"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1968,26 +1968,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1582,
-      "title": "docs(qa): registra Scheduler CLI, ripristino a freddo e updater Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1582",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-13T18:45:45Z",
-      "mergedAt": "2026-12-13T18:45:43Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "7ffc2d19b3199477cf2b558ccadad04045e97aee",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -2205,18 +2185,6 @@
         "P2"
       ],
       "updated": "2026-12-14T17:17:53Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1609,
-      "title": "Preferenze personali: il titolo del browser ignora Browser Page Title della voce di menu",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1609",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-14T11:05:51Z",
       "milestone": "1.0.0"
     },
     {
@@ -11379,9 +11347,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.74.55-dev",
-    "createdAt": "2026-12-14T23:43:08Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49421096264/artifacts/16824687959"
+    "name": "JD-Learn-0.74.56-dev",
+    "createdAt": "2026-12-14T23:51:36Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49422500958/artifacts/16823489359"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
