@@ -238,7 +238,7 @@
     "manual": "Parziale",
     "prs": "70;143;187;449;452;457;1276;1458;1462;1472;1603",
     "todo": "Nessuno nel perimetro software 1.0.0; verifiche automatiche e collaudo manuale distinti.",
-    "tests": "Preassegnazione esplicita senza diritto di fruizione, anteprima/avviso, unicità e recupero dopo ripristino del livello verificati. Restano capienza, ruoli ridotti e richieste pendenti pertinenti.",
+    "tests": "Verificati anche gestore limitato a un solo corso e accesso negato al registro dell’altro. Restano capienza con un limite configurato e completamento dei casi trasversali pertinenti; #1677 separata.",
     "criteria": "Inizia automatico e ammissione manuale singola con controllo livello Joomla."
   },
   {
@@ -961,10 +961,10 @@
     "area": "CORE",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "183;1040;1090;1325;1552",
     "todo": "Nessuno nel perimetro software approvato 1.0.0: workflow nativo del corso, blocco delle modifiche al programma in revisione e transizioni ACL per le entità coperte sono implementati. La verifica di toolbar/ruoli e configurazioni reali resta accettazione manuale.",
-    "tests": "Verificati revisore distinto, blocco delle modifiche in revisione, conferma superata, stati di percorsi/docenti/categorie e pubblicazione con transizione nativa personalizzata. Verificata anche la toolbar del revisore con diniego sulla transizione personalizzata: opzione assente, azioni ordinarie visibili e bozza invariata (AC-70). Evidenza parziale; nessuna esecuzione diretta tentata.",
+    "tests": "Nessuna per CORE-15. Anomalie di microcopy già tracciate, senza attribuzione di esito positivo.",
     "criteria": "Workflow e stati editoriali; Integrare i workflow nativi per i corsi; lezioni e altre entità editoriali usano gli stati nativi e, quando previsto, lo stesso servizio workflow. Le transizioni sono autorizzate"
   },
   {

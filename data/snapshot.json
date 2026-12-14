@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-14T21:47:46.607956+00:00",
+  "generatedAt": "2026-12-14T22:00:30.424302+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "c87fa75ceb096143c7e76a8682e51ba60907d5b5",
+  "sourceCommit": "031a925b6ed365339d9177aa472842d2e5c17b25",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 69.23,
   "manualAcceptance": {
     "requirements_with_recorded_result": 162,
     "requirements_not_run": 72,
-    "requirements_partial": 95,
-    "requirements_passed": 67,
+    "requirements_partial": 94,
+    "requirements_passed": 68,
     "requirements_failed": 0,
     "coverage_percent": 69.23,
-    "fully_accepted_percent": 28.63
+    "fully_accepted_percent": 29.06
   },
   "macroareas": [
     {
@@ -123,7 +123,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 84.21,
-      "manual_fully_accepted_percent": 21.05,
+      "manual_fully_accepted_percent": 23.68,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -165,7 +165,7 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 1,
+    "prOpen": 0,
     "issuesOpen": 23,
     "p0": 0,
     "p1": 1
@@ -175,17 +175,20 @@
       "number": 1681,
       "title": "docs(qa): accettazione Joomla CORE-15",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1681",
-      "status": "open",
+      "status": "merged",
       "draft": false,
-      "updated": "2026-12-14T21:47:42Z",
-      "mergedAt": null,
-      "labels": [],
-      "milestone": null,
+      "updated": "2026-12-14T21:59:59Z",
+      "mergedAt": "2026-12-14T21:59:57Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
       "headSha": "e9545c776af5aaabb82dcd1802787e64458ab411",
       "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49401395581"
       }
     },
     {
@@ -463,9 +466,9 @@
       "milestone": "1.0.0",
       "headSha": "f592fc4fd44dc54cc0e663c9a331a114c70b3540",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49349857761"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1760,26 +1763,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "51af6645cc63043258e3ba24a0ce7582febf2d4b",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1564,
-      "title": "docs(qa): accettazione CAT-02, REP-02 e UI-09 su Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1564",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-13T15:28:33Z",
-      "mergedAt": "2026-12-13T15:28:30Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "3cb592fbb57ace39471ce9fed8a90bd34d730965",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -10890,13 +10873,49 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_SENSITIVE_ENROLMENT_ACCEPTANCE.md",
         "evidence_note": "AC-54/58/83 nel perimetro core di SCR-15. Ammissione e decisione uniche; ruoli, revoca tra anteprima e conferma, ripristino dello stesso quiz; migrazione non quiz, replay e audit; blocco del quiz aperto e dell’anteprima resa obsoleta dalla pubblicazione V3. Prove cumulative e limiti nel verbale."
+      },
+      {
+        "id": "QA-CORE-07452-EDITORIAL-WORKFLOW-ACCEPTANCE",
+        "requirement_ids": [
+          "CORE-15"
+        ],
+        "title": "Accettazione del workflow editoriale nativo",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_CORE15_EDITORIAL_WORKFLOW.md",
+        "evidence_note": "Workflow corso e programma con blocco lezione/modulo già aperti, confronto e pubblicazione V4 senza migrare quattro iscrizioni. Prove cumulative di revisore non superutente, editor limitato, transizione nativa personalizzata, stati di percorsi, docenti e categorie."
+      },
+      {
+        "id": "QA-ISC-07452-COURSE-MANAGER-MANUAL-ADMISSION",
+        "requirement_ids": [
+          "ISC-01"
+        ],
+        "title": "Ammissione manuale da gestore limitato a un corso",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_ISC01_DELEGATED_ADMISSION.md",
+        "evidence_note": "Solo corso autorizzato: una riga per la nuova V3, audit del gestore, replay senza conferma, storico intatto; il registro dell’altro corso restituisce 403. Capienza con limite non provata."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.52-dev",
-    "createdAt": "2026-12-14T21:47:03Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49399375204/artifacts/16813485834"
+    "createdAt": "2026-12-14T21:55:36Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49401395581/artifacts/16811414878"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
