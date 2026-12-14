@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-14T15:23:39.712156+00:00",
+  "generatedAt": "2026-12-14T15:36:04.678125+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "dd7ef7da83aface95c16dace3a5cfd49cd1104d5",
+  "sourceCommit": "b691759717eff260b46edabf695c32d41bb2580c",
   "progress": 100.0,
   "developmentProgress": 100.0,
-  "manualAcceptanceProgress": 61.97,
+  "manualAcceptanceProgress": 62.39,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 145,
-    "requirements_not_run": 89,
-    "requirements_partial": 79,
+    "requirements_with_recorded_result": 146,
+    "requirements_not_run": 88,
+    "requirements_partial": 80,
     "requirements_passed": 66,
     "requirements_failed": 0,
-    "coverage_percent": 61.97,
+    "coverage_percent": 62.39,
     "fully_accepted_percent": 28.21
   },
   "macroareas": [
@@ -122,7 +122,7 @@
       "software_missing_criteria": 0,
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
-      "manual_acceptance_coverage_percent": 73.68,
+      "manual_acceptance_coverage_percent": 76.32,
       "manual_fully_accepted_percent": 21.05,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
@@ -171,6 +171,26 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1642,
+      "title": "docs: collaudo di accesso, calendario e integrazione Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1642",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-14T15:35:34Z",
+      "mergedAt": "2026-12-14T15:35:31Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "918039978876e9e0f9db2ccc21a371b546e8a2ea",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49321285254"
+      }
+    },
     {
       "number": 1640,
       "title": "docs: collaudo Joomla delle versioni e logout dall’aula",
@@ -446,9 +466,9 @@
       "milestone": "1.0.0",
       "headSha": "9f8627c2f5b5198ef40982c195c680c2eccb0b93",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49273846642"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1743,26 +1763,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "158e067cb90320c33e3bb8b2cc3d270212a4ab19",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1531,
-      "title": "docs(qa): registra gli aiuti del corso e la diagnostica Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1531",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-12T23:56:48Z",
-      "mergedAt": "2026-12-12T23:56:46Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "a18020b2b69f0263c32a03d6a3938a61cc07bebd",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -9252,13 +9252,124 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_EVENING_VERSION_AND_LOGOUT.md",
         "evidence_note": "Riprodotto per due discenti sintetici V1 e V2: sessione terminata, stessa URL aula, pagina errore generica con 401 e nessun contenuto. Dalla scheda pubblica compare Sign in to start. #1639; altri scenari CFG-03 non coperti."
+      },
+      {
+        "id": "QA-EDGE-07452-EVENING-RESTORE-LEARNER-ACCESS",
+        "requirement_ids": [
+          "EDGE-01",
+          "ISC-07",
+          "STU-01"
+        ],
+        "title": "Revoca del livello e blocco del discente senza perdita di storico",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_EVENING_ACCESS_CALENDAR_PRIVACY.md",
+        "evidence_note": "Registered→Special: aula 403, scheda pubblica con avviso, My courses conserva 100% senza Review. Ripristino Registered e sblocco account dopo prova nativa recuperano accesso e risultato. Nessun provider/asset/proxy verificato."
+      },
+      {
+        "id": "QA-ISC-07452-EVENING-ENROLLMENT-PREVIEW-DUPLICATE",
+        "requirement_ids": [
+          "ISC-01"
+        ],
+        "title": "Iscrizione amministrativa con anteprima e controllo duplicati",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_EVENING_ACCESS_CALENDAR_PRIVACY.md",
+        "evidence_note": "Un già iscritto mantiene stato e progresso. Per il discente senza iscrizione, anteprima V2/edizione 2/en-GB, conferma e motivo emettono una sola iscrizione 0% e ricevuta. Capienza non impostata e ruolo delegato non verificato."
+      },
+      {
+        "id": "QA-STA-07452-EVENING-CALENDAR-HELP-DIVERGES",
+        "requirement_ids": [
+          "STA-03",
+          "DOC-06"
+        ],
+        "title": "Fine di pubblicazione promozionale non spiegata nel calendario",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_EVENING_ACCESS_CALENDAR_PRIVACY.md",
+        "evidence_note": "Learning end rimuove Review dalla scheda ma non cambia l'edizione aperta. Publication end esclude il catalogo ma conserva consultazione autorizzata dell'iscritto. Il testo in pagina suggerisce altro; #1641, nessun bypass rivendicato. Date ripristinate."
+      },
+      {
+        "id": "QA-CORE-07452-EVENING-NATIVE-PRIVACY-CAPABILITIES",
+        "requirement_ids": [
+          "CORE-08"
+        ],
+        "title": "Plugin Privacy nativo e dichiarazione del trattamento",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_EVENING_ACCESS_CALENDAR_PRIVACY.md",
+        "evidence_note": "Installazione pulita: plugin attivo, sei categorie dichiarate nel pannello Capabilities. Requests vuoto; niente esportazione, cancellazione o invio. Non prova policy di retention/backup."
+      },
+      {
+        "id": "QA-UI-07452-EVENING-PREFERENCES-REGISTERED",
+        "requirement_ids": [
+          "UI-16"
+        ],
+        "title": "Voce Registered e ripresa del risultato dal profilo",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_EVENING_ACCESS_CALENDAR_PRIVACY.md",
+        "evidence_note": "Preferenze visibili al discente, consenso facoltativo descritto e separato. Request subscription non premuto. Consultazione My courses del risultato 100% dopo logout/login."
+      },
+      {
+        "id": "QA-CORE-07452-EVENING-COURSE-FIELDS-LEVELS",
+        "requirement_ids": [
+          "CORE-10"
+        ],
+        "title": "Campi Joomla del corso Public/Special",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_EVENING_ACCESS_CALENDAR_PRIVACY.md",
+        "evidence_note": "L’amministratore salva e riapre due campi Text. Registered e ospite vedono label e valore Public, non quelli Special, anche nel DOM; questo esito riguarda solo il corso."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.52-dev",
-    "createdAt": "2026-12-14T15:21:49Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49319268506/artifacts/16774005027"
+    "createdAt": "2026-12-14T15:32:05Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49321285254/artifacts/16772126845"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
