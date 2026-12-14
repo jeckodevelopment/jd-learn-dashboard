@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-14T12:40:38.867840+00:00",
+  "generatedAt": "2026-12-14T12:51:06.993194+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "572fc878f2ade9eaf33f9075c32d659ed565a78b",
+  "sourceCommit": "e5d4b1c810dd7d3139e248ab6ba92d742f25ae01",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 60.26,
@@ -171,6 +171,26 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1631,
+      "title": "docs: verbale Joomla su validazione programma e materiali",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1631",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-14T12:50:39Z",
+      "mergedAt": "2026-12-14T12:50:37Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "b53548d4e8e3c22faf483078ccf2369cb0ae1767",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49288601682"
+      }
+    },
     {
       "number": 1629,
       "title": "docs: verbale Joomla su purga, cambio chiave PDF e scadenza quiz",
@@ -446,9 +466,9 @@
       "milestone": "1.0.0",
       "headSha": "4030111e6ebbf0563c275b60fd32eb9166ebe62e",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49241057873"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1742,25 +1762,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "4dbfee801b5b332d0f4e5b229804537f9f17bb38",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1521,
-      "title": "fix: salva i percorsi Joomla senza corsi",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1521",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-12T22:22:39Z",
-      "mergedAt": "2026-12-12T22:22:37Z",
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "59de8f6056785eac6dab214f31134f3a26e23790",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -8733,13 +8734,85 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_PURGE_QUIZ_CERT.md",
         "evidence_note": "Con risposta già salvata, alla chiusura il normale Save mostra This lesson is no longer available e disabilita risposta, salvataggio e consegna. A ricarica 403 specifico; attività storica invariata e nessun completamento. Evidenza IT/EN e combinazioni non integrali."
+      },
+      {
+        "id": "QA-AUT-07452-TRACKED-MANUAL-VIDEO-PREFLIGHT",
+        "requirement_ids": [
+          "AUT-03"
+        ],
+        "title": "Video a copertura, durata manuale e soglia pubblica",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_PREFLIGHT.md",
+        "evidence_note": "Con provider e SDK abilitati durata 19 s e soglia 83% non bloccano preflight o pubblicazione. La scheda non apre il player, resta non provata la riproduzione."
+      },
+      {
+        "id": "QA-AUT-07452-DOCUMENT-PREFLIGHT-CORRECTION",
+        "requirement_ids": [
+          "AUT-03"
+        ],
+        "title": "Pubblicazione bloccata senza allegato e ripresa dopo PDF pronto",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_PREFLIGHT.md",
+        "evidence_note": "Nella sola bozza, il preflight identifica il documento mancante. La pubblicazione è effettivamente rifiutata. Un PDF privato ready nella lezione toglie il blocco: V2 si pubblica, poi torna Unpublished."
+      },
+      {
+        "id": "QA-AUT-07452-DOCUMENT-FINAL-DIAGNOSTIC",
+        "requirement_ids": [
+          "AUT-03"
+        ],
+        "title": "Motivo finale della mancata pubblicazione troppo generico",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_PREFLIGHT.md",
+        "evidence_note": "Il blocco di pubblicazione funziona, ma l’avviso finale non identifica il documento mancante, diversamente dal preflight. Issue #1630."
+      },
+      {
+        "id": "QA-AUT-07452-DRAFT-PREREQUISITE-CYCLE",
+        "requirement_ids": [
+          "AUT-03"
+        ],
+        "title": "Prerequisito circolare rifiutato senza alterare la relazione valida",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_PREFLIGHT.md",
+        "evidence_note": "V3 Draft: testo→documento rifiutato con Prerequisites cannot contain cycles, documento→testo resta salvato, nessun prerequisito sul testo."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.52-dev",
-    "createdAt": "2026-12-14T12:38:35Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49286880171/artifacts/16750494643"
+    "createdAt": "2026-12-14T12:48:05Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49288601682/artifacts/16753616183"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
