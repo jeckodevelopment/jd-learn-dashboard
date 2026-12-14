@@ -73,7 +73,7 @@
     "manual": "Parziale",
     "prs": "86;143;183;202;272;284;530;919;925;931;1554;1587",
     "todo": "Nessuno nel perimetro implementativo 1.0.0: checklist e blocchi locali dei quattro provider sono coperti da test automatici. La reale disponibilità di sottotitoli e lingue della singola sorgente remota richiede collaudo nel player e non viene certificata dalla checklist.",
-    "tests": "AC-78/86: preflight consultazione/apprendimento e durata verificati; configurazione quiz incompatibile respinta, feedback da correggere (#1450). Restano i casi non coperti su materiali, dipendenze e preflight finale. Nessuna accettazione integrale.",
+    "tests": "AC-78/86: preflight consultazione/apprendimento e durata verificati; configurazione quiz incompatibile respinta, feedback da correggere (#1450). Restano i casi non coperti su materiali, dipendenze e preflight finale. Nessuna accettazione integrale. #1658: il preflight non avverte quando nessuna lezione obbligatoria è disponibile dal giorno 0.",
     "criteria": "Preflight dei contenuti inclusi, dipendenze e risorse."
   },
   {
@@ -2405,7 +2405,7 @@
     "manual": "Parziale",
     "prs": "315;317;319;321;323;325;327;364;403;421;464;512",
     "todo": "Nessuno dichiarato per MAIL-11; il componente crea campagne una tantum, accoda destinatari con consenso e applica guardie e deduplica prima del dispatch. PR #464 completa l'arricchimento sicuro dei placeholder per gli annunci.",
-    "tests": "Eseguire e registrare i test manuali in docs/QA_TESTBOOK.md su sito Joomla isolato con SMTP di prova; verificare inoltre l'upgrade 0.56.15→0.56.16 e conservazione delle personalizzazioni del template. Collaudo manuale Joomla IT/EN, checkout, ruoli, anteprima non inviante e viewport mobile/desktop; CI verde non equivale ad accettazione.",
+    "tests": "Eseguire e registrare i test manuali in docs/QA_TESTBOOK.md su sito Joomla isolato con SMTP di prova; verificare inoltre l'upgrade 0.56.15→0.56.16 e conservazione delle personalizzazioni del template. Collaudo manuale Joomla IT/EN, checkout, ruoli, anteprima non inviante e viewport mobile/desktop; CI verde non equivale ad accettazione. #1659: token letterali nell’anteprima HTML; nessuna distribuzione testata.",
     "criteria": "Modello com_jlms.course.published (ID proposto) con immagine di anteprima HTTPS pubblica e alt, intro, titoli/descrizioni soltanto delle lezioni pubbliche in ordine, CTA e link revoca; modificabile su Joomla e preservato agli upgrade. Opt-in volontario predefinito OFF in registrazione, iscrizione, profilo; double opt-in e prova del consenso; conferma esplicita admin dopo prima pubblicazione visibile; outbox Scheduler con verifica preferenza/visibilità all'invio, retry e deduplicazione."
   },
   {
