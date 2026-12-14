@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-14T10:34:12.069968+00:00",
+  "generatedAt": "2026-12-14T11:02:22.289045+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "1b1b4bc994a54d2c9e3a3708b700f92f869e9244",
+  "sourceCommit": "07631f7c354c6a15981c01805661ce5e2237541a",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 59.83,
@@ -171,6 +171,26 @@
     "p1": 0
   },
   "prs": [
+    {
+      "number": 1619,
+      "title": "docs(qa): registra storico di quiz e attestati",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1619",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-14T11:01:59Z",
+      "mergedAt": "2026-12-14T11:01:57Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "25e5e8e66fd841e8661c1cd9e778abfd33883e64",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49268901525"
+      }
+    },
     {
       "number": 1618,
       "title": "docs(qa): confronta le versioni assegnate dopo pubblicazione",
@@ -1740,26 +1760,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "87d878603ab904f8c42860571785b1608adb7b56",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1510,
-      "title": "docs: collauda installazione pulita e runner Scheduler su Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1510",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-12T20:17:36Z",
-      "mergedAt": "2026-12-12T20:17:34Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "524b3ccd15bb8228fbaeae89b3ece7c87aff4a6a",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -8246,13 +8246,31 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_VERSIONS.md#cfg-02-ac-48--evidenza-parziale",
         "evidence_note": "Joomla: discente iscritto prima dell'aggiornamento resta a 100% sulla V1 con una lezione; il nuovo iscritto apre la V2 a 0% con due lezioni richieste. Non verifica snapshot di quiz/PDF dopo upgrade o cambi globali."
+      },
+      {
+        "id": "QA-CFG-07452-QUIZ-AND-CERTIFICATE-SNAPSHOTS",
+        "requirement_ids": [
+          "CFG-02"
+        ],
+        "title": "Conservazione di tentativo e PDF in Joomla",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_SNAPSHOTS.md#cfg-02-tentativi-e-attestati",
+        "evidence_note": "Il tentativo V3 conserva esito/risposta/soglia/timer dopo una revisione della banca e la V4 con nuove regole. V5 completa e genera un PDF di una pagina; il modello globale cambia ma il PDF rimane identico byte per byte dopo il riscarico. Titolo ripristinato. Upgrade pacchetto non verificato per questo insieme."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.52-dev",
-    "createdAt": "2026-12-14T10:27:46Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49263791167/artifacts/16740341719"
+    "createdAt": "2026-12-14T10:57:37Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49268901525/artifacts/16742193703"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
