@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-14T23:37:19.942566+00:00",
+  "generatedAt": "2026-12-14T23:45:47.044472+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "fa6fa3f0894e21a6b217e3d42e805a6a920e46e5",
+  "sourceCommit": "697c2abfc48bebb2459e951efc163cf1e5e2e838",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 69.66,
@@ -165,8 +165,8 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 12,
-    "issuesOpen": 22,
+    "prOpen": 11,
+    "issuesOpen": 21,
     "p0": 0,
     "p1": 1
   },
@@ -176,39 +176,39 @@
       "title": "fix(preferences): separa titolo browser e intestazione Joomla",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1692",
       "status": "open",
-      "draft": true,
-      "updated": "2026-12-14T23:36:53Z",
-      "mergedAt": null,
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "97644481d87290665dd6702a0cdaa34345b93947",
-      "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49418040124"
-      }
-    },
-    {
-      "number": 1691,
-      "title": "fix(classroom): mostra lo stato delle lezioni già completate",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1691",
-      "status": "open",
       "draft": false,
-      "updated": "2026-12-14T23:36:53Z",
+      "updated": "2026-12-14T23:45:23Z",
       "mergedAt": null,
       "labels": [
         "bug",
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "8319df2350165aa76dd037e60292c30e30e8bde7",
+      "headSha": "c5f7dfe218e1fa2c46a5e7c3428363366db8bcc3",
       "ci": {
         "status": "in_progress",
         "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49421096264"
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49422500958"
+      }
+    },
+    {
+      "number": 1693,
+      "title": "fix(enrolment): non proporre approvazioni con ammissioni chiuse",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1693",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-14T23:45:22Z",
+      "mergedAt": null,
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "dd60cf89470c7ab7c2b6292fac3ba2326bc3a7d9",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49419799113"
       }
     },
     {
@@ -392,23 +392,23 @@
       }
     },
     {
-      "number": 1693,
-      "title": "fix(enrolment): non proporre approvazioni con ammissioni chiuse",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1693",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-14T23:29:11Z",
-      "mergedAt": null,
+      "number": 1691,
+      "title": "fix(classroom): mostra lo stato delle lezioni già completate",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1691",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-14T23:45:20Z",
+      "mergedAt": "2026-12-14T23:45:17Z",
       "labels": [
         "bug",
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "dd60cf89470c7ab7c2b6292fac3ba2326bc3a7d9",
+      "headSha": "8319df2350165aa76dd037e60292c30e30e8bde7",
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49419799113"
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49421096264"
       }
     },
     {
@@ -1988,26 +1988,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1581,
-      "title": "fix(release): collega l’update Joomla al package installato",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1581",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-13T17:56:31Z",
-      "mergedAt": "2026-12-13T17:56:29Z",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "5a694373849c0bf8fb8a0c574c4dd7078e281f77",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -2117,18 +2097,6 @@
         "P2"
       ],
       "updated": "2026-12-14T17:19:45Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1656,
-      "title": "Aula: «Mark lesson as completed» resta attivo per una lezione testuale già completata",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1656",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-14T17:19:38Z",
       "milestone": "1.0.0"
     },
     {
@@ -11411,9 +11379,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.74.54-dev",
-    "createdAt": "2026-12-14T23:36:38Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49419681662/artifacts/16825131657"
+    "name": "JD-Learn-0.74.55-dev",
+    "createdAt": "2026-12-14T23:43:08Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49421096264/artifacts/16824687959"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
