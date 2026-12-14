@@ -1093,10 +1093,10 @@
     "area": "UI",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "177;190;500;502;504;506;526;1284",
     "todo": "Nessuno nel perimetro approvato 1.0.0.",
-    "tests": "AC-21/32/75: provare due template reali, CSS WAM, stile essenziale, player, layout e accessibilità; collaudo manuale pendente.",
+    "tests": "Verificati opt-out WAM, asset essenziale, focus e filtri nel catalogo con figlio Cassiopeia a viewport stretto. Restano template indipendente, altre viste, CSS personalizzato, player e accessibilità estesa.",
     "criteria": "Cascata e layout.  CSS base con bassa specificità, selettori circoscritti e uso minimo giustificato di `!important`; ID forniti come punti di personalizzazione, senza usarli sistematicamente per rendere troppo specifico il foglio base. Documentare come caricare il foglio del template/personalizzazione dopo gli asset base tramite i meccanismi Joomla. Consentire una modalità di stile essenziale mantenendo funzionalità e accessibilità. Non inserire grandi fogli inline o imporre un framework UI globale al template"
   },
   {
