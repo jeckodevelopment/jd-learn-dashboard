@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-14T13:58:29.261302+00:00",
+  "generatedAt": "2026-12-14T15:23:39.712156+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "f718a0a9b95b338e7c47d8a3d096a8fa10c35acf",
+  "sourceCommit": "dd7ef7da83aface95c16dace3a5cfd49cd1104d5",
   "progress": 100.0,
   "developmentProgress": 100.0,
-  "manualAcceptanceProgress": 61.54,
+  "manualAcceptanceProgress": 61.97,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 144,
-    "requirements_not_run": 90,
-    "requirements_partial": 78,
+    "requirements_with_recorded_result": 145,
+    "requirements_not_run": 89,
+    "requirements_partial": 79,
     "requirements_passed": 66,
     "requirements_failed": 0,
-    "coverage_percent": 61.54,
+    "coverage_percent": 61.97,
     "fully_accepted_percent": 28.21
   },
   "macroareas": [
@@ -122,7 +122,7 @@
       "software_missing_criteria": 0,
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
-      "manual_acceptance_coverage_percent": 71.05,
+      "manual_acceptance_coverage_percent": 73.68,
       "manual_fully_accepted_percent": 21.05,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 8,
+    "issuesOpen": 10,
     "p0": 0,
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1640,
+      "title": "docs: collaudo Joomla delle versioni e logout dall’aula",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1640",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-14T15:23:10Z",
+      "mergedAt": "2026-12-14T15:23:06Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "100961759e229727b1f5f9dac856b74c0c7a91e9",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49319268506"
+      }
+    },
     {
       "number": 1638,
       "title": "docs: verbale finale sulle descrizioni e sui riferimenti DOM",
@@ -446,9 +466,9 @@
       "milestone": "1.0.0",
       "headSha": "0cd676d6e914e81bd6a49d7e4bfc329a3672967a",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49271531479"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1748,29 +1768,33 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1529,
-      "title": "docs(qa): registra la persistenza dei campi Joomla raggruppati",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1529",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-12T23:40:44Z",
-      "mergedAt": "2026-12-12T23:40:42Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "1c7c49c5e105a5942b28fdedb8c0f52316d92fda",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1641,
+      "title": "Calendario corso: il testo sulla fine di pubblicazione non distingue catalogo e aula già assegnata",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1641",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-14T15:21:32Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 1639,
+      "title": "Aula: il logout da una lezione riporta alla stessa pagina e mostra un errore 401",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1639",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-14T15:13:19Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1637,
       "title": "Attestati: ID columnList duplicato nelle tabelle del backend",
@@ -9192,13 +9216,49 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_ADMIN_DOM_REFERENCES.md",
         "evidence_note": "Nella stessa pagina gli elenchi colonne della tabella attestati e della sezione corsi completati senza attestato hanno ID columnList identico. Nessuna regressione funzionale osservata nel controllo da tastiera. #1637."
+      },
+      {
+        "id": "QA-AUT-07452-V1-V2-EVENING-FOLLOWUP",
+        "requirement_ids": [
+          "AUT-04"
+        ],
+        "title": "Due iscrizioni su versioni didattiche distinte",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_EVENING_VERSION_AND_LOGOUT.md",
+        "evidence_note": "Confronto esplicito, conferma richiesta; V1 conserva 100% e prima lezione, nuova iscrizione vede entrambe in V2 e passa 0→50→100%. Esito supplementare; nessuna nuova accettazione."
+      },
+      {
+        "id": "QA-CFG-07452-CLASSROOM-LOGOUT-401",
+        "requirement_ids": [
+          "CFG-03"
+        ],
+        "title": "Logout Joomla dall'aula termina sulla pagina 401",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_EVENING_VERSION_AND_LOGOUT.md",
+        "evidence_note": "Riprodotto per due discenti sintetici V1 e V2: sessione terminata, stessa URL aula, pagina errore generica con 401 e nessun contenuto. Dalla scheda pubblica compare Sign in to start. #1639; altri scenari CFG-03 non coperti."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.52-dev",
-    "createdAt": "2026-12-14T13:54:10Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49300712906/artifacts/16759957718"
+    "createdAt": "2026-12-14T15:21:49Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49319268506/artifacts/16774005027"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
