@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-14T12:14:41.262418+00:00",
+  "generatedAt": "2026-12-14T12:27:42.768665+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "3b8cb5e6c761e27b4be5f6d01f31e4e8f2bb6971",
+  "sourceCommit": "f287b90d8167948ba0cdfd202b86c4657d26c076",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 60.26,
@@ -171,6 +171,26 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1628,
+      "title": "docs(qa): verifica sostituzione allegati e finestra della lezione",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1628",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-14T12:27:13Z",
+      "mergedAt": "2026-12-14T12:27:10Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "57d60b6c2a07f777b5cd13e461bfaf06f45bba65",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49284456628"
+      }
+    },
     {
       "number": 1627,
       "title": "docs(qa): accetta CFG-02 dopo il collaudo di upgrade Joomla",
@@ -446,9 +466,9 @@
       "milestone": "1.0.0",
       "headSha": "b51b2a67fc1834e9d525053dea1810548067e906",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49234135833"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1740,26 +1760,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "166db27c7f1ccfc22d78231de3a76f941781994c",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1520,
-      "title": "docs(qa): registra la copertina dal Media Manager Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1520",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-12T22:08:16Z",
-      "mergedAt": "2026-12-12T22:08:13Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "50e5a91a0cc56a2203a7b7a75877169c5559eb17",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -8612,13 +8612,67 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_MATERIALS_DELIVERY.md",
         "evidence_note": "Dopo download e ricarica dell'aula, corso ancora a 0% e completamento manuale ancora disponibile. Non attesta policy retention o tutti i formati."
+      },
+      {
+        "id": "QA-MAT-07452-REPLACE-WITH-HISTORY",
+        "requirement_ids": [
+          "MAT-06"
+        ],
+        "title": "Sostituzione dell’allegato nella sola nuova versione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_MATERIAL_REPLACEMENT.md",
+        "evidence_note": "V2 sostituisce il TXT mentre V1 conserva TXT e PDF storico. Tre download distinti confrontati byte per byte; iscrizioni V1/V2 separate. Restano rimozione fisica, Scheduler e backup/upgrade."
+      },
+      {
+        "id": "QA-ISC-07452-CURRENT-VERSION-MANUAL-NO-DUPLICATE",
+        "requirement_ids": [
+          "ISC-01"
+        ],
+        "title": "Ammissione manuale alla V2 senza duplicazione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_MATERIAL_REPLACEMENT.md",
+        "evidence_note": "Anteprima con V2 e edizione 8; conferma esplicita per #793. Nuova anteprima segnala iscrizione già presente, una riga V2 Not started; la precedente V1 rimane distinta. Esclusi capienza e ACL variabili."
+      },
+      {
+        "id": "QA-STA-07452-LESSON-DEADLINE-INSUFFICIENT",
+        "requirement_ids": [
+          "STA-02"
+        ],
+        "title": "Finestra della singola lezione insufficiente per avviare quiz",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_MATERIAL_REPLACEMENT.md",
+        "evidence_note": "V3 con chiusura solo lezione; il quiz richiede 1800 secondi contro 636 residui, niente Start a new attempt e contatore 0/1. Nessun troncamento né migrazione delle iscrizioni V1/V2."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.52-dev",
-    "createdAt": "2026-12-14T12:10:40Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49281736305/artifacts/16749097919"
+    "createdAt": "2026-12-14T12:24:29Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49284456628/artifacts/16749773294"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
