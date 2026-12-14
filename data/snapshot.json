@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-14T13:33:55.595011+00:00",
+  "generatedAt": "2026-12-14T13:46:04.276666+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "da91f95067e9d7587b07825606114a1e3aa20c09",
+  "sourceCommit": "8d874a4220701284aef4fcdacec1ccc3b2d06f71",
   "progress": 100.0,
   "developmentProgress": 100.0,
-  "manualAcceptanceProgress": 60.26,
+  "manualAcceptanceProgress": 61.54,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 141,
-    "requirements_not_run": 93,
-    "requirements_partial": 76,
-    "requirements_passed": 65,
+    "requirements_with_recorded_result": 144,
+    "requirements_not_run": 90,
+    "requirements_partial": 78,
+    "requirements_passed": 66,
     "requirements_failed": 0,
-    "coverage_percent": 60.26,
-    "fully_accepted_percent": 27.78
+    "coverage_percent": 61.54,
+    "fully_accepted_percent": 28.21
   },
   "macroareas": [
     {
@@ -26,7 +26,7 @@
       "software_missing_criteria": 0,
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
-      "manual_acceptance_coverage_percent": 76.74,
+      "manual_acceptance_coverage_percent": 81.4,
       "manual_fully_accepted_percent": 51.16,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
@@ -122,8 +122,8 @@
       "software_missing_criteria": 0,
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
-      "manual_acceptance_coverage_percent": 68.42,
-      "manual_fully_accepted_percent": 18.42,
+      "manual_acceptance_coverage_percent": 71.05,
+      "manual_fully_accepted_percent": 21.05,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 7,
+    "issuesOpen": 8,
     "p0": 0,
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1636,
+      "title": "docs: accettazione CORE-17 e collaudi template e Scheduler",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1636",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-14T13:45:41Z",
+      "mergedAt": "2026-12-14T13:45:39Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "8d47f74547288299d9e3939170cebbfd22813d66",
+      "ci": {
+        "status": "completed",
+        "conclusion": "cancelled",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49299052186"
+      }
+    },
     {
       "number": 1635,
       "title": "docs: verbali Joomla su ammissioni, audit e recupero attestati",
@@ -446,9 +466,9 @@
       "milestone": "1.0.0",
       "headSha": "f86cabcd604036df4e0c93087230810d26dd549e",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49263791167"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1748,29 +1768,21 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1526,
-      "title": "docs(qa): registra il ripristino conservativo dei percorsi",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1526",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-12T23:14:45Z",
-      "mergedAt": "2026-12-12T23:14:42Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "5f9cf51afc243cc47d92c9e183a8fd40db423811",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1637,
+      "title": "Attestati: ID columnList duplicato nelle tabelle del backend",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1637",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-14T13:42:24Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1634,
       "title": "Il registro delle richieste propone Approve enrollment anche con ammissioni già chiuse",
@@ -9000,13 +9012,139 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_VIDEO_COMPARISON.md",
         "evidence_note": "Il player incorporato e lo stesso video sul sito ufficiale si fermano a 0:00 / 0:19. Nessuna causa attribuita o riproduzione/completamento accettati."
+      },
+      {
+        "id": "QA-CORE-07452-TRANSACTIONAL-AND-JOOMLA-AUDIT-FULL",
+        "requirement_ids": [
+          "CORE-17"
+        ],
+        "title": "Audit Joomla e dominio, rollback, autorizzazioni e aggiornamento",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_CORE17_ACCEPTED.md",
+        "evidence_note": "Su Joomla nativo, ruolo senza gestione rifiutato, stato/log invariati; errore controllato dopo audit ripristina corso/storico e registro. Transizione valida correla i due registri senza payload personale; replay non duplica. UI IT/EN, attivazione/disattivazione e persistenza righe/stato plugin in upgrade Joomla da .42-dev a .52-dev verificati."
+      },
+      {
+        "id": "QA-CORE-07452-NATIVE-CHILD-CATALOG-OVERRIDE",
+        "requirement_ids": [
+          "CORE-05"
+        ],
+        "title": "Override Joomla del catalogo su tema figlio con ripristino",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_NATIVE_TEMPLATE_CHILD.md",
+        "evidence_note": "Il figlio assegnato alla sola voce QA renderizza l’override inerte del catalogo, stessa scheda, filtri da tastiera e rotta corretta. Home e componente intatti; ripristinato Use Default."
+      },
+      {
+        "id": "QA-UI-07452-TEMPLATE-CHILD-CATALOG-TOKENS",
+        "requirement_ids": [
+          "UI-03"
+        ],
+        "title": "Token di raggio e gap attivi nella sola vista catalogo",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_NATIVE_TEMPLATE_CHILD.md",
+        "evidence_note": "Raggio/gap 23/31 px reali nel CSS del figlio, 8/20 al ripristino. Home non carica asset. Non prova tutti i token, viewport o template indipendenti."
+      },
+      {
+        "id": "QA-UI-07452-CATALOG-MARKUP-STYLING-BOUNDARY",
+        "requirement_ids": [
+          "UI-05"
+        ],
+        "title": "Override HTML nativo e CSS del figlio circoscritti al catalogo",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_NATIVE_TEMPLATE_CHILD.md",
+        "evidence_note": "Marcatore inerte, due schede identiche, ricerca, reset e rotta non cambiano. Non prova tutti i sottolayout o upgrade nel template alternativo."
+      },
+      {
+        "id": "QA-MAT-07452-SCHEDULER-OLD-ORPHAN-ONLY",
+        "requirement_ids": [
+          "MAT-06"
+        ],
+        "title": "Pulizia fisica solo dell’asset orfano oltre soglia",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_MATERIAL_CLEANUP_NATIVE.md",
+        "evidence_note": "Scheduler Joomla nativo elimina riga/file orfano vecchio e preserva orfano recente, allegato storico referenziato e attestati. Non è verifica del backup/upgrade sul sito di destinazione."
+      },
+      {
+        "id": "QA-JOO-07452-SCHEDULER-CLI-MATERIAL-CLEANUP",
+        "requirement_ids": [
+          "JOO-04"
+        ],
+        "title": "Esecuzione mirata del task nativo di pulizia",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_MATERIAL_CLEANUP_NATIVE.md",
+        "evidence_note": "Scheduler:run con un solo task manuale di pulizia; verificati file rimossi e conservati, task mail e coda invariati. Nessun cron del provider o invio."
+      },
+      {
+        "id": "QA-UI-07452-PREFERENCES-DOCUMENT-TITLE-RETEST",
+        "requirement_ids": [
+          "UI-16"
+        ],
+        "title": "Titolo browser non allineato alla voce preferenze su due stili",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_PREFERENCES_TITLE.md",
+        "evidence_note": "Browser Page Title e H1 persistono distinti nel menu, ma il frontend usa H1 anche come title su Cassiopeia e figlio. Consenso non attivato. #1609 ricollaudata."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.52-dev",
-    "createdAt": "2026-12-14T13:32:47Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49296953246/artifacts/16755688762"
+    "createdAt": "2026-12-14T13:44:01Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49299051792/artifacts/16758171587"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
