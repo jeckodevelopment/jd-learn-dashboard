@@ -818,10 +818,10 @@
     "area": "CORE",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "122;187;1297",
     "todo": "Nessuno sul perimetro software approvato; verifiche manuali e ambientali separate.",
-    "tests": "Collaudare AC-22/25 con login, registrazione/attivazione, recupero, profilo, blocco e MFA/IdP configurati sul sito Joomla; nessuna accettazione ambientale attribuita.",
+    "tests": "Verificati blocco Joomla, perdita di accesso nella sessione preesistente e nuovo login con storico invariato. Restano registrazione/attivazione, recupero, profilo, MFA e IdP.",
     "criteria": "Utenti / com_users; Account, registrazione, attivazione, autenticazione, recupero credenziali, blocco e profilo tramite Joomla; rispettare MFA e provider configurati"
   },
   {
@@ -1819,10 +1819,10 @@
     "area": "EDGE",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "110;1267",
     "todo": "Nessuno nel perimetro core approvato.",
-    "tests": "AC-84: collaudo rimozioni, upgrade e personalizzazioni sull'installazione reale; estensioni terze non certificate.",
+    "tests": "Provati rimozione livello senza fallback, diagnostica e ripristino esplicito, cestino con dipendenza, conservazione della lezione dopo disattivazione provider. Resta #1654 sul form, nonché categoria realmente assente, aula con provider, modello attestato e upgrade/personalizzazioni.",
     "criteria": "Rimozione delle configurazioni.  Livello Joomla eliminato o categoria mancante: nessun fallback a Public; corso non fruibile con avviso amministrativo. Provider disabilitato non cancella i video né consente completamenti manuali impliciti. Modello attestato usato non eliminabile senza conservare gli snapshot già emessi. Un aggiornamento del pacchetto conserva template email personalizzati, permessi, file di override e identificatori dei documenti"
   },
   {

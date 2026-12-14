@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-14T16:57:08.439516+00:00",
+  "generatedAt": "2026-12-14T17:05:41.463687+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "df923f4178735fd8726a81d8675516c147848cb1",
+  "sourceCommit": "fd1fc646306dea3c03f8f505abc3765b26ec3011",
   "progress": 100.0,
   "developmentProgress": 100.0,
-  "manualAcceptanceProgress": 63.25,
+  "manualAcceptanceProgress": 64.1,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 148,
-    "requirements_not_run": 86,
-    "requirements_partial": 82,
+    "requirements_with_recorded_result": 150,
+    "requirements_not_run": 84,
+    "requirements_partial": 84,
     "requirements_passed": 66,
     "requirements_failed": 0,
-    "coverage_percent": 63.25,
+    "coverage_percent": 64.1,
     "fully_accepted_percent": 28.21
   },
   "macroareas": [
@@ -122,7 +122,7 @@
       "software_missing_criteria": 0,
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
-      "manual_acceptance_coverage_percent": 76.32,
+      "manual_acceptance_coverage_percent": 78.95,
       "manual_fully_accepted_percent": 21.05,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
@@ -138,7 +138,7 @@
       "software_missing_criteria": 0,
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
-      "manual_acceptance_coverage_percent": 27.45,
+      "manual_acceptance_coverage_percent": 29.41,
       "manual_fully_accepted_percent": 13.73,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 15,
+    "issuesOpen": 16,
     "p0": 0,
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1655,
+      "title": "Collaudo Joomla: configurazioni rimosse e blocco del discente",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1655",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-14T17:05:07Z",
+      "mergedAt": "2026-12-14T17:05:05Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "8620e488593afe5b2426904734fc02e4aad0e704",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49341501167"
+      }
+    },
     {
       "number": 1653,
       "title": "Collaudo Joomla: ciclo percorsi, filtri e storico profilo",
@@ -446,9 +466,9 @@
       "milestone": "1.0.0",
       "headSha": "d416b4ef4b2ad7d8eb4bf9797e7805094d38046f",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49290501342"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1748,29 +1768,21 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1542,
-      "title": "docs(qa): registra la pubblicazione con versioni coesistenti",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1542",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-13T01:21:38Z",
-      "mergedAt": "2026-12-13T01:21:36Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "a66d0daee33931454489477434534900c24c82f7",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1656,
+      "title": "Aula: «Mark lesson as completed» resta attivo per una lezione testuale già completata",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1656",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-14T17:01:05Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1654,
       "title": "Un livello promozionale non più disponibile viene mostrato come Public nel form del corso",
@@ -9863,13 +9875,125 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_EVENING_PATHWAY_LIFECYCLE.md",
         "evidence_note": "Nome modificato in Joomla Users e poi ripristinato. Stesso ID Joomla e stessa iscrizione V4 annullata allo 0%; altro corso completato al 100% in My courses. Nient’altro modificato."
+      },
+      {
+        "id": "QA-EDGE-07452-EVENING-MISSING-ACL-REFERENCE",
+        "requirement_ids": [
+          "EDGE-14"
+        ],
+        "title": "Riferimento promozionale non più disponibile",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_EVENING_INVALID_REFERENCES.md",
+        "evidence_note": "Dopo eliminazione del solo livello Joomla di prova, corso assente dal catalogo e URL 404. La diagnostica segnala il riferimento invalido e torna OK dopo correzione esplicita."
+      },
+      {
+        "id": "QA-EDGE-07452-EVENING-MISSING-ACL-EDITOR",
+        "requirement_ids": [
+          "EDGE-14"
+        ],
+        "title": "Indicazione errata nel form dopo rimozione livello",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_EVENING_INVALID_REFERENCES.md",
+        "evidence_note": "Il form mostra già Public senza avviso mentre la visibilità effettiva non è pubblica. #1654. Non provato salvataggio involontario."
+      },
+      {
+        "id": "QA-EDGE-07452-EVENING-CATEGORY-DEPENDENCY",
+        "requirement_ids": [
+          "EDGE-14",
+          "LIFE-02",
+          "CORE-01"
+        ],
+        "title": "Categoria cestinata e vincolo di eliminazione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_EVENING_INVALID_REFERENCES.md",
+        "evidence_note": "Categoria cestinata nasconde solo il corso dipendente; la rimozione definitiva della categoria con un riferimento viene negata. Ripristino della categoria originaria del corso e cancellazione della sola categoria sintetica a riferimenti zero."
+      },
+      {
+        "id": "QA-EDGE-07452-EVENING-DISABLED-VIDEO-PRESERVES-LESSON",
+        "requirement_ids": [
+          "EDGE-14"
+        ],
+        "title": "Disattivazione plugin e lezione in bozza",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_EVENING_INVALID_REFERENCES.md",
+        "evidence_note": "Conservati lezione, riferimento, tipo e regola copertura; nessuna conversione a manuale. Anteprima editoriale non misura traffico né completamento studente."
+      },
+      {
+        "id": "QA-REP-07452-EVENING-COMBINED-ROSTER-FILTERS",
+        "requirement_ids": [
+          "REP-02",
+          "SCR-14"
+        ],
+        "title": "Registro: filtri per versione, stato e avanzamento",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_EVENING_INVALID_REFERENCES.md",
+        "evidence_note": "Incrociando stato Active con avanzamento e versione, il registro restituisce 1 al 50%, zero con V5, poi 1 al 100% dopo cambio a Completed. Nessuna modifica alle iscrizioni."
+      },
+      {
+        "id": "QA-CORE-07452-EVENING-JOOMLA-ACCOUNT-BLOCK",
+        "requirement_ids": [
+          "CORE-02",
+          "EDGE-01"
+        ],
+        "title": "Blocco e riaccesso con lo stesso account Joomla",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_EVENING_INVALID_REFERENCES.md",
+        "evidence_note": "Dopo il blocco Joomla la sessione preesistente non vede più la pagina personale (404); dopo sblocco e nuova autenticazione ritornano l’iscrizione annullata e il corso al 100% con Review."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.52-dev",
-    "createdAt": "2026-12-14T16:54:29Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49339526994/artifacts/16784501535"
+    "createdAt": "2026-12-14T17:03:50Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49341501167/artifacts/16784547928"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
