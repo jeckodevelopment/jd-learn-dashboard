@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-14T16:44:24.999040+00:00",
+  "generatedAt": "2026-12-14T16:57:08.439516+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "d8e922dc07c8bb559380d409e6b4357b8c4279d4",
+  "sourceCommit": "df923f4178735fd8726a81d8675516c147848cb1",
   "progress": 100.0,
   "developmentProgress": 100.0,
-  "manualAcceptanceProgress": 62.82,
+  "manualAcceptanceProgress": 63.25,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 147,
-    "requirements_not_run": 87,
-    "requirements_partial": 81,
+    "requirements_with_recorded_result": 148,
+    "requirements_not_run": 86,
+    "requirements_partial": 82,
     "requirements_passed": 66,
     "requirements_failed": 0,
-    "coverage_percent": 62.82,
+    "coverage_percent": 63.25,
     "fully_accepted_percent": 28.21
   },
   "macroareas": [
@@ -42,7 +42,7 @@
       "software_missing_criteria": 0,
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
-      "manual_acceptance_coverage_percent": 85.0,
+      "manual_acceptance_coverage_percent": 90.0,
       "manual_fully_accepted_percent": 45.0,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 14,
+    "issuesOpen": 15,
     "p0": 0,
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1653,
+      "title": "Collaudo Joomla: ciclo percorsi, filtri e storico profilo",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1653",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-14T16:56:43Z",
+      "mergedAt": "2026-12-14T16:56:41Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "be14488259aad03f9660ea6b76f9a32c1d88a630",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49339527022"
+      }
+    },
     {
       "number": 1652,
       "title": "Collaudo Joomla: percorsi e stati di iscrizione nella dashboard",
@@ -446,9 +466,9 @@
       "milestone": "1.0.0",
       "headSha": "b53548d4e8e3c22faf483078ccf2369cb0ae1767",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49288601682"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1748,29 +1768,21 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1541,
-      "title": "docs(qa): accetta il registro iscritti essenziale",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1541",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-13T01:13:54Z",
-      "mergedAt": "2026-12-13T01:13:51Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "8ba8eba6e25bd4183191edcb5bad034e8faca419",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1654,
+      "title": "Un livello promozionale non più disponibile viene mostrato come Public nel form del corso",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1654",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-14T16:47:26Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1651,
       "title": "I miei corsi non mostra una richiesta di iscrizione in attesa di approvazione",
@@ -9796,13 +9808,68 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_EVENING_DASHBOARD_PATHWAY.md",
         "evidence_note": "Creazione di percorso valido e Published, con due corsi, visualizza il messaggio inglese Course saved. Il salvataggio persiste correttamente. Ricollaudata #1608, parte Percorsi."
+      },
+      {
+        "id": "QA-LCM-07452-EVENING-PATHWAY-LIFECYCLE",
+        "requirement_ids": [
+          "LCM-05",
+          "SCR-04"
+        ],
+        "title": "Archivio, cestino e ripristino del percorso",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_EVENING_PATHWAY_LIFECYCLE.md",
+        "evidence_note": "Elenco e URL diretto si chiudono con archivio, cestino e ripristino Unpublished. Ripubblicazione esplicita riapre lo stesso URL, conserva due passi ordinati e progresso 50%; stato SEO HTML osservato noindex,nofollow. Il corso condiviso continua ad aprirsi."
+      },
+      {
+        "id": "QA-CORE-07452-EVENING-PATHWAY-FILTERS-CURRICULUM",
+        "requirement_ids": [
+          "CORE-20"
+        ],
+        "title": "Filtri Percorsi e programma nativo da tastiera",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_EVENING_PATHWAY_LIFECYCLE.md",
+        "evidence_note": "Categoria, stato e accesso combinati al submit; ricerca letterale di percentuale e underscore. V4 pubblicata immutata mentre la bozza V5 permette editor unico, modulo richiudibile e Add lesson contestuale; annullato senza salvare."
+      },
+      {
+        "id": "QA-LIFE-07452-EVENING-PROFILE-HISTORY",
+        "requirement_ids": [
+          "LIFE-03"
+        ],
+        "title": "Nome nel profilo Joomla e storico JD Learn",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_EVENING_PATHWAY_LIFECYCLE.md",
+        "evidence_note": "Nome modificato in Joomla Users e poi ripristinato. Stesso ID Joomla e stessa iscrizione V4 annullata allo 0%; altro corso completato al 100% in My courses. Nient’altro modificato."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.52-dev",
-    "createdAt": "2026-12-14T16:41:52Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49336625383/artifacts/16781323423"
+    "createdAt": "2026-12-14T16:54:29Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49339526994/artifacts/16784501535"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
