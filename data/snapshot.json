@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-14T21:22:22.480485+00:00",
+  "generatedAt": "2026-12-14T21:34:40.367854+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "1fcd93b2e59a4443afa1844e4ae304b4c5701f4a",
+  "sourceCommit": "54f4deacca7d04e24115ec6655e5b03a116a83c9",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 69.23,
@@ -171,6 +171,26 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1679,
+      "title": "docs(qa): registra ripresa del quiz e revoche native Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1679",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-14T21:34:16Z",
+      "mergedAt": "2026-12-14T21:34:14Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "d578f1fddaee8592ead27b491f907d1e649434ad",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49396724245"
+      }
+    },
     {
       "number": 1678,
       "title": "docs(qa): registra filtri iscritti e ammissione manuale",
@@ -446,9 +466,9 @@
       "milestone": "1.0.0",
       "headSha": "88696b5eeebfb6d27915a8082e3f8eb0d9a75a87",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49345447468"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1748,26 +1768,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1561,
-      "title": "docs(qa): collaudo della scheda italiana e delle CTA",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1561",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-13T14:56:50Z",
-      "mergedAt": "2026-12-13T14:56:47Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "c68adb9e9204f789555d086acca22230d26df812",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1780,7 +1780,7 @@
         "bug",
         "P2"
       ],
-      "updated": "2026-12-14T21:11:09Z",
+      "updated": "2026-12-14T21:22:47Z",
       "milestone": "1.0.0"
     },
     {
@@ -10819,13 +10819,49 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_ROSTER_AND_MANUAL_ADMISSION.md",
         "evidence_note": "Regola applicata, ma l’anteprima apre la pagina Joomla 409 anziché mostrare il workflow corretto; issue #1677."
+      },
+      {
+        "id": "QA-SCR-07452-OPEN-QUIZ-STATE-ROUNDTRIP",
+        "requirement_ids": [
+          "SCR-15"
+        ],
+        "title": "Ripresa dello stesso quiz dopo sospensione e riattivazione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_OPEN_QUIZ_AND_NATIVE_ACCESS.md",
+        "evidence_note": "Due transizioni distinte, 403 durante la sospensione, risposta salvata e 100% dopo riattivazione; permesso Manager sul solo corso non sufficiente per accedere al registro."
+      },
+      {
+        "id": "QA-CORE-07452-NATIVE-GROUP-LEVEL-AND-CACHE",
+        "requirement_ids": [
+          "CORE-03"
+        ],
+        "title": "Revoche native nella stessa sessione e viste con cache conservativa",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_OPEN_QUIZ_AND_NATIVE_ACCESS.md",
+        "evidence_note": "Revoca distinta di gruppo e viewing access level, storico preservato e separazione delle viste con due discenti; non prova token, Finder o un servizio esterno."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.52-dev",
-    "createdAt": "2026-12-14T21:19:35Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49393963080/artifacts/16810892659"
+    "createdAt": "2026-12-14T21:34:00Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49396723838/artifacts/16811492641"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
