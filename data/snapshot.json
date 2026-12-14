@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-13T23:37:04.236424+00:00",
+  "generatedAt": "2026-12-14T00:22:52.021137+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "2450ac0134bae647f72ef411411f238835d3e9e7",
+  "sourceCommit": "a697948385a5e16c915ecab7623baacc5f733b71",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 58.55,
@@ -165,32 +165,12 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 3,
-    "issuesOpen": 6,
+    "prOpen": 2,
+    "issuesOpen": 4,
     "p0": 0,
-    "p1": 3
+    "p1": 2
   },
   "prs": [
-    {
-      "number": 1606,
-      "title": "fix: ripristina storico dei percorsi e registro recuperi",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1606",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-13T23:13:34Z",
-      "mergedAt": null,
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "13545dbc04d3cdb4edfa61f3e7ddbf9df9530286",
-      "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49177375192"
-      }
-    },
     {
       "number": 1602,
       "title": "fix(teachers): mostra i docenti non pubblicati dopo Unpublish",
@@ -228,6 +208,26 @@
         "status": "completed",
         "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49176912438"
+      }
+    },
+    {
+      "number": 1606,
+      "title": "fix: ripristina storico dei percorsi e registro recuperi",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1606",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-14T00:22:32Z",
+      "mergedAt": "2026-12-14T00:22:30Z",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "8e74dbc764e6fc2a9c7653caffc8eec33cc888d0",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49182968271"
       }
     },
     {
@@ -324,9 +324,9 @@
       "milestone": "1.0.0",
       "headSha": "400e5072f366366299caa45925f297c9d175a257",
       "ci": {
-        "status": "completed",
-        "conclusion": "cancelled",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49172843623"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -344,9 +344,9 @@
       "milestone": "1.0.0",
       "headSha": "61105148f87a4e9dcc87be43a2c08ceefcd37e63",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49170370903"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -364,9 +364,9 @@
       "milestone": "1.0.0",
       "headSha": "fb3bd6e253b5bdf07d50a4c5d7195e6ff137f0f4",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49169133566"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1805,26 +1805,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1482,
-      "title": "Registra le accettazioni EDGE-09 e ACL-DET-03 su Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1482",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-12T15:39:49Z",
-      "mergedAt": "2026-12-12T15:39:47Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "5c9ec463fb3ddc864187e604bb8f75c9f98a0827",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1838,18 +1818,6 @@
         "P1"
       ],
       "updated": "2026-12-13T22:13:44Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1591,
-      "title": "[CORE-16] Il ripristino da Versioni di un percorso restituisce JERROR_LAYOUT_PAGE_NOT_FOUND",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1591",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-13T21:13:01Z",
       "milestone": "1.0.0"
     },
     {
@@ -1873,18 +1841,6 @@
         "P2"
       ],
       "updated": "2026-12-13T16:20:39Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1569,
-      "title": "[CORE-17] Il registro Joomla mostra il segnaposto {username} nel recupero programma",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1569",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-13T15:57:10Z",
       "milestone": "1.0.0"
     },
     {
@@ -7931,9 +7887,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.74.49-dev",
-    "createdAt": "2026-12-13T23:36:30Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49178909064/artifacts/16704005254"
+    "name": "JD-Learn-0.74.50-dev",
+    "createdAt": "2026-12-14T00:15:08Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49182968271/artifacts/16705315927"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
