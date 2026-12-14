@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-14T22:40:49.382358+00:00",
+  "generatedAt": "2026-12-14T22:50:02.708151+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "2ff77a19f6b49df02b5aa6dee77f03636fa588f3",
+  "sourceCommit": "d4ef8b4623b936737c384cd19a265075a12b3409",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 69.66,
   "manualAcceptance": {
     "requirements_with_recorded_result": 163,
     "requirements_not_run": 71,
-    "requirements_partial": 90,
-    "requirements_passed": 73,
+    "requirements_partial": 89,
+    "requirements_passed": 74,
     "requirements_failed": 0,
     "coverage_percent": 69.66,
-    "fully_accepted_percent": 31.2
+    "fully_accepted_percent": 31.62
   },
   "macroareas": [
     {
@@ -139,7 +139,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 33.33,
-      "manual_fully_accepted_percent": 13.73,
+      "manual_fully_accepted_percent": 15.69,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -172,13 +172,33 @@
   },
   "prs": [
     {
+      "number": 1687,
+      "title": "docs(qa): registra le accettazioni MAT-07, CORE-07 e ISC-01",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1687",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-12-14T22:49:45Z",
+      "mergedAt": null,
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "3ef70d90646b1ca0f78114cacffb1e4f5c0273cf",
+      "ci": {
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49412863338"
+      }
+    },
+    {
       "number": 1686,
       "title": "docs(qa): registra l’accettazione Joomla PRI-01",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1686",
-      "status": "open",
+      "status": "merged",
       "draft": false,
-      "updated": "2026-12-14T22:40:42Z",
-      "mergedAt": null,
+      "updated": "2026-12-14T22:49:33Z",
+      "mergedAt": "2026-12-14T22:49:30Z",
       "labels": [
         "documentation",
         "P2"
@@ -186,8 +206,8 @@
       "milestone": "1.0.0",
       "headSha": "9cc10da478b6958e3e9730163ba2ff00d3449fe1",
       "ci": {
-        "status": "queued",
-        "conclusion": null,
+        "status": "completed",
+        "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49411229139"
       }
     },
@@ -446,9 +466,9 @@
       "milestone": "1.0.0",
       "headSha": "693096a5744a1a559f24c6c1f8e933ce64c14b5c",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49372025170"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1763,26 +1783,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "cab3ffbd86edaec0d8511fc8f6dab3439cf7108e",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1572,
-      "title": "docs(qa): accettazione aula, contenuti, rotte e metadati Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1572",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-13T16:27:15Z",
-      "mergedAt": "2026-12-13T16:27:13Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "b7655c42248cff8b41c94d7c5c983ecb6112696e",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -11073,13 +11073,67 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_LIFECYCLE_PRIVACY_ACCEPTANCE.md",
         "evidence_note": "AC-63: richiesta non confermata e attestato sottoposto a conservazione rifiutati; rimozione confermata conserva punteggio e dissocia identità; oggetti SMTP/job/backup non collaudati."
+      },
+      {
+        "id": "QA-PRI-07452-RETENTION-AND-SCOPED-ERASURE",
+        "requirement_ids": [
+          "PRI-01"
+        ],
+        "title": "Configurazione e anteprima di conservazione, eccezioni e dissociazione",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_PRIVACY_RETENTION_AND_ASSOCIATIONS.md",
+        "evidence_note": "Cinque intervalli indipendenti in Joomla; default non configurati ripristinati; anteprima per classi, limiti non distruttivi, storico motivato e rimozione nativa selettiva con blocco dell’attestato da conservare. Nessuna email."
+      },
+      {
+        "id": "QA-CORE-07452-NATIVE-PRIVACY-EXPORT",
+        "requirement_ids": [
+          "CORE-08"
+        ],
+        "title": "Export Joomla di dati didattici e storico operativo",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_PRIVACY_RETENTION_AND_ASSOCIATIONS.md",
+        "evidence_note": "Il modello nativo rifiuta richiesta non confermata; export confermato per account comprende progressi, tentativi, risposte, storico e attestati del solo titolare. Identità sostitutiva senza dati precedenti. Classi facoltative non tutte esercitate."
+      },
+      {
+        "id": "QA-CORE-07452-ASSOCIATION-SELECTOR-21",
+        "requirement_ids": [
+          "CORE-07"
+        ],
+        "title": "Ricerca traduzioni, persistenza e reciprocità",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_PRIVACY_RETENTION_AND_ASSOCIATIONS.md",
+        "evidence_note": "Opzioni del corso: 21 candidati italiani, ricerca per titolo/ID, scollegamento senza risultati, campo inglese indipendente, associazione reciproca persistente e rimossa. Ruolo limitato e check-out altrui non esercitati."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.52-dev",
-    "createdAt": "2026-12-14T22:38:35Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49409597544/artifacts/16818006580"
+    "createdAt": "2026-12-14T22:48:55Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49411229139/artifacts/16817344432"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
