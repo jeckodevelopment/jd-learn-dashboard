@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-14T21:34:40.367854+00:00",
+  "generatedAt": "2026-12-14T21:47:46.607956+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "54f4deacca7d04e24115ec6655e5b03a116a83c9",
+  "sourceCommit": "c87fa75ceb096143c7e76a8682e51ba60907d5b5",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 69.23,
   "manualAcceptance": {
     "requirements_with_recorded_result": 162,
     "requirements_not_run": 72,
-    "requirements_partial": 96,
-    "requirements_passed": 66,
+    "requirements_partial": 95,
+    "requirements_passed": 67,
     "requirements_failed": 0,
     "coverage_percent": 69.23,
-    "fully_accepted_percent": 28.21
+    "fully_accepted_percent": 28.63
   },
   "macroareas": [
     {
@@ -27,7 +27,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 93.02,
-      "manual_fully_accepted_percent": 51.16,
+      "manual_fully_accepted_percent": 53.49,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -165,12 +165,49 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 0,
+    "prOpen": 1,
     "issuesOpen": 23,
     "p0": 0,
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1681,
+      "title": "docs(qa): accettazione Joomla CORE-15",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1681",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-12-14T21:47:42Z",
+      "mergedAt": null,
+      "labels": [],
+      "milestone": null,
+      "headSha": "e9545c776af5aaabb82dcd1802787e64458ab411",
+      "ci": {
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "number": 1680,
+      "title": "Collaudo Joomla: accettazione integrale SCR-15",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1680",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-14T21:47:24Z",
+      "mergedAt": "2026-12-14T21:47:22Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "9f1e0216b6b9f1002d2e44fd563242630189cb59",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49399375204"
+      }
+    },
     {
       "number": 1679,
       "title": "docs(qa): registra ripresa del quiz e revoche native Joomla",
@@ -446,9 +483,9 @@
       "milestone": "1.0.0",
       "headSha": "83209969f59ef13330194748711b7ccd311048db",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49347976246"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1743,26 +1780,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "3cb592fbb57ace39471ce9fed8a90bd34d730965",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1562,
-      "title": "docs(qa): accettazione SCR-02 categorie e accesso",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1562",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-13T15:17:40Z",
-      "mergedAt": "2026-12-13T15:17:38Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "10f61f97865cdba8033dbadf26ec4160d8c75bd0",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -10855,13 +10872,31 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_OPEN_QUIZ_AND_NATIVE_ACCESS.md",
         "evidence_note": "Revoca distinta di gruppo e viewing access level, storico preservato e separazione delle viste con due discenti; non prova token, Finder o un servizio esterno."
+      },
+      {
+        "id": "QA-SCR-07452-SENSITIVE-ENROLMENT-ACCEPTANCE",
+        "requirement_ids": [
+          "SCR-15"
+        ],
+        "title": "Accettazione delle operazioni singole sensibili sulle iscrizioni",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_SENSITIVE_ENROLMENT_ACCEPTANCE.md",
+        "evidence_note": "AC-54/58/83 nel perimetro core di SCR-15. Ammissione e decisione uniche; ruoli, revoca tra anteprima e conferma, ripristino dello stesso quiz; migrazione non quiz, replay e audit; blocco del quiz aperto e dell’anteprima resa obsoleta dalla pubblicazione V3. Prove cumulative e limiti nel verbale."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.52-dev",
-    "createdAt": "2026-12-14T21:34:00Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49396723838/artifacts/16811492641"
+    "createdAt": "2026-12-14T21:47:03Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49399375204/artifacts/16813485834"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
