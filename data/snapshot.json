@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-14T23:00:34.498268+00:00",
+  "generatedAt": "2026-12-14T23:20:19.240027+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
   "sourceCommit": "030d79bcfdd90cc6fe154a165a96fab8fd808d13",
   "progress": 100.0,
@@ -165,30 +165,130 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 1,
+    "prOpen": 6,
     "issuesOpen": 24,
     "p0": 0,
     "p1": 1
   },
   "prs": [
     {
-      "number": 1689,
-      "title": "fix(admin): nomina la griglia permessi del corso",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1689",
+      "number": 1694,
+      "title": "fix(certificates): distingui i controlli colonne Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1694",
       "status": "open",
       "draft": true,
-      "updated": "2026-12-14T23:00:12Z",
+      "updated": "2026-12-14T23:20:07Z",
       "mergedAt": null,
       "labels": [
         "bug",
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "0b0fec4c8fac0cff2e6596fd3c424ba5c6b43002",
+      "headSha": "21d15b5bb11c4f2b7e52246941f4943459037284",
       "ci": {
         "status": "in_progress",
         "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49414715340"
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49418256230"
+      }
+    },
+    {
+      "number": 1689,
+      "title": "fix(admin): nomina la griglia permessi del corso",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1689",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-12-14T23:19:14Z",
+      "mergedAt": null,
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "69953b88b2a9711e824e1e9a201a7afe831bec92",
+      "ci": {
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49418098689"
+      }
+    },
+    {
+      "number": 1690,
+      "title": "fix(materials): non offrire anteprime senza consegna PHP",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1690",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-14T23:18:53Z",
+      "mergedAt": null,
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "da8fac2c7ee1943f7168705227b4505a51adb132",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49418046828"
+      }
+    },
+    {
+      "number": 1692,
+      "title": "fix(preferences): separa titolo browser e intestazione Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1692",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-14T23:18:51Z",
+      "mergedAt": null,
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "97644481d87290665dd6702a0cdaa34345b93947",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49418040124"
+      }
+    },
+    {
+      "number": 1691,
+      "title": "fix(classroom): mostra lo stato delle lezioni già completate",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1691",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-14T23:18:49Z",
+      "mergedAt": null,
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "1cbfd281b18b6994c52861b3681258b7f50d4592",
+      "ci": {
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "number": 1693,
+      "title": "fix(enrolment): non proporre approvazioni con ammissioni chiuse",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1693",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-14T23:18:47Z",
+      "mergedAt": null,
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "34859c54d745983d4ae3a0a239013af1092f112b",
+      "ci": {
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49418024023"
       }
     },
     {
@@ -326,9 +426,9 @@
       "milestone": "1.0.0",
       "headSha": "e9545c776af5aaabb82dcd1802787e64458ab411",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49401395581"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -346,9 +446,9 @@
       "milestone": "1.0.0",
       "headSha": "9f1e0216b6b9f1002d2e44fd563242630189cb59",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49399375204"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -366,9 +466,9 @@
       "milestone": "1.0.0",
       "headSha": "d578f1fddaee8592ead27b491f907d1e649434ad",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49396724245"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -386,9 +486,9 @@
       "milestone": "1.0.0",
       "headSha": "66e6e25155aed1a1dec8dfcf6bc76abec6b72806",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49393963080"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -406,9 +506,9 @@
       "milestone": "1.0.0",
       "headSha": "5efe2b25be597a0c8cf2ee7a7f0525c1a332efed",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49386551389"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -426,9 +526,9 @@
       "milestone": "1.0.0",
       "headSha": "1ef1095858fb822f335da671da04d0aa0542472a",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49384655119"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -446,9 +546,9 @@
       "milestone": "1.0.0",
       "headSha": "d4a60c5f61459635eb196a58bcf63f807f713ea4",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49380920817"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
