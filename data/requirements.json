@@ -1360,7 +1360,7 @@
     "manual": "Parziale",
     "prs": "162;686;1139;1140;1142;1279",
     "todo": "Nessuno nel perimetro software approvato SCR SCR-03 1.0.0: 5/5 criteri implemented. Collaudo Joomla separato.",
-    "tests": "Restano combinazioni di ruolo/stato, override e lingue; verificato ritorno senza attribuzione di accesso anche con scheda pubblica.",
+    "tests": "Restano combinazioni di ruolo/stato, override e lingue; verificato ritorno senza attribuzione di accesso anche con scheda pubblica. Resta anche la risoluzione del ritratto Contatti (#1647).",
     "criteria": "Scheda e azioni dei corsi core."
   },
   {
@@ -1786,10 +1786,10 @@
     "area": "EDGE",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "65;183;192;266;1266",
     "todo": "Nessuno nel perimetro core; collaudo Joomla e integrazioni terze separati.",
-    "tests": "Collaudo Joomla AC-71/119/120/125, configurazioni reali di routing e indicizzazione.",
+    "tests": "AC-71/119/120/125: valore editoriale ripristinato senza variare definizione, versione o progresso; URL storico noindex/nofollow e negato a ospite o accesso revocato. Restano snapshot integrale dei campi pertinenti, tutti i ruoli e configurazioni di routing/indicizzazione effettive.",
     "criteria": "Versioni e revisioni native.  Ogni iscrizione conserva una versione didattica; le revisioni editoriali sono gestite da Joomla Content History. Salvare o ripristinare titolo, presentazione e profilo docente aggiorna i dati correnti secondo ACL, senza cambiare la versione attiva o i risultati assegnati. Ripristinare una struttura con requisiti diversi prepara una nuova versione in bozza. I valori custom pertinenti alla fruizione sono acquisiti nello snapshot di pubblicazione; definizioni e campi decorativi correnti rimangono nel core. Categoria, livelli e disponibilità sono controllati correntemente, senza concedere diritti storici. Gli URL storici rimangono autorizzati e non indicizzabili autonomamente."
   },
   {
