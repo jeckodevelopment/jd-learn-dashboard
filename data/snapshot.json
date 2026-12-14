@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-14T20:35:03.390819+00:00",
+  "generatedAt": "2026-12-14T21:06:50.446579+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "9cdf67ead45ed20fc14a9c06a327f0489b75a752",
+  "sourceCommit": "bf6172a5505bf1d00d9a39b5bd7cfb2c3f05b144",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 69.23,
@@ -171,6 +171,26 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1676,
+      "title": "docs(qa): registra ordinamento categorie e revisione del quiz in aula",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1676",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-14T21:06:25Z",
+      "mergedAt": "2026-12-14T21:06:22Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "5efe2b25be597a0c8cf2ee7a7f0525c1a332efed",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49386551389"
+      }
+    },
     {
       "number": 1674,
       "title": "docs(qa): registra docente senza categoria e ciclo della banca domande",
@@ -446,9 +466,9 @@
       "milestone": "1.0.0",
       "headSha": "8620e488593afe5b2426904734fc02e4aad0e704",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49341501167"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1748,26 +1768,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1559,
-      "title": "docs(qa): accettazione UI-24 e ricollaudi multilingue e quiz",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1559",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-13T14:41:34Z",
-      "mergedAt": "2026-12-13T14:41:31Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "5469c121570e400d80af9ad801de730150818a95",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1780,7 +1780,7 @@
         "bug",
         "P2"
       ],
-      "updated": "2026-12-14T20:26:37Z",
+      "updated": "2026-12-14T21:06:39Z",
       "milestone": "1.0.0"
     },
     {
@@ -10699,13 +10699,67 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_TEACHER_AND_QUESTION_BANK.md",
         "evidence_note": "Scrittura riuscita su nuova domanda e su copia aggiornata, ma l’editor rimane aperto. Difetto #1673."
+      },
+      {
+        "id": "QA-CORE-07452-QUESTION-CATEGORY-ORDER-RENAME",
+        "requirement_ids": [
+          "CORE-01"
+        ],
+        "title": "Ordinamento, accesso e ricollocazione per categorie native delle domande",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_CATEGORY_ORDER_AND_QUIZ_REVISION.md",
+        "evidence_note": "Ordine persistente dopo ricarica, accessi Public/Registered distinti; rinomina conserva ID, alias e domanda associata."
+      },
+      {
+        "id": "QA-CORE-07452-QUESTION-CATEGORY-COUNT-1675",
+        "requirement_ids": [
+          "CORE-01"
+        ],
+        "title": "Apertura della banca domande dal conteggio categoria",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_CATEGORY_ORDER_AND_QUIZ_REVISION.md",
+        "evidence_note": "Conteggio Unpublished corretto ma navigazione al backend view=questions con HTTP 404, difetto #1675."
+      },
+      {
+        "id": "QA-QUI-07452-PINNED-REVISION-END-TO-END",
+        "requirement_ids": [
+          "QUI-02"
+        ],
+        "title": "Revisione fissata dalla banca domande al tentativo del discente",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_CATEGORY_ORDER_AND_QUIZ_REVISION.md",
+        "evidence_note": "V6 resta selezionata con v7 disponibile; quiz pubblicato mostra la risposta v6, Passed 1/1 persistito e corso completato 100%. Evidenza supplementare, non copre estrazione casuale."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.52-dev",
-    "createdAt": "2026-12-14T20:32:35Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49384655119/artifacts/16807061253"
+    "createdAt": "2026-12-14T20:42:04Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49386551389/artifacts/16805149902"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
