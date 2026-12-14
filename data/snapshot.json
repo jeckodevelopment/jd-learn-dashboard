@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-14T19:51:44.419709+00:00",
+  "generatedAt": "2026-12-14T20:18:04.514435+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "8e4e1e273d1158866e411387b8a38394d13e2b3f",
+  "sourceCommit": "103c02f99e4cc10360c1244a2353efa222ba03ff",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 69.23,
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 20,
+    "issuesOpen": 21,
     "p0": 0,
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1672,
+      "title": "docs(qa): record native category context and restore checks",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1672",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-14T20:17:44Z",
+      "mergedAt": "2026-12-14T20:17:42Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "d4a60c5f61459635eb196a58bcf63f807f713ea4",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49380920817"
+      }
+    },
     {
       "number": 1671,
       "title": "docs(qa): richieste pendenti e riattivazione su 0.74.52-dev",
@@ -446,9 +466,9 @@
       "milestone": "1.0.0",
       "headSha": "72662ae431c8d0c51b1de440ec2823cd59f63a17",
       "ci": {
-        "status": "completed",
-        "conclusion": "cancelled",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49336625663"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1748,29 +1768,21 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1556,
-      "title": "docs(qa): accettazione UI-13 della dashboard studente",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1556",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-13T14:21:24Z",
-      "mergedAt": "2026-12-13T14:21:22Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "fa5b47cf198da34a3c4528bfc8bbd2ee74a8d2ac",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1673,
+      "title": "Question bank: Save & Close salva la domanda ma rimane nell’editor",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1673",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-14T20:09:15Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1634,
       "title": "Il registro delle richieste propone Approve enrollment anche con ammissioni già chiuse",
@@ -10603,13 +10615,31 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_APPROVAL_STATE.md",
         "evidence_note": "Sospensione in My courses senza Resume; dopo riattivazione Resume apre la stessa lezione allo 0%. Evidenza supplementare rispetto all’accettazione esistente; nessun quiz attivo o timer verificato."
+      },
+      {
+        "id": "QA-CORE-07452-CATEGORY-CONTEXTS-TRASH-RESTORE",
+        "requirement_ids": [
+          "CORE-01"
+        ],
+        "title": "Gerarchie native separate e ripubblicazione della categoria dal cestino",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_CATEGORY_CONTEXTS.md",
+        "evidence_note": "Verificati tre contesti nativi distinti, alias omonimo in contesti separati e ripubblicazione di una categoria figlia conservandone il genitore. Esito supplementare, non integrale. Verificati anche i filtri gerarchici backend con bozze sintetiche di corso e percorso."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.52-dev",
-    "createdAt": "2026-12-14T19:46:55Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49375072398/artifacts/16802860098"
+    "createdAt": "2026-12-14T20:15:40Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49380920754/artifacts/16803059316"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
