@@ -2336,10 +2336,10 @@
     "area": "CERT",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "302;473;561;563;565;566;1215;1216;1217;1220;1221;1223",
     "todo": "Nessuno nel perimetro software CERT-03: i criteri pdf, visual_locales, error_headers e historical_logo sono implementati con test e CI. Il collaudo manuale e l'accettazione sul sito restano separati.",
-    "tests": "Completare i casi Joomla in docs/QA_TESTBOOK.md: PDF e layout A4 in IT/EN, sostituzione/rimozione e integrità del logo storico, GET/HEAD/Range/If-Range e risposte negative. Non dichiarare accettazione completa prima di registrare l'esito.",
+    "tests": "Nessuna nel perimetro CERT-03 1.0.0 per PDF A4 IT/EN, download e logo storico. Verifiche di backup e ripristino sull’hosting distinti in CERT-08.",
     "criteria": "Generazione PDF con template standard personalizzabile da amministratore: logo, intestazione, nome studente, titolo corso, data di completamento e codice attestato. Escape dei contenuti e layout utilizzabile in IT/EN."
   },
   {

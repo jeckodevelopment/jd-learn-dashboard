@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-14T13:01:36.481192+00:00",
+  "generatedAt": "2026-12-14T13:19:11.774154+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "5d8203f936817c102a699e2daf79741c310aeb0e",
+  "sourceCommit": "481cb7b93c9c19e0d11965cdf48f0629d739aadc",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 60.26,
   "manualAcceptance": {
     "requirements_with_recorded_result": 141,
     "requirements_not_run": 93,
-    "requirements_partial": 77,
-    "requirements_passed": 64,
+    "requirements_partial": 76,
+    "requirements_passed": 65,
     "requirements_failed": 0,
     "coverage_percent": 60.26,
-    "fully_accepted_percent": 27.35
+    "fully_accepted_percent": 27.78
   },
   "macroareas": [
     {
@@ -91,7 +91,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 1,
       "manual_acceptance_coverage_percent": 88.24,
-      "manual_fully_accepted_percent": 41.18,
+      "manual_fully_accepted_percent": 47.06,
       "missing_criteria": 0,
       "unverifiable_criteria": 1,
       "unassessed_criteria": 0
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 6,
+    "issuesOpen": 7,
     "p0": 0,
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1633,
+      "title": "docs: accettazione CERT-03 e verifica purga concorrente",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1633",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-14T13:18:40Z",
+      "mergedAt": "2026-12-14T13:18:37Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "e08f98802066beb90774a74402110b7e779510a5",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49293278925"
+      }
+    },
     {
       "number": 1632,
       "title": "docs: accettazione Joomla LCM-04 e verifica logo storico",
@@ -446,9 +466,9 @@
       "milestone": "1.0.0",
       "headSha": "9903b2e94b76b9c7ee1c19f7e24e597e6bb78968",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49245830670"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1748,29 +1768,21 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1524,
-      "title": "docs(qa): registra schede tradotte e diagnostica Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1524",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-12T22:53:14Z",
-      "mergedAt": "2026-12-12T22:53:12Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "62f41f41031007d50ea8cfe0c21c5f33fbe6f601",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1634,
+      "title": "Il registro delle richieste propone Approve enrollment anche con ammissioni già chiuse",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1634",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-14T13:09:42Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1630,
       "title": "La conferma di pubblicazione nasconde il motivo quando manca il file della lezione documento",
@@ -8861,13 +8873,49 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_CERT_HISTORICAL_LOGO.md",
         "evidence_note": "Rigenerazione effettiva dopo cambio logo e rimozione dell’originale, audit admin_regenerate, stesso codice, data, stato e PDF. Non sostituisce il backup/ripristino sul sito di destinazione."
+      },
+      {
+        "id": "QA-CERT-07452-A4-LOCALES-HTTP-LOGO-FULL",
+        "requirement_ids": [
+          "CERT-03"
+        ],
+        "title": "PDF A4 IT/EN, protocollo di download e logo storico",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_CERT03_ACCEPTED.md",
+        "evidence_note": "Su Joomla reali, A4 IT/EN ispezionati, campi e logo leggibili. Titolare e admin: GET/HEAD, Range/If-Range, rifiuto 416, metadati e cache protetta; asset assente 503 senza PDF e ripristino identico. Il logo congelato è condiviso da due attestati distinti, sopravvive alla rimozione del sorgente e la sua indisponibilità impedisce rigenerazione. Hosting di destinazione e backup restano distinti."
+      },
+      {
+        "id": "QA-LIFE-07452-OBSOLETE-PURGE-PREVIEW",
+        "requirement_ids": [
+          "LIFE-01"
+        ],
+        "title": "Conferma obsoleta respinta e purga del corso vuoto",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_PURGE_CONCURRENCY.md",
+        "evidence_note": "Due schede Joomla: nel cestino la conferma sulla vecchia revisione è respinta senza eliminazione, quindi anteprima fresca con conteggi zero e purga del solo corso mai usato. Non comprensivo di tutte le lingue e delle altre combinazioni."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.52-dev",
-    "createdAt": "2026-12-14T12:58:33Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49290501342/artifacts/16752889170"
+    "createdAt": "2026-12-14T13:13:28Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49293278925/artifacts/16754766358"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
