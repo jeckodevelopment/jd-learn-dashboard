@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-14T07:59:40.759942+00:00",
+  "generatedAt": "2026-12-14T08:16:37.110398+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "2b22a1af27cdc1ca7311291213747c6fca77dd4b",
+  "sourceCommit": "4f36350efd422d4b3f0e3d57ec8b8e1797e28b71",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 58.55,
@@ -171,6 +171,26 @@
     "p1": 0
   },
   "prs": [
+    {
+      "number": 1614,
+      "title": "docs(qa): registra menu multilingua e precedenza catalogo",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1614",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-14T08:16:08Z",
+      "mergedAt": "2026-12-14T08:16:06Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "4030111e6ebbf0563c275b60fd32eb9166ebe62e",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49241057873"
+      }
+    },
     {
       "number": 1613,
       "title": "docs(qa): accetta le traduzioni multilingua dei corsi",
@@ -1740,26 +1760,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "9606c970bbf3c466c5fc9b14179089f76fe297fd",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1500,
-      "title": "Registra collaudi percorsi, archivio, video e limiti editoriali",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1500",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-12T17:49:28Z",
-      "mergedAt": "2026-12-12T17:49:26Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "bbbc9d3ee24be631cbab2233831d3dbdb0613fe5",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -8066,13 +8066,49 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_MULTILINGUAL.md#core-07-menu-delle-schede-corso-nelle-due-lingue",
         "evidence_note": "Coppia di menu Course details su due lingue con home distinte e Language Switcher core: EN → IT → EN con alias e ID corso corretti; SEF con index.php. Non conclude le varianti delle categorie o di visibilità."
+      },
+      {
+        "id": "QA-CORE-07452-MULTILINGUAL-COURSE-CATEGORY-MATRIX",
+        "requirement_ids": [
+          "CORE-07"
+        ],
+        "title": "Corsi e categorie multilingua: menu, filtri e fallback",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_MENU_MATRIX.md#collaudo-core-07-menu-multilingua-filtri-e-fallback",
+        "evidence_note": "Joomla 6.2.2, due corsi e due categorie con associazione reciproca, alias dedicati e modulo lingua Joomla: cambio EN/IT bidirezionale con SEF attivo e disattivo, cataloghi isolati per lingua; il visitatore torna alla home IT quando il corso IT è ritirato o la categoria IT è Registered. Ripristini verificati."
+      },
+      {
+        "id": "QA-CFG-07452-CATALOG-MENU-INHERITANCE",
+        "requirement_ids": [
+          "CFG-01"
+        ],
+        "title": "Ereditarietà e override delle opzioni catalogo",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_MENU_MATRIX.md#cfg-01-precedenza-delle-opzioni-catalogo",
+        "evidence_note": "Opzioni dei link categorie e percorsi passano da Use Global a No e tornano a Use Global nella voce catalogo EN. No persiste e nasconde solo i link, il corso resta visibile; il ripristino fa riapparire i link."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.52-dev",
-    "createdAt": "2026-12-14T07:56:25Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49238654683/artifacts/16729205154"
+    "createdAt": "2026-12-14T08:15:36Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49241057873/artifacts/16729173172"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

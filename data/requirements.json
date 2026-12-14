@@ -876,7 +876,7 @@
     "manual": "Parziale",
     "prs": "223;224;1037;1067;1323",
     "todo": "Nessuno nel perimetro software del requisito CORE; CI candidata e collaudo restano assi separati.",
-    "tests": "AC-20/48: Save Target su corso pubblicato, associazione reciproca e cambio lingua dal menu corso dedicato in entrambe le direzioni passano su Joomla. Restano matrice completa di categorie e visibilità, ricerca titolo/ID, fallback, varianti SEF e destinazioni non applicabili.",
+    "tests": "AC-20/48: corsi e categorie navigabili da menu e selettore lingua in entrambe le direzioni, SEF attivo/disattivo, cataloghi distinti e fallback a home su destinazione ritirata o riservata. Restano filtro dei candidati titolo/ID con inventario ampio, ruoli e altri assetti di accesso/configurazione.",
     "criteria": "Multilingua e associazioni; Lingua dei contenuti, filtro lingua e associazioni fra traduzioni di corsi/categorie secondo i contesti supportati; rispetto delle voci menu multilingua"
   },
   {
@@ -1613,7 +1613,7 @@
     "manual": "Parziale",
     "prs": "13;1295",
     "todo": "Nessuno nel perimetro implementativo 1.0.0.",
-    "tests": "Collaudo manuale Joomla: AC-61; AC-80; docs/QA_TESTBOOK.md. Verifica automatica del candidato separata.",
+    "tests": "AC-61/80: override di menu dei link categorie/percorsi e ripristino Use Global verificati. Restano precedenze di ACL, snapshot/regole temporali, attestati e preferenze, con ruoli distinti.",
     "criteria": "Precedenza.  Vincoli di sicurezza e permessi prevalgono sempre. Fra opzioni compatibili: override individuale autorizzato (ad esempio tempo aggiuntivo quiz), regola dell'attività, regola del corso/versione, default globale. L'ereditarietà deve essere visibile nel form con il valore effettivo; nessuna stringa vuota ambigua. I parametri del menu cambiano presentazione e filtri, non soglie, autorizzazioni o criteri didattici"
   },
   {
