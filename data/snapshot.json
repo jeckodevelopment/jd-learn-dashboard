@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-14T11:49:49.437329+00:00",
+  "generatedAt": "2026-12-14T12:02:39.036819+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "cf6c1157fae5f87713e6fe25caae3fa24680425f",
+  "sourceCommit": "3da3adfaece33f9b9dfd7dfb28e1d54b6ff4fd1a",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 60.26,
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 4,
+    "issuesOpen": 5,
     "p0": 0,
-    "p1": 0
+    "p1": 1
   },
   "prs": [
+    {
+      "number": 1626,
+      "title": "docs(qa): registra recupero programmi e check-out fra operatori",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1626",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-14T12:02:15Z",
+      "mergedAt": "2026-12-14T12:02:13Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "83fd8c8f88ed8ca83fe0b6bbbff05647d8e598e4",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49280135639"
+      }
+    },
     {
       "number": 1624,
       "title": "docs(qa): registra copia, preflight e ciclo di vita Joomla",
@@ -446,9 +466,9 @@
       "milestone": "1.0.0",
       "headSha": "0141c8ede66749032c343c630c882b2c0ab7b4b4",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49225566660"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1745,29 +1765,21 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1517,
-      "title": "docs: registra trascrizione video e finestre quiz su Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1517",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-12T21:36:42Z",
-      "mergedAt": "2026-12-12T21:36:40Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "9375b13e0c20dfcfd8c34ab62ebeab6ac7903931",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1625,
+      "title": "La lista Docenti va in errore per un Manager senza Manage teachers",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1625",
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-14T11:52:46Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1623,
       "title": "Campi corso: fallback accessibile al titolo quando Label è vuota",
@@ -8528,13 +8540,31 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_COPY_PREFLIGHT.md#lcm-01-archiviazione-e-riapertura-esplicita",
         "evidence_note": "Archivio nasconde la scheda, attestato conservato. Restore ripristina la scheda ma non erogazione e ammissioni. Riapertura esplicita e registrata; l’aula V5 riappare al 100%."
+      },
+      {
+        "id": "QA-CORE-07452-RECOVERY-AND-CHECKOUT",
+        "requirement_ids": [
+          "CORE-16"
+        ],
+        "title": "Recupero di programmi e check-out fra due ruoli",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-14",
+        "build": {
+          "version": "0.74.52-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49187020045/artifacts/16706218570",
+          "pr": 1602,
+          "commit": "e809cd8922170e0931fe13601ce5258a2f009b12"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_RECOVERY_CHECKOUT.md#checkout-e-rilascio-del-blocco-con-due-ruoli",
+        "evidence_note": "Due programmi storici recuperati in due bozze, attiva V6 e assegnazione V5 al 100% invariate. Check-out della copia in corso rispettato dal Manager, modifica possibile dopo Cancel da Admin. Docente associato e percorso ripristinati come Admin. Verifica delegata docenti bloccata da #1625, percorso 403 con i soli permessi assegnati. Privilegi e account temporaneo ripristinati."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.52-dev",
-    "createdAt": "2026-12-14T11:48:14Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49277824721/artifacts/16746867592"
+    "createdAt": "2026-12-14T12:00:29Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49280135639/artifacts/16748815610"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
