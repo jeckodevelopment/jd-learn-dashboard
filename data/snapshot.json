@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-15T00:10:44.843664+00:00",
+  "generatedAt": "2026-12-15T00:19:41.590764+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "edff648385e3ee450e23d540a7b67974a1bc8016",
+  "sourceCommit": "ee115df065a972bdca5f273aa4dbbd961273b7e9",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 69.66,
@@ -165,50 +165,50 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 8,
-    "issuesOpen": 18,
+    "prOpen": 7,
+    "issuesOpen": 17,
     "p0": 0,
     "p1": 1
   },
   "prs": [
     {
-      "number": 1695,
-      "title": "fix(learning): mostra le richieste pendenti in I miei corsi",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1695",
-      "status": "open",
-      "draft": false,
-      "updated": "2026-12-15T00:10:22Z",
-      "mergedAt": null,
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "ebd58b370becf78835fd9e3cd30806b6dc03011d",
-      "ci": {
-        "status": "in_progress",
-        "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49426537087"
-      }
-    },
-    {
       "number": 1696,
       "title": "fix(audio): cancella l'avviso al recupero del player",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1696",
       "status": "open",
-      "draft": true,
-      "updated": "2026-12-15T00:10:20Z",
+      "draft": false,
+      "updated": "2026-12-15T00:19:20Z",
       "mergedAt": null,
       "labels": [
         "bug",
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "52f3550eb21e124ec56e27d026bf9ea3a350d80e",
+      "headSha": "a0955603c761b3de1ebd71cb013bb30a262db069",
+      "ci": {
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49427956410"
+      }
+    },
+    {
+      "number": 1697,
+      "title": "fix(ui): chiarisci calendario, proroga e nomi dei campi",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1697",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-15T00:19:19Z",
+      "mergedAt": null,
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "4ab8545da737b809d7051a678d6e3f75844b784b",
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49419820193"
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49419812455"
       }
     },
     {
@@ -312,23 +312,23 @@
       }
     },
     {
-      "number": 1697,
-      "title": "fix(ui): chiarisci calendario, proroga e nomi dei campi",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1697",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-14T23:29:15Z",
-      "mergedAt": null,
+      "number": 1695,
+      "title": "fix(learning): mostra le richieste pendenti in I miei corsi",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1695",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-15T00:19:18Z",
+      "mergedAt": "2026-12-15T00:19:14Z",
       "labels": [
         "bug",
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "4ab8545da737b809d7051a678d6e3f75844b784b",
+      "headSha": "ebd58b370becf78835fd9e3cd30806b6dc03011d",
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49419812455"
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49426537087"
       }
     },
     {
@@ -1908,26 +1908,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1585,
-      "title": "fix(scheduler): distingue l’esecuzione manuale nella diagnostica",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1585",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-13T20:39:31Z",
-      "mergedAt": "2026-12-13T20:39:29Z",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "c30bf3a0cbcb716b03981f62ed44d4232d8ff360",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -2037,18 +2017,6 @@
         "P2"
       ],
       "updated": "2026-12-14T17:19:29Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1651,
-      "title": "I miei corsi non mostra una richiesta di iscrizione in attesa di approvazione",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1651",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-14T17:19:22Z",
       "milestone": "1.0.0"
     },
     {
@@ -11283,9 +11251,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.74.58-dev",
-    "createdAt": "2026-12-15T00:09:48Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49425161597/artifacts/16827071928"
+    "name": "JD-Learn-0.74.59-dev",
+    "createdAt": "2026-12-15T00:19:03Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49426537087/artifacts/16827850752"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
