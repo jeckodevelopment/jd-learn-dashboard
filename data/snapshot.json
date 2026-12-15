@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-15T01:18:54.145340+00:00",
+  "generatedAt": "2026-12-15T01:53:49.278241+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "9b382ea0e76a4ac13780cea3421f381d06b5eeaa",
+  "sourceCommit": "058d86a13835ea34cabbcc31d4ed20655a36dafb",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 69.66,
@@ -165,30 +165,30 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 1,
-    "issuesOpen": 6,
+    "prOpen": 0,
+    "issuesOpen": 2,
     "p0": 0,
-    "p1": 1
+    "p1": 0
   },
   "prs": [
     {
       "number": 1702,
       "title": "fix(admin): correggi livelli promozionali e flussi docenti",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1702",
-      "status": "open",
+      "status": "merged",
       "draft": false,
-      "updated": "2026-12-15T01:18:38Z",
-      "mergedAt": null,
+      "updated": "2026-12-15T01:53:25Z",
+      "mergedAt": "2026-12-15T01:53:24Z",
       "labels": [
         "bug",
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "fa56bc1baab34264b9c416d51d18366d38abdc8b",
+      "headSha": "4259c5e310f406de3bacb47c9d9f95b338b7c318",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49437072875"
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49440945180"
       }
     },
     {
@@ -1768,26 +1768,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1598,
-      "title": "docs(qa): accetta LCM-03 dopo aggiornamento nativo Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1598",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-13T22:39:06Z",
-      "mergedAt": "2026-12-13T22:39:04Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "400e5072f366366299caa45925f297c9d175a257",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1801,54 +1781,6 @@
         "P2"
       ],
       "updated": "2026-12-14T18:06:56Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1661,
-      "title": "Editor docente: il checkout negato lascia aperto un form che non può salvare",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1661",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-14T17:21:08Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1654,
-      "title": "Un livello promozionale non più disponibile viene mostrato come Public nel form del corso",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1654",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-14T17:19:29Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1647,
-      "title": "La foto pubblica del contatto Joomla collegato non compare sul docente",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1647",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-14T17:19:07Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1625,
-      "title": "La lista Docenti va in errore per un Manager senza Manage teachers",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1625",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-14T17:18:03Z",
       "milestone": "1.0.0"
     },
     {
@@ -10999,9 +10931,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.74.65-dev",
-    "createdAt": "2026-12-15T01:17:21Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49435923540/artifacts/16831261990"
+    "name": "JD-Learn-0.74.66-dev",
+    "createdAt": "2026-12-15T01:52:23Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49440945180/artifacts/16834920211"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
