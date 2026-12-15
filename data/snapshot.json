@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-15T11:34:14.661649+00:00",
+  "generatedAt": "2026-12-15T11:49:10.220624+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "2353f15e21621eaeb4d26b556c3bb4c15ca3d528",
+  "sourceCommit": "6f58173e5fd019e66a2536c9482080a595259866",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 70.94,
   "manualAcceptance": {
     "requirements_with_recorded_result": 166,
     "requirements_not_run": 68,
-    "requirements_partial": 81,
-    "requirements_passed": 85,
+    "requirements_partial": 80,
+    "requirements_passed": 86,
     "requirements_failed": 0,
     "coverage_percent": 70.94,
-    "fully_accepted_percent": 36.32
+    "fully_accepted_percent": 36.75
   },
   "macroareas": [
     {
@@ -123,7 +123,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 86.84,
-      "manual_fully_accepted_percent": 28.95,
+      "manual_fully_accepted_percent": 31.58,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -165,8 +165,8 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 1,
-    "issuesOpen": 7,
+    "prOpen": 0,
+    "issuesOpen": 9,
     "p0": 0,
     "p1": 0
   },
@@ -175,10 +175,10 @@
       "number": 1722,
       "title": "docs(qa): accettazione CORE-05 dopo reinstallazione e upgrade nativi",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1722",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-15T11:34:07Z",
-      "mergedAt": null,
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-15T11:48:50Z",
+      "mergedAt": "2026-12-15T11:48:48Z",
       "labels": [
         "documentation",
         "P2"
@@ -186,9 +186,9 @@
       "milestone": "1.0.0",
       "headSha": "fb835f83d65d6a814cb5e34cc72fe6accd0dae4e",
       "ci": {
-        "status": "pending",
-        "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49530567051"
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49531462701"
       }
     },
     {
@@ -1770,29 +1770,33 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1615,
-      "title": "docs(qa): accetta i manuali e le guide distribuiti",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1615",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-14T08:28:47Z",
-      "mergedAt": "2026-12-14T08:28:45Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "411a45993757798cddd277042f1e8e6b4b0effb0",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1724,
+      "title": "Italian course update email uses “percorso” in the default subject",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1724",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-15T11:49:01Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 1723,
+      "title": "Teacher frontend editor: decorative-image switcher overflows at 320 px on an independent Joomla template",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1723",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-15T11:41:12Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1717,
       "title": "Usare il singolare per un modulo e un attestato nel frontend IT/EN",
@@ -11420,13 +11424,68 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_DOM_INVENTORY.md",
         "evidence_note": "Categoria figlia 12 sotto 9; corso 1 ricollocato e ripristinato, backend e frontend coerenti. Special nasconde la figlia al discente, Public la ripristina, Trash/Publish conserva ID e gerarchia. Non copre upgrade e altri contesti."
+      },
+      {
+        "id": "QA-CORE-07467-TEMPLATE-OVERRIDE-REINSTALL-FULL",
+        "requirement_ids": [
+          "CORE-05"
+        ],
+        "title": "AC-21/34: override corso/aula dopo reinstallazione e aggiornamento nativo separato",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-15",
+        "build": {
+          "version": "0.74.67-dev",
+          "artifact_url": null,
+          "pr": 1703,
+          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_NATIVE_REINSTALL_AND_LOCALE.md",
+        "evidence_note": "Joomla 6.2.2: due override distinti prima e dopo l’installazione in place del package, stesso layout, localizzazione e quiz 100%. Joomla 6.2.1: aggiornamento CLI 0.74.66→0.74.67, due override e quattro file lingua byte-identici. Matrice viste, partial e CSS WAM già collaudati."
+      },
+      {
+        "id": "QA-CORE-07467-LANGUAGE-OVERRIDE-PERSISTENCE",
+        "requirement_ids": [
+          "CORE-06",
+          "UI-05"
+        ],
+        "title": "Override Joomla bilingui e persistenza durante aggiornamento",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-15",
+        "build": {
+          "version": "0.74.67-dev",
+          "artifact_url": null,
+          "pr": 1703,
+          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_NATIVE_REINSTALL_AND_LOCALE.md",
+        "evidence_note": "Override IT/EN distinti sullo stesso link, reinstallazione, fallback dei due cataloghi dopo cancellazione; quattro file site/admin conservati nell’upgrade reale isolato. Non include tutte le integrazioni, iframe o invio SMTP."
+      },
+      {
+        "id": "QA-UI-07467-SERVER-CONFIRMED-PROGRESS",
+        "requirement_ids": [
+          "UI-08"
+        ],
+        "title": "Avanzamento in aula solo dopo conferma del server",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-15",
+        "build": {
+          "version": "0.74.67-dev",
+          "artifact_url": null,
+          "pr": 1703,
+          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_NATIVE_REINSTALL_AND_LOCALE.md",
+        "evidence_note": "Cassiopeia: quiz Passed con icona decorativa/focus da tastiera; aula 345 px, 0% durante richiesta, 100% dopo conferma e azione rimossa. Non include revoca reale o tutti gli stati di errore."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.67-dev",
-    "createdAt": "2026-12-15T11:32:56Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49529177469/artifacts/16873002452"
+    "createdAt": "2026-12-15T11:46:07Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49531462701/artifacts/16877425236"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
