@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-15T14:44:39.700698+00:00",
+  "generatedAt": "2026-12-15T14:58:19.297012+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "ce0a54afafad0ace7a767909d480b898175adc7b",
+  "sourceCommit": "c3e4382df9d1c5fc0f69dfb0c16c6205463f32b8",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 71.37,
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 12,
+    "issuesOpen": 14,
     "p0": 0,
     "p1": 0
   },
   "prs": [
+    {
+      "number": 1735,
+      "title": "docs(qa): gerarchia, gruppi Joomla e materiali protetti",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1735",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-15T14:57:51Z",
+      "mergedAt": "2026-12-15T14:57:49Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "f82af314c1fad87fa3dc0a2542907657a303e446",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49567696872"
+      }
+    },
     {
       "number": 1734,
       "title": "docs(qa): accettazione SCR-03, scheda corso IT/EN",
@@ -426,9 +446,9 @@
       "milestone": "1.0.0",
       "headSha": "7e4512650f2b19f26caa5c8efc5d55fafcb9da2a",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49517813288"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1750,29 +1770,33 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1624,
-      "title": "docs(qa): registra copia, preflight e ciclo di vita Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1624",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-14T11:49:28Z",
-      "mergedAt": "2026-12-14T11:49:26Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "2f74ecee20d1eaaedf59796364dba9e32ce28fb4",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1737,
+      "title": "Editor quiz: Practice obbligatorio manda a una pagina Joomla 422 generica",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1737",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-15T14:58:04Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 1736,
+      "title": "Preflight: un corso Consultation only con prerequisito appare pubblicabile ma viene respinto",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1736",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-15T14:49:17Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1731,
       "title": "Programma didattico: la sezione dei campi lezione mostra JFIELD_CUSTOM_FIELDS",
@@ -11772,13 +11796,67 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_PM_PUBLIC_COURSE.md",
         "evidence_note": "Scheda, programma senza contenuto privato, azioni coerenti per ospite/Registered/sospensione/completamento, soglie e attestati, ritratto e routing docente ricollaudati in IT/EN con Cassiopeia e stile QA indipendente; evidenze precedenti integrate e limiti espliciti."
+      },
+      {
+        "id": "QA-CORE-07467-PM-ANCESTOR-AND-MOVE",
+        "requirement_ids": [
+          "CORE-01"
+        ],
+        "title": "Gerarchia nativa, autorizzazione antenata e ricollocazione corso",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-15",
+        "build": {
+          "version": "0.74.67-dev",
+          "artifact_url": null,
+          "pr": 1703,
+          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_PM_NATIVE_ACCESS_MATERIALS.md",
+        "evidence_note": "Antenata Special nega categoria e corso; ripristino Public e ricollocazione figlia→padre mantengono 50% e stessa assegnazione."
+      },
+      {
+        "id": "QA-CORE-07467-PM-NATIVE-GROUP-FINDER-DOWNLOAD",
+        "requirement_ids": [
+          "CORE-03"
+        ],
+        "title": "Livello nativo: revoca in sessione, indice e download",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-15",
+        "build": {
+          "version": "0.74.67-dev",
+          "artifact_url": null,
+          "pr": 1703,
+          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_PM_NATIVE_ACCESS_MATERIALS.md",
+        "evidence_note": "Nessun servizio di abbonamento: solo gruppo Joomla. Revoca nega aula e successiva richiesta di download nella stessa sessione, progresso conservato. Smart Search ritira la riga quando l’aula non è pubblica."
+      },
+      {
+        "id": "QA-MAT-07467-PM-EXPLICIT-PREVIEW-AND-PREREQ",
+        "requirement_ids": [
+          "MAT-04"
+        ],
+        "title": "Consegna riservata, anteprima esplicita e prerequisito",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-15",
+        "build": {
+          "version": "0.74.67-dev",
+          "artifact_url": null,
+          "pr": 1703,
+          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_PM_NATIVE_ACCESS_MATERIALS.md",
+        "evidence_note": "Tre TXT sintetici byte-identici. Ospite scarica solo l’anteprima; l’iscritto scarica il materiale di lezione dopo il prerequisito, senza cambiare assegnazioni. Alcuni percorsi negativi, cutoff e ambienti restano da verificare."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.67-dev",
-    "createdAt": "2026-12-15T14:43:57Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49564886134/artifacts/16893935048"
+    "createdAt": "2026-12-15T14:56:13Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49567696872/artifacts/16894507371"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

@@ -810,7 +810,7 @@
     "manual": "Parziale",
     "prs": "122;162;215;1034;1040;1065;1152;1200;1297;1698",
     "todo": "Nessuno sul perimetro software approvato; verifiche manuali e ambientali separate.",
-    "tests": "Collaudare AC-19/60/121/125: gerarchia, lingua, ordinamento, ruoli e ACL, cestinamento/ripristino, ricollocazioni e conservazione dei profili e storici dopo upgrade; CI candidata separata.",
+    "tests": "Genitrice Special verificata, ripristino e ricollocazione con 50%/assegnazione conservati. Restano upgrade categorie tecniche e profili, ACL delegate, lingua e ordinamento in ogni contesto.",
     "criteria": "Categorie / com_categories;  Gestione categorie nativa per i contesti pertinenti, in particolare la classificazione dei corsi, con gerarchia, ordinamento, stato, lingua, accesso e permessi; nessuna tabella di tassonomia parallela. La gestione dei docenti non espone categorie o richiede una scelta di categoria. Eventuali contenitori tecnici preesistenti rimangono un dettaglio di compatibilità, con ACL conservate."
   },
   {
@@ -832,7 +832,7 @@
     "manual": "Parziale",
     "prs": "122;187;1066;1079;1297",
     "todo": "Nessuno sul perimetro software approvato; verifiche manuali e ambientali separate.",
-    "tests": "Collaudare AC-22/25/38 con gruppi/livelli Joomla, download, ricerca, catalogo, aula e iscrizioni su ruoli effettivi ed eventuale estensione esterna; ripetere nella stessa sessione e dopo nuovo login.",
+    "tests": "Verificati gruppo/livello nativi, revoca di aula e download nella sessione, nuovo login, progresso conservato e ritiro dall’indice. Restano rinnovi provider esterni, cache/proxy del sito di destinazione e ulteriori superfici AC-22/25/38.",
     "criteria": "Gruppi utenti e livelli di accesso; Usare gruppi e viewing access levels Joomla; nessun elenco parallelo di identità o livelli; gruppi didattici restano oggetti distinti"
   },
   {
@@ -2064,7 +2064,7 @@
     "manual": "Parziale",
     "prs": "86;136;202;465;1272;1273;1690",
     "todo": "Nessuno nel perimetro software 1.0.0; verifiche automatiche e collaudo ambientale sono distinti.",
-    "tests": "AC-101: riscontro positivo del solo TXT riservato da titolare, 401 da ospite, anteprima pubblica separata. #1649 riguarda la CTA con consegna PHP disattivata. Restano ruoli, revoca catalogo/livello, prerequisiti, HEAD/Range e storage.",
+    "tests": "Verificati TXT riservato di corso, revoca livello, anteprima ospite esplicita, prerequisito e download autorizzato di lezione; tre file byte-identici. Restano alcuni percorsi diretti e vincoli temporali, HEAD/Range e storage di destinazione.",
     "criteria": "Controlli di accesso.  Materiali generali subordinati al corso/versione, account, livello Joomla e iscrizione attiva; materiali della lezione anche alla sua disponibilita e ai prerequisiti. Pubblicabilita in anteprima soltanto esplicita, senza apertura implicita della libreria. Download rivalida ogni volta l'oggetto proprietario; nessun accesso mediante ID manipolato o path dal client"
   },
   {
