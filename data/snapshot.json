@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-15T01:02:41.897269+00:00",
+  "generatedAt": "2026-12-15T01:11:15.779292+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "f01ca478ab44ef61202f44b524f5ca9e6fa0664c",
+  "sourceCommit": "ba114637b51e76ee1f2f6b62b98a5b17e291bd4c",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 69.66,
@@ -165,50 +165,30 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 3,
-    "issuesOpen": 7,
+    "prOpen": 2,
+    "issuesOpen": 6,
     "p0": 0,
     "p1": 1
   },
   "prs": [
     {
-      "number": 1700,
-      "title": "fix(enrolment): indirizza al flusso di approvazione",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1700",
-      "status": "open",
-      "draft": false,
-      "updated": "2026-12-15T01:02:24Z",
-      "mergedAt": null,
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "5f534db97f0509f61eb5bf5ca98e98c105c39716",
-      "ci": {
-        "status": "in_progress",
-        "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49434633401"
-      }
-    },
-    {
       "number": 1701,
       "title": "docs(joomla): documenta dove tornare dopo il logout",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1701",
       "status": "open",
-      "draft": true,
-      "updated": "2026-12-15T01:02:22Z",
+      "draft": false,
+      "updated": "2026-12-15T01:10:55Z",
       "mergedAt": null,
       "labels": [
         "documentation",
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "1b5ad7a8ea963ffbc6d6a4c9352e9ecc0d52dcf8",
+      "headSha": "6303e250e94bc26da2a9e0f2902d5d267ee29965",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49432023810"
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49435923540"
       }
     },
     {
@@ -217,7 +197,7 @@
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1702",
       "status": "open",
       "draft": true,
-      "updated": "2026-12-15T00:45:24Z",
+      "updated": "2026-12-15T01:10:54Z",
       "mergedAt": null,
       "labels": [
         "bug",
@@ -229,6 +209,26 @@
         "status": "completed",
         "conclusion": "failure",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49432012964"
+      }
+    },
+    {
+      "number": 1700,
+      "title": "fix(enrolment): indirizza al flusso di approvazione",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1700",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-15T01:10:53Z",
+      "mergedAt": "2026-12-15T01:10:50Z",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "5f534db97f0509f61eb5bf5ca98e98c105c39716",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49434633401"
       }
     },
     {
@@ -1808,41 +1808,9 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1593,
-      "title": "fix(enrollment): rispettare la fine formativa per i nuovi ingressi",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1593",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-13T22:03:20Z",
-      "mergedAt": "2026-12-13T22:03:18Z",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "fb3bd6e253b5bdf07d50a4c5d7195e6ff137f0f4",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
-    {
-      "number": 1677,
-      "title": "Il roster offre l’iscrizione manuale per corsi su approvazione e conduce a una pagina 409",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1677",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-14T21:22:47Z",
-      "milestone": "1.0.0"
-    },
     {
       "number": 1639,
       "title": "Aula: il logout da una lezione riporta alla stessa pagina e mostra un errore 401",
@@ -11051,9 +11019,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.74.63-dev",
-    "createdAt": "2026-12-15T01:01:56Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49433393686/artifacts/16828864708"
+    "name": "JD-Learn-0.74.64-dev",
+    "createdAt": "2026-12-15T01:09:39Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49434633401/artifacts/16831251029"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
