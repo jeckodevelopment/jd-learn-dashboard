@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-15T09:08:57.101953+00:00",
+  "generatedAt": "2026-12-15T09:20:52.208644+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "9b03412b0cf4996793bc137f679638b85eba2f82",
+  "sourceCommit": "6729d6ccbf892c6737ce5535c7d0373ce3056a1c",
   "progress": 100,
   "developmentProgress": 100,
   "manualAcceptanceProgress": 69.66,
@@ -172,23 +172,43 @@
   },
   "prs": [
     {
-      "number": 1708,
-      "title": "docs(qa): registra la scadenza quiz con Scheduler Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1708",
+      "number": 1710,
+      "title": "docs(qa): registra ammissioni e anteprima pubblica",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1710",
       "status": "open",
       "draft": true,
-      "updated": "2026-12-15T09:08:37Z",
+      "updated": "2026-12-15T09:20:36Z",
       "mergedAt": null,
       "labels": [
         "documentation",
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "a189bd814ae49b7b1fb54da9386578b1563fa7b8",
+      "headSha": "eb87907d4bd1d0bb4491450a485d49c03f71c8b8",
+      "ci": {
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49506634350"
+      }
+    },
+    {
+      "number": 1708,
+      "title": "docs(qa): registra la scadenza quiz con Scheduler Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1708",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-15T09:20:29Z",
+      "mergedAt": "2026-12-15T09:20:26Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "606ce121c88c86f9210767ac15975f7405d49c50",
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49503982956"
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49505062693"
       }
     },
     {
@@ -326,9 +346,9 @@
       "milestone": "1.0.0",
       "headSha": "ee83918e4cbc4674034fd392e04bb8b98e8c13d5",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49433393686"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1764,25 +1784,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "8e74dbc764e6fc2a9c7653caffc8eec33cc888d0",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1603,
-      "title": "fix(enrollment): mostra richieste pendenti e storico annullato",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1603",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-13T23:36:47Z",
-      "mergedAt": "2026-12-13T23:36:45Z",
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "f4e7beba007f07c8ad36a963c212da3391b0f177",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -11152,13 +11153,69 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_QUESTION_BANK_PREFLIGHT.md",
         "evidence_note": "Anteprima del corso di prova senza destinatari confermati: oggetto e HTML risolvono i segnaposto, coda invariata, nessun invio (#1659). Rilievo visuale distinto: descrizione ripetuta ed etichette durata/data senza valore, #1706. Testo semplice e invio non provati."
+      },
+      {
+        "id": "QA-JOO-07467-NATIVE-SCHEDULER-QUIZ-EXPIRED",
+        "requirement_ids": [
+          "JOO-04",
+          "CORE-19"
+        ],
+        "title": "Scheduler nativo: quiz scaduto, nuovo tentativo e ripetizione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-15",
+        "build": {
+          "version": "0.74.67-dev",
+          "artifact_url": null,
+          "pr": 1703,
+          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_SCHEDULER_QUIZ.md",
+        "evidence_note": "Task quiz Disabled, 5 minuti, valore persistente. Esecuzione manuale dopo 60 s dà Completed e il discente vede Expired 0/1. Il secondo tentativo passa 1/1 e il corso va al 100%; secondo Run Task lascia entrambe le righe invariate. Coda posta invariata. Cron esterno e altre attività non collaudati. Execution History nativo: due esecuzioni con codice 0."
+      },
+      {
+        "id": "QA-MAT-07467-PDF-AFTER-EXPLICIT-MIGRATION",
+        "requirement_ids": [
+          "AUT-04",
+          "MAT-04"
+        ],
+        "title": "Migrazione esplicita e download del PDF privato senza nuovo credito",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-15",
+        "build": {
+          "version": "0.74.67-dev",
+          "artifact_url": null,
+          "pr": 1703,
+          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_SCHEDULER_QUIZ.md",
+        "evidence_note": "Rimappato un solo completamento V1→V3 con anteprima e conferma; V1 Migrated/100%, nuova V3 50%. Documento privato: con PHP disabilitato il link restituisce 503 (#1709); con PHP attivo PDF identico e progressi 50%. Ripristino opzione No. Verifica supplementare, non copre gli altri ruoli e Range."
+      },
+      {
+        "id": "QA-CORE-07467-BACKEND-LABELS-IT",
+        "requirement_ids": [
+          "CORE-06"
+        ],
+        "title": "Ricollaudo in italiano del selettore docente e del messaggio del percorso",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-15",
+        "build": {
+          "version": "0.74.67-dev",
+          "artifact_url": null,
+          "pr": 1703,
+          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_SCHEDULER_QUIZ.md",
+        "evidence_note": "Installato it-IT tramite Joomla. Nel backend italiano Docenti propone Nessuna, senza chiave JNONE; Salva & Chiudi visualizza Percorso formativo salvato., non il messaggio del corso. Controparte inglese nel verbale precedente, non tutti i form. Inglese ripristinato."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.67-dev",
-    "createdAt": "2026-12-15T09:06:19Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49502701113/artifacts/16861137573"
+    "createdAt": "2026-12-15T09:20:10Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49505062693/artifacts/16860394984"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
