@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-15T00:02:08.305623+00:00",
+  "generatedAt": "2026-12-15T00:10:44.843664+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "dfb799ab987c92868d189b084252102607827705",
+  "sourceCommit": "edff648385e3ee450e23d540a7b67974a1bc8016",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 69.66,
@@ -165,50 +165,50 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 9,
-    "issuesOpen": 19,
+    "prOpen": 8,
+    "issuesOpen": 18,
     "p0": 0,
     "p1": 1
   },
   "prs": [
     {
-      "number": 1694,
-      "title": "fix(certificates): distingui i controlli colonne Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1694",
-      "status": "open",
-      "draft": false,
-      "updated": "2026-12-15T00:01:51Z",
-      "mergedAt": null,
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "1050a03fed514260b5fe360193c407e2d5e5ab58",
-      "ci": {
-        "status": "in_progress",
-        "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49425161597"
-      }
-    },
-    {
       "number": 1695,
       "title": "fix(learning): mostra le richieste pendenti in I miei corsi",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1695",
       "status": "open",
-      "draft": true,
-      "updated": "2026-12-15T00:01:49Z",
+      "draft": false,
+      "updated": "2026-12-15T00:10:22Z",
       "mergedAt": null,
       "labels": [
         "bug",
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "3f0d19f4d98d0e4d1d8a781c3699de3fa6801a55",
+      "headSha": "ebd58b370becf78835fd9e3cd30806b6dc03011d",
+      "ci": {
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49426537087"
+      }
+    },
+    {
+      "number": 1696,
+      "title": "fix(audio): cancella l'avviso al recupero del player",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1696",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-15T00:10:20Z",
+      "mergedAt": null,
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "52f3550eb21e124ec56e27d026bf9ea3a350d80e",
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49419806680"
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49419820193"
       }
     },
     {
@@ -292,26 +292,6 @@
       }
     },
     {
-      "number": 1696,
-      "title": "fix(audio): cancella l'avviso al recupero del player",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1696",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-14T23:29:18Z",
-      "mergedAt": null,
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "52f3550eb21e124ec56e27d026bf9ea3a350d80e",
-      "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49419820193"
-      }
-    },
-    {
       "number": 1698,
       "title": "fix(admin): ripristina navigazione e messaggi degli editor",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1698",
@@ -349,6 +329,26 @@
         "status": "completed",
         "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49419812455"
+      }
+    },
+    {
+      "number": 1694,
+      "title": "fix(certificates): distingui i controlli colonne Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1694",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-15T00:10:19Z",
+      "mergedAt": "2026-12-15T00:10:16Z",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "1050a03fed514260b5fe360193c407e2d5e5ab58",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49425161597"
       }
     },
     {
@@ -1928,26 +1928,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1579,
-      "title": "fix(install): conservare categorie e ACL nella rimozione nativa",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1579",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-13T20:28:17Z",
-      "mergedAt": "2026-12-13T20:28:14Z",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "62b77b8b59440cc354837a2e13e73b685f98ca83",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -2105,18 +2085,6 @@
         "P2"
       ],
       "updated": "2026-12-14T17:18:47Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1637,
-      "title": "Attestati: ID columnList duplicato nelle tabelle del backend",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1637",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-14T17:18:32Z",
       "milestone": "1.0.0"
     },
     {
@@ -11315,9 +11283,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.74.57-dev",
-    "createdAt": "2026-12-15T00:00:00Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49423752701/artifacts/16823894650"
+    "name": "JD-Learn-0.74.58-dev",
+    "createdAt": "2026-12-15T00:09:48Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49425161597/artifacts/16827071928"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
