@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-15T09:51:30.029565+00:00",
+  "generatedAt": "2026-12-15T10:06:05.967335+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "c462641941aa7402e5703d6f3b3c62cb0e42b19e",
+  "sourceCommit": "c0180046bd9a8bbc8ecde7d173be2d54ed966d70",
   "progress": 100,
   "developmentProgress": 100,
   "manualAcceptanceProgress": 69.66,
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 5,
+    "issuesOpen": 6,
     "p0": 0,
     "p1": 0
   },
   "prs": [
+    {
+      "number": 1713,
+      "title": "docs: record Joomla audio recovery and published curriculum history",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1713",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-15T10:05:38Z",
+      "mergedAt": "2026-12-15T10:05:36Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "3a32a1c6ecc4ba00cb17aa1f699cf800c30d7ad2",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49513281884"
+      }
+    },
     {
       "number": 1712,
       "title": "docs(qa): accetta il contratto provider e registra checkout e titoli corso",
@@ -1750,29 +1770,21 @@
         "conclusion": null,
         "url": null
       }
-    },
+    }
+  ],
+  "issues": [
     {
-      "number": 1602,
-      "title": "fix(teachers): mostra i docenti non pubblicati dopo Unpublish",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1602",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-14T00:53:35Z",
-      "mergedAt": "2026-12-14T00:53:33Z",
+      "number": 1714,
+      "title": "Certificates: historical issuance action leads to HTTP 409 when issuance is globally disabled",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1714",
+      "priority": "P2",
       "labels": [
         "bug",
         "P2"
       ],
-      "milestone": "1.0.0",
-      "headSha": "e809cd8922170e0931fe13601ce5258a2f009b12",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    }
-  ],
-  "issues": [
+      "updated": "2026-12-15T09:57:42Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1711,
       "title": "Scheda Course details: la voce di menu ignora Browser Page Title e Page Heading",
@@ -11058,224 +11070,6 @@
         "evidence_note": "Voce Registered, H1 e titolo browser impostati e distinti; form a colonna singola nel campione Cassiopeia, checkbox etichettata e azionata con Spazio. Request subscription con checkbox vuota resta nel form, focus sul controllo. Nessuna richiesta affermativa, persistenza o invio."
       },
       {
-        "id": "QA-CORE-07467-QUESTION-CATEGORY-COUNT",
-        "requirement_ids": [
-          "CORE-01"
-        ],
-        "title": "Banca domande: Save & Close e contatore della categoria",
-        "result": "passed",
-        "scope": "partial",
-        "tested_at": "2026-12-15",
-        "build": {
-          "version": "0.74.67-dev",
-          "artifact_url": null,
-          "pr": 1703,
-          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
-        },
-        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_QUESTION_BANK_PREFLIGHT.md",
-        "evidence_note": "Nuova domanda Unpublished; Save & Close torna alla banca domande. Il contatore nativo 1 apre la stessa banca senza 404 con categoria e stato selezionati (#1675/#1673). La prova non estende le combinazioni gerarchia e ruoli."
-      },
-      {
-        "id": "QA-AUT-07467-DAY-ZERO-PREFLIGHT",
-        "requirement_ids": [
-          "AUT-03"
-        ],
-        "title": "Blocco coerente per corso senza lezioni richieste a giorno 0",
-        "result": "passed",
-        "scope": "partial",
-        "tested_at": "2026-12-15",
-        "build": {
-          "version": "0.74.67-dev",
-          "artifact_url": null,
-          "pr": 1703,
-          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
-        },
-        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_QUESTION_BANK_PREFLIGHT.md",
-        "evidence_note": "Nella V2 la sola lezione facoltativa subito disponibile non evita il blocco; preflight e conferma finale concordano. Con la lezione richiesta a giorno 0 la V2 si pubblica (#1658). Nella V3 senza PDF il rifiuto nomina lezione e documento pronto privato; caricato un PDF sintetico Ready e la V3 si pubblica (#1630). Lo storico V1 resta 100%."
-      },
-      {
-        "id": "QA-CORE-07467-BACKEND-LABELS-EN",
-        "requirement_ids": [
-          "CORE-06"
-        ],
-        "title": "Ricollaudo etichette del percorso e del docente",
-        "result": "passed",
-        "scope": "partial",
-        "tested_at": "2026-12-15",
-        "build": {
-          "version": "0.74.67-dev",
-          "artifact_url": null,
-          "pr": 1703,
-          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
-        },
-        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_QUESTION_BANK_PREFLIGHT.md",
-        "evidence_note": "Su Atum en-GB, Save & Close mostra Learning pathway saved. e non Course saved.; nell'editor del corso senza docenti la prima opzione Teachers è None e non JNONE (#1608). Non provati italiano e altri form."
-      },
-      {
-        "id": "QA-SCR-07467-NATIVE-CONTACT-PORTRAIT",
-        "requirement_ids": [
-          "SCR-03"
-        ],
-        "title": "Ritratto ereditato da Contatti, sparizione e ripristino",
-        "result": "passed",
-        "scope": "partial",
-        "tested_at": "2026-12-15",
-        "build": {
-          "version": "0.74.67-dev",
-          "artifact_url": null,
-          "pr": 1703,
-          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
-        },
-        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_QUESTION_BANK_PREFLIGHT.md",
-        "evidence_note": "Contatto Joomla Public/Published, immagine Joomla locale, stesso account sintetico del docente senza foto propria. Corso e profilo mostrano il ritratto con larghezza effettiva 225 px. Unpublish del solo contatto rimuove l’immagine senza nascondere il docente; Publish ripristina il ritratto. Non copre altri template o lingue (#1647)."
-      },
-      {
-        "id": "QA-MAIL-07467-ANNOUNCEMENT-PREVIEW-HTML",
-        "requirement_ids": [
-          "MAIL-08"
-        ],
-        "title": "Anteprima HTML dell’annuncio senza invio o accodamento",
-        "result": "passed",
-        "scope": "partial",
-        "tested_at": "2026-12-15",
-        "build": {
-          "version": "0.74.67-dev",
-          "artifact_url": null,
-          "pr": 1703,
-          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
-        },
-        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_QUESTION_BANK_PREFLIGHT.md",
-        "evidence_note": "Anteprima del corso di prova senza destinatari confermati: oggetto e HTML risolvono i segnaposto, coda invariata, nessun invio (#1659). Rilievo visuale distinto: descrizione ripetuta ed etichette durata/data senza valore, #1706. Testo semplice e invio non provati."
-      },
-      {
-        "id": "QA-JOO-07467-NATIVE-SCHEDULER-QUIZ-EXPIRED",
-        "requirement_ids": [
-          "JOO-04",
-          "CORE-19"
-        ],
-        "title": "Scheduler nativo: quiz scaduto, nuovo tentativo e ripetizione",
-        "result": "passed",
-        "scope": "partial",
-        "tested_at": "2026-12-15",
-        "build": {
-          "version": "0.74.67-dev",
-          "artifact_url": null,
-          "pr": 1703,
-          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
-        },
-        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_SCHEDULER_QUIZ.md",
-        "evidence_note": "Task quiz Disabled, 5 minuti, valore persistente. Esecuzione manuale dopo 60 s dà Completed e il discente vede Expired 0/1. Il secondo tentativo passa 1/1 e il corso va al 100%; secondo Run Task lascia entrambe le righe invariate. Coda posta invariata. Cron esterno e altre attività non collaudati. Execution History nativo: due esecuzioni con codice 0."
-      },
-      {
-        "id": "QA-MAT-07467-PDF-AFTER-EXPLICIT-MIGRATION",
-        "requirement_ids": [
-          "AUT-04",
-          "MAT-04"
-        ],
-        "title": "Migrazione esplicita e download del PDF privato senza nuovo credito",
-        "result": "passed",
-        "scope": "partial",
-        "tested_at": "2026-12-15",
-        "build": {
-          "version": "0.74.67-dev",
-          "artifact_url": null,
-          "pr": 1703,
-          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
-        },
-        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_SCHEDULER_QUIZ.md",
-        "evidence_note": "Rimappato un solo completamento V1→V3 con anteprima e conferma; V1 Migrated/100%, nuova V3 50%. Documento privato: con PHP disabilitato il link restituisce 503 (#1709); con PHP attivo PDF identico e progressi 50%. Ripristino opzione No. Verifica supplementare, non copre gli altri ruoli e Range."
-      },
-      {
-        "id": "QA-CORE-07467-BACKEND-LABELS-IT",
-        "requirement_ids": [
-          "CORE-06"
-        ],
-        "title": "Ricollaudo in italiano del selettore docente e del messaggio del percorso",
-        "result": "passed",
-        "scope": "partial",
-        "tested_at": "2026-12-15",
-        "build": {
-          "version": "0.74.67-dev",
-          "artifact_url": null,
-          "pr": 1703,
-          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
-        },
-        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_SCHEDULER_QUIZ.md",
-        "evidence_note": "Installato it-IT tramite Joomla. Nel backend italiano Docenti propone Nessuna, senza chiave JNONE; Salva & Chiudi visualizza Percorso formativo salvato., non il messaggio del corso. Controparte inglese nel verbale precedente, non tutti i form. Inglese ripristinato."
-      },
-      {
-        "id": "QA-ISC-07467-PENDING-ADMISSIONS-REOPEN",
-        "requirement_ids": [
-          "ISC-01"
-        ],
-        "title": "Conservazione e approvazione della richiesta dopo riapertura",
-        "result": "passed",
-        "scope": "partial",
-        "tested_at": "2026-12-15",
-        "build": {
-          "version": "0.74.67-dev",
-          "artifact_url": null,
-          "pr": 1703,
-          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
-        },
-        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_ROSTER_APPROVAL.md",
-        "evidence_note": "#1634: Approve enrollment non visibile a nuove ammissioni chiuse; la stessa richiesta resta pendente. Riapertura, approvazione, Active e Start apre l’aula. Seconda chiusura non blocca l’iscritto attivo; ammissioni poi riaperte. Coda invariata, nessun invio."
-      },
-      {
-        "id": "QA-ISC-07467-GUEST-PREVIEW-DELIVERY",
-        "requirement_ids": [
-          "ISC-04"
-        ],
-        "title": "Anteprima TXT pubblica senza link a consegna spenta",
-        "result": "passed",
-        "scope": "partial",
-        "tested_at": "2026-12-15",
-        "build": {
-          "version": "0.74.67-dev",
-          "artifact_url": null,
-          "pr": 1703,
-          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
-        },
-        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_ROSTER_APPROVAL.md",
-        "evidence_note": "#1649: allegato a livello corso Ready/public preview. Da ospite non compare il link con PHP No; con PHP Yes il TXT identico è scaricato senza login. A No il link scompare di nuovo. ISC-04 resta parziale."
-      },
-      {
-        "id": "QA-CORE-07467-TEACHER-LOCK-REDIRECT",
-        "requirement_ids": [
-          "CORE-16"
-        ],
-        "title": "Profilo docente: rientro sicuro con checkout occupato",
-        "result": "passed",
-        "scope": "partial",
-        "tested_at": "2026-12-15",
-        "build": {
-          "version": "0.74.67-dev",
-          "artifact_url": null,
-          "pr": 1703,
-          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
-        },
-        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_TEACHER_CHECKOUT.md",
-        "evidence_note": "#1661: con Edit Own e profilo aperto in modifica da amministratore, il titolare frontend torna al profilo con avviso e senza Save. Dopo Cancel backend salva realmente. Biografia e permesso riportati ai valori iniziali. CORE-16 resta parziale."
-      },
-      {
-        "id": "QA-SCR-07467-COURSE-MENU-TITLE",
-        "requirement_ids": [
-          "SCR-03"
-        ],
-        "title": "Scheda corso su due stili: titoli di menu non applicati",
-        "result": "failed",
-        "scope": "partial",
-        "tested_at": "2026-12-15",
-        "build": {
-          "version": "0.74.67-dev",
-          "artifact_url": null,
-          "pr": 1703,
-          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
-        },
-        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_COURSE_MENU_STYLE.md",
-        "evidence_note": "#1711: in Course details con Browser Page Title e Page Heading espliciti e persistiti, entrambi restano il titolo editoriale del corso. Riprodotto su Cassiopeia standard/Extended, ospite e Registered. Docente, privacy del programma e accesso invariati; voce ritirata. SCR-03 resta parziale."
-      },
-      {
         "id": "QA-PBASE-07467-PROVIDER-CONTRACT-FULL",
         "requirement_ids": [
           "PBASE-03"
@@ -11292,13 +11086,52 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_PROVIDER_CONTRACT_ACCEPTANCE.md",
         "evidence_note": "Sei criteri documentali: guide IT/EN installate, schede/dizionari dei quattro plugin, contratto comune, esempio 0.1.0 installato/registrato/visibile in bozza/rimosso senza media, collegamento ai test e fixture negative dei gate di consegna/divergenza. Non collauda player, credenziali, CMP o hosting reali."
+      },
+      {
+        "id": "QA-AUDIO-07467-PROTECTED-DELIVERY-RECOVERY",
+        "requirement_ids": [
+          "LES-01",
+          "SCR-06"
+        ],
+        "title": "Ripristino consegna PHP e completamento manuale dell’audio",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-15",
+        "build": {
+          "version": "0.74.67-dev",
+          "artifact_url": null,
+          "pr": 1703,
+          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_AUDIO_RECOVERY.md",
+        "evidence_note": "OGG privato: avviso con consegna disattivata, nessun avviso dopo riattivazione e reload; riproduzione e trascrizione, completamento manuale al 100%; configurazione ripristinata. Nessun video/provider, ripresa posizione o copertura integrale inferita."
+      },
+      {
+        "id": "QA-HISTORY-07467-PUBLISHED-COURSE-RECOVERY",
+        "requirement_ids": [
+          "CORE-16",
+          "EDGE-11",
+          "LES-01"
+        ],
+        "title": "Ripristino editoriale e recupero non distruttivo di un programma pubblicato",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-15",
+        "build": {
+          "version": "0.74.67-dev",
+          "artifact_url": null,
+          "pr": 1703,
+          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_AUDIO_RECOVERY.md",
+        "evidence_note": "Restore nativo del titolo senza variazione del 100%; V2 pubblicata con un solo titolo lezione modificato e V1 conservata per il discente; recupero V1 in V3 bozza con OGG privato associato e storico V1 invariato."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.67-dev",
-    "createdAt": "2026-12-15T09:50:08Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49510784110/artifacts/16864428950"
+    "createdAt": "2026-12-15T10:05:17Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49513281884/artifacts/16864409493"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

@@ -975,7 +975,7 @@
     "manual": "Parziale",
     "prs": "183;192;1083;1084;1091;1102;1103;1113;1162;1590;1606",
     "todo": "Nessuno; il requisito è coperto da implementazione e regressioni automatiche per corsi, docenti e percorsi.",
-    "tests": "Checkout docente #1661 ricollaudato nella 0.74.67-dev: avviso senza form quando occupato, salvataggio dopo sblocco. Restano ruoli, modifica strutturale e combinazioni di storico su corsi e percorsi.",
+    "tests": "Verificati ripristino biografia docente, confronto tra due revisioni di percorso, ripristino di titolo e ordine con due corsi e progresso conservato. Restano ruoli, check-in concorrente, modifica strutturale e conservazione dei risultati storici in tutti i casi. Verificato blocco effettivo con due editor sul docente; il frontend presenta comunque Save attivo (#1661).",
     "criteria": "Content History e blocco modifica;  Storico editoriale Joomla su corsi, profili docente e altre entità editoriali supportate, con confronto e ripristino autorizzati e check-in/check-out contro sovrascritture concorrenti. Un corso pubblicato rimane modificabile con i normali comandi. Il ripristino editoriale conserva stato, versione didattica attiva, iscrizioni e risultati; il recupero di una struttura didattica differente prepara una nuova versione di lavoro, senza mutare la versione assegnata agli iscritti."
   },
   {
@@ -1360,7 +1360,7 @@
     "manual": "Parziale",
     "prs": "162;686;1139;1140;1142;1279",
     "todo": "Nessuno nel perimetro software approvato SCR SCR-03 1.0.0: 5/5 criteri implemented. Collaudo Joomla separato.",
-    "tests": "Ritratto Contatti #1647 ricollaudato; restano combinazioni di ruolo/stato e lingue, nonché il rilievo #1711 sui titoli della voce Course details in Cassiopeia e Extended.",
+    "tests": "Restano combinazioni di ruolo/stato, override e lingue; verificato ritorno senza attribuzione di accesso anche con scheda pubblica. Resta anche la risoluzione del ritratto Contatti (#1647).",
     "criteria": "Scheda e azioni dei corsi core."
   },
   {
