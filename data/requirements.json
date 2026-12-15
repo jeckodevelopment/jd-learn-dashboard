@@ -777,7 +777,7 @@
     "manual": "Parziale",
     "prs": "1;110;128;203;1286;1579",
     "todo": "Nessuno nel perimetro 1.0.0 (2/2 criteri implemented); restore reale resta collaudo.",
-    "tests": "AC-14/76: upgrade ZIP, ripristino coerente a freddo e, dopo #1577, disinstallazione/reinstallazione nativa sullo stesso ZIP con ripristino operativo delle voci esistenti, corso, progresso e PDF verificati in ambienti isolati. Resta la prova del backup e ripristino tramite i servizi dell’hosting; nessuna accettazione integrale.",
+    "tests": "AC-14/76: upgrade ZIP, ripristino a freddo con PDF e file didattici, disinstallazione/reinstallazione nativa e conservazione dati verificati su cloni isolati. Resta la prova del servizio di backup/ripristino dell’hosting.",
     "criteria": "Installazione pulita, aggiornamenti del database preservando i dati, preflight dei requisiti, backup e procedura di ripristino verificata. La disinstallazione deve dichiarare chiaramente se conserva i dati; cancellazione definitiva separata e intenzionale"
   },
   {
@@ -2083,10 +2083,10 @@
     "area": "MAT",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "65;86;192;202;217;219;227;229;1273",
     "todo": "Nessuno nel perimetro software 1.0.0; verifiche automatiche e collaudo ambientale sono distinti.",
-    "tests": "Verificate sostituzione nella bozza e versioni/download storici immutati. Restano rimozione fisica, Scheduler, backup/ripristino e upgrade.",
+    "tests": "Nessuna per AC-102/120/125, versione del materiale, conservazione dopo annullamento, pulizia e ripristino sullo storage locale verificato. Provider di backup/cron non attestati.",
     "criteria": "Versioni e rimozione.  Sostituzione con nuova revisione immutabile, senza sovrascrivere blob storici; cancellazione fisica solo senza riferimenti e secondo politica. Materiali di una lezione e del corso seguono la versione assegnata allo studente. Nessuna cancellazione dei contenuti per reset o rimozione del singolo studente"
   },
   {
@@ -2559,7 +2559,7 @@
     "manual": "Parziale",
     "prs": "901;1350",
     "todo": "Nessuno per i quattro criteri implementativi.",
-    "tests": "Inventario, upgrade popolato e ripristino a freddo di database, file, configurazione e PDF verificati; restano allegati didattici, export/rimozione Privacy, SMTP e integrazioni non osservate end-to-end.",
+    "tests": "Inventario, upgrade popolato e ripristino a freddo con PDF e file didattici verificati. Restano export/rimozione Privacy, SMTP e integrazioni non osservate.",
     "criteria": "Riferimento tecnico su struttura pacchetto, servizi, plugin, database, upgrade, scheduler e troubleshooting, con procedure verificabili."
   },
   {

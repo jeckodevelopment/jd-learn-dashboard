@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-15T15:11:23.835688+00:00",
+  "generatedAt": "2026-12-15T15:30:13.964378+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "e7eef34276705e693c552633ae1a47ec83df5695",
+  "sourceCommit": "e74bf2436b5372d15e15785fef3a436f652b1687",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 71.37,
   "manualAcceptance": {
     "requirements_with_recorded_result": 167,
     "requirements_not_run": 67,
-    "requirements_partial": 76,
-    "requirements_passed": 91,
+    "requirements_partial": 75,
+    "requirements_passed": 92,
     "requirements_failed": 0,
     "coverage_percent": 71.37,
-    "fully_accepted_percent": 38.89
+    "fully_accepted_percent": 39.32
   },
   "macroareas": [
     {
@@ -91,7 +91,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 1,
       "manual_acceptance_coverage_percent": 88.24,
-      "manual_fully_accepted_percent": 58.82,
+      "manual_fully_accepted_percent": 64.71,
       "missing_criteria": 0,
       "unverifiable_criteria": 1,
       "unassessed_criteria": 0
@@ -165,12 +165,52 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 0,
-    "issuesOpen": 14,
+    "prOpen": 1,
+    "issuesOpen": 15,
     "p0": 0,
     "p1": 0
   },
   "prs": [
+    {
+      "number": 1741,
+      "title": "docs(qa): accetta Scheduler nativo JOO-04",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1741",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-15T15:29:57Z",
+      "mergedAt": null,
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "bd3cec4946b9d47ff6d1d9611748e501f83df085",
+      "ci": {
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49576656041"
+      }
+    },
+    {
+      "number": 1739,
+      "title": "docs(qa): accetta il ciclo di vita dei materiali MAT-06",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1739",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-15T15:25:42Z",
+      "mergedAt": "2026-12-15T15:25:40Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "91145d1945aa91d162804915915cc921ff30e0c2",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49573579073"
+      }
+    },
     {
       "number": 1738,
       "title": "docs(qa): accettazione UI-05 e ricollaudo dei blocchi editor",
@@ -406,9 +446,9 @@
       "milestone": "1.0.0",
       "headSha": "2886de177b582491f5bd426b789ec3824651f0ea",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49527121208"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -426,9 +466,9 @@
       "milestone": "1.0.0",
       "headSha": "979f7530b7be4086e8270dba6e1cd06870c18778",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49524520600"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1750,29 +1790,21 @@
         "conclusion": null,
         "url": null
       }
-    },
+    }
+  ],
+  "issues": [
     {
-      "number": 1627,
-      "title": "docs(qa): accetta CFG-02 dopo il collaudo di upgrade Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1627",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-14T12:14:08Z",
-      "mergedAt": "2026-12-14T12:14:05Z",
+      "number": 1740,
+      "title": "UI-07: lo ZIP delle guide non include mappa DOM e inventario frontend",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1740",
+      "priority": "P2",
       "labels": [
         "documentation",
         "P2"
       ],
-      "milestone": "1.0.0",
-      "headSha": "901253d239ff4565db845321e9f0c0a94bebc0d5",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    }
-  ],
-  "issues": [
+      "updated": "2026-12-15T15:23:43Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1737,
       "title": "Editor quiz: Practice obbligatorio manda a una pagina Joomla 422 generica",
@@ -1782,7 +1814,7 @@
         "bug",
         "P2"
       ],
-      "updated": "2026-12-15T14:58:04Z",
+      "updated": "2026-12-15T15:23:27Z",
       "milestone": "1.0.0"
     },
     {
@@ -1794,7 +1826,7 @@
         "bug",
         "P2"
       ],
-      "updated": "2026-12-15T14:49:17Z",
+      "updated": "2026-12-15T15:23:21Z",
       "milestone": "1.0.0"
     },
     {
@@ -11886,13 +11918,67 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_PM_OVERRIDES_PREFLIGHT.md",
         "evidence_note": "Bloccata pubblicazione senza obbligatorie e con unica obbligatoria al giorno 1; documento mancante nominato dalla validazione finale. Consultazione pubblicabile e senza tracking dopo rimozione dipendenza: il mancato avviso iniziale è #1736."
+      },
+      {
+        "id": "QA-MAT-07467-PM-MATERIAL-LIFECYCLE-FULL",
+        "requirement_ids": [
+          "MAT-06"
+        ],
+        "title": "MAT-06: revisioni immutabili, annullamento individuale, upgrade e ripristino materiali",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-15",
+        "build": {
+          "version": "0.74.67-dev",
+          "artifact_url": null,
+          "pr": 1703,
+          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_PM_MATERIAL_LIFECYCLE.md",
+        "evidence_note": "Revisioni corso/lezione con byte e assegnazioni distinti, annullamento individuale mantiene file e storia. Upgrade .52→.67 popolato, cleanup selettivo e cold restore con snapshot identico."
+      },
+      {
+        "id": "QA-DOC-07467-PM-MATERIAL-BACKUP-RESTORE",
+        "requirement_ids": [
+          "DOC-04"
+        ],
+        "title": "Procedura tecnica di upgrade, cleanup e ripristino allegati privati",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-15",
+        "build": {
+          "version": "0.74.67-dev",
+          "artifact_url": null,
+          "pr": 1703,
+          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_PM_MATERIAL_LIFECYCLE.md",
+        "evidence_note": "Verificati clone Joomla isolato, package upgrade, Scheduler nativo e restore a freddo con file privati e riferimenti; restano export/rimozione Privacy, SMTP e integrazioni esterne."
+      },
+      {
+        "id": "QA-JOO-07467-PM-MATERIAL-BACKUP-RESTORE",
+        "requirement_ids": [
+          "JOO-03"
+        ],
+        "title": "Upgrade popolato e ripristino a freddo includono allegati privati",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-15",
+        "build": {
+          "version": "0.74.67-dev",
+          "artifact_url": null,
+          "pr": 1703,
+          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_PM_MATERIAL_LIFECYCLE.md",
+        "evidence_note": "Oltre ai precedenti PDF: asset allegati, file fisici, versioni e associazioni storiche conservati per .52→.67 e ripristino. Nessuna attestazione sulla procedura dell’hosting."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.67-dev",
-    "createdAt": "2026-12-15T15:09:47Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49570669636/artifacts/16895423763"
+    "createdAt": "2026-12-15T15:22:31Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49573579073/artifacts/16896967625"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
