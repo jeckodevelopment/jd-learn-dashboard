@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-15T09:40:30.398362+00:00",
+  "generatedAt": "2026-12-15T09:51:30.029565+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "e6cba8cf4203bfc0c0b813900c0188f866d6c91a",
+  "sourceCommit": "c462641941aa7402e5703d6f3b3c62cb0e42b19e",
   "progress": 100,
   "developmentProgress": 100,
   "manualAcceptanceProgress": 69.66,
   "manualAcceptance": {
     "requirements_with_recorded_result": 163,
     "requirements_not_run": 71,
-    "requirements_partial": 84,
-    "requirements_passed": 79,
+    "requirements_partial": 83,
+    "requirements_passed": 80,
     "requirements_failed": 0,
     "coverage_percent": 69.66,
-    "fully_accepted_percent": 33.76
+    "fully_accepted_percent": 34.19
   },
   "macroareas": [
     {
@@ -75,7 +75,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 9,
       "manual_acceptance_coverage_percent": 38.89,
-      "manual_fully_accepted_percent": 16.67,
+      "manual_fully_accepted_percent": 22.22,
       "missing_criteria": 0,
       "unverifiable_criteria": 9,
       "unassessed_criteria": 0
@@ -165,7 +165,7 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 1,
+    "prOpen": 0,
     "issuesOpen": 5,
     "p0": 0,
     "p1": 0
@@ -173,22 +173,22 @@
   "prs": [
     {
       "number": 1712,
-      "title": "docs(qa): registra checkout docente e titoli della scheda corso",
+      "title": "docs(qa): accetta il contratto provider e registra checkout e titoli corso",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1712",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-15T09:40:06Z",
-      "mergedAt": null,
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-15T09:51:11Z",
+      "mergedAt": "2026-12-15T09:51:08Z",
       "labels": [
         "documentation",
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "2037985b31c3ee353d2abf3af3b77bbbd00360bd",
+      "headSha": "4b5b4248bedd706f082ea817aba09ad1e5b28b5d",
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49509641998"
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49510784110"
       }
     },
     {
@@ -326,9 +326,9 @@
       "milestone": "1.0.0",
       "headSha": "6303e250e94bc26da2a9e0f2902d5d267ee29965",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49435923540"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1765,25 +1765,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "e809cd8922170e0931fe13601ce5258a2f009b12",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1605,
-      "title": "fix(authoring): conserva docenti assegnati e salva il target Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1605",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-14T00:33:45Z",
-      "mergedAt": "2026-12-14T00:33:42Z",
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "00482e0c989756aa3f8e99940032018353b4c253",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -11257,13 +11238,67 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_ROSTER_APPROVAL.md",
         "evidence_note": "#1649: allegato a livello corso Ready/public preview. Da ospite non compare il link con PHP No; con PHP Yes il TXT identico è scaricato senza login. A No il link scompare di nuovo. ISC-04 resta parziale."
+      },
+      {
+        "id": "QA-CORE-07467-TEACHER-LOCK-REDIRECT",
+        "requirement_ids": [
+          "CORE-16"
+        ],
+        "title": "Profilo docente: rientro sicuro con checkout occupato",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-15",
+        "build": {
+          "version": "0.74.67-dev",
+          "artifact_url": null,
+          "pr": 1703,
+          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_TEACHER_CHECKOUT.md",
+        "evidence_note": "#1661: con Edit Own e profilo aperto in modifica da amministratore, il titolare frontend torna al profilo con avviso e senza Save. Dopo Cancel backend salva realmente. Biografia e permesso riportati ai valori iniziali. CORE-16 resta parziale."
+      },
+      {
+        "id": "QA-SCR-07467-COURSE-MENU-TITLE",
+        "requirement_ids": [
+          "SCR-03"
+        ],
+        "title": "Scheda corso su due stili: titoli di menu non applicati",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-15",
+        "build": {
+          "version": "0.74.67-dev",
+          "artifact_url": null,
+          "pr": 1703,
+          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_COURSE_MENU_STYLE.md",
+        "evidence_note": "#1711: in Course details con Browser Page Title e Page Heading espliciti e persistiti, entrambi restano il titolo editoriale del corso. Riprodotto su Cassiopeia standard/Extended, ospite e Registered. Docente, privacy del programma e accesso invariati; voce ritirata. SCR-03 resta parziale."
+      },
+      {
+        "id": "QA-PBASE-07467-PROVIDER-CONTRACT-FULL",
+        "requirement_ids": [
+          "PBASE-03"
+        ],
+        "title": "Guide, contratto ed esempio verificati sul pacchetto Joomla",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-15",
+        "build": {
+          "version": "0.74.67-dev",
+          "artifact_url": null,
+          "pr": 1703,
+          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_PROVIDER_CONTRACT_ACCEPTANCE.md",
+        "evidence_note": "Sei criteri documentali: guide IT/EN installate, schede/dizionari dei quattro plugin, contratto comune, esempio 0.1.0 installato/registrato/visibile in bozza/rimosso senza media, collegamento ai test e fixture negative dei gate di consegna/divergenza. Non collauda player, credenziali, CMP o hosting reali."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.67-dev",
-    "createdAt": "2026-12-15T09:37:24Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49508521193/artifacts/16862294773"
+    "createdAt": "2026-12-15T09:50:08Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49510784110/artifacts/16864428950"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
