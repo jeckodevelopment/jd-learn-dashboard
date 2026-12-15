@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-15T00:54:38.309195+00:00",
+  "generatedAt": "2026-12-15T01:02:41.897269+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "4e3e8275699488f59df3d673fc8a5895aafbfd79",
+  "sourceCommit": "f01ca478ab44ef61202f44b524f5ca9e6fa0664c",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 69.66,
@@ -165,50 +165,30 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 4,
-    "issuesOpen": 10,
+    "prOpen": 3,
+    "issuesOpen": 7,
     "p0": 0,
     "p1": 1
   },
   "prs": [
     {
-      "number": 1699,
-      "title": "fix(preview): spiega i blocchi e completa i dati dell’anteprima",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1699",
-      "status": "open",
-      "draft": false,
-      "updated": "2026-12-15T00:54:18Z",
-      "mergedAt": null,
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "ee83918e4cbc4674034fd392e04bb8b98e8c13d5",
-      "ci": {
-        "status": "in_progress",
-        "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49433393686"
-      }
-    },
-    {
       "number": 1700,
       "title": "fix(enrolment): indirizza al flusso di approvazione",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1700",
       "status": "open",
-      "draft": true,
-      "updated": "2026-12-15T00:54:17Z",
+      "draft": false,
+      "updated": "2026-12-15T01:02:24Z",
       "mergedAt": null,
       "labels": [
         "bug",
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "69fe616f7f7e5f83d4bdd749d95fdf3fdb2d0652",
+      "headSha": "5f534db97f0509f61eb5bf5ca98e98c105c39716",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49432017613"
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49434633401"
       }
     },
     {
@@ -217,7 +197,7 @@
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1701",
       "status": "open",
       "draft": true,
-      "updated": "2026-12-15T00:45:28Z",
+      "updated": "2026-12-15T01:02:22Z",
       "mergedAt": null,
       "labels": [
         "documentation",
@@ -249,6 +229,26 @@
         "status": "completed",
         "conclusion": "failure",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49432012964"
+      }
+    },
+    {
+      "number": 1699,
+      "title": "fix(preview): spiega i blocchi e completa i dati dell’anteprima",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1699",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-15T01:02:21Z",
+      "mergedAt": "2026-12-15T01:02:17Z",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "ee83918e4cbc4674034fd392e04bb8b98e8c13d5",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49433393686"
       }
     },
     {
@@ -426,9 +426,9 @@
       "milestone": "1.0.0",
       "headSha": "4723bf5cb95234b355f1c30ae28dbfdac5aee79d",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49419681662"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1828,26 +1828,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1592,
-      "title": "fix(video): distinguere il blocco del sito dal consenso mancante",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1592",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-13T21:51:46Z",
-      "mergedAt": "2026-12-13T21:51:43Z",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "b854fa057c124501af7d5eac440c7df4e8ffa79c",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1888,30 +1868,6 @@
       "milestone": "1.0.0"
     },
     {
-      "number": 1659,
-      "title": "Anteprima annuncio corso: variabili letterali nel corpo HTML",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1659",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-14T17:20:02Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1658,
-      "title": "Preflight: manca il motivo quando nessuna lezione obbligatoria è disponibile dal giorno 0",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1658",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-14T17:19:45Z",
-      "milestone": "1.0.0"
-    },
-    {
       "number": 1654,
       "title": "Un livello promozionale non più disponibile viene mostrato come Public nel form del corso",
       "url": "https://github.com/jeckodevelopment/jd_learn/issues/1654",
@@ -1933,18 +1889,6 @@
         "P2"
       ],
       "updated": "2026-12-14T17:19:07Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1630,
-      "title": "La conferma di pubblicazione nasconde il motivo quando manca il file della lezione documento",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1630",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-14T17:18:14Z",
       "milestone": "1.0.0"
     },
     {
@@ -11107,9 +11051,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.74.62-dev",
-    "createdAt": "2026-12-15T00:52:40Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49432008056/artifacts/16829791976"
+    "name": "JD-Learn-0.74.63-dev",
+    "createdAt": "2026-12-15T01:01:56Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49433393686/artifacts/16828864708"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
