@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-15T14:33:15.206891+00:00",
+  "generatedAt": "2026-12-15T14:44:39.700698+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "dfc8efc9f0f77dd3cd261aeeb1527b231c3f4bb5",
+  "sourceCommit": "ce0a54afafad0ace7a767909d480b898175adc7b",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 71.37,
   "manualAcceptance": {
     "requirements_with_recorded_result": 167,
     "requirements_not_run": 67,
-    "requirements_partial": 78,
-    "requirements_passed": 89,
+    "requirements_partial": 77,
+    "requirements_passed": 90,
     "requirements_failed": 0,
     "coverage_percent": 71.37,
-    "fully_accepted_percent": 38.03
+    "fully_accepted_percent": 38.46
   },
   "macroareas": [
     {
@@ -27,7 +27,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 97.67,
-      "manual_fully_accepted_percent": 62.79,
+      "manual_fully_accepted_percent": 65.12,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -171,6 +171,26 @@
     "p1": 0
   },
   "prs": [
+    {
+      "number": 1734,
+      "title": "docs(qa): accettazione SCR-03, scheda corso IT/EN",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1734",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-15T14:44:16Z",
+      "mergedAt": "2026-12-15T14:44:13Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "f6d8cd89ed7eabc3ff2c1e2dce17c08d059da2c9",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49564886134"
+      }
+    },
     {
       "number": 1733,
       "title": "docs(qa): accettazione CFG-01, precedenze globali e per edizione",
@@ -426,9 +446,9 @@
       "milestone": "1.0.0",
       "headSha": "a25d79500b9314b2adc092e0f8448b660470a4b0",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49515485407"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1745,26 +1765,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "2f74ecee20d1eaaedf59796364dba9e32ce28fb4",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1622,
-      "title": "docs(qa): registra completamento a due schede e ripristino campo Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1622",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-14T11:38:16Z",
-      "mergedAt": "2026-12-14T11:38:15Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "4a0c682ca8f2713358114229fd010a9ce75f1b23",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -11754,13 +11754,31 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_PM_CONFIGURATION_PRECEDENCE.md",
         "evidence_note": "Collegati limiti quiz, fuso e menu Joomla; prerequisito sbloccato dopo il 50%, soglia pubblicata 70% esplicita e 83% ereditata, attestati congelati per versione e preferenze sito/corso persistenti senza coda. Nessuna attestazione di playback o SMTP."
+      },
+      {
+        "id": "QA-SCR-07467-PM-PUBLIC-COURSE-FULL",
+        "requirement_ids": [
+          "SCR-03"
+        ],
+        "title": "SCR-03: scheda pubblica IT/EN con CTA secondo ruolo, docente e regole",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-15",
+        "build": {
+          "version": "0.74.67-dev",
+          "artifact_url": null,
+          "pr": 1703,
+          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_PM_PUBLIC_COURSE.md",
+        "evidence_note": "Scheda, programma senza contenuto privato, azioni coerenti per ospite/Registered/sospensione/completamento, soglie e attestati, ritratto e routing docente ricollaudati in IT/EN con Cassiopeia e stile QA indipendente; evidenze precedenti integrate e limiti espliciti."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.67-dev",
-    "createdAt": "2026-12-15T14:31:50Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49562185365/artifacts/16891342958"
+    "createdAt": "2026-12-15T14:43:57Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49564886134/artifacts/16893935048"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
