@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-15T12:13:23.893508+00:00",
+  "generatedAt": "2026-12-15T13:48:39.420863+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "31311d015dd97506753e0ce253eed90c109ed387",
+  "sourceCommit": "58c65242e50425c6a7a5009d682d5803f79ba6b9",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 71.37,
   "manualAcceptance": {
     "requirements_with_recorded_result": 167,
     "requirements_not_run": 67,
-    "requirements_partial": 80,
-    "requirements_passed": 87,
+    "requirements_partial": 79,
+    "requirements_passed": 88,
     "requirements_failed": 0,
     "coverage_percent": 71.37,
-    "fully_accepted_percent": 37.18
+    "fully_accepted_percent": 37.61
   },
   "macroareas": [
     {
@@ -155,7 +155,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 8,
       "manual_acceptance_coverage_percent": 80.0,
-      "manual_fully_accepted_percent": 20.0,
+      "manual_fully_accepted_percent": 26.67,
       "missing_criteria": 5,
       "unverifiable_criteria": 3,
       "unassessed_criteria": 0
@@ -171,6 +171,26 @@
     "p1": 0
   },
   "prs": [
+    {
+      "number": 1728,
+      "title": "docs(qa): accettazione DOC-01 su Joomla pulito e upgrade nativo",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1728",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-15T13:48:12Z",
+      "mergedAt": "2026-12-15T13:48:10Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "6aed68fdbcbe73642b334719cb937a7e4641b3d5",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49553284674"
+      }
+    },
     {
       "number": 1727,
       "title": "docs(qa): esiti modelli IT/EN e configurazione sicura",
@@ -406,9 +426,9 @@
       "milestone": "1.0.0",
       "headSha": "eb87907d4bd1d0bb4491450a485d49c03f71c8b8",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49508521193"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1750,26 +1770,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1618,
-      "title": "docs(qa): confronta le versioni assegnate dopo pubblicazione",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1618",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-14T10:33:47Z",
-      "mergedAt": "2026-12-14T10:33:45Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "f86cabcd604036df4e0c93087230810d26dd549e",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1782,7 +1782,7 @@
         "bug",
         "P2"
       ],
-      "updated": "2026-12-15T11:54:49Z",
+      "updated": "2026-12-15T13:22:55Z",
       "milestone": "1.0.0"
     },
     {
@@ -1794,7 +1794,7 @@
         "bug",
         "P2"
       ],
-      "updated": "2026-12-15T11:49:01Z",
+      "updated": "2026-12-15T13:22:51Z",
       "milestone": "1.0.0"
     },
     {
@@ -1806,7 +1806,7 @@
         "bug",
         "P2"
       ],
-      "updated": "2026-12-15T11:41:12Z",
+      "updated": "2026-12-15T13:22:41Z",
       "milestone": "1.0.0"
     },
     {
@@ -11604,13 +11604,31 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_MAIL_AND_SAFE_CONFIGURATION.md",
         "evidence_note": "Aula 100% prima, 404 senza livello, form mostra Public senza essere salvato; Registered esplicitamente ripristinato e 100% invariato. #1726."
+      },
+      {
+        "id": "QA-DOC-07467-PM-FIRST-START-UPGRADE-FULL",
+        "requirement_ids": [
+          "DOC-01"
+        ],
+        "title": "DOC-01: guide IT/EN, nuova installazione, primo avvio, upgrade e ripristino",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-15",
+        "build": {
+          "version": "0.74.67-dev",
+          "artifact_url": null,
+          "pr": 1703,
+          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_PM_FIRST_START.md",
+        "evidence_note": "Guide IT/EN nel pacchetto identiche alla sorgente. Joomla 6.2.2 pulito, due menu e due account sintetici, corso testuale 100% persistente; guest 401 e Registered non iscritto 404. Collegati upgrade nativi .52→.67 e .66→.67, cold restore con dati e PDF, senza release/feed/SMTP."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.67-dev",
-    "createdAt": "2026-12-15T12:10:12Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49535607108/artifacts/16876079442"
+    "createdAt": "2026-12-15T13:47:39Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49553284674/artifacts/16886815436"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
