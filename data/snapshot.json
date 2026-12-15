@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-15T09:20:52.208644+00:00",
+  "generatedAt": "2026-12-15T09:40:30.398362+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "6729d6ccbf892c6737ce5535c7d0373ce3056a1c",
+  "sourceCommit": "e6cba8cf4203bfc0c0b813900c0188f866d6c91a",
   "progress": 100,
   "developmentProgress": 100,
   "manualAcceptanceProgress": 69.66,
@@ -166,19 +166,39 @@
   "counts": {
     "requirements": 269,
     "prOpen": 1,
-    "issuesOpen": 4,
+    "issuesOpen": 5,
     "p0": 0,
     "p1": 0
   },
   "prs": [
     {
+      "number": 1712,
+      "title": "docs(qa): registra checkout docente e titoli della scheda corso",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1712",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-15T09:40:06Z",
+      "mergedAt": null,
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "2037985b31c3ee353d2abf3af3b77bbbd00360bd",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49509641998"
+      }
+    },
+    {
       "number": 1710,
       "title": "docs(qa): registra ammissioni e anteprima pubblica",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1710",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-15T09:20:36Z",
-      "mergedAt": null,
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-15T09:40:07Z",
+      "mergedAt": "2026-12-15T09:40:04Z",
       "labels": [
         "documentation",
         "P2"
@@ -186,9 +206,9 @@
       "milestone": "1.0.0",
       "headSha": "eb87907d4bd1d0bb4491450a485d49c03f71c8b8",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49506634350"
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49508521193"
       }
     },
     {
@@ -326,9 +346,9 @@
       "milestone": "1.0.0",
       "headSha": "5f534db97f0509f61eb5bf5ca98e98c105c39716",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49434633401"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1769,29 +1789,21 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1606,
-      "title": "fix: ripristina storico dei percorsi e registro recuperi",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1606",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-14T00:22:32Z",
-      "mergedAt": "2026-12-14T00:22:30Z",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "8e74dbc764e6fc2a9c7653caffc8eec33cc888d0",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1711,
+      "title": "Scheda Course details: la voce di menu ignora Browser Page Title e Page Heading",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1711",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-15T09:36:25Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1709,
       "title": "Aula: il link Download file resta attivo con consegna PHP disabilitata",
@@ -11209,13 +11221,49 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_SCHEDULER_QUIZ.md",
         "evidence_note": "Installato it-IT tramite Joomla. Nel backend italiano Docenti propone Nessuna, senza chiave JNONE; Salva & Chiudi visualizza Percorso formativo salvato., non il messaggio del corso. Controparte inglese nel verbale precedente, non tutti i form. Inglese ripristinato."
+      },
+      {
+        "id": "QA-ISC-07467-PENDING-ADMISSIONS-REOPEN",
+        "requirement_ids": [
+          "ISC-01"
+        ],
+        "title": "Conservazione e approvazione della richiesta dopo riapertura",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-15",
+        "build": {
+          "version": "0.74.67-dev",
+          "artifact_url": null,
+          "pr": 1703,
+          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_ROSTER_APPROVAL.md",
+        "evidence_note": "#1634: Approve enrollment non visibile a nuove ammissioni chiuse; la stessa richiesta resta pendente. Riapertura, approvazione, Active e Start apre l’aula. Seconda chiusura non blocca l’iscritto attivo; ammissioni poi riaperte. Coda invariata, nessun invio."
+      },
+      {
+        "id": "QA-ISC-07467-GUEST-PREVIEW-DELIVERY",
+        "requirement_ids": [
+          "ISC-04"
+        ],
+        "title": "Anteprima TXT pubblica senza link a consegna spenta",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-15",
+        "build": {
+          "version": "0.74.67-dev",
+          "artifact_url": null,
+          "pr": 1703,
+          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_ROSTER_APPROVAL.md",
+        "evidence_note": "#1649: allegato a livello corso Ready/public preview. Da ospite non compare il link con PHP No; con PHP Yes il TXT identico è scaricato senza login. A No il link scompare di nuovo. ISC-04 resta parziale."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.67-dev",
-    "createdAt": "2026-12-15T09:20:10Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49505062693/artifacts/16860394984"
+    "createdAt": "2026-12-15T09:37:24Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49508521193/artifacts/16862294773"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
