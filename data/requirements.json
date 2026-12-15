@@ -326,7 +326,7 @@
     "manual": "Parziale",
     "prs": "138;185;502;508;510;514;736;1085;1282;1695",
     "todo": "Nessuno nel perimetro approvato 1.0.0.",
-    "tests": "Provati richiesta in attesa (regressione #1651), sospensione con istruzione, riattivazione, progresso conservato e navigazione Next lesson en-GB. Restano ripresa diretta della prossima lezione, localizzazione, scadenze individuali, lingua indisponibile e altri stati previsti.",
+    "tests": "Provati Resume/Riprendi IT/EN alla prossima lezione, richiesta in attesa, sospensione/riattivazione e fine finestra effettiva V5: bloccata con istruzione, 403 al nuovo accesso e 50% conservato. Restano scadenze individuali, lingua indisponibile e altri stati previsti.",
     "criteria": "Area personale, stato/avanzamento e ripresa autorizzata dei corsi core."
   },
   {
@@ -722,7 +722,7 @@
     "manual": "Parziale",
     "prs": "102;1337",
     "todo": "Nessuno nel perimetro software 1.0.0.",
-    "tests": "AC-15/63: collaudare plugin, export/rimozione e replay dopo ripristino su hosting di prova.",
+    "tests": "AC-15/63: plugin e registrazione nativa verificati. Joomla blocca la creazione delle richieste con Send Mail No; restano export/rimozione e replay dopo ripristino su hosting di prova.",
     "criteria": "Integrazione con gli strumenti privacy Joomla per esportazione e gestione delle richieste relative ai dati del componente. Definire il comportamento alla rimozione dell'account e l'effetto sulla verifica degli attestati. Il processo deve gestire dati storici e backup secondo la politica adottata, senza promettere cancellazione immediata da ogni copia"
   },
   {
@@ -785,10 +785,10 @@
     "area": "JOO",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "202;718;1309;1475;1585;1593",
     "todo": "Nessuno dei due criteri tecnici JOO-04; eventuali bug emersi dai collaudi saranno tracciati separatamente.",
-    "tests": "CLI nativa, Lazy Scheduler ed esecuzione manuale della scadenza quiz verificate. Recupero attestati CLI provato con PDF integro, mancante e rigenerazione completa, anche alla ripetizione. Restano cron del provider, routine di pulizia/posta e condizioni di ritardo pertinenti.",
+    "tests": "Nessuna per AC-18: visibilità e salute dei quattro tipi, ritardo e scadenza a prescindere dal runner. Invio SMTP e cron del provider sono distinti; nessun invio o accodamento.",
     "criteria": "Attività pianificate per notifiche, scadenze e pulizie, con diagnostica dell'ultima esecuzione. Le autorizzazioni e le scadenze sono comunque controllate al momento dell'accesso: un task in ritardo non deve lasciare aperto un corso scaduto"
   },
   {
@@ -1129,7 +1129,7 @@
     "manual": "Parziale",
     "prs": "177;190;830;838",
     "todo": "Nessuno nel perimetro implementativo delle mappe DOM: 17 viste e quattro partial censiti con gate CI; moduli esterni e override reali rimangono verifiche di accettazione Joomla.",
-    "tests": "Due regole CSS distinte verificate su Joomla con template indipendente, due viste, moduli e filtri da tastiera. Restano tutte le viste/varianti e le verifiche di compatibilità con override e accessibilità complete.",
+    "tests": "17 viste, override, CSS indipendenti e compresenza con moduli verificati. La guida offline non include tre riferimenti al contratto DOM (#1740); il requisito resta parziale.",
     "criteria": "Documentazione e stabilità.  Distribuire una guida per vista con mappa DOM, ID/classi/variabili, esempi di CSS e percorsi degli override. Aggiornarla insieme a ogni aggiunta o modifica. Cambiamenti incompatibili richiedono versione dichiarata, changelog e guida di migrazione; ove possibile introdurre prima selettori compatibili. Testare almeno due personalizzazioni indipendenti e l'assenza di ID duplicati quando componente e moduli sono presenti nella stessa pagina"
   },
   {
@@ -2534,10 +2534,10 @@
     "area": "DOC",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "1347",
     "todo": "Nessuno. Manuale IT/EN, sezioni operative e confronto statico con tutte le viste core completati.",
-    "tests": "Su installazione pulita e upgrade aprire il pulsante Guida in tutte le 29 viste IT/EN; verificare navigazione, ruoli/ACL, tastiera, screen reader, mobile e accuratezza sul package; eseguire i flussi provider, email/SMTP, PDF, privacy, backup/restore descritti in docs/QA_TESTBOOK.md; registrare esiti e build.",
+    "tests": "Confrontato su Joomla un campione di schermate core con il manuale installato. Restano confronto operativo di tutte le viste, ruoli e casi ambientali non osservati.",
     "criteria": "Manuale amministratore completo per corsi, versioni, lezioni, iscritti, provider, ACL, email, attestati, privacy e manutenzione; tutte le schermate verificate."
   },
   {

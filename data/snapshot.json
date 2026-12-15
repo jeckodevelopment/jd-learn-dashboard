@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-15T15:30:13.964378+00:00",
+  "generatedAt": "2026-12-15T15:43:20.248494+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "e74bf2436b5372d15e15785fef3a436f652b1687",
+  "sourceCommit": "85bd3128142784aa20e008145db14ae282609022",
   "progress": 100.0,
   "developmentProgress": 100.0,
-  "manualAcceptanceProgress": 71.37,
+  "manualAcceptanceProgress": 71.79,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 167,
-    "requirements_not_run": 67,
+    "requirements_with_recorded_result": 168,
+    "requirements_not_run": 66,
     "requirements_partial": 75,
-    "requirements_passed": 92,
+    "requirements_passed": 93,
     "requirements_failed": 0,
-    "coverage_percent": 71.37,
-    "fully_accepted_percent": 39.32
+    "coverage_percent": 71.79,
+    "fully_accepted_percent": 39.74
   },
   "macroareas": [
     {
@@ -123,7 +123,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 86.84,
-      "manual_fully_accepted_percent": 34.21,
+      "manual_fully_accepted_percent": 36.84,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -154,7 +154,7 @@
       "software_missing_criteria": 0,
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 8,
-      "manual_acceptance_coverage_percent": 80.0,
+      "manual_acceptance_coverage_percent": 86.67,
       "manual_fully_accepted_percent": 26.67,
       "missing_criteria": 5,
       "unverifiable_criteria": 3,
@@ -165,7 +165,7 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 1,
+    "prOpen": 0,
     "issuesOpen": 15,
     "p0": 0,
     "p1": 0
@@ -175,10 +175,10 @@
       "number": 1741,
       "title": "docs(qa): accetta Scheduler nativo JOO-04",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1741",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-15T15:29:57Z",
-      "mergedAt": null,
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-15T15:42:51Z",
+      "mergedAt": "2026-12-15T15:42:49Z",
       "labels": [
         "documentation",
         "P2"
@@ -186,9 +186,9 @@
       "milestone": "1.0.0",
       "headSha": "bd3cec4946b9d47ff6d1d9611748e501f83df085",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49576656041"
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49577528175"
       }
     },
     {
@@ -426,9 +426,9 @@
       "milestone": "1.0.0",
       "headSha": "9823c68c1ed46c9444f09f370762543e40918de3",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49529177469"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1765,26 +1765,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "c0a873aeead2fde4c7f6b3a0cce61d65277f9a61",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1628,
-      "title": "docs(qa): verifica sostituzione allegati e finestra della lezione",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1628",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-14T12:27:13Z",
-      "mergedAt": "2026-12-14T12:27:10Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "57d60b6c2a07f777b5cd13e461bfaf06f45bba65",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -11972,13 +11952,103 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_PM_MATERIAL_LIFECYCLE.md",
         "evidence_note": "Oltre ai precedenti PDF: asset allegati, file fisici, versioni e associazioni storiche conservati per .52→.67 e ripristino. Nessuna attestazione sulla procedura dell’hosting."
+      },
+      {
+        "id": "QA-JOO-07467-PM-SCHEDULER-HEALTH",
+        "requirement_ids": [
+          "JOO-04"
+        ],
+        "title": "Stati nativi dei quattro tipi Scheduler e diagnostica Joomla bilingue",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-15",
+        "build": {
+          "version": "0.74.67-dev",
+          "artifact_url": null,
+          "pr": 1703,
+          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_PM_SCHEDULER_AND_BUNDLE.md",
+        "evidence_note": "Installazione pulita, quattro tipi, task email Disabled/Never; quiz e attestati manuali con exit 0; duplicati rimossi dal conteggio dopo cestinamento; pulizia pianificata con attesa, ultima/prossima esecuzione e uscita 0; diagnosi in due lingue. Non è una prova SMTP o cron del provider. Su questa candidata misurato anche Overdue mentre il runner è fermo; il gate didattico scade e conserva lo storico senza dipendere dai task. Collegato fallimento/recupero reale su build precedente."
+      },
+      {
+        "id": "QA-STU-07467-PM-RESUME-IT-EN",
+        "requirement_ids": [
+          "STU-01"
+        ],
+        "title": "Ripresa dalla prossima lezione e blocco di sospensione in italiano",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-15",
+        "build": {
+          "version": "0.74.67-dev",
+          "artifact_url": null,
+          "pr": 1703,
+          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_PM_SCHEDULER_AND_BUNDLE.md",
+        "evidence_note": "Stesso secondo contenuto e 50% con Resume/Riprendi; sospensione con istruzione italiana e assenza di Riprendi, riattivazione con 50% intatto. V4 storica separata dalla scadenza editoriale; V5 bloccata alla fine della finestra con istruzione e 403, 50% invariato."
+      },
+      {
+        "id": "QA-PRI-07467-PM-JOOMLA-CAPABILITIES",
+        "requirement_ids": [
+          "PRI-02"
+        ],
+        "title": "Registrazione nel componente Privacy e richieste bloccate senza posta",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-15",
+        "build": {
+          "version": "0.74.67-dev",
+          "artifact_url": null,
+          "pr": 1703,
+          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_PM_SCHEDULER_AND_BUNDLE.md",
+        "evidence_note": "JD Learn appare in Capabilities solo col plugin Privacy attivo, stato iniziale ripristinato. Joomla non consente creazione richieste con invio disabilitato. Non eseguiti export/rimozione/replay."
+      },
+      {
+        "id": "QA-DOC-07467-PM-ADMIN-MANUAL-SCREEN-MATCH",
+        "requirement_ids": [
+          "DOC-02"
+        ],
+        "title": "Confronto del manuale installato con le schermate amministrative",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-15",
+        "build": {
+          "version": "0.74.67-dev",
+          "artifact_url": null,
+          "pr": 1703,
+          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_PM_SCHEDULER_AND_BUNDLE.md",
+        "evidence_note": "Editor, programma, revisione, registro, modelli e coda, attestati e diagnostica confrontati con le azioni Joomla. Non estende DOC-05 al confronto operativo di tutte le viste e ambienti."
+      },
+      {
+        "id": "QA-UI-07467-PM-DOM-BUNDLE-OFFLINE",
+        "requirement_ids": [
+          "UI-07"
+        ],
+        "title": "Archivio guide: tre riferimenti relativi alla mappa frontend non disponibili",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-15",
+        "build": {
+          "version": "0.74.67-dev",
+          "artifact_url": null,
+          "pr": 1703,
+          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_PM_SCHEDULER_AND_BUNDLE.md",
+        "evidence_note": "BUNDLE di documentazione generato localmente senza pubblicazione. FRONTEND_CSS presente, mancano inventario, mappa JSON e guida di contratto. Rilievo #1740, accettazione non promossa."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.67-dev",
-    "createdAt": "2026-12-15T15:22:31Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49573579073/artifacts/16896967625"
+    "createdAt": "2026-12-15T15:41:07Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49577528175/artifacts/16897679195"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
