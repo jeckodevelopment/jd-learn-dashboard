@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-15T10:35:00.535420+00:00",
+  "generatedAt": "2026-12-15T10:56:25.303503+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "6ec7378542c8c6b5dd7fc7693eef9c9368d6e3a6",
+  "sourceCommit": "4edf39fb7c4f0be4be2dcb1adecbdc0b6dbdef84",
   "progress": 100.0,
   "developmentProgress": 100.0,
-  "manualAcceptanceProgress": 70.09,
+  "manualAcceptanceProgress": 70.51,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 164,
-    "requirements_not_run": 70,
+    "requirements_with_recorded_result": 165,
+    "requirements_not_run": 69,
     "requirements_partial": 84,
-    "requirements_passed": 80,
+    "requirements_passed": 81,
     "requirements_failed": 0,
-    "coverage_percent": 70.09,
-    "fully_accepted_percent": 34.19
+    "coverage_percent": 70.51,
+    "fully_accepted_percent": 34.62
   },
   "macroareas": [
     {
@@ -26,8 +26,8 @@
       "software_missing_criteria": 0,
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
-      "manual_acceptance_coverage_percent": 95.35,
-      "manual_fully_accepted_percent": 53.49,
+      "manual_acceptance_coverage_percent": 97.67,
+      "manual_fully_accepted_percent": 55.81,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 6,
+    "issuesOpen": 7,
     "p0": 0,
     "p1": 0
   },
   "prs": [
+    {
+      "number": 1718,
+      "title": "docs: accept UI-26 after full Joomla visual matrix",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1718",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-15T10:56:00Z",
+      "mergedAt": "2026-12-15T10:55:58Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "01f2224d8958cad54ae2094b02c2ac4d99861afc",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49521871268"
+      }
+    },
     {
       "number": 1716,
       "title": "docs: record real Joomla workflow events and bounded PDF recovery",
@@ -346,9 +366,9 @@
       "milestone": "1.0.0",
       "headSha": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49491389250"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1750,29 +1770,21 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1611,
-      "title": "Registra ricollaudi di persistenza e archiviazione dei percorsi",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1611",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-14T06:53:58Z",
-      "mergedAt": "2026-12-14T06:53:56Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "951e4bc665f9724a5b752b6d4d2f518651445baa",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1717,
+      "title": "Usare il singolare per un modulo e un attestato nel frontend IT/EN",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1717",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-15T10:40:17Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1711,
       "title": "Scheda Course details: la voce di menu ignora Browser Page Title e Page Heading",
@@ -11236,13 +11248,53 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_EVENT_AND_PDF_JOBS.md",
         "evidence_note": "Due download identici, due job Scheduler manuali selettivo e full Completed 1/1, exit 0 e audit di rigenerazione. Terzo PDF byte-identico; solo ID 1, task disabilitato, PHP delivery ripristinata e email ferme."
+      },
+      {
+        "id": "QA-UI-07467-AC153-VISUAL-MATRIX",
+        "requirement_ids": [
+          "UI-26"
+        ],
+        "title": "AC-153: tutte le viste native sui due template e in stile essenziale",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-15",
+        "build": {
+          "version": "0.74.67-dev",
+          "artifact_url": null,
+          "pr": 1703,
+          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_FRONTEND_VISUAL_MATRIX.md",
+        "evidence_note": "17 viste più layout teacher/courses, 360/768/1280 px su Cassiopeia, template indipendente e solo essenziale; radici, primitive, titoli/stati, dieci viste italiane senza chiavi esposte, ACL e focus testati. #1717 grammaticale separato. Non è accettazione WCAG/UI-27."
+      },
+      {
+        "id": "QA-UI-07467-FRONTEND-RESPONSIVE-PARTIAL",
+        "requirement_ids": [
+          "UI-01",
+          "UI-04",
+          "UI-27",
+          "UI-25",
+          "JOO-02"
+        ],
+        "title": "Matrice frontend responsive e casi tastiera; revoca senza token",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-15",
+        "build": {
+          "version": "0.74.67-dev",
+          "artifact_url": null,
+          "pr": 1703,
+          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_FRONTEND_VISUAL_MATRIX.md",
+        "evidence_note": "162 combinazioni senza overflow o ID duplicati nel campione, CSS essenziale e tastiera; revoca solo stato non valido, nessuna email. Non copre screen reader, zoom, tutte le combinazioni o override esterni."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.67-dev",
-    "createdAt": "2026-12-15T10:29:38Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49517813288/artifacts/16868207119"
+    "createdAt": "2026-12-15T10:53:51Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49521871268/artifacts/16869487910"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

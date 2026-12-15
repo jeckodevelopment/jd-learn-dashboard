@@ -2930,10 +2930,10 @@
     "area": "UI",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "1321",
     "todo": "Nessuno nel perimetro software approvato del candidato; CI richiesta prima del merge.",
-    "tests": "Eseguire AC-152 e registrare esito Joomla separatamente.",
+    "tests": "Verificata solo la pagina di link non valido su entrambi i template; restano token valido, conferma, successo e idempotenza.",
     "criteria": "Revoca consenso email. Pannello compatto con conferma, successo e link non valido. Flusso sicuro esistente, idempotenza e nessuna mutazione GET. Testi chiari, alternativa utile e nessuna esposizione di dati o ostacoli."
   },
   {
@@ -2941,10 +2941,10 @@
     "area": "UI",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "1321",
     "todo": "Nessuno nel perimetro software approvato del candidato; CI richiesta prima del merge.",
-    "tests": "Campione desktop di cinque viste con template Joomla indipendente: radici, card, asset, titoli e filtro da tastiera. Restano AC-153 su tutte le 17 viste, teacher/courses, altre larghezze e ruoli.",
+    "tests": "Nessuna per AC-153 nel perimetro visuale UI-26 1.0.0. WCAG, dispositivi fisici e terze parti sono separati.",
     "criteria": "Coerenza grafica trasversale. Riuso effettivo delle primitive in tutte le viste distribuite e layout alternativo. Titoli, testi localizzati, azioni, stati, spazi e gerarchie coerenti. Nessun elemento proprietario globale o asset decorativo remoto; contratti DOM/JS/ACL preservati."
   },
   {
