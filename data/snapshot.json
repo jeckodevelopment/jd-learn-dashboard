@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-15T10:16:35.246489+00:00",
+  "generatedAt": "2026-12-15T10:35:00.535420+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "eed8774304990595f484e4f20358b1b480048696",
+  "sourceCommit": "6ec7378542c8c6b5dd7fc7693eef9c9368d6e3a6",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 70.09,
@@ -171,6 +171,26 @@
     "p1": 0
   },
   "prs": [
+    {
+      "number": 1716,
+      "title": "docs: record real Joomla workflow events and bounded PDF recovery",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1716",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-15T10:34:41Z",
+      "mergedAt": "2026-12-15T10:34:38Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "7e4512650f2b19f26caa5c8efc5d55fafcb9da2a",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49517813288"
+      }
+    },
     {
       "number": 1715,
       "title": "docs: record Joomla certificate controls, template and Finder QA",
@@ -1745,26 +1765,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "951e4bc665f9724a5b752b6d4d2f518651445baa",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1610,
-      "title": "Registra il secondo lotto di ricollaudi su 0.74.52-dev",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1610",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-14T06:37:13Z",
-      "mergedAt": "2026-12-14T06:37:12Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "0141c8ede66749032c343c630c882b2c0ab7b4b4",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -11198,13 +11198,51 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_COLUMNS_AND_TEMPLATE.md",
         "evidence_note": "Titolo distinguibile nell’indice effettivo: assente per Registered, presente appena reso pubblico, rimosso da Archive, reinserito da Restore, nuovamente rimosso dopo Registered. Nessun aggiornamento manuale intermediario. LCM-05 resta parziale."
+      },
+      {
+        "id": "QA-CORE-07467-PUBLIC-WORKFLOW-OBSERVER",
+        "requirement_ids": [
+          "CORE-23"
+        ],
+        "title": "Subscriber Joomla esterno osserva le transizioni confermate",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-15",
+        "build": {
+          "version": "0.74.67-dev",
+          "artifact_url": null,
+          "pr": 1703,
+          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_EVENT_AND_PDF_JOBS.md",
+        "evidence_note": "Installazione/abilitazione/disinstallazione nativa di un observer System; nessun evento su Cancel; un evento Archive e Restore con cinque campi scalari, gate guest invariati."
+      },
+      {
+        "id": "QA-CERT-07467-HISTORICAL-PDF-AND-BULK-REGENERATION",
+        "requirement_ids": [
+          "CERT-08",
+          "JOO-04",
+          "CORE-19"
+        ],
+        "title": "Generazione storica, riconvalida e rigenerazione completa selezionata",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-15",
+        "build": {
+          "version": "0.74.67-dev",
+          "artifact_url": null,
+          "pr": 1703,
+          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_EVENT_AND_PDF_JOBS.md",
+        "evidence_note": "Due download identici, due job Scheduler manuali selettivo e full Completed 1/1, exit 0 e audit di rigenerazione. Terzo PDF byte-identico; solo ID 1, task disabilitato, PHP delivery ripristinata e email ferme."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.67-dev",
-    "createdAt": "2026-12-15T10:15:55Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49515485407/artifacts/16866273194"
+    "createdAt": "2026-12-15T10:29:38Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49517813288/artifacts/16868207119"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
