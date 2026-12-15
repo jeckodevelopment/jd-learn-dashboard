@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-15T00:19:41.590764+00:00",
+  "generatedAt": "2026-12-15T00:27:44.941171+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "ee115df065a972bdca5f273aa4dbbd961273b7e9",
+  "sourceCommit": "405752f5cf0ac67e427a6894be3bfdfdd0bff137",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 69.66,
@@ -165,50 +165,50 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 7,
-    "issuesOpen": 17,
+    "prOpen": 6,
+    "issuesOpen": 16,
     "p0": 0,
     "p1": 1
   },
   "prs": [
     {
-      "number": 1696,
-      "title": "fix(audio): cancella l'avviso al recupero del player",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1696",
-      "status": "open",
-      "draft": false,
-      "updated": "2026-12-15T00:19:20Z",
-      "mergedAt": null,
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "a0955603c761b3de1ebd71cb013bb30a262db069",
-      "ci": {
-        "status": "in_progress",
-        "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49427956410"
-      }
-    },
-    {
       "number": 1697,
       "title": "fix(ui): chiarisci calendario, proroga e nomi dei campi",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1697",
       "status": "open",
-      "draft": true,
-      "updated": "2026-12-15T00:19:19Z",
+      "draft": false,
+      "updated": "2026-12-15T00:27:26Z",
       "mergedAt": null,
       "labels": [
         "bug",
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "4ab8545da737b809d7051a678d6e3f75844b784b",
+      "headSha": "336f989b0f93aab47a58806371273ed9076ba570",
+      "ci": {
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49429207657"
+      }
+    },
+    {
+      "number": 1698,
+      "title": "fix(admin): ripristina navigazione e messaggi degli editor",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1698",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-15T00:27:25Z",
+      "mergedAt": null,
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "1061cee5ed720c93f467db21f396214746346ccd",
       "ci": {
         "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49419812455"
+        "conclusion": "failure",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49419820469"
       }
     },
     {
@@ -292,23 +292,23 @@
       }
     },
     {
-      "number": 1698,
-      "title": "fix(admin): ripristina navigazione e messaggi degli editor",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1698",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-14T23:29:16Z",
-      "mergedAt": null,
+      "number": 1696,
+      "title": "fix(audio): cancella l'avviso al recupero del player",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1696",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-15T00:27:24Z",
+      "mergedAt": "2026-12-15T00:27:20Z",
       "labels": [
         "bug",
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "1061cee5ed720c93f467db21f396214746346ccd",
+      "headSha": "a0955603c761b3de1ebd71cb013bb30a262db069",
       "ci": {
         "status": "completed",
-        "conclusion": "failure",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49419820469"
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49427956410"
       }
     },
     {
@@ -1888,26 +1888,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1587,
-      "title": "fix(publication): allinea la verifica preliminare delle lezioni video",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1587",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-13T20:50:13Z",
-      "mergedAt": "2026-12-13T20:50:10Z",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "f69a5858c12d63b01cfc04f771e7fd419d757444",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1945,18 +1925,6 @@
         "P2"
       ],
       "updated": "2026-12-14T20:22:59Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1668,
-      "title": "Aula audio: avviso «file non disponibile» rimane durante una riproduzione riuscita",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1668",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-14T19:07:16Z",
       "milestone": "1.0.0"
     },
     {
@@ -11251,9 +11219,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.74.59-dev",
-    "createdAt": "2026-12-15T00:19:03Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49426537087/artifacts/16827850752"
+    "name": "JD-Learn-0.74.60-dev",
+    "createdAt": "2026-12-15T00:27:00Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49427956410/artifacts/16826764348"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
