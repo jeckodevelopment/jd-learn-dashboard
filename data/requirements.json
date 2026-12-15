@@ -326,7 +326,7 @@
     "manual": "Parziale",
     "prs": "138;185;502;508;510;514;736;1085;1282;1695",
     "todo": "Nessuno nel perimetro approvato 1.0.0.",
-    "tests": "AC-03/26: annullamento e consultazione storica verificati en-GB; richiesta in attesa assente da My courses (#1651). Restano localizzazione, scadenze individuali, lingua non disponibile e casi mancanti. Attestati e attività dettagliate fuori da questo sottoinsieme.",
+    "tests": "Provati richiesta in attesa (regressione #1651), sospensione con istruzione, riattivazione, progresso conservato e navigazione Next lesson en-GB. Restano ripresa diretta della prossima lezione, localizzazione, scadenze individuali, lingua indisponibile e altri stati previsti.",
     "criteria": "Area personale, stato/avanzamento e ripresa autorizzata dei corsi core."
   },
   {
@@ -975,7 +975,7 @@
     "manual": "Parziale",
     "prs": "183;192;1083;1084;1091;1102;1103;1113;1162;1590;1606",
     "todo": "Nessuno; il requisito è coperto da implementazione e regressioni automatiche per corsi, docenti e percorsi.",
-    "tests": "Verificati ripristino biografia docente, confronto tra due revisioni di percorso, ripristino di titolo e ordine con due corsi e progresso conservato. Restano ruoli, check-in concorrente, modifica strutturale e conservazione dei risultati storici in tutti i casi. Verificato blocco effettivo con due editor sul docente; il frontend presenta comunque Save attivo (#1661).",
+    "tests": "Corsi: ripristino titolo e programma (V1 recuperata come V3 Draft); iscrizioni V1/V2 e risultati distinti conservati. Restano concorrenza per editor abilitati e relazioni/storico in tutti i casi.",
     "criteria": "Content History e blocco modifica;  Storico editoriale Joomla su corsi, profili docente e altre entità editoriali supportate, con confronto e ripristino autorizzati e check-in/check-out contro sovrascritture concorrenti. Un corso pubblicato rimane modificabile con i normali comandi. Il ripristino editoriale conserva stato, versione didattica attiva, iscrizioni e risultati; il recupero di una struttura didattica differente prepara una nuova versione di lavoro, senza mutare la versione assegnata agli iscritti."
   },
   {

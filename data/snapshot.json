@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-15T13:48:39.420863+00:00",
+  "generatedAt": "2026-12-15T14:04:23.272582+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "58c65242e50425c6a7a5009d682d5803f79ba6b9",
+  "sourceCommit": "9cb9c42278597115d0b59823edc226f0133c5f93",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 71.37,
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 10,
+    "issuesOpen": 12,
     "p0": 0,
     "p1": 0
   },
   "prs": [
+    {
+      "number": 1729,
+      "title": "docs(qa): storico versioni, sospensione e richieste di iscrizione",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1729",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-15T14:04:00Z",
+      "mergedAt": "2026-12-15T14:03:57Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "7a90a8352a9491f1623ec42134cbad68bec65b05",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49556326458"
+      }
+    },
     {
       "number": 1728,
       "title": "docs(qa): accettazione DOC-01 su Joomla pulito e upgrade nativo",
@@ -406,9 +426,9 @@
       "milestone": "1.0.0",
       "headSha": "4b5b4248bedd706f082ea817aba09ad1e5b28b5d",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49510784110"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1750,29 +1770,33 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1619,
-      "title": "docs(qa): registra storico di quiz e attestati",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1619",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-14T11:01:59Z",
-      "mergedAt": "2026-12-14T11:01:57Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "25e5e8e66fd841e8661c1cd9e778abfd33883e64",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1731,
+      "title": "Programma didattico: la sezione dei campi lezione mostra JFIELD_CUSTOM_FIELDS",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1731",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-15T14:04:11Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 1730,
+      "title": "Backend: il percorso in check-out altrui mostra campi e pulsanti di salvataggio attivi",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1730",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-15T13:54:55Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1726,
       "title": "Course editor: missing Learning content access reference is displayed as Public",
@@ -11622,13 +11646,67 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_PM_FIRST_START.md",
         "evidence_note": "Guide IT/EN nel pacchetto identiche alla sorgente. Joomla 6.2.2 pulito, due menu e due account sintetici, corso testuale 100% persistente; guest 401 e Registered non iscritto 404. Collegati upgrade nativi .52→.67 e .66→.67, cold restore con dati e PDF, senza release/feed/SMTP."
+      },
+      {
+        "id": "QA-CORE-07467-PM-VERSION-HISTORY",
+        "requirement_ids": [
+          "CORE-16"
+        ],
+        "title": "V1 e V2 coesistono; ripristino strutturale e Content History",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-15",
+        "build": {
+          "version": "0.74.67-dev",
+          "artifact_url": null,
+          "pr": 1703,
+          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_PM_VERSIONED_PROGRESS.md",
+        "evidence_note": "V1 100%, V2 50%; recupero V1 in V3 bozza, ripristino titolo senza cambio assegnazioni; V2 completata separatamente. Manager predefinito negato, non ancora prova di check-out concorrente abilitato."
+      },
+      {
+        "id": "QA-STU-07467-PM-SUSPENSION-APPROVAL",
+        "requirement_ids": [
+          "STU-01"
+        ],
+        "title": "Area personale: sospensione al 50%, riattivazione, richiesta in attesa",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-15",
+        "build": {
+          "version": "0.74.67-dev",
+          "artifact_url": null,
+          "pr": 1703,
+          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_PM_VERSIONED_PROGRESS.md",
+        "evidence_note": "Indicazione e azione di assistenza senza Resume quando sospeso; Resume dopo riattivazione e avanzamento 50→100%. Richiesta ora visibile nella sezione dedicata; approvazione distinta dal rifiuto. Rimangono altri blocchi IT/EN."
+      },
+      {
+        "id": "QA-AUT-07467-PM-DUPLICATE-PUBLISHED",
+        "requirement_ids": [
+          "AUT-01"
+        ],
+        "title": "Duplicazione di corso pubblicato senza iscrizioni e progressi",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-15",
+        "build": {
+          "version": "0.74.67-dev",
+          "artifact_url": null,
+          "pr": 1703,
+          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_PM_VERSIONED_PROGRESS.md",
+        "evidence_note": "La copia V1 Draft riceve due lezioni obbligatorie e registro vuoto; gli esiti sorgente V1/V2 al 100% restano distinti. Non testati nel clone quiz e attestati."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.67-dev",
-    "createdAt": "2026-12-15T13:47:39Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49553284674/artifacts/16886815436"
+    "createdAt": "2026-12-15T14:03:29Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49556326458/artifacts/16887897545"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
