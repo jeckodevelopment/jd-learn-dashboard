@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-15T11:09:54.027546+00:00",
+  "generatedAt": "2026-12-15T11:24:01.038225+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "2de1a1792b4fe6aeb872950a0595ca606976cbc7",
+  "sourceCommit": "e0ba2616fd96bcd6af8092f709bb74e1d847a97f",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 70.94,
   "manualAcceptance": {
     "requirements_with_recorded_result": 166,
     "requirements_not_run": 68,
-    "requirements_partial": 83,
-    "requirements_passed": 83,
+    "requirements_partial": 82,
+    "requirements_passed": 84,
     "requirements_failed": 0,
     "coverage_percent": 70.94,
-    "fully_accepted_percent": 35.47
+    "fully_accepted_percent": 35.9
   },
   "macroareas": [
     {
@@ -27,7 +27,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 97.67,
-      "manual_fully_accepted_percent": 58.14,
+      "manual_fully_accepted_percent": 60.47,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -165,12 +165,49 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 0,
+    "prOpen": 1,
     "issuesOpen": 7,
     "p0": 0,
     "p1": 0
   },
   "prs": [
+    {
+      "number": 1721,
+      "title": "docs(qa): accettazione UI-01 e ricollaudo delle categorie",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1721",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-15T11:23:56Z",
+      "mergedAt": null,
+      "labels": [],
+      "milestone": null,
+      "headSha": "9823c68c1ed46c9444f09f370762543e40918de3",
+      "ci": {
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "number": 1720,
+      "title": "docs(qa): accettazione UI-03 e verifica degli override Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1720",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-15T11:23:37Z",
+      "mergedAt": "2026-12-15T11:23:35Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "2886de177b582491f5bd426b789ec3824651f0ea",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49527121208"
+      }
+    },
     {
       "number": 1719,
       "title": "docs: accept scoped CSS and documentation traceability on Joomla",
@@ -366,9 +403,9 @@
       "milestone": "1.0.0",
       "headSha": "5efd032ee1555b50d249a1c34a07f1c14e90dadd",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49499485300"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1750,26 +1787,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1613,
-      "title": "docs(qa): accetta le traduzioni multilingua dei corsi",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1613",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-14T07:59:09Z",
-      "mergedAt": "2026-12-14T07:59:08Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "0b06622d3602bb0195e5d036a662c2f780952318",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1782,7 +1799,7 @@
         "bug",
         "P2"
       ],
-      "updated": "2026-12-15T10:40:17Z",
+      "updated": "2026-12-15T11:14:55Z",
       "milestone": "1.0.0"
     },
     {
@@ -11324,13 +11341,53 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_MOCKUP_TRACE.md",
         "evidence_note": "Baseline e progettazione verificate, otto mockup confrontati con le superfici reali Joomla nei ruoli pertinenti, entrambi gli indici guida di 39 link senza ancore mancanti, CSS/criteri/casi tracciati. Non certifica CFG-06 o esiti ambientali."
+      },
+      {
+        "id": "QA-UI-07467-TOKENS-AC32",
+        "requirement_ids": [
+          "UI-03"
+        ],
+        "title": "AC-32: token grafici effettivi su due template e tutte le viste",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-15",
+        "build": {
+          "version": "0.74.67-dev",
+          "artifact_url": null,
+          "pr": 1703,
+          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_TOKENS_AND_OVERRIDES.md",
+        "evidence_note": "36 combinazioni su 17 viste e layout teacher/courses: font, colore, dimensioni, superficie, bordi, ombra, gap e raggio effettivi; override puntuali prevalgono e body diversi invariati. Focus a 360 px, richiamo alla matrice responsive/essenziale. WCAG e dispositivi fisici distinti."
+      },
+      {
+        "id": "QA-UI-07467-NATIVE-LAYOUT-OVERRIDES-PARTIAL",
+        "requirement_ids": [
+          "CORE-05",
+          "UI-05",
+          "UI-07",
+          "UI-01",
+          "UI-02"
+        ],
+        "title": "Override nativi, partial singolo e stabilità ID sotto ordinamento",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-15",
+        "build": {
+          "version": "0.74.67-dev",
+          "artifact_url": null,
+          "pr": 1703,
+          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_TOKENS_AND_OVERRIDES.md",
+        "evidence_note": "18 marker di override, fallback partial e override indipendente courses, ruoli e storico conservati, due CSS autonomi e ID card invariato dopo ordinamento e rinomina. Aggiornato template sintetico, non il prodotto; nessuna accettazione integrale."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.67-dev",
-    "createdAt": "2026-12-15T11:06:46Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49524520600/artifacts/16869879007"
+    "createdAt": "2026-12-15T11:21:10Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49527121208/artifacts/16872023379"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
