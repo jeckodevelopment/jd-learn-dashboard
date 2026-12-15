@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-15T00:36:38.234504+00:00",
+  "generatedAt": "2026-12-15T00:54:38.309195+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "d42ada63855167fbcf6bcefbfec3bbffa260b4ce",
+  "sourceCommit": "4e3e8275699488f59df3d673fc8a5895aafbfd79",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 69.66,
@@ -165,90 +165,30 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 5,
-    "issuesOpen": 13,
+    "prOpen": 4,
+    "issuesOpen": 10,
     "p0": 0,
     "p1": 1
   },
   "prs": [
     {
-      "number": 1698,
-      "title": "fix(admin): ripristina navigazione e messaggi degli editor",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1698",
-      "status": "open",
-      "draft": false,
-      "updated": "2026-12-15T00:36:14Z",
-      "mergedAt": null,
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "ba79360e2fb27b2e56a1c4de84f0174f949725db",
-      "ci": {
-        "status": "in_progress",
-        "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49430573475"
-      }
-    },
-    {
       "number": 1699,
       "title": "fix(preview): spiega i blocchi e completa i dati dell’anteprima",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1699",
       "status": "open",
-      "draft": true,
-      "updated": "2026-12-15T00:36:13Z",
+      "draft": false,
+      "updated": "2026-12-15T00:54:18Z",
       "mergedAt": null,
       "labels": [
         "bug",
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "b1b5fd17f56c88e4d1f643a7a01645ddf0563a6d",
+      "headSha": "ee83918e4cbc4674034fd392e04bb8b98e8c13d5",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49419832486"
-      }
-    },
-    {
-      "number": 1702,
-      "title": "fix(admin): correggi livelli promozionali e flussi docenti",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1702",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-14T23:31:24Z",
-      "mergedAt": null,
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "ca83a688f61f8316336a68c7fd661d085913b140",
-      "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49420184070"
-      }
-    },
-    {
-      "number": 1701,
-      "title": "docs(joomla): documenta dove tornare dopo il logout",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1701",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-14T23:30:29Z",
-      "mergedAt": null,
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "0bf429992c395ddc97ce45d8e707d6007cb5e503",
-      "ci": {
-        "status": "completed",
-        "conclusion": "failure",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49420025039"
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49433393686"
       }
     },
     {
@@ -257,18 +197,78 @@
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1700",
       "status": "open",
       "draft": true,
-      "updated": "2026-12-14T23:29:19Z",
+      "updated": "2026-12-15T00:54:17Z",
       "mergedAt": null,
       "labels": [
         "bug",
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "1a7b179f88236a5638d5c0e826cab9d47fa167cf",
+      "headSha": "69fe616f7f7e5f83d4bdd749d95fdf3fdb2d0652",
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49419825440"
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49432017613"
+      }
+    },
+    {
+      "number": 1701,
+      "title": "docs(joomla): documenta dove tornare dopo il logout",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1701",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-15T00:45:28Z",
+      "mergedAt": null,
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "1b5ad7a8ea963ffbc6d6a4c9352e9ecc0d52dcf8",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49432023810"
+      }
+    },
+    {
+      "number": 1702,
+      "title": "fix(admin): correggi livelli promozionali e flussi docenti",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1702",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-15T00:45:24Z",
+      "mergedAt": null,
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "c2cd7522040b89aa1bd4ab785288c0d8a3bb875f",
+      "ci": {
+        "status": "completed",
+        "conclusion": "failure",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49432012964"
+      }
+    },
+    {
+      "number": 1698,
+      "title": "fix(admin): ripristina navigazione e messaggi degli editor",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1698",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-15T00:54:15Z",
+      "mergedAt": "2026-12-15T00:54:12Z",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "97cf9a1cada728f8b57a66956c5b3b884fd4d220",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49432008078"
       }
     },
     {
@@ -1848,26 +1848,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1590,
-      "title": "fix(teacher): ripristinare lo storico editoriale dalla finestra Versioni",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1590",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-13T21:19:42Z",
-      "mergedAt": "2026-12-13T21:19:39Z",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "b6144af5419a8a25decf3a9800139dc16a381344",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1881,30 +1861,6 @@
         "P2"
       ],
       "updated": "2026-12-14T21:22:47Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1675,
-      "title": "Categorie della banca domande: il link sul conteggio apre una vista backend inesistente",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1675",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-14T21:06:39Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1673,
-      "title": "Question bank: Save & Close salva la domanda ma rimane nell’editor",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1673",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-14T20:22:59Z",
       "milestone": "1.0.0"
     },
     {
@@ -2001,18 +1957,6 @@
         "P1"
       ],
       "updated": "2026-12-14T17:18:03Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1608,
-      "title": "Backend: etichette errate nei campi docenti e nel salvataggio dei percorsi",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1608",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-14T11:05:37Z",
       "milestone": "1.0.0"
     },
     {
@@ -11163,9 +11107,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.74.61-dev",
-    "createdAt": "2026-12-15T00:33:46Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49429207657/artifacts/16827629183"
+    "name": "JD-Learn-0.74.62-dev",
+    "createdAt": "2026-12-15T00:52:40Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49432008056/artifacts/16829791976"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
