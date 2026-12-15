@@ -907,7 +907,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Parziale",
-    "prs": "60;65;93;104;169;183;192;266;378;1036;1069;1073;1086;1111;1157;1176;1180;1324",
+    "prs": "60;65;93;104;169;183;192;266;378;1036;1069;1073;1086;1111;1157;1176;1180;1324;1697",
     "todo": "Nessuno: nessun residuo software nel perimetro nativo CORE-10 1.0.0. La gestione dei valori usa i form/plugin/layout Joomla e rispetta permessi, lingua, livello di accesso e snapshot didattico. Restano solo verifiche sul sito reale; non si presume l’accettazione di ogni plugin di terze parti.",
     "tests": "Eseguire e registrare AC-19; AC-65; AC-122; AC-123; AC-129 secondo docs/QA_TESTBOOK.md: gruppi, ruoli/editor, lingue IT/EN, campi Public/Registered, accesso nativo com_fields, pubblicazione/snapshot e ripristino Content History per corso/docente/percorso. Nessun esito manuale è stato attribuito. Provati campo testo nei tre contesti, ACL della scheda e valore didattico assegnato. Chiarire l’effetto della ridefinizione del livello sui campi lezione già pubblicati; non attestati ruoli limitati, due lingue, gruppi e tutti i tipi di campo. Da collaudare: gruppi con ruoli delegati e altri tipi di campo, combinazioni IT/EN, ACL in frontend, snapshot delle lezioni e ripristino delle varie entità. Il livello Registered è stato configurato, non verificato come restrizione frontend in questo caso. Nel ricollaudo 0.74.41 è stato verificato il passaggio Public → Registered del campo Testo di un corso e la separazione IT/EN. Restano gli altri scenari.",
     "criteria": "Campi personalizzati / com_fields;  Campi e gruppi di campi nativi per corsi, lezioni e profili docente, con lingua, accesso, permessi e resa nei layout; categorie solo nei contesti pertinenti. La segreteria può configurare campi di presentazione, email pubblica, riferimenti e altri dati senza codice o schema proprietario. Docente e segreteria modificano i valori secondo le ACL Joomla; l’email dell’account non viene pubblicata automaticamente. Dalle aree backend di corsi e lezioni è disponibile l’accesso alla vista nativa com_fields del contesto corretto."
@@ -1314,7 +1314,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Superata",
-    "prs": "13;730;1275;1554;1604",
+    "prs": "13;730;1275;1554;1604;1697",
     "todo": "Nessuno nel perimetro software 1.0.0; CI candidata e collaudo manuale distinti.",
     "tests": "Nessuna verifica residua sui quattro criteri canonici 1.0.0. Prova IT/EN; non è un audit completo con screen reader. #1644 rimane separata per l’etichetta; troncamento opzionale non previsto.",
     "criteria": "Le finestre già applicate al tentativo sono congelate; proroghe individuali devono essere autorizzate e tracciate. Se un quiz ha una data finale di disponibilità, non consentire un avvio che dia meno tempo del limite previsto; modalità alternativa di troncamento a scadenza solo esplicita e mostrata prima di iniziare"
@@ -1325,7 +1325,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Superata",
-    "prs": "13;1275;1593",
+    "prs": "13;1275;1593;1697",
     "todo": "Nessuno nel perimetro software 1.0.0; CI candidata e collaudo manuale distinti.",
     "tests": "Nessuna verifica residua sui quattro criteri 1.0.0 (AC-51/59). Nuova prova UI en-GB e finestre specifiche sul clone Joomla nativo; nessuna nuova verifica di localizzazione IT né cron hosting.",
     "criteria": "Revoca dell'accesso, indisponibilità del corso, scadenza formativa e timer quiz hanno cause e messaggi diversi. La revoca di autorizzazione prevale sull'invio di nuove risposte; una chiusura automatica sulle risposte già autorizzate segue ISC-07"

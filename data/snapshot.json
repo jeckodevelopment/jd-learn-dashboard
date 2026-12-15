@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-15T00:27:44.941171+00:00",
+  "generatedAt": "2026-12-15T00:36:38.234504+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "405752f5cf0ac67e427a6894be3bfdfdd0bff137",
+  "sourceCommit": "d42ada63855167fbcf6bcefbfec3bbffa260b4ce",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 69.66,
@@ -165,50 +165,50 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 6,
-    "issuesOpen": 16,
+    "prOpen": 5,
+    "issuesOpen": 13,
     "p0": 0,
     "p1": 1
   },
   "prs": [
     {
-      "number": 1697,
-      "title": "fix(ui): chiarisci calendario, proroga e nomi dei campi",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1697",
-      "status": "open",
-      "draft": false,
-      "updated": "2026-12-15T00:27:26Z",
-      "mergedAt": null,
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "336f989b0f93aab47a58806371273ed9076ba570",
-      "ci": {
-        "status": "in_progress",
-        "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49429207657"
-      }
-    },
-    {
       "number": 1698,
       "title": "fix(admin): ripristina navigazione e messaggi degli editor",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1698",
       "status": "open",
-      "draft": true,
-      "updated": "2026-12-15T00:27:25Z",
+      "draft": false,
+      "updated": "2026-12-15T00:36:14Z",
       "mergedAt": null,
       "labels": [
         "bug",
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "1061cee5ed720c93f467db21f396214746346ccd",
+      "headSha": "ba79360e2fb27b2e56a1c4de84f0174f949725db",
+      "ci": {
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49430573475"
+      }
+    },
+    {
+      "number": 1699,
+      "title": "fix(preview): spiega i blocchi e completa i dati dell’anteprima",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1699",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-15T00:36:13Z",
+      "mergedAt": null,
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "b1b5fd17f56c88e4d1f643a7a01645ddf0563a6d",
       "ci": {
         "status": "completed",
-        "conclusion": "failure",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49419820469"
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49419832486"
       }
     },
     {
@@ -252,26 +252,6 @@
       }
     },
     {
-      "number": 1699,
-      "title": "fix(preview): spiega i blocchi e completa i dati dell’anteprima",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1699",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-14T23:29:21Z",
-      "mergedAt": null,
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "b1b5fd17f56c88e4d1f643a7a01645ddf0563a6d",
-      "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49419832486"
-      }
-    },
-    {
       "number": 1700,
       "title": "fix(enrolment): indirizza al flusso di approvazione",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1700",
@@ -289,6 +269,26 @@
         "status": "completed",
         "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49419825440"
+      }
+    },
+    {
+      "number": 1697,
+      "title": "fix(ui): chiarisci calendario, proroga e nomi dei campi",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1697",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-15T00:36:11Z",
+      "mergedAt": "2026-12-15T00:36:08Z",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "336f989b0f93aab47a58806371273ed9076ba570",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49429207657"
       }
     },
     {
@@ -1868,26 +1868,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1589,
-      "title": "docs(qa): registra i collaudi Joomla su lifecycle, permessi e diagnostica",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1589",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-13T21:00:10Z",
-      "mergedAt": "2026-12-13T21:00:07Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "c7d8731011901b50472019249eeebf208067341b",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -2000,30 +1980,6 @@
       "milestone": "1.0.0"
     },
     {
-      "number": 1644,
-      "title": "Proroga quiz: il pulsante di anteprima dice «Cancellation impact»",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1644",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-14T17:19:00Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1641,
-      "title": "Calendario corso: il testo sulla fine di pubblicazione non distingue catalogo e aula già assegnata",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1641",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-14T17:18:47Z",
-      "milestone": "1.0.0"
-    },
-    {
       "number": 1630,
       "title": "La conferma di pubblicazione nasconde il motivo quando manca il file della lezione documento",
       "url": "https://github.com/jeckodevelopment/jd_learn/issues/1630",
@@ -2045,18 +2001,6 @@
         "P1"
       ],
       "updated": "2026-12-14T17:18:03Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1623,
-      "title": "Campi corso: fallback accessibile al titolo quando Label è vuota",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1623",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-14T17:17:53Z",
       "milestone": "1.0.0"
     },
     {
@@ -11219,9 +11163,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.74.60-dev",
-    "createdAt": "2026-12-15T00:27:00Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49427956410/artifacts/16826764348"
+    "name": "JD-Learn-0.74.61-dev",
+    "createdAt": "2026-12-15T00:33:46Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49429207657/artifacts/16827629183"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
