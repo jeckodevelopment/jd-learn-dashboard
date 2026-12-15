@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-15T14:17:58.968369+00:00",
+  "generatedAt": "2026-12-15T14:33:15.206891+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "94b44106bf3874a81acc4a0a6ed5d7c2acd743fc",
+  "sourceCommit": "dfc8efc9f0f77dd3cd261aeeb1527b231c3f4bb5",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 71.37,
   "manualAcceptance": {
     "requirements_with_recorded_result": 167,
     "requirements_not_run": 67,
-    "requirements_partial": 79,
-    "requirements_passed": 88,
+    "requirements_partial": 78,
+    "requirements_passed": 89,
     "requirements_failed": 0,
     "coverage_percent": 71.37,
-    "fully_accepted_percent": 37.61
+    "fully_accepted_percent": 38.03
   },
   "macroareas": [
     {
@@ -123,7 +123,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 86.84,
-      "manual_fully_accepted_percent": 31.58,
+      "manual_fully_accepted_percent": 34.21,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -171,6 +171,26 @@
     "p1": 0
   },
   "prs": [
+    {
+      "number": 1733,
+      "title": "docs(qa): accettazione CFG-01, precedenze globali e per edizione",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1733",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-15T14:32:50Z",
+      "mergedAt": "2026-12-15T14:32:47Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "ca197d1503552b3845c24bfa40232c076c33747f",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49562185365"
+      }
+    },
     {
       "number": 1732,
       "title": "docs(qa): check-out con due editor e storico campi Joomla",
@@ -426,9 +446,9 @@
       "milestone": "1.0.0",
       "headSha": "3a32a1c6ecc4ba00cb17aa1f699cf800c30d7ad2",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49513281884"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1745,26 +1765,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "4a0c682ca8f2713358114229fd010a9ce75f1b23",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1621,
-      "title": "docs(qa): registra storico corso e Scheduler Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1621",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-14T11:26:20Z",
-      "mergedAt": "2026-12-14T11:26:18Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "9f8627c2f5b5198ef40982c195c680c2eccb0b93",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -11736,13 +11736,31 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_PM_NATIVE_HISTORY_FIELDS.md",
         "evidence_note": "Ripristinati due valori e poi uno nei selettori multipli di corso e docente. Il campo lezione è presente sul nuovo iscritto V3 e non su V1. Legenda en-GB da correggere (#1731)."
+      },
+      {
+        "id": "QA-CFG-07467-PM-CONFIGURATION-PRECEDENCE-FULL",
+        "requirement_ids": [
+          "CFG-01"
+        ],
+        "title": "CFG-01: precedenze ACL, override individuale, regole attività/versione, default e menu",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-15",
+        "build": {
+          "version": "0.74.67-dev",
+          "artifact_url": null,
+          "pr": 1703,
+          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_PM_CONFIGURATION_PRECEDENCE.md",
+        "evidence_note": "Collegati limiti quiz, fuso e menu Joomla; prerequisito sbloccato dopo il 50%, soglia pubblicata 70% esplicita e 83% ereditata, attestati congelati per versione e preferenze sito/corso persistenti senza coda. Nessuna attestazione di playback o SMTP."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.67-dev",
-    "createdAt": "2026-12-15T14:15:11Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49559164262/artifacts/16890615739"
+    "createdAt": "2026-12-15T14:31:50Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49562185365/artifacts/16891342958"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

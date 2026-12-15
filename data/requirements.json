@@ -1610,10 +1610,10 @@
     "area": "CFG",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "13;1295",
     "todo": "Nessuno nel perimetro implementativo 1.0.0.",
-    "tests": "Verificati override Yes/No e ritorno a Use Global nel catalogo anche cambiando temporaneamente il default globale. Restano precedenze di ACL, snapshot/regole temporali, attestati e preferenze, con ruoli distinti.",
+    "tests": "Nessuna per AC-61/80 nel perimetro CFG-01; SMTP, playback e integrazioni esterne restano distinti.",
     "criteria": "Precedenza.  Vincoli di sicurezza e permessi prevalgono sempre. Fra opzioni compatibili: override individuale autorizzato (ad esempio tempo aggiuntivo quiz), regola dell'attività, regola del corso/versione, default globale. L'ereditarietà deve essere visibile nel form con il valore effettivo; nessuna stringa vuota ambigua. I parametri del menu cambiano presentazione e filtri, non soglie, autorizzazioni o criteri didattici"
   },
   {
