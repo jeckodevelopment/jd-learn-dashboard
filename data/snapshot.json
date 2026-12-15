@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-14T23:53:29.367174+00:00",
+  "generatedAt": "2026-12-15T00:02:08.305623+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "4fa26d8ebf76770c9db3c278edebcbec4532a4cc",
+  "sourceCommit": "dfb799ab987c92868d189b084252102607827705",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 69.66,
@@ -165,8 +165,8 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 10,
-    "issuesOpen": 20,
+    "prOpen": 9,
+    "issuesOpen": 19,
     "p0": 0,
     "p1": 1
   },
@@ -176,39 +176,39 @@
       "title": "fix(certificates): distingui i controlli colonne Joomla",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1694",
       "status": "open",
-      "draft": true,
-      "updated": "2026-12-14T23:53:07Z",
-      "mergedAt": null,
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "f68f3b4ee60f95afcb3a774fe3be709ce7c5dbcf",
-      "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49419800675"
-      }
-    },
-    {
-      "number": 1693,
-      "title": "fix(enrolment): non proporre approvazioni con ammissioni chiuse",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1693",
-      "status": "open",
       "draft": false,
-      "updated": "2026-12-14T23:53:07Z",
+      "updated": "2026-12-15T00:01:51Z",
       "mergedAt": null,
       "labels": [
         "bug",
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "8006631f77713012935a81634dc1ca59d3bdf1a1",
+      "headSha": "1050a03fed514260b5fe360193c407e2d5e5ab58",
       "ci": {
         "status": "in_progress",
         "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49423752701"
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49425161597"
+      }
+    },
+    {
+      "number": 1695,
+      "title": "fix(learning): mostra le richieste pendenti in I miei corsi",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1695",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-15T00:01:49Z",
+      "mergedAt": null,
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "3f0d19f4d98d0e4d1d8a781c3699de3fa6801a55",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49419806680"
       }
     },
     {
@@ -352,23 +352,23 @@
       }
     },
     {
-      "number": 1695,
-      "title": "fix(learning): mostra le richieste pendenti in I miei corsi",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1695",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-14T23:29:13Z",
-      "mergedAt": null,
+      "number": 1693,
+      "title": "fix(enrolment): non proporre approvazioni con ammissioni chiuse",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1693",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-15T00:01:47Z",
+      "mergedAt": "2026-12-15T00:01:44Z",
       "labels": [
         "bug",
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "3f0d19f4d98d0e4d1d8a781c3699de3fa6801a55",
+      "headSha": "8006631f77713012935a81634dc1ca59d3bdf1a1",
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49419806680"
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49423752701"
       }
     },
     {
@@ -1948,26 +1948,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1583,
-      "title": "docs(qa): recupero attestati con Scheduler CLI nativo",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1583",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-13T20:07:06Z",
-      "mergedAt": "2026-12-13T20:07:04Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "18b1dc900ecbffc88903c979e224203f2023a9b9",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -2005,18 +1985,6 @@
         "P2"
       ],
       "updated": "2026-12-14T20:22:59Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1634,
-      "title": "Il registro delle richieste propone Approve enrollment anche con ammissioni già chiuse",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1634",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-14T19:27:13Z",
       "milestone": "1.0.0"
     },
     {
@@ -11347,9 +11315,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.74.56-dev",
-    "createdAt": "2026-12-14T23:51:36Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49422500958/artifacts/16823489359"
+    "name": "JD-Learn-0.74.57-dev",
+    "createdAt": "2026-12-15T00:00:00Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49423752701/artifacts/16823894650"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
