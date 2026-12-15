@@ -909,7 +909,7 @@
     "manual": "Parziale",
     "prs": "60;65;93;104;169;183;192;266;378;1036;1069;1073;1086;1111;1157;1176;1180;1324;1697",
     "todo": "Nessuno: nessun residuo software nel perimetro nativo CORE-10 1.0.0. La gestione dei valori usa i form/plugin/layout Joomla e rispetta permessi, lingua, livello di accesso e snapshot didattico. Restano solo verifiche sul sito reale; non si presume l’accettazione di ogni plugin di terze parti.",
-    "tests": "Eseguire e registrare AC-19; AC-65; AC-122; AC-123; AC-129 secondo docs/QA_TESTBOOK.md: gruppi, ruoli/editor, lingue IT/EN, campi Public/Registered, accesso nativo com_fields, pubblicazione/snapshot e ripristino Content History per corso/docente/percorso. Nessun esito manuale è stato attribuito. Provati campo testo nei tre contesti, ACL della scheda e valore didattico assegnato. Chiarire l’effetto della ridefinizione del livello sui campi lezione già pubblicati; non attestati ruoli limitati, due lingue, gruppi e tutti i tipi di campo. Da collaudare: gruppi con ruoli delegati e altri tipi di campo, combinazioni IT/EN, ACL in frontend, snapshot delle lezioni e ripristino delle varie entità. Il livello Registered è stato configurato, non verificato come restrizione frontend in questo caso. Nel ricollaudo 0.74.41 è stato verificato il passaggio Public → Registered del campo Testo di un corso e la separazione IT/EN. Restano gli altri scenari.",
+    "tests": "Provati contesti corso/docente/lezione, restore liste multiple a due e un valore, presenza del campo lezione sulla nuova V3 e assenza sulla V1. Restano AC-19/65/122/123/129 per combinazioni di lingua, accesso e ruolo, e legenda lezione #1731.",
     "criteria": "Campi personalizzati / com_fields;  Campi e gruppi di campi nativi per corsi, lezioni e profili docente, con lingua, accesso, permessi e resa nei layout; categorie solo nei contesti pertinenti. La segreteria può configurare campi di presentazione, email pubblica, riferimenti e altri dati senza codice o schema proprietario. Docente e segreteria modificano i valori secondo le ACL Joomla; l’email dell’account non viene pubblicata automaticamente. Dalle aree backend di corsi e lezioni è disponibile l’accesso alla vista nativa com_fields del contesto corretto."
   },
   {
@@ -975,7 +975,7 @@
     "manual": "Parziale",
     "prs": "183;192;1083;1084;1091;1102;1103;1113;1162;1590;1606",
     "todo": "Nessuno; il requisito è coperto da implementazione e regressioni automatiche per corsi, docenti e percorsi.",
-    "tests": "Corsi: ripristino titolo e programma (V1 recuperata come V3 Draft); iscrizioni V1/V2 e risultati distinti conservati. Restano concorrenza per editor abilitati e relazioni/storico in tutti i casi.",
+    "tests": "Corsi e percorsi provati con due operatori abilitati; salvataggio del percorso negato durante lock e consentito dopo il rilascio, UX aperta in #1730. Revisioni native ripristinate. Restano combinazioni di ruoli e verifica end-to-end di tutte le relazioni e conservazione docente dopo upgrade.",
     "criteria": "Content History e blocco modifica;  Storico editoriale Joomla su corsi, profili docente e altre entità editoriali supportate, con confronto e ripristino autorizzati e check-in/check-out contro sovrascritture concorrenti. Un corso pubblicato rimane modificabile con i normali comandi. Il ripristino editoriale conserva stato, versione didattica attiva, iscrizioni e risultati; il recupero di una struttura didattica differente prepara una nuova versione di lavoro, senza mutare la versione assegnata agli iscritti."
   },
   {

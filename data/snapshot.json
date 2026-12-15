@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-15T14:04:23.272582+00:00",
+  "generatedAt": "2026-12-15T14:17:58.968369+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "9cb9c42278597115d0b59823edc226f0133c5f93",
+  "sourceCommit": "94b44106bf3874a81acc4a0a6ed5d7c2acd743fc",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 71.37,
@@ -171,6 +171,26 @@
     "p1": 0
   },
   "prs": [
+    {
+      "number": 1732,
+      "title": "docs(qa): check-out con due editor e storico campi Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1732",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-15T14:17:37Z",
+      "mergedAt": "2026-12-15T14:17:34Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "d13c962a7b53845825289b06bfad2afd53e7eaba",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49559164262"
+      }
+    },
     {
       "number": 1729,
       "title": "docs(qa): storico versioni, sospensione e richieste di iscrizione",
@@ -1750,26 +1770,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1620,
-      "title": "docs(qa): registra separazione delle identità e rigenerazione PDF",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1620",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-14T11:13:29Z",
-      "mergedAt": "2026-12-14T11:13:27Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "0cd676d6e914e81bd6a49d7e4bfc329a3672967a",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1782,7 +1782,7 @@
         "bug",
         "P2"
       ],
-      "updated": "2026-12-15T14:04:11Z",
+      "updated": "2026-12-15T14:09:58Z",
       "milestone": "1.0.0"
     },
     {
@@ -1794,7 +1794,7 @@
         "bug",
         "P2"
       ],
-      "updated": "2026-12-15T13:54:55Z",
+      "updated": "2026-12-15T14:05:53Z",
       "milestone": "1.0.0"
     },
     {
@@ -11700,13 +11700,49 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_PM_VERSIONED_PROGRESS.md",
         "evidence_note": "La copia V1 Draft riceve due lezioni obbligatorie e registro vuoto; gli esiti sorgente V1/V2 al 100% restano distinti. Non testati nel clone quiz e attestati."
+      },
+      {
+        "id": "QA-CORE-07467-PM-NATIVE-CHECKOUT",
+        "requirement_ids": [
+          "CORE-16"
+        ],
+        "title": "Check-out con due editor e ripristino di percorso e docente",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-15",
+        "build": {
+          "version": "0.74.67-dev",
+          "artifact_url": null,
+          "pr": 1703,
+          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_PM_NATIVE_HISTORY_FIELDS.md",
+        "evidence_note": "Corso in sola lettura; percorso nega il salvataggio durante lock e lo consente dopo il rilascio, ma il form resta attivo (#1730). Ripristinati ordine e biografia. Versioni e progressi preservati."
+      },
+      {
+        "id": "QA-CORE-07467-PM-NATIVE-FIELD-HISTORY",
+        "requirement_ids": [
+          "CORE-10"
+        ],
+        "title": "Campi nativi distinti, ripristino multivalore e snapshot lezione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-15",
+        "build": {
+          "version": "0.74.67-dev",
+          "artifact_url": null,
+          "pr": 1703,
+          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_PM_NATIVE_HISTORY_FIELDS.md",
+        "evidence_note": "Ripristinati due valori e poi uno nei selettori multipli di corso e docente. Il campo lezione è presente sul nuovo iscritto V3 e non su V1. Legenda en-GB da correggere (#1731)."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.67-dev",
-    "createdAt": "2026-12-15T14:03:29Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49556326458/artifacts/16887897545"
+    "createdAt": "2026-12-15T14:15:11Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49559164262/artifacts/16890615739"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
