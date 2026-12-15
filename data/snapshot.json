@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-15T11:24:01.038225+00:00",
+  "generatedAt": "2026-12-15T11:34:14.661649+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "e0ba2616fd96bcd6af8092f709bb74e1d847a97f",
+  "sourceCommit": "2353f15e21621eaeb4d26b556c3bb4c15ca3d528",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 70.94,
   "manualAcceptance": {
     "requirements_with_recorded_result": 166,
     "requirements_not_run": 68,
-    "requirements_partial": 82,
-    "requirements_passed": 84,
+    "requirements_partial": 81,
+    "requirements_passed": 85,
     "requirements_failed": 0,
     "coverage_percent": 70.94,
-    "fully_accepted_percent": 35.9
+    "fully_accepted_percent": 36.32
   },
   "macroareas": [
     {
@@ -27,7 +27,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 97.67,
-      "manual_fully_accepted_percent": 60.47,
+      "manual_fully_accepted_percent": 62.79,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -172,20 +172,43 @@
   },
   "prs": [
     {
+      "number": 1722,
+      "title": "docs(qa): accettazione CORE-05 dopo reinstallazione e upgrade nativi",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1722",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-15T11:34:07Z",
+      "mergedAt": null,
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "fb835f83d65d6a814cb5e34cc72fe6accd0dae4e",
+      "ci": {
+        "status": "pending",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49530567051"
+      }
+    },
+    {
       "number": 1721,
       "title": "docs(qa): accettazione UI-01 e ricollaudo delle categorie",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1721",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-15T11:23:56Z",
-      "mergedAt": null,
-      "labels": [],
-      "milestone": null,
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-15T11:33:48Z",
+      "mergedAt": "2026-12-15T11:33:46Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
       "headSha": "9823c68c1ed46c9444f09f370762543e40918de3",
       "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49529177469"
       }
     },
     {
@@ -383,9 +406,9 @@
       "milestone": "1.0.0",
       "headSha": "ecbc9af545887629463b194488015290624a16b8",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49502701113"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1762,26 +1785,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "411a45993757798cddd277042f1e8e6b4b0effb0",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1614,
-      "title": "docs(qa): registra menu multilingua e precedenza catalogo",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1614",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-14T08:16:08Z",
-      "mergedAt": "2026-12-14T08:16:06Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "4030111e6ebbf0563c275b60fd32eb9166ebe62e",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -11381,13 +11384,49 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_TOKENS_AND_OVERRIDES.md",
         "evidence_note": "18 marker di override, fallback partial e override indipendente courses, ruoli e storico conservati, due CSS autonomi e ID card invariato dopo ordinamento e rinomina. Aggiornato template sintetico, non il prodotto; nessuna accettazione integrale."
+      },
+      {
+        "id": "QA-UI-07467-PUBLIC-DOM-INVENTORY-FULL",
+        "requirement_ids": [
+          "UI-01"
+        ],
+        "title": "AC-32/93: confronto del contratto DOM di tutte le viste distribuite",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-15",
+        "build": {
+          "version": "0.74.67-dev",
+          "artifact_url": null,
+          "pr": 1703,
+          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_DOM_INVENTORY.md",
+        "evidence_note": "Confronto reale di 17 radici e layout alternativo, griglia/elenco con stessi ID, stati vuoti catalogo/categoria, aree protette e anteprima, link email non valido senza form, editor docente con Edit Own ripristinato, 5 partial nel controllo strutturale."
+      },
+      {
+        "id": "QA-CORE-07467-COURSE-CATEGORY-HIERARCHY-PARTIAL",
+        "requirement_ids": [
+          "CORE-01"
+        ],
+        "title": "Gerarchia, filtro, ricollocazione, visibilità e ripristino categoria corso",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-15",
+        "build": {
+          "version": "0.74.67-dev",
+          "artifact_url": null,
+          "pr": 1703,
+          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_DOM_INVENTORY.md",
+        "evidence_note": "Categoria figlia 12 sotto 9; corso 1 ricollocato e ripristinato, backend e frontend coerenti. Special nasconde la figlia al discente, Public la ripristina, Trash/Publish conserva ID e gerarchia. Non copre upgrade e altri contesti."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.67-dev",
-    "createdAt": "2026-12-15T11:21:10Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49527121208/artifacts/16872023379"
+    "createdAt": "2026-12-15T11:32:56Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49529177469/artifacts/16873002452"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
