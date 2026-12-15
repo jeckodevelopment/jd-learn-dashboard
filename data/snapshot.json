@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-15T01:53:49.278241+00:00",
+  "generatedAt": "2026-12-15T07:57:47.146011+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "058d86a13835ea34cabbcc31d4ed20655a36dafb",
+  "sourceCommit": "174fa578250737d26278addd99edb91797017f11",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 69.66,
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 2,
+    "issuesOpen": 1,
     "p0": 0,
     "p1": 0
   },
   "prs": [
+    {
+      "number": 1703,
+      "title": "fix(aula): torna a una pagina pubblica dopo il logout nativo",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1703",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-15T07:57:26Z",
+      "mergedAt": "2026-12-15T07:57:24Z",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49491389250"
+      }
+    },
     {
       "number": 1702,
       "title": "fix(admin): correggi livelli promozionali e flussi docenti",
@@ -386,9 +406,9 @@
       "milestone": "1.0.0",
       "headSha": "c5f7dfe218e1fa2c46a5e7c3428363366db8bcc3",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49422500958"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -406,9 +426,9 @@
       "milestone": "1.0.0",
       "headSha": "8319df2350165aa76dd037e60292c30e30e8bde7",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49421096264"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1748,41 +1768,9 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1599,
-      "title": "docs(qa): accetta CERT-05 e CERT-06 su Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1599",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-13T22:47:17Z",
-      "mergedAt": "2026-12-13T22:47:14Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "cab4f976dc36dc741f5ad022a7f02a511aa569e9",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
-    {
-      "number": 1639,
-      "title": "Aula: il logout da una lezione riporta alla stessa pagina e mostra un errore 401",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1639",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-14T18:06:56Z",
-      "milestone": "1.0.0"
-    },
     {
       "number": 1575,
       "title": "Collaudo 1.0.0: verificare feed e changelog nel gestore aggiornamenti Joomla",
@@ -10931,9 +10919,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.74.66-dev",
-    "createdAt": "2026-12-15T01:52:23Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49440945180/artifacts/16834920211"
+    "name": "JD-Learn-0.74.67-dev",
+    "createdAt": "2026-12-15T07:57:10Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49491389250/artifacts/16855583168"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
