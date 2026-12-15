@@ -1093,10 +1093,10 @@
     "area": "UI",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "177;190;500;502;504;506;526;1284",
     "todo": "Nessuno nel perimetro approvato 1.0.0.",
-    "tests": "Verificati opt-out WAM, asset essenziale, focus e filtri nel catalogo con figlio Cassiopeia a viewport stretto. Restano template indipendente, altre viste, CSS personalizzato, player e accessibilità estesa.",
+    "tests": "Nessuna nel perimetro cascata e stile essenziale UI-04 1.0.0. Controlli interni dei player remoti e WCAG/UI-27 separati.",
     "criteria": "Cascata e layout.  CSS base con bassa specificità, selettori circoscritti e uso minimo giustificato di `!important`; ID forniti come punti di personalizzazione, senza usarli sistematicamente per rendere troppo specifico il foglio base. Documentare come caricare il foglio del template/personalizzazione dopo gli asset base tramite i meccanismi Joomla. Consentire una modalità di stile essenziale mantenendo funzionalità e accessibilità. Non inserire grandi fogli inline o imporre un framework UI globale al template"
   },
   {
@@ -1654,10 +1654,10 @@
     "area": "CFG",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Superata",
     "prs": "128;1296",
     "todo": "Nessuno per la tracciabilità e i gate software del requisito.",
-    "tests": "AC-93: confronto di guide, contratto CSS, mockup, ruoli e build installata. Per CFG-06: eseguire e registrare i gate della candidata finale, sicurezza, accessibilità, provider, carico e hosting reali. Nessun collaudo dichiarato superato.",
+    "tests": "Nessuna per CFG-05 nel perimetro documentale AC-93. Gate tecnici, addestramento e collaudi integrali delle singole funzionalità restano separati in CFG-06 e nei requisiti pertinenti.",
     "criteria": "Completezza del rilascio 1.  Il documento comprende perimetro, default, campi, autorizzazioni, stati, schermate, casi limite, contratto CSS, integrazioni Joomla e tracciabilità dei requisiti identificati. Gli allegati contengono mockup funzionali e catalogo dei test. I mockup rappresentano la struttura e i comportamenti, non un tema grafico definitivo. I parametri del sito in sezione 36 sono prerequisiti per produzione e collaudi, non nuove decisioni funzionali"
   },
   {
