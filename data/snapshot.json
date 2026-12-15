@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-15T15:43:20.248494+00:00",
+  "generatedAt": "2026-12-15T15:58:50.866988+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "85bd3128142784aa20e008145db14ae282609022",
+  "sourceCommit": "00cc58d123413609785e5926eebd252ac7ae5f72",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 71.79,
   "manualAcceptance": {
     "requirements_with_recorded_result": 168,
     "requirements_not_run": 66,
-    "requirements_partial": 75,
-    "requirements_passed": 93,
+    "requirements_partial": 74,
+    "requirements_passed": 94,
     "requirements_failed": 0,
     "coverage_percent": 71.79,
-    "fully_accepted_percent": 39.74
+    "fully_accepted_percent": 40.17
   },
   "macroareas": [
     {
@@ -27,7 +27,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 97.67,
-      "manual_fully_accepted_percent": 67.44,
+      "manual_fully_accepted_percent": 69.77,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 15,
+    "issuesOpen": 16,
     "p0": 0,
     "p1": 0
   },
   "prs": [
+    {
+      "number": 1742,
+      "title": "docs(qa): accetta identificatori e moduli Joomla UI-02",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1742",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-15T15:58:24Z",
+      "mergedAt": "2026-12-15T15:58:22Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "c3fbb5cb1aab6468162528b1aaec57d6762e2bc8",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49580668476"
+      }
+    },
     {
       "number": 1741,
       "title": "docs(qa): accetta Scheduler nativo JOO-04",
@@ -406,9 +426,9 @@
       "milestone": "1.0.0",
       "headSha": "fb835f83d65d6a814cb5e34cc72fe6accd0dae4e",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49531462701"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1750,29 +1770,20 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1629,
-      "title": "docs: verbale Joomla su purga, cambio chiave PDF e scadenza quiz",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1629",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-14T12:40:16Z",
-      "mergedAt": "2026-12-14T12:40:13Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "c0a873aeead2fde4c7f6b3a0cce61d65277f9a61",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1743,
+      "title": "Backend Teachers: il campo di ricerca è etichettato «Search courses»",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1743",
+      "priority": "P2",
+      "labels": [
+        "P2"
+      ],
+      "updated": "2026-12-15T15:51:35Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1740,
       "title": "UI-07: lo ZIP delle guide non include mappa DOM e inventario frontend",
@@ -12042,13 +12053,51 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_PM_SCHEDULER_AND_BUNDLE.md",
         "evidence_note": "BUNDLE di documentazione generato localmente senza pubblicazione. FRONTEND_CSS presente, mancano inventario, mappa JSON e guida di contratto. Rilievo #1740, accettazione non promossa."
+      },
+      {
+        "id": "QA-UI-07467-PM-TWO-NATIVE-MODULES-AC33",
+        "requirement_ids": [
+          "UI-02"
+        ],
+        "title": "AC-33: quattro ID di scheda stabili e due moduli nativi senza collisioni",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-15",
+        "build": {
+          "version": "0.74.67-dev",
+          "artifact_url": null,
+          "pr": 1703,
+          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_PM_MODULE_IDS_AND_DRAFT.md",
+        "evidence_note": "Cassiopeia e template indipendente con due Menu e Login: ID stabili di quattro schede, 36/37 ID totali e zero duplicati/label o ARIA orfane; Invio chiude e apre filtri senza perdita del focus. Anche sette viste Atum senza collisioni. I duplicati Joomla passkey da doppio Login sono un riscontro nativo separato."
+      },
+      {
+        "id": "QA-AUT-07467-PM-DRAFT-COPY-AND-DEPENDENCIES",
+        "requirement_ids": [
+          "AUT-01",
+          "SCR-13",
+          "CORE-20"
+        ],
+        "title": "Duplicazione a tre livelli, ordine e protezione dipendenze in bozza",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-15",
+        "build": {
+          "version": "0.74.67-dev",
+          "artifact_url": null,
+          "pr": 1703,
+          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_PM_MODULE_IDS_AND_DRAFT.md",
+        "evidence_note": "Corso, modulo e lezione copiati; riordino tastiera e fallback, spostamento, validazione finestre con valori mantenuti; cancellazione dopo aver sciolto prerequisito e allegato solo della copia. Versione sorgente intatta. Trascinamento non confermato; nessuna prova con JS disattivato o di ogni ruolo."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.67-dev",
-    "createdAt": "2026-12-15T15:41:07Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49577528175/artifacts/16897679195"
+    "createdAt": "2026-12-15T15:55:00Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49580668476/artifacts/16901505685"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

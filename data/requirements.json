@@ -51,7 +51,7 @@
     "manual": "Parziale",
     "prs": "60;65;104;122;138;169;183;192;388;391;935;1605",
     "todo": "Nessuno nel perimetro software AUT-01 1.0.0: editor corso e programma recuperano input dopo validazioni respinte e revisioni obsolete e modifiche ai campi Joomla nativi; i test controllano l’invariabilità dei dati. Le verifiche manuali di ruoli e browser e hosting e integrazioni terze restano distinte.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-96; AC-80; AC-119; AC-120; AC-121; AC-126; AC-127; AC-130; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Completare regole avanzate/attestato e campi/snapshot pertinenti e dipendenze M02/M03/M08/M10; collaudo integrale AC-96/119/120/121/126/127 su ruoli, risorse, browser/mobile/tastiera e accessibilità. R-06: collaudo completo su SDK/browser/account reali, live e configurazioni restanti; flusso ordinario implementato nella0.39 e in verifica. Vista elenco docenti da rifare secondo un pattern standard Joomla, con form separato e navigazione coerente (AC-130). AC-133: collaudare conteggi e link nel perimetro ACL, filtro combinato e traduzione titolo secondo issue #117.",
+    "tests": "Supplemento: tre livelli di copia, riordino da tastiera e conferma nativa, spostamento, validazione con input conservato e rimozione dipendenze; restano trascinamento, assenza JS, viewport/ruoli e varianti non osservate. Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-96; AC-80; AC-119; AC-120; AC-121; AC-126; AC-127; AC-130; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Completare regole avanzate/attestato e campi/snapshot pertinenti e dipendenze M02/M03/M08/M10; collaudo integrale AC-96/119/120/121/126/127 su ruoli, risorse, browser/mobile/tastiera e accessibilità. R-06: collaudo completo su SDK/browser/account reali, live e configurazioni restanti; flusso ordinario implementato nella0.39 e in verifica. Vista elenco docenti da rifare secondo un pattern standard Joomla, con form separato e navigazione coerente (AC-130). AC-133: collaudare conteggi e link nel perimetro ACL, filtro combinato e traduzione titolo secondo issue #117.",
     "criteria": "Authoring corso/programma non quiz, duplicazione, riordino e salvataggi nativi."
   },
   {
@@ -1019,7 +1019,7 @@
     "manual": "Parziale",
     "prs": "21;60;104;108;112;116;120;122;124;128;151;169;202;346;362;365;377;1038;1040;1087;1088;1089;1105;1136;1166;1167;1173;1175;1178;1185;1186;1188;1190;1192;1194;1196;1197;1198;1199;1200;1460;1464;1698",
     "todo": "Nessuno nel perimetro software approvato; la mappa di regressione è in tests/secdev02-engineering-signoff.py.",
-    "tests": "Collaudati da amministratore filtri e ricerca di Percorsi, editor unico e azioni contestuali nel programma da tastiera. Restano altri elenchi, ruoli, paginazione, azioni batch, gestione errori e resa mobile/desktop.",
+    "tests": "Supplemento: tre livelli di copia, riordino da tastiera e conferma nativa, spostamento, validazione con input conservato e rimozione dipendenze; restano trascinamento, assenza JS, viewport/ruoli e varianti non osservate. Collaudati da amministratore filtri e ricerca di Percorsi, editor unico e azioni contestuali nel programma da tastiera. Restano altri elenchi, ruoli, paginazione, azioni batch, gestione errori e resa mobile/desktop.",
     "criteria": "Criteri baseline applicabili ai flussi core definiti in RELEASE_SCOPE_MATRIX.md."
   },
   {
@@ -1071,10 +1071,10 @@
     "area": "UI",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "68;94;120;202;346;390;407;421;429;445;449;452;457;493;494;496;498;508;510;512;514;516;518;520;524;526;528;1283;1689;1694",
     "todo": "Nessuno nel perimetro approvato 1.0.0.",
-    "tests": "AC-33: su Joomla reale, verificare unicità dell'intero documento, label/ARIA, due template, moduli e override esterni; duplicati guidetour Atum del core Joomla da verificare separatamente.",
+    "tests": "Nessuna per AC-33 nel perimetro del componente: 4 schede, istanze Menu distinte, 2 template, 7 viste Atum. Markup nativo passkey da doppio Login e audit WCAG restano distinti.",
     "criteria": "Unicità e riuso.  Gli ID sono unici nell'intero documento HTML; niente ID duplicati per le schede di un elenco. Per indirizzare singoli record usare ID composti da contesto, entità e identificativo stabile, ad esempio `jlms-catalog-course-42`; le istanze di moduli Joomla includono il proprio module ID e non riutilizzano gli ID della vista principale. Per una stessa tipologia usare classi comuni. Nessun ID derivato da titolo, traduzione o posizione nell'elenco"
   },
   {
@@ -1470,7 +1470,7 @@
     "manual": "Parziale",
     "prs": "60;65;68;104;120;122;138;162;169;183;192;202;365;388;391;1138;1307",
     "todo": "Nessuno nel perimetro software approvato 1.0.0: 4/4 criteri implemented. Collaudo Joomla separato.",
-    "tests": "AC-53/86/119–121/126–127/129–134: collaudare editor e programma, ruoli ammessi/esclusi, campi, preflight, aggiornamento storico, navigazione Joomla, docenti, banca domande e Opzioni, IT/EN, desktop/mobile e tastiera. Collaudo preesistente invariato.",
+    "tests": "Supplemento: tre livelli di copia, riordino da tastiera e conferma nativa, spostamento, validazione con input conservato e rimozione dipendenze; restano trascinamento, assenza JS, viewport/ruoli e varianti non osservate. AC-53/86/119–121/126–127/129–134: collaudare editor e programma, ruoli ammessi/esclusi, campi, preflight, aggiornamento storico, navigazione Joomla, docenti, banca domande e Opzioni, IT/EN, desktop/mobile e tastiera. Collaudo preesistente invariato.",
     "criteria": "Editor corsi/programma e UX amministrativa AC-129–134."
   },
   {
