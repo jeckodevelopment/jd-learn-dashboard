@@ -2281,10 +2281,10 @@
     "area": "PBASE",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "203;228;756;814",
     "todo": "Nessuno nel perimetro implementativo delle specifiche dei quattro plugin base; le guide locali sono allineate ai manifest mediante gate di packaging e fixture negative. Collaudi Cloudflare/SDK/browser, upgrade e backup restano verifiche manuali, non implementazione mancante.",
-    "tests": "Confrontati i form nativi in sola lettura dei quattro plugin e le chiavi documentate nel pacchetto. Restano AC-97/98 con configurazioni, sorgenti e provider effettivi.",
+    "tests": "Nessuna per i tre criteri documentali PBASE-02; il collaudo operativo dei provider resta nei rispettivi requisiti.",
     "criteria": "Specifiche per singolo plugin.  Documentare per ciascuno identita/versione, prerequisiti, manifest/dipendenze, parametri con tipi/default/obblighi, formati sorgente, dati lezione, capacita, player/eventi, ripresa/completamento, privacy/consenso, errori, prestazioni, limitazioni, aggiornamento/disattivazione/rimozione e collaudi. Il solo contratto astratto non e documentazione sufficiente dei quattro plugin"
   },
   {
@@ -2834,7 +2834,7 @@
     "manual": "Parziale",
     "prs": "1317;1692",
     "todo": "Nessuno nel perimetro software approvato del candidato; CI richiesta prima del merge.",
-    "tests": "AC-143: titolo H1, consenso da tastiera e validazione del campo obbligatorio verificati su Cassiopeia. Restano salvataggio positivo, persistenza, viewport e distinzione del titolo browser (#1609). La #1609 resta riproducibile, ricollaudo 14/12.",
+    "tests": "Titolo browser distinto da H1 e validazione senza consenso ricollaudati in 0.74.67-dev. Restano salvataggio positivo, persistenza e viewport.",
     "criteria": "Preferenze personali. Titolo menu e form a colonna singola con controlli accessibili. Consensi facoltativi distinti dai messaggi operativi; salvataggio esplicito. Feedback ed errori contestuali senza duplicare account o introdurre preferenze."
   },
   {

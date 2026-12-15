@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-15T07:57:47.146011+00:00",
+  "generatedAt": "2026-12-15T08:49:23.726191+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "174fa578250737d26278addd99edb91797017f11",
-  "progress": 100.0,
-  "developmentProgress": 100.0,
+  "sourceCommit": "6feca29ae03de8f8c90e4e011d5d9a2e278b0cd5",
+  "progress": 100,
+  "developmentProgress": 100,
   "manualAcceptanceProgress": 69.66,
   "manualAcceptance": {
     "requirements_with_recorded_result": 163,
     "requirements_not_run": 71,
-    "requirements_partial": 85,
-    "requirements_passed": 78,
+    "requirements_partial": 84,
+    "requirements_passed": 79,
     "requirements_failed": 0,
     "coverage_percent": 69.66,
-    "fully_accepted_percent": 33.33
+    "fully_accepted_percent": 33.76
   },
   "macroareas": [
     {
@@ -75,7 +75,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 9,
       "manual_acceptance_coverage_percent": 38.89,
-      "manual_fully_accepted_percent": 11.11,
+      "manual_fully_accepted_percent": 16.67,
       "missing_criteria": 0,
       "unverifiable_criteria": 9,
       "unassessed_criteria": 0
@@ -165,12 +165,52 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 0,
+    "prOpen": 1,
     "issuesOpen": 1,
     "p0": 0,
     "p1": 0
   },
   "prs": [
+    {
+      "number": 1705,
+      "title": "docs(qa): registra banca domande, preflight e testi backend",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1705",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-15T08:48:59Z",
+      "mergedAt": null,
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "26b049e6a793bad34dc04649038789446d62d998",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49500645624"
+      }
+    },
+    {
+      "number": 1704,
+      "title": "docs(qa): registra installazione, logout e ciclo di vita su Joomla 6.2.2",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1704",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-15T08:49:00Z",
+      "mergedAt": "2026-12-15T08:48:57Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "5efd032ee1555b50d249a1c34a07f1c14e90dadd",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49499485300"
+      }
+    },
     {
       "number": 1703,
       "title": "fix(aula): torna a una pagina pubblica dopo il logout nativo",
@@ -346,9 +386,9 @@
       "milestone": "1.0.0",
       "headSha": "ebd58b370becf78835fd9e3cd30806b6dc03011d",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49426537087"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -366,9 +406,9 @@
       "milestone": "1.0.0",
       "headSha": "1050a03fed514260b5fe360193c407e2d5e5ab58",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49425161597"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -386,9 +426,9 @@
       "milestone": "1.0.0",
       "headSha": "8006631f77713012935a81634dc1ca59d3bdf1a1",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49423752701"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1748,26 +1788,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1601,
-      "title": "docs(qa): registra finestra del quiz e valutazione a scelta multipla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1601",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-13T22:57:55Z",
-      "mergedAt": "2026-12-13T22:57:54Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "f39b6ca1ba6460943ce2c3ec40870ccef0554801",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1785,7 +1805,7 @@
   ],
   "manualQa": {
     "schema": 1,
-    "updatedAt": "2026-12-14",
+    "updatedAt": "2026-12-15",
     "cases": [
       {
         "id": "QA-CERT-EXISTING-PDF-001",
@@ -10915,13 +10935,104 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.52_2026-12-14_EDITORIAL_DATA_ACCEPTANCE.md",
         "evidence_note": "AC-80: casi cumulativi nei form Joomla e su modello nativo: limiti senza troncamento, alias duplicato, date invertite, durata negativa, riferimenti obsoleti, campo richiesto e filtro HTML. Il corso dopo i rifiuti e lo storico anche dopo il salvataggio valido sono invariati."
+      },
+      {
+        "id": "QA-DOC-07467-CLEAN-AND-FIRST-COURSE",
+        "requirement_ids": [
+          "DOC-01",
+          "JOO-01"
+        ],
+        "title": "Installazione pulita, walkthrough iniziale e verifica delle guide IT/EN",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-15",
+        "build": {
+          "version": "0.74.67-dev",
+          "artifact_url": null,
+          "pr": 1703,
+          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_INSTALL_LOGOUT_LIFECYCLE.md",
+        "evidence_note": "Su Joomla 6.2.2 con Send Mail No, installazione nativa 0.74.67-dev; categoria, corso, lezione testuale richiesta, pubblicazione V1 e voce menu Joomla. Discente Registered conclude al 100%. Guide IT/EN allineate allo ZIP installato; upgrade e ripristino non rieseguiti."
+      },
+      {
+        "id": "QA-CFG-07467-CLASSROOM-LOGOUT-DEFAULT",
+        "requirement_ids": [
+          "CFG-03"
+        ],
+        "title": "Logout dall’aula SEF e persistenza del progresso",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-15",
+        "build": {
+          "version": "0.74.67-dev",
+          "artifact_url": null,
+          "pr": 1703,
+          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_INSTALL_LOGOUT_LIFECYCLE.md",
+        "evidence_note": "Joomla 6.2.2, aula SEF al 100%. Con Logout Redirection Page vuota: ritorno alla scheda pubblica, o alla home quando la scheda è Registered. Destinazione esplicita: ritorno al catalogo configurato, non alla scheda. URL diretto aula 401 e progresso 100% dopo il login. Modulo e accesso promozionale ripristinati. Non copre l’intera classificazione degli errori."
+      },
+      {
+        "id": "QA-LCM-07467-COURSE-ARCHIVE-RESTORE",
+        "requirement_ids": [
+          "LCM-01"
+        ],
+        "title": "Archivio, ripristino e ripresa esplicita",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-15",
+        "build": {
+          "version": "0.74.67-dev",
+          "artifact_url": null,
+          "pr": 1703,
+          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_INSTALL_LOGOUT_LIFECYCLE.md",
+        "evidence_note": "Archive produce 404 per scheda e aula. Restore ripristina la scheda ma l’aula resta 403; riga Completed 100% invariata. Resume course con motivo e conferma è registrato e ripristina l’aula al 100%, senza usare Open admissions. Prova testuale, non playback video."
+      },
+      {
+        "id": "QA-PBASE-07467-PACKAGED-PROVIDER-SPECS",
+        "requirement_ids": [
+          "PBASE-02"
+        ],
+        "title": "Specifiche distribuite e form Joomla dei quattro provider",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-15",
+        "build": {
+          "version": "0.74.67-dev",
+          "artifact_url": null,
+          "pr": 1703,
+          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_PROVIDER_GUIDES_PREFERENCES.md",
+        "evidence_note": "Tre criteri documentali: quattro guide specifiche nel pacchetto, capitoli e ciclo di vita, confronto di 6+5+8+9 campi con i rispettivi form nativi. Nessuna configurazione di account, traffico, player o collaudo operativo dei provider dedotto."
+      },
+      {
+        "id": "QA-UI-07467-PREFERENCES-TITLE-CONSENT",
+        "requirement_ids": [
+          "UI-16"
+        ],
+        "title": "Titoli distinti e validazione del consenso nelle preferenze",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-15",
+        "build": {
+          "version": "0.74.67-dev",
+          "artifact_url": null,
+          "pr": 1703,
+          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_PROVIDER_GUIDES_PREFERENCES.md",
+        "evidence_note": "Voce Registered, H1 e titolo browser impostati e distinti; form a colonna singola nel campione Cassiopeia, checkbox etichettata e azionata con Spazio. Request subscription con checkbox vuota resta nel form, focus sul controllo. Nessuna richiesta affermativa, persistenza o invio."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.67-dev",
-    "createdAt": "2026-12-15T07:57:10Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49491389250/artifacts/16855583168"
+    "createdAt": "2026-12-15T08:47:43Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49499485300/artifacts/16859194623"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
