@@ -1126,10 +1126,10 @@
     "area": "UI",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "177;190;830;838",
     "todo": "Nessuno nel perimetro implementativo delle mappe DOM: 17 viste e quattro partial censiti con gate CI; moduli esterni e override reali rimangono verifiche di accettazione Joomla.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-34; AC-93; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Tutte le viste/classi/variabili della baseline, modalità stile essenziale, due personalizzazioni indipendenti e browser/accessibilità completi.",
+    "tests": "Due regole CSS distinte verificate su Joomla con template indipendente, due viste, moduli e filtri da tastiera. Restano tutte le viste/varianti e le verifiche di compatibilità con override e accessibilità complete.",
     "criteria": "Documentazione e stabilità.  Distribuire una guida per vista con mappa DOM, ID/classi/variabili, esempi di CSS e percorsi degli override. Aggiornarla insieme a ogni aggiunta o modifica. Cambiamenti incompatibili richiedono versione dichiarata, changelog e guida di migrazione; ove possibile introdurre prima selettori compatibili. Testare almeno due personalizzazioni indipendenti e l'assenza di ID duplicati quando componente e moduli sono presenti nella stessa pagina"
   },
   {

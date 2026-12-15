@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-15T10:06:05.967335+00:00",
+  "generatedAt": "2026-12-15T10:16:35.246489+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "c0180046bd9a8bbc8ecde7d173be2d54ed966d70",
-  "progress": 100,
-  "developmentProgress": 100,
-  "manualAcceptanceProgress": 69.66,
+  "sourceCommit": "eed8774304990595f484e4f20358b1b480048696",
+  "progress": 100.0,
+  "developmentProgress": 100.0,
+  "manualAcceptanceProgress": 70.09,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 163,
-    "requirements_not_run": 71,
-    "requirements_partial": 83,
+    "requirements_with_recorded_result": 164,
+    "requirements_not_run": 70,
+    "requirements_partial": 84,
     "requirements_passed": 80,
     "requirements_failed": 0,
-    "coverage_percent": 69.66,
+    "coverage_percent": 70.09,
     "fully_accepted_percent": 34.19
   },
   "macroareas": [
@@ -26,7 +26,7 @@
       "software_missing_criteria": 0,
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
-      "manual_acceptance_coverage_percent": 93.02,
+      "manual_acceptance_coverage_percent": 95.35,
       "manual_fully_accepted_percent": 53.49,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
@@ -171,6 +171,26 @@
     "p1": 0
   },
   "prs": [
+    {
+      "number": 1715,
+      "title": "docs: record Joomla certificate controls, template and Finder QA",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1715",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-15T10:16:13Z",
+      "mergedAt": "2026-12-15T10:16:11Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "a25d79500b9314b2adc092e0f8448b660470a4b0",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49515485407"
+      }
+    },
     {
       "number": 1713,
       "title": "docs: record Joomla audio recovery and published curriculum history",
@@ -326,9 +346,9 @@
       "milestone": "1.0.0",
       "headSha": "4259c5e310f406de3bacb47c9d9f95b338b7c318",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49440945180"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1750,41 +1770,9 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1607,
-      "title": "Registra i ricollaudi docenti e percorsi su 0.74.52-dev",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1607",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-14T06:14:47Z",
-      "mergedAt": "2026-12-14T06:14:45Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "963aa080b2dcbbab590cf23c8c6a6dc1daa02624",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
-    {
-      "number": 1714,
-      "title": "Certificates: historical issuance action leads to HTTP 409 when issuance is globally disabled",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1714",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-15T09:57:42Z",
-      "milestone": "1.0.0"
-    },
     {
       "number": 1711,
       "title": "Scheda Course details: la voce di menu ignora Browser Page Title e Page Heading",
@@ -1794,7 +1782,7 @@
         "bug",
         "P2"
       ],
-      "updated": "2026-12-15T09:36:25Z",
+      "updated": "2026-12-15T10:08:16Z",
       "milestone": "1.0.0"
     },
     {
@@ -1806,7 +1794,7 @@
         "bug",
         "P2"
       ],
-      "updated": "2026-12-15T09:04:29Z",
+      "updated": "2026-12-15T10:08:08Z",
       "milestone": "1.0.0"
     },
     {
@@ -1818,7 +1806,7 @@
         "bug",
         "P2"
       ],
-      "updated": "2026-12-15T09:00:19Z",
+      "updated": "2026-12-15T10:08:02Z",
       "milestone": "1.0.0"
     },
     {
@@ -1830,7 +1818,19 @@
         "bug",
         "P2"
       ],
-      "updated": "2026-12-15T08:52:56Z",
+      "updated": "2026-12-15T10:07:56Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 1714,
+      "title": "Certificates: historical issuance action leads to HTTP 409 when issuance is globally disabled",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1714",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-15T10:07:44Z",
       "milestone": "1.0.0"
     },
     {
@@ -11125,13 +11125,86 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_AUDIO_RECOVERY.md",
         "evidence_note": "Restore nativo del titolo senza variazione del 100%; V2 pubblicata con un solo titolo lezione modificato e V1 conservata per il discente; recupero V1 in V3 bozza con OGG privato associato e storico V1 invariato."
+      },
+      {
+        "id": "QA-UI-07467-CERTIFICATE-COLUMN-GROUPS",
+        "requirement_ids": [
+          "UI-02"
+        ],
+        "title": "Selettori indipendenti nelle due tabelle attestati",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-15",
+        "build": {
+          "version": "0.74.67-dev",
+          "artifact_url": null,
+          "pr": 1703,
+          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_COLUMNS_AND_TEMPLATE.md",
+        "evidence_note": "Doppio contesto, ID/aria-controls distinti e colonna Course attivata da tastiera in un solo elenco alla volta. Ripristinato."
+      },
+      {
+        "id": "QA-CERT-07467-HISTORICAL-ISSUANCE-PREFERENCE",
+        "requirement_ids": [
+          "CERT-08"
+        ],
+        "title": "Emissione eccezionale con impostazione globale disattiva",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-15",
+        "build": {
+          "version": "0.74.67-dev",
+          "artifact_url": null,
+          "pr": 1703,
+          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_COLUMNS_AND_TEMPLATE.md",
+        "evidence_note": "Con opzione disattiva il pulsante resta disponibile e restituisce 409, #1714. Esito positivo con globale Yes, PDF pending; opzione ripristinata, nessuna email."
+      },
+      {
+        "id": "QA-UI-07467-NATIVE-MODULES-AND-TEMPLATE-CSS",
+        "requirement_ids": [
+          "UI-02",
+          "UI-07"
+        ],
+        "title": "Contratto CSS/DOM con due template e moduli Joomla",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-15",
+        "build": {
+          "version": "0.74.67-dev",
+          "artifact_url": null,
+          "pr": 1703,
+          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_COLUMNS_AND_TEMPLATE.md",
+        "evidence_note": "Due personalizzazioni distinte e filtri da tastiera. Nessuna collisione nei tre contesti autenticati; duplicati SVG nativi identici sulla home Joomla con due Login da ospite. Cassiopeia ripristinato."
+      },
+      {
+        "id": "QA-LCM-07467-FINDER-ARCHIVE-RESTORE",
+        "requirement_ids": [
+          "LCM-05"
+        ],
+        "title": "Indice Joomla prima e dopo archivio, ripristino e variazione accesso",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-15",
+        "build": {
+          "version": "0.74.67-dev",
+          "artifact_url": null,
+          "pr": 1703,
+          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_COLUMNS_AND_TEMPLATE.md",
+        "evidence_note": "Titolo distinguibile nell’indice effettivo: assente per Registered, presente appena reso pubblico, rimosso da Archive, reinserito da Restore, nuovamente rimosso dopo Registered. Nessun aggiornamento manuale intermediario. LCM-05 resta parziale."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.67-dev",
-    "createdAt": "2026-12-15T10:05:17Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49513281884/artifacts/16864409493"
+    "createdAt": "2026-12-15T10:15:55Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49515485407/artifacts/16866273194"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
