@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-15T01:11:15.779292+00:00",
+  "generatedAt": "2026-12-15T01:18:54.145340+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "ba114637b51e76ee1f2f6b62b98a5b17e291bd4c",
+  "sourceCommit": "9b382ea0e76a4ac13780cea3421f381d06b5eeaa",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 69.66,
@@ -165,20 +165,40 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 2,
+    "prOpen": 1,
     "issuesOpen": 6,
     "p0": 0,
     "p1": 1
   },
   "prs": [
     {
+      "number": 1702,
+      "title": "fix(admin): correggi livelli promozionali e flussi docenti",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1702",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-12-15T01:18:38Z",
+      "mergedAt": null,
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "fa56bc1baab34264b9c416d51d18366d38abdc8b",
+      "ci": {
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49437072875"
+      }
+    },
+    {
       "number": 1701,
       "title": "docs(joomla): documenta dove tornare dopo il logout",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1701",
-      "status": "open",
+      "status": "merged",
       "draft": false,
-      "updated": "2026-12-15T01:10:55Z",
-      "mergedAt": null,
+      "updated": "2026-12-15T01:18:36Z",
+      "mergedAt": "2026-12-15T01:18:32Z",
       "labels": [
         "documentation",
         "P2"
@@ -186,29 +206,9 @@
       "milestone": "1.0.0",
       "headSha": "6303e250e94bc26da2a9e0f2902d5d267ee29965",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49435923540"
-      }
-    },
-    {
-      "number": 1702,
-      "title": "fix(admin): correggi livelli promozionali e flussi docenti",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1702",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-15T01:10:54Z",
-      "mergedAt": null,
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "c2cd7522040b89aa1bd4ab785288c0d8a3bb875f",
-      "ci": {
         "status": "completed",
-        "conclusion": "failure",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49432012964"
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49435923540"
       }
     },
     {
@@ -1783,26 +1783,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "400e5072f366366299caa45925f297c9d175a257",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1597,
-      "title": "docs(qa): accetta PVD-01 e registra i collaudi Joomla della 0.74.47",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1597",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-13T22:21:51Z",
-      "mergedAt": "2026-12-13T22:21:49Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "61105148f87a4e9dcc87be43a2c08ceefcd37e63",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -11019,9 +10999,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.74.64-dev",
-    "createdAt": "2026-12-15T01:09:39Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49434633401/artifacts/16831251029"
+    "name": "JD-Learn-0.74.65-dev",
+    "createdAt": "2026-12-15T01:17:21Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49435923540/artifacts/16831261990"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
