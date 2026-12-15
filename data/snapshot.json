@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-15T08:49:23.726191+00:00",
+  "generatedAt": "2026-12-15T09:08:57.101953+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "6feca29ae03de8f8c90e4e011d5d9a2e278b0cd5",
+  "sourceCommit": "9b03412b0cf4996793bc137f679638b85eba2f82",
   "progress": 100,
   "developmentProgress": 100,
   "manualAcceptanceProgress": 69.66,
@@ -166,29 +166,49 @@
   "counts": {
     "requirements": 269,
     "prOpen": 1,
-    "issuesOpen": 1,
+    "issuesOpen": 4,
     "p0": 0,
     "p1": 0
   },
   "prs": [
     {
-      "number": 1705,
-      "title": "docs(qa): registra banca domande, preflight e testi backend",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1705",
+      "number": 1708,
+      "title": "docs(qa): registra la scadenza quiz con Scheduler Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1708",
       "status": "open",
       "draft": true,
-      "updated": "2026-12-15T08:48:59Z",
+      "updated": "2026-12-15T09:08:37Z",
       "mergedAt": null,
       "labels": [
         "documentation",
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "26b049e6a793bad34dc04649038789446d62d998",
+      "headSha": "a189bd814ae49b7b1fb54da9386578b1563fa7b8",
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49500645624"
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49503982956"
+      }
+    },
+    {
+      "number": 1705,
+      "title": "docs(qa): registra banca domande, preflight e testi backend",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1705",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-15T09:08:37Z",
+      "mergedAt": "2026-12-15T09:08:35Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "ecbc9af545887629463b194488015290624a16b8",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49502701113"
       }
     },
     {
@@ -326,9 +346,9 @@
       "milestone": "1.0.0",
       "headSha": "97cf9a1cada728f8b57a66956c5b3b884fd4d220",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49432008078"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -346,9 +366,9 @@
       "milestone": "1.0.0",
       "headSha": "336f989b0f93aab47a58806371273ed9076ba570",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49429207657"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -366,9 +386,9 @@
       "milestone": "1.0.0",
       "headSha": "a0955603c761b3de1ebd71cb013bb30a262db069",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49427956410"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1768,29 +1788,45 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1604,
-      "title": "fix: distingue la chiusura del quiz e della finestra del corso",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1604",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-13T23:25:36Z",
-      "mergedAt": "2026-12-13T23:25:34Z",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "dcbd2495615f329f7ea2eca13b84c390ca288729",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1709,
+      "title": "Aula: il link Download file resta attivo con consegna PHP disabilitata",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1709",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-15T09:04:29Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 1707,
+      "title": "Editor quiz: Save & Close salva ma non torna al programma didattico",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1707",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-15T09:00:19Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 1706,
+      "title": "Anteprima annuncio: etichette vuote e descrizione ripetuta nel template HTML predefinito",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1706",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-15T08:52:56Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1575,
       "title": "Collaudo 1.0.0: verificare feed e changelog nel gestore aggiornamenti Joomla",
@@ -11026,13 +11062,103 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_PROVIDER_GUIDES_PREFERENCES.md",
         "evidence_note": "Voce Registered, H1 e titolo browser impostati e distinti; form a colonna singola nel campione Cassiopeia, checkbox etichettata e azionata con Spazio. Request subscription con checkbox vuota resta nel form, focus sul controllo. Nessuna richiesta affermativa, persistenza o invio."
+      },
+      {
+        "id": "QA-CORE-07467-QUESTION-CATEGORY-COUNT",
+        "requirement_ids": [
+          "CORE-01"
+        ],
+        "title": "Banca domande: Save & Close e contatore della categoria",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-15",
+        "build": {
+          "version": "0.74.67-dev",
+          "artifact_url": null,
+          "pr": 1703,
+          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_QUESTION_BANK_PREFLIGHT.md",
+        "evidence_note": "Nuova domanda Unpublished; Save & Close torna alla banca domande. Il contatore nativo 1 apre la stessa banca senza 404 con categoria e stato selezionati (#1675/#1673). La prova non estende le combinazioni gerarchia e ruoli."
+      },
+      {
+        "id": "QA-AUT-07467-DAY-ZERO-PREFLIGHT",
+        "requirement_ids": [
+          "AUT-03"
+        ],
+        "title": "Blocco coerente per corso senza lezioni richieste a giorno 0",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-15",
+        "build": {
+          "version": "0.74.67-dev",
+          "artifact_url": null,
+          "pr": 1703,
+          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_QUESTION_BANK_PREFLIGHT.md",
+        "evidence_note": "Nella V2 la sola lezione facoltativa subito disponibile non evita il blocco; preflight e conferma finale concordano. Con la lezione richiesta a giorno 0 la V2 si pubblica (#1658). Nella V3 senza PDF il rifiuto nomina lezione e documento pronto privato; caricato un PDF sintetico Ready e la V3 si pubblica (#1630). Lo storico V1 resta 100%."
+      },
+      {
+        "id": "QA-CORE-07467-BACKEND-LABELS-EN",
+        "requirement_ids": [
+          "CORE-06"
+        ],
+        "title": "Ricollaudo etichette del percorso e del docente",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-15",
+        "build": {
+          "version": "0.74.67-dev",
+          "artifact_url": null,
+          "pr": 1703,
+          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_QUESTION_BANK_PREFLIGHT.md",
+        "evidence_note": "Su Atum en-GB, Save & Close mostra Learning pathway saved. e non Course saved.; nell'editor del corso senza docenti la prima opzione Teachers è None e non JNONE (#1608). Non provati italiano e altri form."
+      },
+      {
+        "id": "QA-SCR-07467-NATIVE-CONTACT-PORTRAIT",
+        "requirement_ids": [
+          "SCR-03"
+        ],
+        "title": "Ritratto ereditato da Contatti, sparizione e ripristino",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-15",
+        "build": {
+          "version": "0.74.67-dev",
+          "artifact_url": null,
+          "pr": 1703,
+          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_QUESTION_BANK_PREFLIGHT.md",
+        "evidence_note": "Contatto Joomla Public/Published, immagine Joomla locale, stesso account sintetico del docente senza foto propria. Corso e profilo mostrano il ritratto con larghezza effettiva 225 px. Unpublish del solo contatto rimuove l’immagine senza nascondere il docente; Publish ripristina il ritratto. Non copre altri template o lingue (#1647)."
+      },
+      {
+        "id": "QA-MAIL-07467-ANNOUNCEMENT-PREVIEW-HTML",
+        "requirement_ids": [
+          "MAIL-08"
+        ],
+        "title": "Anteprima HTML dell’annuncio senza invio o accodamento",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-15",
+        "build": {
+          "version": "0.74.67-dev",
+          "artifact_url": null,
+          "pr": 1703,
+          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_QUESTION_BANK_PREFLIGHT.md",
+        "evidence_note": "Anteprima del corso di prova senza destinatari confermati: oggetto e HTML risolvono i segnaposto, coda invariata, nessun invio (#1659). Rilievo visuale distinto: descrizione ripetuta ed etichette durata/data senza valore, #1706. Testo semplice e invio non provati."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.67-dev",
-    "createdAt": "2026-12-15T08:47:43Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49499485300/artifacts/16859194623"
+    "createdAt": "2026-12-15T09:06:19Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49502701113/artifacts/16861137573"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
