@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-15T12:00:44.752136+00:00",
+  "generatedAt": "2026-12-15T12:13:23.893508+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "733f665f36435d666b970c0e59e6fc67280ceb3a",
+  "sourceCommit": "31311d015dd97506753e0ce253eed90c109ed387",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 71.37,
@@ -165,7 +165,7 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 1,
+    "prOpen": 0,
     "issuesOpen": 10,
     "p0": 0,
     "p1": 0
@@ -175,10 +175,10 @@
       "number": 1727,
       "title": "docs(qa): esiti modelli IT/EN e configurazione sicura",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1727",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-15T12:00:37Z",
-      "mergedAt": null,
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-15T12:13:01Z",
+      "mergedAt": "2026-12-15T12:12:57Z",
       "labels": [
         "documentation",
         "P2"
@@ -186,9 +186,9 @@
       "milestone": "1.0.0",
       "headSha": "b0dfde90e8c50f037f53da23d2284d916d41e1ea",
       "ci": {
-        "status": "queued",
-        "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49535087004"
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49535607108"
       }
     },
     {
@@ -1765,26 +1765,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "f86cabcd604036df4e0c93087230810d26dd549e",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1617,
-      "title": "docs(qa): registra navigazione, registro operazioni e modello IT",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1617",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-14T09:26:26Z",
-      "mergedAt": "2026-12-14T09:26:23Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "03203d0efd681ec089640ac0a0a8d550f350ed09",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -11568,13 +11548,69 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_CERTIFICATE_LIFECYCLE.md",
         "evidence_note": "PDF recuperato, rigenerazioni Scheduler selettiva e completa 1/1 con audit e seriale/snapshot invariati, storage certificates dedicato. Upgrade .52→.67 e ripristino freddo conservano dati e PDF; su clone .67 la rotazione in memoria recupera il PDF byte-identico con solo logo storico. Nessuna email o pretesa di collaudo del provider hosting."
+      },
+      {
+        "id": "QA-MAIL-07467-TEMPLATE-BILINGUAL-NO-DELIVERY",
+        "requirement_ids": [
+          "CORE-06",
+          "MAIL-01"
+        ],
+        "title": "34 form Mail Templates e 102 parti IT/EN risolte senza invii",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-15",
+        "build": {
+          "version": "0.74.67-dev",
+          "artifact_url": null,
+          "pr": 1703,
+          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_MAIL_AND_SAFE_CONFIGURATION.md",
+        "evidence_note": "17 modelli nativi per lingua, token uguali per ogni coppia, 102 parti soggetto/testo/HTML risolte su clone, nessuna coda. Lessico modello aggiornamento corso tracciato in #1724. Non copre SMTP."
+      },
+      {
+        "id": "QA-DAT-07467-REDACTED-SETUP-FALLBACK",
+        "requirement_ids": [
+          "DAT-08"
+        ],
+        "title": "Diagnostica nativa redatta e fallback di lingua e storage",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-15",
+        "build": {
+          "version": "0.74.67-dev",
+          "artifact_url": null,
+          "pr": 1703,
+          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_MAIL_AND_SAFE_CONFIGURATION.md",
+        "evidence_note": "Setup nativo, sorgente fallback IT/EN e default tecnico, mittente valido/non valido redatto, radice locale esterna/disponibile o interna rifiutata. Provider disabilitati, task mail Never."
+      },
+      {
+        "id": "QA-DAT-07467-MISSING-LEARNING-LEVEL-FORM",
+        "requirement_ids": [
+          "DAT-08",
+          "EDGE-14"
+        ],
+        "title": "Riferimento rimosso: aula bloccata ma editor mostra Public",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-15",
+        "build": {
+          "version": "0.74.67-dev",
+          "artifact_url": null,
+          "pr": 1703,
+          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_MAIL_AND_SAFE_CONFIGURATION.md",
+        "evidence_note": "Aula 100% prima, 404 senza livello, form mostra Public senza essere salvato; Registered esplicitamente ripristinato e 100% invariato. #1726."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.67-dev",
-    "createdAt": "2026-12-15T11:59:53Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49533608950/artifacts/16876483230"
+    "createdAt": "2026-12-15T12:10:12Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49535607108/artifacts/16876079442"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

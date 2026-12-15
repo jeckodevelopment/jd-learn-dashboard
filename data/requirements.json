@@ -1910,7 +1910,7 @@
     "manual": "Parziale",
     "prs": "110;1331",
     "todo": "Nessuno.",
-    "tests": "Collaudo manuale Joomla AC-76/84, lingua, contatto, storage e task reali; verificare CI della candidata.",
+    "tests": "Fallback lingua, contatto redatto, storage locale e task disabilitato verificati. #1726: riferimento didattico assente blocca l’aula, ma il form mostra Public. Resta ricollaudo, configurazione hosting di destinazione e SMTP separati.",
     "criteria": "Configurazione sicura.  Alla prima installazione componenti/provider non configurati rimangono disabilitati, senza credenziali dimostrative né contenuti pubblicati automaticamente. Impostare lingua fallback, contatto supporto, storage riservato e task; i corsi senza test o attestato non richiedono parametri di funzioni disattivate"
   },
   {
@@ -2416,7 +2416,7 @@
     "manual": "Parziale",
     "prs": "288;349;350;354;355;356;357;358;373;375;1291",
     "todo": "Nessuno nel perimetro software; candidato da validare in CI.",
-    "tests": "Personalizzare modelli Joomla IT/EN e aggiornare senza disinstallare; verificare soggetto, testo, HTML, opzioni, tag e resa SMTP reale.",
+    "tests": "Verificati 34 form e 102 parti native IT/EN senza invii. Restano difetto terminologico #1724, persistenza delle personalizzazioni nella matrice completa e resa SMTP reale.",
     "criteria": "Usare esclusivamente modelli email nativi Joomla, HTML/testo/oggetto, traduzioni e variabili; preservare i modelli personalizzati negli upgrade."
   },
   {
