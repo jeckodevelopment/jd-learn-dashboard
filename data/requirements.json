@@ -73,7 +73,7 @@
     "manual": "Parziale",
     "prs": "86;143;183;202;272;284;530;919;925;931;1554;1587;1699",
     "todo": "Nessuno nel perimetro implementativo 1.0.0: checklist e blocchi locali dei quattro provider sono coperti da test automatici. La reale disponibilità di sottotitoli e lingue della singola sorgente remota richiede collaudo nel player e non viene certificata dalla checklist.",
-    "tests": "AC-78/86: preflight consultazione/apprendimento e durata verificati; configurazione quiz incompatibile respinta, feedback da correggere (#1450). Restano i casi non coperti su materiali, dipendenze e preflight finale. Nessuna accettazione integrale. #1658: il preflight non avverte quando nessuna lezione obbligatoria è disponibile dal giorno 0.",
+    "tests": "Ricollaudati blocchi contenuto obbligatorio/giorno zero e documento mancante, errore durata, modalità consultazione e avvisi transcript/provider. #1736: preflight non avverte su prerequisito in consultazione e il blocco finale è generico. Quiz Practice obbligatorio respinto con 422 generico (#1737); resta copertura di ulteriori combinazioni, materiali, dipendenze e provider.",
     "criteria": "Preflight dei contenuti inclusi, dipendenze e risorse."
   },
   {
@@ -1104,10 +1104,10 @@
     "area": "UI",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "177;190;1284",
     "todo": "Nessuno nel perimetro approvato 1.0.0.",
-    "tests": "AC-21/32: provare override autonomi, template figlio, upgrade, ACL e iframe cross-origin su Joomla reale.",
+    "tests": "Nessuna per AC-21/32 nel contratto override nativo 1.0.0. Escluse promesse sui controlli interni di iframe cross-origin e compatibilità universale dei temi esterni.",
     "criteria": "Override e confine CSS.  ID, classi e variabili permettono la personalizzazione visuale; gli override nativi e i sottolayout consentono cambiamenti della struttura HTML e dell'ordine semantico. La personalizzazione non deve richiedere modifiche ai file distribuiti. Il CSS della pagina può modificare il contenitore di un player esterno, mentre i controlli interni all'iframe restano personalizzabili solo con le opzioni consentite dal provider. Non promettere che CSS del componente possa alterare liberamente un player cross-origin"
   },
   {

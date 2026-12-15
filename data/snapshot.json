@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-15T14:58:19.297012+00:00",
+  "generatedAt": "2026-12-15T15:11:23.835688+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "c3e4382df9d1c5fc0f69dfb0c16c6205463f32b8",
+  "sourceCommit": "e7eef34276705e693c552633ae1a47ec83df5695",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 71.37,
   "manualAcceptance": {
     "requirements_with_recorded_result": 167,
     "requirements_not_run": 67,
-    "requirements_partial": 77,
-    "requirements_passed": 90,
+    "requirements_partial": 76,
+    "requirements_passed": 91,
     "requirements_failed": 0,
     "coverage_percent": 71.37,
-    "fully_accepted_percent": 38.46
+    "fully_accepted_percent": 38.89
   },
   "macroareas": [
     {
@@ -27,7 +27,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 97.67,
-      "manual_fully_accepted_percent": 65.12,
+      "manual_fully_accepted_percent": 67.44,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -171,6 +171,26 @@
     "p1": 0
   },
   "prs": [
+    {
+      "number": 1738,
+      "title": "docs(qa): accettazione UI-05 e ricollaudo dei blocchi editor",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1738",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-15T15:11:01Z",
+      "mergedAt": "2026-12-15T15:10:58Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "f811f514399a293d0b9e7ff523bccb0727b74c23",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49570669636"
+      }
+    },
     {
       "number": 1735,
       "title": "docs(qa): gerarchia, gruppi Joomla e materiali protetti",
@@ -426,9 +446,9 @@
       "milestone": "1.0.0",
       "headSha": "01f2224d8958cad54ae2094b02c2ac4d99861afc",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49521871268"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1745,26 +1765,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "901253d239ff4565db845321e9f0c0a94bebc0d5",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1626,
-      "title": "docs(qa): registra recupero programmi e check-out fra operatori",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1626",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-14T12:02:15Z",
-      "mergedAt": "2026-12-14T12:02:13Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "83fd8c8f88ed8ca83fe0b6bbbff05647d8e598e4",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -11850,13 +11850,49 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_PM_NATIVE_ACCESS_MATERIALS.md",
         "evidence_note": "Tre TXT sintetici byte-identici. Ospite scarica solo l’anteprima; l’iscritto scarica il materiale di lezione dopo il prerequisito, senza cambiare assegnazioni. Alcuni percorsi negativi, cutoff e ambienti restano da verificare."
+      },
+      {
+        "id": "QA-UI-07467-PM-OVERRIDE-BOUNDARY-FULL",
+        "requirement_ids": [
+          "UI-05"
+        ],
+        "title": "UI-05: override Joomla, autorizzazioni e confine iframe cross-origin",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-15",
+        "build": {
+          "version": "0.74.67-dev",
+          "artifact_url": null,
+          "pr": 1703,
+          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_PM_OVERRIDES_PREFLIGHT.md",
+        "evidence_note": "Stessa aula nativa e override: contenitore 671→544 px, stessa origine del provider, controllo e nome accessibile. Consenso non concesso senza iframe; ACL Special restituisce 403 anche con override. Collegata conservazione dopo upgrade."
+      },
+      {
+        "id": "QA-AUT-07467-PM-PREFLIGHT-CONSULTATION",
+        "requirement_ids": [
+          "AUT-03"
+        ],
+        "title": "Preflight: giorno zero, documento mancante e consultazione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-15",
+        "build": {
+          "version": "0.74.67-dev",
+          "artifact_url": null,
+          "pr": 1703,
+          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_PM_OVERRIDES_PREFLIGHT.md",
+        "evidence_note": "Bloccata pubblicazione senza obbligatorie e con unica obbligatoria al giorno 1; documento mancante nominato dalla validazione finale. Consultazione pubblicabile e senza tracking dopo rimozione dipendenza: il mancato avviso iniziale è #1736."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.67-dev",
-    "createdAt": "2026-12-15T14:56:13Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49567696872/artifacts/16894507371"
+    "createdAt": "2026-12-15T15:09:47Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49570669636/artifacts/16895423763"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
