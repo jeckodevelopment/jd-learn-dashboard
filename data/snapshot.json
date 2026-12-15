@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-15T11:49:10.220624+00:00",
+  "generatedAt": "2026-12-15T12:00:44.752136+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "6f58173e5fd019e66a2536c9482080a595259866",
+  "sourceCommit": "733f665f36435d666b970c0e59e6fc67280ceb3a",
   "progress": 100.0,
   "developmentProgress": 100.0,
-  "manualAcceptanceProgress": 70.94,
+  "manualAcceptanceProgress": 71.37,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 166,
-    "requirements_not_run": 68,
+    "requirements_with_recorded_result": 167,
+    "requirements_not_run": 67,
     "requirements_partial": 80,
-    "requirements_passed": 86,
+    "requirements_passed": 87,
     "requirements_failed": 0,
-    "coverage_percent": 70.94,
-    "fully_accepted_percent": 36.75
+    "coverage_percent": 71.37,
+    "fully_accepted_percent": 37.18
   },
   "macroareas": [
     {
@@ -91,7 +91,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 1,
       "manual_acceptance_coverage_percent": 88.24,
-      "manual_fully_accepted_percent": 52.94,
+      "manual_fully_accepted_percent": 58.82,
       "missing_criteria": 0,
       "unverifiable_criteria": 1,
       "unassessed_criteria": 0
@@ -154,7 +154,7 @@
       "software_missing_criteria": 0,
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 8,
-      "manual_acceptance_coverage_percent": 73.33,
+      "manual_acceptance_coverage_percent": 80.0,
       "manual_fully_accepted_percent": 20.0,
       "missing_criteria": 5,
       "unverifiable_criteria": 3,
@@ -165,12 +165,52 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 0,
-    "issuesOpen": 9,
+    "prOpen": 1,
+    "issuesOpen": 10,
     "p0": 0,
     "p1": 0
   },
   "prs": [
+    {
+      "number": 1727,
+      "title": "docs(qa): esiti modelli IT/EN e configurazione sicura",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1727",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-15T12:00:37Z",
+      "mergedAt": null,
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "b0dfde90e8c50f037f53da23d2284d916d41e1ea",
+      "ci": {
+        "status": "queued",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49535087004"
+      }
+    },
+    {
+      "number": 1725,
+      "title": "docs(qa): accettazione CERT-08 e verifiche ripristino/320 px",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1725",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-15T12:00:18Z",
+      "mergedAt": "2026-12-15T12:00:16Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "fa0d14abed8d0e5f921723a41f98cd23e6a3cfa3",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49533608950"
+      }
+    },
     {
       "number": 1722,
       "title": "docs(qa): accettazione CORE-05 dopo reinstallazione e upgrade nativi",
@@ -386,9 +426,9 @@
       "milestone": "1.0.0",
       "headSha": "606ce121c88c86f9210767ac15975f7405d49c50",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49505062693"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1750,29 +1790,21 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1616,
-      "title": "docs(qa): registra prove sui modelli e sulle preferenze email",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1616",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-14T08:47:05Z",
-      "mergedAt": "2026-12-14T08:47:03Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "9903b2e94b76b9c7ee1c19f7e24e597e6bb78968",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1726,
+      "title": "Course editor: missing Learning content access reference is displayed as Public",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1726",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-15T11:54:49Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1724,
       "title": "Italian course update email uses “percorso” in the default subject",
@@ -11479,13 +11511,70 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_NATIVE_REINSTALL_AND_LOCALE.md",
         "evidence_note": "Cassiopeia: quiz Passed con icona decorativa/focus da tastiera; aula 345 px, 0% durante richiesta, 100% dopo conferma e azione rimossa. Non include revoca reale o tutti gli stati di errore."
+      },
+      {
+        "id": "QA-UI-07467-NARROW-320-TEACHER-OVERFLOW",
+        "requirement_ids": [
+          "UI-27",
+          "JOO-02"
+        ],
+        "title": "Viewport reale 320 CSS px: overflow dello switcher in Edit profile",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-15",
+        "build": {
+          "version": "0.74.67-dev",
+          "artifact_url": null,
+          "pr": 1703,
+          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_NARROW_AND_COLD_RESTORE.md",
+        "evidence_note": "18 viste/layout in due template con titolo lungo. Cassiopeia senza overflow stabile; tema indipendente: solo editor docente 319 px contro client 305 px, focus 3 px funzionante. #1723; nessun esito su zoom o WCAG."
+      },
+      {
+        "id": "QA-DOC-07467-POPULATED-UPGRADE-COLD-RESTORE",
+        "requirement_ids": [
+          "DOC-04",
+          "JOO-03",
+          "CERT-08"
+        ],
+        "title": "Inventario Joomla e upgrade seguito da cold restore di clone popolato",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-15",
+        "build": {
+          "version": "0.74.67-dev",
+          "artifact_url": null,
+          "pr": 1703,
+          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_NARROW_AND_COLD_RESTORE.md",
+        "evidence_note": "13 voci installate, inventario coerente. Clone locale .52→.67 con 16 iscrizioni, 15 progressi, 3 tentativi, 12 attestati/documenti e 2 PDF invariati; dopo ripristino fisico riscontro identico di file/config/DB. Nessun allegato didattico nel clone, niente SMTP o export Privacy."
+      },
+      {
+        "id": "QA-CERT-07467-LIFECYCLE-COLD-RESTORE-ROTATION-FULL",
+        "requirement_ids": [
+          "CERT-08"
+        ],
+        "title": "AC-47: recupero, backup a freddo e rotazione con logo storico",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-15",
+        "build": {
+          "version": "0.74.67-dev",
+          "artifact_url": null,
+          "pr": 1703,
+          "commit": "3aed6a3cfa9524e987c478e601bdd0c70b7bca10"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.67_2026-12-15_CERTIFICATE_LIFECYCLE.md",
+        "evidence_note": "PDF recuperato, rigenerazioni Scheduler selettiva e completa 1/1 con audit e seriale/snapshot invariati, storage certificates dedicato. Upgrade .52→.67 e ripristino freddo conservano dati e PDF; su clone .67 la rotazione in memoria recupera il PDF byte-identico con solo logo storico. Nessuna email o pretesa di collaudo del provider hosting."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.67-dev",
-    "createdAt": "2026-12-15T11:46:07Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49531462701/artifacts/16877425236"
+    "createdAt": "2026-12-15T11:59:53Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49533608950/artifacts/16876483230"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

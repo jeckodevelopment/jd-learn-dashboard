@@ -2391,10 +2391,10 @@
     "area": "CERT",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "302;304;473;477;490;563;565;566;1218;1221;1223;1228;1232;1233;1234;1237;1235;1236;1551",
     "todo": "Nessuno: 7/7 criteri implemented.",
-    "tests": "Recupero di PDF assente e rigenerazione completa via CLI locale preservano gli snapshot e la storia, con ripetizione idempotente. Restano il collaudo di backup/ripristino sul sito candidato, cambio secret, ACL/CSRF e risorse storiche negli ambienti di destinazione.",
+    "tests": "Nessuna per AC-47 nel perimetro funzionale CERT-08. Procedure specifiche del provider di backup/storage e rotazione generale non attestati.",
     "criteria": "Lifecycle affidabile: upgrade non elimina attestati; rigenerazione del PDF, se necessaria per problemi tecnici, non muta codice o dati certificati; audit minimo ed error handling con protezione dei dati. Definire e collaudare backup/ripristino."
   },
   {
@@ -2556,10 +2556,10 @@
     "area": "DOC",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "901;1350",
     "todo": "Nessuno per i quattro criteri implementativi.",
-    "tests": "DOC-04: su Joomla di prova verificare installazione e upgrade, integrazioni native configurate e ripristino coerente. Registrare build, ambiente ed esito.",
+    "tests": "Inventario, upgrade popolato e ripristino a freddo di database, file, configurazione e PDF verificati; restano allegati didattici, export/rimozione Privacy, SMTP e integrazioni non osservate end-to-end.",
     "criteria": "Riferimento tecnico su struttura pacchetto, servizi, plugin, database, upgrade, scheduler e troubleshooting, con procedure verificabili."
   },
   {
@@ -2955,7 +2955,7 @@
     "manual": "Parziale",
     "prs": "1322",
     "todo": "Nessuno nel perimetro software approvato del candidato; CI richiesta prima del merge.",
-    "tests": "Cinque viste Cassiopeia misurate a 390 px e parte della navigazione da tastiera. Restano altri layout, zoom, contrasto, testo lungo, lingua, viewport e lettori di schermo.",
+    "tests": "Matrice a 320 px su 18 layout per template, titolo lungo e focus provati. #1723: overflow dello switcher nel tema indipendente. Restano correzione e ricollaudo, zoom 200%, lettori di schermo e altre configurazioni esterne.",
     "criteria": "Responsive, accessibilità e regressioni. Layout adattivi al contenitore e viewport stretti senza overflow; contenuti lunghi e stati minimi. Focus, tastiera, semantica, contrasto e stati non affidati al solo colore. Compatibilità Cassiopeia, template indipendente, override e stile essenziale. Gate automatici di regressione UI e fixture per 17 viste e layout alternativo; manuale distinto."
   }
 ]
