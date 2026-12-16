@@ -1006,7 +1006,7 @@
     "state": "Completata",
     "scope": "Misto",
     "manual": "Parziale",
-    "prs": "202;1040;1041;1043;1071;1246;1249;1548;1585",
+    "prs": "202;1040;1041;1043;1071;1246;1249;1548;1585;1827",
     "todo": "Nessuno nel perimetro core delle quattro routine; notifiche e code avanzate differite restano fase 2.",
     "tests": "Scadenza quiz con risposta salvata, ripetizione, pulizia conservativa e warning duplicati, recupero PDF puntuale; task di prova ripristinati. Restano guasti e retry su storage reali, cron, ruoli ridotti e SMTP.",
     "criteria": "Criteri baseline applicabili ai flussi core definiti in RELEASE_SCOPE_MATRIX.md."
@@ -1072,7 +1072,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Superata",
-    "prs": "68;94;120;202;346;390;407;421;429;445;449;452;457;493;494;496;498;508;510;512;514;516;518;520;524;526;528;1283;1689;1694;1759",
+    "prs": "68;94;120;202;346;390;407;421;429;445;449;452;457;493;494;496;498;508;510;512;514;516;518;520;524;526;528;1283;1689;1694;1759;1827",
     "todo": "Nessuno nel perimetro approvato 1.0.0.",
     "tests": "Nessuna per AC-33 nel perimetro del componente: 4 schede, istanze Menu distinte, 2 template, 7 viste Atum. Markup nativo passkey da doppio Login e audit WCAG restano distinti.",
     "criteria": "Unicità e riuso.  Gli ID sono unici nell'intero documento HTML; niente ID duplicati per le schede di un elenco. Per indirizzare singoli record usare ID composti da contesto, entità e identificativo stabile, ad esempio `jlms-catalog-course-42`; le istanze di moduli Joomla includono il proprio module ID e non riutilizzano gli ID della vista principale. Per una stessa tipologia usare classi comuni. Nessun ID derivato da titolo, traduzione o posizione nell'elenco"
@@ -2414,7 +2414,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Parziale",
-    "prs": "288;349;350;354;355;356;357;358;373;375;1291;1759",
+    "prs": "288;349;350;354;355;356;357;358;373;375;1291;1759;1827",
     "todo": "Nessuno nel perimetro software; candidato da validare in CI.",
     "tests": "Verificati 34 form e 102 parti native IT/EN senza invii. Restano difetto terminologico #1724, persistenza delle personalizzazioni nella matrice completa e resa SMTP reale.",
     "criteria": "Usare esclusivamente modelli email nativi Joomla, HTML/testo/oggetto, traduzioni e variabili; preservare i modelli personalizzati negli upgrade."
@@ -2435,8 +2435,8 @@
     "area": "MAIL",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
-    "prs": "397;399;401;486;1121;1291",
+    "manual": "Parziale",
+    "prs": "397;399;401;486;1121;1291;1827",
     "todo": "Nessuno nel perimetro software; candidato da validare in CI.",
     "tests": "Verificare rilascio assoluto/relativo, preferenze globali/locale, destinatari e ACL correnti, salvataggi ordinari, migrazioni cosmetiche e significative, Scheduler ripetuto e carico/SMTP reali.",
     "criteria": "Notificare facoltativamente agli iscritti interessati nuove lezioni o modifiche didattiche significative, mai un salvataggio editoriale ordinario."

@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-16T18:51:32.842847+00:00",
+  "generatedAt": "2026-12-16T19:17:57.699215+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "b0dac0dbd0a041e13cd9e6be532f92978256e308",
+  "sourceCommit": "e05ed8a712cea7b36d0ba3f1321b7e09628882f1",
   "progress": 100.0,
   "developmentProgress": 100.0,
-  "manualAcceptanceProgress": 81.2,
+  "manualAcceptanceProgress": 81.62,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 190,
-    "requirements_not_run": 44,
-    "requirements_partial": 75,
+    "requirements_with_recorded_result": 191,
+    "requirements_not_run": 43,
+    "requirements_partial": 76,
     "requirements_passed": 115,
     "requirements_failed": 0,
-    "coverage_percent": 81.2,
+    "coverage_percent": 81.62,
     "fully_accepted_percent": 49.15
   },
   "macroareas": [
@@ -106,7 +106,7 @@
       "software_missing_criteria": 0,
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
-      "manual_acceptance_coverage_percent": 53.85,
+      "manual_acceptance_coverage_percent": 61.54,
       "manual_fully_accepted_percent": 7.69,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
@@ -165,30 +165,70 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 1,
+    "prOpen": 2,
     "issuesOpen": 16,
     "p0": 0,
     "p1": 5
   },
   "prs": [
     {
-      "number": 1827,
-      "title": "fix(jlms): corregge programma, anteprima email e limite del recupero PDF",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1827",
+      "number": 1829,
+      "title": "fix(jlms): usa la lingua del sito per i nuovi attestati dei corsi Tutte",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1829",
       "status": "open",
       "draft": true,
-      "updated": "2026-12-16T18:51:20Z",
+      "updated": "2026-12-16T19:17:50Z",
       "mergedAt": null,
       "labels": [
         "bug",
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "0213de9deb9b5e2b0daa261f68290970fc8486c0",
+      "headSha": "59ba8202f46e2d0c43cc565118825d08e90497dd",
       "ci": {
-        "status": "in_progress",
+        "status": "completed",
+        "conclusion": "failure",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49881211986"
+      }
+    },
+    {
+      "number": 1828,
+      "title": "fix(jlms): mantiene l’aula consultabile senza nuovo progresso dopo la scadenza",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1828",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-16T19:17:50Z",
+      "mergedAt": null,
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "1ead728777bcb41f690ccff3e6c4dd08918d0c56",
+      "ci": {
+        "status": "queued",
         "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49876984833"
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49882568766"
+      }
+    },
+    {
+      "number": 1827,
+      "title": "fix(jlms): corregge programma, anteprima email e limite del recupero PDF",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1827",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-16T19:17:38Z",
+      "mergedAt": "2026-12-16T19:17:33Z",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "25f017ff391351ce543998a9775740fe1d512f20",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49880577027"
       }
     },
     {
@@ -346,9 +386,9 @@
       "milestone": "1.0.0",
       "headSha": "777e80b787b443a36df788009bc4b40f4594bc12",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49851673107"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -366,9 +406,9 @@
       "milestone": "1.0.0",
       "headSha": "6169104e7f5037446bdfa9da0954b1be3ce304c7",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49849549971"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -386,9 +426,9 @@
       "milestone": "1.0.0",
       "headSha": "0d9e02138fff3327d0980a53c65a4570d240bfff",
       "ci": {
-        "status": "completed",
-        "conclusion": "cancelled",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49847139622"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1763,26 +1803,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "3a32a1c6ecc4ba00cb17aa1f699cf800c30d7ad2",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1712,
-      "title": "docs(qa): accetta il contratto provider e registra checkout e titoli corso",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1712",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-15T09:51:11Z",
-      "mergedAt": "2026-12-15T09:51:08Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "4b5b4248bedd706f082ea817aba09ad1e5b28b5d",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -15894,13 +15914,86 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_EVENING_PUBLICATION_AND_EDITORS.md#qa-07469-evening-dashboard-login-locale",
         "evidence_note": "Ospite e logout in en-GB/it-IT: errore 401 localizzato e nessun dato; accesso autenticato alla propria dashboard. CFG-03 non accettato integralmente."
+      },
+      {
+        "id": "QA-07469-EVENING-ADMIN-COUNTS",
+        "requirement_ids": [
+          "UI-02"
+        ],
+        "title": "Conteggi amministrativi al singolare e al plurale",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-16",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": null,
+          "pr": 1827,
+          "commit": "3232fd6ee05ab8ab6be0775b26c98af74ac7c41e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_EVENING_ADMIN_RETENTION.md#qa-07469-evening-admin-counts",
+        "evidence_note": "Nel badge del modulo e in Course publication: 1 module · 1 lesson, 2 modules · 5 lessons; in italiano 1 modulo · 1 lezione, 2 moduli · 5 lezioni. Rilevati anche badge 2/3 lezioni al plurale. Non verifica tutte le viste UI-02."
+      },
+      {
+        "id": "QA-07469-EVENING-ANNOUNCEMENT-SITE-ROUTE",
+        "requirement_ids": [
+          "MAIL-03"
+        ],
+        "title": "Anteprima annuncio: collegamento al frontend",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-16",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": null,
+          "pr": 1827,
+          "commit": "3232fd6ee05ab8ab6be0775b26c98af74ac7c41e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_EVENING_ADMIN_RETENTION.md#qa-07469-evening-announcement-site-route",
+        "evidence_note": "Su corso sintetico con accesso Public, HTML “Discover the course” e testo semplice mostrano lo stesso indirizzo frontend. Verificata apertura del corso con voce catalogo, senza SEF e con voce Course details dedicata. Zero destinatari confermati; invio non provato. Ripristinati SEF, livello Registered e voce sintetica ritirata."
+      },
+      {
+        "id": "QA-07469-EVENING-COURSE-UPDATE-TEMPLATE-TITLE",
+        "requirement_ids": [
+          "MAIL-01"
+        ],
+        "title": "Titolo italiano del modello aggiornamento corso",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-16",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": null,
+          "pr": 1827,
+          "commit": "3232fd6ee05ab8ab6be0775b26c98af74ac7c41e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_EVENING_ADMIN_RETENTION.md#qa-07469-evening-course-update-template-title",
+        "evidence_note": "Nel modello com_jlms.course.updated la lista e l’editor mostrano “Aggiornamento significativo del corso”. L’oggetto “Aggiornamento del corso: {COURSE_TITLE}” e i segnaposto restano invariati. Nessun salvataggio del modello; lingua amministratore riportata al valore predefinito."
+      },
+      {
+        "id": "QA-07469-EVENING-CERTIFICATE-SCHEDULER-FORM",
+        "requirement_ids": [
+          "CORE-19",
+          "PERF-08"
+        ],
+        "title": "Il form di recupero PDF offre il limite effettivo",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-16",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": null,
+          "pr": 1827,
+          "commit": "3232fd6ee05ab8ab6be0775b26c98af74ac7c41e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_EVENING_ADMIN_RETENTION.md#qa-07469-evening-certificate-scheduler-form",
+        "evidence_note": "Il nuovo form di recupero attestati passa da default 100, max 100 a default 5, intervallo 1–5. Il task di scadenza quiz mantiene 1–100 e default 100. Nessun task creato o eseguito per questa prova; non è una prova di carico."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-16T18:47:05Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49874597860/artifacts/17035114013"
+    "createdAt": "2026-12-16T19:15:02Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49880577027/artifacts/17038078434"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
