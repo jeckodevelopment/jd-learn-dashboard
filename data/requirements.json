@@ -1192,10 +1192,10 @@
     "area": "PERF",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "93;190;1358",
     "todo": "Nessuno per la baseline; configurazione reale e misurazioni restano collaudo.",
-    "tests": "AC-38: Joomla e reverse proxy/CDN effettivi con due utenti, un ospite, mutazioni editoriali, nuova versione e revoca.",
+    "tests": "Cache conservativa Joomla: titolo pubblico aggiornato e dati personali distinti per due utenti. Restano cache di pagina o proxy/CDN effettivi, variazioni di lingua e revoca sotto cache condivisa (AC-38).",
     "criteria": "Cache e autorizzazioni.  Cache dei metadati non personali con invalidazione su modifica/pubblicazione. Risultati, risposte, token e stato personale non entrano in cache pubbliche né nelle pagine HTML condivise. Quando una vista dipende da lingua o livelli di accesso, le chiavi o l'esclusione dalla cache devono rispecchiarlo. Nessuna ottimizzazione può prolungare silenziosamente un'autorizzazione revocata. Cache condivisa opzionale secondo infrastruttura; il prodotto non deve richiedere un servizio esterno proprietario per funzionare"
   },
   {

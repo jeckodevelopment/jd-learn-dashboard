@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-16T14:40:56.571534+00:00",
+  "generatedAt": "2026-12-16T14:50:46.470239+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "55cc6f9b7875a6a5b5b5ee161abedcefc77fe50c",
+  "sourceCommit": "b5731ff3d532a837342291319e6f6bab8b81eae1",
   "progress": 100,
   "developmentProgress": 100,
-  "manualAcceptanceProgress": 78.21,
+  "manualAcceptanceProgress": 78.63,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 183,
-    "requirements_not_run": 51,
-    "requirements_partial": 72,
+    "requirements_with_recorded_result": 184,
+    "requirements_not_run": 50,
+    "requirements_partial": 73,
     "requirements_passed": 111,
     "requirements_failed": 0,
-    "coverage_percent": 78.21,
+    "coverage_percent": 78.63,
     "fully_accepted_percent": 47.44
   },
   "macroareas": [
@@ -138,7 +138,7 @@
       "software_missing_criteria": 0,
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
-      "manual_acceptance_coverage_percent": 43.14,
+      "manual_acceptance_coverage_percent": 45.1,
       "manual_fully_accepted_percent": 21.57,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
@@ -171,6 +171,26 @@
     "p1": 5
   },
   "prs": [
+    {
+      "number": 1801,
+      "title": "docs(qa): registra cache conservativa, migrazione e Scheduler",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1801",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-16T14:50:16Z",
+      "mergedAt": "2026-12-16T14:50:13Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "5fc15d642ee647aab79e920a3482a6052918d603",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49822680576"
+      }
+    },
     {
       "number": 1799,
       "title": "docs(qa): registra completamento percorso, ripristino e diagnosi CI",
@@ -426,9 +446,9 @@
       "milestone": "1.0.0",
       "headSha": "98b4a6052c9f82c71ce8b7c80d3b244034d94569",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49780724063"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1743,26 +1763,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "8319df2350165aa76dd037e60292c30e30e8bde7",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1690,
-      "title": "fix(materials): non offrire anteprime senza consegna PHP",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1690",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-14T23:36:50Z",
-      "mergedAt": "2026-12-14T23:36:48Z",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "4723bf5cb95234b355f1c30ae28dbfdac5aee79d",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -14651,13 +14651,91 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_AFTERNOON_PATHWAY_COMPLETION_CI.md",
         "evidence_note": "Wrapper nativo stesso sito, larghezza interna verificata. Catalogo, area personale e aula; a 360 anche quiz e ritorno. Cassiopeia Extended su area personale/aula a 360. Nessun overflow stabile; non prova dispositivo, zoom o screen reader."
+      },
+      {
+        "id": "QA-07469-AFTERNOON-CONSERVATIVE-CACHE",
+        "requirement_ids": [
+          "PERF-06",
+          "CORE-21"
+        ],
+        "title": "Cache conservativa Joomla: invalidazione dei metadati e identità separate",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-16",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49662192830/artifacts/16936918431",
+          "pr": 1759,
+          "commit": "ffbd1b7acdd56e63debcb0d90d67f76b5a6fbad3"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_AFTERNOON_CACHE_MIGRATION_SCHEDULER.md",
+        "evidence_note": "Catalogo ospite mostra subito titolo salvato e ripristinato. Due utenti nello stesso browser: 100% e 1 PDF per il titolare, 0% e nessun PDF per l’altra utenza. Cache originale OFF ripristinata; non provati proxy/CDN e cache di pagina."
+      },
+      {
+        "id": "QA-07469-AFTERNOON-MATERIAL-CLEANUP-SCHEDULER",
+        "requirement_ids": [
+          "CORE-19",
+          "DOC-07"
+        ],
+        "title": "Task Joomla pulizia materiali eseguito una volta e disabilitato",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-16",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49662192830/artifacts/16936918431",
+          "pr": 1759,
+          "commit": "ffbd1b7acdd56e63debcb0d90d67f76b5a6fbad3"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_AFTERNOON_CACHE_MIGRATION_SCHEDULER.md",
+        "evidence_note": "Task manuale ID 6 dalla lista nativa: Completed, Last Exit Code 0, Times Executed 1, nessuna successiva esecuzione. Restituito Disabled; non è una prova dello scanner o dei conteggi di file eliminati."
+      },
+      {
+        "id": "QA-07469-AFTERNOON-MIGRATION-HISTORY-AND-PDF",
+        "requirement_ids": [
+          "AUT-04",
+          "LCM-05",
+          "EDGE-11",
+          "CERT-04"
+        ],
+        "title": "Pubblicazione V2, migrazione esplicita, crediti e attestato storico",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-16",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49662192830/artifacts/16936918431",
+          "pr": 1759,
+          "commit": "ffbd1b7acdd56e63debcb0d90d67f76b5a6fbad3"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_AFTERNOON_CACHE_MIGRATION_SCHEDULER.md",
+        "evidence_note": "Prima della migrazione V1 attiva; dopo, V1 Migrated/100% e V2 0% senza equivalenze riepilogate o 50% con una equivalenza confermata. PDF originale invariato; corso non migrato nell’altro elemento del percorso."
+      },
+      {
+        "id": "QA-07469-AFTERNOON-MIGRATION-STALE-PREVIEW",
+        "requirement_ids": [
+          "AUT-04",
+          "LCM-05"
+        ],
+        "title": "Anteprima migrazione da aggiornare dopo variazione di un’equivalenza",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-16",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49662192830/artifacts/16936918431",
+          "pr": 1759,
+          "commit": "ffbd1b7acdd56e63debcb0d90d67f76b5a6fbad3"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_AFTERNOON_CACHE_MIGRATION_SCHEDULER.md",
+        "evidence_note": "Issue #1800: il selettore cambia ma rimane confermabile l’anteprima precedente. Nessuna perdita dello storico; con Refresh preview il credito previsto passa correttamente."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-16T14:40:04Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49820766103/artifacts/17012366213"
+    "createdAt": "2026-12-16T14:49:59Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49822680576/artifacts/17012907670"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
