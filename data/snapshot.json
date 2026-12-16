@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-16T22:36:50.225181+00:00",
+  "generatedAt": "2026-12-16T23:41:15.624414+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "917a148ea578b64b5227c61ed302e8e036addafd",
+  "sourceCommit": "fdb33277a37be244f11828e87fc4a568362000a2",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.48,
@@ -165,12 +165,149 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 0,
-    "issuesOpen": 9,
+    "prOpen": 5,
+    "issuesOpen": 8,
     "p0": 0,
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1839,
+      "title": "Impedisce la ricollocazione senza riferimenti diretti",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1839",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-12-16T23:31:45Z",
+      "mergedAt": null,
+      "labels": [
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "ffc6f1038c91208cd2a84fbd94446d3c5eab8ab8",
+      "ci": {
+        "status": "completed",
+        "conclusion": "failure",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49932408022"
+      }
+    },
+    {
+      "number": 1842,
+      "title": "Richiedi di aggiornare l’anteprima della migrazione dopo una modifica",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1842",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-16T23:31:44Z",
+      "mergedAt": null,
+      "labels": [
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "ebb14ba7e7d14e2319de3cc4b5b909c0833a9d2c",
+      "ci": {
+        "status": "completed",
+        "conclusion": "failure",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49932406104"
+      }
+    },
+    {
+      "number": 1843,
+      "title": "Chiarisci ricerca docente e disponibilità del provider video",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1843",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-16T23:31:43Z",
+      "mergedAt": null,
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "fa1124ac4086a37ead23ac7f6b0966890a77fd41",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49932402437"
+      }
+    },
+    {
+      "number": 1840,
+      "title": "Allinea i comandi del corso ai permessi della copia di lavoro",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1840",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-12-16T23:31:43Z",
+      "mergedAt": null,
+      "labels": [
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "5de824b2844943e342bbb08cbeeb3288f6a1e93e",
+      "ci": {
+        "status": "completed",
+        "conclusion": "failure",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49932399934"
+      }
+    },
+    {
+      "number": 1844,
+      "title": "Segnala le lezioni testuali incomplete prima della pubblicazione",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1844",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-12-16T23:30:43Z",
+      "mergedAt": null,
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "7fd11073aa1a79833de281fc77ec0c5a851b7923",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49932225653"
+      }
+    },
+    {
+      "number": 1841,
+      "title": "Chiarisce l’iscrizione sospesa nella scheda del corso",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1841",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-16T23:40:53Z",
+      "mergedAt": "2026-12-16T23:40:50Z",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "a3ef0824779085767be7d69507056ff0f0904352",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49932149291"
+      }
+    },
+    {
+      "number": 1834,
+      "title": "Accetta MAT-08, EDGE-11 ed EDGE-01 e registra i ricollaudi Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1834",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-16T23:37:35Z",
+      "mergedAt": "2026-12-16T21:55:27Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "d97d641f29966322d1648a2bc73e575cfac1bcad",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49912998746"
+      }
+    },
     {
       "number": 1837,
       "title": "Mantieni il form quando un allegato supera il limite applicativo",
@@ -188,26 +325,6 @@
         "status": "completed",
         "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49920153290"
-      }
-    },
-    {
-      "number": 1834,
-      "title": "Accetta MAT-08, EDGE-11 ed EDGE-01 e registra i ricollaudi Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1834",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-16T22:28:23Z",
-      "mergedAt": "2026-12-16T21:55:27Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "d97d641f29966322d1648a2bc73e575cfac1bcad",
-      "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49912998746"
       }
     },
     {
@@ -263,9 +380,9 @@
       "milestone": "1.0.0",
       "headSha": "354e32e55c0aac1c106ce79cc4e06627d104c215",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49891323894"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -283,9 +400,9 @@
       "milestone": "1.0.0",
       "headSha": "e0a0779a4acac987eb84b1ff7c90577cc6253d1b",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49889083821"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -303,9 +420,9 @@
       "milestone": "1.0.0",
       "headSha": "bf4e0257cd4286bc9c2d04664ad6c11ed68c95ee",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49886910010"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1745,26 +1862,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1725,
-      "title": "docs(qa): accettazione CERT-08 e verifiche ripristino/320 px",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1725",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-15T12:00:18Z",
-      "mergedAt": "2026-12-15T12:00:16Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "fa0d14abed8d0e5f921723a41f98cd23e6a3cfa3",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1838,18 +1935,6 @@
         "P2"
       ],
       "updated": "2026-12-16T13:20:15Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1773,
-      "title": "Course presentation: clarify course access when the learner’s enrolment is suspended",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1773",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-16T13:19:32Z",
       "milestone": "1.0.0"
     },
     {
@@ -16312,8 +16397,8 @@
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-16T22:32:53Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49920153290/artifacts/17056472309"
+    "createdAt": "2026-12-16T23:39:38Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49932225653/artifacts/17060093647"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
