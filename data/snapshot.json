@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-16T15:00:24.049962+00:00",
+  "generatedAt": "2026-12-16T15:20:02.252587+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "57ab724d57e5cdf8832a69a199a3286a1542d999",
+  "sourceCommit": "eb60e64aea77ece04f3037874699a647531824e5",
   "progress": 100,
   "developmentProgress": 100,
   "manualAcceptanceProgress": 78.63,
   "manualAcceptance": {
     "requirements_with_recorded_result": 184,
     "requirements_not_run": 50,
-    "requirements_partial": 73,
-    "requirements_passed": 111,
+    "requirements_partial": 72,
+    "requirements_passed": 112,
     "requirements_failed": 0,
     "coverage_percent": 78.63,
-    "fully_accepted_percent": 47.44
+    "fully_accepted_percent": 47.86
   },
   "macroareas": [
     {
@@ -27,7 +27,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 100,
-      "manual_fully_accepted_percent": 79.07,
+      "manual_fully_accepted_percent": 81.4,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 14,
+    "issuesOpen": 16,
     "p0": 0,
-    "p1": 5
+    "p1": 6
   },
   "prs": [
+    {
+      "number": 1803,
+      "title": "docs(qa): completa il collaudo UI-08 dei componenti visuali",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1803",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-16T15:19:34Z",
+      "mergedAt": "2026-12-16T15:19:32Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "05dc83ff49f696d3610f9edfbf92d0f246de8ff4",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49829172296"
+      }
+    },
     {
       "number": 1802,
       "title": "docs(qa): registra prerequisiti, rifiuto iscrizione e ritratto Contatti",
@@ -426,9 +446,9 @@
       "milestone": "1.0.0",
       "headSha": "76fe1580720ce4540c84dcb0489a3480a8862acb",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49785382511"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1748,29 +1768,33 @@
         "conclusion": null,
         "url": null
       }
+    }
+  ],
+  "issues": [
+    {
+      "number": 1805,
+      "title": "I miei corsi: la sola fine di pubblicazione nasconde Avvia/Riprendi anche con aula ancora fruibile",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1805",
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-16T15:18:24Z",
+      "milestone": "1.0.0"
     },
     {
-      "number": 1692,
-      "title": "fix(preferences): separa titolo browser e intestazione Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1692",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-14T23:53:06Z",
-      "mergedAt": "2026-12-14T23:53:02Z",
+      "number": 1804,
+      "title": "Editor video: selettore vuoto e azionabile quando non è attivo alcun provider",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1804",
+      "priority": "P2",
       "labels": [
         "bug",
         "P2"
       ],
-      "milestone": "1.0.0",
-      "headSha": "c5f7dfe218e1fa2c46a5e7c3428363366db8bcc3",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    }
-  ],
-  "issues": [
+      "updated": "2026-12-16T15:09:45Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1800,
       "title": "Migrazione: una modifica alle equivalenze lascia confermabile l’anteprima precedente",
@@ -14810,13 +14834,70 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_AFTERNOON_PREREQUISITES_ADMISSIONS_CONTACT.md",
         "evidence_note": "Foto nativa 225 px per ospite in corso e profilo con contatto pubblico; assente dopo ritiro del contatto, profilo e relativo link restano. Nessun indirizzo, contatto mailto o ruolo/posizione Contatti reso nel profilo."
+      },
+      {
+        "id": "QA-UI-07469-AFTERNOON-UI08-AC135-FULL",
+        "requirement_ids": [
+          "UI-08"
+        ],
+        "title": "Accettazione UI-08: token, primitive, stati e override AC-135",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-16",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49662192830/artifacts/16936918431",
+          "pr": 1759,
+          "commit": "ffbd1b7acdd56e63debcb0d90d67f76b5a6fbad3"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_AFTERNOON_UI08_ACCEPTANCE.md",
+        "evidence_note": "Cassiopeia e tema figlio con token a 360/768/1280; distinzione globale/per vista, focus, contrasto 14,45:1 e 11,12:1, controlli Joomla invariati. Verificati stati, filtri, ritratto, esito quiz, player montato, revoca accesso e aggiornamento server con essential.css. #1777 rimane distinto in UI-25."
+      },
+      {
+        "id": "QA-07469-AFTERNOON-THEMED-QUIZ-AUTOSAVE",
+        "requirement_ids": [
+          "SCR-06",
+          "UI-11"
+        ],
+        "title": "Quiz: autosalvataggio reale, annullamento conferma e consegna singola",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-16",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49662192830/artifacts/16936918431",
+          "pr": 1759,
+          "commit": "ffbd1b7acdd56e63debcb0d90d67f76b5a6fbad3"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_AFTERNOON_UI08_ACCEPTANCE.md",
+        "evidence_note": "Risposta da tastiera salvata senza premere Salva; ricaricando resta selezionata. Annullata prima conferma, poi effettuata consegna 1/1 con un tentativo. Revoca normale nega accesso, riattivazione rende visibile il risultato invariato."
+      },
+      {
+        "id": "QA-07469-AFTERNOON-THEMED-PLAYER-FALLBACK",
+        "requirement_ids": [
+          "JOO-02",
+          "UI-27",
+          "PVD-02"
+        ],
+        "title": "Player adattivo e stile essenziale preservati dalla personalizzazione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-16",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49662192830/artifacts/16936918431",
+          "pr": 1759,
+          "commit": "ffbd1b7acdd56e63debcb0d90d67f76b5a6fbad3"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_AFTERNOON_UI08_ACCEPTANCE.md",
+        "evidence_note": "Con policy Blocked: nessun iframe, trascrizione da tastiera. Con consent policy di prova Show player: iframe Vimeo e script montati, larghezza 313 px a viewport 360, 0% invariato. Ripristinati Blocked e plugin Off. Nessuna attestazione di playback."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-16T14:57:31Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49824813638/artifacts/17012904550"
+    "createdAt": "2026-12-16T15:17:53Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49829168911/artifacts/17015980786"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
