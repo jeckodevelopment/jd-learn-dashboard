@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-16T22:22:20.411926+00:00",
+  "generatedAt": "2026-12-16T22:36:50.225181+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "af5d5e928e86c5425f906c395c922e49ad3fc78b",
+  "sourceCommit": "917a148ea578b64b5227c61ed302e8e036addafd",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.48,
@@ -165,8 +165,8 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 1,
-    "issuesOpen": 10,
+    "prOpen": 0,
+    "issuesOpen": 9,
     "p0": 0,
     "p1": 1
   },
@@ -175,19 +175,39 @@
       "number": 1837,
       "title": "Mantieni il form quando un allegato supera il limite applicativo",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1837",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-16T21:41:22Z",
-      "mergedAt": null,
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-16T22:36:28Z",
+      "mergedAt": "2026-12-16T22:36:26Z",
       "labels": [
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "ce6fffda40e037a9acff266bd6a03ebbec746ce4",
+      "headSha": "1dab10feb6b1dae0f87d8f352ee0722325222f83",
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49911859145"
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49920153290"
+      }
+    },
+    {
+      "number": 1834,
+      "title": "Accetta MAT-08, EDGE-11 ed EDGE-01 e registra i ricollaudi Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1834",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-16T22:28:23Z",
+      "mergedAt": "2026-12-16T21:55:27Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "d97d641f29966322d1648a2bc73e575cfac1bcad",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49912998746"
       }
     },
     {
@@ -207,26 +227,6 @@
         "status": "completed",
         "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49917051727"
-      }
-    },
-    {
-      "number": 1834,
-      "title": "Accetta MAT-08, EDGE-11 ed EDGE-01 e registra i ricollaudi Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1834",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-16T22:10:21Z",
-      "mergedAt": "2026-12-16T21:55:27Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "d97d641f29966322d1648a2bc73e575cfac1bcad",
-      "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49912998746"
       }
     },
     {
@@ -323,9 +323,9 @@
       "milestone": "1.0.0",
       "headSha": "ed3bdd3215e4e2e693dd72bcb61c55a1426706ff",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49884362574"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1765,26 +1765,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1722,
-      "title": "docs(qa): accettazione CORE-05 dopo reinstallazione e upgrade nativi",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1722",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-15T11:48:50Z",
-      "mergedAt": "2026-12-15T11:48:48Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "fb835f83d65d6a814cb5e34cc72fe6accd0dae4e",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1834,18 +1814,6 @@
         "P2"
       ],
       "updated": "2026-12-16T21:17:58Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1812,
-      "title": "Materiali: un file sopra il limite configurato lascia il programma con una pagina Joomla 413",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1812",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-16T21:17:48Z",
       "milestone": "1.0.0"
     },
     {
@@ -16344,8 +16312,8 @@
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-16T22:15:43Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49917051727/artifacts/17054722181"
+    "createdAt": "2026-12-16T22:32:53Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49920153290/artifacts/17056472309"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
