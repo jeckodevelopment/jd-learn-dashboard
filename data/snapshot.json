@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-16T14:31:45.810749+00:00",
+  "generatedAt": "2026-12-16T14:40:56.571534+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "cdae02d9b94fe09f81e88b2e304d873f48019b50",
+  "sourceCommit": "55cc6f9b7875a6a5b5b5ee161abedcefc77fe50c",
   "progress": 100,
   "developmentProgress": 100,
-  "manualAcceptanceProgress": 77.78,
+  "manualAcceptanceProgress": 78.21,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 182,
-    "requirements_not_run": 52,
-    "requirements_partial": 71,
+    "requirements_with_recorded_result": 183,
+    "requirements_not_run": 51,
+    "requirements_partial": 72,
     "requirements_passed": 111,
     "requirements_failed": 0,
-    "coverage_percent": 77.78,
+    "coverage_percent": 78.21,
     "fully_accepted_percent": 47.44
   },
   "macroareas": [
@@ -154,7 +154,7 @@
       "software_missing_criteria": 0,
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 8,
-      "manual_acceptance_coverage_percent": 93.33,
+      "manual_acceptance_coverage_percent": 100,
       "manual_fully_accepted_percent": 26.67,
       "missing_criteria": 5,
       "unverifiable_criteria": 3,
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 13,
+    "issuesOpen": 14,
     "p0": 0,
     "p1": 5
   },
   "prs": [
+    {
+      "number": 1799,
+      "title": "docs(qa): registra completamento percorso, ripristino e diagnosi CI",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1799",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-16T14:40:33Z",
+      "mergedAt": "2026-12-16T14:40:31Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "cefa68824b2f72d4934a1c8ac4ba6e92f5554b57",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49820766103"
+      }
+    },
     {
       "number": 1798,
       "title": "docs(qa): registra stile essenziale, lingua e diagnostica Joomla",
@@ -426,9 +446,9 @@
       "milestone": "1.0.0",
       "headSha": "68d669139171fd9e8a35e1db5fb224a04860c6fd",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49778437898"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1748,29 +1768,21 @@
         "conclusion": null,
         "url": null
       }
-    },
+    }
+  ],
+  "issues": [
     {
-      "number": 1689,
-      "title": "fix(admin): nomina la griglia permessi del corso",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1689",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-14T23:28:26Z",
-      "mergedAt": "2026-12-14T23:28:22Z",
+      "number": 1800,
+      "title": "Migrazione: una modifica alle equivalenze lascia confermabile l’anteprima precedente",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1800",
+      "priority": "P2",
       "labels": [
         "bug",
         "P2"
       ],
-      "milestone": "1.0.0",
-      "headSha": "69953b88b2a9711e824e1e9a201a7afe831bec92",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    }
-  ],
-  "issues": [
+      "updated": "2026-12-16T14:38:12Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1796,
       "title": "Save and open curriculum is offered to a delegated editor but cannot prepare the published course’s draft",
@@ -14560,13 +14572,92 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_AFTERNOON_ESSENTIAL_LOCALE.md",
         "evidence_note": "Tre pannelli inizialmente chiusi; aperti separatamente da tastiera due pannelli informativi e recupero massivo rimasto chiuso. Quiz task disabilitato con ultimo exit code 0; dispatch disabilitato e mai eseguito."
+      },
+      {
+        "id": "QA-07469-AFTERNOON-PATHWAY-FULL-PROGRESS",
+        "requirement_ids": [
+          "SCR-04",
+          "PRO-03",
+          "LCM-05"
+        ],
+        "title": "Percorso al 100%, sospensione, riattivazione e identità distinte",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-16",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49662192830/artifacts/16936918431",
+          "pr": 1759,
+          "commit": "ffbd1b7acdd56e63debcb0d90d67f76b5a6fbad3"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_AFTERNOON_PATHWAY_COMPLETION_CI.md",
+        "evidence_note": "50→75→100% dopo le due lezioni dell’edizione V2, senza importare la V3; il secondo discente ha 0%. Sospensione di un’iscrizione completata: aggregato 50%; riattivazione 100%, stessa edizione."
+      },
+      {
+        "id": "QA-07469-AFTERNOON-PATHWAY-EDITORIAL-HISTORY",
+        "requirement_ids": [
+          "CORE-16",
+          "EDGE-11",
+          "LCM-05",
+          "CERT-04"
+        ],
+        "title": "Ripristino editoriale del percorso completato senza modificare il PDF del corso",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-16",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49662192830/artifacts/16936918431",
+          "pr": 1759,
+          "commit": "ffbd1b7acdd56e63debcb0d90d67f76b5a6fbad3"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_AFTERNOON_PATHWAY_COMPLETION_CI.md",
+        "evidence_note": "Ripristinati titolo e ordine originali da Versions; percorso Published a 100%. L’unico attestato storico di corso ha lo stesso codice e PDF byte-identico."
+      },
+      {
+        "id": "QA-07469-AFTERNOON-DOC09-CI-DIAGNOSIS",
+        "requirement_ids": [
+          "DOC-09"
+        ],
+        "title": "Diagnosi di run CI annullato, fallito e con job saltati",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-16",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49662192830/artifacts/16936918431",
+          "pr": 1759,
+          "commit": "ffbd1b7acdd56e63debcb0d90d67f76b5a6fbad3"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_AFTERNOON_PATHWAY_COMPLETION_CI.md",
+        "evidence_note": "Osservati gli stati reali e i primi errori utili della PR #1798; ripristinate le intestazioni del verbale e la serializzazione canonica CSV. Almeno una prova eseguita; restano SMTP, provider e storage."
+      },
+      {
+        "id": "QA-07469-AFTERNOON-JOOMLA-IFRAME-VIEWPORT",
+        "requirement_ids": [
+          "UI-08",
+          "UI-27",
+          "JOO-02"
+        ],
+        "title": "Larghezze 360/768/1280 del documento Joomla e navigazione da tastiera",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-16",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49662192830/artifacts/16936918431",
+          "pr": 1759,
+          "commit": "ffbd1b7acdd56e63debcb0d90d67f76b5a6fbad3"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_AFTERNOON_PATHWAY_COMPLETION_CI.md",
+        "evidence_note": "Wrapper nativo stesso sito, larghezza interna verificata. Catalogo, area personale e aula; a 360 anche quiz e ritorno. Cassiopeia Extended su area personale/aula a 360. Nessun overflow stabile; non prova dispositivo, zoom o screen reader."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-16T14:30:16Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49818899205/artifacts/17010112865"
+    "createdAt": "2026-12-16T14:40:04Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49820766103/artifacts/17012366213"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
