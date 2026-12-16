@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-16T14:17:48.361807+00:00",
+  "generatedAt": "2026-12-16T14:31:45.810749+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "143dc4215406c6de0eeae28287ddd39e1321ef75",
+  "sourceCommit": "cdae02d9b94fe09f81e88b2e304d873f48019b50",
   "progress": 100,
   "developmentProgress": 100,
   "manualAcceptanceProgress": 77.78,
@@ -171,6 +171,26 @@
     "p1": 5
   },
   "prs": [
+    {
+      "number": 1798,
+      "title": "docs(qa): registra stile essenziale, lingua e diagnostica Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1798",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-16T14:31:16Z",
+      "mergedAt": "2026-12-16T14:31:13Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "84f930ba20cb85672b42e842bcc77fea15203a5f",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49818899375"
+      }
+    },
     {
       "number": 1797,
       "title": "docs(qa): record delegated author and course availability scenarios",
@@ -426,9 +446,9 @@
       "milestone": "1.0.0",
       "headSha": "57f109d9bf7af0f7bf3e1251e78499f29a312bc5",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49776733868"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1743,26 +1763,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "69953b88b2a9711e824e1e9a201a7afe831bec92",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1687,
-      "title": "docs(qa): registra quattro accettazioni Joomla 0.74.52",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1687",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-14T23:00:03Z",
-      "mergedAt": "2026-12-14T23:00:02Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "1580b70437bd92f729f6869abc6b9a5505dda573",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -14504,13 +14504,69 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_AFTERNOON_AUTHOR_AVAILABILITY.md",
         "evidence_note": "Conferma obbligatoria e cronologia; chiudi/apri nuove iscrizioni senza interrompere gli iscritti; sospendi/riprendi mantenendo stato, versione e campo. Nessun quiz in corso né notifiche."
+      },
+      {
+        "id": "QA-07469-AFTERNOON-ESSENTIAL-CLASSROOM",
+        "requirement_ids": [
+          "JOO-02",
+          "UI-08"
+        ],
+        "title": "Opt-out grafico verificato con tema figlio Joomla",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-16",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49662192830/artifacts/16936918431",
+          "pr": 1759,
+          "commit": "ffbd1b7acdd56e63debcb0d90d67f76b5a6fbad3"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_AFTERNOON_ESSENTIAL_LOCALE.md",
+        "evidence_note": "Aula con solo essential.css: curriculum apre/chiude da tastiera, focus solid 2px e progresso 0%; link al quiz, tentativo scaduto, ritorno in aula. Stile originale ripristinato."
+      },
+      {
+        "id": "QA-07469-AFTERNOON-NATIVE-LANGUAGE-OVERRIDES",
+        "requirement_ids": [
+          "CORE-06"
+        ],
+        "title": "Override nativi en-GB e it-IT e fallback sulla stessa area personale",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-16",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49662192830/artifacts/16936918431",
+          "pr": 1759,
+          "commit": "ffbd1b7acdd56e63debcb0d90d67f76b5a6fbad3"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_AFTERNOON_ESSENTIAL_LOCALE.md",
+        "evidence_note": "Due valori distinti per la stessa costante sono resi ciascuno nella lingua attiva. Eliminati i soli override di prova e ripristinato en-GB."
+      },
+      {
+        "id": "QA-07469-AFTERNOON-DIAGNOSTIC-KEYBOARD",
+        "requirement_ids": [
+          "DOC-07",
+          "CORE-19"
+        ],
+        "title": "Diagnostica Joomla da tastiera con gestione email disabilitata",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-16",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49662192830/artifacts/16936918431",
+          "pr": 1759,
+          "commit": "ffbd1b7acdd56e63debcb0d90d67f76b5a6fbad3"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_AFTERNOON_ESSENTIAL_LOCALE.md",
+        "evidence_note": "Tre pannelli inizialmente chiusi; aperti separatamente da tastiera due pannelli informativi e recupero massivo rimasto chiuso. Quiz task disabilitato con ultimo exit code 0; dispatch disabilitato e mai eseguito."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-16T14:16:05Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49815486536/artifacts/17010026633"
+    "createdAt": "2026-12-16T14:30:16Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49818899205/artifacts/17010112865"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
