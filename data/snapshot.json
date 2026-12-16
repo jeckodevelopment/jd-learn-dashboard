@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-16T14:06:47.891542+00:00",
+  "generatedAt": "2026-12-16T14:17:48.361807+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "993e99713bd95f18650b802610d9291798572e3f",
+  "sourceCommit": "143dc4215406c6de0eeae28287ddd39e1321ef75",
   "progress": 100,
   "developmentProgress": 100,
   "manualAcceptanceProgress": 77.78,
@@ -171,6 +171,26 @@
     "p1": 5
   },
   "prs": [
+    {
+      "number": 1797,
+      "title": "docs(qa): record delegated author and course availability scenarios",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1797",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-16T14:17:25Z",
+      "mergedAt": "2026-12-16T14:17:23Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "89562e0429c47e92aa04810bb7e1736d9a08dee8",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49815486536"
+      }
+    },
     {
       "number": 1795,
       "title": "docs(qa): record pathway, native fields and scheduler retests",
@@ -426,9 +446,9 @@
       "milestone": "1.0.0",
       "headSha": "211d4f5cd8f7049697103e916bd0ff936ea13197",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49774792327"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1743,26 +1763,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "1580b70437bd92f729f6869abc6b9a5505dda573",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1686,
-      "title": "docs(qa): registra l’accettazione Joomla PRI-01",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1686",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-14T22:49:33Z",
-      "mergedAt": "2026-12-14T22:49:30Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "9cc10da478b6958e3e9730163ba2ff00d3449fe1",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -14445,13 +14445,72 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_AFTERNOON_PATHWAY_FIELDS_SCHEDULER.md",
         "evidence_note": "Task di sola scadenza conclude due volte con codice 0; al rientro un tentativo Expired 1/1 e corso 0%, nessun invio/accodamento. Cron e task email esclusi."
+      },
+      {
+        "id": "QA-07469-AFTERNOON-DELEGATED-PROVIDER-REFERENCE",
+        "requirement_ids": [
+          "ACL-DET-02",
+          "DOC-07"
+        ],
+        "title": "Autore delegato senza configurazione dei provider, con bozza e diagnostica",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-16",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49662192830/artifacts/16936918431",
+          "pr": 1759,
+          "commit": "ffbd1b7acdd56e63debcb0d90d67f76b5a6fbad3"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_AFTERNOON_AUTHOR_AVAILABILITY.md",
+        "evidence_note": "Riferimento sintetico inesistente confinato alle opzioni autorizzate; autore crea sorgente Vimeo senza credenziali, diagnostica e preview non lo mostrano. Log nativo sintetico campionato; niente segreti reali, rotazione o cache."
+      },
+      {
+        "id": "QA-07469-AFTERNOON-AUTHOR-PUBLISHED-DRAFT-SHORTCUT",
+        "requirement_ids": [
+          "AUT-01",
+          "CORE-20",
+          "SCR-13"
+        ],
+        "title": "Comando salvare e aprire programma non disponibile per l'autore di corso pubblicato",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-16",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49662192830/artifacts/16936918431",
+          "pr": 1759,
+          "commit": "ffbd1b7acdd56e63debcb0d90d67f76b5a6fbad3"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_AFTERNOON_AUTHOR_AVAILABILITY.md",
+        "evidence_note": "#1796: bottone offerto nell'editor, salva il corso ma non prepara programma; nelle normali viste del programma non è offerto Modifica programma. La bozza nuova è modificabile."
+      },
+      {
+        "id": "QA-07469-AFTERNOON-SEPARATE-AVAILABILITY",
+        "requirement_ids": [
+          "EDGE-09",
+          "SCR-15",
+          "SCR-16"
+        ],
+        "title": "Chiusura iscrizioni distinta da sospensione dell’erogazione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-16",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49662192830/artifacts/16936918431",
+          "pr": 1759,
+          "commit": "ffbd1b7acdd56e63debcb0d90d67f76b5a6fbad3"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_AFTERNOON_AUTHOR_AVAILABILITY.md",
+        "evidence_note": "Conferma obbligatoria e cronologia; chiudi/apri nuove iscrizioni senza interrompere gli iscritti; sospendi/riprendi mantenendo stato, versione e campo. Nessun quiz in corso né notifiche."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-16T14:04:38Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49813656574/artifacts/17008211065"
+    "createdAt": "2026-12-16T14:16:05Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49815486536/artifacts/17010026633"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
