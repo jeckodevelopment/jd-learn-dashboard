@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-16T13:45:02.269323+00:00",
+  "generatedAt": "2026-12-16T13:56:06.142096+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "8e4f2bf8ff0645a67a59846fa7fa24b36483411c",
+  "sourceCommit": "65b01d39f31067b422557280b3e86fdc6678e5b8",
   "progress": 100,
   "developmentProgress": 100,
-  "manualAcceptanceProgress": 77.35,
+  "manualAcceptanceProgress": 77.78,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 181,
-    "requirements_not_run": 53,
-    "requirements_partial": 70,
+    "requirements_with_recorded_result": 182,
+    "requirements_not_run": 52,
+    "requirements_partial": 71,
     "requirements_passed": 111,
     "requirements_failed": 0,
-    "coverage_percent": 77.35,
+    "coverage_percent": 77.78,
     "fully_accepted_percent": 47.44
   },
   "macroareas": [
@@ -154,7 +154,7 @@
       "software_missing_criteria": 0,
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 8,
-      "manual_acceptance_coverage_percent": 86.67,
+      "manual_acceptance_coverage_percent": 93.33,
       "manual_fully_accepted_percent": 26.67,
       "missing_criteria": 5,
       "unverifiable_criteria": 3,
@@ -171,6 +171,26 @@
     "p1": 5
   },
   "prs": [
+    {
+      "number": 1794,
+      "title": "docs(qa): verify installed manuals and author-learner walkthrough",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1794",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-16T13:55:43Z",
+      "mergedAt": "2026-12-16T13:55:39Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "17519e60307191c151066676b8d386e0102a302a",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49811157613"
+      }
+    },
     {
       "number": 1792,
       "title": "docs(qa): record graded quiz, suspension and Vimeo policy retests",
@@ -1743,26 +1763,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "0a0c8962207d3aff0e31eae585c5cf1f9095ad67",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1684,
-      "title": "docs(qa): registra l’accettazione Joomla LIFE-02",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1684",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-14T22:31:26Z",
-      "mergedAt": "2026-12-14T22:31:24Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "fe330640a7a46e80a711d9d4c176edee1bfd6060",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -14233,13 +14233,153 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_AFTERNOON_QUIZ_VIDEO.md",
         "evidence_note": "Policy bloccata rifiuta V3; con policy temporanea iframe inizializzato ma Play non riproduce. Trascrizione locale visibile. Dopo ripristino zero iframe, 0%; risultato positivo solo per policy, nessun credito e trascrizione."
+      },
+      {
+        "id": "QA-07469-AFTERNOON-58-ADMIN-HELP",
+        "requirement_ids": [
+          "DOC-02",
+          "DOC-08",
+          "CFG-04"
+        ],
+        "title": "Guide amministrative installate in italiano e inglese",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-16",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49662192830/artifacts/16936918431",
+          "pr": 1759,
+          "commit": "ffbd1b7acdd56e63debcb0d90d67f76b5a6fbad3"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_AFTERNOON_MANUALS_UPDATE.md",
+        "evidence_note": "Verificati 58 file e collegamenti ai capitoli, 39 ancore per indice, apertura contestuale da tastiera. Restano revisione indipendente, gate e ruoli non provati."
+      },
+      {
+        "id": "QA-07469-AFTERNOON-CONDITIONAL-DESCRIPTIONS",
+        "requirement_ids": [
+          "DOC-06",
+          "AUT-01"
+        ],
+        "title": "Campi condizionali e recupero dei valori fino a Cancel",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-16",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49662192830/artifacts/16936918431",
+          "pr": 1759,
+          "commit": "ffbd1b7acdd56e63debcb0d90d67f76b5a6fbad3"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_AFTERNOON_MANUALS_UPDATE.md",
+        "evidence_note": "Video/audio/testo conserva titolo e corpo non salvati. Campione di descrizioni associate; selettore provider disabilitato senza descrizione associata, nessuna prova con lettore di schermo."
+      },
+      {
+        "id": "QA-07469-AFTERNOON-DOC03-D1-D2",
+        "requirement_ids": [
+          "DOC-03",
+          "CORE-04",
+          "AUT-01"
+        ],
+        "title": "Manuale docente: profilo proprio e flusso editoriale delegato",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-16",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49662192830/artifacts/16936918431",
+          "pr": 1759,
+          "commit": "ffbd1b7acdd56e63debcb0d90d67f76b5a6fbad3"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_AFTERNOON_MANUALS_UPDATE.md",
+        "evidence_note": "D1 positivo da proprietario e altro Registered. D2 dalla bozza a V1 con deleghe previste, prepara V2 senza alterare l'aula; ruolo del discente invariato dopo l'approvazione."
+      },
+      {
+        "id": "QA-07469-AFTERNOON-DOC03-S1-S2-DESKTOP",
+        "requirement_ids": [
+          "DOC-03",
+          "UI-15",
+          "CERT-02",
+          "CERT-05",
+          "UI-11"
+        ],
+        "title": "Manuale discente: anteprima, attesa, Resume e PDF del titolare",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-16",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49662192830/artifacts/16936918431",
+          "pr": 1759,
+          "commit": "ffbd1b7acdd56e63debcb0d90d67f76b5a6fbad3"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_AFTERNOON_MANUALS_UPDATE.md",
+        "evidence_note": "S1 e parte operativa S2 percorsi da UI; PDF sintetico isolato e verificato; desktop IT/EN. Non equivalente a test indipendente non sviluppatore o V1 mobile."
+      },
+      {
+        "id": "QA-07469-AFTERNOON-IT-MAIL-OPEN-ISSUES",
+        "requirement_ids": [
+          "MAIL-01",
+          "MAIL-11"
+        ],
+        "title": "Anteprima e modello italiano: due problemi di testo e destinazione",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-16",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49662192830/artifacts/16936918431",
+          "pr": 1759,
+          "commit": "ffbd1b7acdd56e63debcb0d90d67f76b5a6fbad3"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_AFTERNOON_MANUALS_UPDATE.md",
+        "evidence_note": "Riconfermati #1761 e #1766. Errore solo nel link al backend e nel titolo del modello; soggetto corso corretto e nessun invio. Non prova SMTP."
+      },
+      {
+        "id": "QA-07469-AFTERNOON-NATIVE-UPDATE-SITE",
+        "requirement_ids": [
+          "JOO-01",
+          "CORE-22",
+          "REL-03",
+          "DOC-10"
+        ],
+        "title": "Sito aggiornamenti nativo registrato, feed non apribile",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-16",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49662192830/artifacts/16936918431",
+          "pr": 1759,
+          "commit": "ffbd1b7acdd56e63debcb0d90d67f76b5a6fbad3"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_AFTERNOON_MANUALS_UPDATE.md",
+        "evidence_note": "Sito attivo e associato al pacchetto 0.74.69, ma Joomla mostra Could not open update site (#1575). Nessuna convalida di changelog disponibile o aggiornamento."
+      },
+      {
+        "id": "QA-07469-AFTERNOON-SEF-LOGOUT-TWO-DESTINATIONS",
+        "requirement_ids": [
+          "CFG-03",
+          "CORE-02"
+        ],
+        "title": "Logout nativo SEF con destinazione pubblica o riservata",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-16",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49662192830/artifacts/16936918431",
+          "pr": 1759,
+          "commit": "ffbd1b7acdd56e63debcb0d90d67f76b5a6fbad3"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_AFTERNOON_MANUALS_UPDATE.md",
+        "evidence_note": "Logout dall'aula torna alla scheda se pubblica e alla Home se Special; sessione frontend conclusa. Configurazione originale ripristinata."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-16T13:41:54Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49809123850/artifacts/17007075493"
+    "createdAt": "2026-12-16T13:52:01Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49811157613/artifacts/17006204099"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
