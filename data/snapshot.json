@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-16T19:17:57.699215+00:00",
+  "generatedAt": "2026-12-16T19:35:09.855290+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "e05ed8a712cea7b36d0ba3f1321b7e09628882f1",
+  "sourceCommit": "7fdc5435043a7e4af2965eedd7387c30bc93c77e",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 81.62,
@@ -165,50 +165,90 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 2,
-    "issuesOpen": 16,
+    "prOpen": 3,
+    "issuesOpen": 12,
     "p0": 0,
-    "p1": 5
+    "p1": 2
   },
   "prs": [
+    {
+      "number": 1830,
+      "title": "Collaudo CORE-16: storico editoriale e aggiornamento Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1830",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-16T19:34:59Z",
+      "mergedAt": null,
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "208a43b445b14bda9e68a8c2b86c27a01045afc0",
+      "ci": {
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49886028000"
+      }
+    },
     {
       "number": 1829,
       "title": "fix(jlms): usa la lingua del sito per i nuovi attestati dei corsi Tutte",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1829",
       "status": "open",
       "draft": true,
-      "updated": "2026-12-16T19:17:50Z",
+      "updated": "2026-12-16T19:34:59Z",
       "mergedAt": null,
       "labels": [
         "bug",
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "59ba8202f46e2d0c43cc565118825d08e90497dd",
+      "headSha": "bf4e0257cd4286bc9c2d04664ad6c11ed68c95ee",
       "ci": {
-        "status": "completed",
-        "conclusion": "failure",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49881211986"
+        "status": "queued",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49886143395"
+      }
+    },
+    {
+      "number": 1831,
+      "title": "Apri tempo aggiuntivo e revisione del quiz dal programma pubblicato",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1831",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-16T19:34:27Z",
+      "mergedAt": null,
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "6d9cea03b493b34eade3002e0f8a87ec7eb34fca",
+      "ci": {
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49886036880"
       }
     },
     {
       "number": 1828,
       "title": "fix(jlms): mantiene l’aula consultabile senza nuovo progresso dopo la scadenza",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1828",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-16T19:17:50Z",
-      "mergedAt": null,
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-16T19:34:47Z",
+      "mergedAt": "2026-12-16T19:34:44Z",
       "labels": [
         "bug",
         "P1"
       ],
       "milestone": "1.0.0",
-      "headSha": "1ead728777bcb41f690ccff3e6c4dd08918d0c56",
+      "headSha": "ed3bdd3215e4e2e693dd72bcb61c55a1426706ff",
       "ci": {
-        "status": "queued",
-        "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49882568766"
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49884362574"
       }
     },
     {
@@ -306,9 +346,9 @@
       "milestone": "1.0.0",
       "headSha": "0c07d16260925ccb533fe0e3de74d5c3f0bb0299",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49864088285"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -326,9 +366,9 @@
       "milestone": "1.0.0",
       "headSha": "7e2c078190123356c3d8c9c39efeb531d3c8f610",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49862012609"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -346,9 +386,9 @@
       "milestone": "1.0.0",
       "headSha": "a582c4c1f951c89b32843a21c0a66f811b46ad6b",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49859251862"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -366,9 +406,9 @@
       "milestone": "1.0.0",
       "headSha": "496b23cc430d38894dea62839a5f5055f578e7ed",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49855769288"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1788,26 +1828,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1713,
-      "title": "docs: record Joomla audio recovery and published curriculum history",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1713",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-15T10:05:38Z",
-      "mergedAt": "2026-12-15T10:05:36Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "3a32a1c6ecc4ba00cb17aa1f699cf800c30d7ad2",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1836,18 +1856,6 @@
       "milestone": "1.0.0"
     },
     {
-      "number": 1818,
-      "title": "Scheduler: il recupero attestati propone 100 documenti quando il limite dichiarato è 5",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1818",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-16T17:09:24Z",
-      "milestone": null
-    },
-    {
       "number": 1815,
       "title": "Attestati PDF: chiarire e localizzare la lingua dei corsi impostati su Tutte",
       "url": "https://github.com/jeckodevelopment/jd_learn/issues/1815",
@@ -1869,30 +1877,6 @@
         "P2"
       ],
       "updated": "2026-12-16T16:41:48Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1761,
-      "title": "Anteprima annuncio: il link al corso apre l’amministrazione invece del frontend",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1761",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-16T16:01:26Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1760,
-      "title": "Programma didattico backend: singolare errato per un modulo o una lezione",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1760",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-16T15:57:43Z",
       "milestone": "1.0.0"
     },
     {
@@ -1977,18 +1961,6 @@
         "P2"
       ],
       "updated": "2026-12-16T13:19:23Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1766,
-      "title": "Mail Templates: il titolo italiano dell’aggiornamento corso dice ancora «percorso»",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1766",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-16T13:19:10Z",
       "milestone": "1.0.0"
     },
     {
@@ -15987,13 +15959,32 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_EVENING_ADMIN_RETENTION.md#qa-07469-evening-certificate-scheduler-form",
         "evidence_note": "Il nuovo form di recupero attestati passa da default 100, max 100 a default 5, intervallo 1–5. Il task di scadenza quiz mantiene 1–100 e default 100. Nessun task creato o eseguito per questa prova; non è una prova di carico."
+      },
+      {
+        "id": "QA-07469-EVENING-CLASSROOM-REVIEW",
+        "requirement_ids": [
+          "UI-11",
+          "SCR-06"
+        ],
+        "title": "Aula dopo la fine didattica, navigazione e feedback di salvataggio",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-16",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": null,
+          "pr": 1828,
+          "commit": "761eebb75c510f13636905a89c513865d43d2613"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_EVENING_CLASSROOM_REVIEW.md#qa-07469-evening-classroom-review",
+        "evidence_note": "Aula storica leggibile, 100% già acquisito, facoltativa ancora in corso, nessun nuovo credito; la sola fine promozionale non causa il blocco. Programma a 360/768/1280, Invio, sticky e fallback senza script. Errore persistente con trasporto bloccato nella sola fixture; ricarica normale recupera. Non attesta provider/CMP o rete fisica."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-16T19:15:02Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49880577027/artifacts/17038078434"
+    "createdAt": "2026-12-16T19:34:17Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49884362574/artifacts/17041356317"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

@@ -1391,7 +1391,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Superata",
-    "prs": "132;187;190;1061;1062;1383;1384;1385;1553;1825",
+    "prs": "132;187;190;1061;1062;1383;1384;1385;1553;1825;1828",
     "todo": "Nessuno nel perimetro software SCR-06: la soglia video predefinita e l’eccezione manuale esplicita sono implementate e coperte da test Joomla. Collaudo manuale/provider reale resta separato.",
     "tests": "Nessuna per i sette criteri 1.0.0: aula con lezione mista, prerequisito e link, soglia e modalità video, ripresa prima/dopo scadenza, sospensione/riattivazione. CMP, provider, offline e gate accessibilità sono separati.",
     "criteria": "Aula.  Indice moduli/lezioni, titolo, contenuto, materiali, avanzamento, precedente/successiva e indicatore salvataggio. Aprire una lezione non la completa; per testi/documenti/audio, pulsante Segna come completata. Per video richiesti il pulsante non sostituisce la soglia, salvo scelta editoriale esplicita di regola manuale. In sequenziale, clic su attività bloccata mostra prerequisito e link all'attività da completare. La ripresa preferisce l'ultima attività iniziata ancora disponibile, altrimenti la prima obbligatoria non completata; nessun reindirizzamento a contenuto revocato"
@@ -2777,9 +2777,9 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Parziale",
-    "prs": "1316;1522;1691;1696",
+    "prs": "1316;1522;1691;1696;1828",
     "todo": "Nessuno nel perimetro software approvato del candidato; CI richiesta prima del merge.",
-    "tests": "AC-138: testo, quiz, documento, audio, programma, navigazione ed esiti persistiti verificati in parte. Restano video, altri materiali, accessi o lezioni bloccate e riscontri di errore. #1656 ricollaudata: comando assente su lezione già completata in Review. Completato il percorso da browser e verificati programma, indice tastiera, navigazione, salvataggio quiz, video e 100% in My Courses. #1754 per la percentuale senza ricarica; perimetro complessivo parziale. #1786: completamento di lezione facoltativa ancora persistito dopo fine didattica dalla vista storica; accettazione integrale in attesa.",
+    "tests": "Ricollaudato #1786: la lezione manuale rimane leggibile senza nuovo progresso dopo la fine didattica; navigazione, fallback senza script e riscontro persistente provati. Restano tracciamento provider/CMP in consultazione storica, interruzione reale della rete e varianti di accessibilità non osservate (AC-138).",
     "criteria": "Aula didattica. Intestazione compatta e progresso didattico distinto dal playback. Contenuto sinistro e programma destro sticky richiudibile, mobile inizialmente chiuso. Modulo corrente aperto, stati e navigazione manuale autorizzata. Contenuto multimediale/testuale/quiz e materiali con accessi esistenti. Feedback salvataggio reale, errori persistenti e hook preservati."
   },
   {
