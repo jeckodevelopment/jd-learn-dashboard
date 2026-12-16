@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-16T19:46:49.613044+00:00",
+  "generatedAt": "2026-12-16T19:58:21.062611+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "c0c5fca2e28e5876b29920c57b830be971bc7c1c",
+  "sourceCommit": "17fabbd811a7544e0cbdce09fd41a3067cb754db",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 81.62,
   "manualAcceptance": {
     "requirements_with_recorded_result": 191,
     "requirements_not_run": 43,
-    "requirements_partial": 76,
-    "requirements_passed": 115,
+    "requirements_partial": 75,
+    "requirements_passed": 116,
     "requirements_failed": 0,
     "coverage_percent": 81.62,
-    "fully_accepted_percent": 49.15
+    "fully_accepted_percent": 49.57
   },
   "macroareas": [
     {
@@ -123,7 +123,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 94.74,
-      "manual_fully_accepted_percent": 44.74,
+      "manual_fully_accepted_percent": 47.37,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -165,8 +165,8 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 2,
-    "issuesOpen": 11,
+    "prOpen": 1,
+    "issuesOpen": 10,
     "p0": 0,
     "p1": 1
   },
@@ -177,28 +177,28 @@
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1831",
       "status": "open",
       "draft": true,
-      "updated": "2026-12-16T19:46:33Z",
+      "updated": "2026-12-16T19:58:05Z",
       "mergedAt": null,
       "labels": [
         "bug",
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "3bab06041da9f0e17ea16d3d7265a1a79e5b5619",
+      "headSha": "354e32e55c0aac1c106ce79cc4e06627d104c215",
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49887612593"
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49890949312"
       }
     },
     {
       "number": 1830,
       "title": "Collaudo CORE-16: storico editoriale e aggiornamento Joomla",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1830",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-16T19:46:33Z",
-      "mergedAt": null,
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-16T19:57:56Z",
+      "mergedAt": "2026-12-16T19:57:54Z",
       "labels": [
         "documentation",
         "P2"
@@ -208,7 +208,7 @@
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49888568283"
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49889083821"
       }
     },
     {
@@ -1788,26 +1788,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1716,
-      "title": "docs: record real Joomla workflow events and bounded PDF recovery",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1716",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-15T10:34:41Z",
-      "mergedAt": "2026-12-15T10:34:38Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "7e4512650f2b19f26caa5c8efc5d55fafcb9da2a",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1833,18 +1813,6 @@
         "P1"
       ],
       "updated": "2026-12-16T17:26:14Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1815,
-      "title": "Attestati PDF: chiarire e localizzare la lingua dei corsi impostati su Tutte",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1815",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-16T16:47:31Z",
       "milestone": "1.0.0"
     },
     {
@@ -15965,13 +15933,31 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_EVENING_CERTIFICATE_LOCALE.md#qa-07469-evening-certificate-default-locale",
         "evidence_note": "Corso All: due emissioni native distinte in EN/IT secondo il default Joomla del sito. Nuovo PDF italiano immutato al ripristino EN; PDF storico identico tra build. Nessun test SMTP."
+      },
+      {
+        "id": "QA-07469-EVENING-EDITORIAL-HISTORY-FULL",
+        "requirement_ids": [
+          "CORE-16"
+        ],
+        "title": "Storico editoriale, blocchi concorrenti e aggiornamento Joomla",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-16",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49880577027/artifacts/17038078434",
+          "pr": 1827,
+          "commit": "25f017ff391351ce543998a9775740fe1d512f20"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_EVENING_EDITORIAL_UPGRADE.md#qa-07469-evening-editorial-history-full",
+        "evidence_note": "Confronto nativo docente, restore dei dati e dei campi, checkout tra due editor e recupero programma in bozza senza mutare V2/iscrizioni. Corso e percorso già verificati su Joomla. Clone 0.74.67→0.74.69: dati e hash identici, discente vecchio 100% e nuovo 0% dopo iscrizione esplicita, gruppi e coda invariati."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-16T19:45:55Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49886910010/artifacts/17040808892"
+    "createdAt": "2026-12-16T19:57:28Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49889083821/artifacts/17042876554"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

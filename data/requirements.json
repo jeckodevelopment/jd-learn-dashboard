@@ -972,10 +972,10 @@
     "area": "CORE",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "183;192;1083;1084;1091;1102;1103;1113;1162;1590;1606;1759;1826",
     "todo": "Nessuno; il requisito è coperto da implementazione e regressioni automatiche per corsi, docenti e percorsi.",
-    "tests": "Ricollaudato #1776 in entrambe le direzioni. Conservazione di relazioni, revisioni, campo e snapshot verificata tra due build 0.74.69-dev; resta migrazione con diversa versione di schema e matrice completa dei ruoli (AC-125).",
+    "tests": "Nessuna nel perimetro CORE-16 1.0.0; l’accettazione non comprende tutte le configurazioni ACL di CORE-04/10 né le migrazioni da ogni schema storico.",
     "criteria": "Content History e blocco modifica;  Storico editoriale Joomla su corsi, profili docente e altre entità editoriali supportate, con confronto e ripristino autorizzati e check-in/check-out contro sovrascritture concorrenti. Un corso pubblicato rimane modificabile con i normali comandi. Il ripristino editoriale conserva stato, versione didattica attiva, iscrizioni e risultati; il recupero di una struttura didattica differente prepara una nuova versione di lavoro, senza mutare la versione assegnata agli iscritti."
   },
   {
