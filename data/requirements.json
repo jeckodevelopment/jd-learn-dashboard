@@ -1676,10 +1676,10 @@
     "area": "EDGE",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "187;693;1264;1604",
     "todo": "Nessuno nel perimetro software candidato; subordinato a CI completa.",
-    "tests": "AC-60/61 su ruoli e livelli reali, antenati, finestre, prerequisiti e URL diretti, account bloccato e attestato. Review non più visibile nella scheda dopo la fine didattica (#1571, ricollaudo 0.74.52-dev); la prova non attesta il blocco generalizzato della consultazione storica. #1786: completamento di lezione facoltativa ancora persistito dopo fine didattica dalla vista storica; accettazione integrale in attesa.",
+    "tests": "Nessuna per la catena core EDGE-01/AC-60/61. #1786 ricollaudata anche dal comando già aperto nel verbale dell’aula storica. Restano separati proxy/cache hosting, audit dei task diretti e configurazioni di provider esterne.",
     "criteria": "Catena di accesso.  Verificare disponibilità di corso/versione, stato e accesso delle categorie applicabili, account, livello del corso, iscrizione didattica e prerequisiti. Il livello della scheda riguarda soltanto la presentazione promozionale. Le categorie limitano la visibilità secondo le proprie regole e non concedono mai accesso alle lezioni. L'implementazione deve verificare esplicitamente le categorie ascendenti: il viewing access level non va confuso con l'ereditarietà dei permessi di modifica. Una voce di menu nascosta non protegge una risorsa; un URL diretto applica gli stessi controlli del servizio. Un account Joomla bloccato non scarica attestati tramite vecchi collegamenti"
   },
   {
@@ -1786,10 +1786,10 @@
     "area": "EDGE",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "65;183;192;266;1266",
     "todo": "Nessuno nel perimetro core; collaudo Joomla e integrazioni terze separati.",
-    "tests": "AC-71/119/120/125: valore editoriale ripristinato senza variare definizione, versione o progresso; URL storico noindex/nofollow e negato a ospite o accesso revocato. Restano snapshot integrale dei campi pertinenti, tutti i ruoli e configurazioni di routing/indicizzazione effettive.",
+    "tests": "Nessuna nel perimetro EDGE-11/AC-71/119/120/125. Restano separati l’indicizzazione esterna e la matrice trasversale dei campi, ruoli e lingue di CORE-10.",
     "criteria": "Versioni e revisioni native.  Ogni iscrizione conserva una versione didattica; le revisioni editoriali sono gestite da Joomla Content History. Salvare o ripristinare titolo, presentazione e profilo docente aggiorna i dati correnti secondo ACL, senza cambiare la versione attiva o i risultati assegnati. Ripristinare una struttura con requisiti diversi prepara una nuova versione in bozza. I valori custom pertinenti alla fruizione sono acquisiti nello snapshot di pubblicazione; definizioni e campi decorativi correnti rimangono nel core. Categoria, livelli e disponibilità sono controllati correntemente, senza concedere diritti storici. Gli URL storici rimangono autorizzati e non indicizzabili autonomamente."
   },
   {
@@ -2105,10 +2105,10 @@
     "area": "MAT",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "86;202;217;219;229;465;1273;1551;1833",
     "todo": "Nessuno nel perimetro software 1.0.0; verifiche automatiche e collaudo ambientale sono distinti.",
-    "tests": "Restano scanner effettivo, sostituzione e combinazioni con altri ruoli, override CSS e ambienti storage; finestra e download del solo TXT provati. #1527 ricollaudata in 0.74.69-dev: errore contestuale e valori conservati; unico allegato creato dopo correzione.",
+    "tests": "Nessuna per AC-100 e AC-93 nel perimetro editoriale e CSS di MAT-08. Collaudo scanner operativo, altri backend di storage/hosting e UX del rifiuto #1812 sono separati.",
     "criteria": "Editor e personalizzazione.  Gestione materiali nelle schede del corso e della lezione: upload, metadati, ordine, stato, sostituzione e rimozione con i permessi pertinenti. CSS pubblico #jlms-course-materials, #jlms-lesson-resources e classi .jlms-material, __title, __meta, __action; override Joomla. Nessuna cartella pubblica come ripiego per file riservati"
   },
   {
@@ -2127,10 +2127,10 @@
     "area": "HTTP",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "93;1256;1257",
     "todo": "Nessuno riscontrato nel perimetro software dei contratti HTTP core; eventuali difetti di collaudo saranno tracciati.",
-    "tests": "Eseguire e registrare AC-104 sul sito reale secondo docs/QA_TESTBOOK.md; ruoli personalizzati, oggetti, proxy/cache e condizioni ambientali non esaustivi nella CI.",
+    "tests": "Riscontro Joomla MVC con quiz JSON e consegna raw; AC-104 trasversale, ruoli personalizzati, oggetti e proxy/cache non certificati da questo lotto.",
     "criteria": "Trasporto Joomla.  Nel rilascio 1 le azioni browser usano controller MVC site/backend del componente, con task dichiarati e formato JSON o raw. API REST per applicazioni esterne restano differite e si integreranno nei Web Services core. Il catalogo delle azioni non introduce gateway pagamento, servizi account paralleli o un cron pubblico"
   },
   {
@@ -2259,10 +2259,10 @@
     "area": "SECDEV",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "1;110;128;203;236;243;249;1345",
     "todo": "Nessuno nel perimetro software approvato. CI candidata obbligatoria; nessuna autorizzazione alla pubblicazione.",
-    "tests": "AC-117: installazione e upgrade su clone, recupero coerente DB/files/configurazione, verifica feed HTTPS e hosting, checksum e collaudo finale IMP-10. Non eseguiti.",
+    "tests": "Installazione pulita e upgrade con registro/quiz/PDF/snapshot conservati, build riproducibile e controllo file ZIP. Restano recupero coerente DB/files/configurazione, feed HTTPS sul target e gate finale AC-117/IMP-10.",
     "criteria": "Rilascio e manutenzione.  Build riproducibile, pacchetto senza segreti/file dev, checksum, changelog e aggiornamenti Joomla su HTTPS. Collaudare installazione, aggiornamenti con dati/configurazioni esistenti e recupero; ripetere le verifiche pertinenti per modifiche sensibili. Nessuna checklist viene dichiarata superata prima dell'esecuzione"
   },
   {
@@ -2834,7 +2834,7 @@
     "manual": "Parziale",
     "prs": "1317;1692",
     "todo": "Nessuno nel perimetro software approvato del candidato; CI richiesta prima del merge.",
-    "tests": "In 0.74.69-dev ricollaudati titolo browser distinto da H1 e validità del consenso da tastiera, senza invio. Restano salvataggio positivo, persistenza e viewport.",
+    "tests": "Titolo, tastiera, consenso distinto e viewport a 320/390/768 verificati. Restano salvataggio positivo e persistenza del consenso con trasporto controllato; Send Mail No.",
     "criteria": "Preferenze personali. Titolo menu e form a colonna singola con controlli accessibili. Consensi facoltativi distinti dai messaggi operativi; salvataggio esplicito. Feedback ed errori contestuali senza duplicare account o introdurre preferenze."
   },
   {

@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-16T21:45:39.559245+00:00",
+  "generatedAt": "2026-12-16T21:55:54.944415+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "cf0ed14ecc22250099dc9438af78ba6394ce7935",
+  "sourceCommit": "fb575d84ceea501a800ec4d5e6ccfd20684f9df0",
   "progress": 100.0,
   "developmentProgress": 100.0,
-  "manualAcceptanceProgress": 81.62,
+  "manualAcceptanceProgress": 82.48,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 191,
-    "requirements_not_run": 43,
-    "requirements_partial": 74,
-    "requirements_passed": 117,
+    "requirements_with_recorded_result": 193,
+    "requirements_not_run": 41,
+    "requirements_partial": 73,
+    "requirements_passed": 120,
     "requirements_failed": 0,
-    "coverage_percent": 81.62,
-    "fully_accepted_percent": 50.0
+    "coverage_percent": 82.48,
+    "fully_accepted_percent": 51.28
   },
   "macroareas": [
     {
@@ -91,7 +91,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 1,
       "manual_acceptance_coverage_percent": 94.12,
-      "manual_fully_accepted_percent": 76.47,
+      "manual_fully_accepted_percent": 82.35,
       "missing_criteria": 0,
       "unverifiable_criteria": 1,
       "unassessed_criteria": 0
@@ -138,8 +138,8 @@
       "software_missing_criteria": 0,
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
-      "manual_acceptance_coverage_percent": 49.02,
-      "manual_fully_accepted_percent": 21.57,
+      "manual_acceptance_coverage_percent": 52.94,
+      "manual_fully_accepted_percent": 25.49,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -165,32 +165,12 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 3,
+    "prOpen": 2,
     "issuesOpen": 10,
     "p0": 0,
     "p1": 1
   },
   "prs": [
-    {
-      "number": 1834,
-      "title": "Accetta MAT-08, EDGE-11 ed EDGE-01 e registra i ricollaudi Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1834",
-      "status": "open",
-      "draft": false,
-      "updated": "2026-12-16T21:45:29Z",
-      "mergedAt": null,
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "bede3e640d4d2b2dcebed8cadcc80e30dfb8b97a",
-      "ci": {
-        "status": "queued",
-        "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49912668162"
-      }
-    },
     {
       "number": 1837,
       "title": "Mantieni il form quando un allegato supera il limite applicativo",
@@ -227,6 +207,26 @@
         "status": "completed",
         "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49909452579"
+      }
+    },
+    {
+      "number": 1834,
+      "title": "Accetta MAT-08, EDGE-11 ed EDGE-01 e registra i ricollaudi Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1834",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-16T21:55:29Z",
+      "mergedAt": "2026-12-16T21:55:27Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "d97d641f29966322d1648a2bc73e575cfac1bcad",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49912998746"
       }
     },
     {
@@ -1800,26 +1800,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "9823c68c1ed46c9444f09f370762543e40918de3",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1720,
-      "title": "docs(qa): accettazione UI-03 e verifica degli override Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1720",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-15T11:23:37Z",
-      "mergedAt": "2026-12-15T11:23:35Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "2886de177b582491f5bd426b789ec3824651f0ea",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -16021,13 +16001,368 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_EVENING_PUBLISHED_QUIZ_NAVIGATION.md#qa-07469-evening-doc02-all-views",
         "evidence_note": "Aperti e confrontati dieci contesti di aiuto italiani residui pur senza eseguire azioni operative: 29/29 IT cumulativi e 29/29 EN. Verificati titolo, capitolo, percorso e condizioni; #1779 ricollaudato. Non è accettazione operativa di SMTP, backup o fornitori esterni."
+      },
+      {
+        "id": "QA-07469-LATE-MAT08-FULL",
+        "requirement_ids": [
+          "MAT-08"
+        ],
+        "title": "Materiali corso e lezione: operatività, permessi, override e aggiornamento",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-16",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": null,
+          "pr": 1833,
+          "commit": "b8fd70983f6c6ce5eaa4e332468436c2fc5a924a"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_LATE_MATERIALS_AND_TRANSPORT.md#mat-08-materiali-permessi-e-override",
+        "evidence_note": "2 generali + 1 in ciascuna di due lezioni; scope, ordine, sostituzione, stato, rimozione, permessi Manager, override nativo, storage protetto, versione e regressione download OFF/ON/OFF. Nessuna qualifica scanner o CDN."
+      },
+      {
+        "id": "QA-07469-LATE-HTTP02-MVC",
+        "requirement_ids": [
+          "HTTP-02"
+        ],
+        "title": "Trasporto Joomla MVC per iscrizione, quiz e consegna raw",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-16",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49891323894/artifacts/17042413690",
+          "pr": 1831,
+          "commit": "d4189d5b311d148957f37411de1abc596050ec02"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_LATE_MATERIALS_AND_TRANSPORT.md#trasporto-mvc-e-quiz-riscontro-parziale",
+        "evidence_note": "POST di iscrizione e testo, task JSON quiz con ripresa e voto 1/1, download raw e inventario Joomla. Non chiude AC-104."
+      },
+      {
+        "id": "QA-07469-LATE-CONSULTATION-FIRST-PUBLISH",
+        "requirement_ids": [
+          "AUT-01",
+          "LES-01"
+        ],
+        "title": "Prima pubblicazione di un programma di sola consultazione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-16",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": null,
+          "pr": 1833,
+          "commit": "b8fd70983f6c6ce5eaa4e332468436c2fc5a924a"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_LATE_MATERIALS_AND_TRANSPORT.md#consultazione-senza-avanzamento",
+        "evidence_note": "Due testi facoltativi senza prerequisiti o quiz: prima pubblicazione e lettura riuscite, nessun pulsante di completamento. #1763 non riprodotta, non dichiarata risolta."
+      },
+      {
+        "id": "QA-07469-LATE-UI16-KEYBOARD",
+        "requirement_ids": [
+          "UI-16"
+        ],
+        "title": "Preferenze, titoli distinti e consenso facoltativo da tastiera",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-16",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49891323894/artifacts/17042413690",
+          "pr": 1831,
+          "commit": "d4189d5b311d148957f37411de1abc596050ec02"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_LATE_MATERIALS_AND_TRANSPORT.md#preferenze-e-stato-email",
+        "evidence_note": "Voce Registered, titolo tab distinto da H1, consenso non preselezionato e controlli da tastiera a 1363 px. Non confermato il consenso con invio."
+      },
+      {
+        "id": "QA-07469-LATE-EDGE11-VERSIONED-FIELDS",
+        "requirement_ids": [
+          "EDGE-11"
+        ],
+        "title": "Snapshot didattici, storia editoriale e accesso alla versione assegnata",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-16",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": null,
+          "pr": 1833,
+          "commit": "b8fd70983f6c6ce5eaa4e332468436c2fc5a924a"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_LATE_MATERIALS_AND_TRANSPORT.md#edge-11-snapshot-didattico-e-storia-editoriale",
+        "evidence_note": "V5 conserva nota A/50%, V6 nota B/0%; valore decorativo B→A con Restore e definizione nativa corrente. Recupero V1 in V7 Draft, V6 pubblicata invariata, URL storico noindex e 401/403 con diritti mancanti, ripristino 50%. AC-71/119/125 integrati dalle evidenze cumulative del collaudo CORE-16."
+      },
+      {
+        "id": "QA-07469-LATE-ACL01-SEPARATED",
+        "requirement_ids": [
+          "ACL-DET-01"
+        ],
+        "title": "Distinzione di pubblicazione, valutazione ed eliminazione nei permessi Joomla",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-16",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": null,
+          "pr": 1833,
+          "commit": "b8fd70983f6c6ce5eaa4e332468436c2fc5a924a"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_LATE_MATERIALS_AND_TRANSPORT.md#permessi-nativi-pubblicazione-voti-e-cancellazione",
+        "evidence_note": "Manager: risultati negati senza delega, 1/1 dopo concessione, nessuna transizione V7, nessuna eliminazione nella banca. Admin: stessa V7 offre la transizione e rimuove soltanto la copia sintetica nel cestino. Docente Registered non acquisisce gruppi o privilegi. AC-49 complessiva non chiusa."
+      },
+      {
+        "id": "QA-07469-LATE-DOC10-LOCAL-PREFLIGHT",
+        "requirement_ids": [
+          "DOC-10"
+        ],
+        "title": "Preflight locale riproducibile di ZIP, note e feed candidato",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-16",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": null,
+          "pr": 1831,
+          "commit": "d4189d5b311d148957f37411de1abc596050ec02"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_LATE_MATERIALS_AND_TRANSPORT.md#preflight-locale-del-pacchetto-e-delle-note",
+        "evidence_note": "Solo preparazione locale dal commit main. Manifest del package e 12 costituenti allineati; note estranee rifiutate, note versionate ammesse, checksum e attestazione verificati. Non eseguito workflow release, nessuna pubblicazione o aggiornamento del feed pubblico."
+      },
+      {
+        "id": "QA-07469-LATE-SCHEDULER-EXPIRED-ADMIN",
+        "requirement_ids": [
+          "CORE-19",
+          "STA-03"
+        ],
+        "title": "Scadenza quiz verificata in amministrazione prima di riaprire il player",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-16",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": null,
+          "pr": 1833,
+          "commit": "b8fd70983f6c6ce5eaa4e332468436c2fc5a924a"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_LATE_MATERIALS_AND_TRANSPORT.md#scheduler-scadenza-quiz",
+        "evidence_note": "Risposta 1/1 salvata, backend Open prima della scadenza. Player chiuso senza consegna; task manuale Joomla e riapertura backend prima del frontend: Expired 1/1. Secondo run invariato; aula 50%, coda zero. Non provati cron e altri hosting."
+      },
+      {
+        "id": "QA-07469-LATE-SCHEDULER-CERTIFICATE-BYTES",
+        "requirement_ids": [
+          "CORE-19",
+          "PERF-08",
+          "CERT-04"
+        ],
+        "title": "Scheduler: PDF identico dopo recupero selettivo e rigenerazione completa",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-16",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": null,
+          "pr": 1833,
+          "commit": "b8fd70983f6c6ce5eaa4e332468436c2fc5a924a"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_LATE_MATERIALS_AND_TRANSPORT.md#scheduler-un-solo-attestato",
+        "evidence_note": "PDF generato dal titolare, due job limitati all’unico ID sintetico, ciascuno Completed 1/1. Ripetizione senza nuovi job; codice, data e PDF byte-identico, mail off/0. Non è stress test, guasto o ripresa su storage remoto."
+      },
+      {
+        "id": "QA-LATE-EDGE01-ACCESS-CHAIN",
+        "requirement_ids": [
+          "EDGE-01"
+        ],
+        "title": "Catena di accesso Joomla, antenati, Finder e sessioni bloccate",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-16",
+        "build": {
+          "version": "1.0.0",
+          "artifact_url": null,
+          "pr": 1833,
+          "commit": "b8fd70983f6c6ce5eaa4e332468436c2fc5a924a"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_LATE_MATERIALS_AND_TRANSPORT.md#catena-di-accesso-joomla",
+        "evidence_note": "Antenato Special: catalogo, Finder, scheda e aula negati; ripristino senza reindicizzazione. Promo separata da aula, menu nascosto non è ACL, Registered con Edit Own revocato non salva, account bloccato non usa PDF. Finestre e prerequisiti completati cumulativamente con verbali puntuali precedenti."
+      },
+      {
+        "id": "QA-LATE-UNRELEASED-PACKAGE-UPGRADE",
+        "requirement_ids": [
+          "SECDEV-08",
+          "REL-03",
+          "DOC-10"
+        ],
+        "title": "Installazione in-place di candidata locale 1.0.0 non pubblicata",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-16",
+        "build": {
+          "version": "1.0.0",
+          "artifact_url": null,
+          "pr": 1833,
+          "commit": "b8fd70983f6c6ce5eaa4e332468436c2fc5a924a"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_LATE_MATERIALS_AND_TRANSPORT.md#aggiornamento-locale-verso-candidata-100-non-pubblicata",
+        "evidence_note": "Build ripetuta identica, 634 membri pacchetto senza finding dello scanner, 13 voci aggiornate. Storico, quiz, PDF e opzioni invariati su Joomla reale. Nessun feed pubblico, hosting di destinazione, backup/ripristino nuovo o release."
+      },
+      {
+        "id": "QA-LATE-MOBILE-VIEWPORT-REGRESSION",
+        "requirement_ids": [
+          "UI-16",
+          "UI-27"
+        ],
+        "title": "Cinque viste Joomla e preferenze da tastiera in contenitore stretto",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-16",
+        "build": {
+          "version": "1.0.0",
+          "artifact_url": null,
+          "pr": 1833,
+          "commit": "b8fd70983f6c6ce5eaa4e332468436c2fc5a924a"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_LATE_MATERIALS_AND_TRANSPORT.md#cinque-viste-responsive-e-preferenze",
+        "evidence_note": "15 misure a 320/390/768 px nominali, zero overflow/duplicati ID nel main campione. Preferenze a 320: etichetta nativa, Spazio e focus visibile, Tab sul comando; consenso non inviato. Niente screen reader/zoom completo."
+      },
+      {
+        "id": "QA-LATE-PATHWAY-LIFECYCLE-ACL",
+        "requirement_ids": [
+          "LCM-05",
+          "CORE-04"
+        ],
+        "title": "Percorso: lifecycle, conservazione dei risultati e cestino a permessi misti",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-16",
+        "build": {
+          "version": "1.0.0",
+          "artifact_url": null,
+          "pr": 1833,
+          "commit": "b8fd70983f6c6ce5eaa4e332468436c2fc5a924a"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_LATE_MATERIALS_AND_TRANSPORT.md#percorso-stato-permessi-misti-e-pdf",
+        "evidence_note": "75% prima e dopo archivio/cestino/ripristino; 404 finché non pubblicato. I due record restano Published dopo un tentativo misto 403, mentre il solo permesso va in cestino e poi Unpublished. PDF preesistente identico; errore ambiguo #1835."
+      },
+      {
+        "id": "QA-LATE-ITALIAN-HELP-AND-MAIL",
+        "requirement_ids": [
+          "DOC-06",
+          "CORE-06",
+          "MAIL-01"
+        ],
+        "title": "Localizzazione italiana di cinque viste e del modello di aggiornamento",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-16",
+        "build": {
+          "version": "1.0.0",
+          "artifact_url": null,
+          "pr": 1833,
+          "commit": "b8fd70983f6c6ce5eaa4e332468436c2fc5a924a"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_LATE_MATERIALS_AND_TRANSPORT.md#ricollaudo-in-italiano",
+        "evidence_note": "Joomla language pack 6.2.2.1, corso/finestre/asset, materiali con consegna disattivata, gestione quiz 1/1 e Mail Templates titolo/soggetto coerenti. Preferenza admin ripristinata; nessun invio o accodamento."
+      },
+      {
+        "id": "QA-LATE-SUBSCRIPTION-BOUNDARY",
+        "requirement_ids": [
+          "REL-04",
+          "CORE-03",
+          "ISC-07"
+        ],
+        "title": "Gruppi Joomla: concessione, revoca e ritorno allo storico",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-16",
+        "build": {
+          "version": "1.0.0",
+          "artifact_url": null,
+          "pr": 1833,
+          "commit": "b8fd70983f6c6ce5eaa4e332468436c2fc5a924a"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_LATE_MATERIALS_AND_TRANSPORT.md#gruppi-joomla-senza-estensione-commerciale",
+        "evidence_note": "Solo gruppo sintetico e livello Joomla. In sessione, senza gruppo 403, con gruppo storico 50% e nota A, rimuovendo gruppo 403; ripristinando livello iniziale storico invariato. Nessun sistema commerciale o token provider."
+      },
+      {
+        "id": "QA-LATE-UPLOAD-WINDOW-RETRY",
+        "requirement_ids": [
+          "MAT-02"
+        ],
+        "title": "Contesto e ripresa del caricamento dopo date invertite",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-16",
+        "build": {
+          "version": "1.0.0",
+          "artifact_url": null,
+          "pr": 1833,
+          "commit": "b8fd70983f6c6ce5eaa4e332468436c2fc5a924a"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_LATE_MATERIALS_AND_TRANSPORT.md#limiti-e-ripresa-del-caricamento",
+        "evidence_note": "TXT sopra il limite 1 MiB: nessun allegato, pagina generica 413 #1812. Limite ripristinato. Date invertite: form mantiene titolo, zero record; correzione e nuovo file persistono un solo allegato."
+      },
+      {
+        "id": "QA-LATE-ANNOUNCEMENT-PREVIEW",
+        "requirement_ids": [
+          "MAIL-11"
+        ],
+        "title": "Anteprima annuncio con link frontend e campi facoltativi",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-16",
+        "build": {
+          "version": "1.0.0",
+          "artifact_url": null,
+          "pr": 1833,
+          "commit": "b8fd70983f6c6ce5eaa4e332468436c2fc5a924a"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_LATE_MATERIALS_AND_TRANSPORT.md#anteprima-annuncio-senza-invio",
+        "evidence_note": "Corso sintetico, zero consensi confermati; non appaiono token letterali di descrizione, durata, data o contatto; Discover the course punta al frontend corretto. Ripristinato il livello originale. Nessun invio o accodamento."
+      },
+      {
+        "id": "QA-LATE-1836-PATHWAY-RETEST",
+        "requirement_ids": [
+          "LCM-05"
+        ],
+        "title": "Ricollaudo contestuale del ripristino dal cestino",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-16",
+        "build": {
+          "version": "1.0.0",
+          "artifact_url": null,
+          "pr": 1836,
+          "commit": "b9885e43c61b96f1b442c572dee1a3ba9ece0eea"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_LATE_MATERIALS_AND_TRANSPORT.md#ricollaudi-delle-correzioni-in-bozza",
+        "evidence_note": "IT/EN: tentativo Trashed→Published resta negato con consiglio Unpublished; percorso ripubblicato in due passaggi, progressi autonomi intatti. Build locale combinata, non artefatto CI."
+      },
+      {
+        "id": "QA-LATE-1837-MATERIAL-RETEST",
+        "requirement_ids": [
+          "MAT-02",
+          "MAT-03"
+        ],
+        "title": "Ricollaudo contestuale del limite applicativo di upload",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-16",
+        "build": {
+          "version": "1.0.0",
+          "artifact_url": null,
+          "pr": 1837,
+          "commit": "4d4b30312b68574cd3e4bc11995dadf63328572a"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_LATE_MATERIALS_AND_TRANSPORT.md#ricollaudi-delle-correzioni-in-bozza",
+        "evidence_note": "TXT 1.620.000 B sopra 1 MiB: nessun nuovo file, titolo e descrizione conservati, invito a riselezionare. TXT valido da 53 B: da una a due righe, un solo nuovo allegato. Non è verifica del rifiuto a monte dell’hosting."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-16T21:30:34Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49908212929/artifacts/17050746452"
+    "createdAt": "2026-12-16T21:53:58Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49912998579/artifacts/17051589007"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
