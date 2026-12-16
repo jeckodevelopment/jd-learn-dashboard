@@ -103,10 +103,10 @@
     "area": "LES",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "132;134;181;183;187;202;451;861;1522;1696",
     "todo": "Nessuno nel perimetro di implementazione core LES-01 1.0.0: tutti i criteri del registro funzionale sono implemented. Restano le verifiche manuali Joomla e le eventuali dipendenze di altri requisiti.",
-    "tests": "Testo, quiz, PDF e audio obbligatorio collaudati in parte. Restano riproduzione video effettiva, altri tipi, disponibilità e regole combinate.",
+    "tests": "Nessuna per i quattro criteri 1.0.0 del requisito. La combinazione nativa e il versionamento sono stati collaudati; qualificazione dei singoli provider, hosting/streaming, scanner e matrice accessibilità restano separati.",
     "criteria": "Ogni lezione ha titolo, contenuto, disponibilità, obbligatorietà e regola di completamento. Ogni versione del corso e ciascuna lezione possono avere materiali extra PDF e altri file, con ambiti separati e gestione specificata nella sezione 38. Gli allegati aggiuntivi non diventano automaticamente attività obbligatorie"
   },
   {
@@ -169,10 +169,10 @@
     "area": "VID",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "198;278;533;535;570;572;1287;1381",
     "todo": "Nessuno nel perimetro software 1.0.0; vedere evidenze e verifiche residue, non equivale a collaudo.",
-    "tests": "Collaudo iOS Safari, Android Chrome e browser desktop reali, pausa, seek, chiusura, ripresa e copertura server.",
+    "tests": "Su Joomla con provider sintetico HTML5 riproduzione, pausa, ripresa dopo reload, velocità, salto e copertura parziale verificati. Restano chiusura improvvisa e browser mobili, provider distribuiti e matrice AC-27/44/91.",
     "criteria": "Tracking.  Gestire play, pausa, fine, ricerca di posizione, durata, errori e intervalli riprodotti. Salvare posizione e progresso periodicamente e nei punti di pausa/uscita per quanto consentito dal browser; un ultimo evento di chiusura può andare perso. La ripresa usa l'ultimo salvataggio confermato. Nessuna lezione viene completata solo perché il player segnala “fine”. Rientrano nei test iOS Safari, Android Chrome e browser desktop della matrice concordata"
   },
   {
@@ -224,10 +224,10 @@
     "area": "VID",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "1289",
     "todo": "Nessuno; la matrice delle identità/equivalenze e la regressione di rifiuto delle sessioni obsolete sono documentate in docs/VIDEO.md.",
-    "tests": "AC-31: verificare su Joomla/provider reali ripresa dello stesso video, sostituzione remota e MP4, immutabilità della versione degli iscritti esistenti, nuova iscrizione senza trasferimento automatico e sola migrazione AUT-04 esplicita. Vedere docs/QA_TESTBOOK.md.",
+    "tests": "AC-31 parziale: sorgente remota sostituita su V2; già iscritto su V1 conserva 50% e nuovo iscritto su V2 parte da zero. Restano sessioni contemporanee dello stesso utente, ripetizione con MP4 locale nativo ed equivalenza/migrazione esplicita.",
     "criteria": "Sostituzione del video.  Posizione e intervalli fruiti sono associati all'identità/versione della risorsa. La sostituzione sostanziale del video segue AUT-04, con nuova versione o equivalenza esplicita; un semplice cambio di URL non deve applicare percentuali del vecchio video a un contenuto diverso"
   },
   {
@@ -808,9 +808,9 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Superata",
-    "prs": "122;162;215;1034;1040;1065;1152;1200;1297;1698",
+    "prs": "122;162;215;1034;1040;1065;1152;1200;1297;1698;1820",
     "todo": "Nessuno sul perimetro software approvato; verifiche manuali e ambientali separate.",
-    "tests": "Nessuna per gestione categorie nativa: gerarchia, ordine, stato, lingua, accesso e delega di categoria; compatibilità e upgrade del profilo tecnico verificati. La matrice ACL generale è distinta.",
+    "tests": "Nessuna per i due criteri core: #1809 corretta nella #1820 e ricollaudata su Joomla IT/EN; salvataggio ed eredità conservati, evidenza storica integrata. CORE-04, accessibilità e ruoli estesi restano distinti.",
     "criteria": "Categorie / com_categories;  Gestione categorie nativa per i contesti pertinenti, in particolare la classificazione dei corsi, con gerarchia, ordinamento, stato, lingua, accesso e permessi; nessuna tabella di tassonomia parallela. La gestione dei docenti non espone categorie o richiede una scelta di categoria. Eventuali contenitori tecnici preesistenti rimangono un dettaglio di compatibilità, con ACL conservate."
   },
   {
@@ -840,10 +840,10 @@
     "area": "CORE",
     "state": "Completata",
     "scope": "Misto",
-    "manual": "Non eseguita",
-    "prs": "18;1034;1040;1095;1101;1152;1306;1311",
+    "manual": "Parziale",
+    "prs": "18;1034;1040;1095;1101;1152;1306;1311;1820",
     "todo": "Nessuno nel perimetro core; i tre criteri edit_acl, record_acl e teacher_edit risultano implementati nel registro canonico. Collaudi e porzioni differite separati.",
-    "tests": "Accettazione manuale Joomla separata: provare ACL record-level e selezioni miste per corsi, percorsi e docenti; verificare la matrice profilo docente e campi riservati. La CI non sostituisce le prove sul sito.",
+    "tests": "Configurazione dei permessi categoria ricollaudata dopo #1820; restano ruoli ed esecuzione dei flussi delegati per percorsi/docenti e selezioni miste, oltre alla prova specifica su profilo e campi.",
     "criteria": "Criteri baseline applicabili ai flussi core definiti in RELEASE_SCOPE_MATRIX.md."
   },
   {
@@ -973,9 +973,9 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Parziale",
-    "prs": "183;192;1083;1084;1091;1102;1103;1113;1162;1590;1606;1759",
+    "prs": "183;192;1083;1084;1091;1102;1103;1113;1162;1590;1606;1759;1826",
     "todo": "Nessuno; il requisito è coperto da implementazione e regressioni automatiche per corsi, docenti e percorsi.",
-    "tests": "Percorso in sola lettura con checkout altrui (#1730 ricollaudato); docente frontend bloccato correttamente (#1661 ricollaudato), ma il verso backend è aperto in #1776. Restano combinazioni di ruoli e verifica upgrade completa di tutte le relazioni e dello storico (AC-125).",
+    "tests": "Ricollaudato #1776 in entrambe le direzioni. Conservazione di relazioni, revisioni, campo e snapshot verificata tra due build 0.74.69-dev; resta migrazione con diversa versione di schema e matrice completa dei ruoli (AC-125).",
     "criteria": "Content History e blocco modifica;  Storico editoriale Joomla su corsi, profili docente e altre entità editoriali supportate, con confronto e ripristino autorizzati e check-in/check-out contro sovrascritture concorrenti. Un corso pubblicato rimane modificabile con i normali comandi. Il ripristino editoriale conserva stato, versione didattica attiva, iscrizioni e risultati; il recupero di una struttura didattica differente prepara una nuova versione di lavoro, senza mutare la versione assegnata agli iscritti."
   },
   {
@@ -1008,7 +1008,7 @@
     "manual": "Parziale",
     "prs": "202;1040;1041;1043;1071;1246;1249;1548;1585",
     "todo": "Nessuno nel perimetro core delle quattro routine; notifiche e code avanzate differite restano fase 2.",
-    "tests": "Scadenza da Scheduler Joomla verificata anche su istanza browser; recupero PDF e ripetizione già provati in CLI locale. Restano cron del provider, ruoli ridotti e task di pulizia/posta, senza accettazione integrale.",
+    "tests": "Scadenza quiz con risposta salvata, ripetizione, pulizia conservativa e warning duplicati, recupero PDF puntuale; task di prova ripristinati. Restano guasti e retry su storage reali, cron, ruoli ridotti e SMTP.",
     "criteria": "Criteri baseline applicabili ai flussi core definiti in RELEASE_SCOPE_MATRIX.md."
   },
   {
@@ -1214,10 +1214,10 @@
     "area": "PERF",
     "state": "Completata",
     "scope": "Misto",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "1359",
     "todo": "Nessuno per coda mail, recupero PDF e download protetto nel perimetro core; nessun export massivo richiesto.",
-    "tests": "AC-39 e AC-73: arresto/ripresa e concorrenza su hosting reale, continuità aula/quiz e tempi del worker; misurare nella campagna separata.",
+    "tests": "AC-39/73 parziali: su Joomla verificato un solo PDF con job selettivo e completo, senza cambiare codice/data/byte. Restano concorrenza della sessione, batch oltre limite, lease/retry su storage, cron e SMTP; nessun benchmark.",
     "criteria": "Outbox ritentabile, Scheduler e recupero PDF a lotti, emissione e consegna idempotenti, sessione non trattenuta durante il rendering."
   },
   {
@@ -1291,10 +1291,10 @@
     "area": "ACL",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "187;1334",
     "todo": "Nessuno.",
-    "tests": "Eseguire e registrare AC-49 e AC-61 in Joomla. Revisione sicurezza indipendente e prove ulteriori della matrice ruoli sono verifiche distinte; nessuna certificazione ASVS è dichiarata.",
+    "tests": "AC-61: verificato accesso al report coda con e senza View audit, filtri e destinatari mascherati. Restano AC-49/61 negli altri ambiti e ruoli, export e risorse protette non osservati qui; revisione indipendente separata. Nessuna certificazione ASVS.",
     "criteria": "La specifica tecnica mapperà ogni azione ai permessi Joomla e agli asset pertinenti. I test comprendono URL diretti, richieste modificate, query, export e risorse; non soltanto la presenza dei pulsanti"
   },
   {
@@ -1314,7 +1314,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Superata",
-    "prs": "13;730;1275;1554;1604;1697",
+    "prs": "13;730;1275;1554;1604;1697;1825",
     "todo": "Nessuno nel perimetro software 1.0.0; CI candidata e collaudo manuale distinti.",
     "tests": "Nessuna verifica residua sui quattro criteri canonici 1.0.0. Prova IT/EN; non è un audit completo con screen reader. #1644 rimane separata per l’etichetta; troncamento opzionale non previsto.",
     "criteria": "Le finestre già applicate al tentativo sono congelate; proroghe individuali devono essere autorizzate e tracciate. Se un quiz ha una data finale di disponibilità, non consentire un avvio che dia meno tempo del limite previsto; modalità alternativa di troncamento a scadenza solo esplicita e mostrata prima di iniziare"
@@ -1390,10 +1390,10 @@
     "area": "SCR",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
-    "prs": "132;187;190;1061;1062;1383;1384;1385;1553",
+    "manual": "Superata",
+    "prs": "132;187;190;1061;1062;1383;1384;1385;1553;1825",
     "todo": "Nessuno nel perimetro software SCR-06: la soglia video predefinita e l’eccezione manuale esplicita sono implementate e coperte da test Joomla. Collaudo manuale/provider reale resta separato.",
-    "tests": "Verificati collegamento al prerequisito, revoca e recupero dell’accesso, ripresa alternativa quando l’audio scade e ramo video manuale. Restano tracciamento video reale, consenso e comportamento integrale con gli altri media.",
+    "tests": "Nessuna per i sette criteri 1.0.0: aula con lezione mista, prerequisito e link, soglia e modalità video, ripresa prima/dopo scadenza, sospensione/riattivazione. CMP, provider, offline e gate accessibilità sono separati.",
     "criteria": "Aula.  Indice moduli/lezioni, titolo, contenuto, materiali, avanzamento, precedente/successiva e indicatore salvataggio. Aprire una lezione non la completa; per testi/documenti/audio, pulsante Segna come completata. Per video richiesti il pulsante non sostituisce la soglia, salvo scelta editoriale esplicita di regola manuale. In sequenziale, clic su attività bloccata mostra prerequisito e link all'attività da completare. La ripresa preferisce l'ultima attività iniziata ancora disponibile, altrimenti la prima obbligatoria non completata; nessun reindirizzamento a contenuto revocato"
   },
   {
@@ -1404,7 +1404,7 @@
     "manual": "Parziale",
     "prs": "13;177;691",
     "todo": "Nessuno nel perimetro software approvato 1.0.0: 6/6 criteri implemented. Collaudo Joomla separato.",
-    "tests": "AC-52: interrompere la rete durante salvataggio quiz e video, verificare errore, retry e conferma, conflitti e avviso di uscita per dati non confermati. Nessun esito manuale attribuito.",
+    "tests": "Su Joomla verificati esito di salvataggio, conflitto fra due schede e conservazione della risposta confermata. Restano interruzione reale della rete, retry, conferma e conflitti video e avviso di uscita per dati non confermati (AC-52).",
     "criteria": "Errori di salvataggio.  Mostrare Salvataggio…, Salvato alle…, Salvataggio non riuscito. Conservare temporaneamente in memoria le modifiche non confermate, riprovare con limiti e segnalare il rischio di perdita uscendo. Non mostrare come persistenti dati che il server non ha accettato; non conservare risposte o credenziali in archivi pubblici del browser. Gli intervalli di salvataggio sono quelli PERF-05: l'ultimo segmento non confermato può dover essere rivisto dopo un arresto improvviso"
   },
   {
@@ -1415,7 +1415,7 @@
     "manual": "Parziale",
     "prs": "198;1063",
     "todo": "Nessuno per l’alternativa formativa interna esplicita. Restano i collaudi manuali di AC-30, CMP, provider e browser reali.",
-    "tests": "Provati YouTube, alternativa con 50% senza credito video, Bloccato e revoca in integrazione simulata. Restano assenza alternativa, CMP reale, altri provider e stati di accesso; riproduzione non attestata.",
+    "tests": "Provati YouTube, alternativa con 50% senza credito, Bloccato e revoca in integrazione simulata; in Joomla provato anche Bloccato senza alternativa, nessun credito. Restano CMP reale, altri provider e stati di accesso; riproduzione YouTube non attestata.",
     "criteria": "Contenuto esterno bloccato.  Placeholder locale con provider, motivo e azione disponibile (preferenze di consenso, riprova o assistenza). Nessun poster/SDK remoto prima delle condizioni configurate. Un link esterno alternativo non deve aggirare una scelta di consenso o un controllo di accesso; l'alternativa formativa va configurata esplicitamente"
   },
   {
@@ -1633,9 +1633,9 @@
     "state": "Completata",
     "scope": "Misto",
     "manual": "Parziale",
-    "prs": "21;1295;1549;1701;1703",
+    "prs": "21;1295;1549;1701;1703;1823",
     "todo": "Nessuno nel perimetro implementativo 1.0.0.",
-    "tests": "Collaudo manuale Joomla: AC-30; AC-52; AC-84; docs/QA_TESTBOOK.md. Verifica automatica del candidato separata.",
+    "tests": "Collaudo manuale Joomla: AC-30; AC-52; AC-84; docs/QA_TESTBOOK.md. Verifica automatica del candidato separata. La sola localizzazione del 401 dashboard è verificata; il perimetro complessivo non cambia.",
     "criteria": "Criteri baseline applicabili ai flussi core definiti in RELEASE_SCOPE_MATRIX.md."
   },
   {
@@ -2149,10 +2149,10 @@
     "area": "HTTP",
     "state": "Completata",
     "scope": "Misto",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "13;1256;1257",
     "todo": "Nessuno riscontrato nel perimetro software dei contratti HTTP core; eventuali difetti di collaudo saranno tracciati.",
-    "tests": "Eseguire e registrare AC-105; AC-106 sul sito reale secondo docs/QA_TESTBOOK.md; ruoli personalizzati, oggetti, proxy/cache e condizioni ambientali non esaustivi nella CI.",
+    "tests": "Due azioni native in due schede sulla stessa identità convergono a una sola iscrizione e al 33%; restano altre operazioni core, contesa cross-account e retry/rete non collaudati.",
     "criteria": "Criteri baseline applicabili ai flussi core definiti in RELEASE_SCOPE_MATRIX.md."
   },
   {
@@ -2810,9 +2810,9 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Superata",
-    "prs": "1317;1466",
+    "prs": "1317;1466;1825",
     "todo": "Nessuno nel perimetro software approvato del candidato; CI richiesta prima del merge.",
-    "tests": "Nessuna per AC-141 nel perimetro 1.0.0.",
+    "tests": "Nessuna nel perimetro AC-141; retest #1805 e precedente prova integrale combinati.",
     "criteria": "I miei corsi. Filtri per stato, ordinamento attività e paginazione secondo proiezioni. Righe adattive con cover, docente, stato e progresso. Azioni autorizzate, storico anche senza accesso, attestati disponibili e stati vuoti."
   },
   {
@@ -2930,10 +2930,10 @@
     "area": "UI",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
-    "prs": "1321",
+    "manual": "Superata",
+    "prs": "1321;1826",
     "todo": "Nessuno nel perimetro software approvato del candidato; CI richiesta prima del merge.",
-    "tests": "Conferma, successo e avviso verificati IT/EN per Cassiopeia e tema indipendente a 360/768/1280. Resta #1777 (landmark main annidati); mantenere l’accettazione parziale fino a correzione e ricollaudo.",
+    "tests": "Nessuna nel perimetro UI-25 / AC-152; retest #1777 e copertura precedente dei tre stati combinati.",
     "criteria": "Revoca consenso email. Pannello compatto con conferma, successo e link non valido. Flusso sicuro esistente, idempotenza e nessuna mutazione GET. Testi chiari, alternativa utile e nessuna esposizione di dati o ostacoli."
   },
   {
