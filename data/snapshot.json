@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-16T20:08:12.052669+00:00",
+  "generatedAt": "2026-12-16T21:45:39.559245+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "d4189d5b311d148957f37411de1abc596050ec02",
+  "sourceCommit": "cf0ed14ecc22250099dc9438af78ba6394ce7935",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 81.62,
@@ -165,12 +165,89 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 0,
+    "prOpen": 3,
     "issuesOpen": 10,
     "p0": 0,
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1834,
+      "title": "Accetta MAT-08, EDGE-11 ed EDGE-01 e registra i ricollaudi Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1834",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-12-16T21:45:29Z",
+      "mergedAt": null,
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "bede3e640d4d2b2dcebed8cadcc80e30dfb8b97a",
+      "ci": {
+        "status": "queued",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49912668162"
+      }
+    },
+    {
+      "number": 1837,
+      "title": "Mantieni il form quando un allegato supera il limite applicativo",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1837",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-16T21:41:22Z",
+      "mergedAt": null,
+      "labels": [
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "ce6fffda40e037a9acff266bd6a03ebbec746ce4",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49911859145"
+      }
+    },
+    {
+      "number": 1836,
+      "title": "Spiega il ripristino richiesto per un percorso cestinato",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1836",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-16T21:40:14Z",
+      "mergedAt": null,
+      "labels": [
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "b9885e43c61b96f1b442c572dee1a3ba9ece0eea",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49909452579"
+      }
+    },
+    {
+      "number": 1833,
+      "title": "Nascondi il download backend dei materiali con consegna PHP disattivata",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1833",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-16T21:45:18Z",
+      "mergedAt": "2026-12-16T21:45:15Z",
+      "labels": [
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "b8fd70983f6c6ce5eaa4e332468436c2fc5a924a",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49908212929"
+      }
+    },
     {
       "number": 1831,
       "title": "Apri tempo aggiuntivo e revisione del quiz dal programma pubblicato",
@@ -266,9 +343,9 @@
       "milestone": "1.0.0",
       "headSha": "25f017ff391351ce543998a9775740fe1d512f20",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49880577027"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -286,9 +363,9 @@
       "milestone": "1.0.0",
       "headSha": "284b9b3e12763bb4dca90e786ef77d421b85c3e4",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49874597860"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1748,75 +1825,28 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1719,
-      "title": "docs: accept scoped CSS and documentation traceability on Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1719",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-15T11:09:27Z",
-      "mergedAt": "2026-12-15T11:09:24Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "979f7530b7be4086e8270dba6e1cd06870c18778",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
     {
-      "number": 1812,
-      "title": "Materiali: un file sopra il limite configurato lascia il programma con una pagina Joomla 413",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1812",
+      "number": 1835,
+      "title": "Percorsi: la ripubblicazione dal cestino non spiega il ripristino necessario",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1835",
+      "priority": "Non assegnata",
+      "labels": [],
+      "updated": "2026-12-16T21:27:22Z",
+      "milestone": null
+    },
+    {
+      "number": 1796,
+      "title": "Save and open curriculum is offered to a delegated editor but cannot prepare the published course’s draft",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1796",
       "priority": "P2",
       "labels": [
         "bug",
         "P2"
       ],
-      "updated": "2026-12-16T17:33:25Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1763,
-      "title": "Prima pubblicazione: corso di sola consultazione bloccato nonostante il preflight verde",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1763",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-16T17:26:14Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1779,
-      "title": "Programma pubblicato: rendere raggiungibili tempo extra e revisione del quiz dal backend",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1779",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-16T16:41:48Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1804,
-      "title": "Editor video: selettore vuoto e azionabile quando non è attivo alcun provider",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1804",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-16T15:09:45Z",
+      "updated": "2026-12-16T21:20:36Z",
       "milestone": "1.0.0"
     },
     {
@@ -1828,19 +1858,43 @@
         "bug",
         "P2"
       ],
-      "updated": "2026-12-16T14:38:12Z",
+      "updated": "2026-12-16T21:18:07Z",
       "milestone": "1.0.0"
     },
     {
-      "number": 1796,
-      "title": "Save and open curriculum is offered to a delegated editor but cannot prepare the published course’s draft",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1796",
+      "number": 1804,
+      "title": "Editor video: selettore vuoto e azionabile quando non è attivo alcun provider",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1804",
       "priority": "P2",
       "labels": [
         "bug",
         "P2"
       ],
-      "updated": "2026-12-16T14:04:20Z",
+      "updated": "2026-12-16T21:17:58Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 1812,
+      "title": "Materiali: un file sopra il limite configurato lascia il programma con una pagina Joomla 413",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1812",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-16T21:17:48Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 1763,
+      "title": "Prima pubblicazione: corso di sola consultazione bloccato nonostante il preflight verde",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1763",
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-16T21:11:23Z",
       "milestone": "1.0.0"
     },
     {
@@ -15972,8 +16026,8 @@
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-16T20:07:03Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49891323894/artifacts/17042413690"
+    "createdAt": "2026-12-16T21:30:34Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49908212929/artifacts/17050746452"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
