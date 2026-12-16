@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-16T19:35:09.855290+00:00",
+  "generatedAt": "2026-12-16T19:46:49.613044+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "7fdc5435043a7e4af2965eedd7387c30bc93c77e",
+  "sourceCommit": "c0c5fca2e28e5876b29920c57b830be971bc7c1c",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 81.62,
@@ -165,40 +165,60 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 3,
-    "issuesOpen": 12,
+    "prOpen": 2,
+    "issuesOpen": 11,
     "p0": 0,
-    "p1": 2
+    "p1": 1
   },
   "prs": [
+    {
+      "number": 1831,
+      "title": "Apri tempo aggiuntivo e revisione del quiz dal programma pubblicato",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1831",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-16T19:46:33Z",
+      "mergedAt": null,
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "3bab06041da9f0e17ea16d3d7265a1a79e5b5619",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49887612593"
+      }
+    },
     {
       "number": 1830,
       "title": "Collaudo CORE-16: storico editoriale e aggiornamento Joomla",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1830",
       "status": "open",
       "draft": true,
-      "updated": "2026-12-16T19:34:59Z",
+      "updated": "2026-12-16T19:46:33Z",
       "mergedAt": null,
       "labels": [
         "documentation",
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "208a43b445b14bda9e68a8c2b86c27a01045afc0",
+      "headSha": "e0a0779a4acac987eb84b1ff7c90577cc6253d1b",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49886028000"
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49888568283"
       }
     },
     {
       "number": 1829,
       "title": "fix(jlms): usa la lingua del sito per i nuovi attestati dei corsi Tutte",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1829",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-16T19:34:59Z",
-      "mergedAt": null,
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-16T19:46:26Z",
+      "mergedAt": "2026-12-16T19:46:23Z",
       "labels": [
         "bug",
         "P2"
@@ -206,29 +226,9 @@
       "milestone": "1.0.0",
       "headSha": "bf4e0257cd4286bc9c2d04664ad6c11ed68c95ee",
       "ci": {
-        "status": "queued",
-        "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49886143395"
-      }
-    },
-    {
-      "number": 1831,
-      "title": "Apri tempo aggiuntivo e revisione del quiz dal programma pubblicato",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1831",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-16T19:34:27Z",
-      "mergedAt": null,
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "6d9cea03b493b34eade3002e0f8a87ec7eb34fca",
-      "ci": {
-        "status": "in_progress",
-        "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49886036880"
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49886910010"
       }
     },
     {
@@ -326,9 +326,9 @@
       "milestone": "1.0.0",
       "headSha": "85e692aac3c1ea5a4e2adb9141c4e8514c688c01",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49867871389"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1808,26 +1808,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1715,
-      "title": "docs: record Joomla certificate controls, template and Finder QA",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1715",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-15T10:16:13Z",
-      "mergedAt": "2026-12-15T10:16:11Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "a25d79500b9314b2adc092e0f8448b660470a4b0",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1925,18 +1905,6 @@
         "P2"
       ],
       "updated": "2026-12-16T13:20:15Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1786,
-      "title": "Aula storica: una lezione facoltativa viene completata dopo la fine didattica",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1786",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-16T13:20:01Z",
       "milestone": "1.0.0"
     },
     {
@@ -15978,13 +15946,32 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_EVENING_CLASSROOM_REVIEW.md#qa-07469-evening-classroom-review",
         "evidence_note": "Aula storica leggibile, 100% già acquisito, facoltativa ancora in corso, nessun nuovo credito; la sola fine promozionale non causa il blocco. Programma a 360/768/1280, Invio, sticky e fallback senza script. Errore persistente con trasporto bloccato nella sola fixture; ricarica normale recupera. Non attesta provider/CMP o rete fisica."
+      },
+      {
+        "id": "QA-07469-EVENING-CERTIFICATE-DEFAULT-LOCALE",
+        "requirement_ids": [
+          "CORE-06",
+          "CERT-08"
+        ],
+        "title": "Lingua del sito per i nuovi PDF di corsi multilingue",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-16",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": null,
+          "pr": 1829,
+          "commit": "59ba8202f46e2d0c43cc565118825d08e90497dd"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_EVENING_CERTIFICATE_LOCALE.md#qa-07469-evening-certificate-default-locale",
+        "evidence_note": "Corso All: due emissioni native distinte in EN/IT secondo il default Joomla del sito. Nuovo PDF italiano immutato al ripristino EN; PDF storico identico tra build. Nessun test SMTP."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-16T19:34:17Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49884362574/artifacts/17041356317"
+    "createdAt": "2026-12-16T19:45:55Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49886910010/artifacts/17040808892"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
