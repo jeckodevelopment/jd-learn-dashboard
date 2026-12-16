@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-16T18:49:56.185489+00:00",
+  "generatedAt": "2026-12-16T18:51:32.842847+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
   "sourceCommit": "b0dac0dbd0a041e13cd9e6be532f92978256e308",
   "progress": 100.0,
@@ -165,12 +165,32 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 0,
-    "issuesOpen": 18,
+    "prOpen": 1,
+    "issuesOpen": 16,
     "p0": 0,
     "p1": 5
   },
   "prs": [
+    {
+      "number": 1827,
+      "title": "fix(jlms): corregge programma, anteprima email e limite del recupero PDF",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1827",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-16T18:51:20Z",
+      "mergedAt": null,
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "0213de9deb9b5e2b0daa261f68290970fc8486c0",
+      "ci": {
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49876984833"
+      }
+    },
     {
       "number": 1826,
       "title": "fix(jlms): rispetta il blocco del docente e il landmark del template",
@@ -386,9 +406,9 @@
       "milestone": "1.0.0",
       "headSha": "d121d765b4848d5a0c17d0206a1a7eb11eccf673",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49844384700"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1913,30 +1933,6 @@
         "P1"
       ],
       "updated": "2026-12-16T13:20:01Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1777,
-      "title": "Pannello di revoca email: due landmark main annidati in Cassiopeia e tema indipendente",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1777",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-16T18:49:52Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1776,
-      "title": "Backend Teachers: check-out altrui lascia campi e pulsanti di salvataggio attivi",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1776",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-16T18:49:51Z",
       "milestone": "1.0.0"
     },
     {
