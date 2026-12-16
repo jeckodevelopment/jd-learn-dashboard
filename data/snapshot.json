@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-16T13:56:06.142096+00:00",
+  "generatedAt": "2026-12-16T14:06:47.891542+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "65b01d39f31067b422557280b3e86fdc6678e5b8",
+  "sourceCommit": "993e99713bd95f18650b802610d9291798572e3f",
   "progress": 100,
   "developmentProgress": 100,
   "manualAcceptanceProgress": 77.78,
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 12,
+    "issuesOpen": 13,
     "p0": 0,
     "p1": 5
   },
   "prs": [
+    {
+      "number": 1795,
+      "title": "docs(qa): record pathway, native fields and scheduler retests",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1795",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-16T14:06:17Z",
+      "mergedAt": "2026-12-16T14:06:14Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "2a7ee66980ea2c1a74829d62add258b447f9349e",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49813656574"
+      }
+    },
     {
       "number": 1794,
       "title": "docs(qa): verify installed manuals and author-learner walkthrough",
@@ -426,9 +446,9 @@
       "milestone": "1.0.0",
       "headSha": "063ad5d815ee023b870661eef8bcfe732ea17e5f",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49772273416"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1748,29 +1768,21 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1685,
-      "title": "docs(qa): registra l’accettazione Joomla LIFE-03",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1685",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-14T22:40:31Z",
-      "mergedAt": "2026-12-14T22:40:28Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "0a0c8962207d3aff0e31eae585c5cf1f9095ad67",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1796,
+      "title": "Save and open curriculum is offered to a delegated editor but cannot prepare the published course’s draft",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1796",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-16T14:04:20Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1790,
       "title": "MAIL-07: assigned teacher with delegated enrolment permission cannot open Message learners",
@@ -14373,13 +14385,73 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_AFTERNOON_MANUALS_UPDATE.md",
         "evidence_note": "Logout dall'aula torna alla scheda se pubblica e alla Home se Special; sessione frontend conclusa. Configurazione originale ripristinata."
+      },
+      {
+        "id": "QA-07469-AFTERNOON-PATHWAY-FINDER",
+        "requirement_ids": [
+          "LCM-05",
+          "PRO-03",
+          "EDGE-04",
+          "SCR-03"
+        ],
+        "title": "Ciclo del percorso e indipendenza dell'indice del corso",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-16",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49662192830/artifacts/16936918431",
+          "pr": 1759,
+          "commit": "ffbd1b7acdd56e63debcb0d90d67f76b5a6fbad3"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_AFTERNOON_PATHWAY_FIELDS_SCHEDULER.md",
+        "evidence_note": "Percorso 50%, ordine stabile dopo archive/trash/restore/publish; corso pubblico ancora indicizzato indipendentemente dal percorso, ritirato ripristinando Registered."
+      },
+      {
+        "id": "QA-07469-AFTERNOON-NATIVE-FIELDS-THREE",
+        "requirement_ids": [
+          "CORE-10",
+          "EDGE-11"
+        ],
+        "title": "Tre contesti nativi distinti, valore della lezione solo nella V2",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-16",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49662192830/artifacts/16936918431",
+          "pr": 1759,
+          "commit": "ffbd1b7acdd56e63debcb0d90d67f76b5a6fbad3"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_AFTERNOON_PATHWAY_FIELDS_SCHEDULER.md",
+        "evidence_note": "Campi pubblici sintetici persistenti in corso/docente e isolati tra contesti; campo lezione soltanto nella V2 della nuova iscrizione, V1 invariata. Nessuna deduzione su ACL o lingue complete."
+      },
+      {
+        "id": "QA-07469-AFTERNOON-NATIVE-SCHEDULER-RETRY",
+        "requirement_ids": [
+          "CORE-19",
+          "STA-03",
+          "UI-17"
+        ],
+        "title": "Scheduler in esecuzione manuale dopo scadenza di esercitazione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-16",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49662192830/artifacts/16936918431",
+          "pr": 1759,
+          "commit": "ffbd1b7acdd56e63debcb0d90d67f76b5a6fbad3"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_AFTERNOON_PATHWAY_FIELDS_SCHEDULER.md",
+        "evidence_note": "Task di sola scadenza conclude due volte con codice 0; al rientro un tentativo Expired 1/1 e corso 0%, nessun invio/accodamento. Cron e task email esclusi."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-16T13:52:01Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49811157613/artifacts/17006204099"
+    "createdAt": "2026-12-16T14:04:38Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49813656574/artifacts/17008211065"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
