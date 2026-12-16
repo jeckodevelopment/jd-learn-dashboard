@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-16T13:29:13.376342+00:00",
+  "generatedAt": "2026-12-16T13:45:02.269323+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "32a9ffd1b9d54ed5e454407b1401c65c69e38dd2",
+  "sourceCommit": "8e4f2bf8ff0645a67a59846fa7fa24b36483411c",
   "progress": 100,
   "developmentProgress": 100,
   "manualAcceptanceProgress": 77.35,
@@ -165,7 +165,7 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 1,
+    "prOpen": 0,
     "issuesOpen": 12,
     "p0": 0,
     "p1": 5
@@ -175,20 +175,20 @@
       "number": 1792,
       "title": "docs(qa): record graded quiz, suspension and Vimeo policy retests",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1792",
-      "status": "open",
+      "status": "merged",
       "draft": false,
-      "updated": "2026-12-16T13:23:42Z",
-      "mergedAt": null,
+      "updated": "2026-12-16T13:44:36Z",
+      "mergedAt": "2026-12-16T13:44:34Z",
       "labels": [
         "documentation",
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "f9c81ed8e62d25ff62df94f5cd7324424cfe7d5e",
+      "headSha": "28b74cca7628ce772beceb6e80e3d84c21455519",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49806971108"
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49809123850"
       }
     },
     {
@@ -426,9 +426,9 @@
       "milestone": "1.0.0",
       "headSha": "4ab23409a5c78231347271ac7b7047a532175483",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49770015622"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1763,26 +1763,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "fe330640a7a46e80a711d9d4c176edee1bfd6060",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1683,
-      "title": "docs(qa): registra le accettazioni Joomla STA-02 e LIFE-01",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1683",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-14T22:20:43Z",
-      "mergedAt": "2026-12-14T22:20:41Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "98fe167a64263344ab05d6fb40a86db761871c06",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -14170,13 +14150,96 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_AFTERNOON_DRAFT_MAIL.md",
         "evidence_note": "Accesso backend Joomla riuscito, Manage enrolments Allowed, Access Administration Interface Not Allowed (Inherited). #1790; nessun invio, nessuna accettazione."
+      },
+      {
+        "id": "QA-07469-AFTERNOON-QUIZ-POOL-TWO-ATTEMPTS",
+        "requirement_ids": [
+          "AUT-03",
+          "QUI-02",
+          "PRO-01",
+          "UI-17",
+          "SCR-07"
+        ],
+        "title": "Quiz: convalida del pool, revisione fissata e due tentativi",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-16",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49662192830/artifacts/16936918431",
+          "pr": 1759,
+          "commit": "ffbd1b7acdd56e63debcb0d90d67f76b5a6fbad3"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_AFTERNOON_QUIZ_VIDEO.md",
+        "evidence_note": "Pool insufficiente rifiutato; poi v1 resta selezionata mentre la banca passa a v2. Scelta salvata e ripresa, 0/1 senza feedback e poi 1/1 con spiegazione v1; nessuna prova di rete o timer."
+      },
+      {
+        "id": "QA-07469-AFTERNOON-QUIZ-PUBLISHED-LINK",
+        "requirement_ids": [
+          "DOC-02",
+          "SCR-13"
+        ],
+        "title": "Il titolo quiz nel curriculum pubblicato non porta all’editor",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-16",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49662192830/artifacts/16936918431",
+          "pr": 1759,
+          "commit": "ffbd1b7acdd56e63debcb0d90d67f76b5a6fbad3"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_AFTERNOON_QUIZ_VIDEO.md",
+        "evidence_note": "Titolo presente come testo, senza percorso all'editor dal programma pubblicato; ricollaudo #1779."
+      },
+      {
+        "id": "QA-07469-AFTERNOON-QUIZ-SUSPEND-HISTORY",
+        "requirement_ids": [
+          "ISC-07",
+          "REP-02",
+          "SCR-16",
+          "UI-11"
+        ],
+        "title": "Sospensione con testi contrastanti e storico ripristinato",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-16",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49662192830/artifacts/16936918431",
+          "pr": 1759,
+          "commit": "ffbd1b7acdd56e63debcb0d90d67f76b5a6fbad3"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_AFTERNOON_QUIZ_VIDEO.md",
+        "evidence_note": "Accesso fisico all'aula negato, procedura e storico corretti, ma testi contraddittori nella scheda rimangono #1773. Il successo riguarda diniego e ripristino, non i testi."
+      },
+      {
+        "id": "QA-07469-AFTERNOON-VIMEO-POLICY",
+        "requirement_ids": [
+          "VID-02",
+          "PRO-05",
+          "SCR-08",
+          "PRI-03"
+        ],
+        "title": "Vimeo ufficiale: blocco di pubblicazione, ripristino policy e nessun credito",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-16",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49662192830/artifacts/16936918431",
+          "pr": 1759,
+          "commit": "ffbd1b7acdd56e63debcb0d90d67f76b5a6fbad3"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_AFTERNOON_QUIZ_VIDEO.md",
+        "evidence_note": "Policy bloccata rifiuta V3; con policy temporanea iframe inizializzato ma Play non riproduce. Trascrizione locale visibile. Dopo ripristino zero iframe, 0%; risultato positivo solo per policy, nessun credito e trascrizione."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-16T13:20:20Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49805005387/artifacts/17004018122"
+    "createdAt": "2026-12-16T13:41:54Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49809123850/artifacts/17007075493"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
