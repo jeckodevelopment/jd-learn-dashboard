@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-17T22:42:45.128596+00:00",
+  "generatedAt": "2026-12-17T22:52:15.258469+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "fa74269cd2c86a2a673fa28abf6838b5997216a2",
+  "sourceCommit": "ef65589e18840fa517d00ec891c9a019d35d482d",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.48,
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 36,
+    "issuesOpen": 38,
     "p0": 0,
     "p1": 20
   },
   "prs": [
+    {
+      "number": 1939,
+      "title": "Registra il collaudo 9K di fallback nativo, audit e storico",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1939",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-17T22:51:56Z",
+      "mergedAt": "2026-12-17T22:51:53Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "7e0eefda91128be03ec2023ea5e4e78bce67e425",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50175710159"
+      }
+    },
     {
       "number": 1938,
       "title": "Registra il collaudo 9K di logout, pulizia, migrazione e calendario",
@@ -426,9 +446,9 @@
       "milestone": "1.0.0",
       "headSha": "ce30a1b7ecfb13e30999ec4819fef4d3b297e7e9",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50140610708"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1735,29 +1755,27 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1806,
-      "title": "docs(qa): registra la divergenza a fine pubblicazione e riapre UI-14",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1806",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-16T15:32:13Z",
-      "mergedAt": "2026-12-16T15:32:11Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "47cea0781a3a7979bb5bd9b83cb36debbfff0e1d",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1941,
+      "title": "Toggle Editor mostra una textarea modificabile ma nascosta all’accessibilità",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1941",
+      "priority": "Non assegnata",
+      "labels": [],
+      "updated": "2026-12-17T22:50:48Z",
+      "milestone": null
+    },
+    {
+      "number": 1940,
+      "title": "La copertina salvata aggiorna subito la scheda del corso, ma non il catalogo",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1940",
+      "priority": "Non assegnata",
+      "labels": [],
+      "updated": "2026-12-17T22:46:16Z",
+      "milestone": null
+    },
     {
       "number": 1928,
       "title": "Verificare la visibilità dei campi aggiuntivi nelle lezioni pubblicate",
@@ -20016,13 +20034,188 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_LOGOUT_CLEANUP_MIGRATION.md#calendario-e-cambio-di-ora-legale",
         "evidence_note": "Europe/Rome 28 marzo 2027 02:30 accettata come 03:30 +02 senza avviso; ricollaudo #1906."
+      },
+      {
+        "id": "QA-07469-9K-SERVER-TEXT-POST",
+        "requirement_ids": [
+          "JOO-02",
+          "UI-11",
+          "HTTP-02"
+        ],
+        "title": "Completamento testuale con POST server",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_NATIVE_FALLBACK_AUDIT_AND_COURSE_HISTORY.md#completamento-testuale-con-post-server",
+        "evidence_note": "Sul template indipendente temporaneo senza slot script Joomla Web Asset Manager, nessuno script applicativo o inline eseguibile era presente; rimaneva lo script del provider jinstant-bar.js. Il discente sintetico #257 su V6, iscrizione #7 a 0%, usa Invio sul normale pulsante HTML POST Mark lesson as completed. La stessa lezione si riapre completata al 33%, confermato dal registro indipendente. Ripristinata Cassiopeia, al ricaricamento rimane 33%. Non è una prova con JavaScript disattivato a livello browser, né copre i quiz."
+      },
+      {
+        "id": "QA-07469-9K-MIGRATION-AUDIT",
+        "requirement_ids": [
+          "SCR-15"
+        ],
+        "title": "Traccia nativa della migrazione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_NATIVE_FALLBACK_AUDIT_AND_COURSE_HISTORY.md#traccia-nativa-della-migrazione",
+        "evidence_note": "In User Actions Log, Extension JD Learn, una riga visibile per la migrazione sintetica #3→#9: amministratore, versione di destinazione #8, un completamento e data/ora. Il riferimento rimanda alla motivazione nel job #1, senza riportarne il testo in lista. Nessun export o verifica esaustiva della ricerca."
+      },
+      {
+        "id": "QA-07469-9K-ADMIN-CONTROL-LABELS",
+        "requirement_ids": [
+          "UI-02",
+          "DOC-06",
+          "ACC-01"
+        ],
+        "title": "Inventario limitato dei controlli nel backend",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_NATIVE_FALLBACK_AUDIT_AND_COURSE_HISTORY.md#inventario-limitato-dei-controlli-nel-backend",
+        "evidence_note": "Atum inglese, sola lettura: 143 occorrenze visibili input/select/textarea in 11 contesti (corso 15, accesso/pubblicazione 11, certificato 1, override mail 15, opzioni 21, docente 13, diagnostica 5, curriculum V7 2, lezione testuale 15, quiz 20, materiali 25). Nel filtro DOM ciascuna aveva label o nome ARIA; nessun riferimento aria-describedby già presente puntava a un elemento assente. Non dimostra che tutte le istruzioni siano associate (vedi #1921), né copre lettori di schermo, tutti i percorsi da tastiera, iframe o conformità WCAG. Editor chiusi con Cancel senza scritture."
+      },
+      {
+        "id": "QA-07469-9K-CANCELLED-ENROLMENT",
+        "requirement_ids": [
+          "ISC-04",
+          "CAT-02",
+          "SCR-15"
+        ],
+        "title": "Annullamento sintetico e copy della scheda",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_NATIVE_FALLBACK_AUDIT_AND_COURSE_HISTORY.md#annullamento-sintetico-e-copy-della-scheda",
+        "evidence_note": "Iscrizione sintetica #2 V2 allo 0%: l’anteprima Active→Cancelled indica che restano 0/2 nello storico e che l’azione non è reversibile, senza eliminazione. Dopo conferma esplicita, una sola transizione nello storico; edizione, progresso, inizio e ultima attività restano invariati. My courses mostra Enrollment cancelled, 0% e nessun Resume. La scheda pubblica non offre Resume né Enroll, ma mostra erroneamente copy di accesso autorizzato e iscrizione attiva (#1934). Outbox 0; nessun invio."
+      },
+      {
+        "id": "QA-07469-9K-NATIVE-INHERITANCE",
+        "requirement_ids": [
+          "CORE-04",
+          "UI-02"
+        ],
+        "title": "Ereditarietà nativa dei permessi del corso",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_NATIVE_FALLBACK_AUDIT_AND_COURSE_HISTORY.md#ereditarietà-nativa-dei-permessi-del-corso",
+        "evidence_note": "Con gruppo figlio sintetico senza utenti, Edit Own esplicito Allowed sul figlio ed ereditato sul padre risultano effettivamente Allowed sul figlio. Denied sul padre, dopo riapertura, lascia il selettore figlio Allowed ma imposta Not Allowed (Locked). Ripristinato Inherited sul padre, torna Allowed effettivo; ripristinato anche il figlio, entrambi Inherited / Not Allowed (Inherited). Edit Own e Edit State leggibili. Non prova scritture da parte di un utente con accesso ristretto né richieste dirette."
+      },
+      {
+        "id": "QA-07469-9K-COURSE-RESTORE-RESUME",
+        "requirement_ids": [
+          "LCM-02",
+          "ISC-04"
+        ],
+        "title": "Ripristino e riapertura separata del corso",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_NATIVE_FALLBACK_AUDIT_AND_COURSE_HISTORY.md#ripristino-e-riapertura-separata-del-corso",
+        "evidence_note": "Il corso sintetico B torna Published dopo Restore, ma didattica sospesa e ammissioni chiuse restano indipendenti. In My courses il discente #257 vede la sospensione senza Resume. L’operazione nativa Resume course, dopo anteprima con due iscritti e zero quiz attivi e conferma, ripristina Classroom available e Resume allo 0%. Open admissions ripristina separatamente il livello originario. Nessuna mail accodata."
+      },
+      {
+        "id": "QA-07469-9K-COURSE-PUBLICATION-END",
+        "requirement_ids": [
+          "LCM-02",
+          "CAT-02",
+          "ISC-04"
+        ],
+        "title": "Fine pubblicazione e ripresa personale",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_NATIVE_FALLBACK_AUDIT_AND_COURSE_HISTORY.md#fine-pubblicazione-e-ripresa-personale",
+        "evidence_note": "Sul corso B impostata solo Publication ends nel passato, senza fine didattica. Dal catalogo con accesso la scheda scompare; in My courses rimane Resume allo 0% e il suo collegamento nativo apre la stessa lezione testuale V2. Rimosso il termine, B ricompare a catalogo. Iscrizione #5 V1 completata 100% con istante invariato, #8 V2 attiva 0%, nessuna nuova riga. Riscontro mirato #1805 senza azioni sulla issue: non prova ospiti o aggiramento di controlli."
+      },
+      {
+        "id": "QA-07469-9K-CONSULTATION-DRAFT-PREFLIGHT",
+        "requirement_ids": [
+          "CORE-15",
+          "SCR-13"
+        ],
+        "title": "Controllo preliminare della consultazione in bozza",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_NATIVE_FALLBACK_AUDIT_AND_COURSE_HISTORY.md#controllo-preliminare-della-consultazione-in-bozza",
+        "evidence_note": "Nella sola bozza V7, Teaching rules passa da Learning with completion a Consultation only. La riapertura in una scheda indipendente mostra due blocchi espliciti: tutte le lezioni devono essere facoltative e i quiz non sono disponibili per la sola consultazione. My courses #257 conserva Classroom available, Resume e 33% su V6. Ripristinato Learning with completion, V7 resta Draft con quattro lezioni e indica «No basic structure blockers were detected.» Nessun tentativo di pubblicazione o prova positiva di una pubblicazione in consultazione."
+      },
+      {
+        "id": "QA-07469-9K-COURSE-HISTORICAL-CERT",
+        "requirement_ids": [
+          "CERT-03",
+          "CERT-05",
+          "LCM-02"
+        ],
+        "title": "Attestato storico dopo il ripristino del corso",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_NATIVE_FALLBACK_AUDIT_AND_COURSE_HISTORY.md#attestato-storico-dopo-il-ripristino-del-corso",
+        "evidence_note": "Dopo il ciclo Cestina → Ripristina → Pubblica del corso B e il ripristino di didattica, ammissioni e date, il titolare sintetico #254 vede un solo download in My certificates. Il PDF di 1589 byte ha SHA-256 848d94a902d29dda7cbab547ec911af397fcae8567786fb2c288a811f909f2e4 identico all’emissione iniziale e conserva nel testo estratto il titolo «QA 9K Certificato – Café e città». Nel backend V1 #5 resta Completed 100% con data originale invariata. Nessuna verifica su documenti di altri utenti."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-17T22:42:03Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50174095532/artifacts/17172172695"
+    "createdAt": "2026-12-17T22:49:34Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50175710159/artifacts/17172648208"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
