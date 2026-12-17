@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-17T19:10:50.582941+00:00",
+  "generatedAt": "2026-12-17T19:15:22.018019+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
   "sourceCommit": "15e8c491218a82592613dd6bc63bb1fbb46bc4b8",
   "progress": 100.0,
@@ -165,12 +165,32 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 0,
-    "issuesOpen": 13,
+    "prOpen": 1,
+    "issuesOpen": 14,
     "p0": 0,
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1901,
+      "title": "Registra collaudi su PDF storico, Scheduler e batch nativi",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1901",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-12-17T19:11:39Z",
+      "mergedAt": null,
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "1a042e03dd8f277aa7c342754e43e3e2dd7aed2b",
+      "ci": {
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50135105024"
+      }
+    },
     {
       "number": 1900,
       "title": "Registra collaudi su Vimeo, consultazione e quiz a tempo",
@@ -424,9 +444,9 @@
       "milestone": "1.0.0",
       "headSha": "ce184660849c1edabd078a908542811eb500816e",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50088284200"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1758,6 +1778,18 @@
     }
   ],
   "issues": [
+    {
+      "number": 1902,
+      "title": "Materiali: la pagina 409 non consente di recuperare la descrizione dopo un conflitto fra schede",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1902",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-17T19:12:04Z",
+      "milestone": null
+    },
     {
       "number": 1899,
       "title": "Sospensione iscrizione: l’anteprima obsoleta porta a una pagina di errore senza rigenerazione",
