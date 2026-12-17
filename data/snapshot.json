@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-17T10:12:43.748544+00:00",
+  "generatedAt": "2026-12-17T10:29:35.444473+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "a4b70faff7cfb73a67f4d12ec8ae1c7957955b6b",
+  "sourceCommit": "e4a63e708a0088a81914048d41c6daa94456c3dd",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.48,
@@ -172,6 +172,26 @@
   },
   "prs": [
     {
+      "number": 1851,
+      "title": "Registra collaudi parziali sui percorsi e l'aiuto contestuale Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1851",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-17T10:29:16Z",
+      "mergedAt": "2026-12-17T10:29:14Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "97be2490c9e535d7a0dc09c44c310f99add135e2",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50030246733"
+      }
+    },
+    {
       "number": 1850,
       "title": "Registra collaudi Joomla su docenti, programma e pubblicazione",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1850",
@@ -303,9 +323,9 @@
       "milestone": "1.0.0",
       "headSha": "cd41e1dbf651a446668c36988b22b87d910f1454",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49939518798"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1736,26 +1756,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "c3fbb5cb1aab6468162528b1aaec57d6762e2bc8",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1741,
-      "title": "docs(qa): accetta Scheduler nativo JOO-04",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1741",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-15T15:42:51Z",
-      "mergedAt": "2026-12-15T15:42:49Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "bd3cec4946b9d47ff6d1d9611748e501f83df085",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -16346,13 +16346,49 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_EDITORIAL_FOLLOWUP.md#aut-03-prima-pubblicazione-in-sola-consultazione",
         "evidence_note": "Corso nuovo: due testi facoltativi salvati, prerequisito iniziale segnalato e rimosso; preflight verde, prima V1 pubblicata e lettura dei due testi senza comando di completamento o progresso. Nessuna nuova riga outbox dopo disattivazione delle opzioni operative. #1763 non riprodotta, resta aperta."
+      },
+      {
+        "id": "QA-LCM-07469-PATHWAY-MENU-ARCHIVE-ACCESS",
+        "requirement_ids": [
+          "LCM-05"
+        ],
+        "title": "Percorso: menu nativo, archiviazione e livello di accesso",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50021369678/artifacts/17101685147",
+          "pr": 1846,
+          "commit": "b45d7d7684a033e74355cff8f9461858f1a86562"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_PATHWAY_HELP.md#percorso-visibile-dal-menu-nativo",
+        "evidence_note": "Menu Joomla per la categoria Public: una scheda e due corsi in ordine; valori 10/20 normalizzati a 0/1. Archiviazione rimuove la scheda; ripubblicazione ripristina i passi; Special nasconde il percorso allo stesso Registered, Public lo restituisce. Due Resume preesistenti e riepilogo 0% invariati; ospite, altri ruoli, progresso non zero e Finder non collaudati."
+      },
+      {
+        "id": "QA-DOC-07469-PATHWAY-HELP-EN-IT",
+        "requirement_ids": [
+          "DOC-06"
+        ],
+        "title": "Percorsi: guida contestuale e aiuti dei campi IT/EN",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50021369678/artifacts/17101685147",
+          "pr": 1846,
+          "commit": "b45d7d7684a033e74355cff8f9461858f1a86562"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_PATHWAY_HELP.md#aiuto-contestuale-it-e-en",
+        "evidence_note": "Help Joomla aperto via Invio nelle due viste in IT/EN, destinazioni e intestazioni pertinenti. I campi spiegano che aggiungere corsi non attribuisce iscrizioni/accesso e che precede l’ordine minore. Lingua di sessione ripristinata, moduli chiusi senza salvataggio. Nessuna prova mobile, assistiva, indipendente o di tutte le altre viste."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-17T10:11:50Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50027095573/artifacts/17103722015"
+    "createdAt": "2026-12-17T10:28:52Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50030246733/artifacts/17105141011"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
