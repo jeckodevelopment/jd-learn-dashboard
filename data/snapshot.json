@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-17T15:35:21.133235+00:00",
+  "generatedAt": "2026-12-17T15:48:55.456904+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "8d9f9baa1cb768d5e8c272a6e72df5eca13aad0d",
+  "sourceCommit": "5e88dd04d77e04773e48e81166ffc05240eee959",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.48,
@@ -166,11 +166,30 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 3,
+    "issuesOpen": 2,
     "p0": 0,
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1878,
+      "title": "fix: rientro pubblico dopo il logout dalla dashboard",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1878",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-17T15:48:37Z",
+      "mergedAt": "2026-12-17T15:48:34Z",
+      "labels": [
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "0b8d1bec770123dbf4f4abf88eec164e0276b3aa",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816"
+      }
+    },
     {
       "number": 1876,
       "title": "fix(classroom): omette i campi didattici vuoti",
@@ -362,9 +381,9 @@
       "milestone": "1.0.0",
       "headSha": "dfa9cebed60ad9e2fe5253c6d1389df3768632cc",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50055506019"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1736,40 +1755,9 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1768,
-      "title": "docs(qa): record quiz access recovery and pathway lifecycle",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1768",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-16T08:55:15Z",
-      "mergedAt": "2026-12-16T08:55:13Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "0c8036799481d1f577a38e952b0a523544129428",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
-    {
-      "number": 1877,
-      "title": "My learning: il logout nativo torna alla dashboard protetta con errore 401",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1877",
-      "priority": "P2",
-      "labels": [
-        "P2"
-      ],
-      "updated": "2026-12-17T15:31:55Z",
-      "milestone": "1.0.0"
-    },
     {
       "number": 1763,
       "title": "Prima pubblicazione: corso di sola consultazione bloccato nonostante il preflight verde",
@@ -1779,7 +1767,7 @@
         "bug",
         "P1"
       ],
-      "updated": "2026-12-17T14:04:35Z",
+      "updated": "2026-12-17T15:43:41Z",
       "milestone": "1.0.0"
     },
     {
@@ -16942,8 +16930,8 @@
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-17T15:33:07Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50088284200/artifacts/17133203324"
+    "createdAt": "2026-12-17T15:45:18Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
