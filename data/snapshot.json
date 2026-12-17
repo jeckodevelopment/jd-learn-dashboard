@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-17T21:56:14.987572+00:00",
+  "generatedAt": "2026-12-17T22:05:19.252048+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "9f5a228401e1311ed54761458fe2060cae9f8695",
+  "sourceCommit": "7ea08601ca7114616f69bb398d401f363c6afb29",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.48,
@@ -168,9 +168,29 @@
     "prOpen": 0,
     "issuesOpen": 32,
     "p0": 0,
-    "p1": 14
+    "p1": 16
   },
   "prs": [
+    {
+      "number": 1931,
+      "title": "Registra il collaudo 9K di materiali, revisione e anteprima",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1931",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-17T22:04:58Z",
+      "mergedAt": "2026-12-17T22:04:55Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "d741beaf39c16d9ad482aee5c8af92fcdfefa37f",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50167191316"
+      }
+    },
     {
       "number": 1929,
       "title": "Registra il collaudo 9K di percorsi, docente, opzioni e template email",
@@ -446,9 +466,9 @@
       "milestone": "1.0.0",
       "headSha": "58e26643cb7181cc060eaccf45226064d0323b0c",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50128661783"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1735,26 +1755,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1799,
-      "title": "docs(qa): registra completamento percorso, ripristino e diagnosi CI",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1799",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-16T14:40:33Z",
-      "mergedAt": "2026-12-16T14:40:31Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "cefa68824b2f72d4934a1c8ac4ba6e92f5554b57",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1762,28 +1762,37 @@
       "number": 1930,
       "title": "Diagnostica Scheduler: indicazione sugli invii manuali anche per pulizia materiali e recupero attestati",
       "url": "https://github.com/jeckodevelopment/jd_learn/issues/1930",
-      "priority": "Non assegnata",
-      "labels": [],
-      "updated": "2026-12-17T21:55:53Z",
-      "milestone": null
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-17T21:59:54Z",
+      "milestone": "1.0.0"
     },
     {
       "number": 1928,
       "title": "Verificare la visibilità dei campi aggiuntivi nelle lezioni pubblicate",
       "url": "https://github.com/jeckodevelopment/jd_learn/issues/1928",
-      "priority": "Non assegnata",
-      "labels": [],
-      "updated": "2026-12-17T21:41:41Z",
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-17T21:59:35Z",
       "milestone": null
     },
     {
       "number": 1927,
       "title": "Materiali extra: il riuso già presente nello stesso ambito manda l'editor su una pagina 409",
       "url": "https://github.com/jeckodevelopment/jd_learn/issues/1927",
-      "priority": "Non assegnata",
-      "labels": [],
-      "updated": "2026-12-17T21:39:17Z",
-      "milestone": null
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-17T21:59:19Z",
+      "milestone": "1.0.0"
     },
     {
       "number": 1925,
@@ -19429,13 +19438,127 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_PATHWAY_TEACHER_MAIL.md#template-email-italiano-e-reinstallazione",
         "evidence_note": "Oggetto, testo e HTML personalizzati identici dopo stesso ZIP. Valori originali ripristinati, Outbox a zero e consegna disattivata."
+      },
+      {
+        "id": "QA-07469-9K-LINKED-REPLACEMENT",
+        "requirement_ids": [
+          "MAT-02",
+          "MAT-06",
+          "AUT-03"
+        ],
+        "title": "Sostituzione indipendente del materiale collegato",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_MATERIAL_REVIEW_PREVIEW.md#collegamento-e-sostituzione-indipendente",
+        "evidence_note": "V5: il TXT sostituisce il file del corso mantenendo ID #5; #7 mantiene PDF originale. Conferma conserva iscrizioni V1–V4, senza migrare."
+      },
+      {
+        "id": "QA-07469-9K-DUP-LINK-RECOVERY",
+        "requirement_ids": [
+          "MAT-02"
+        ],
+        "title": "Recupero ordinario da collegamento duplicato",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_MATERIAL_REVIEW_PREVIEW.md#collegamento-e-sostituzione-indipendente",
+        "evidence_note": "Duplicato rifiutato senza nuova riga; pagina separata 409, #1927."
+      },
+      {
+        "id": "QA-07469-9K-LINKED-PRIVATE-DOWNLOAD",
+        "requirement_ids": [
+          "MAT-04",
+          "MAT-05",
+          "MAT-07"
+        ],
+        "title": "Download distinti e revoca con lezione Documento facoltativa",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_MATERIAL_REVIEW_PREVIEW.md#collegamento-e-sostituzione-indipendente",
+        "evidence_note": "V5 download TXT del corso e PDF lezione con hash originali; progresso 0%. Blocco account sintetico: vecchio link PDF 401 senza file."
+      },
+      {
+        "id": "QA-07469-9K-STALE-PUBLICATION",
+        "requirement_ids": [
+          "AUT-03"
+        ],
+        "title": "Revisione di pubblicazione obsoleta",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_MATERIAL_REVIEW_PREVIEW.md#conferma-di-pubblicazione-obsoleta",
+        "evidence_note": "Dopo un salvataggio in altra scheda, il normale invio della revisione obsoleta non pubblica la V7, non sovrascrive il titolo e lascia invariati contenuto e progresso V6."
+      },
+      {
+        "id": "QA-07469-9K-PREVIEW-STALE-RECOVERY",
+        "requirement_ids": [
+          "MAIL-06",
+          "MAIL-07",
+          "MAIL-08"
+        ],
+        "title": "Anteprima con destinatari aggiornati",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_MATERIAL_REVIEW_PREVIEW.md#anteprima-e-selezione-obsoleta-dei-destinatari",
+        "evidence_note": "Due attivi, segnaposto espanso e nessun indirizzo; dopo sospensione avviso contestuale, bozza conservata, selezione vuota e una sola nuova selezione. Outbox 0, nessuna consegna."
+      },
+      {
+        "id": "QA-07469-9K-PREVIEW-SINGULAR",
+        "requirement_ids": [
+          "MAIL-07"
+        ],
+        "title": "Dicitura anteprima con un destinatario",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_MATERIAL_REVIEW_PREVIEW.md#anteprima-e-selezione-obsoleta-dei-destinatari",
+        "evidence_note": "Nuova selezione singola corretta nel conteggio, dicitura già documentata in #1909."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-17T21:55:33Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50165367687/artifacts/17169175991"
+    "createdAt": "2026-12-17T22:02:55Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50167191316/artifacts/17166799588"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
