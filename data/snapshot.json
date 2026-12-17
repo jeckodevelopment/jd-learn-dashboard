@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-17T22:33:40.001306+00:00",
+  "generatedAt": "2026-12-17T22:42:45.128596+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "de0e13f120d0ae3acc9ce1fedc524e0ec5f127e4",
+  "sourceCommit": "fa74269cd2c86a2a673fa28abf6838b5997216a2",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.48,
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 35,
+    "issuesOpen": 36,
     "p0": 0,
-    "p1": 18
+    "p1": 20
   },
   "prs": [
+    {
+      "number": 1938,
+      "title": "Registra il collaudo 9K di logout, pulizia, migrazione e calendario",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1938",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-17T22:42:26Z",
+      "mergedAt": "2026-12-17T22:42:24Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "327e4bc76ecf7cc4543b5d83312b70b431d81eee",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50174095532"
+      }
+    },
     {
       "number": 1935,
       "title": "Registra il collaudo 9K di ACL corsi e check-in docenti",
@@ -426,9 +446,9 @@
       "milestone": "1.0.0",
       "headSha": "b52bbd9ca8c8ea2bbf14655f498a16a966ab10d1",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50137145510"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1735,37 +1755,44 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1803,
-      "title": "docs(qa): completa il collaudo UI-08 dei componenti visuali",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1803",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-16T15:19:34Z",
-      "mergedAt": "2026-12-16T15:19:32Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "05dc83ff49f696d3610f9edfbf92d0f246de8ff4",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
     {
+      "number": 1928,
+      "title": "Verificare la visibilità dei campi aggiuntivi nelle lezioni pubblicate",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1928",
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-17T22:36:23Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 1937,
+      "title": "Il link «My courses» da My certificates non usa la voce di menu dedicata",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1937",
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-17T22:35:57Z",
+      "milestone": "1.0.0"
+    },
+    {
       "number": 1936,
       "title": "Filtri backend IT: il comando accessibile dei selettori resta «Remove item»",
       "url": "https://github.com/jeckodevelopment/jd_learn/issues/1936",
-      "priority": "Non assegnata",
-      "labels": [],
-      "updated": "2026-12-17T22:30:11Z",
-      "milestone": null
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-17T22:35:39Z",
+      "milestone": "1.0.0"
     },
     {
       "number": 1934,
@@ -1802,18 +1829,6 @@
       ],
       "updated": "2026-12-17T21:59:54Z",
       "milestone": "1.0.0"
-    },
-    {
-      "number": 1928,
-      "title": "Verificare la visibilità dei campi aggiuntivi nelle lezioni pubblicate",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1928",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-17T21:59:35Z",
-      "milestone": null
     },
     {
       "number": 1927,
@@ -19890,13 +19905,124 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_COURSE_BATCH_TEACHER_CHECKIN.md#orario-answers-saved",
         "evidence_note": "Answers saved cambia a ogni ricaricamento osservato senza nuova modifica; #1933."
+      },
+      {
+        "id": "QA-07469-9K-QUIZ-LOGOUT-ROUTES",
+        "requirement_ids": [
+          "CORE-02"
+        ],
+        "title": "Destinazioni esplicita e predefinita del logout quiz",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_LOGOUT_CLEANUP_MIGRATION.md#destinazione-del-logout-dal-quiz-scaduto",
+        "evidence_note": "Dal quiz scaduto, Logout nativo prima alla voce pubblica configurata e poi alla scheda corso pubblica con campi vuoti; nessun 401/403, modulo ripristinato."
+      },
+      {
+        "id": "QA-07469-9K-MATERIAL-CLEANUP-MANUAL",
+        "requirement_ids": [
+          "CORE-19",
+          "PERF-08"
+        ],
+        "title": "Pulizia manuale limitata senza oggetti idonei",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_LOGOUT_CLEANUP_MIGRATION.md#pulizia-manuale-con-limite-uno",
+        "evidence_note": "Due avvii manuali con massimo 1, nessun fallimento, task disabilitato e due metadati V5 invariati. Nessuna rimozione o cron provati."
+      },
+      {
+        "id": "QA-07469-9K-MIGRATE-PREVIEW-TEXT",
+        "requirement_ids": [
+          "AUT-04"
+        ],
+        "title": "Anteprima di una sola mappatura testuale",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_LOGOUT_CLEANUP_MIGRATION.md#anteprima-e-migrazione-esplicita",
+        "evidence_note": "Anteprima da zero a un testo mappato; nessuna conferma e iscrizione V3 Active al 50% invariata."
+      },
+      {
+        "id": "QA-07469-9K-MIGRATE-RESUME-IT",
+        "requirement_ids": [
+          "AUT-04",
+          "REP-02"
+        ],
+        "title": "Migrazione esplicita e ripresa in italiano",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_LOGOUT_CLEANUP_MIGRATION.md#anteprima-e-migrazione-esplicita",
+        "evidence_note": "Iscrizione V3 Migrated al 50%, nuova V6 Active al 33%; Riprendi in italiano apre la nuova aula: testo successivo 66%, quiz 1/1 e 100% con un solo timestamp; V3 resta Migrated 50%, Outbox 0."
+      },
+      {
+        "id": "QA-07469-9K-CALENDAR-OFFSETS",
+        "requirement_ids": [
+          "STA-01"
+        ],
+        "title": "Offset stagionali e ripristino del calendario",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_LOGOUT_CLEANUP_MIGRATION.md#calendario-e-cambio-di-ora-legale",
+        "evidence_note": "Europe/Rome +01 in inverno e +02 in estate; due iscrizioni immutate, impostazioni UTC e calendario originari ripristinati esattamente."
+      },
+      {
+        "id": "QA-07469-9K-CALENDAR-GAP",
+        "requirement_ids": [
+          "CORE-20",
+          "STA-01"
+        ],
+        "title": "Ora locale inesistente accettata",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_LOGOUT_CLEANUP_MIGRATION.md#calendario-e-cambio-di-ora-legale",
+        "evidence_note": "Europe/Rome 28 marzo 2027 02:30 accettata come 03:30 +02 senza avviso; ricollaudo #1906."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-17T22:32:53Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50172247711/artifacts/17171252956"
+    "createdAt": "2026-12-17T22:42:03Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50174095532/artifacts/17172172695"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
