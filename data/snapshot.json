@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-17T19:38:45.603305+00:00",
+  "generatedAt": "2026-12-17T19:49:36.721132+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "08494925f1995b1bfbad716ea0e7d4bdbcfc2dc4",
+  "sourceCommit": "a75fb968c6a76ae595fec90e3912bf503c4bed06",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.48,
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 18,
+    "issuesOpen": 20,
     "p0": 0,
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1908,
+      "title": "Registra collaudi su campi, iscrizioni, calendario e audio",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1908",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-17T19:49:13Z",
+      "mergedAt": "2026-12-17T19:49:10Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "ce30a1b7ecfb13e30999ec4819fef4d3b297e7e9",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50140610708"
+      }
+    },
     {
       "number": 1904,
       "title": "Registra collaudi su materiali, Privacy e attestati",
@@ -426,9 +446,9 @@
       "milestone": "1.0.0",
       "headSha": "f85e128cb8b3e2fdda36d4c2cf81b1322af9c6ac",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50093724886"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1735,36 +1755,25 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1788,
-      "title": "Collaudo Joomla: emissione storica, blocco e recupero dell’attestato",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1788",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-16T11:43:13Z",
-      "mergedAt": "2026-12-16T11:43:10Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "bde3c3f8e23983f3df4e6aed3e8e5758e3595447",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
     {
-      "number": 1907,
-      "title": "Lezione audio già completata: il pulsante Mark lesson as completed resta visibile",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1907",
+      "number": 1910,
+      "title": "Banca domande: conflitto 409 con messaggio sul corso e nessun recupero nel form",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1910",
       "priority": "Non assegnata",
       "labels": [],
-      "updated": "2026-12-17T19:36:10Z",
+      "updated": "2026-12-17T19:49:00Z",
+      "milestone": null
+    },
+    {
+      "number": 1909,
+      "title": "Anteprima Message learners in inglese: destinatario d’esempio italiano e plurale con un solo iscritto",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1909",
+      "priority": "Non assegnata",
+      "labels": [],
+      "updated": "2026-12-17T19:44:36Z",
       "milestone": null
     },
     {
@@ -1773,7 +1782,16 @@
       "url": "https://github.com/jeckodevelopment/jd_learn/issues/1906",
       "priority": "Non assegnata",
       "labels": [],
-      "updated": "2026-12-17T19:31:46Z",
+      "updated": "2026-12-17T19:42:52Z",
+      "milestone": null
+    },
+    {
+      "number": 1907,
+      "title": "Lezione audio già completata: il pulsante Mark lesson as completed resta visibile",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1907",
+      "priority": "Non assegnata",
+      "labels": [],
+      "updated": "2026-12-17T19:36:10Z",
       "milestone": null
     },
     {
@@ -18226,13 +18244,180 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_PRIVACY_ADMISSION_AND_CERTIFICATE.md#secondo-attestato-separato-per-discente",
         "evidence_note": "#2 generato dopo completamento, #1 invariato; il PDF #2 da discente e amministrazione coincide. Nessuna revoca."
+      },
+      {
+        "id": "QA-07469-CAMPO-CORSO",
+        "requirement_ids": [
+          "CORE-10"
+        ],
+        "title": "Campo corso",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_FIELDS_ADMISSIONS_PDF_CALENDAR_AUDIO.md#campo-corso",
+        "evidence_note": "Campo #2 EN/Registered: None esclude il campo, categoria reale lo ripristina. Do not automatically display lo nasconde, After display content/Hide mostra solo il valore dopo Full description, Before/Show lo mostra prima di Presentation. Ripristinati All, categoria e default."
+      },
+      {
+        "id": "QA-07469-ISCRIZIONE-OBSOLETA",
+        "requirement_ids": [
+          "ISC-01",
+          "STU-01"
+        ],
+        "title": "Iscrizione obsoleta",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_FIELDS_ADMISSIONS_PDF_CALENDAR_AUDIO.md#iscrizione-obsoleta",
+        "evidence_note": "#1905: dopo anteprima #155, passando input a #152 la conferma resta disponibile e iscrive solo #155 Active/0%. Cancel enrollment: Cancelled con log e 0%; My courses mostra Enrollment cancelled senza CTA aula."
+      },
+      {
+        "id": "QA-07469-RECUPERO-PDF-IN-DUE-ESECUZIONI",
+        "requirement_ids": [
+          "PERF-08",
+          "CORE-19"
+        ],
+        "title": "Recupero PDF in due esecuzioni",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_FIELDS_ADMISSIONS_PDF_CALENDAR_AUDIO.md#recupero-pdf-in-due-esecuzioni",
+        "evidence_note": "Lavoro PDF #2 selettivo ID 1/2: task nativo #6, Manual max 1 esplicitamente avviato due volte mentre disabilitato per pianificazione. Queued 0/2 → Queued 1/2 → Completed 2/2, exit 0; hash PDF originari invariati. Task mail Disabled/Never, nessun guasto forzato."
+      },
+      {
+        "id": "QA-07469-REVOCA-NATIVE-DEL-LIVELLO",
+        "requirement_ids": [
+          "CORE-03"
+        ],
+        "title": "Revoca native del livello",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_FIELDS_ADMISSIONS_PDF_CALENDAR_AUDIO.md#revoca-native-del-livello",
+        "evidence_note": "Livello custom Registered+Super Users limitato a Super Users, stesso gruppo e sessione #155: storico 66%, niente Resume, catalogo/scheda pubblici. SEF ON/OFF; ripristinando Registered, stessa sessione 66% Resume. SEF e Registered sul corso ripristinati. Nessuna prova proxy/CDN."
+      },
+      {
+        "id": "QA-07469-CATALOGO-SECONDARIO-SEF",
+        "requirement_ids": [
+          "CAT-01"
+        ],
+        "title": "Catalogo secondario SEF",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_FIELDS_ADMISSIONS_PDF_CALENDAR_AUDIO.md#catalogo-secondario-sef",
+        "evidence_note": "Search/Apply conserva alias e Itemid=108, un risultato atteso. Prova browser, non CI."
+      },
+      {
+        "id": "QA-07469-ORARIO-INESISTENTE",
+        "requirement_ids": [
+          "CORE-20"
+        ],
+        "title": "Orario inesistente",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_FIELDS_ADMISSIONS_PDF_CALENDAR_AUDIO.md#orario-inesistente",
+        "evidence_note": "#1906: corso #3, 28 marzo 2027 02:30 Europe/Rome normalizzato a 03:30 +02 con solo Course saved. Backend/frontend concordano sul valore normalizzato. Ripristinati calendario originale e UTC."
+      },
+      {
+        "id": "QA-07469-AUDIO-PRIVATO-FACOLTATIVO",
+        "requirement_ids": [
+          "LES-03",
+          "UI-11"
+        ],
+        "title": "Audio privato facoltativo",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_FIELDS_ADMISSIONS_PDF_CALENDAR_AUDIO.md#audio-privato-facoltativo",
+        "evidence_note": "#1907: MP3 sintetico 24676 B/4 s, lezione facoltativa #40. V2 approvata, #8 resta V1, nuova #13 V2. OFF indisponibile, trascrizione accessibile da tastiera, nessun download. ON Space riproduce fino a 4,0 s senza completamento automatico; click manuale persiste Completed nell’indice e 0% totale per facoltativa, ma il pulsante resta dopo reload e ripristino OFF. Nessun secondo click o duplicazione attestata."
+      },
+      {
+        "id": "QA-07469-CACHE-PROGRESSIVA-JOOMLA",
+        "requirement_ids": [
+          "PERF-06",
+          "CORE-21"
+        ],
+        "title": "Cache progressiva Joomla",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_FIELDS_ADMISSIONS_PDF_CALENDAR_AUDIO.md#cache-progressiva-joomla",
+        "evidence_note": "Cache progressiva OFF→ON→OFF. Dopo logout lo stesso URL da ospite non mostra attestati. Un altro discente #152 vede soltanto il proprio codice. Il cambio temporaneo del titolo pubblico Guest e il suo ripristino compaiono subito. Nessuna affermazione su cache hit, proxy o CDN."
+      },
+      {
+        "id": "QA-07469-MIGRAZIONE-ESPLICITA-A-ZERO",
+        "requirement_ids": [
+          "AUT-04",
+          "LCM-05"
+        ],
+        "title": "Migrazione esplicita a zero",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_FIELDS_ADMISSIONS_PDF_CALENDAR_AUDIO.md#migrazione-esplicita-a-zero",
+        "evidence_note": "Corso #5: migrazione esplicita dell’iscrizione #8 da V1 a V2 con zero trasferimenti. Sorgente Migrated e storico V1 conservato; nuova #14 Active, In progress, 0%, senza inferenze sull’etichetta. Iscrizione indipendente #13 invariata."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-17T19:28:29Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50137145510/artifacts/17156300744"
+    "createdAt": "2026-12-17T19:45:48Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50140610708/artifacts/17156276759"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
