@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-17T23:01:32.987729+00:00",
+  "generatedAt": "2026-12-17T23:11:07.952453+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "7b6d96d0655fc626d3fe21bb2e6c552ec9d9f897",
+  "sourceCommit": "ea96df37b59ea509ba2c85018aca1234df153fb7",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.48,
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 39,
+    "issuesOpen": 40,
     "p0": 0,
-    "p1": 23
+    "p1": 24
   },
   "prs": [
+    {
+      "number": 1944,
+      "title": "Registra il collaudo 9K di dashboard, docente e finestre",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1944",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-17T23:10:44Z",
+      "mergedAt": "2026-12-17T23:10:41Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "5fba7d95720409701937d9cb7dcd10bbd1edfde2",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50178896882"
+      }
+    },
     {
       "number": 1942,
       "title": "Registra il collaudo 9K di moduli, lingua, attestati e menu",
@@ -426,9 +446,9 @@
       "milestone": "1.0.0",
       "headSha": "f1c91ce49390468fc203b78550c1ce7ac6cf5fc4",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50144410019"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1735,29 +1755,21 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1808,
-      "title": "docs(qa): guide italiane, prerequisiti HTML5 e riordino",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1808",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-16T15:54:57Z",
-      "mergedAt": "2026-12-16T15:54:54Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "98087a621936693700affc3fc466f9ae89698d54",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1945,
+      "title": "Quiz: «Back to the lesson» lascia perdere la risposta appena scelta senza un avviso",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1945",
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-17T23:08:31Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1943,
       "title": "My courses: il testo del filtro attivo è quasi invisibile su Cassiopeia",
@@ -20386,13 +20398,126 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_MODULE_LOCALE_CERTIFICATE_MENU.md#contesto-menu-da-my-certificates",
         "evidence_note": "Da My certificates e da voce dedicata si raggiungono gli stessi stati, ma URL e H1 divergono in SEF, e in non-SEF resta Itemid 124 anziché 123; #1937."
+      },
+      {
+        "id": "QA-07469-9K-LEARNING-DASHBOARD",
+        "requirement_ids": [
+          "UI-13"
+        ],
+        "title": "Contatori dashboard e ripresa",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_DASHBOARD_TEACHER_WINDOWS.md#dashboard-personale-e-ripresa",
+        "evidence_note": "In progress 1, Not started 0, Completed 1, zero attestati; Continue learning sceglie A e Resume apre la stessa lezione al 33%."
+      },
+      {
+        "id": "QA-07469-9K-TEACHER-MENU",
+        "requirement_ids": [
+          "CORE-13"
+        ],
+        "title": "Voce docente SEF e fallback",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_DASHBOARD_TEACHER_WINDOWS.md#voce-menu-del-docente-e-fallback",
+        "evidence_note": "Tre superfici usano lo stesso alias Joomla; disattivando solo il menu dedicato la scheda corso torna alla rotta docente di catalogo."
+      },
+      {
+        "id": "QA-07469-9K-COURSE-WINDOW-HISTORY",
+        "requirement_ids": [
+          "STA-03",
+          "UI-11"
+        ],
+        "title": "Fine didattica e storico completato",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_DASHBOARD_TEACHER_WINDOWS.md#fine-didattica-e-storico-del-completato",
+        "evidence_note": "B resta a catalogo, Review apre lo storico al 100% in sola lettura; nuovo discente senza Enroll and start fino al ripristino della data."
+      },
+      {
+        "id": "QA-07469-9K-COURSE-WINDOW-EXPIRED",
+        "requirement_ids": [
+          "STA-03",
+          "UI-11",
+          "ISC-07"
+        ],
+        "title": "Lezione e quiz in sola lettura dopo la fine didattica",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_DASHBOARD_TEACHER_WINDOWS.md#finestra-chiusa-e-tempo-residuo-insufficiente",
+        "evidence_note": "A al 33%: lezione senza comando completamento, tentativo Expired 0/1 e 1/3 conservati, nessun nuovo avvio fino al ripristino."
+      },
+      {
+        "id": "QA-07469-9K-QUIZ-WINDOW-SHORT",
+        "requirement_ids": [
+          "STA-02"
+        ],
+        "title": "Residuo sotto la durata richiesta",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_DASHBOARD_TEACHER_WINDOWS.md#finestra-chiusa-e-tempo-residuo-insufficiente",
+        "evidence_note": "Restano 40 s, richiesti 60 s: nessun avvio o consumo, nessun accorciamento; dopo ripristino resta Expired 0/1 e 1/3."
+      },
+      {
+        "id": "QA-07469-9K-QUIZ-WINDOW-SNAPSHOT",
+        "requirement_ids": [
+          "STA-02",
+          "STA-03",
+          "UI-11"
+        ],
+        "title": "Consegna dopo fine didattica entro il timer originario",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_DASHBOARD_TEACHER_WINDOWS.md#tentativo-aperto-prima-della-fine-didattica",
+        "evidence_note": "Tentativo 2 iniziato 22:41:16; cutoff didattico 22:41:32; consegna 22:41:35 prima della scadenza 22:42:16, Passed 1/1, Submitted, progresso 66%."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-17T23:00:45Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50177333438/artifacts/17174016804"
+    "createdAt": "2026-12-17T23:08:22Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50178896882/artifacts/17173508635"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
