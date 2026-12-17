@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-17T18:09:46.312492+00:00",
+  "generatedAt": "2026-12-17T18:23:27.607119+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "2df9050eb7e893e6466c0e3e863f8e7c16ca8a04",
+  "sourceCommit": "13cb8b1676e1ec34b20ffdb348ee24fd301f86ef",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.48,
@@ -171,6 +171,26 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1891,
+      "title": "Registra collaudi su iscrizioni, layout e riordino nativo",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1891",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-17T18:23:04Z",
+      "mergedAt": "2026-12-17T18:23:01Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "b37613a65dcee2bb19ab2ad665b69f393c35c90c",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50122717093"
+      }
+    },
     {
       "number": 1890,
       "title": "Registra collaudi su materiali collegati, ruoli e calendario",
@@ -402,9 +422,9 @@
       "milestone": "1.0.0",
       "headSha": "3451b411bf0baef6915b3cc6271e329e8abbb26a",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50074231963"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1730,26 +1750,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "211d4f5cd8f7049697103e916bd0ff936ea13197",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1780,
-      "title": "Verbalizza le 29 guide amministrative, la proroga e l’attestato",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1780",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-16T10:20:43Z",
-      "mergedAt": "2026-12-16T10:20:41Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "063ad5d815ee023b870661eef8bcfe732ea17e5f",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -17603,13 +17603,90 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_MATERIAL_LINKS_PROVIDER_AND_CALENDAR.md#fine-promozionale-e-didattica-nello-storico",
         "evidence_note": "Nessuna nuova iscrizione dopo fine didattica, ma normali Resume e Review dallo storico conservano V5 33% e V1 100%; pulsanti frontend seguono calendario."
+      },
+      {
+        "id": "QA-07469-ADMISSION-STALE-REFUSAL-AND-FRESH-APPROVAL",
+        "requirement_ids": [
+          "ISC-01"
+        ],
+        "title": "Richiesta rifiutata da scheda obsoleta e approvazione distinta",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_ADMISSION_RESPONSIVE_AND_REORDER.md#richiesta-rifiutata-e-approvazione-distinta",
+        "evidence_note": "Nessun 409 o motivazione interna; nuova richiesta approvata una volta, V5 a 0%, posta e coda inattive."
+      },
+      {
+        "id": "QA-07469-ALTERNATE-TEMPLATES-320-360-KEYBOARD",
+        "requirement_ids": [
+          "UI-27",
+          "JOO-02"
+        ],
+        "title": "Layout alternativi a 320/360 px e focus nell’editor docente",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_ADMISSION_RESPONSIVE_AND_REORDER.md#layout-alternativi-e-focus-alla-tastiera",
+        "evidence_note": "Via iframe e CSS essenziale, nessun overflow nel campione; Tab e switcher docente funzionano. Non provati zoom, dispositivo fisico o lettore."
+      },
+      {
+        "id": "QA-07469-CURRICULUM-NOSCRIPT-NATIVE-MOVE",
+        "requirement_ids": [
+          "AUT-01",
+          "CORE-20",
+          "SCR-13"
+        ],
+        "title": "Riordino server del programma senza JavaScript",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_ADMISSION_RESPONSIVE_AND_REORDER.md#riordino-contestuale-senza-javascript",
+        "evidence_note": "Conferma nativa da tastiera, ordine persistito dopo reload e poi ripristinato in V6 bozza."
+      },
+      {
+        "id": "QA-07469-LESSON-EDITOR-STALE-SAVE-TWO-TABS",
+        "requirement_ids": [
+          "AUT-01",
+          "CORE-20",
+          "SCR-13"
+        ],
+        "title": "Rifiuto del salvataggio obsoleto della lezione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_ADMISSION_RESPONSIVE_AND_REORDER.md#salvataggio-obsoleto-del-titolo-della-lezione",
+        "evidence_note": "La scheda obsoleta non sovrascrive il titolo persistito dall’altra; titolo originale ripristinato e V5 invariata."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-17T18:03:39Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50119453965/artifacts/17147972550"
+    "createdAt": "2026-12-17T18:18:56Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50122717093/artifacts/17146934547"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
