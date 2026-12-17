@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-17T22:23:28.587495+00:00",
+  "generatedAt": "2026-12-17T22:33:40.001306+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "54ece08008fc92e795b0bb4cce93453b3b4c4fd7",
+  "sourceCommit": "de0e13f120d0ae3acc9ce1fedc524e0ec5f127e4",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.48,
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 34,
+    "issuesOpen": 35,
     "p0": 0,
-    "p1": 16
+    "p1": 18
   },
   "prs": [
+    {
+      "number": 1935,
+      "title": "Registra il collaudo 9K di ACL corsi e check-in docenti",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1935",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-17T22:33:12Z",
+      "mergedAt": "2026-12-17T22:33:10Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "6166f3d4ebc098187577178806f271c7c74b12e5",
+      "ci": {
+        "status": "completed",
+        "conclusion": "cancelled",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50172248569"
+      }
+    },
     {
       "number": 1932,
       "title": "Registra il collaudo 9K di ammissioni, diagnostica ed editor",
@@ -426,9 +446,9 @@
       "milestone": "1.0.0",
       "headSha": "1a042e03dd8f277aa7c342754e43e3e2dd7aed2b",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50135105024"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1735,46 +1755,41 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1802,
-      "title": "docs(qa): registra prerequisiti, rifiuto iscrizione e ritratto Contatti",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1802",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-16T14:59:52Z",
-      "mergedAt": "2026-12-16T14:59:50Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "f487c8282fce6266065235b2f16bcab93a4ed079",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
     {
+      "number": 1936,
+      "title": "Filtri backend IT: il comando accessibile dei selettori resta «Remove item»",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1936",
+      "priority": "Non assegnata",
+      "labels": [],
+      "updated": "2026-12-17T22:30:11Z",
+      "milestone": null
+    },
+    {
       "number": 1934,
       "title": "Scheda corso: una iscrizione annullata è presentata come «You are already enrolled»",
       "url": "https://github.com/jeckodevelopment/jd_learn/issues/1934",
-      "priority": "Non assegnata",
-      "labels": [],
-      "updated": "2026-12-17T22:18:19Z",
-      "milestone": null
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-17T22:26:05Z",
+      "milestone": "1.0.0"
     },
     {
       "number": 1933,
       "title": "Quiz: riaprendo un tentativo, l’orario «Answers saved» diventa quello del caricamento",
       "url": "https://github.com/jeckodevelopment/jd_learn/issues/1933",
-      "priority": "Non assegnata",
-      "labels": [],
-      "updated": "2026-12-17T22:06:14Z",
-      "milestone": null
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-17T22:25:49Z",
+      "milestone": "1.0.0"
     },
     {
       "number": 1930,
@@ -19745,13 +19760,143 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_ADMISSIONS_DIAGNOSTICS_HTML5.md#riordino-della-bozza-con-puntatore",
         "evidence_note": "Su V7 Draft e senza modifiche in sospeso, trascinare Step Two prima di Step One. L’interfaccia indica «Saving the new order…»; una scheda amministrativa distinta conferma Two, One, Quiz, Document. Il trascinamento inverso e una ricarica indipendente confermano il ripristino One, Two, Quiz, Document; V7 resta Draft con quattro lezioni. Non copre moduli diversi, navigazione senza JavaScript o modifiche non salvate (#1896 invariata)."
+      },
+      {
+        "id": "QA-07469-9K-COURSE-MIXED-RECORD-ACL",
+        "requirement_ids": [
+          "CORE-04"
+        ],
+        "title": "Operazione su due corsi con un diniego sul record",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_COURSE_BATCH_TEACHER_CHECKIN.md#selezione-mista-dei-corsi",
+        "evidence_note": "Il normale comando Trash respinge la selezione A+B con 403; un secondo elenco dello stesso operatore conferma entrambi Published."
+      },
+      {
+        "id": "QA-07469-9K-COURSE-RESTORE-ACL",
+        "requirement_ids": [
+          "CORE-04"
+        ],
+        "title": "Controllo positivo e ripristino del corso consentito",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_COURSE_BATCH_TEACHER_CHECKIN.md#controllo-positivo-e-ripristino",
+        "evidence_note": "L’operatore cestina il solo B e lo ripristina Unpublished; la successiva pubblicazione amministrativa conserva identità, V2 e iscrizioni V1/V2, senza riattivare didattica o ammissioni. Permessi e account ripristinati."
+      },
+      {
+        "id": "QA-07469-9K-TEACHER-CHECKIN",
+        "requirement_ids": [
+          "CORE-04"
+        ],
+        "title": "Stato del docente e sblocco Joomla circoscritto",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_COURSE_BATCH_TEACHER_CHECKIN.md#docenti-e-global-check-in",
+        "evidence_note": "Docente #2 da Published rev1 a Unpublished rev2; Global Check-in sulla sola tabella docenti libera un checkout. Non dimostra un diniego ACL per record."
+      },
+      {
+        "id": "QA-07469-9K-PREREQUISITE-CYCLE",
+        "requirement_ids": [
+          "AUT-01",
+          "SCR-13"
+        ],
+        "title": "Ciclo nei prerequisiti: rifiuto e correzione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_COURSE_BATCH_TEACHER_CHECKIN.md#ciclo-dei-prerequisiti-in-bozza-v7",
+        "evidence_note": "Il server rifiuta il ciclo nel form e conserva input accanto all’avviso. Una scheda indipendente esclude salvataggi parziali; il salvataggio corretto e il ripristino della bozza sono verificati."
+      },
+      {
+        "id": "QA-07469-9K-FRONTEND-DOM-ASSETS",
+        "requirement_ids": [
+          "PERF-09",
+          "CORE-21"
+        ],
+        "title": "Asset frontend dichiarati nel DOM",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_COURSE_BATCH_TEACHER_CHECKIN.md#asset-frontend-e-sessione-italiana",
+        "evidence_note": "CSS versionati senza doppioni nelle viste campionate; aula testuale V3 in italiano al 50%, due JS versionati aggiuntivi e nessun player o frame. Nessuna misura di rete o cache."
+      },
+      {
+        "id": "QA-07469-9K-QUIZ-ACCESS-REVOCATION",
+        "requirement_ids": [
+          "ISC-07",
+          "STU-03",
+          "SCR-07"
+        ],
+        "title": "Revoca, ripresa e scadenza del tentativo",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_COURSE_BATCH_TEACHER_CHECKIN.md#revoca-e-scadenza-di-un-tentativo-attivo",
+        "evidence_note": "Il normale reload restituisce 403 dopo revoca; riabilitando l’accesso tornano stesso tentativo, scadenza e risposta. A scadenza un solo tentativo Expired 0/1, iscrizione invariata."
+      },
+      {
+        "id": "QA-07469-9K-QUIZ-SAVED-CLOCK",
+        "requirement_ids": [
+          "SCR-07"
+        ],
+        "title": "Orario di salvataggio mostrato al refresh",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_COURSE_BATCH_TEACHER_CHECKIN.md#orario-answers-saved",
+        "evidence_note": "Answers saved cambia a ogni ricaricamento osservato senza nuova modifica; #1933."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-17T22:22:04Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50170407192/artifacts/17169987421"
+    "createdAt": "2026-12-17T22:32:53Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50172247711/artifacts/17171252956"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
