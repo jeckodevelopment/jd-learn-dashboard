@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-17T10:59:38.389924+00:00",
+  "generatedAt": "2026-12-17T11:18:21.146289+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "9fea5dd6f76296852dd7037102de5f75b415d1f7",
+  "sourceCommit": "204e540bcf246075e98e964c65e8c7cea2bb0349",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.48,
@@ -166,7 +166,7 @@
   "counts": {
     "requirements": 269,
     "prOpen": 1,
-    "issuesOpen": 5,
+    "issuesOpen": 6,
     "p0": 0,
     "p1": 1
   },
@@ -177,17 +177,37 @@
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1855",
       "status": "open",
       "draft": true,
-      "updated": "2026-12-17T10:54:39Z",
+      "updated": "2026-12-17T11:10:59Z",
       "mergedAt": null,
       "labels": [
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "5db5dbe47f226cbb9334456509b7073a4f2cba62",
+      "headSha": "bafa91473a28d5197fac7f0ba614808527f4b55b",
       "ci": {
         "status": "completed",
-        "conclusion": "failure",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50036307661"
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50039250537"
+      }
+    },
+    {
+      "number": 1856,
+      "title": "Registra collaudi Joomla su migrazione e permessi dei percorsi",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1856",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-17T11:17:54Z",
+      "mergedAt": "2026-12-17T11:17:51Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "5580c7b255909baebf4ea070a9b66079dc19916a",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50038731092"
       }
     },
     {
@@ -1760,29 +1780,20 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1745,
-      "title": "docs(qa): accetta categorie native Joomla CORE-01",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1745",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-15T16:24:41Z",
-      "mergedAt": "2026-12-15T16:24:39Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "cc068771ce11f3973e0882680550b1961256c50e",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1857,
+      "title": "My courses: un’iscrizione storica migrata mostra l’avviso di approvazione in attesa",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1857",
+      "priority": "P2",
+      "labels": [
+        "P2"
+      ],
+      "updated": "2026-12-17T11:14:14Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1854,
       "title": "Docenti: il link ai corsi assegnati usa il plurale anche con un solo corso",
@@ -16503,13 +16514,50 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_ENROLMENT_MIGRATION.md#aut-04-anteprima-migrazione-e-ricalcolo",
         "evidence_note": "V2→V3 nessun completamento trasferibile. V1→V3 importo iniziale zero; una equivalenza offerta sul testo, nessuna sul quiz. Dopo variazione, avviso e conferma disabilitata; Refresh preview da tastiera aggiorna a uno, rimuoverla/ricalcolare riporta zero, conferma abilitata. Nessuna conferma o scrittura: le tre iscrizioni rimangono Active nelle versioni originali 100/0/0. Ricollaudo #1800/#1842, nessuna nuova accettazione."
+      },
+      {
+        "id": "QA-AUT-07469-SYNTHETIC-MIGRATION-HISTORY-AND-RESUME",
+        "requirement_ids": [
+          "AUT-04",
+          "LCM-05"
+        ],
+        "title": "Migrazione sintetica: storico V1, nuova iscrizione V3 e ripresa",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50021369678/artifacts/17101685147",
+          "pr": 1846,
+          "commit": "b45d7d7684a033e74355cff8f9461858f1a86562"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_MIGRATION_HISTORY_AND_PATHWAY_ACL.md#aut-04-migrazione-sintetica-e-ripresa",
+        "evidence_note": "Un solo testo obbligatorio mappato. V1 Migrated/Completed 100% con data originale; V3 Active 50% senza data di completamento. Le altre due iscrizioni 0% invariate; quiz V1 Submitted 1/1 conta. Nel percorso lo stesso discente vede primo passo Not enrolled e secondo In progress 50% con Resume; la ripresa apre l’aula V3 al quiz non iniziato. Nessun nuovo tentativo o attestato verificato; cinque eventi precedenti in attesa, nessun tentativo di invio."
+      },
+      {
+        "id": "QA-CORE-07469-PATHWAY-CATEGORY-ACL-INHERITANCE",
+        "requirement_ids": [
+          "CORE-04"
+        ],
+        "title": "ACL nativa: ereditarietà circoscritta a un percorso",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50021369678/artifacts/17101685147",
+          "pr": 1846,
+          "commit": "b45d7d7684a033e74355cff8f9461858f1a86562"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_MIGRATION_HISTORY_AND_PATHWAY_ACL.md#core-04-ereditarieta-della-categoria-percorsi",
+        "evidence_note": "Debug Joomla: gruppo sintetico senza Manager/Super Users, Edit inizialmente Forbidden. Edit Allowed impostato solo sulla categoria percorsi, ereditato dal figlio; componente e record corso/docente invariati; Delete/Edit State Inherited. Ripristino Inherited riporta categoria e percorso a Forbidden. Nessuna delega backend o mutazione eseguita da operatore delegato."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-17T10:57:40Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50035699042/artifacts/17107791720"
+    "createdAt": "2026-12-17T11:14:36Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50038731092/artifacts/17108597615"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
