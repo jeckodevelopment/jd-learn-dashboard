@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-17T23:33:33.585370+00:00",
+  "generatedAt": "2026-12-17T23:43:43.032560+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "3be8a33fec21161c30917da7a469a22ec3fc0502",
+  "sourceCommit": "86fb1c2649d85f80c740beb3048f185ebef376bf",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.48,
@@ -168,9 +168,29 @@
     "prOpen": 0,
     "issuesOpen": 41,
     "p0": 0,
-    "p1": 24
+    "p1": 25
   },
   "prs": [
+    {
+      "number": 1949,
+      "title": "Registra il collaudo 9K di profilo, asset, cache e pool quiz",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1949",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-17T23:43:22Z",
+      "mergedAt": "2026-12-17T23:43:19Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "6a8cb2bfb355b43124b0a48b9d785745a5d986c7",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50184193166"
+      }
+    },
     {
       "number": 1948,
       "title": "Registra collaudi su contrasto, quiz, override lingua e iscritti",
@@ -426,9 +446,9 @@
       "milestone": "1.0.0",
       "headSha": "147aa06831df112aa831852f0f2fbaa4d3b65615",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50157732593"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1735,29 +1755,21 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1813,
-      "title": "docs(qa): materiali protetti, quarantena e isolamento delle versioni",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1813",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-16T16:39:30Z",
-      "mergedAt": "2026-12-16T16:39:27Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "0d9e02138fff3327d0980a53c65a4570d240bfff",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1947,
+      "title": "Aula: l’orario di apertura di una singola lezione non indica il fuso",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1947",
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-17T23:42:38Z",
+      "milestone": null
+    },
     {
       "number": 1937,
       "title": "Il link «My courses» da My certificates non usa la voce di menu dedicata",
@@ -1769,15 +1781,6 @@
       ],
       "updated": "2026-12-17T23:21:17Z",
       "milestone": "1.0.0"
-    },
-    {
-      "number": 1947,
-      "title": "Aula: l’orario di apertura di una singola lezione non indica il fuso",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1947",
-      "priority": "Non assegnata",
-      "labels": [],
-      "updated": "2026-12-17T23:14:46Z",
-      "milestone": null
     },
     {
       "number": 1945,
@@ -20728,13 +20731,88 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_CONTRAST_QUIZ_LANGUAGE_ROSTER.md#quattro-filtri-del-registro-iscritti",
         "evidence_note": "Quattro filtri con Enter separano iscrizione storica 50% e nuova 100%; combinazione incompatibile senza risultati; ripristino All con 7 righe."
+      },
+      {
+        "id": "QA-07469-9K-NATIVE-PROFILE",
+        "requirement_ids": [
+          "CORE-02"
+        ],
+        "title": "Modifica e ripristino del nome Joomla",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_PROFILE_ASSETS_CACHE_QUIZ_POOL.md#profilo-utente-nativo",
+        "evidence_note": "Il nome viene aggiornato e poi ripristinato nel profilo nativo; My Courses conserva A 66%, B 100% e C in consultazione senza percentuale."
+      },
+      {
+        "id": "QA-07469-9K-LOCAL-ASSET-SURFACES",
+        "requirement_ids": [
+          "PERF-09",
+          "CORE-21"
+        ],
+        "title": "Confronto DOM di asset tra viste utente, aula e quiz",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_PROFILE_ASSETS_CACHE_QUIZ_POOL.md#asset-locali-nel-dom",
+        "evidence_note": "Le quattro viste generali dichiarano solo i due CSS del componente; aula e quiz aggiungono rispettivamente i JS locali versionati osservati, senza player."
+      },
+      {
+        "id": "QA-07469-9K-CERT-CONSERVATIVE-CACHE",
+        "requirement_ids": [
+          "PERF-06",
+          "CORE-21"
+        ],
+        "title": "Separazione attestati con cache conservativa",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_PROFILE_ASSETS_CACHE_QUIZ_POOL.md#cache-conservativa-e-attestati",
+        "evidence_note": "Nello stesso browser #254 vede un proprio PDF, #257 vede zero attestati e nessun link, con cache conservativa. OFF ripristinato e verificato."
+      },
+      {
+        "id": "QA-07469-9K-DRAFT-QUIZ-POOL-COUNT",
+        "requirement_ids": [
+          "QUI-02",
+          "SCR-13"
+        ],
+        "title": "Dimensione del pool validata nella bozza",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_PROFILE_ASSETS_CACHE_QUIZ_POOL.md#validazione-del-pool-in-bozza",
+        "evidence_note": "Il modulo rifiuta 2 da 1 preservando input, salva 1 e consente di ripristinare la modalità originaria con la stessa revisione, timer e tentativi."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-17T23:32:19Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50182713599/artifacts/17176066982"
+    "createdAt": "2026-12-17T23:42:57Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50184193166/artifacts/17176448356"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
