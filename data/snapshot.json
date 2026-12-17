@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-17T11:18:21.146289+00:00",
+  "generatedAt": "2026-12-17T11:31:04.304488+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "204e540bcf246075e98e964c65e8c7cea2bb0349",
+  "sourceCommit": "5426a3286552441fccf6767ef6ea6eef373bbf24",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.48,
@@ -166,28 +166,47 @@
   "counts": {
     "requirements": 269,
     "prOpen": 1,
-    "issuesOpen": 6,
+    "issuesOpen": 5,
     "p0": 0,
     "p1": 1
   },
   "prs": [
     {
-      "number": 1855,
-      "title": "fix(teachers): singolare nel contatore accessibile dei corsi",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1855",
+      "number": 1858,
+      "title": "Corregge l’avviso per le iscrizioni migrate in I miei corsi",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1858",
       "status": "open",
       "draft": true,
-      "updated": "2026-12-17T11:10:59Z",
+      "updated": "2026-12-17T11:20:24Z",
       "mergedAt": null,
       "labels": [
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "bafa91473a28d5197fac7f0ba614808527f4b55b",
+      "headSha": "da6a1946c94b4220c20bee3108f83263c3b0b5c0",
+      "ci": {
+        "status": "completed",
+        "conclusion": "failure",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50040931064"
+      }
+    },
+    {
+      "number": 1855,
+      "title": "fix(teachers): singolare nel contatore accessibile dei corsi",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1855",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-17T11:30:37Z",
+      "mergedAt": "2026-12-17T11:30:34Z",
+      "labels": [
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "d94bce9d48b3e5eebcfaaef562aa74ac70b32df3",
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50039250537"
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50041070570"
       }
     },
     {
@@ -344,9 +363,9 @@
       "milestone": "1.0.0",
       "headSha": "ae3b086e4c7af07fef74c476922f49a97617fcee",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50001132000"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1760,26 +1779,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1747,
-      "title": "docs(qa): accetta catalogo, durata e recupero SCR-01",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1747",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-15T16:37:46Z",
-      "mergedAt": "2026-12-15T16:37:43Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "bafb38b8f974ff325bdc18accbfa0f98405b4e52",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1792,17 +1791,6 @@
         "P2"
       ],
       "updated": "2026-12-17T11:14:14Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1854,
-      "title": "Docenti: il link ai corsi assegnati usa il plurale anche con un solo corso",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1854",
-      "priority": "P2",
-      "labels": [
-        "P2"
-      ],
-      "updated": "2026-12-17T10:52:19Z",
       "milestone": "1.0.0"
     },
     {
@@ -16556,8 +16544,8 @@
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-17T11:14:36Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50038731092/artifacts/17108597615"
+    "createdAt": "2026-12-17T11:28:06Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50041070570/artifacts/17109017578"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
