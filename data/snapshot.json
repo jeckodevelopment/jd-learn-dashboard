@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-17T21:06:01.746495+00:00",
+  "generatedAt": "2026-12-17T21:15:54.628347+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "799873b7070c462ed2e7ebf416d1cb4e8268f712",
+  "sourceCommit": "d8681d0ef0c8c157c81fd1509b96092c8dc2903b",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.48,
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 23,
+    "issuesOpen": 26,
     "p0": 0,
     "p1": 9
   },
   "prs": [
+    {
+      "number": 1919,
+      "title": "Registra il collaudo 9K di progressi e materiali versionati",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1919",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-17T21:15:34Z",
+      "mergedAt": "2026-12-17T21:15:32Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "147aa06831df112aa831852f0f2fbaa4d3b65615",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50157732593"
+      }
+    },
     {
       "number": 1916,
       "title": "Registra il collaudo 9K di installazione, Scheduler e Mail Templates",
@@ -446,9 +466,9 @@
       "milestone": "1.0.0",
       "headSha": "b1ab817a53e36111a4e3f9c3e4e27661796d8f48",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50117121838"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1735,29 +1755,36 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1794,
-      "title": "docs(qa): verify installed manuals and author-learner walkthrough",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1794",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-16T13:55:43Z",
-      "mergedAt": "2026-12-16T13:55:39Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "17519e60307191c151066676b8d386e0102a302a",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1921,
+      "title": "Materiali extra: le istruzioni sui limiti del file e sull’anteprima non sono associate ai controlli",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1921",
+      "priority": "Non assegnata",
+      "labels": [],
+      "updated": "2026-12-17T21:13:47Z",
+      "milestone": null
+    },
+    {
+      "number": 1920,
+      "title": "Materiali extra: in italiano gli stati del file restano ready e quarantine",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1920",
+      "priority": "Non assegnata",
+      "labels": [],
+      "updated": "2026-12-17T21:13:46Z",
+      "milestone": null
+    },
+    {
+      "number": 1918,
+      "title": "Extra materials: a format rejection leaves the editor and loses the pending form inputs",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1918",
+      "priority": "Non assegnata",
+      "labels": [],
+      "updated": "2026-12-17T21:06:13Z",
+      "milestone": null
+    },
     {
       "number": 1917,
       "title": "Public material preview shows 0.00 MiB for non-empty small files",
@@ -18789,13 +18816,109 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_INSTALL_MAIL.md#opzioni-e-modello-mail",
         "evidence_note": "Quindici opzioni operative su No, outbox vuota; oggetto e corpo testuali di Course completed en-GB sopravvivono alla reinstallazione e sono poi ripristinati. Nessun invio, accodamento o prova HTML/SMTP."
+      },
+      {
+        "id": "QA-07469-9K-COMPLETION-TABS",
+        "requirement_ids": [
+          "PRO-06",
+          "HTTP-04"
+        ],
+        "title": "Completamento della stessa lezione in due schede",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_PROGRESS_MATERIALS.md#completamento-della-stessa-lezione-in-due-schede",
+        "evidence_note": "Prime azioni in entrambe le schede: 50%; fine corso 100%, unica iscrizione V1 e un solo timestamp 20:57:54 UTC. Stessa sessione, senza carico controllato."
+      },
+      {
+        "id": "QA-07469-9K-PREVIEW-STAGING",
+        "requirement_ids": [
+          "MAT-02",
+          "SIC-02",
+          "HTTP-04"
+        ],
+        "title": "Anteprima pubblica del PDF limitata alla versione pubblicata",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_PROGRESS_MATERIALS.md#anteprima-pubblica-del-pdf-limitata-alla-versione-pubblicata",
+        "evidence_note": "V2 in bozza non espone il PDF; V2 pubblicata espone il file marcato per l’anteprima. Download ospite da 1388 byte con SHA-256 uguale alla sorgente."
+      },
+      {
+        "id": "QA-07469-9K-ENROLMENT-TABS",
+        "requirement_ids": [
+          "PRO-06",
+          "HTTP-04"
+        ],
+        "title": "Autoiscrizione da due schede dopo la pubblicazione V2",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_PROGRESS_MATERIALS.md#autoiscrizione-da-due-schede-dopo-la-pubblicazione-v2",
+        "evidence_note": "Due avvii ordinari, una sola iscrizione V2 allo 0%; V1 resta al 100% con data/ora invariata. Logout nativo verso la scheda pubblica."
+      },
+      {
+        "id": "QA-07469-9K-PREVIEW-REVOCATION",
+        "requirement_ids": [
+          "MAT-02",
+          "SIC-02",
+          "HTTP-04"
+        ],
+        "title": "Revoca dell’anteprima e accesso privato in V3",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_PROGRESS_MATERIALS.md#revoca-dellanteprima-e-accesso-privato-in-v3",
+        "evidence_note": "Dopo pubblicazione V3 vecchio link ospite 404 senza PDF, nuovo download privato V3 con hash identico; iscrizioni V1/V2/V3 conservate al 100/0/0%."
+      },
+      {
+        "id": "QA-07469-9K-PREVIEW-SIZE",
+        "requirement_ids": [
+          "MAT-02"
+        ],
+        "title": "Dimensione del PDF mostrata all’ospite",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_PROGRESS_MATERIALS.md#dimensione-del-pdf-mostrata-allospite",
+        "evidence_note": "L’anteprima del PDF da 1388 byte mostra 0.00 MiB; download e integrità non compromessi. Issue #1917 aperta."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-17T21:05:22Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50155690202/artifacts/17164930608"
+    "createdAt": "2026-12-17T21:14:00Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50157732593/artifacts/17166045314"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
