@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-17T17:53:44.252838+00:00",
+  "generatedAt": "2026-12-17T18:09:46.312492+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "e5a8aac6f0faa68bb0375b59cc9df966bba370dc",
+  "sourceCommit": "2df9050eb7e893e6466c0e3e863f8e7c16ca8a04",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.48,
@@ -171,6 +171,26 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1890,
+      "title": "Registra collaudi su materiali collegati, ruoli e calendario",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1890",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-17T18:09:23Z",
+      "mergedAt": "2026-12-17T18:09:21Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "ec23ee7cbea88f32360872c3ac7dcd232707a29b",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50119453965"
+      }
+    },
     {
       "number": 1887,
       "title": "Registra collaudi su profilo docente, YouTube, MFA e materiali",
@@ -401,9 +421,9 @@
       "milestone": "1.0.0",
       "headSha": "186ab2f3354031b7e7a9976c171f296b8fc52135",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50070971345"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1730,26 +1750,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "063ad5d815ee023b870661eef8bcfe732ea17e5f",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1778,
-      "title": "Verbalizza check-out concorrente e revoca consenso IT/EN",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1778",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-16T10:09:53Z",
-      "mergedAt": "2026-12-16T10:09:51Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "4ab23409a5c78231347271ac7b7047a532175483",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -17510,13 +17510,106 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_PROFILE_MFA_VIDEO_AND_UPLOADS.md#formati-e-limite-effettivo-di-upload",
         "evidence_note": "13 tipi Ready, nessuna estrazione ZIP, 20 MiB + 1 respinto con metadati conservati e righe invariate. Nessuna prova scanner/consegna."
+      },
+      {
+        "id": "QA-07469-LINKED-MATERIAL-SCOPE-REPLACE",
+        "requirement_ids": [
+          "MAT-02"
+        ],
+        "title": "Riutilizzo, duplicato protetto e sostituzione di materiale collegato",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_MATERIAL_LINKS_PROVIDER_AND_CALENDAR.md#riutilizzo-e-sostituzione-di-un-materiale",
+        "evidence_note": "Associazione 42 B indipendente, duplicato 409, ricambio originale 56 B non cambia il collegato; rimozione della sola associazione."
+      },
+      {
+        "id": "QA-07469-PROVIDER-REFERENCE-DELEGATE-REVOKE",
+        "requirement_ids": [
+          "ACL-DET-02"
+        ],
+        "title": "Separazione tra autore e riferimenti provider",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_MATERIAL_LINKS_PROVIDER_AND_CALENDAR.md#separazione-autore-e-impostazioni-video",
+        "evidence_note": "Autore salva metadati didattici senza riferimenti/Opzioni; dopo revoca accesso 403. Nessuna prova del lifecycle di una credenziale risolta."
+      },
+      {
+        "id": "QA-07469-ANNOUNCEMENT-PUBLIC-PROMOTION-REGISTERED",
+        "requirement_ids": [
+          "MAIL-03",
+          "MAIL-06"
+        ],
+        "title": "Anteprima annuncio con scheda pubblica e fruizione Registered",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_MATERIAL_LINKS_PROVIDER_AND_CALENDAR.md#anteprima-annuncio-e-visibilita-del-corso",
+        "evidence_note": "#1888: la scheda è visibile ma il messaggio dice non pubblicata/non visibile; anteprima HTML/testo funziona a fruizione Public con zero destinatari e URL corretto."
+      },
+      {
+        "id": "QA-07469-ONE-MATERIAL-ENGLISH-GRAMMAR",
+        "requirement_ids": [
+          "UI-11"
+        ],
+        "title": "Singolare inglese nel contatore materiali",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_MATERIAL_LINKS_PROVIDER_AND_CALENDAR.md#singolare-inglese-nel-conteggio-materiali",
+        "evidence_note": "#1889: conteggi 0/1/2 corretti, grammatica inglese errata a 1; nessuna prova di altre lingue."
+      },
+      {
+        "id": "QA-07469-PROMOTION-LEARNING-END-LEARNER-HISTORY",
+        "requirement_ids": [
+          "CAT-02",
+          "UI-11",
+          "CORE-03"
+        ],
+        "title": "Fine promozionale/didattica e storici V1 e V5",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_MATERIAL_LINKS_PROVIDER_AND_CALENDAR.md#fine-promozionale-e-didattica-nello-storico",
+        "evidence_note": "Nessuna nuova iscrizione dopo fine didattica, ma normali Resume e Review dallo storico conservano V5 33% e V1 100%; pulsanti frontend seguono calendario."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-17T17:51:54Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50117121838/artifacts/17146114202"
+    "createdAt": "2026-12-17T18:03:39Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50119453965/artifacts/17147972550"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
