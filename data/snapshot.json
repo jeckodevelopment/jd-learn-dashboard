@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-17T21:45:49.549434+00:00",
+  "generatedAt": "2026-12-17T21:56:14.987572+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "f70282cbab72db105b7d42882b3bf6c88c0f0cf9",
+  "sourceCommit": "9f5a228401e1311ed54761458fe2060cae9f8695",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.48,
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 31,
+    "issuesOpen": 32,
     "p0": 0,
     "p1": 14
   },
   "prs": [
+    {
+      "number": 1929,
+      "title": "Registra il collaudo 9K di percorsi, docente, opzioni e template email",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1929",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-17T21:55:56Z",
+      "mergedAt": "2026-12-17T21:55:54Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "9b41bd811be574e022c306b5cdbb74da7301d5f8",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50165367687"
+      }
+    },
     {
       "number": 1926,
       "title": "Registra il collaudo 9K di quiz, permessi, attestato e template",
@@ -1735,29 +1755,18 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1798,
-      "title": "docs(qa): registra stile essenziale, lingua e diagnostica Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1798",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-16T14:31:16Z",
-      "mergedAt": "2026-12-16T14:31:13Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "84f930ba20cb85672b42e842bcc77fea15203a5f",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1930,
+      "title": "Diagnostica Scheduler: indicazione sugli invii manuali anche per pulizia materiali e recupero attestati",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1930",
+      "priority": "Non assegnata",
+      "labels": [],
+      "updated": "2026-12-17T21:55:53Z",
+      "milestone": null
+    },
     {
       "number": 1928,
       "title": "Verificare la visibilità dei campi aggiuntivi nelle lezioni pubblicate",
@@ -19310,13 +19319,123 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_QUIZ_CERTIFICATE_TEMPLATE.md#template-indipendente-e-tastiera",
         "evidence_note": "Spazio alterna due volte la casella, lasciata vuota; nessun submit, conferma o revoca."
+      },
+      {
+        "id": "QA-07469-9K-PATHWAY-PRIVACY",
+        "requirement_ids": [
+          "CAT-03",
+          "LCM-05"
+        ],
+        "title": "Riservatezza del passo e progresso del percorso",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_PATHWAY_TEACHER_MAIL.md#accesso-promozionale-e-progresso",
+        "evidence_note": "Con B Special, titolo e totale nascosti al Registered, ma aula storica B ancora al 100%; ripristino Public riporta il totale al 66%."
+      },
+      {
+        "id": "QA-07469-9K-PATHWAY-RESTORE",
+        "requirement_ids": [
+          "LCM-05"
+        ],
+        "title": "Ripristino esplicito del percorso cestinato",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_PATHWAY_TEACHER_MAIL.md#archivio-cestino-e-ripristino",
+        "evidence_note": "Archivio: assente e URL 404. Cestino: tentativo Published mostra il rimedio #1835; ripristino Unpublished non espone il percorso; pubblicazione separata riporta ordine e 66%."
+      },
+      {
+        "id": "QA-07469-9K-OPTIONS-HINTS",
+        "requirement_ids": [
+          "DOC-06"
+        ],
+        "title": "Aiuti descrittivi nelle opzioni native",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_PATHWAY_TEACHER_MAIL.md#aiuto-nelle-opzioni",
+        "evidence_note": "Otto schede, 21 riferimenti aria-describedby distinti risolti, uscita senza salvare. Nessuna verifica completa del requisito."
+      },
+      {
+        "id": "QA-07469-9K-TEACHER-OWN",
+        "requirement_ids": [
+          "CORE-04",
+          "UI-24"
+        ],
+        "title": "Modifica biografia con Edit Own",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_PATHWAY_TEACHER_MAIL.md#docente-collegato-e-modifica-propria",
+        "evidence_note": "Il solo collegamento account non dà modifica. Edit Own consente il salvataggio della biografia, senza esporre account/stato/accesso; rimosso il permesso, sparisce il comando ma il profilo resta pubblico."
+      },
+      {
+        "id": "QA-07469-9K-TEACHER-WEBSITE",
+        "requirement_ids": [
+          "UI-23"
+        ],
+        "title": "Collegamento Website assente nel profilo",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_PATHWAY_TEACHER_MAIL.md#website-non-visualizzato",
+        "evidence_note": "URL HTTPS sintetico confermato nel backend, nessun link nel profilo pubblico; #1925."
+      },
+      {
+        "id": "QA-07469-9K-MAIL-IT-REINSTALL",
+        "requirement_ids": [
+          "MAIL-01"
+        ],
+        "title": "Reinstallazione e tre campi del template it-IT",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_PATHWAY_TEACHER_MAIL.md#template-email-italiano-e-reinstallazione",
+        "evidence_note": "Oggetto, testo e HTML personalizzati identici dopo stesso ZIP. Valori originali ripristinati, Outbox a zero e consegna disattivata."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-17T21:44:04Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50163490699/artifacts/17167431243"
+    "createdAt": "2026-12-17T21:55:33Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50165367687/artifacts/17169175991"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
