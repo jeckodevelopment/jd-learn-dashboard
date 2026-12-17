@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-17T18:50:01.846811+00:00",
+  "generatedAt": "2026-12-17T18:59:24.271679+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "0a05bdc7a74a7c0684c0c5dcbd712c59283fc4ba",
+  "sourceCommit": "48d10582810fc1b5bce4bb5031093e1af5ab43ea",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.48,
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 11,
+    "issuesOpen": 13,
     "p0": 0,
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1897,
+      "title": "Registra collaudi su recapiti, banca, iscritti e template",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1897",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-17T18:59:03Z",
+      "mergedAt": "2026-12-17T18:59:01Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "7e1db8d4cc7e9671b73a839e5016e70d1db7ee12",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50130831621"
+      }
+    },
     {
       "number": 1894,
       "title": "Registra collaudi AUT-01 e perdita delle modifiche non salvate",
@@ -1735,29 +1755,44 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1783,
-      "title": "Collaudo Joomla: ricollaudo banca domande, accesso e attestati storici",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1783",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-16T10:55:40Z",
-      "mergedAt": "2026-12-16T10:55:38Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "68d669139171fd9e8a35e1db5fb224a04860c6fd",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1899,
+      "title": "Sospensione iscrizione: l’anteprima obsoleta porta a una pagina di errore senza rigenerazione",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1899",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-17T18:59:15Z",
+      "milestone": null
+    },
+    {
+      "number": 1763,
+      "title": "Prima pubblicazione: corso di sola consultazione bloccato nonostante il preflight verde",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1763",
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-17T18:57:19Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 1898,
+      "title": "Collaudo Vimeo: metadati disponibili, ma la riproduzione non parte nell’aula di prova",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1898",
+      "priority": "P2",
+      "labels": [
+        "P2"
+      ],
+      "updated": "2026-12-17T18:53:30Z",
+      "milestone": null
+    },
     {
       "number": 1896,
       "title": "Cambiare lezione nella bozza scarta le modifiche non salvate senza avviso",
@@ -1864,18 +1899,6 @@
         "P2"
       ],
       "updated": "2026-12-17T17:20:39Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1763,
-      "title": "Prima pubblicazione: corso di sola consultazione bloccato nonostante il preflight verde",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1763",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-17T15:43:41Z",
       "milestone": "1.0.0"
     },
     {
@@ -17850,13 +17873,108 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_AUT01_CORE_ACCEPTANCE.md#modifiche-non-salvate-perse-nella-navigazione-e-nel-riordino",
         "evidence_note": "Con link a Video e Actions → Move down nessuna conferma; Cancel mantiene l’ordine persistito, ma il titolo non salvato è perso. #1896."
+      },
+      {
+        "id": "QA-07469-TEACHER-EXPLICIT-MAILTO-URL",
+        "requirement_ids": [
+          "CORE-10"
+        ],
+        "title": "Recapito esplicito mailto e isolamento dell’identità del docente",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_TEACHER_CONTACT_BANK_ROSTER_AND_OPTIONS.md#recapito-esplicito-del-docente",
+        "evidence_note": "Testo visibile ma href assente per mailto; HTTPS valido. Restrizioni lingua/accesso osservate, account non esposto. #1895."
+      },
+      {
+        "id": "QA-07469-BANK-NATIVE-DUPLICATE-REVISION-FILTER",
+        "requirement_ids": [
+          "QUI-02",
+          "SCR-13",
+          "CORE-20"
+        ],
+        "title": "Banca nativa: copia, filtro e protezione dello storico",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_TEACHER_CONTACT_BANK_ROSTER_AND_OPTIONS.md#banca-domande-copia-filtri-e-storico",
+        "evidence_note": "Nuovo ID/versione, Delete disabilitato mentre In use, ripristino ripubblicato e tentativi invariati; filtro combinato trova solo #3."
+      },
+      {
+        "id": "QA-07469-COURSE-SCOPED-ROSTER-TOOLS-DASHBOARD",
+        "requirement_ids": [
+          "CORE-20",
+          "ACL-DET-01"
+        ],
+        "title": "Iscritti e dashboard nel perimetro di un solo corso",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_TEACHER_CONTACT_BANK_ROSTER_AND_OPTIONS.md#iscritti-e-dashboard-con-perimetro-di-corso",
+        "evidence_note": "Corso #1 soltanto per l’azione; sei iscritti unici e filtri coerenti, controlli dashboard coerenti nel ruolo provato."
+      },
+      {
+        "id": "QA-07469-CATALOG-OPTIONS-IT-EN-PERSISTENCE",
+        "requirement_ids": [
+          "SCR-13",
+          "CORE-20"
+        ],
+        "title": "Opzioni catalogo native e persistenza IT/EN",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_TEACHER_CONTACT_BANK_ROSTER_AND_OPTIONS.md#opzioni-catalogo-in-italiano-e-inglese",
+        "evidence_note": "12→6 persiste dopo riapertura e cambio lingua; aiuti e default corrispondenti, 12 ripristinato."
+      },
+      {
+        "id": "QA-07469-INDEPENDENT-ESSENTIAL-AND-SCOPED-CSS",
+        "requirement_ids": [
+          "JOO-02",
+          "UI-27"
+        ],
+        "title": "Template indipendente con CSS essenziale e personalizzazione circoscritta",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_TEACHER_CONTACT_BANK_ROSTER_AND_OPTIONS.md#template-indipendente-e-contratto-css",
+        "evidence_note": "Undici superfici conservano H1 e ID, senza overflow desktop; tastiera 0→33% e 33% dopo ripristino. Variabili CSS visibili nelle sole radici attese, niente zoom reale."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-17T18:48:13Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50128661783/artifacts/17150937587"
+    "createdAt": "2026-12-17T18:58:19Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50130831621/artifacts/17153211838"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
