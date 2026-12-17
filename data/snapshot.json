@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-17T19:21:18.030690+00:00",
+  "generatedAt": "2026-12-17T19:38:45.603305+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "d5b4ea6fb0e9849909d86f049afce43d18cea78c",
+  "sourceCommit": "08494925f1995b1bfbad716ea0e7d4bdbcfc2dc4",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.48,
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 15,
+    "issuesOpen": 18,
     "p0": 0,
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1904,
+      "title": "Registra collaudi su materiali, Privacy e attestati",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1904",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-17T19:38:25Z",
+      "mergedAt": "2026-12-17T19:38:21Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "b52bbd9ca8c8ea2bbf14655f498a16a966ab10d1",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50137145510"
+      }
+    },
     {
       "number": 1901,
       "title": "Registra collaudi su PDF storico, Scheduler e batch nativi",
@@ -425,9 +445,9 @@
       "milestone": "1.0.0",
       "headSha": "0b8d1bec770123dbf4f4abf88eec164e0276b3aa",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1735,29 +1755,36 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1787,
-      "title": "Collaudo Joomla: ritiro dall’indice e risultati dopo la scadenza",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1787",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-16T11:33:59Z",
-      "mergedAt": "2026-12-16T11:33:56Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "76fe1580720ce4540c84dcb0489a3480a8862acb",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1907,
+      "title": "Lezione audio già completata: il pulsante Mark lesson as completed resta visibile",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1907",
+      "priority": "Non assegnata",
+      "labels": [],
+      "updated": "2026-12-17T19:36:10Z",
+      "milestone": null
+    },
+    {
+      "number": 1906,
+      "title": "Calendario del corso: un orario inesistente al cambio dell’ora viene spostato senza avviso",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1906",
+      "priority": "Non assegnata",
+      "labels": [],
+      "updated": "2026-12-17T19:31:46Z",
+      "milestone": null
+    },
+    {
+      "number": 1905,
+      "title": "Iscrizione manuale: il pulsante Conferma resta attivo dopo aver cambiato il discente dell’anteprima",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1905",
+      "priority": "Non assegnata",
+      "labels": [],
+      "updated": "2026-12-17T19:25:28Z",
+      "milestone": null
+    },
     {
       "number": 1903,
       "title": "La scheda propone Enroll and start con erogazione sospesa: salva l'iscrizione e poi mostra un 403",
@@ -18124,13 +18151,88 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_HISTORICAL_PDF_AND_NATIVE_BATCHES.md#docenti-rollback-con-checkout-di-un-altro-operatore",
         "evidence_note": "Batch 403 con una sola riga bloccata; due revisioni preservate, positivo singolo e checkout rilasciato. Non è prova di diniego per profilo."
+      },
+      {
+        "id": "QA-07469-STALE-MATERIAL-DESCRIPTION-409",
+        "requirement_ids": [
+          "MAT-02",
+          "HTTP-04"
+        ],
+        "title": "Materiale: scrittura obsoleta respinta con pagina generica",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_PRIVACY_ADMISSION_AND_CERTIFICATE.md#salvataggio-obsoleto-del-materiale",
+        "evidence_note": "B persiste, A obsoleta respinta con 409 senza recupero contestuale; stesso ID/file, descrizione ripristinata. #1902."
+      },
+      {
+        "id": "QA-07469-PRIVACY-PREVIEW-CERT-BLOCKER",
+        "requirement_ids": [
+          "PRI-02",
+          "LIFE-09"
+        ],
+        "title": "Anteprima Privacy con e senza attestato trattenuto",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_PRIVACY_ADMISSION_AND_CERTIFICATE.md#anteprima-privacy-e-integrita-del-pdf",
+        "evidence_note": "Anteprima di due discenti con conteggi e blocco distinti; PDF Intact/Verified; niente cancellazione, export o mail."
+      },
+      {
+        "id": "QA-07469-ENROL-AND-START-403-BUT-COMMITTED",
+        "requirement_ids": [
+          "ISC-01"
+        ],
+        "title": "Enroll and start restituisce 403 dopo avere creato l’iscrizione",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_PRIVACY_ADMISSION_AND_CERTIFICATE.md#iscrizione-riuscita-con-risposta-403",
+        "evidence_note": "Iscrizione Active 0% creata nonostante 403 con erogazione sospesa; riapertura conferma Start. #1903."
+      },
+      {
+        "id": "QA-07469-SECOND-LEARNER-CERTIFICATE-PDF-EQUALITY",
+        "requirement_ids": [
+          "CERT-02",
+          "CERT-04"
+        ],
+        "title": "Secondo attestato isolato e PDF identico tra discente e amministrazione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_PRIVACY_ADMISSION_AND_CERTIFICATE.md#secondo-attestato-separato-per-discente",
+        "evidence_note": "#2 generato dopo completamento, #1 invariato; il PDF #2 da discente e amministrazione coincide. Nessuna revoca."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-17T19:18:28Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50135105024/artifacts/17154481633"
+    "createdAt": "2026-12-17T19:28:29Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50137145510/artifacts/17156300744"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
