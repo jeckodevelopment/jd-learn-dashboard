@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-17T14:50:52.541584+00:00",
+  "generatedAt": "2026-12-17T15:07:05.572143+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "32a4102035dacf880f5d93e013b78fba57f3c339",
+  "sourceCommit": "992967790e88ebadf96a9cc84f8bb5841daebe9e",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.48,
@@ -171,6 +171,26 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1873,
+      "title": "docs: collaudi di ricerca, cache e archiviazione delegata",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1873",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-17T15:06:42Z",
+      "mergedAt": "2026-12-17T15:06:40Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "88eec89880346b356be292debce6476ca40f4aad",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50081835942"
+      }
+    },
     {
       "number": 1871,
       "title": "Registra collaudi Joomla su editor, PDF, video, privacy e docente",
@@ -363,9 +383,9 @@
       "milestone": "1.0.0",
       "headSha": "99d69dc78bedb870c390eb3e6e83bd40f729ba71",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50046613964"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1733,26 +1753,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "c038a2e5e95b0ef157986f289b276feb42f44c17",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1764,
-      "title": "docs(qa): record follow-up retests on 0.74.69-dev",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1764",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-16T08:22:31Z",
-      "mergedAt": "2026-12-16T08:22:29Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "b074d290f7cab7cecd7e167e1acc5d17d193a3ed",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -16881,13 +16881,69 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_EDITORIAL_RECOVERY_AND_VIDEO.md#core-02-profilo-joomla-e-storico",
         "evidence_note": "Modifica nativa del nome visualizzato dell’account sintetico: saluto/profilo Joomla aggiornati, corso JD Learn ancora al 100%, nome pubblico docente indipendente e attestato storico con lo stesso codice e PDF byte-identico. Ripristinati nome originale e voce menu temporanea. Nessuna prova di registrazione, recupero, MFA o invio."
+      },
+      {
+        "id": "QA-07469-EDITORIAL-PUBLIC-FINDER-ARCHIVE-RESTORE",
+        "requirement_ids": [
+          "CORE-14",
+          "LCM-05"
+        ],
+        "title": "Ricerca ospite e ciclo editoriale di corso e percorso",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50074231963/artifacts/17126876770",
+          "pr": 1870,
+          "commit": "f4bf360a0738afadc6f1bd62b9d7013e73e92af4"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_EDITORIAL_SEARCH_AND_CACHE.md#archivio-e-ripristino-nella-ricerca-pubblica",
+        "evidence_note": "Ricerca ospite nativa con un unico risultato per il corso sintetico; archivio e ripristino rimuovono e ripristinano la scheda nell’indice senza ricostruirlo. Un corso con sola promozione pubblica non compare. Il percorso pubblico torna accessibile dopo ripubblicazione; quando archiviato, lo stesso URL restituisce 404. Il plugin installato indicizza solo i corsi. Nessun test di ammissione o ripresa."
+      },
+      {
+        "id": "QA-07469-SYSTEM-PAGE-CACHE-SYNTHETIC-SESSIONS",
+        "requirement_ids": [
+          "PERF-06"
+        ],
+        "title": "Cache di pagina Joomla e isolamento di My Learning",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50074231963/artifacts/17126876770",
+          "pr": 1870,
+          "commit": "f4bf360a0738afadc6f1bd62b9d7013e73e92af4"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_EDITORIAL_SEARCH_AND_CACHE.md#my-learning-con-cache-di-pagina-joomla",
+        "evidence_note": "Con System - Page Cache attivo e cache browser disattivata, il primo discente vede in My Learning la propria V2 e il corso convertito da video a testo come Not started. Dopo logout l’ospite riceve 401 senza storico. Il secondo discente ha il proprio saluto e non vede la scheda Not started del primo. Plugin ripristinato a Disabled. Nessuna prova CDN, header o altri dispositivi."
+      },
+      {
+        "id": "QA-07469-DELEGATED-PATHWAY-MIXED-ARCHIVE",
+        "requirement_ids": [
+          "CORE-04",
+          "LCM-05"
+        ],
+        "title": "Archivio di percorsi da elenco: delega per categoria e selezione mista respinta",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50074231963/artifacts/17126876770",
+          "pr": 1870,
+          "commit": "f4bf360a0738afadc6f1bd62b9d7013e73e92af4"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_EDITORIAL_SEARCH_AND_CACHE.md#cambio-di-stato-delegato-di-percorsi-da-elenco",
+        "evidence_note": "Operatore con accesso JD Learn, Manage pathways e Edit State consentito solo per una categoria: Archive su selezione mista restituisce 403, entrambi i percorsi e le revisioni restano immutati; sul solo percorso autorizzato Archive, Unpublish e Publish riescono, l’altro rimane invariato. Ripristinati stati e regole, bloccato l’utente sintetico. Solo UI autenticata."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-17T14:49:16Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50078602527/artifacts/17128113707"
+    "createdAt": "2026-12-17T15:03:49Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50081835942/artifacts/17129398307"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
