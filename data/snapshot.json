@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-17T13:42:03.382463+00:00",
+  "generatedAt": "2026-12-17T13:58:11.603196+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "b448ddbd4d8513b8624820c21d3161e4eadf6789",
+  "sourceCommit": "5d0c06c5252ac504f112f74d8202263ffb22b386",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.48,
@@ -171,6 +171,26 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1867,
+      "title": "Registra collaudi Joomla su campi docente e anteprima destinatari",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1867",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-17T13:57:52Z",
+      "mergedAt": "2026-12-17T13:57:50Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "ccff68340a0f18be02caf386f6fcb436a89c0a46",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50067672917"
+      }
+    },
     {
       "number": 1865,
       "title": "Registra collaudi Joomla su snapshot, PDF storico e gruppi di campi",
@@ -343,9 +363,9 @@
       "milestone": "1.0.0",
       "headSha": "5580c7b255909baebf4ea070a9b66079dc19916a",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50038731092"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1733,26 +1753,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "10d9e13ab7a051cb7f4c367f6fe43c5221d1d122",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1757,
-      "title": "docs(qa): accept UI-06 and UI-07 and include offline frontend contracts",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1757",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-15T21:37:56Z",
-      "mergedAt": "2026-12-15T21:37:53Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "dff5d15b4a4da4ffbe55a9b31e06cb75eff6b7dc",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -16642,13 +16642,67 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_SNAPSHOT_PDF_AND_GROUPS.md#gruppi-di-campi-nativi",
         "evidence_note": "Creati gruppi di campi per docente, corso e lezione tramite Joomla. Dopo salvataggio, ciascuna scheda Permissions mostra come unica azione Edit Custom Field Value, Inherited e calcolato Not Allowed per Registered. Sul gruppo docente, il singolo permesso valore concesso al proprietario è ereditato dal solo URL nel gruppo; il campo fratello rimane disabilitato. Una negazione esplicita sul campo prevale. Dopo salvataggio e ripristino del valore URL, ripristinati tutti i permessi; campi originali e assenza di email privata confermati. Nessuna prova analoga di scrittura nei gruppi corso/lezione."
+      },
+      {
+        "id": "QA-CORE-07469-PUBLIC-TEACHER-ACCESS-AND-EMPTY-FIELDS",
+        "requirement_ids": [
+          "CORE-10"
+        ],
+        "title": "Profilo docente: visibilità e campo vuoto",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50060571013/artifacts/17120067265",
+          "pr": 1864,
+          "commit": "c75c42296aa6a0e4da7ec1be143a3f4ad8fbad97"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_TEACHER_FIELDS_AND_PREVIEW.md#ac-122-visibilita-dei-campi-docente",
+        "evidence_note": "Campo testuale Registered visibile solo autenticato; URL pubblico nel gruppo visibile a ospite e Registered; campo pubblico vuoto assente con etichetta e contenitore in entrambe le sessioni. Indirizzo privato dell’account non mostrato. Nell’installazione osservata non c’erano tipo o filtro Email; non provati stato non pubblicato o differenze di lingua nel campione."
+      },
+      {
+        "id": "QA-CORE-07469-DELEGATED-BACKEND-TEACHER-FIELD-VALUE",
+        "requirement_ids": [
+          "CORE-10"
+        ],
+        "title": "Segreteria delegata: modifica del solo campo autorizzato",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50060571013/artifacts/17120067265",
+          "pr": 1864,
+          "commit": "c75c42296aa6a0e4da7ec1be143a3f4ad8fbad97"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_TEACHER_FIELDS_AND_PREVIEW.md#ac-123-modifica-delegata-di-un-solo-campo",
+        "evidence_note": "Ruolo sintetico figlio di Manager, accesso JD Learn e Manage teachers temporanei; biografia salvata con quattro campi disabilitati. Con delega Edit Custom Field Value su un solo testo e nuovo login, solo quel campo è modificabile; valore pubblico aggiornato, URL e nota Registered invariati. Ripristinati dati e permessi a Inherited. Check-in nativo della sola riga sintetica senza ulteriori modifiche."
+      },
+      {
+        "id": "QA-MAIL-07469-TEACHER-STALE-RECIPIENT-PREVIEW",
+        "requirement_ids": [
+          "MAIL-07"
+        ],
+        "title": "Docente: anteprima con elenco destinatari cambiato",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50060571013/artifacts/17120067265",
+          "pr": 1864,
+          "commit": "c75c42296aa6a0e4da7ec1be143a3f4ad8fbad97"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_TEACHER_FIELDS_AND_PREVIEW.md#mail-07-anteprima-con-destinatari-cambiati",
+        "evidence_note": "Sospensione di un’iscrizione sintetica a form già aperto: normale Preview rifiuta la lista obsoleta con 409 generico (#1866). Un form aperto di nuovo esclude solo il sospeso; anteprima per un altro iscritto attivo riuscita senza indirizzi esposti. Riattivazione, progresso e revoca corso verificati; override tornato al No ereditato. Coda zero, task/plugin disabilitati, Never. Nessun test/invio o prova send_authorization."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-17T13:40:38Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50064670991/artifacts/17122338167"
+    "createdAt": "2026-12-17T13:54:27Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50067672917/artifacts/17123192596"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
