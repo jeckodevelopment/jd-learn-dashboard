@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-17T10:47:28.679251+00:00",
+  "generatedAt": "2026-12-17T10:59:38.389924+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "ad9006c02d13de6ac0970886137f3453d58e9382",
+  "sourceCommit": "9fea5dd6f76296852dd7037102de5f75b415d1f7",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.48,
@@ -165,12 +165,51 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 0,
-    "issuesOpen": 4,
+    "prOpen": 1,
+    "issuesOpen": 5,
     "p0": 0,
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1855,
+      "title": "fix(teachers): singolare nel contatore accessibile dei corsi",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1855",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-17T10:54:39Z",
+      "mergedAt": null,
+      "labels": [
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "5db5dbe47f226cbb9334456509b7073a4f2cba62",
+      "ci": {
+        "status": "completed",
+        "conclusion": "failure",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50036307661"
+      }
+    },
+    {
+      "number": 1853,
+      "title": "Registra ricollaudi Joomla su iscrizioni e anteprima migrazione",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1853",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-17T10:59:19Z",
+      "mergedAt": "2026-12-17T10:59:16Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "6da2d0d9bd91a7bf03ea44de1aa8dfa2ad8ce8d6",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50035699042"
+      }
+    },
     {
       "number": 1852,
       "title": "Registra collaudi Joomla su catalogo, percorso pubblico e Smart Search",
@@ -304,9 +343,9 @@
       "milestone": "1.0.0",
       "headSha": "cd648e7ccbb84675ec14075e34ed02f67c985620",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49943408809"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1741,29 +1780,20 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1744,
-      "title": "docs(qa): accetta accesso e scadenza degli allegati MAT-04",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1744",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-15T16:11:48Z",
-      "mergedAt": "2026-12-15T16:11:45Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "f51aafb89b59222ee85b058ff34a8906ffad688f",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1854,
+      "title": "Docenti: il link ai corsi assegnati usa il plurale anche con un solo corso",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1854",
+      "priority": "P2",
+      "labels": [
+        "P2"
+      ],
+      "updated": "2026-12-17T10:52:19Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1847,
       "title": "Quiz: il logout dal frontend termina la sessione ma torna alla pagina protetta con 401",
@@ -16437,13 +16467,49 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_CATALOG_AND_FINDER.md#smart-search-e-metadati-del-corso",
         "evidence_note": "Da admin: indice nativo iniziale tre categorie e zero corsi JD Learn. Solo il corso sintetico, Published e con promozione Public, passa a Learning content access Public e compare automaticamente come unica riga Course; l’altro Registered resta assente. Ospite: canonical e Open Graph, nessuna direttiva di esclusione, Sign in to start. Ripristinato Registered: riga rimossa, tre categorie, noindex,nofollow e canonical/OG assenti. Roster dopo il ripristino invariato: V1 attivo/completato 100%, V2 e V3 attivi allo 0%. Non provati crawler esterni, proxy o indicizzazione percorsi."
+      },
+      {
+        "id": "QA-REP-07469-NATIVE-ENROLMENT-FILTERS",
+        "requirement_ids": [
+          "REP-02"
+        ],
+        "title": "Iscrizioni del corso: filtri combinati da tastiera",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50021369678/artifacts/17101685147",
+          "pr": 1846,
+          "commit": "b45d7d7684a033e74355cff8f9461858f1a86562"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_ENROLMENT_MIGRATION.md#rep-02-filtri-delle-iscrizioni",
+        "evidence_note": "Tre record attivi V1 100%, V2 e V3 0%. Da tastiera Active + Completed seleziona solo V1; aggiungere V2 dà elenco vuoto e messaggio; V2 + Active + In progress seleziona solo V2. Rientro dal link nativo mostra di nuovo tutti e tre. Sola lettura, stato di accettazione invariato."
+      },
+      {
+        "id": "QA-AUT-07469-MIGRATION-STALE-PREVIEW-RETEST",
+        "requirement_ids": [
+          "AUT-04"
+        ],
+        "title": "Anteprima migrazione: equivalenza modificata invalida il riepilogo",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50021369678/artifacts/17101685147",
+          "pr": 1846,
+          "commit": "b45d7d7684a033e74355cff8f9461858f1a86562"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_ENROLMENT_MIGRATION.md#aut-04-anteprima-migrazione-e-ricalcolo",
+        "evidence_note": "V2→V3 nessun completamento trasferibile. V1→V3 importo iniziale zero; una equivalenza offerta sul testo, nessuna sul quiz. Dopo variazione, avviso e conferma disabilitata; Refresh preview da tastiera aggiorna a uno, rimuoverla/ricalcolare riporta zero, conferma abilitata. Nessuna conferma o scrittura: le tre iscrizioni rimangono Active nelle versioni originali 100/0/0. Ricollaudo #1800/#1842, nessuna nuova accettazione."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-17T10:46:06Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50033179195/artifacts/17105874056"
+    "createdAt": "2026-12-17T10:57:40Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50035699042/artifacts/17107791720"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
