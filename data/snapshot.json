@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-17T19:57:56.168483+00:00",
+  "generatedAt": "2026-12-17T20:07:18.708795+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "d34083e23f1e4c935fdd4ea13564433b9e965c76",
+  "sourceCommit": "597f9125b130539d64e4a40d03898a94d02950d3",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.48,
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 20,
+    "issuesOpen": 21,
     "p0": 0,
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1912,
+      "title": "Registra collaudi su reinstallazione, quarantena e storico",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1912",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-17T20:06:57Z",
+      "mergedAt": "2026-12-17T20:06:55Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "f1c91ce49390468fc203b78550c1ce7ac6cf5fc4",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50144410019"
+      }
+    },
     {
       "number": 1911,
       "title": "Registra collaudi su quiz, conservazione e anteprima",
@@ -446,9 +466,9 @@
       "milestone": "1.0.0",
       "headSha": "6acc364feab8ffda1839d3b4f12ba06a706bb48f",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50110078212"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1735,29 +1755,18 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1791,
-      "title": "docs(qa): record draft authoring and scoped mail preview results",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1791",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-16T13:22:48Z",
-      "mergedAt": "2026-12-16T13:22:46Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "72cbd5378dac1936cf989684e1f31dedf31319fa",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1913,
+      "title": "Message learners: anteprima senza destinatari apre un 400 generico e non conserva l’oggetto",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1913",
+      "priority": "Non assegnata",
+      "labels": [],
+      "updated": "2026-12-17T20:02:53Z",
+      "milestone": null
+    },
     {
       "number": 1910,
       "title": "Banca domande: conflitto 409 con messaggio sul corso e nessun recupero nel form",
@@ -18489,13 +18498,125 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_QUIZ_RETENTION_PREVIEW_AND_QUESTION.md#salvataggio-obsoleto-nella-banca-domande",
         "evidence_note": "#1910: domanda #2 non pubblicata, due schede dello stesso editor. B salva v2; normale Save da A obsoleta restituisce pagina generica 409 riferita al corso. La lista indipendente mostra solo B. Valore originale ripristinato come v3; originale pubblicata #1 v4 invariata."
+      },
+      {
+        "id": "QA-07469-REINSTALLAZIONE-NATIVA-DELLA-STESSA-BUILD",
+        "requirement_ids": [
+          "LCM-03",
+          "CORE-22"
+        ],
+        "title": "Reinstallazione nativa della stessa build",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_REINSTALL_QUARANTINE_CALENDAR_AUDIT.md#reinstallazione-nativa-della-stessa-build",
+        "evidence_note": "Installer Joomla nativo: reinstallazione esatta 0.74.69-dev senza disinstallare su istanza popolata, successo. Invariati: tre iscrizioni corso #5, due attestati, risultati #13 0/1 e 1/1, due PDF byte-identici (prefissi hash 55f78232/f39497f3), 15 materiali originali V6 e ID3 Ready 56 B. Provider e consegna PHP off; task #4/5/6 Disabled, #4 Never, 15 opzioni operative No e Send Mail No. Update Sites mostra JD Learn Updates #4 associato a Site Package JD Learn con URL configurato; nessuna chiamata al feed, upgrade distinto o ripristino."
+      },
+      {
+        "id": "QA-07469-QUARANTENA-SENZA-SERVIZIO-SCANNER",
+        "requirement_ids": [
+          "MAT-03"
+        ],
+        "title": "Quarantena senza servizio scanner",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_REINSTALL_QUARANTINE_CALENDAR_AUDIT.md#quarantena-senza-servizio-scanner",
+        "evidence_note": "CSV innocuo 34 B, scanner obbligatorio senza servizio: privato ID22 in quarantena. Il normale controllo ripetuto non cambia lo stato; ripristinando No non è promosso. Rimosso il solo collegamento nella bozza, conteggio 15→16→15. Nessuna consegna o prova con scanner operativo."
+      },
+      {
+        "id": "QA-07469-AULA-ITALIANA-E-CALENDARIO",
+        "requirement_ids": [
+          "CORE-03",
+          "AUT-05"
+        ],
+        "title": "Aula italiana e calendario",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_REINSTALL_QUARANTINE_CALENDAR_AUDIT.md#aula-italiana-e-calendario",
+        "evidence_note": "Menu nativo /index.php/it nella stessa sessione: Resume del corso #5 apre iscrizione #13 al 50%; quiz e audio Completata; Inizia il quiz apre stesso #13/lezione39, 2/3 tentativi, migliore 1/1 e feedback corretto tradotto. Fine promozionale nel passato nasconde il corso dal catalogo, non dalla stessa aula (50%). Cambiando solo fine didattica editoriale dopo la pubblicazione, l’edizione già assegnata resta congelata. Nessuna prova di nuovo iscritto; date ripristinate."
+      },
+      {
+        "id": "QA-07469-FILTRO-DISPONIBILITA-DEL-CATALOGO-SECONDARIO",
+        "requirement_ids": [
+          "CAT-01"
+        ],
+        "title": "Filtro disponibilita del catalogo secondario",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_REINSTALL_QUARANTINE_CALENDAR_AUDIT.md#filtro-disponibilita-del-catalogo-secondario",
+        "evidence_note": "Corso #3 visibile; Suspend course lascia ammissioni aperte e scheda nel catalogo ordinario, mentre il filtro disponibilità lo esclude. Resume course lo riporta nel catalogo filtrato. Prova distinta dal bug dell’azione di iscrizione #1903, nessuna correzione."
+      },
+      {
+        "id": "QA-07469-ESPORTAZIONE-SELETTIVA-DELLE-AZIONI",
+        "requirement_ids": [
+          "CORE-17",
+          "ACL-DET-04"
+        ],
+        "title": "Esportazione selettiva delle azioni",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_REINSTALL_QUARANTINE_CALENDAR_AUDIT.md#esportazione-selettiva-delle-azioni",
+        "evidence_note": "Nel normale User Actions Log filtrato per JD Learn, selezionati tre eventi di prova #438/#437 (disponibilità) e #400 (tempo extra quiz). CSV con esattamente gli stessi tre ID e tipi evento corretti; attore presente, nessun IP letterale, email, titolo corso, nome discente, risposta o motivazione. Nessun export integrale."
+      },
+      {
+        "id": "QA-07469-RINOMINA-PROFILO-E-ATTESTATO-IMMUTABILE",
+        "requirement_ids": [
+          "CORE-02",
+          "CERT-04"
+        ],
+        "title": "Rinomina profilo e attestato immutabile",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_REINSTALL_QUARANTINE_CALENDAR_AUDIT.md#rinomina-profilo-e-attestato-immutabile",
+        "evidence_note": "Il discente #155 salva un nome temporaneo nel profilo frontend nativo Joomla, visibile nella stessa sessione. Mantiene solo il proprio attestato #2; nome storico invariato nello snapshot amministrativo, nuovo download byte-identico, SHA-256 f39497f3cec42297c8daf172202c551a75850870d9da8b039b65de29cdc4df75. Nome ripristinato, Outbox vuota."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-17T19:56:48Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50142775761/artifacts/17158931309"
+    "createdAt": "2026-12-17T20:05:00Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50144410019/artifacts/17158437906"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
