@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-17T18:33:22.460359+00:00",
+  "generatedAt": "2026-12-17T18:50:01.846811+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "4ad985e7d1338803b012eaa5b3b95ce6269dce2a",
+  "sourceCommit": "0a05bdc7a74a7c0684c0c5dcbd712c59283fc4ba",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.48,
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 9,
+    "issuesOpen": 11,
     "p0": 0,
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1894,
+      "title": "Registra collaudi AUT-01 e perdita delle modifiche non salvate",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1894",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-17T18:49:40Z",
+      "mergedAt": "2026-12-17T18:49:38Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "58e26643cb7181cc060eaccf45226064d0323b0c",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50128661783"
+      }
+    },
     {
       "number": 1892,
       "title": "Registra collaudi su elenco Docenti, riordino e copie di corso",
@@ -403,9 +423,9 @@
       "milestone": "1.0.0",
       "headSha": "88eec89880346b356be292debce6476ca40f4aad",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50081835942"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1735,29 +1755,33 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1782,
-      "title": "Collaudo Joomla: ricollaudo di tre correzioni editoriali e dell’aula",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1782",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-16T10:45:05Z",
-      "mergedAt": "2026-12-16T10:45:02Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "57f109d9bf7af0f7bf3e1251e78499f29a312bc5",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1896,
+      "title": "Cambiare lezione nella bozza scarta le modifiche non salvate senza avviso",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1896",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-17T18:39:00Z",
+      "milestone": null
+    },
+    {
+      "number": 1895,
+      "title": "Il campo URL nativo del profilo docente mostra il testo mailto ma perde il collegamento",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1895",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-17T18:34:08Z",
+      "milestone": null
+    },
     {
       "number": 1893,
       "title": "La validazione del titolo di una lezione mostra un errore relativo al corso",
@@ -17770,13 +17794,69 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_TEACHER_LIST_AND_COURSE_COPY.md#revisione-editoriale-e-attestato-nella-copia",
         "evidence_note": "Flusso editoriale seguito fino a V1; attestato singolo pending, non ereditato dalla seconda copia. Nessun PDF pronto, anteprima recupero zero, nessun job."
+      },
+      {
+        "id": "QA-07469-AUT01-CORE-FOLLOWUP",
+        "requirement_ids": [
+          "AUT-01"
+        ],
+        "title": "Riscontri supplementari sull’editor AUT-01",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_AUT01_CORE_ACCEPTANCE.md#evidenze-per-le-sei-voci-aut-01",
+        "evidence_note": "Coperti sei criteri con evidenza cumulativa: editor pubblicato, programma e versioni, tre modalità di riordino e conflitto, duplicazione senza ereditarietà, workflow nativi/ACL, errore recuperabile senza scrittura parziale."
+      },
+      {
+        "id": "QA-07469-TEACHERS-PATHWAYS-STATUS-DENIED",
+        "requirement_ids": [
+          "CORE-04",
+          "SCR-13"
+        ],
+        "title": "Liste Docenti/Percorsi senza permesso di cambio stato",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_AUT01_CORE_ACCEPTANCE.md#elenchi-docenti-e-percorsi-senza-cambio-di-stato",
+        "evidence_note": "Operatore crea il proprio docente Unpublished, filtra per autore, segue associazioni e modifica una presentazione senza cambiare stato o relazione."
+      },
+      {
+        "id": "QA-07469-CURRICULUM-DIRTY-NAVIGATION-LOST",
+        "requirement_ids": [
+          "AUT-01",
+          "SCR-13"
+        ],
+        "title": "Perdita dell’input non salvato nel cambio lezione e nel riordino",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_AUT01_CORE_ACCEPTANCE.md#modifiche-non-salvate-perse-nella-navigazione-e-nel-riordino",
+        "evidence_note": "Con link a Video e Actions → Move down nessuna conferma; Cancel mantiene l’ordine persistito, ma il titolo non salvato è perso. #1896."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-17T18:32:09Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50125538874/artifacts/17150056879"
+    "createdAt": "2026-12-17T18:48:13Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50128661783/artifacts/17150937587"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
