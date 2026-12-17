@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-17T07:42:54.539503+00:00",
+  "generatedAt": "2026-12-17T09:41:55.806679+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "beb7858ab432fb477b853b45431ebc92f97f552c",
+  "sourceCommit": "6d64a1c0e4e2fdb06e3835860e7a2b0d770dc10c",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.48,
@@ -166,29 +166,49 @@
   "counts": {
     "requirements": 269,
     "prOpen": 1,
-    "issuesOpen": 3,
+    "issuesOpen": 5,
     "p0": 0,
     "p1": 1
   },
   "prs": [
     {
+      "number": 1848,
+      "title": "Registra collaudi parziali STU-03 e CORE-10 e anomalia logout dal quiz",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1848",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-12-17T09:33:55Z",
+      "mergedAt": null,
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "66d3689388bc0609c673d8e101580098ccc5b605",
+      "ci": {
+        "status": "completed",
+        "conclusion": "failure",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50021797674"
+      }
+    },
+    {
       "number": 1846,
       "title": "Consenti ai docenti assegnati di aprire la composizione dal corso",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1846",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-17T07:23:54Z",
-      "mergedAt": null,
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-17T09:41:34Z",
+      "mergedAt": "2026-12-17T09:41:31Z",
       "labels": [
         "bug",
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "f954fa76421c0ea4887a2678783e75e6d3fc77f4",
+      "headSha": "1bf607ad08a7d84b64abadfc1b3f7e57f928d271",
       "ci": {
         "status": "completed",
-        "conclusion": "failure",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50000353343"
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50021369696"
       }
     },
     {
@@ -342,9 +362,9 @@
       "milestone": "1.0.0",
       "headSha": "a3ef0824779085767be7d69507056ff0f0904352",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49932149291"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1761,29 +1781,27 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1735,
-      "title": "docs(qa): gerarchia, gruppi Joomla e materiali protetti",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1735",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-15T14:57:51Z",
-      "mergedAt": "2026-12-15T14:57:49Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "f82af314c1fad87fa3dc0a2542907657a303e446",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1849,
+      "title": "Campi aggiuntivi JD Learn: la scheda Permessi è vuota nei contesti corso, lezione e docente",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1849",
+      "priority": "Non assegnata",
+      "labels": [],
+      "updated": "2026-12-17T09:38:59Z",
+      "milestone": null
+    },
+    {
+      "number": 1847,
+      "title": "Quiz: il logout dal frontend termina la sessione ma torna alla pagina protetta con 401",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1847",
+      "priority": "Non assegnata",
+      "labels": [],
+      "updated": "2026-12-17T09:14:47Z",
+      "milestone": null
+    },
     {
       "number": 1763,
       "title": "Prima pubblicazione: corso di sola consultazione bloccato nonostante il preflight verde",
@@ -16256,8 +16274,8 @@
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-17T07:36:57Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50001132000/artifacts/17092011303"
+    "createdAt": "2026-12-17T09:40:22Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50021797674/artifacts/17099924189"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
