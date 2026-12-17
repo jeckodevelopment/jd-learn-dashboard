@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-17T09:41:55.806679+00:00",
+  "generatedAt": "2026-12-17T09:54:13.705311+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "6d64a1c0e4e2fdb06e3835860e7a2b0d770dc10c",
+  "sourceCommit": "71a50f10a41c35f7cd371dce83c7188602094c6e",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.48,
@@ -165,8 +165,8 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 1,
-    "issuesOpen": 5,
+    "prOpen": 0,
+    "issuesOpen": 4,
     "p0": 0,
     "p1": 1
   },
@@ -175,20 +175,20 @@
       "number": 1848,
       "title": "Registra collaudi parziali STU-03 e CORE-10 e anomalia logout dal quiz",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1848",
-      "status": "open",
+      "status": "merged",
       "draft": false,
-      "updated": "2026-12-17T09:33:55Z",
-      "mergedAt": null,
+      "updated": "2026-12-17T09:53:53Z",
+      "mergedAt": "2026-12-17T09:53:51Z",
       "labels": [
         "documentation",
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "66d3689388bc0609c673d8e101580098ccc5b605",
+      "headSha": "51a8342b9047b60c2bfcf851fff33870bebbc17e",
       "ci": {
         "status": "completed",
-        "conclusion": "failure",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50021797674"
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50023671415"
       }
     },
     {
@@ -342,9 +342,9 @@
       "milestone": "1.0.0",
       "headSha": "22d55a9c101292cd691844e5179e40209006aaf6",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49934242441"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1761,29 +1761,18 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1738,
-      "title": "docs(qa): accettazione UI-05 e ricollaudo dei blocchi editor",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1738",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-15T15:11:01Z",
-      "mergedAt": "2026-12-15T15:10:58Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "f811f514399a293d0b9e7ff523bccb0727b74c23",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1847,
+      "title": "Quiz: il logout dal frontend termina la sessione ma torna alla pagina protetta con 401",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1847",
+      "priority": "Non assegnata",
+      "labels": [],
+      "updated": "2026-12-17T09:43:56Z",
+      "milestone": null
+    },
     {
       "number": 1849,
       "title": "Campi aggiuntivi JD Learn: la scheda Permessi è vuota nei contesti corso, lezione e docente",
@@ -1791,15 +1780,6 @@
       "priority": "Non assegnata",
       "labels": [],
       "updated": "2026-12-17T09:38:59Z",
-      "milestone": null
-    },
-    {
-      "number": 1847,
-      "title": "Quiz: il logout dal frontend termina la sessione ma torna alla pagina protetta con 401",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1847",
-      "priority": "Non assegnata",
-      "labels": [],
-      "updated": "2026-12-17T09:14:47Z",
       "milestone": null
     },
     {
@@ -1812,18 +1792,6 @@
         "P1"
       ],
       "updated": "2026-12-16T21:11:23Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1790,
-      "title": "MAIL-07: assigned teacher with delegated enrolment permission cannot open Message learners",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1790",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-16T13:20:15Z",
       "milestone": "1.0.0"
     },
     {
@@ -1840,7 +1808,7 @@
   ],
   "manualQa": {
     "schema": 1,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "cases": [
       {
         "id": "QA-CERT-EXISTING-PDF-001",
@@ -16269,13 +16237,49 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-16_LATE_MATERIALS_AND_TRANSPORT.md#ricollaudi-delle-correzioni-in-bozza",
         "evidence_note": "TXT 1.620.000 B sopra 1 MiB: nessun nuovo file, titolo e descrizione conservati, invito a riselezionare. TXT valido da 53 B: da una a due righe, un solo nuovo allegato. Non è verifica del rifiuto a monte dell’hosting."
+      },
+      {
+        "id": "QA-STU-07469-QUIZ-REAUTH-SAME-BROWSER",
+        "requirement_ids": [
+          "STU-03"
+        ],
+        "title": "Progressi e risposta quiz conservati dopo nuova autenticazione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50001132000/artifacts/17092011303",
+          "pr": 1845,
+          "commit": "a0e1c54e4ab8b279a4637add3fa12a6d5f5a0e4e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_QUIZ_PERSISTENCE.md#stu-03-ripresa-dopo-nuova-autenticazione",
+        "evidence_note": "Discente sintetico, V1 con testo e quiz obbligatori: 0→50%; risposta confermata dal server, mantenuta dopo nuova autenticazione nello stesso browser. Esito 1/1, corso 100%. Logout da quiz termina la sessione ma torna al quiz con 401 (#1847); rientro manuale dalla home. Rete offline, retry e altro dispositivo non collaudati; STU-03 resta parziale."
+      },
+      {
+        "id": "QA-CORE-07469-LESSON-FIELD-V2-OLD-NEW",
+        "requirement_ids": [
+          "CORE-10"
+        ],
+        "title": "Campo nativo di lezione visibile solo nel nuovo snapshot didattico",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50001132000/artifacts/17092011303",
+          "pr": 1845,
+          "commit": "a0e1c54e4ab8b279a4637add3fa12a6d5f5a0e4e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_QUIZ_PERSISTENCE.md#core-10-campo-nativo-di-lezione-e-versioni",
+        "evidence_note": "Campo testuale Published, accesso Registered, contesto com_jlms.lesson. Pubblicazione V2 con una sola lezione modificata; discente iscritto su V1 conserva 100% e non vede il nuovo valore, nuovo discente su V2 lo vede al primo accesso (0%). Campo testuale pubblico di corso visibile a Registered e ospite senza esporre il valore della lezione V2; campo testuale pubblico e biografia visibili all’ospite nel profilo docente. Con lingue contenuto Joomla attive, campi All visibili in EN/IT e it-IT solo in IT per corso, docente e lezione V3; progressi invariati. Non provati azioni delegate, altri tipi o casi negativi di accesso; CORE-10 resta parziale."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-17T09:40:22Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50021797674/artifacts/17099924189"
+    "createdAt": "2026-12-17T09:50:49Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50023668685/artifacts/17102346319"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
