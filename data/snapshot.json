@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-17T13:20:08.840341+00:00",
+  "generatedAt": "2026-12-17T13:42:03.382463+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "724a6c2b4c70605e468d468fd06da4309dfc3583",
+  "sourceCommit": "b448ddbd4d8513b8624820c21d3161e4eadf6789",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.48,
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 2,
+    "issuesOpen": 3,
     "p0": 0,
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1865,
+      "title": "Registra collaudi Joomla su snapshot, PDF storico e gruppi di campi",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1865",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-17T13:41:38Z",
+      "mergedAt": "2026-12-17T13:41:35Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "8f7d607ccccf5fb9b93691d2c5b22fb3390823f7",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50064670991"
+      }
+    },
     {
       "number": 1864,
       "title": "fix(fields): mostra il permesso nativo nei gruppi di campi",
@@ -1738,29 +1758,18 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1756,
-      "title": "docs(qa): accept STU-01 and LCM-01 on Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1756",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-15T18:58:51Z",
-      "mergedAt": "2026-12-15T18:58:49Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "80e45e231386ac6753dfdb084c05f95e9bb73707",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1866,
+      "title": "Anteprima comunicazione: il cambio dei destinatari apre una pagina Joomla 409 senza ritorno al modulo",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1866",
+      "priority": "Non assegnata",
+      "labels": [],
+      "updated": "2026-12-17T13:40:04Z",
+      "milestone": null
+    },
     {
       "number": 1763,
       "title": "Prima pubblicazione: corso di sola consultazione bloccato nonostante il preflight verde",
@@ -16597,13 +16606,49 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_LEARNER_HISTORY_AND_LOGOUT.md#core-10-permesso-nativo-sul-singolo-campo-docente",
         "evidence_note": "Schede Permessi dei campi salvati di corso, lezione e docente con sola azione nativa Edit Custom Field Value. Con Edit Own il proprietario apre il profilo ma non modifica due campi; Allow solo sul campo URL abilita solo quello. Valore di prova visibile, originale ripristinato, campo fratello invariato. Revocati prima il permesso campo e poi Edit Own; link modifica assente nella stessa sessione. Nessuna scrittura di campi corso/lezione; gruppi campi #1862 distinti."
+      },
+      {
+        "id": "QA-CORE-07469-SNAPSHOT-PDF-AC65-AFTER-UPGRADE",
+        "requirement_ids": [
+          "CORE-10"
+        ],
+        "title": "Snapshot del campo lezione e PDF storico dopo upgrade e nuova versione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50060571013/artifacts/17120067265",
+          "pr": 1864,
+          "commit": "c75c42296aa6a0e4da7ec1be143a3f4ad8fbad97"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_SNAPSHOT_PDF_AND_GROUPS.md#ac-65-snapshot-e-pdf-storico",
+        "evidence_note": "V2 al 100% con valore A e un PDF; upgrade nativo e pubblicazione V3 con solo valore B, assegnazioni V1/V2 conservate. V2 mantiene A e 100%, stesso attestato e PDF identico (1588 B); nuovo discente V3 vede B a 0%. Campione AC-65, non accettazione CORE-10 complessiva."
+      },
+      {
+        "id": "QA-CORE-07469-NATIVE-FIELD-GROUP-PERMISSIONS",
+        "requirement_ids": [
+          "CORE-10"
+        ],
+        "title": "Gruppi campi nativi: azione di permesso per tre contesti",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50060571013/artifacts/17120067265",
+          "pr": 1864,
+          "commit": "c75c42296aa6a0e4da7ec1be143a3f4ad8fbad97"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_SNAPSHOT_PDF_AND_GROUPS.md#gruppi-di-campi-nativi",
+        "evidence_note": "Creati gruppi di campi per docente, corso e lezione tramite Joomla. Dopo salvataggio, ciascuna scheda Permissions mostra come unica azione Edit Custom Field Value, Inherited e calcolato Not Allowed per Registered. Sul gruppo docente, il singolo permesso valore concesso al proprietario è ereditato dal solo URL nel gruppo; il campo fratello rimane disabilitato. Una negazione esplicita sul campo prevale. Dopo salvataggio e ripristino del valore URL, ripristinati tutti i permessi; campi originali e assenza di email privata confermati. Nessuna prova analoga di scrittura nei gruppi corso/lezione."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-17T13:18:56Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50060571013/artifacts/17120067265"
+    "createdAt": "2026-12-17T13:40:38Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50064670991/artifacts/17122338167"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
