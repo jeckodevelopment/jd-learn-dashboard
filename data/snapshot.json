@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-17T19:15:22.018019+00:00",
+  "generatedAt": "2026-12-17T19:21:18.030690+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "15e8c491218a82592613dd6bc63bb1fbb46bc4b8",
+  "sourceCommit": "d5b4ea6fb0e9849909d86f049afce43d18cea78c",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.48,
@@ -165,8 +165,8 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 1,
-    "issuesOpen": 14,
+    "prOpen": 0,
+    "issuesOpen": 15,
     "p0": 0,
     "p1": 1
   },
@@ -175,10 +175,10 @@
       "number": 1901,
       "title": "Registra collaudi su PDF storico, Scheduler e batch nativi",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1901",
-      "status": "open",
+      "status": "merged",
       "draft": false,
-      "updated": "2026-12-17T19:11:39Z",
-      "mergedAt": null,
+      "updated": "2026-12-17T19:20:52Z",
+      "mergedAt": "2026-12-17T19:20:49Z",
       "labels": [
         "documentation",
         "P2"
@@ -186,8 +186,8 @@
       "milestone": "1.0.0",
       "headSha": "1a042e03dd8f277aa7c342754e43e3e2dd7aed2b",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
+        "status": "completed",
+        "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50135105024"
       }
     },
@@ -1755,29 +1755,18 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1785,
-      "title": "Collaudo Joomla: accettazione AUT-03 e verifica dell’accesso per categorie",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1785",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-16T11:23:53Z",
-      "mergedAt": "2026-12-16T11:23:51Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "3fdb75fe34c578be40e71231a714ecebd04eed3a",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1903,
+      "title": "La scheda propone Enroll and start con erogazione sospesa: salva l'iscrizione e poi mostra un 403",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1903",
+      "priority": "Non assegnata",
+      "labels": [],
+      "updated": "2026-12-17T19:18:19Z",
+      "milestone": null
+    },
     {
       "number": 1902,
       "title": "Materiali: la pagina 409 non consente di recuperare la descrizione dopo un conflitto fra schede",
@@ -18059,13 +18048,89 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_VIMEO_CONSULTATION_AND_TIMED_ACCESS.md#sospensione-e-ripristino-durante-il-quiz-a-tempo",
         "evidence_note": "Anteprima obsoleta respinta con messaggio generico (#1899); sospensione blocca scrittura. Ripristino conserva risposta/scadenza, una riga Expired 1/1 e 66%."
+      },
+      {
+        "id": "QA-07469-REGISTERED-DASHBOARD-HISTORICAL-PDF",
+        "requirement_ids": [
+          "DOC-03",
+          "EDGE-14",
+          "CERT-04"
+        ],
+        "title": "Area personale e PDF invariato durante archivio del corso",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_HISTORICAL_PDF_AND_NATIVE_BATCHES.md#area-personale-e-pdf-storico",
+        "evidence_note": "Liste Registered isolate nel campione, Resume V5 66%, PDF del titolare identico prima/dopo archivio; ripristino Published V1."
+      },
+      {
+        "id": "QA-07469-CERTIFICATE-BOUNDED-NATIVE-REGEN",
+        "requirement_ids": [
+          "PERF-08",
+          "CORE-19"
+        ],
+        "title": "Recupero PDF limitato con Scheduler manuale",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_HISTORICAL_PDF_AND_NATIVE_BATCHES.md#recupero-pdf-con-task-manuale-limitato",
+        "evidence_note": "Intervallo [1,1] e massimo 1: lavoro chiuso 1/1, stesso PDF/seriale, task di prova poi disabilitato, nessuna email."
+      },
+      {
+        "id": "QA-07469-PATHWAY-MIXED-UNPUBLISH-ACL-ROLLBACK",
+        "requirement_ids": [
+          "CORE-04",
+          "LCM-05"
+        ],
+        "title": "Rollback del batch Percorsi con diniego categoria",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_HISTORICAL_PDF_AND_NATIVE_BATCHES.md#percorsi-rollback-con-diniego-di-categoria",
+        "evidence_note": "Batch misto 403 e revisioni 5/3 intatte; percorso autorizzato passa a rev. 6/7 singolarmente; ripristino regole."
+      },
+      {
+        "id": "QA-07469-TEACHERS-MIXED-CHECKOUT-ROLLBACK",
+        "requirement_ids": [
+          "CORE-04"
+        ],
+        "title": "Rollback del batch Docenti con checkout altrui",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_HISTORICAL_PDF_AND_NATIVE_BATCHES.md#docenti-rollback-con-checkout-di-un-altro-operatore",
+        "evidence_note": "Batch 403 con una sola riga bloccata; due revisioni preservate, positivo singolo e checkout rilasciato. Non è prova di diniego per profilo."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-17T19:08:16Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50132821000/artifacts/17153533957"
+    "createdAt": "2026-12-17T19:18:28Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50135105024/artifacts/17154481633"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
