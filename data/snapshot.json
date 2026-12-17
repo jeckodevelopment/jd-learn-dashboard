@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-17T19:49:36.721132+00:00",
+  "generatedAt": "2026-12-17T19:57:56.168483+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "a75fb968c6a76ae595fec90e3912bf503c4bed06",
+  "sourceCommit": "d34083e23f1e4c935fdd4ea13564433b9e965c76",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.48,
@@ -171,6 +171,26 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1911,
+      "title": "Registra collaudi su quiz, conservazione e anteprima",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1911",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-17T19:57:36Z",
+      "mergedAt": "2026-12-17T19:57:34Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "38b803f6da47ec43c994336f38a11bdcfb9f362e",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50142775761"
+      }
+    },
     {
       "number": 1908,
       "title": "Registra collaudi su campi, iscrizioni, calendario e audio",
@@ -1730,26 +1750,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "72cbd5378dac1936cf989684e1f31dedf31319fa",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1789,
-      "title": "docs(qa): record clean Joomla install and first afternoon tests",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1789",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-16T13:12:07Z",
-      "mergedAt": "2026-12-16T13:12:05Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "c10835d0335b0ffe72857b20f50cd2ef04fa0bc4",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -18411,13 +18411,91 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_FIELDS_ADMISSIONS_PDF_CALENDAR_AUDIO.md#migrazione-esplicita-a-zero",
         "evidence_note": "Corso #5: migrazione esplicita dell’iscrizione #8 da V1 a V2 con zero trasferimenti. Sorgente Migrated e storico V1 conservato; nuova #14 Active, In progress, 0%, senza inferenze sull’etichetta. Iscrizione indipendente #13 invariata."
+      },
+      {
+        "id": "QA-07469-PROROGA-DEL-QUIZ-E-TENTATIVI-SUCCESSIVI",
+        "requirement_ids": [
+          "QUI-02",
+          "STA-02"
+        ],
+        "title": "Proroga del quiz e tentativi successivi",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_QUIZ_RETENTION_PREVIEW_AND_QUESTION.md#proroga-del-quiz-e-tentativi-successivi",
+        "evidence_note": "Corso #5 V2 lezione 39, discente #13: 60 s + 2 min = 180 s, inizio 19:39:33 e scadenza 19:42:33. Azzerando la proroga durante il tentativo, scadenza invariata e prossimo tentativo 60 s; variazione presente in audit. Primo Submitted 0/1, nessuna soluzione mostrata. Secondo 19:40:03–19:41:03, Submitted 1/1, miglior risultato e risposta corretta visibili solo dopo il superamento. Backend due Submitted che contano verso il limite; progresso 50% con audio facoltativo."
+      },
+      {
+        "id": "QA-07469-CONSERVAZIONE-E-ORARIO-AUTUNNALE",
+        "requirement_ids": [
+          "LIFE-09",
+          "CORE-19",
+          "CORE-20"
+        ],
+        "title": "Conservazione e orario autunnale",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_QUIZ_RETENTION_PREVIEW_AND_QUESTION.md#conservazione-e-orario-autunnale",
+        "evidence_note": "Diagnostica in sola lettura: 0 = Not configured per Lesson progress, Quiz attempts, Certificate documents, Certificate audit e Mail notifications; dopo configurazione nativa, 1/2/3/4/5 rispettivamente, older/protected 0/0 su dati recenti. Entrambi i PDF Intact/Verified. Ripristinato 0, nessuna purge. #1906: 31 ottobre 2027 02:30 Europe/Rome respinto con messaggio DST localizzato e input preservati; UTC precedente invariato, a differenza del caso primaverile."
+      },
+      {
+        "id": "QA-07469-ANTEPRIMA-SELETTIVA-CON-RUOLO-DELEGATO",
+        "requirement_ids": [
+          "MAIL-06",
+          "MAIL-07",
+          "MAIL-08"
+        ],
+        "title": "Anteprima selettiva con ruolo delegato",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_QUIZ_RETENTION_PREVIEW_AND_QUESTION.md#anteprima-selettiva-con-ruolo-delegato",
+        "evidence_note": "Su #5, amministratore vede solo #13/#14 attivi, non #8 Migrated. Selezione singola produce HTML con valore espanso e conteggio 1; sospendere #14 lo esclude, riattivarlo lo ripristina. #1909 aperta per nome di esempio italiano in en-GB e dicitura 1 active learners. #151, figlio di Manager, ha soltanto Access Administration Interface sul componente, Manage enrolments globale Inherited; docente pubblicato #2 collegato e assegnato al solo #5, con Manage enrolments Allowed solo lì. Courses mostra il collegamento Iscritti solo per #5; da Message learners, anteprima per un iscritto riuscita senza indirizzo esposto. Ripristinati permessi, docente e associazione; coda vuota; nessuna conferma, invio, prova d’invio o dispatch."
+      },
+      {
+        "id": "QA-07469-SALVATAGGIO-OBSOLETO-NELLA-BANCA-DOMANDE",
+        "requirement_ids": [
+          "SCR-13",
+          "QUI-02"
+        ],
+        "title": "Salvataggio obsoleto nella banca domande",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_QUIZ_RETENTION_PREVIEW_AND_QUESTION.md#salvataggio-obsoleto-nella-banca-domande",
+        "evidence_note": "#1910: domanda #2 non pubblicata, due schede dello stesso editor. B salva v2; normale Save da A obsoleta restituisce pagina generica 409 riferita al corso. La lista indipendente mostra solo B. Valore originale ripristinato come v3; originale pubblicata #1 v4 invariata."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-17T19:45:48Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50140610708/artifacts/17156276759"
+    "createdAt": "2026-12-17T19:56:48Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50142775761/artifacts/17158931309"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
