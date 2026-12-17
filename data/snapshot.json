@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-17T23:20:49.485202+00:00",
+  "generatedAt": "2026-12-17T23:33:33.585370+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "bcea7ed2283117a20857642bdea5d0a246849902",
+  "sourceCommit": "3be8a33fec21161c30917da7a469a22ec3fc0502",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.48,
@@ -171,6 +171,26 @@
     "p1": 24
   },
   "prs": [
+    {
+      "number": 1948,
+      "title": "Registra collaudi su contrasto, quiz, override lingua e iscritti",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1948",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-17T23:33:09Z",
+      "mergedAt": "2026-12-17T23:33:06Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "7e326d0b2981b8ef9a2cd0fe294760a072f7ccb1",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50182713599"
+      }
+    },
     {
       "number": 1946,
       "title": "Registra il collaudo 9K di copertine, consultazione ed editor nativo",
@@ -426,9 +446,9 @@
       "milestone": "1.0.0",
       "headSha": "fa4f85a75bfd51b9025e718f80420d3bd0ba9a1d",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50155690202"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1735,29 +1755,21 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1811,
-      "title": "docs(qa): controlli di pubblicazione in sola consultazione",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1811",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-16T16:30:55Z",
-      "mergedAt": "2026-12-16T16:30:52Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "d121d765b4848d5a0c17d0206a1a7eb11eccf673",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1937,
+      "title": "Il link «My courses» da My certificates non usa la voce di menu dedicata",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1937",
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-17T23:21:17Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1947,
       "title": "Aula: l’orario di apertura di una singola lezione non indica il fuso",
@@ -1827,18 +1839,6 @@
         "P1"
       ],
       "updated": "2026-12-17T22:36:23Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1937,
-      "title": "Il link «My courses» da My certificates non usa la voce di menu dedicata",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1937",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-17T22:35:57Z",
       "milestone": "1.0.0"
     },
     {
@@ -20636,13 +20636,105 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_COVERS_CONSULTATION_AND_EDITOR.md#toggle-editor-e-confronto-con-joomla-nativo",
         "evidence_note": "Nei campi Full description di JD Learn e corpo della lezione, Toggle Editor rende il textarea visibile e utilizzabile con tabindex=0, ma rimane aria-hidden=true e manca dallo snapshot di accessibilità. Controllo indipendente con un nuovo articolo non salvato in Content → Articles: stesso comportamento sul textarea nativo; Cancel lascia Articles vuoto. Riscontro annotato su #1941; non attribuisce la causa al componente, non certifica il comportamento con tecnologia assistiva reale e non cambia lo stato dell’issue."
+      },
+      {
+        "id": "QA-07469-9K-PERSONAL-FILTER-CONTRAST",
+        "requirement_ids": [
+          "UI-27"
+        ],
+        "title": "Contrasto del filtro attivo in My courses",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_CONTRAST_QUIZ_LANGUAGE_ROSTER.md#contrasto-del-filtro-attivo",
+        "evidence_note": "Cassiopeia: le schede attive All courses / In progress hanno contrasto del testo 1,06:1; #1943, nessuna correzione."
+      },
+      {
+        "id": "QA-07469-9K-CLASSROOM-KEYBOARD-FOCUS",
+        "requirement_ids": [
+          "UI-11",
+          "UI-27"
+        ],
+        "title": "Focus da tastiera e contrasto in aula",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_CONTRAST_QUIZ_LANGUAGE_ROSTER.md#contrasto-e-focus-in-aula",
+        "evidence_note": "Dal comando di completamento un Tab porta a Course materials; :focus-visible con bordo esterno solido di 3 px, progresso al 66% invariato."
+      },
+      {
+        "id": "QA-07469-9K-QUIZ-TWO-TAB-BEST",
+        "requirement_ids": [
+          "SCR-07",
+          "EDGE-08"
+        ],
+        "title": "Avvio concorrente e conflitto di salvataggio quiz",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_CONTRAST_QUIZ_LANGUAGE_ROSTER.md#quiz-in-due-schede-e-miglior-risultato",
+        "evidence_note": "Due schede condividono un solo tentativo 3/3; la seconda non sovrascrive la prima, e il risultato 0/1 non sostituisce il migliore 1/1."
+      },
+      {
+        "id": "QA-07469-9K-CATALOG-LANGUAGE-OVERRIDE",
+        "requirement_ids": [
+          "CORE-06"
+        ],
+        "title": "Override nativo della stringa catalogo",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_CONTRAST_QUIZ_LANGUAGE_ROSTER.md#override-nativo-del-catalogo",
+        "evidence_note": "Override Joomla English (United Kingdom) – Site modifica il nome accessibile del filtro; alla rimozione del solo override sintetico torna Search and filters."
+      },
+      {
+        "id": "QA-07469-9K-ROSTER-FOUR-FILTERS",
+        "requirement_ids": [
+          "CORE-20"
+        ],
+        "title": "Filtri del registro iscritti dopo la migrazione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_CONTRAST_QUIZ_LANGUAGE_ROSTER.md#quattro-filtri-del-registro-iscritti",
+        "evidence_note": "Quattro filtri con Enter separano iscrizione storica 50% e nuova 100%; combinazione incompatibile senza risultati; ripristino All con 7 righe."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-17T23:20:08Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50180560097/artifacts/17175890877"
+    "createdAt": "2026-12-17T23:32:19Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50182713599/artifacts/17176066982"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
