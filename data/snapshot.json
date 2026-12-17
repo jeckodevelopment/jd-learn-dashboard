@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-17T11:31:04.304488+00:00",
+  "generatedAt": "2026-12-17T11:50:00.777452+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "5426a3286552441fccf6767ef6ea6eef373bbf24",
+  "sourceCommit": "3fd3a81c9ffb18cc893cab553217bf3a0e37c67b",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.48,
@@ -165,29 +165,88 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 1,
+    "prOpen": 3,
     "issuesOpen": 5,
     "p0": 0,
     "p1": 1
   },
   "prs": [
     {
-      "number": 1858,
-      "title": "Corregge l’avviso per le iscrizioni migrate in I miei corsi",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1858",
+      "number": 1861,
+      "title": "fix(fields): mostra il permesso nativo sul valore dei campi",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1861",
       "status": "open",
       "draft": true,
-      "updated": "2026-12-17T11:20:24Z",
+      "updated": "2026-12-17T11:44:49Z",
       "mergedAt": null,
       "labels": [
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "da6a1946c94b4220c20bee3108f83263c3b0b5c0",
+      "headSha": "ce3a7cbee7f6f6d190814b6b577170917e4fd150",
       "ci": {
         "status": "completed",
-        "conclusion": "failure",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50040931064"
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50045145448"
+      }
+    },
+    {
+      "number": 1860,
+      "title": "Corregge il ritorno dopo il logout nativo dal quiz",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1860",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-17T11:43:15Z",
+      "mergedAt": null,
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "ccf0b1030cf68a073e35556b840a234861dac8b4",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50044879079"
+      }
+    },
+    {
+      "number": 1859,
+      "title": "Registra collaudo parziale AC-49 sulla separazione dei permessi Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1859",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-17T11:41:15Z",
+      "mergedAt": null,
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "28df60ae270b446d91e2c561cd07462a915ece23",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50044532013"
+      }
+    },
+    {
+      "number": 1858,
+      "title": "Corregge l’avviso per le iscrizioni migrate in I miei corsi",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1858",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-17T11:49:43Z",
+      "mergedAt": "2026-12-17T11:49:40Z",
+      "labels": [
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "234d2bad00ead91bb69509f4bebdf61f6753163b",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50044359704"
       }
     },
     {
@@ -344,9 +403,9 @@
       "milestone": "1.0.0",
       "headSha": "1bf607ad08a7d84b64abadfc1b3f7e57f928d271",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50021369696"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1759,38 +1818,18 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1748,
-      "title": "docs(qa): collauda trasferimento protetto e riassegnazione categorie",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1748",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-15T16:51:47Z",
-      "mergedAt": "2026-12-15T16:51:45Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "13750ea7439918bcd4381f02421d901a74210d66",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
     {
-      "number": 1857,
-      "title": "My courses: un’iscrizione storica migrata mostra l’avviso di approvazione in attesa",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1857",
+      "number": 1862,
+      "title": "Gruppi di campi JD Learn: la scheda Permessi non mostra azioni nei tre contesti",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1862",
       "priority": "P2",
       "labels": [
         "P2"
       ],
-      "updated": "2026-12-17T11:14:14Z",
+      "updated": "2026-12-17T11:44:35Z",
       "milestone": "1.0.0"
     },
     {
@@ -16544,8 +16583,8 @@
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-17T11:28:06Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50041070570/artifacts/17109017578"
+    "createdAt": "2026-12-17T11:46:42Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50044359704/artifacts/17112050362"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
