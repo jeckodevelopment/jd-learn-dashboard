@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-17T00:14:27.759644+00:00",
+  "generatedAt": "2026-12-17T00:25:11.494208+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "050cd5523c5475ac204dc0e3b0a561f60c0724ae",
+  "sourceCommit": "6e9c817132257f678ed3de611a7a626364b1fec7",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.48,
@@ -165,68 +165,68 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 3,
-    "issuesOpen": 7,
+    "prOpen": 2,
+    "issuesOpen": 5,
     "p0": 0,
     "p1": 1
   },
   "prs": [
-    {
-      "number": 1840,
-      "title": "Allinea i comandi del corso ai permessi della copia di lavoro",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1840",
-      "status": "open",
-      "draft": false,
-      "updated": "2026-12-17T00:08:26Z",
-      "mergedAt": null,
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "1ba361d56a030f8542b4f6866a094c69a6be7e60",
-      "ci": {
-        "status": "in_progress",
-        "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49938419390"
-      }
-    },
     {
       "number": 1842,
       "title": "Richiedi di aggiornare l’anteprima della migrazione dopo una modifica",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1842",
       "status": "open",
       "draft": false,
-      "updated": "2026-12-17T00:06:50Z",
+      "updated": "2026-12-17T00:15:43Z",
       "mergedAt": null,
       "labels": [
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "e86e478ac92aaf32efe9f609287b9f7d6ccc6919",
+      "headSha": "459105f2170894922d3c2a421eb554f3ac1435f2",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49938146702"
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49939609836"
+      }
+    },
+    {
+      "number": 1840,
+      "title": "Allinea i comandi del corso ai permessi della copia di lavoro",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1840",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-12-17T00:15:32Z",
+      "mergedAt": null,
+      "labels": [
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "5f0b7c89242f02d27d90e51857228fe38f4a53c4",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49939581177"
       }
     },
     {
       "number": 1843,
       "title": "Chiarisci ricerca docente e disponibilità del provider video",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1843",
-      "status": "open",
+      "status": "merged",
       "draft": false,
-      "updated": "2026-12-17T00:01:48Z",
-      "mergedAt": null,
+      "updated": "2026-12-17T00:24:43Z",
+      "mergedAt": "2026-12-17T00:24:40Z",
       "labels": [
         "bug",
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "cd0498ce284821ef64d1a3a114e4851dc546c846",
+      "headSha": "cd41e1dbf651a446668c36988b22b87d910f1454",
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49937311491"
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49939518798"
       }
     },
     {
@@ -263,9 +263,9 @@
       "milestone": "1.0.0",
       "headSha": "d97d641f29966322d1648a2bc73e575cfac1bcad",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49912998746"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1802,26 +1802,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1729,
-      "title": "docs(qa): storico versioni, sospensione e richieste di iscrizione",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1729",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-15T14:04:00Z",
-      "mergedAt": "2026-12-15T14:03:57Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "7a90a8352a9491f1623ec42134cbad68bec65b05",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1850,18 +1830,6 @@
       "milestone": "1.0.0"
     },
     {
-      "number": 1804,
-      "title": "Editor video: selettore vuoto e azionabile quando non è attivo alcun provider",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1804",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-16T21:17:58Z",
-      "milestone": "1.0.0"
-    },
-    {
       "number": 1763,
       "title": "Prima pubblicazione: corso di sola consultazione bloccato nonostante il preflight verde",
       "url": "https://github.com/jeckodevelopment/jd_learn/issues/1763",
@@ -1883,18 +1851,6 @@
         "P2"
       ],
       "updated": "2026-12-16T13:20:15Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1771,
-      "title": "Teacher profile: distinguish an empty search from no assigned courses",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1771",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-16T13:19:23Z",
       "milestone": "1.0.0"
     },
     {
@@ -16345,8 +16301,8 @@
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-17T00:10:15Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49937311491/artifacts/17064531605"
+    "createdAt": "2026-12-17T00:22:37Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/49939609836/artifacts/17064838453"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
