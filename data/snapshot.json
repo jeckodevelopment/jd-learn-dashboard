@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-17T18:23:27.607119+00:00",
+  "generatedAt": "2026-12-17T18:33:22.460359+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "13cb8b1676e1ec34b20ffdb348ee24fd301f86ef",
+  "sourceCommit": "4ad985e7d1338803b012eaa5b3b95ce6269dce2a",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.48,
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 8,
+    "issuesOpen": 9,
     "p0": 0,
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1892,
+      "title": "Registra collaudi su elenco Docenti, riordino e copie di corso",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1892",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-17T18:33:02Z",
+      "mergedAt": "2026-12-17T18:33:00Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "e81d2025cbeb01a2df963cedcc48841868158f65",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50125538874"
+      }
+    },
     {
       "number": 1891,
       "title": "Registra collaudi su iscrizioni, layout e riordino nativo",
@@ -403,9 +423,9 @@
       "milestone": "1.0.0",
       "headSha": "bdf754897845aa332ef218f99790e11935cf7ef0",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50078602527"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1735,29 +1755,21 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1781,
-      "title": "Collaudo Joomla: scadenza quiz con Scheduler e ripresa del tentativo",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1781",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-16T10:35:28Z",
-      "mergedAt": "2026-12-16T10:35:25Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "211d4f5cd8f7049697103e916bd0ff936ea13197",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1893,
+      "title": "La validazione del titolo di una lezione mostra un errore relativo al corso",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1893",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-17T18:29:47Z",
+      "milestone": null
+    },
     {
       "number": 1889,
       "title": "Materiali aggiuntivi: il conteggio inglese usa il plurale anche con un solo risultato",
@@ -17680,13 +17692,91 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_ADMISSION_RESPONSIVE_AND_REORDER.md#salvataggio-obsoleto-del-titolo-della-lezione",
         "evidence_note": "La scheda obsoleta non sovrascrive il titolo persistito dall’altra; titolo originale ripristinato e V5 invariata."
+      },
+      {
+        "id": "QA-07469-TEACHERS-NATIVE-PAGED-DELEGATE",
+        "requirement_ids": [
+          "AUT-01",
+          "SCR-13",
+          "CORE-04"
+        ],
+        "title": "Elenco Docenti, paginazione e delega temporanea",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_TEACHER_LIST_AND_COURSE_COPY.md#elenco-docenti-e-operatore-delegato",
+        "evidence_note": "5+2 senza duplicati, ricerca/filtri corretti, docente associato e stato pubblicabile per il ruolo provato."
+      },
+      {
+        "id": "QA-07469-NATIVE-SAVE-OPEN-AND-POINTER-DRAG",
+        "requirement_ids": [
+          "AUT-01",
+          "CORE-20",
+          "SCR-13"
+        ],
+        "title": "Salva e apri programma e riordino reale con mouse",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_TEACHER_LIST_AND_COURSE_COPY.md#apertura-del-programma-e-riordino-con-mouse",
+        "evidence_note": "Ordine Quiz/Text/Video persistito dopo reload, poi ripristinato su V6, V5 intatta."
+      },
+      {
+        "id": "QA-07469-DUPLICATE-COURSE-NO-ENROLMENT-OR-ATTEMPTS",
+        "requirement_ids": [
+          "AUT-01"
+        ],
+        "title": "Duplicazione corso con storico di iscrizioni e quiz separato",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_TEACHER_LIST_AND_COURSE_COPY.md#copie-indipendenti-di-corso-e-tentativi",
+        "evidence_note": "Copia senza iscrizioni ereditate; dopo iscrizione manuale separata parte da 0%, nessun tentativo ereditato, tre originali invariati."
+      },
+      {
+        "id": "QA-07469-COPIED-COURSE-REVIEW-CERT-ISOLATION",
+        "requirement_ids": [
+          "AUT-01",
+          "CORE-15",
+          "CERT-02"
+        ],
+        "title": "Revisione e pubblicazione della copia con isolamento dell’attestato",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_TEACHER_LIST_AND_COURSE_COPY.md#revisione-editoriale-e-attestato-nella-copia",
+        "evidence_note": "Flusso editoriale seguito fino a V1; attestato singolo pending, non ereditato dalla seconda copia. Nessun PDF pronto, anteprima recupero zero, nessun job."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-17T18:18:56Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50122717093/artifacts/17146934547"
+    "createdAt": "2026-12-17T18:32:09Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50125538874/artifacts/17150056879"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
