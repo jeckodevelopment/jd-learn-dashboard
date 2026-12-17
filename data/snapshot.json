@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-17T15:48:55.456904+00:00",
+  "generatedAt": "2026-12-17T16:11:58.317167+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "5e88dd04d77e04773e48e81166ffc05240eee959",
+  "sourceCommit": "1f70bdce80e8b5310d09a4f9989166788dd9431c",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.48,
@@ -171,6 +171,26 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1879,
+      "title": "docs: verbale finale quiz, ciclo di vita e regressioni Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1879",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-17T16:11:34Z",
+      "mergedAt": "2026-12-17T16:11:31Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "f85e128cb8b3e2fdda36d4c2cf81b1322af9c6ac",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50093724886"
+      }
+    },
     {
       "number": 1878,
       "title": "fix: rientro pubblico dopo il logout dalla dashboard",
@@ -1730,26 +1750,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "ee4609edd273044b8ca54429f11d8050ae62a783",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1769,
-      "title": "Registra l’accettazione SECDEV-01 e il collaudo degli override Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1769",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-16T09:07:26Z",
-      "mergedAt": "2026-12-16T09:07:23Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "49e7b1dd2fb5522f39c970f460f8aaf50325027e",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -16925,13 +16925,180 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_EDITORIAL_SEARCH_AND_CACHE.md#cambio-di-stato-delegato-di-percorsi-da-elenco",
         "evidence_note": "Operatore con accesso JD Learn, Manage pathways e Edit State consentito solo per una categoria: Archive su selezione mista restituisce 403, entrambi i percorsi e le revisioni restano immutati; sul solo percorso autorizzato Archive, Unpublish e Publish riescono, l’altro rimane invariato. Ripristinati stati e regole, bloccato l’utente sintetico. Solo UI autenticata."
+      },
+      {
+        "id": "QA-07469-TIMED-QUIZ-PINNED-REVISION-END-TO-END",
+        "requirement_ids": [
+          "QUI-04",
+          "QUI-06",
+          "QUI-07",
+          "EDGE-08",
+          "SCR-07"
+        ],
+        "title": "Quiz a tempo: revisione fissata, chiusura naturale e miglior punteggio",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50074231963/artifacts/17126876770",
+          "pr": 1870,
+          "commit": "f4bf360a0738afadc6f1bd62b9d7013e73e92af4"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_TIMED_QUIZ_AND_CONSERVATIVE_RESTORE.md#jd-learn-07469-dev--quiz-a-tempo-e-revisione-della-domanda",
+        "evidence_note": "Quiz V3 conserva la revisione V1 anche dopo la nuova revisione della banca; due schede mostrano il medesimo tentativo, risposta salvata e scadenza. Chiusura naturale Expired 2/2; secondo invio Submitted 0/2, entrambi contano, miglior risultato 2/2. Anteprima di annullamento senza cambio persistito; aula da 50% a 100% dopo lezione rimanente. Non copre disconnessione forzata, revoca, proroga, dispositivi indipendenti né invio duplicato."
+      },
+      {
+        "id": "QA-07469-QUESTION-BANK-DUPLICATE-TRASH-DELETE",
+        "requirement_ids": [
+          "QUI-02"
+        ],
+        "title": "Banca domande: duplicazione, cestino e rimozione della sola copia",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50074231963/artifacts/17126876770",
+          "pr": 1870,
+          "commit": "f4bf360a0738afadc6f1bd62b9d7013e73e92af4"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_TIMED_QUIZ_AND_CONSERVATIVE_RESTORE.md#duplicazione-e-rimozione-della-sola-copia-in-banca-domande",
+        "evidence_note": "Duplicate crea una copia indipendente V1 dalla V2 pubblicata; stessi testo, punti e risposta corretta. Cestinata ed eliminata solo la copia. Originale resta Published, V2 e In use."
+      },
+      {
+        "id": "QA-07469-CONSULTATION-TRASH-RESTORE-PUBLISHED-VERSION",
+        "requirement_ids": [
+          "LCM-05"
+        ],
+        "title": "Ripristino conservativo dal cestino con edizione pubblicata",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50074231963/artifacts/17126876770",
+          "pr": 1870,
+          "commit": "f4bf360a0738afadc6f1bd62b9d7013e73e92af4"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_TIMED_QUIZ_AND_CONSERVATIVE_RESTORE.md#ripristino-conservativo-del-corso-dal-cestino",
+        "evidence_note": "Riesame eliminazione permanente del corso sintetico: V1, una edizione, zero iscrizioni; azione non disponibile con versione pubblicata. Ripristino conservativo allo stesso record Unpublished/Registered; presenti entrambe le lezioni testuali facoltative e V1 Published. Nessuna eliminazione."
+      },
+      {
+        "id": "QA-07469-FIXED-ADMIN-DYNAMIC-HINTS",
+        "requirement_ids": [
+          "DOC-06",
+          "UI-02"
+        ],
+        "title": "Suggerimenti amministrativi delle righe dinamiche",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50084879688/artifacts/17131184277",
+          "pr": 1874,
+          "commit": "1efa67bc05cb22c1387a3c1ca9c97b81e214597a"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_TIMED_QUIZ_AND_CONSERVATIVE_RESTORE.md#aiuti-nelle-righe-dinamiche-di-quiz-e-percorsi",
+        "evidence_note": "In inglese Quiz e Percorso: riferimenti validi per righe iniziali e dinamiche, e dopo riapertura; Tab raggiunge i punti Quiz. Rimosse righe temporanee senza salvare. Italiano: riferimenti validi per righe iniziali di entrambe le viste; lingua amministratore ripristinata. Nessun lettore di schermo."
+      },
+      {
+        "id": "QA-07469-NATIVE-SCHEDULER-QUIZ-EXPIRY",
+        "requirement_ids": [
+          "CORE-19"
+        ],
+        "title": "Scheduler nativo: chiusura quiz scaduto, batch uno",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50084879688/artifacts/17131184277",
+          "pr": 1874,
+          "commit": "1efa67bc05cb22c1387a3c1ca9c97b81e214597a"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_TIMED_QUIZ_AND_CONSERVATIVE_RESTORE.md#chiusura-dei-quiz-scaduti-da-scheduler-nativo",
+        "evidence_note": "Tentativo sintetico con risposta Tre salvata, frontend non riaperto; dopo scadenza Run Task batch 1 Completed e amministrazione Expired 2/2. Ripetizione invariata e frontend Passed 2/2. Task ripristinato Disabled, nessuna email; non cron esterno."
+      },
+      {
+        "id": "QA-07469-MIGRATION-EXPLICIT-ZERO-AND-REFRESH",
+        "requirement_ids": [
+          "AUT-04"
+        ],
+        "title": "Migrazione da V2 con zero trasferimenti e anteprima V3 obsoleta",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50084879688/artifacts/17131184277",
+          "pr": 1874,
+          "commit": "1efa67bc05cb22c1387a3c1ca9c97b81e214597a"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_TIMED_QUIZ_AND_CONSERVATIVE_RESTORE.md#migrazione-con-zero-trasferimenti-e-aggiornamento-anteprima",
+        "evidence_note": "Migrazione ordinaria della sola V2 allo 0% verso V4, anteprima zero: originale Migrated 0%, nuova attiva 0%, altre iscrizioni immutate. Su V3 completata, cambio mappatura blocca conferma fino a Refresh con conteggi 1 poi 0; uscita senza migrare, V3 resta al 100%. Ricollaudo #1800, non tutta la suite."
+      },
+      {
+        "id": "QA-07469-ARCHIVED-COURSE-OWNER-CERTIFICATE",
+        "requirement_ids": [
+          "LCM-05"
+        ],
+        "title": "Attestato storico byte-identico durante archivio e ripristino",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50084879688/artifacts/17131184277",
+          "pr": 1874,
+          "commit": "1efa67bc05cb22c1387a3c1ca9c97b81e214597a"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_TIMED_QUIZ_AND_CONSERVATIVE_RESTORE.md#attestato-storico-durante-archivio-e-ripristino-del-corso",
+        "evidence_note": "PDF del titolare scaricato prima e durante Archived: 1598 byte, stesso digest e confronto binario identico. Restore riporta Published V3 ma lascia chiuse ammissioni/erogazione; Review torna dopo ripresa esplicita. Iscrizioni V2 e V3 al 100% e date storiche invariate, V4 Draft intatta. Nessuna eliminazione o altra utenza."
+      },
+      {
+        "id": "QA-07469-LESSON-FIELD-EMPTY-VS-ZERO-RETEST",
+        "requirement_ids": [
+          "CORE-10"
+        ],
+        "title": "Campo lezione vuoto omesso, valore zero e storico preservati",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50088284200/artifacts/17133203324",
+          "pr": 1876,
+          "commit": "1f2daab655416534e09df16b7fe5a17fd0619846"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_TIMED_QUIZ_AND_CONSERVATIVE_RESTORE.md#campo-lezione-vuoto-omesso-senza-perdere-il-valore-zero",
+        "evidence_note": "Dopo l’aggiornamento nativo il campo vuoto della V3 non genera il contenitore, testo e 100% inalterati. In V4 marker e valore 0 ancora mostrati, 50% invariato. Presentazione Unpublished, edizione V4 Published. Ricollaudo #1875, non intera CORE-10."
+      },
+      {
+        "id": "QA-07469-MY-LEARNING-DEFAULT-NATIVE-LOGOUT",
+        "requirement_ids": [
+          "CFG-03"
+        ],
+        "title": "Logout Joomla da My learning: default pubblico e destinazione esplicita",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_TIMED_QUIZ_AND_CONSERVATIVE_RESTORE.md#uscita-da-my-learning-con-destinazione-joomla-predefinita",
+        "evidence_note": "Default nativo da My learning: prima 401 dalla dashboard privata per due discenti, dopo catalogo pubblico. Accesso ospite diretto alla dashboard resta 401 localizzato senza UI riservata; Home esplicita rispettata prima/dopo. Modulo originario vuoto ripristinato, utenti di prova bloccati, outbox vuota e task invio Disabled/Never. Non intera CFG-03."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-17T15:45:18Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775"
+    "createdAt": "2026-12-17T15:58:00Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50093724886/artifacts/17135047552"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
