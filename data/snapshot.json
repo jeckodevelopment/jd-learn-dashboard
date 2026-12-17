@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-17T20:07:18.708795+00:00",
+  "generatedAt": "2026-12-17T20:18:13.442372+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "597f9125b130539d64e4a40d03898a94d02950d3",
+  "sourceCommit": "8261a020e62dfac0726f4e75f1085492c70184cd",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.48,
@@ -171,6 +171,26 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1914,
+      "title": "Registra collaudi su quiz, contatti e consultazione",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1914",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-17T20:17:53Z",
+      "mergedAt": "2026-12-17T20:17:52Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "c70589653324a763ed48d00889e95856fd0dfae8",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50146293007"
+      }
+    },
     {
       "number": 1912,
       "title": "Registra collaudi su reinstallazione, quarantena e storico",
@@ -446,9 +466,9 @@
       "milestone": "1.0.0",
       "headSha": "e23fbc0001f94d6f47a79549cf73b27814d07b05",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50112215011"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1730,26 +1750,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "28b74cca7628ce772beceb6e80e3d84c21455519",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1793,
-      "title": "fix(qa): restore dashboard sync by normalizing requirement IDs",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1793",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-16T13:28:50Z",
-      "mergedAt": "2026-12-16T13:28:48Z",
-      "labels": [
-        "documentation",
-        "P0"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "e8f1f437e94338893a381922baa05ad29128740c",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -18610,13 +18610,90 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_REINSTALL_QUARANTINE_CALENDAR_AUDIT.md#rinomina-profilo-e-attestato-immutabile",
         "evidence_note": "Il discente #155 salva un nome temporaneo nel profilo frontend nativo Joomla, visibile nella stessa sessione. Mantiene solo il proprio attestato #2; nome storico invariato nello snapshot amministrativo, nuovo download byte-identico, SHA-256 f39497f3cec42297c8daf172202c551a75850870d9da8b039b65de29cdc4df75. Nome ripristinato, Outbox vuota."
+      },
+      {
+        "id": "QA-07469-DOPPIA-CONSEGNA-E-INVALIDAZIONE",
+        "requirement_ids": [
+          "QUI-02",
+          "HTTP-04"
+        ],
+        "title": "Doppia consegna e invalidazione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_QUIZ_CONTACT_MAIL_AND_CONSULTATION.md#doppia-consegna-e-invalidazione",
+        "evidence_note": "Corso #5, discente #13, tentativo #3 con stessa scadenza e risposta salvata in due schede ordinarie. Entrambi i Submit tornano allo storico 3/3; backend esattamente tre righe (tentativi 2 e 3 a 1/1, primo 0/1). Invalidato #3 con restituzione del posto: punteggio storico 1/1 resta, non conta, 2/3, migliore 1 e progresso 50% invariati; motivo non mostrato. Invalidato #2 senza restituzione: storico 1/1 ancora conteggiato, 2/3, migliore 0/1 e progresso 0%; completamento audio facoltativo conservato. Nuovo #4 superato a 1/1, ripristina 50% a 3/3. Nessuna valutazione esterna."
+      },
+      {
+        "id": "QA-07469-FALLBACK-DELLA-FOTO-DA-CONTATTI",
+        "requirement_ids": [
+          "CORE-11",
+          "CORE-13"
+        ],
+        "title": "Fallback della foto da Contatti",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_QUIZ_CONTACT_MAIL_AND_CONSULTATION.md#fallback-della-foto-da-contatti",
+        "evidence_note": "Contatto Joomla nativo pubblico, senza form, con account sintetico #152 e PNG sintetico. Il profilo docente #1 mostra la foto di fallback a 48 px senza nome o email dell’account associato. Cambiando solo il livello del contatto in Special, la foto scompare per lo stesso Registered mentre il profilo resta pubblico. Contatto di prova spubblicato."
+      },
+      {
+        "id": "QA-07469-ANTEPRIMA-SENZA-DESTINATARI",
+        "requirement_ids": [
+          "MAIL-06",
+          "MAIL-07"
+        ],
+        "title": "Anteprima senza destinatari",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_QUIZ_CONTACT_MAIL_AND_CONSULTATION.md#anteprima-senza-destinatari",
+        "evidence_note": "#1913: normale Message learners con entrambi i destinatari sintetici deselezionati e nuovo oggetto restituisce 400 generico; il form riaperto perde l’oggetto. Outbox vuota. Distinto dalla selezione divenuta obsoleta; nessun invio."
+      },
+      {
+        "id": "QA-07469-CONSULTAZIONE-CON-DOCUMENTO-PRIVATO",
+        "requirement_ids": [
+          "LES-01",
+          "MAT-08",
+          "CORE-03"
+        ],
+        "title": "Consultazione con documento privato",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_QUIZ_CONTACT_MAIL_AND_CONSULTATION.md#consultazione-con-documento-privato",
+        "evidence_note": "Corso #6 in Consultation only, V2 pubblicata con Document facoltativo #43 e PDF privato #23 1388 byte. #155 resta su V1, iscrizione #10, e non vede la lezione nuova; #152 in V2, iscrizione #15, senza progresso, completamento o Mark. Con consegna PHP OFF restano metadati senza comandi; ON il collegamento inline rende una pagina PDF in Chrome e Download coincide con la sorgente SHA-256 f10b433d7aa2000b2a7fc303e910fd62ea4db5c2ff891e0a72f424c791a44ddd. OFF ripristinato, comandi soppressi. Bloccato il solo account sintetico #152, ricarica normale da sessione aperta: 401 con invito di accesso e nessun collegamento al file. Account lasciato bloccato. Riscontro supplementare per #1763, che resta aperta."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-17T20:05:00Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50144410019/artifacts/17158437906"
+    "createdAt": "2026-12-17T20:14:49Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50146293007/artifacts/17158163985"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
