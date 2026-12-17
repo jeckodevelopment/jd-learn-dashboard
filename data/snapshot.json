@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-17T23:00:29.096306+00:00",
+  "generatedAt": "2026-12-17T23:01:32.987729+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "ef65589e18840fa517d00ec891c9a019d35d482d",
+  "sourceCommit": "7b6d96d0655fc626d3fe21bb2e6c552ec9d9f897",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.48,
@@ -165,7 +165,7 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 1,
+    "prOpen": 0,
     "issuesOpen": 39,
     "p0": 0,
     "p1": 23
@@ -175,10 +175,10 @@
       "number": 1942,
       "title": "Registra il collaudo 9K di moduli, lingua, attestati e menu",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1942",
-      "status": "open",
+      "status": "merged",
       "draft": false,
-      "updated": "2026-12-17T22:52:24Z",
-      "mergedAt": null,
+      "updated": "2026-12-17T23:01:07Z",
+      "mergedAt": "2026-12-17T23:01:04Z",
       "labels": [
         "documentation",
         "P2"
@@ -186,8 +186,8 @@
       "milestone": "1.0.0",
       "headSha": "e55aa23abe845b543f7b77c45fa489b5109e139b",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
+        "status": "completed",
+        "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50177333438"
       }
     },
@@ -446,9 +446,9 @@
       "milestone": "1.0.0",
       "headSha": "38b803f6da47ec43c994336f38a11bdcfb9f362e",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50142775761"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1750,26 +1750,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "98087a621936693700affc3fc466f9ae89698d54",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1807,
-      "title": "docs(qa): collaudo SEF, metadati e nuove iscrizioni",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1807",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-16T15:43:34Z",
-      "mergedAt": "2026-12-16T15:43:31Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "247a355f9401c7d04dcea735d5e3309060905e0a",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -20249,13 +20229,170 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_NATIVE_FALLBACK_AUDIT_AND_COURSE_HISTORY.md#attestato-storico-dopo-il-ripristino-del-corso",
         "evidence_note": "Dopo il ciclo Cestina → Ripristina → Pubblica del corso B e il ripristino di didattica, ammissioni e date, il titolare sintetico #254 vede un solo download in My certificates. Il PDF di 1589 byte ha SHA-256 848d94a902d29dda7cbab547ec911af397fcae8567786fb2c288a811f909f2e4 identico all’emissione iniziale e conserva nel testo estratto il titolo «QA 9K Certificato – Café e città». Nel backend V1 #5 resta Completed 100% con data originale invariata. Nessuna verifica su documenti di altri utenti."
+      },
+      {
+        "id": "QA-07469-9K-CROSS-MODULE-MOVE",
+        "requirement_ids": [
+          "AUT-01",
+          "CORE-20",
+          "SCR-13",
+          "MAT-02"
+        ],
+        "title": "Spostamento tra moduli con identità e allegato conservati",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_MODULE_LOCALE_CERTIFICATE_MENU.md#spostamento-della-lezione-tra-moduli",
+        "evidence_note": "Document #23 resta facoltativa e collegata al PDF #10 dopo lo spostamento. Riporta #23 nel modulo originario, rimuove il solo modulo vuoto e verifica la bozza invariata."
+      },
+      {
+        "id": "QA-07469-9K-DUPLICATE-DEPENDENCY",
+        "requirement_ids": [
+          "CORE-20",
+          "DAT-02",
+          "LCM-04",
+          "AUT-01",
+          "MAT-02"
+        ],
+        "title": "Copia lezione e guardia sulle dipendenze",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_MODULE_LOCALE_CERTIFICATE_MENU.md#duplicazione-e-dipendenze",
+        "evidence_note": "La copia #25 ha link indipendente #12; la rimozione della lezione è rifiutata finché #12 è presente. Rimossi solo copia e link, bozza e originale preservati."
+      },
+      {
+        "id": "QA-07469-9K-NATIVE-ITALIAN",
+        "requirement_ids": [
+          "CORE-06"
+        ],
+        "title": "Controlli nativi italiani nelle viste campionate",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_MODULE_LOCALE_CERTIFICATE_MENU.md#controlli-in-italiano",
+        "evidence_note": "Filtri docente e percorsi, ACL e disponibilità leggibili in italiano; nessuna chiave grezza visibile nelle viste campionate. Lingua sessione ripristinata."
+      },
+      {
+        "id": "QA-07469-9K-NATIVE-ITALIAN-REMOVE",
+        "requirement_ids": [
+          "CORE-06",
+          "UI-27"
+        ],
+        "title": "Nome accessibile di rimozione resta inglese",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_MODULE_LOCALE_CERTIFICATE_MENU.md#controlli-in-italiano",
+        "evidence_note": "Nome accessibile Remove item nei widget docente del corso, categoria e accesso percorso in sessione it-IT; #1936."
+      },
+      {
+        "id": "QA-07469-9K-BANK-STALE",
+        "requirement_ids": [
+          "QUI-02",
+          "HTTP-04"
+        ],
+        "title": "Salvataggio concorrente della copia domanda",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_MODULE_LOCALE_CERTIFICATE_MENU.md#conflitto-sulla-copia-di-una-domanda",
+        "evidence_note": "La copia #2 conserva punti 2 dopo 409 del salvataggio stantio con punti 4; solo la copia è cestinata e la sorgente resta Published v2/In use."
+      },
+      {
+        "id": "QA-07469-9K-BANK-STALE-RECOVERY",
+        "requirement_ids": [
+          "QUI-02",
+          "HTTP-04"
+        ],
+        "title": "Assenza di recupero contestuale sulla copia domanda",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_MODULE_LOCALE_CERTIFICATE_MENU.md#conflitto-sulla-copia-di-una-domanda",
+        "evidence_note": "Il secondo editor torna a 409 generico anziché mantenere il contesto; corrisponde a #1910."
+      },
+      {
+        "id": "QA-07469-9K-NO-ISSUE-V2",
+        "requirement_ids": [
+          "CERT-02",
+          "CERT-03",
+          "CERT-06"
+        ],
+        "title": "Completamento V2 senza emissione prevista",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_MODULE_LOCALE_CERTIFICATE_MENU.md#completamento-v2-senza-attestato",
+        "evidence_note": "V2 con emissione disabilitata 0→100%, zero documenti al discente; backend distingue il motivo, attestato storico V1 invariato."
+      },
+      {
+        "id": "QA-07469-9K-CERT-MENU-CONTEXT",
+        "requirement_ids": [
+          "CORE-13",
+          "UI-13"
+        ],
+        "title": "My courses usa il contesto del menu attestati",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_MODULE_LOCALE_CERTIFICATE_MENU.md#contesto-menu-da-my-certificates",
+        "evidence_note": "Da My certificates e da voce dedicata si raggiungono gli stessi stati, ma URL e H1 divergono in SEF, e in non-SEF resta Itemid 124 anziché 123; #1937."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-17T22:49:34Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50175710159/artifacts/17172648208"
+    "createdAt": "2026-12-17T23:00:45Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50177333438/artifacts/17174016804"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
