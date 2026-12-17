@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-17T18:59:24.271679+00:00",
+  "generatedAt": "2026-12-17T19:10:50.582941+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "48d10582810fc1b5bce4bb5031093e1af5ab43ea",
+  "sourceCommit": "15e8c491218a82592613dd6bc63bb1fbb46bc4b8",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.48,
@@ -171,6 +171,26 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1900,
+      "title": "Registra collaudi su Vimeo, consultazione e quiz a tempo",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1900",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-17T19:10:27Z",
+      "mergedAt": "2026-12-17T19:10:25Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "ada910d8167ff0f915ea9850bf1836d65d764f14",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50132821000"
+      }
+    },
     {
       "number": 1897,
       "title": "Registra collaudi su recapiti, banca, iscritti e template",
@@ -423,9 +443,9 @@
       "milestone": "1.0.0",
       "headSha": "36e53a7c34fb8dd3d79d0e73709fc3511e52fd02",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50084879688"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1730,26 +1750,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "3fdb75fe34c578be40e71231a714ecebd04eed3a",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1784,
-      "title": "Collaudo Joomla: download PDF, finestre materiali e titoli menu",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1784",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-16T11:08:20Z",
-      "mergedAt": "2026-12-16T11:08:18Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "98b4a6052c9f82c71ce8b7c80d3b244034d94569",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -17968,13 +17968,72 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_TEACHER_CONTACT_BANK_ROSTER_AND_OPTIONS.md#template-indipendente-e-contratto-css",
         "evidence_note": "Undici superfici conservano H1 e ID, senza overflow desktop; tastiera 0→33% e 33% dopo ripristino. Variabili CSS visibili nelle sole radici attese, niente zoom reale."
+      },
+      {
+        "id": "QA-07469-VIMEO-OFFICIAL-SDK-UNAVAILABLE",
+        "requirement_ids": [
+          "VID-02",
+          "PVD-02",
+          "PVD-05"
+        ],
+        "title": "Vimeo riconosciuto dal SDK ma Play indisponibile",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_VIMEO_CONSULTATION_AND_TIMED_ACCESS.md#vimeo-riconosciuto-senza-riproduzione",
+        "evidence_note": "62 s, iframe e lingue disponibili; Play e retry falliscono, controllo umano sulla pagina diretta non risolto, causa non assegnata. #1898."
+      },
+      {
+        "id": "QA-07469-FRESH-CONSULTATION-FIRST-PUBLISH",
+        "requirement_ids": [
+          "AUT-01",
+          "LES-01"
+        ],
+        "title": "Prima pubblicazione in sola consultazione su corso nuovo",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_VIMEO_CONSULTATION_AND_TIMED_ACCESS.md#nuova-prima-pubblicazione-in-sola-consultazione",
+        "evidence_note": "Due testi facoltativi senza prerequisiti, prima V1 pubblicata, accesso in sola lettura con iscrizione effettiva. #1763 non riprodotta, resta aperta."
+      },
+      {
+        "id": "QA-07469-TIMED-QUIZ-ACCESS-SUSPEND-REACTIVATE",
+        "requirement_ids": [
+          "QUI-02",
+          "STA-03",
+          "EDGE-08"
+        ],
+        "title": "Sospensione e ripristino prima della scadenza del quiz",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_VIMEO_CONSULTATION_AND_TIMED_ACCESS.md#sospensione-e-ripristino-durante-il-quiz-a-tempo",
+        "evidence_note": "Anteprima obsoleta respinta con messaggio generico (#1899); sospensione blocca scrittura. Ripristino conserva risposta/scadenza, una riga Expired 1/1 e 66%."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-17T18:58:19Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50130831621/artifacts/17153211838"
+    "createdAt": "2026-12-17T19:08:16Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50132821000/artifacts/17153533957"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
