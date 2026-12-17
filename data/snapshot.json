@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-17T11:50:00.777452+00:00",
+  "generatedAt": "2026-12-17T12:05:00.275468+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "3fd3a81c9ffb18cc893cab553217bf3a0e37c67b",
+  "sourceCommit": "fccb564372d183e6b9b8176632043c864706e530",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.48,
@@ -165,7 +165,7 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 3,
+    "prOpen": 2,
     "issuesOpen": 5,
     "p0": 0,
     "p1": 1
@@ -214,20 +214,20 @@
       "number": 1859,
       "title": "Registra collaudo parziale AC-49 sulla separazione dei permessi Joomla",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1859",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-17T11:41:15Z",
-      "mergedAt": null,
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-17T12:04:42Z",
+      "mergedAt": "2026-12-17T12:04:40Z",
       "labels": [
         "documentation",
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "28df60ae270b446d91e2c561cd07462a915ece23",
+      "headSha": "99d69dc78bedb870c390eb3e6e83bd40f729ba71",
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50044532013"
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50046613964"
       }
     },
     {
@@ -1793,26 +1793,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "26fa28c0872cf15cd0c2a1f00e540d613e74741c",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1750,
-      "title": "docs(qa): collauda la precedenza di accesso alla fruizione in IT ed EN",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1750",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-15T17:02:45Z",
-      "mergedAt": "2026-12-15T17:02:44Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "ebdf2bfee9067c6266284212d699fa3438f68de9",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -16578,13 +16558,67 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_MIGRATION_HISTORY_AND_PATHWAY_ACL.md#core-04-ereditarieta-della-categoria-percorsi",
         "evidence_note": "Debug Joomla: gruppo sintetico senza Manager/Super Users, Edit inizialmente Forbidden. Edit Allowed impostato solo sulla categoria percorsi, ereditato dal figlio; componente e record corso/docente invariati; Delete/Edit State Inherited. Ripristino Inherited riporta categoria e percorso a Forbidden. Nessuna delega backend o mutazione eseguita da operatore delegato."
+      },
+      {
+        "id": "QA-ACL-07469-SYNTHETIC-DELEGATED-SEPARATION",
+        "requirement_ids": [
+          "ACL-DET-01"
+        ],
+        "title": "Ruolo delegato: separazione di modifica, pubblicazione, valutazione ed eliminazione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50021369678/artifacts/17101685147",
+          "pr": 1846,
+          "commit": "b45d7d7684a033e74355cff8f9461858f1a86562"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_DELEGATED_EDITOR.md#prova-ac-49",
+        "evidence_note": "Registered sintetico con accesso locale al backend: Edit consente di vedere la bozza, non pubblicarla né accedere ai risultati o alla gestione iscrizioni. In banca, Manage quizzes ed Edit categoria senza Delete non mostrano Delete/Restore sulla domanda nel cestino; l’amministratore pubblica la bozza e rimuove solo il duplicato inutilizzato, originale e tentativo invariati. Solo UI ordinaria; richieste dirette e matrice AC-49 complessiva non coperte."
+      },
+      {
+        "id": "QA-SCR-07469-TEACHER-COURSE-COUNTS-RUNTIME",
+        "requirement_ids": [
+          "SCR-13"
+        ],
+        "title": "Conteggi e filtri corsi nella lista docenti in inglese e italiano",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50041070570/artifacts/17109017578",
+          "pr": 1855,
+          "commit": "4c142cac79432b6c8c4866d9f5f0ef2605330d54"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_DELEGATED_EDITOR.md#conteggi-nella-lista-docenti",
+        "evidence_note": "Upgrade Joomla dal pacchetto della #1855. Conteggi 0/1/2 in inglese e italiano; zero restituisce lista vuota; due apre i soli due corsi assegnati. Rimossa l’assegnazione temporanea, verificato singolare IT e filtro via Invio verso il solo corso rimanente. Inglese ripristinato. Non è accettazione integrale SCR-13."
+      },
+      {
+        "id": "QA-MAIL-07469-ADMIN-PREVIEW-SUSPENDED-RECIPIENT",
+        "requirement_ids": [
+          "MAIL-07"
+        ],
+        "title": "Anteprima amministratore filtra un’iscrizione sospesa",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50021369678/artifacts/17101685147",
+          "pr": 1846,
+          "commit": "b45d7d7684a033e74355cff8f9461858f1a86562"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_DELEGATED_EDITOR.md#anteprima-amministratore-e-iscrizione-sospesa",
+        "evidence_note": "Iscrizione sintetica V2 attiva in selettore a tre; sospesa, sparisce. Anteprima di un solo iscritto attivo con soggetto risolto da segnaposto, senza indirizzi reali. Dopo riattivazione V2 torna nel selettore. Nessun comando di invio/accodamento. Outbox invariata anche dopo upgrade: cinque eventi precedenti Pending/0 tentativi, task/plugin disabilitati, Never. Dispatch non provato."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-17T11:46:42Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50044359704/artifacts/17112050362"
+    "createdAt": "2026-12-17T11:59:37Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50046613964/artifacts/17110839668"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
