@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-17T14:29:53.073522+00:00",
+  "generatedAt": "2026-12-17T14:50:52.541584+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "9ad004a6e9ae9af8e146fb8cfb548522b5e47653",
+  "sourceCommit": "32a4102035dacf880f5d93e013b78fba57f3c339",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.48,
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 2,
+    "issuesOpen": 3,
     "p0": 0,
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1871,
+      "title": "Registra collaudi Joomla su editor, PDF, video, privacy e docente",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1871",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-17T14:50:32Z",
+      "mergedAt": "2026-12-17T14:50:30Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "bdf754897845aa332ef218f99790e11935cf7ef0",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50078602527"
+      }
+    },
     {
       "number": 1870,
       "title": "fix(teachers): messaggio specifico per il conflitto del profilo",
@@ -362,9 +382,9 @@
       "milestone": "1.0.0",
       "headSha": "234d2bad00ead91bb69509f4bebdf61f6753163b",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50044359704"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1738,29 +1758,18 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1762,
-      "title": "docs(qa): record first Joomla retests on 0.74.69-dev",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1762",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-16T08:10:59Z",
-      "mergedAt": "2026-12-16T08:10:56Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "71e70b4795b565bc692194af0a681d487fb9967a",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1872,
+      "title": "Quiz e percorsi: gli aiuti delle righe ripetibili hanno riferimenti aria-describedby inesistenti",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1872",
+      "priority": "Non assegnata",
+      "labels": [],
+      "updated": "2026-12-17T14:50:41Z",
+      "milestone": null
+    },
     {
       "number": 1763,
       "title": "Prima pubblicazione: corso di sola consultazione bloccato nonostante il preflight verde",
@@ -16687,13 +16696,198 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_TEACHER_FIELDS_AND_PREVIEW.md#mail-07-anteprima-con-destinatari-cambiati",
         "evidence_note": "Sospensione di un’iscrizione sintetica a form già aperto: normale Preview rifiuta la lista obsoleta con 409 generico (#1866). Un form aperto di nuovo esclude solo il sospeso; anteprima per un altro iscritto attivo riuscita senza indirizzi esposti. Riattivazione, progresso e revoca corso verificati; override tornato al No ereditato. Coda zero, task/plugin disabilitati, Never. Nessun test/invio o prova send_authorization."
+      },
+      {
+        "id": "QA-AUT-07469-EDITOR-STALE-AND-WINDOW-RETAINED",
+        "requirement_ids": [
+          "AUT-01",
+          "SCR-13"
+        ],
+        "title": "Editor e curriculum: salvataggio concorrente e recupero dei valori",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50060571013/artifacts/17120067265",
+          "pr": 1864,
+          "commit": "c75c42296aa6a0e4da7ec1be143a3f4ad8fbad97"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_EDITORIAL_RECOVERY_AND_VIDEO.md#aut-01-e-scr-13-input-conservati-dopo-il-rifiuto",
+        "evidence_note": "In due schede, salvata A; la B obsoleta è rifiutata conservando descrizione e Version Note, poi descrizione sorgente ripristinata da A. In V4 una finestra non valida respinta mantenendo date e campo lezione; corretti valori solo in bozza, senza pubblicazione né propagazione a V3. Campione recovery editoriale, non tutte le varianti/ruoli."
+      },
+      {
+        "id": "QA-CERT-07469-SCHEDULER-RECOVERY-BATCH-ONE",
+        "requirement_ids": [
+          "CERT-08",
+          "PERF-08"
+        ],
+        "title": "Recupero selettivo certificati con batch massimo uno",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50060571013/artifacts/17120067265",
+          "pr": 1864,
+          "commit": "c75c42296aa6a0e4da7ec1be143a3f4ad8fbad97"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_EDITORIAL_RECOVERY_AND_VIDEO.md#cert-08-e-perf-08-recupero-selettivo-a-lotti",
+        "evidence_note": "Task Joomla solo attestati, massimo un elemento e due record selezionati. Avanzamento manuale 0/2→1/2→2/2; esecuzione aggiuntiva resta 2/2. Task disabilitato. Entrambi i PDF V2/V3 byte-identici. Non misura carico, concorrenza, lease, retry, cron, storage esterno o coda mail."
+      },
+      {
+        "id": "QA-VID-07469-SAME-ORIGIN-SYNTHETIC-RESUME-AND-CONSENT",
+        "requirement_ids": [
+          "VID-03",
+          "PRO-04",
+          "VID-06",
+          "VID-08"
+        ],
+        "title": "Playback sintetico: velocità, ripresa, completamento e blocco",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50060571013/artifacts/17120067265",
+          "pr": 1864,
+          "commit": "c75c42296aa6a0e4da7ec1be143a3f4ad8fbad97"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_EDITORIAL_RECOVERY_AND_VIDEO.md#vid-03-pro-04-e-vid-06-playback-del-provider-sintetico",
+        "evidence_note": "Video HTML5 sintetico same-origin 25 s, non MP4 protetto Joomla e non provider remoto. Playback speed 0.75× e 1.5× applicati; reload ripristina pausa 4,073 s e 1,5× senza progresso; visione lineare completa 100%, persistente. Ripristinato Blocked: nessun elemento video, 100% invariato. Nessuna prova di CDN/storage, sottotitoli, CMP, iframe remoto o matrice browser. Conversione in testo in V2 senza provider, V1 conserva la lezione Video al 100%, nuova iscrizione V2 allo 0%; nessuna prova di migrazione con equivalenze."
+      },
+      {
+        "id": "QA-CORE-07469-TEACHER-EDIT-OWN-OTHER-PROFILE",
+        "requirement_ids": [
+          "CORE-04"
+        ],
+        "title": "Docente proprietario: profilo assegnato e altro profilo pubblico",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50060571013/artifacts/17120067265",
+          "pr": 1864,
+          "commit": "c75c42296aa6a0e4da7ec1be143a3f4ad8fbad97"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_EDITORIAL_RECOVERY_AND_VIDEO.md#core-04-modifica-del-proprio-profilo",
+        "evidence_note": "Stesso docente Registered sintetico con Edit Own temporaneo: CTA presente sul profilo collegato raggiunto dal corso, assente sul secondo profilo pubblico non collegato. Al ripristino di Inherited, la CTA del proprio profilo scompare nella stessa sessione. Voce menu e profilo secondario di prova riposti in Unpublished. Solo UI ordinaria, non richieste dirette o matrice ACL completa. In due schede dell’editor proprietario, A salva, B obsoleta respinta con testo mantenuto; messaggio usa il nome errato dell’entità (#1869). Ripristinate biografia e delega. Dopo l’upgrade #1868 la variante italiana ripete 'Il corso è stato modificato altrove'; biografia ripristinata. Dopo upgrade #1870, prova obsoleta IT da amministrazione ed EN da profilo proprietario: messaggio identifica il profilo docente e invita a riaprire, testo B conservato e primo salvataggio invariato; ripristinate biografia e delega."
+      },
+      {
+        "id": "QA-MAT-07469-DRAFT-REPLACE-PRIVATE-TXT",
+        "requirement_ids": [
+          "MAT-02"
+        ],
+        "title": "Sostituzione di un TXT privato conserva identità, ambito e metadati",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50060571013/artifacts/17120067265",
+          "pr": 1864,
+          "commit": "c75c42296aa6a0e4da7ec1be143a3f4ad8fbad97"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_EDITORIAL_RECOVERY_AND_VIDEO.md#mat-02-sostituzione-del-file-in-bozza",
+        "evidence_note": "In Extra materials della V4 Draft, il TXT privato ready di 47 B è sostituito con un TXT 66 B. Una sola riga con stesso identificativo e metadati, ambito corso immutabile e anteprima pubblica No. V3 Published rimane a zero materiali e V4 non è pubblicata. Consegna PHP temporaneamente abilitata per il solo Download file nativo autorizzato: byte identici al TXT sostitutivo. Ripristinato No: zero link di download e stesso record privato Ready. Non provati scanner o storage."
+      },
+      {
+        "id": "QA-AUT-07469-CONSULTATION-FIRST-PUBLISH-PREREQ-REMOVED",
+        "requirement_ids": [
+          "AUT-03"
+        ],
+        "title": "Prima pubblicazione in consultazione dopo rimozione verificata di un prerequisito",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50060571013/artifacts/17120067265",
+          "pr": 1864,
+          "commit": "c75c42296aa6a0e4da7ec1be143a3f4ad8fbad97"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_EDITORIAL_RECOVERY_AND_VIDEO.md#aut-03-prima-pubblicazione-dopo-la-rimozione-del-prerequisito",
+        "evidence_note": "Nuovo corso sintetico, V1 Draft, due testi non vuoti. In modalità tracciata salvato e riaperto il prerequisito sulla seconda lezione; deselezionato via Ctrl+Spazio, salvati entrambi Text · Optional, poi Consultation only. Snapshot senza blocchi di struttura; Approve and publish crea la prima V1 Published. Corso riportato Unpublished. #1763 non riprodotta in questo caso; causa storica non stabilita."
+      },
+      {
+        "id": "QA-DOC-07469-CONDITIONAL-HELP-LESSON-FORM",
+        "requirement_ids": [
+          "DOC-06"
+        ],
+        "title": "Form lezione: aiuti condizionali e input conservati cambiando tipo",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50060571013/artifacts/17120067265",
+          "pr": 1864,
+          "commit": "c75c42296aa6a0e4da7ec1be143a3f4ad8fbad97"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_EDITORIAL_RECOVERY_AND_VIDEO.md#doc-06-campi-e-aiuti-condizionali-della-lezione",
+        "evidence_note": "In V4 non pubblicata, Video Manual fallback 37 s e Available from inseriti; Text nasconde il video e ritornando a Video riappaiono modo, durata e data. In Audio il form mostra Audio transcript e ripristina il testo sintetico non salvato tornando da Text. Cancel torna a due lezioni senza salvare. Ripetizione desktop IT con fallback 39 s, data mantenuta e aiuto trascrizione Audio localizzato; Annulla non salva. Nessuna prova assistiva o di altri dispositivi."
+      },
+      {
+        "id": "QA-LIFE-07469-PRIVACY-RETENTION-ERASURE-PREVIEW",
+        "requirement_ids": [
+          "LIFE-09"
+        ],
+        "title": "Diagnostica privacy in sola lettura e integrità documenti",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50060571013/artifacts/17120067265",
+          "pr": 1864,
+          "commit": "c75c42296aa6a0e4da7ec1be143a3f4ad8fbad97"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_EDITORIAL_RECOVERY_AND_VIDEO.md#life-09-anteprime-privacy-senza-cancellazione",
+        "evidence_note": "Preview retention mostra tutte le categorie Not configured. Preview account erasure per discente V2 è bloccata con un attestato, una iscrizione e un soggetto; confronto sintetico a zero senza messaggio di blocco. Nessuna cancellazione eseguita. Check integrity conserva 2/2 PDF Intact e dati/risorse storici Verified. Nessuna prova di retention configurata, export o trattamento effettivo."
+      },
+      {
+        "id": "QA-MAIL-07469-STALE-TEACHER-RECIPIENT-RECOVERY-RETEST",
+        "requirement_ids": [
+          "MAIL-07"
+        ],
+        "title": "Anteprima docente obsoleta: ritorno al modulo e nuova selezione esplicita",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50070971345/artifacts/17124792680",
+          "pr": 1868,
+          "commit": "c4a919ba79d57f76d9c40deb32625f30ccd1ec34"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_EDITORIAL_RECOVERY_AND_VIDEO.md#mail-07-ripresa-dopo-il-cambio-dei-destinatari",
+        "evidence_note": "Dopo upgrade #1868, sospeso l’iscritto selezionato mentre il modulo era aperto. Preview mostra un avviso e conserva oggetto e corpo, rimuove il destinatario sospeso, lascia gli altri non selezionati e toglie l’anteprima obsoleta e i comandi operativi. Nuova selezione esplicita e anteprima di un solo destinatario, senza invio. Riattivata l’iscrizione e ripristinate le sole opzioni temporanee, azione docente assente e coda a zero. Autorizzazione effettiva di invio non provata."
+      },
+      {
+        "id": "QA-CORE-07469-NATIVE-SELF-PROFILE-HISTORY",
+        "requirement_ids": [
+          "CORE-02"
+        ],
+        "title": "Modifica profilo Joomla con progresso, docente e PDF storico invariati",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50074231963/artifacts/17126876770",
+          "pr": 1870,
+          "commit": "f4bf360a0738afadc6f1bd62b9d7013e73e92af4"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_EDITORIAL_RECOVERY_AND_VIDEO.md#core-02-profilo-joomla-e-storico",
+        "evidence_note": "Modifica nativa del nome visualizzato dell’account sintetico: saluto/profilo Joomla aggiornati, corso JD Learn ancora al 100%, nome pubblico docente indipendente e attestato storico con lo stesso codice e PDF byte-identico. Ripristinati nome originale e voce menu temporanea. Nessuna prova di registrazione, recupero, MFA o invio."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-17T14:26:45Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50074231963/artifacts/17126876770"
+    "createdAt": "2026-12-17T14:49:16Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50078602527/artifacts/17128113707"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
