@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-17T12:36:17.341853+00:00",
+  "generatedAt": "2026-12-17T12:51:24.749237+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "1f6721991124b86b7f9b6649c46441bcf2923c4e",
+  "sourceCommit": "65b7b66e869cc185b55334d0c1e722fcb779d367",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.48,
@@ -165,7 +165,7 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 1,
+    "prOpen": 0,
     "issuesOpen": 3,
     "p0": 0,
     "p1": 1
@@ -173,22 +173,22 @@
   "prs": [
     {
       "number": 1863,
-      "title": "Registra ricollaudi Joomla su storico discente e logout dal quiz",
+      "title": "Registra ricollaudi Joomla su storico discente, logout e campi",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1863",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-17T12:31:20Z",
-      "mergedAt": null,
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-17T12:51:04Z",
+      "mergedAt": "2026-12-17T12:51:02Z",
       "labels": [
         "documentation",
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "ae0a0eac9921b1408aaf89ecee32414a6de0723c",
+      "headSha": "dfa9cebed60ad9e2fe5253c6d1389df3768632cc",
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50053419826"
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50055506019"
       }
     },
     {
@@ -363,9 +363,9 @@
       "milestone": "1.0.0",
       "headSha": "97be2490c9e535d7a0dc09c44c310f99add135e2",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50030246733"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1753,26 +1753,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "dd951ce3bdf40f4767114066b4a91c80b043a3c3",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1753,
-      "title": "docs(qa): accept SCR-16 configuration diagnostics on Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1753",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-15T18:28:18Z",
-      "mergedAt": "2026-12-15T18:28:16Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "90afab955bd7af0d2795a17abf2feb11ee2bbe51",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -16574,13 +16554,67 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_DELEGATED_EDITOR.md#anteprima-amministratore-e-iscrizione-sospesa",
         "evidence_note": "Iscrizione sintetica V2 attiva in selettore a tre; sospesa, sparisce. Anteprima di un solo iscritto attivo con soggetto risolto da segnaposto, senza indirizzi reali. Dopo riattivazione V2 torna nel selettore. Nessun comando di invio/accodamento. Outbox invariata anche dopo upgrade: cinque eventi precedenti Pending/0 tentativi, task/plugin disabilitati, Never. Dispatch non provato."
+      },
+      {
+        "id": "QA-STU-07469-MIGRATED-HISTORY-AND-PENDING-RETEST",
+        "requirement_ids": [
+          "STU-01"
+        ],
+        "title": "Area personale: iscrizione migrata distinta dalla richiesta in attesa",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50044359704/artifacts/17112050362",
+          "pr": 1858,
+          "commit": "9c77e02a8bc96ce45778f6fcaa872bca7657c9f7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_LEARNER_HISTORY_AND_LOGOUT.md#stu-01-storico-migrato-e-richiesta-in-attesa",
+        "evidence_note": "Prima dell’upgrade, la vera richiesta in attesa e la V1 migrata mostravano entrambe l’attesa approvazione. Dopo, solo la richiesta reale attende; V1 indica Enrollment migrated, rimanda all’iscrizione successiva e conserva data e 100% senza CTA. Review dalla V3 corrente riapre il corso al 100%; quiz Passed 1/1 con 1/3 usato e nessun nuovo tentativo. Riscontro supplementare, stato precedente invariato."
+      },
+      {
+        "id": "QA-STU-07469-QUIZ-LOGOUT-ROUTING-RETEST",
+        "requirement_ids": [
+          "STU-03"
+        ],
+        "title": "Logout nativo dal quiz e risposta salvata al rientro",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50050495270/artifacts/17115872464",
+          "pr": 1860,
+          "commit": "895c546ce82c49d361fc4551d3b57d465abcde40"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_LEARNER_HISTORY_AND_LOGOUT.md#stu-03-logout-nativo-e-ripresa-del-quiz",
+        "evidence_note": "Logout dal quiz con Login Form nativo senza destinazione: ritorno alla scheda pubblica con conferma, senza 401. Al successivo login il tentativo resta Open con risposta salvata e 1/3 usato, senza consegna. Destinazione esplicita sul percorso pubblico rispettata; configurazione riportata al valore vuoto originale. Nessuna prova offline o su altro dispositivo."
+      },
+      {
+        "id": "QA-CORE-07469-NATIVE-TEACHER-URL-PERMISSION-RETEST",
+        "requirement_ids": [
+          "CORE-10"
+        ],
+        "title": "Permesso Joomla del singolo campo docente: delega e revoca",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50052798468/artifacts/17116905551",
+          "pr": 1861,
+          "commit": "5c4a09fb8991f7985a6eb7af474d1c268b4b6454"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_LEARNER_HISTORY_AND_LOGOUT.md#core-10-permesso-nativo-sul-singolo-campo-docente",
+        "evidence_note": "Schede Permessi dei campi salvati di corso, lezione e docente con sola azione nativa Edit Custom Field Value. Con Edit Own il proprietario apre il profilo ma non modifica due campi; Allow solo sul campo URL abilita solo quello. Valore di prova visibile, originale ripristinato, campo fratello invariato. Revocati prima il permesso campo e poi Edit Own; link modifica assente nella stessa sessione. Nessuna scrittura di campi corso/lezione; gruppi campi #1862 distinti."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-17T12:34:25Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50052798468/artifacts/17116905551"
+    "createdAt": "2026-12-17T12:49:09Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50055506019/artifacts/17118087765"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
