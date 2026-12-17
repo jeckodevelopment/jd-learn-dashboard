@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-17T17:42:15.543757+00:00",
+  "generatedAt": "2026-12-17T17:53:44.252838+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "7ca46e2b70b53b1d51e935fe03aeb2c7b6d5ff11",
+  "sourceCommit": "e5a8aac6f0faa68bb0375b59cc9df966bba370dc",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.48,
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 6,
+    "issuesOpen": 8,
     "p0": 0,
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1887,
+      "title": "Registra collaudi su profilo docente, YouTube, MFA e materiali",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1887",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-17T17:53:18Z",
+      "mergedAt": "2026-12-17T17:53:15Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "b1ab817a53e36111a4e3f9c3e4e27661796d8f48",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50117121838"
+      }
+    },
     {
       "number": 1885,
       "title": "Registra collaudi Joomla su Scheduler, materiali e percorsi",
@@ -1735,29 +1755,33 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1775,
-      "title": "Verbalizza provider, consenso e attività alternativa su Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1775",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-16T09:53:44Z",
-      "mergedAt": "2026-12-16T09:53:42Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "b7ae4d7612da2004ddf5de3b1260b5940e01068e",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1889,
+      "title": "Materiali aggiuntivi: il conteggio inglese usa il plurale anche con un solo risultato",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1889",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-17T17:51:10Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 1888,
+      "title": "Anteprima annuncio: il messaggio di non idoneità confonde scheda pubblica e accesso didattico",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1888",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-17T17:50:43Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1886,
       "title": "Modifica frontend del docente: un sito web non valido produce un errore generico",
@@ -17405,13 +17429,94 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_SCHEDULER_MATERIALS_AND_PATHWAYS.md#smart-search-segue-laccesso-didattico",
         "evidence_note": "Aggiunta e rimozione immediata della sola riga del corso, percorso e 50% invariati. Nessuna query frontend o prova d’indice dei percorsi."
+      },
+      {
+        "id": "QA-07469-TEACHER-OWN-PROFILE-VALIDATION",
+        "requirement_ids": [
+          "CORE-10",
+          "CORE-04"
+        ],
+        "title": "Validazione e revoca nel profilo docente proprio",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_PROFILE_MFA_VIDEO_AND_UPLOADS.md#validazione-del-profilo-docente",
+        "evidence_note": "Sito non valido respinto con input preservati, profilo invariato; svuotato Website, biografia salvata. Negato il comando all’estraneo e al docente dopo revoca. #1886 per avviso generico."
+      },
+      {
+        "id": "QA-07469-YOUTUBE-FALLBACK-SPEED-NO-PLAYBACK",
+        "requirement_ids": [
+          "VID-02",
+          "VID-03",
+          "PRO-04",
+          "PVD-02",
+          "PVD-03",
+          "PVD-05"
+        ],
+        "title": "Rilevamento YouTube, preferenza e alternativa senza credito video",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_PROFILE_MFA_VIDEO_AND_UPLOADS.md#youtube-con-alternativa-e-preferenza-di-velocità",
+        "evidence_note": "597 s e 1.5× persistente; Play fermo a 0:00. Con Blocked, niente iframe, sola alternativa al 33%, video In progress."
+      },
+      {
+        "id": "QA-07469-JOOMLA-MFA-VERIFICATION-CODE-LEARNER",
+        "requirement_ids": [
+          "CORE-02"
+        ],
+        "title": "MFA nativa tramite codice di verifica e conservazione progresso",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_PROFILE_MFA_VIDEO_AND_UPLOADS.md#mfa-nativa-joomla-e-rientro-in-aula",
+        "evidence_note": "MFA Verification Code attraversata con TOTP temporaneo; aula e 33% invariati; metodo rimosso."
+      },
+      {
+        "id": "QA-07469-MATERIAL-13-TYPES-EFFECTIVE-LIMIT",
+        "requirement_ids": [
+          "DAT-04",
+          "MAT-02",
+          "MAT-03",
+          "SIC-02"
+        ],
+        "title": "Tredici tipi di file privati e limite effettivo di 20 MiB",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_PROFILE_MFA_VIDEO_AND_UPLOADS.md#formati-e-limite-effettivo-di-upload",
+        "evidence_note": "13 tipi Ready, nessuna estrazione ZIP, 20 MiB + 1 respinto con metadati conservati e righe invariate. Nessuna prova scanner/consegna."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-17T17:38:19Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50114763017/artifacts/17146185526"
+    "createdAt": "2026-12-17T17:51:54Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50117121838/artifacts/17146114202"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
