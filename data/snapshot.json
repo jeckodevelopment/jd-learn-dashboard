@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-17T17:29:24.920706+00:00",
+  "generatedAt": "2026-12-17T17:42:15.543757+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "7fc32748ba5f9ecd27f3cddc23c6824ae6ea73d8",
+  "sourceCommit": "7ca46e2b70b53b1d51e935fe03aeb2c7b6d5ff11",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.48,
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 5,
+    "issuesOpen": 6,
     "p0": 0,
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1885,
+      "title": "Registra collaudi Joomla su Scheduler, materiali e percorsi",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1885",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-17T17:41:54Z",
+      "mergedAt": "2026-12-17T17:41:52Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "841e01ded8e00c344780ff8ee6612c303ff8ad9a",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50114763017"
+      }
+    },
     {
       "number": 1882,
       "title": "Registra collaudi Joomla su campi bilingui, quiz e materiali",
@@ -381,9 +401,9 @@
       "milestone": "1.0.0",
       "headSha": "ccff68340a0f18be02caf386f6fcb436a89c0a46",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50067672917"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1735,29 +1755,21 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1774,
-      "title": "Verbalizza completamento, quiz e riattivazione dell’iscrizione",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1774",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-16T09:37:18Z",
-      "mergedAt": "2026-12-16T09:37:15Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "fc460b5258b268cb62292b548f90483bff8fa211",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1886,
+      "title": "Modifica frontend del docente: un sito web non valido produce un errore generico",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1886",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-17T17:34:54Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1884,
       "title": "Percorsi: Archive resta disponibile per una selezione senza permesso e porta a errore Joomla 403",
@@ -17298,13 +17310,108 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_BILINGUAL_FIELDS_AND_CURRICULUM.md#sostituzione-di-un-materiale-nella-bozza",
         "evidence_note": "TXT 54→56 byte, ID e descrizione invariati, una riga; V4 pubblicata invariata, nessuna consegna/scanner."
+      },
+      {
+        "id": "QA-07469-SCHEDULER-QUIZ-ABSENT-BROWSER",
+        "requirement_ids": [
+          "CORE-19",
+          "QUI-02"
+        ],
+        "title": "Chiusura manuale Scheduler con aula non aperta",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_SCHEDULER_MATERIALS_AND_PATHWAYS.md#scheduler-chiude-il-quiz-senza-aula-aperta",
+        "evidence_note": "Tentativo #3 presente Open prima della scadenza, Expired 1/1 dopo task manuale, seconda esecuzione idempotente; niente cron o mail."
+      },
+      {
+        "id": "QA-07469-LESSON-MATERIAL-PREVIEW-422",
+        "requirement_ids": [
+          "MAT-02"
+        ],
+        "title": "Upload TXT in lezione non pubblica: rifiuto anteprima e alternativa privata",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_SCHEDULER_MATERIALS_AND_PATHWAYS.md#lallegato-privato-riesce-senza-anteprima",
+        "evidence_note": "L’anteprima non applicabile rifiuta con 422 e non crea duplicati; stessi dati, scelta privata, materiale ID 2 in bozza. #1883."
+      },
+      {
+        "id": "QA-07469-PATHWAY-ARCHIVE-AUTHOR-ATOMIC",
+        "requirement_ids": [
+          "LCM-05",
+          "CORE-04"
+        ],
+        "title": "Archiviazione di percorso con deleghe divergenti",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_SCHEDULER_MATERIALS_AND_PATHWAYS.md#archiviazione-dei-percorsi-e-delega-di-categoria",
+        "evidence_note": "A modificabile, B negato; selezione mista respinta senza cambi; storico 50% preservato."
+      },
+      {
+        "id": "QA-07469-PATHWAY-ARCHIVE-MISLEADING-CONTROL",
+        "requirement_ids": [
+          "LCM-05",
+          "CORE-04"
+        ],
+        "title": "Azione Archive visibile anche quando negata",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_SCHEDULER_MATERIALS_AND_PATHWAYS.md#archiviazione-dei-percorsi-e-delega-di-categoria",
+        "evidence_note": "#1884: comando offerto per B e 403 a pagina intera; autorizzazione e atomicità salvaguardate nel campione."
+      },
+      {
+        "id": "QA-07469-FINDER-NATIVE-INDEX-LEARNING-LEVEL",
+        "requirement_ids": [
+          "CORE-14",
+          "CORE-03",
+          "LCM-05"
+        ],
+        "title": "Indice Joomla al cambio del livello didattico del corso",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_SCHEDULER_MATERIALS_AND_PATHWAYS.md#smart-search-segue-laccesso-didattico",
+        "evidence_note": "Aggiunta e rimozione immediata della sola riga del corso, percorso e 50% invariati. Nessuna query frontend o prova d’indice dei percorsi."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-17T17:27:46Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50112215011/artifacts/17144512950"
+    "createdAt": "2026-12-17T17:38:19Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50114763017/artifacts/17146185526"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
