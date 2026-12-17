@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-17T23:11:07.952453+00:00",
+  "generatedAt": "2026-12-17T23:20:49.485202+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "ea96df37b59ea509ba2c85018aca1234df153fb7",
+  "sourceCommit": "bcea7ed2283117a20857642bdea5d0a246849902",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.48,
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 40,
+    "issuesOpen": 41,
     "p0": 0,
     "p1": 24
   },
   "prs": [
+    {
+      "number": 1946,
+      "title": "Registra il collaudo 9K di copertine, consultazione ed editor nativo",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1946",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-17T23:20:21Z",
+      "mergedAt": "2026-12-17T23:20:19Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "444df8056d259d15db5692dcdd61ae7b4dd58a45",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50180560097"
+      }
+    },
     {
       "number": 1944,
       "title": "Registra il collaudo 9K di dashboard, docente e finestre",
@@ -426,9 +446,9 @@
       "milestone": "1.0.0",
       "headSha": "c70589653324a763ed48d00889e95856fd0dfae8",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50146293007"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1735,29 +1755,18 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1810,
-      "title": "docs(qa): collaudo ACL corsi e riapertura CORE-01",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1810",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-16T16:18:44Z",
-      "mergedAt": "2026-12-16T16:18:41Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "6d2178011b6bde1702f5d9009043c40a3d53b8aa",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1947,
+      "title": "Aula: l’orario di apertura di una singola lezione non indica il fuso",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1947",
+      "priority": "Non assegnata",
+      "labels": [],
+      "updated": "2026-12-17T23:14:46Z",
+      "milestone": null
+    },
     {
       "number": 1945,
       "title": "Quiz: «Back to the lesson» lascia perdere la risposta appena scelta senza un avviso",
@@ -20511,13 +20520,129 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_DASHBOARD_TEACHER_WINDOWS.md#tentativo-aperto-prima-della-fine-didattica",
         "evidence_note": "Tentativo 2 iniziato 22:41:16; cutoff didattico 22:41:32; consegna 22:41:35 prima della scadenza 22:42:16, Passed 1/1, Submitted, progresso 66%."
+      },
+      {
+        "id": "QA-07469-9K-COVER-VERSION",
+        "requirement_ids": [
+          "CAT-02",
+          "CORE-12",
+          "AUT-01"
+        ],
+        "title": "Copertina informativa e fotografia di versione",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_COVERS_CONSULTATION_AND_EDITOR.md#copertina-informativa-e-fotografia-di-versione",
+        "evidence_note": "Il PNG sintetico 160×96 salva titolo alternativo informativo e appare subito nel dettaglio; la griglia del catalogo rimane sul segnaposto con Show cover Use Global (Yes). La revisione V2→V3 conserva un iscritto per V1 e V2 ma non mostra la modifica della copertina. Dopo pubblicazione V3, il catalogo rende lo stesso PNG, stesso alt e loading=lazy. Nessun iscritto V3. I due completamenti V1/V2 restano al 100% e con orari invariati. Differenza di tempi e anteprima annotata in #1940."
+      },
+      {
+        "id": "QA-07469-9K-COVER-RESTORE",
+        "requirement_ids": [
+          "CAT-02",
+          "CORE-12"
+        ],
+        "title": "Copertina decorativa e ripristino",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_COVERS_CONSULTATION_AND_EDITOR.md#copertina-decorativa-e-ripristino",
+        "evidence_note": "Impostato Decorative Yes con testo alternativo precedente: il valore si normalizza vuoto e il dettaglio rende alt=\"\". Rimossi copertina e alt, ripristinato Decorative No; V4 pubblicata, dettaglio senza copertina e catalogo nuovamente con segnaposto. Le coorti V1/V2 non sono migrate; il PNG innocuo resta nel laboratorio perché referenziato da V3."
+      },
+      {
+        "id": "QA-07469-9K-CONSULTATION-V1-PUBLISH",
+        "requirement_ids": [
+          "AUT-03",
+          "CAT-02"
+        ],
+        "title": "Prima pubblicazione in sola consultazione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_COVERS_CONSULTATION_AND_EDITOR.md#prima-pubblicazione-in-sola-consultazione",
+        "evidence_note": "Nuovo corso C sintetico con un modulo, due lezioni testuali non vuote e facoltative, nessun prerequisito o quiz. Consultation only supera il controllo preliminare e la prima pubblicazione nativa V1. Il discente Registered #257 usa Enroll and start e legge i due contenuti; non compaiono barra di avanzamento o comando di completamento. Roster: un solo record Active #10 V1 senza completamento o percentuale. Retest positivo circoscritto; non spiega né chiude #1763."
+      },
+      {
+        "id": "QA-07469-9K-CONSULTATION-ADMISSIONS",
+        "requirement_ids": [
+          "ISC-01",
+          "UI-13"
+        ],
+        "title": "Ammissioni e ripresa in sola consultazione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_COVERS_CONSULTATION_AND_EDITOR.md#ammissioni-e-ripresa-in-sola-consultazione",
+        "evidence_note": "Close new admissions con conferma nativa: un iscritto e zero quiz. Il non iscritto #251 aggiorna normalmente la scheda pubblica e vede New admissions are closed, senza Enroll and start; l’iscritto #257 conserva Resume sulla seconda lezione. Rimane il solo record #10 Active. Open admissions ripristina l’opzione iniziale; audit visibile e outbox 0. My courses mostra In progress, Classroom available e Progress not applicable; My learning riprende la seconda lettura senza barra di progresso. Nessun invio o tentativo su moduli obsoleti."
+      },
+      {
+        "id": "QA-07469-9K-CONSULTATION-GUEST-PREVIEW",
+        "requirement_ids": [
+          "UI-12",
+          "CAT-02"
+        ],
+        "title": "Anteprima testuale ospite pubblicata e ritirata",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_COVERS_CONSULTATION_AND_EDITOR.md#anteprima-testuale-ospite-pubblicata-e-ritirata",
+        "evidence_note": "V2 in bozza: abilitate le anteprime pubbliche, selezionata solo Reading One; l’ospite vede i due titoli ma non Open preview. Dopo revisione con una lezione modificata e coorte V1 conservata, la V2 pubblicata mostra Open preview solo accanto a Reading One. Il clic normale presenta il testo originale e il login, senza iscrizione, progresso o completamento; roster ancora soltanto #10 V1. In V3 rimosse l’opzione generale e la spunta di lezione: dopo pubblicazione, il corso resta pubblico e il collegamento sparisce. Nessuna verifica di URL precedenti o percorsi nascosti."
+      },
+      {
+        "id": "QA-07469-9K-NATIVE-EDITOR-ARIA",
+        "requirement_ids": [
+          "UI-02",
+          "DOC-06",
+          "ACC-01"
+        ],
+        "title": "Toggle Editor e confronto con Joomla nativo",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_COVERS_CONSULTATION_AND_EDITOR.md#toggle-editor-e-confronto-con-joomla-nativo",
+        "evidence_note": "Nei campi Full description di JD Learn e corpo della lezione, Toggle Editor rende il textarea visibile e utilizzabile con tabindex=0, ma rimane aria-hidden=true e manca dallo snapshot di accessibilità. Controllo indipendente con un nuovo articolo non salvato in Content → Articles: stesso comportamento sul textarea nativo; Cancel lascia Articles vuoto. Riscontro annotato su #1941; non attribuisce la causa al componente, non certifica il comportamento con tecnologia assistiva reale e non cambia lo stato dell’issue."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-17T23:08:22Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50178896882/artifacts/17173508635"
+    "createdAt": "2026-12-17T23:20:08Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50180560097/artifacts/17175890877"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
