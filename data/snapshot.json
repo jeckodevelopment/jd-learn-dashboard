@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-17T20:18:13.442372+00:00",
+  "generatedAt": "2026-12-17T21:06:01.746495+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "8261a020e62dfac0726f4e75f1085492c70184cd",
+  "sourceCommit": "799873b7070c462ed2e7ebf416d1cb4e8268f712",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.48,
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 21,
+    "issuesOpen": 23,
     "p0": 0,
-    "p1": 1
+    "p1": 9
   },
   "prs": [
+    {
+      "number": 1916,
+      "title": "Registra il collaudo 9K di installazione, Scheduler e Mail Templates",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1916",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-17T21:05:36Z",
+      "mergedAt": "2026-12-17T21:05:34Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "fa4f85a75bfd51b9025e718f80420d3bd0ba9a1d",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50155690202"
+      }
+    },
     {
       "number": 1914,
       "title": "Registra collaudi su quiz, contatti e consultazione",
@@ -446,9 +466,9 @@
       "milestone": "1.0.0",
       "headSha": "841e01ded8e00c344780ff8ee6612c303ff8ad9a",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50114763017"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1735,91 +1755,102 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1792,
-      "title": "docs(qa): record graded quiz, suspension and Vimeo policy retests",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1792",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-16T13:44:36Z",
-      "mergedAt": "2026-12-16T13:44:34Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "28b74cca7628ce772beceb6e80e3d84c21455519",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
     {
-      "number": 1913,
-      "title": "Message learners: anteprima senza destinatari apre un 400 generico e non conserva l’oggetto",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1913",
+      "number": 1917,
+      "title": "Public material preview shows 0.00 MiB for non-empty small files",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1917",
       "priority": "Non assegnata",
       "labels": [],
-      "updated": "2026-12-17T20:02:53Z",
+      "updated": "2026-12-17T21:00:25Z",
       "milestone": null
+    },
+    {
+      "number": 1915,
+      "title": "Scheduler: fresh installs display an Italian title for the preconfigured outbox task in en-GB",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1915",
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "UX",
+        "P1"
+      ],
+      "updated": "2026-12-17T20:58:31Z",
+      "milestone": "1.0.0"
     },
     {
       "number": 1910,
       "title": "Banca domande: conflitto 409 con messaggio sul corso e nessun recupero nel form",
       "url": "https://github.com/jeckodevelopment/jd_learn/issues/1910",
-      "priority": "Non assegnata",
-      "labels": [],
-      "updated": "2026-12-17T19:49:00Z",
-      "milestone": null
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-17T20:46:30Z",
+      "milestone": "1.0.0"
     },
     {
       "number": 1909,
       "title": "Anteprima Message learners in inglese: destinatario d’esempio italiano e plurale con un solo iscritto",
       "url": "https://github.com/jeckodevelopment/jd_learn/issues/1909",
-      "priority": "Non assegnata",
-      "labels": [],
-      "updated": "2026-12-17T19:44:36Z",
-      "milestone": null
-    },
-    {
-      "number": 1906,
-      "title": "Calendario del corso: un orario inesistente al cambio dell’ora viene spostato senza avviso",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1906",
-      "priority": "Non assegnata",
-      "labels": [],
-      "updated": "2026-12-17T19:42:52Z",
-      "milestone": null
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-17T20:46:30Z",
+      "milestone": "1.0.0"
     },
     {
       "number": 1907,
       "title": "Lezione audio già completata: il pulsante Mark lesson as completed resta visibile",
       "url": "https://github.com/jeckodevelopment/jd_learn/issues/1907",
-      "priority": "Non assegnata",
-      "labels": [],
-      "updated": "2026-12-17T19:36:10Z",
-      "milestone": null
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-17T20:46:29Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 1906,
+      "title": "Calendario del corso: un orario inesistente al cambio dell’ora viene spostato senza avviso",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1906",
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-17T20:46:28Z",
+      "milestone": "1.0.0"
     },
     {
       "number": 1905,
       "title": "Iscrizione manuale: il pulsante Conferma resta attivo dopo aver cambiato il discente dell’anteprima",
       "url": "https://github.com/jeckodevelopment/jd_learn/issues/1905",
-      "priority": "Non assegnata",
-      "labels": [],
-      "updated": "2026-12-17T19:25:28Z",
-      "milestone": null
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-17T20:46:28Z",
+      "milestone": "1.0.0"
     },
     {
       "number": 1903,
       "title": "La scheda propone Enroll and start con erogazione sospesa: salva l'iscrizione e poi mostra un 403",
       "url": "https://github.com/jeckodevelopment/jd_learn/issues/1903",
-      "priority": "Non assegnata",
-      "labels": [],
-      "updated": "2026-12-17T19:18:19Z",
-      "milestone": null
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-17T20:46:27Z",
+      "milestone": "1.0.0"
     },
     {
       "number": 1902,
@@ -1830,8 +1861,8 @@
         "bug",
         "P2"
       ],
-      "updated": "2026-12-17T19:12:04Z",
-      "milestone": null
+      "updated": "2026-12-17T20:46:01Z",
+      "milestone": "1.0.0"
     },
     {
       "number": 1899,
@@ -1842,19 +1873,7 @@
         "bug",
         "P2"
       ],
-      "updated": "2026-12-17T18:59:15Z",
-      "milestone": null
-    },
-    {
-      "number": 1763,
-      "title": "Prima pubblicazione: corso di sola consultazione bloccato nonostante il preflight verde",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1763",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-17T18:57:19Z",
+      "updated": "2026-12-17T20:46:01Z",
       "milestone": "1.0.0"
     },
     {
@@ -1863,10 +1882,11 @@
       "url": "https://github.com/jeckodevelopment/jd_learn/issues/1898",
       "priority": "P2",
       "labels": [
+        "bug",
         "P2"
       ],
-      "updated": "2026-12-17T18:53:30Z",
-      "milestone": null
+      "updated": "2026-12-17T20:46:00Z",
+      "milestone": "1.0.0"
     },
     {
       "number": 1896,
@@ -1877,8 +1897,8 @@
         "bug",
         "P2"
       ],
-      "updated": "2026-12-17T18:39:00Z",
-      "milestone": null
+      "updated": "2026-12-17T20:46:00Z",
+      "milestone": "1.0.0"
     },
     {
       "number": 1895,
@@ -1889,8 +1909,8 @@
         "bug",
         "P2"
       ],
-      "updated": "2026-12-17T18:34:08Z",
-      "milestone": null
+      "updated": "2026-12-17T20:45:59Z",
+      "milestone": "1.0.0"
     },
     {
       "number": 1893,
@@ -1901,8 +1921,8 @@
         "bug",
         "P2"
       ],
-      "updated": "2026-12-17T18:29:47Z",
-      "milestone": null
+      "updated": "2026-12-17T20:45:59Z",
+      "milestone": "1.0.0"
     },
     {
       "number": 1889,
@@ -1913,7 +1933,7 @@
         "bug",
         "P2"
       ],
-      "updated": "2026-12-17T17:51:10Z",
+      "updated": "2026-12-17T20:45:30Z",
       "milestone": "1.0.0"
     },
     {
@@ -1925,7 +1945,7 @@
         "bug",
         "P2"
       ],
-      "updated": "2026-12-17T17:50:43Z",
+      "updated": "2026-12-17T20:45:30Z",
       "milestone": "1.0.0"
     },
     {
@@ -1937,7 +1957,7 @@
         "bug",
         "P2"
       ],
-      "updated": "2026-12-17T17:34:54Z",
+      "updated": "2026-12-17T20:45:29Z",
       "milestone": "1.0.0"
     },
     {
@@ -1949,7 +1969,42 @@
         "bug",
         "P2"
       ],
-      "updated": "2026-12-17T17:29:09Z",
+      "updated": "2026-12-17T20:45:29Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 1575,
+      "title": "Collaudo 1.0.0: verificare feed e changelog nel gestore aggiornamenti Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1575",
+      "priority": "P2",
+      "labels": [
+        "P2"
+      ],
+      "updated": "2026-12-17T20:45:28Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 1913,
+      "title": "Message learners: anteprima senza destinatari apre un 400 generico e non conserva l’oggetto",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1913",
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-17T20:45:04Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 1763,
+      "title": "Prima pubblicazione: corso di sola consultazione bloccato nonostante il preflight verde",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1763",
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-17T18:57:19Z",
       "milestone": "1.0.0"
     },
     {
@@ -1974,17 +2029,6 @@
         "P2"
       ],
       "updated": "2026-12-17T17:20:39Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1575,
-      "title": "Collaudo 1.0.0: verificare feed e changelog nel gestore aggiornamenti Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1575",
-      "priority": "P2",
-      "labels": [
-        "P2"
-      ],
-      "updated": "2026-12-13T20:23:09Z",
       "milestone": "1.0.0"
     }
   ],
@@ -18687,13 +18731,71 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_QUIZ_CONTACT_MAIL_AND_CONSULTATION.md#consultazione-con-documento-privato",
         "evidence_note": "Corso #6 in Consultation only, V2 pubblicata con Document facoltativo #43 e PDF privato #23 1388 byte. #155 resta su V1, iscrizione #10, e non vede la lezione nuova; #152 in V2, iscrizione #15, senza progresso, completamento o Mark. Con consegna PHP OFF restano metadati senza comandi; ON il collegamento inline rende una pagina PDF in Chrome e Download coincide con la sorgente SHA-256 f10b433d7aa2000b2a7fc303e910fd62ea4db5c2ff891e0a72f424c791a44ddd. OFF ripristinato, comandi soppressi. Bloccato il solo account sintetico #152, ricarica normale da sessione aperta: 401 con invito di accesso e nessun collegamento al file. Account lasciato bloccato. Riscontro supplementare per #1763, che resta aperta."
+      },
+      {
+        "id": "QA-07469-9K-INSTALL",
+        "requirement_ids": [
+          "JOO-01",
+          "JOO-03",
+          "PBASE-01"
+        ],
+        "title": "Inventario e reinstallazione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_INSTALL_MAIL.md#inventario-e-reinstallazione",
+        "evidence_note": "Installazione e reinstallazione dello stesso ZIP riuscite; 13 estensioni, quattro provider disabilitati e Update Sites #4 invariato. Nessun aggiornamento nativo o accesso al feed."
+      },
+      {
+        "id": "QA-07469-9K-TASK",
+        "requirement_ids": [
+          "JOO-04",
+          "MAIL-04"
+        ],
+        "title": "Task e localizzazione",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_INSTALL_MAIL.md#task-e-localizzazione",
+        "evidence_note": "Task #4 invariato, disabilitato e mai eseguito. Titolo memorizzato in italiano anche nell’amministrazione inglese, tipo localizzato in inglese; #1915. Nessun task avviato."
+      },
+      {
+        "id": "QA-07469-9K-MAIL",
+        "requirement_ids": [
+          "MAIL-01",
+          "MAIL-05"
+        ],
+        "title": "Opzioni e modello mail",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_INSTALL_MAIL.md#opzioni-e-modello-mail",
+        "evidence_note": "Quindici opzioni operative su No, outbox vuota; oggetto e corpo testuali di Course completed en-GB sopravvivono alla reinstallazione e sono poi ripristinati. Nessun invio, accodamento o prova HTML/SMTP."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-17T20:14:49Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50146293007/artifacts/17158163985"
+    "createdAt": "2026-12-17T21:05:22Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50155690202/artifacts/17164930608"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
