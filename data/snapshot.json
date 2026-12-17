@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-17T13:58:11.603196+00:00",
+  "generatedAt": "2026-12-17T14:15:46.405541+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "5d0c06c5252ac504f112f74d8202263ffb22b386",
+  "sourceCommit": "5e1ac84ba2d2bb4da4cbd37e7f70f0a8d3d5631e",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.48,
@@ -171,6 +171,25 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 1868,
+      "title": "Mantiene la bozza se cambiano i destinatari dell’anteprima",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1868",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-17T14:15:30Z",
+      "mergedAt": "2026-12-17T14:15:27Z",
+      "labels": [
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "186ab2f3354031b7e7a9976c171f296b8fc52135",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50070971345"
+      }
+    },
     {
       "number": 1867,
       "title": "Registra collaudi Joomla su campi docente e anteprima destinatari",
@@ -343,9 +362,9 @@
       "milestone": "1.0.0",
       "headSha": "d94bce9d48b3e5eebcfaaef562aa74ac70b32df3",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50041070570"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1739,35 +1758,16 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1758,
-      "title": "fix(classroom): refresh confirmed progress after video completion",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1758",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-15T22:17:40Z",
-      "mergedAt": "2026-12-15T22:17:38Z",
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "10d9e13ab7a051cb7f4c367f6fe43c5221d1d122",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
     {
-      "number": 1866,
-      "title": "Anteprima comunicazione: il cambio dei destinatari apre una pagina Joomla 409 senza ritorno al modulo",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1866",
+      "number": 1869,
+      "title": "Editor profilo docente: conflitto di revisione indica «The course was changed elsewhere»",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1869",
       "priority": "Non assegnata",
       "labels": [],
-      "updated": "2026-12-17T13:40:04Z",
+      "updated": "2026-12-17T14:06:14Z",
       "milestone": null
     },
     {
@@ -1779,7 +1779,7 @@
         "bug",
         "P1"
       ],
-      "updated": "2026-12-16T21:11:23Z",
+      "updated": "2026-12-17T14:04:35Z",
       "milestone": "1.0.0"
     },
     {
@@ -16701,8 +16701,8 @@
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-17T13:54:27Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50067672917/artifacts/17123192596"
+    "createdAt": "2026-12-17T14:13:13Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50070971345/artifacts/17124792680"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
