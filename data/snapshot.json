@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-17T22:05:19.252048+00:00",
+  "generatedAt": "2026-12-17T22:23:28.587495+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "7ea08601ca7114616f69bb398d401f363c6afb29",
+  "sourceCommit": "54ece08008fc92e795b0bb4cce93453b3b4c4fd7",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.48,
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 32,
+    "issuesOpen": 34,
     "p0": 0,
     "p1": 16
   },
   "prs": [
+    {
+      "number": 1932,
+      "title": "Registra il collaudo 9K di ammissioni, diagnostica ed editor",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1932",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-17T22:23:01Z",
+      "mergedAt": "2026-12-17T22:22:58Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "213e7501a52e598869a88311dfee004c370eaf13",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50170407261"
+      }
+    },
     {
       "number": 1931,
       "title": "Registra il collaudo 9K di materiali, revisione e anteprima",
@@ -426,9 +446,9 @@
       "milestone": "1.0.0",
       "headSha": "ada910d8167ff0f915ea9850bf1836d65d764f14",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50132821000"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -446,9 +466,9 @@
       "milestone": "1.0.0",
       "headSha": "7e1db8d4cc7e9671b73a839e5016e70d1db7ee12",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50130831621"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1735,29 +1755,27 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1801,
-      "title": "docs(qa): registra cache conservativa, migrazione e Scheduler",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1801",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-16T14:50:16Z",
-      "mergedAt": "2026-12-16T14:50:13Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "5fc15d642ee647aab79e920a3482a6052918d603",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1934,
+      "title": "Scheda corso: una iscrizione annullata è presentata come «You are already enrolled»",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1934",
+      "priority": "Non assegnata",
+      "labels": [],
+      "updated": "2026-12-17T22:18:19Z",
+      "milestone": null
+    },
+    {
+      "number": 1933,
+      "title": "Quiz: riaprendo un tentativo, l’orario «Answers saved» diventa quello del caricamento",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1933",
+      "priority": "Non assegnata",
+      "labels": [],
+      "updated": "2026-12-17T22:06:14Z",
+      "milestone": null
+    },
     {
       "number": 1930,
       "title": "Diagnostica Scheduler: indicazione sugli invii manuali anche per pulizia materiali e recupero attestati",
@@ -19552,13 +19570,188 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_MATERIAL_REVIEW_PREVIEW.md#anteprima-e-selezione-obsoleta-dei-destinatari",
         "evidence_note": "Nuova selezione singola corretta nel conteggio, dicitura già documentata in #1909."
+      },
+      {
+        "id": "QA-07469-9K-ADMISSION-APPROVE",
+        "requirement_ids": [
+          "CAT-02",
+          "ISC-01"
+        ],
+        "title": "Domanda pendente e approvazione ordinaria",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_ADMISSIONS_DIAGNOSTICS_HTML5.md#domanda-pendente-e-approvazione-ordinaria",
+        "evidence_note": "Corso sintetico #2: da Automatic a Request con approvazione. Il discente #257 invia la domanda #1: risulta pendente, senza Start né aula, e il gestore vede una sola domanda. Approve genera esattamente una iscrizione Active #8 (V2, edizione #6, 0%); la domanda non è più pendente e Start apre la lezione testuale. L’iscrizione storica #5 su V1 resta completata al 100%."
+      },
+      {
+        "id": "QA-07469-9K-ADMISSION-REJECT",
+        "requirement_ids": [
+          "CAT-02",
+          "ISC-01"
+        ],
+        "title": "Rifiuto ordinario e nota interna",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_ADMISSIONS_DIAGNOSTICS_HTML5.md#rifiuto-ordinario-e-nota-interna",
+        "evidence_note": "Un secondo discente (#252) invia domanda #2 e vede lo stato pendente. Reject con nota interna sintetica non crea un’iscrizione. Il frontend mostra «Your enrollment request for this course was declined», senza nota, Start o errore 409. Ripristinato Automatic. Outbox 0: non verificati invio, riapertura o finestre diverse."
+      },
+      {
+        "id": "QA-07469-9K-DIAGNOSTICS-READONLY",
+        "requirement_ids": [
+          "CORE-08",
+          "UI-02",
+          "SCR-16"
+        ],
+        "title": "Diagnostica consultabile da tastiera",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_ADMISSIONS_DIAGNOSTICS_HTML5.md#diagnostica-consultabile-da-tastiera",
+        "evidence_note": "Operations health, Configuration checks e Bulk certificate recovery sono chiuse al caricamento e si aprono ciascuna con Invio. Gli stati OK e Needs attention hanno testo e indicazioni operative; la vista dichiara il carattere di sola lettura. Nessuna esecuzione di task, ripristino, email o controllo remoto Stream. Per la pulizia materiali orfani e il recupero PDF non configurati compare il suggerimento non pertinente «do not substitute manual sends», registrato separatamente in #1930."
+      },
+      {
+        "id": "QA-07469-9K-RETENTION-PREVIEW",
+        "requirement_ids": [
+          "PRI-02",
+          "SCR-16"
+        ],
+        "title": "Anteprima conservazione e cancellazione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_ADMISSIONS_DIAGNOSTICS_HTML5.md#anteprima-conservazione-e-cancellazione",
+        "evidence_note": "La normale anteprima conservazione mostra cinque gruppi Not configured senza eliminazioni. Anteprima personale #254: un blocco per certificato, due iscrizioni, un soggetto e una risposta. #257: nessun blocco, due iscrizioni, una domanda, un soggetto, zero righe email o risposte. Nessuna cancellazione, esportazione o prova di backup."
+      },
+      {
+        "id": "QA-07469-9K-CERT-INTEGRITY",
+        "requirement_ids": [
+          "CORE-08",
+          "SCR-16"
+        ],
+        "title": "Controllo di integrità storico",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_ADMISSIONS_DIAGNOSTICS_HTML5.md#controllo-di-integrità-storico",
+        "evidence_note": "Il controllo di integrità su un PDF storico riporta Intact PDF / Verified. Nessuna rigenerazione, download o verifica esaustiva dello storage."
+      },
+      {
+        "id": "QA-07469-9K-HTML5-PREREQS",
+        "requirement_ids": [
+          "VID-02",
+          "DOC-06"
+        ],
+        "title": "Prerequisiti locali HTML5",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_ADMISSIONS_DIAGNOSTICS_HTML5.md#prerequisiti-locali-html5",
+        "evidence_note": "Plugin HTML5 temporaneamente attivato, unico dei quattro; la diagnostica distingue installato/registrato da non configurato. L’editor richiede una radice scrivibile fuori dall’area pubblica e ffprobe eseguibile; senza MP4 allegato il controllo preliminare segnala riproduzione incompleta e durata non rilevata, separatamente dagli avvisi per revisione dei sottotitoli e trascrizione. Nessun upload, playback, streaming o pubblicazione."
+      },
+      {
+        "id": "QA-07469-9K-HTML5-CAPTIONS",
+        "requirement_ids": [
+          "DAT-04",
+          "VID-02",
+          "DOC-06",
+          "SCR-13"
+        ],
+        "title": "Sottotitoli e conservazione del modulo",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_ADMISSIONS_DIAGNOSTICS_HTML5.md#sottotitoli-e-conservazione-del-modulo",
+        "evidence_note": "Per la lezione Video facoltativa #24 in V7, WebVTT sintetico senza lingua è rifiutato nel form con titolo, flag facoltativo, soglia 73 e WebVTT intatti. Aggiunto en, il salvataggio riesce e riaprendo si ritrovano 73, en e WebVTT. La rimozione senza spunta non elimina; con conferma mirata viene rimossa solo #24. V7 torna a quattro lezioni, plugin disabilitato. Nessuna prova di resa dei sottotitoli nel player."
+      },
+      {
+        "id": "QA-07469-9K-TEACHER-REFLOW",
+        "requirement_ids": [
+          "JOO-02",
+          "UI-27",
+          "ACC-01"
+        ],
+        "title": "Editor docente con template indipendente",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_ADMISSIONS_DIAGNOSTICS_HTML5.md#editor-docente-con-template-indipendente",
+        "evidence_note": "Riscontro supplementare sul difetto già chiuso #1723. Con Edit Own limitato al gruppo sintetico #10 e docente collegato #252, il vero editor si apre nel template indipendente temporaneo #13, con iframe same-origin autorizzato. A 320/390/768 CSS px, le larghezze interne sono 305/375/753 px, uguali alle corrispondenti scroll width; nessun controllo visibile oltre il margine destro e un H1 Edit profile in ogni vista. A 320 px, Space seleziona Decorative image Yes mantenendo il focus e senza overflow; Space torna a No, senza salvataggio. Ripristinati Cassiopeia #11 predefinito, gruppo e permesso Edit Own Inherited; profilo pubblico, senza comando di modifica. Le scorciatoie non hanno cambiato DPR=1 o larghezza 1348 CSS px: nessun vero zoom al 200%, tecnologia assistiva o altro dispositivo verificato."
+      },
+      {
+        "id": "QA-07469-9K-DRAFT-POINTER-REORDER",
+        "requirement_ids": [
+          "CORE-20",
+          "SCR-13"
+        ],
+        "title": "Riordino della bozza con puntatore",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_ADMISSIONS_DIAGNOSTICS_HTML5.md#riordino-della-bozza-con-puntatore",
+        "evidence_note": "Su V7 Draft e senza modifiche in sospeso, trascinare Step Two prima di Step One. L’interfaccia indica «Saving the new order…»; una scheda amministrativa distinta conferma Two, One, Quiz, Document. Il trascinamento inverso e una ricarica indipendente confermano il ripristino One, Two, Quiz, Document; V7 resta Draft con quattro lezioni. Non copre moduli diversi, navigazione senza JavaScript o modifiche non salvate (#1896 invariata)."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-17T22:02:55Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50167191316/artifacts/17166799588"
+    "createdAt": "2026-12-17T22:22:04Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50170407192/artifacts/17169987421"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
