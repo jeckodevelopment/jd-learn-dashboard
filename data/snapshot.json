@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-17T12:25:27.629583+00:00",
+  "generatedAt": "2026-12-17T12:36:17.341853+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "2d44cc096544dd89194d76173c97f8073c5223c0",
+  "sourceCommit": "1f6721991124b86b7f9b6649c46441bcf2923c4e",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.48,
@@ -166,28 +166,48 @@
   "counts": {
     "requirements": 269,
     "prOpen": 1,
-    "issuesOpen": 5,
+    "issuesOpen": 3,
     "p0": 0,
     "p1": 1
   },
   "prs": [
     {
+      "number": 1863,
+      "title": "Registra ricollaudi Joomla su storico discente e logout dal quiz",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1863",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-17T12:31:20Z",
+      "mergedAt": null,
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "ae0a0eac9921b1408aaf89ecee32414a6de0723c",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50053419826"
+      }
+    },
+    {
       "number": 1861,
       "title": "fix(fields): mostra il permesso nativo sul valore dei campi",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1861",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-17T11:44:49Z",
-      "mergedAt": null,
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-17T12:35:58Z",
+      "mergedAt": "2026-12-17T12:35:55Z",
       "labels": [
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "ce3a7cbee7f6f6d190814b6b577170917e4fd150",
+      "headSha": "34faa78f9a1c780102eb7b232ba866c1ade4f150",
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50045145448"
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50052798468"
       }
     },
     {
@@ -363,9 +383,9 @@
       "milestone": "1.0.0",
       "headSha": "bf5fe35fe969d65075b0b0b3cd3433b4c36501e1",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50027095573"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1758,26 +1778,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1752,
-      "title": "docs(qa): accetta il recupero del pacchetto Joomla nel perimetro applicativo",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1752",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-15T17:23:24Z",
-      "mergedAt": "2026-12-15T17:23:22Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "7d24c2e38832bc4534c424ceefc567e296b616f2",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1791,24 +1791,6 @@
       ],
       "updated": "2026-12-17T11:44:35Z",
       "milestone": "1.0.0"
-    },
-    {
-      "number": 1847,
-      "title": "Quiz: il logout dal frontend termina la sessione ma torna alla pagina protetta con 401",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1847",
-      "priority": "Non assegnata",
-      "labels": [],
-      "updated": "2026-12-17T09:43:56Z",
-      "milestone": null
-    },
-    {
-      "number": 1849,
-      "title": "Campi aggiuntivi JD Learn: la scheda Permessi è vuota nei contesti corso, lezione e docente",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1849",
-      "priority": "Non assegnata",
-      "labels": [],
-      "updated": "2026-12-17T09:38:59Z",
-      "milestone": null
     },
     {
       "number": 1763,
@@ -16597,8 +16579,8 @@
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-17T12:23:51Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50050495270/artifacts/17115872464"
+    "createdAt": "2026-12-17T12:34:25Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50052798468/artifacts/17116905551"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
