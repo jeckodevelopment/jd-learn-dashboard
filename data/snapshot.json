@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-18T12:19:13.442406+00:00",
+  "generatedAt": "2026-12-18T13:01:50.194359+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "b2564f3eb96f130dc367bd52a1711e0f5eb2f93a",
+  "sourceCommit": "5b501605c258ae4dbc4c97a9a078b581970cbe6d",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.91,
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 15,
+    "issuesOpen": 18,
     "p0": 1,
     "p1": 2
   },
   "prs": [
+    {
+      "number": 2002,
+      "title": "Registra collaudi su installazione Joomla pulita",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2002",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-18T13:01:31Z",
+      "mergedAt": "2026-12-18T13:01:29Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "ec0c378241e0258384053681d22f23f67872ae57",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50299401636"
+      }
+    },
     {
       "number": 2000,
       "title": "Registra collaudi su finestre, storico e ripresa",
@@ -406,9 +426,9 @@
       "milestone": "1.0.0",
       "headSha": "2b6133b15f6f19d607d8263ffbcf3ca23cebb2f4",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50266101297"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1733,29 +1753,36 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1864,
-      "title": "fix(fields): mostra il permesso nativo nei gruppi di campi",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1864",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-17T13:19:43Z",
-      "mergedAt": "2026-12-17T13:19:41Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "00350d75fc80bb87dd995df61588d67b3fca0c3e",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 2004,
+      "title": "I miei corsi: le schede di due edizioni dello stesso corso non sono distinguibili",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2004",
+      "priority": "Non assegnata",
+      "labels": [],
+      "updated": "2026-12-18T13:01:27Z",
+      "milestone": null
+    },
+    {
+      "number": 2003,
+      "title": "Dipendenze categorie: «Save» indica un salvataggio ma apre solo l’anteprima",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2003",
+      "priority": "Non assegnata",
+      "labels": [],
+      "updated": "2026-12-18T12:59:40Z",
+      "milestone": null
+    },
+    {
+      "number": 2001,
+      "title": "Voce Corsi di un docente: Browser Page Title e Page Heading salvati ma ignorati",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2001",
+      "priority": "Non assegnata",
+      "labels": [],
+      "updated": "2026-12-18T12:21:57Z",
+      "milestone": null
+    },
     {
       "number": 1999,
       "title": "Editor corso: dopo un conflitto fra schede «Reload before saving» non mostra la revisione salvata",
@@ -22044,13 +22071,87 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_WINDOWS_PDF_AND_VIDEO_RESUME.md#anteprima-ospite-del-solo-txt-selezionato",
         "evidence_note": "Con consegna protetta attiva il TXT preview 61 B è scaricato intatto dal link nativo; CSV privato non elencato. Disabilitando la consegna il link scompare."
+      },
+      {
+        "id": "QA-07469-DEC18-CLEAN-INSTALL-NATIVE-QUIZ",
+        "requirement_ids": [
+          "PRO-01",
+          "QUI-02"
+        ],
+        "title": "Installazione pulita e due esiti del quiz",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_CLEAN_BUILD_NATIVE_SCENARIOS.md#quiz-con-tentativi-attesa-e-completamento",
+        "evidence_note": "Joomla pulita; configurazione non valida respinta, 1/4 e 4/4 dopo ritardo, due esiti e corso 100%. Non attesta requisiti granulari di fase 2."
+      },
+      {
+        "id": "QA-07469-DEC18-CLEAN-REMOVED-VIEW-LEVEL-NO-FALLBACK",
+        "requirement_ids": [
+          "EDGE-14",
+          "CFG-03"
+        ],
+        "title": "Livello Joomla rimosso senza discendenza automatica",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_CLEAN_BUILD_NATIVE_SCENARIOS.md#livello-di-accesso-joomla-rimosso-e-ripristino-esplicito",
+        "evidence_note": "Livello nativo rimosso e aula respinta nella stessa sessione; amministrazione espone opzione non disponibile. Ripristino esplicito riapre aula 100% invariata."
+      },
+      {
+        "id": "QA-07469-DEC18-CLEAN-LEARNER-GUIDE-S1-S2",
+        "requirement_ids": [
+          "DOC-03"
+        ],
+        "title": "Guida discente su installazione pulita",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_CLEAN_BUILD_NATIVE_SCENARIOS.md#guida-discente-catalogo-aula-e-storico",
+        "evidence_note": "Catalogo, iscrizione e aula, quiz ricaricato, completamento; Review da tastiera e due esiti storici senza nuovo tentativo."
+      },
+      {
+        "id": "QA-07469-DEC18-CLEAN-MATERIAL-METADATA-AND-ORDER",
+        "requirement_ids": [
+          "MAT-02"
+        ],
+        "title": "Metadati e ordine degli allegati nella bozza",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_CLEAN_BUILD_NATIVE_SCENARIOS.md#metadati-e-ordine-degli-allegati",
+        "evidence_note": "Due TXT 51/60 B: rinomina, stato e ordine persistono; ID, nomi file, MIME e misure invariati. Ripristino verificato, V2 sempre bozza."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-18T12:17:47Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50292558715/artifacts/17226155500"
+    "createdAt": "2026-12-18T13:00:52Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50299401636/artifacts/17228212236"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
