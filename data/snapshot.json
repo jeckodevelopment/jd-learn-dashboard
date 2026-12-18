@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-18T22:42:33.762001+00:00",
+  "generatedAt": "2026-12-18T22:59:28.676904+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "03158d03e48f8099d047b702af3dd1e3649868ed",
+  "sourceCommit": "6685debf354a056972837032d7579fa31c9b2923",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.91,
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 44,
+    "issuesOpen": 45,
     "p0": 1,
     "p1": 18
   },
   "prs": [
+    {
+      "number": 2080,
+      "title": "Registra collaudi Joomla della banca domande e ordinamento ID",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2080",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-18T22:59:08Z",
+      "mergedAt": "2026-12-18T22:59:06Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "012622750974dd61411f981e461182ed10bf499b",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50404969637"
+      }
+    },
     {
       "number": 2078,
       "title": "Registra collaudi Joomla su percorsi delegati e sostituzione del video",
@@ -406,9 +426,9 @@
       "milestone": "1.0.0",
       "headSha": "ebb282904e084b68f230e3caebf744e7f7615ce8",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50384093110"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1741,28 +1761,21 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1956,
-      "title": "Conferma l’uscita dal quiz e mostra l’orario dell’ultimo salvataggio",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1956",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-18T01:16:23Z",
-      "mergedAt": "2026-12-18T01:16:22Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "47edc6a811f825ea0039f77ecee21fb55975c07b",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 2079,
+      "title": "Banca domande: il comando di ordinamento per ID non cambia l’ordine delle righe",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2079",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-18T22:48:06Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 2046,
       "title": "Elenco percorsi: lucchetto anche con cambio di stato consentito nella categoria delegata",
@@ -26202,13 +26215,50 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_KX_NATIVE_LOT10.md#nuova-sorgente-senza-equivalenza",
         "evidence_note": "A conserva V3/100%; nuova V4 e nuovo discente 0%; C indipendente mantiene storico. Non attesta MP4 o playback."
+      },
+      {
+        "id": "KX-QBANK-FILTER-DUPLICATE-TRASH-RESTORE",
+        "requirement_ids": [
+          "CORE-20",
+          "SCR-13"
+        ],
+        "title": "Banca domande: filtri combinati, ricerca ID e ciclo di una copia",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_KX_NATIVE_LOT11.md#ricerca-filtri-e-copie-indipendenti",
+        "evidence_note": "Due risultati IT, ricerca id:3 vincolante, Clear, bozza indipendente #4 e ciclo Trash/Restore; domanda in uso #1 invariata."
+      },
+      {
+        "id": "KX-QBANK-ID-SORT",
+        "requirement_ids": [
+          "CORE-20"
+        ],
+        "title": "Banca domande: ID non cambia ordinamento da mouse e tastiera",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_KX_NATIVE_LOT11.md#ordinamento-id",
+        "evidence_note": "Test con titoli in ordine alfabetico inverso all’ID: #4 precede #2 anche dopo le attivazioni. Issue #2079."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-18T22:39:46Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50402320339/artifacts/17273986239"
+    "createdAt": "2026-12-18T22:58:24Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50404969637/artifacts/17273848599"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
