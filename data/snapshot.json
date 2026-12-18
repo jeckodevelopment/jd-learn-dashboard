@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-18T22:09:55.659994+00:00",
+  "generatedAt": "2026-12-18T22:21:28.089576+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "9ab4d829648bc0c9bb6ed42d7db7e7f4241bc0cc",
+  "sourceCommit": "d9a1b9b47358bac6f3e7bbf44f3e00bbdf89bd8c",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.91,
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 43,
+    "issuesOpen": 44,
     "p0": 1,
     "p1": 18
   },
   "prs": [
+    {
+      "number": 2075,
+      "title": "Registra collaudo percorsi bilingui e reinstallazione 0.74.69-dev",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2075",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-18T22:21:08Z",
+      "mergedAt": "2026-12-18T22:21:06Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "6ff292b5e6f208b65b4e954803d53417dde23381",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50399136106"
+      }
+    },
     {
       "number": 2073,
       "title": "docs(qa): registra il collaudo lifecycle di percorsi e corsi condivisi",
@@ -406,9 +426,9 @@
       "milestone": "1.0.0",
       "headSha": "b0e1bcf185dd05c299748480b55238eecd75bf5e",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50378985098"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1738,29 +1758,21 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1966,
-      "title": "Registra il collaudo 9K di storico, plugin, catalogo e aiuti",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1966",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-18T00:39:28Z",
-      "mergedAt": "2026-12-18T00:39:25Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "e5e57d37da0fe91f2e161d12368d18e11bb10c42",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 2076,
+      "title": "Aula: il pulsante di completamento rimane attivo su un video già completato in modalità manuale",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2076",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-18T22:13:16Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 2074,
       "title": "Percorsi: i contatori italiani usano il plurale anche con un solo corso",
@@ -26061,13 +26073,49 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_KX_NATIVE_LOT07.md#reinstallazione-nativa-su-dati-popolati",
         "evidence_note": "Stessa build 0.74.69-dev, nessuna disinstallazione. Due percorsi, ordine, sette iscrizioni, righe storica/attiva e attestato Available invariati. Non sostituisce un nuovo upgrade multilingue."
+      },
+      {
+        "id": "KX-LCM05-BILINGUAL-REINSTALL",
+        "requirement_ids": [
+          "LCM-05"
+        ],
+        "title": "Percorsi bilingui e persistenza dopo reinstallazione identica",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_KX_NATIVE_LOT08.md#reinstallazione-con-dati-bilingui",
+        "evidence_note": "Stesso ZIP; confronto uguale dopo installazione in-place. Non è un upgrade tra versioni."
+      },
+      {
+        "id": "KX-LCM05-IT-PATH-COUNT",
+        "requirement_ids": [
+          "LCM-05"
+        ],
+        "title": "Singolare del conteggio nelle viste italiane dei percorsi",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_KX_NATIVE_LOT08.md#percorsi-inglese-e-italiano",
+        "evidence_note": "Un corso presentato con il plurale nelle due viste, issue #2074."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-18T22:09:02Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50397303371/artifacts/17271518789"
+    "createdAt": "2026-12-18T22:20:08Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50399136106/artifacts/17272187437"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
