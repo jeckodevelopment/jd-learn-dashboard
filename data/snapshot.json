@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-18T04:09:34.216800+00:00",
+  "generatedAt": "2026-12-18T04:27:13.690214+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "53783e1ad6781bd7a85c8f31a81079f7fb6e8bd4",
+  "sourceCommit": "8afc129b071eadb6ca13e9a1280818f096e99fc6",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.48,
@@ -165,32 +165,12 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 7,
-    "issuesOpen": 15,
+    "prOpen": 6,
+    "issuesOpen": 9,
     "p0": 0,
-    "p1": 6
+    "p1": 3
   },
   "prs": [
-    {
-      "number": 1969,
-      "title": "Rendi coerenti completamento audio, etichette e selezione percorsi",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1969",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-18T01:01:46Z",
-      "mergedAt": null,
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "dcd5a86173a5afe3e286617cfdcbec403f4fb940",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
     {
       "number": 1973,
       "title": "Conserva i metadati dopo un rifiuto di anteprima materiale",
@@ -307,6 +287,26 @@
         "status": "unknown",
         "conclusion": null,
         "url": null
+      }
+    },
+    {
+      "number": 1969,
+      "title": "Rendi coerenti completamento audio, etichette e selezione percorsi",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1969",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-18T04:26:48Z",
+      "mergedAt": "2026-12-18T04:26:46Z",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "9501881d4b477ae8aec1cd4f34bf35646fcfd0be",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50223594446"
       }
     },
     {
@@ -1866,26 +1866,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1844,
-      "title": "Segnala le lezioni testuali incomplete prima della pubblicazione",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1844",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-16T23:51:05Z",
-      "mergedAt": "2026-12-16T23:51:03Z",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "22d55a9c101292cd691844e5179e40209006aaf6",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1914,30 +1894,6 @@
       "milestone": "1.0.0"
     },
     {
-      "number": 1909,
-      "title": "Anteprima Message learners in inglese: destinatario d’esempio italiano e plurale con un solo iscritto",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1909",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-17T20:46:30Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1907,
-      "title": "Lezione audio già completata: il pulsante Mark lesson as completed resta visibile",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1907",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-17T20:46:29Z",
-      "milestone": "1.0.0"
-    },
-    {
       "number": 1898,
       "title": "Collaudo Vimeo: metadati disponibili, ma la riproduzione non parte nell’aula di prova",
       "url": "https://github.com/jeckodevelopment/jd_learn/issues/1898",
@@ -1962,42 +1918,6 @@
       "milestone": "1.0.0"
     },
     {
-      "number": 1889,
-      "title": "Materiali aggiuntivi: il conteggio inglese usa il plurale anche con un solo risultato",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1889",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-17T20:45:30Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1888,
-      "title": "Anteprima annuncio: il messaggio di non idoneità confonde scheda pubblica e accesso didattico",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1888",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-17T20:45:30Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1886,
-      "title": "Modifica frontend del docente: un sito web non valido produce un errore generico",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1886",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-17T20:45:29Z",
-      "milestone": "1.0.0"
-    },
-    {
       "number": 1884,
       "title": "Percorsi: Archive resta disponibile per una selezione senza permesso e porta a errore Joomla 403",
       "url": "https://github.com/jeckodevelopment/jd_learn/issues/1884",
@@ -2018,18 +1938,6 @@
         "P2"
       ],
       "updated": "2026-12-17T20:45:28Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1913,
-      "title": "Message learners: anteprima senza destinatari apre un 400 generico e non conserva l’oggetto",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1913",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-17T20:45:04Z",
       "milestone": "1.0.0"
     },
     {
@@ -21017,8 +20925,8 @@
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-18T04:07:40Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50221457142/artifacts/17194755629"
+    "createdAt": "2026-12-18T04:26:26Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50223594226/artifacts/17195131562"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

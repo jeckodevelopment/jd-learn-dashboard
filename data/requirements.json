@@ -379,7 +379,7 @@
     "state": "Completata",
     "scope": "Misto",
     "manual": "Superata",
-    "prs": "185;187;488;1758",
+    "prs": "185;187;488;1758;1969",
     "todo": "Nessuno per gli stati delle attività non quiz.",
     "tests": "Nessuna per i due criteri core PRO-01. Audio, PDF e allegati di AC-89 non dichiarati collaudati da questa prova.",
     "criteria": "Stati delle lezioni non quiz e avvio senza credito di completamento."
@@ -1017,7 +1017,7 @@
     "state": "Completata",
     "scope": "Misto",
     "manual": "Parziale",
-    "prs": "21;60;104;108;112;116;120;122;124;128;151;169;202;346;362;365;377;1038;1040;1087;1088;1089;1105;1136;1166;1167;1173;1175;1178;1185;1186;1188;1190;1192;1194;1196;1197;1198;1199;1200;1460;1464;1698;1840;1958",
+    "prs": "21;60;104;108;112;116;120;122;124;128;151;169;202;346;362;365;377;1038;1040;1087;1088;1089;1105;1136;1166;1167;1173;1175;1178;1185;1186;1188;1190;1192;1194;1196;1197;1198;1199;1200;1460;1464;1698;1840;1958;1969",
     "todo": "Nessuno nel perimetro software approvato; la mappa di regressione è in tests/secdev02-engineering-signoff.py.",
     "tests": "Supplemento: tre livelli di copia, riordino da tastiera e conferma nativa, spostamento, validazione con input conservato e rimozione dipendenze; restano trascinamento, assenza JS, viewport/ruoli e varianti non osservate. Collaudati da amministratore filtri e ricerca di Percorsi, editor unico e azioni contestuali nel programma da tastiera. Restano altri elenchi, ruoli, paginazione, azioni batch, gestione errori e resa mobile/desktop. Ricerca Docenti funzionante; etichetta inglese errata tracciata in #1743.",
     "criteria": "Criteri baseline applicabili ai flussi core definiti in RELEASE_SCOPE_MATRIX.md."
@@ -2040,7 +2040,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Parziale",
-    "prs": "86;202;465;1271;1273;1551;1957;1958;1964",
+    "prs": "86;202;465;1271;1273;1551;1957;1958;1964;1969",
     "todo": "Nessuno nel perimetro software 1.0.0; verifiche automatiche e collaudo ambientale sono distinti.",
     "tests": "Restano scanner effettivo, sostituzione e combinazioni con altri ruoli, override CSS e ambienti storage; finestra e download del solo TXT provati. #1527 ricollaudata in 0.74.69-dev: errore contestuale e valori conservati; unico allegato creato dopo correzione.",
     "criteria": "Campi.  Materiale con ID, ambito/proprietario, titolo obbligatorio, descrizione, asset/revisione, nome file sanificato, formato/MIME, dimensione, ordine, stato, date e pubblicabilita esplicita. Il proprietario e il corso sono ricavati e validati dal server. File in staging non visibili nel frontend"
@@ -2920,7 +2920,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Superata",
-    "prs": "1320;1553",
+    "prs": "1320;1553;1969",
     "todo": "Nessuno nel perimetro software approvato del candidato; CI richiesta prima del merge.",
     "tests": "Nessuna per AC-151 nel perimetro 1.0.0; foto, feedback e salvataggio Cassiopeia a 390 px, persistenza, validazione e diritti del titolare verificati.",
     "criteria": "Modifica profilo docente. Form Joomla per nome pubblico/biografia e foto se autorizzata. Anteprima, valida/salva/annulla e feedback contestuali. Accesso limitato al profilo autorizzato; sanitizzazione e nessuna gestione account/corsi."
