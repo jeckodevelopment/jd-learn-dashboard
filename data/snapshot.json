@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-18T14:16:07.522553+00:00",
+  "generatedAt": "2026-12-18T14:27:41.371706+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "b2ef32889eb43dfa4ff70829a2089118056bdea8",
+  "sourceCommit": "bd2ee51df735c30143b448bde7db5f3c862d7ee7",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.91,
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 20,
+    "issuesOpen": 21,
     "p0": 1,
-    "p1": 2
+    "p1": 3
   },
   "prs": [
+    {
+      "number": 2013,
+      "title": "Registra collaudi su erogazione, percorso e player",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2013",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-18T14:27:17Z",
+      "mergedAt": "2026-12-18T14:27:15Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "197b9419797fb1688abe84f7547775f5fb5041da",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50313866409"
+      }
+    },
     {
       "number": 2011,
       "title": "Registra collaudi su prerequisiti, finestre e ACL",
@@ -406,9 +426,9 @@
       "milestone": "1.0.0",
       "headSha": "620a142fe1fbc873b213cc23cbeb5af04d8ab720",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50283379695"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1736,28 +1756,21 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1874,
-      "title": "fix(a11y): collega l’aiuto delle righe ripetibili",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1874",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-17T15:19:28Z",
-      "mergedAt": "2026-12-17T15:19:26Z",
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "36e53a7c34fb8dd3d79d0e73709fc3511e52fd02",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 2014,
+      "title": "Il salvataggio del profilo docente dal sito rimuove i tag Joomla assegnati in amministrazione",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2014",
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-18T14:26:09Z",
+      "milestone": null
+    },
     {
       "number": 2012,
       "title": "Editor quiz: il messaggio sulle date invertite cita finestre di pubblicazione estranee",
@@ -22728,13 +22741,91 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_PREREQUISITES_AND_LEARNING_WINDOWS.md#campo-lezione-esplicitamente-pubblico-e-opzioni-di-visualizzazione",
         "evidence_note": "Campo esplicitamente Public in V2; Hide/no display persistono senza effetto sulla resa. Nessuna deduzione su ACL. #1995."
+      },
+      {
+        "id": "QA-07469-DEC18-NATIVE-DELIVERY-MANUAL-AFTER-RESTORE",
+        "requirement_ids": [
+          "LCM-05",
+          "CORE-20"
+        ],
+        "title": "Pubblicazione distinta da erogazione e ammissioni",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_PATHWAY_AND_DELIVERY_RESTORE.md#pubblicazione-distinta-da-erogazione-e-ammissioni",
+        "evidence_note": "Restore e pubblicazione riportano V6, poi due azioni esplicite; Resume V5 50% senza nuova iscrizione."
+      },
+      {
+        "id": "QA-07469-DEC18-NATIVE-PATHWAY-LIFECYCLE-TWO-EDITIONS",
+        "requirement_ids": [
+          "LCM-05",
+          "EDGE-04"
+        ],
+        "title": "Percorso: lifecycle e due Resume verso edizioni distinte",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_PATHWAY_AND_DELIVERY_RESTORE.md#percorso-con-due-edizioni-già-assegnate",
+        "evidence_note": "Aggregato 25% con 0%/50%, due Resume da tastiera; archivio e cestino 404, ripubblicazione ripristina tappe e storico."
+      },
+      {
+        "id": "QA-07469-DEC18-VIMEO-REACTIVATE-PRESERVES-50",
+        "requirement_ids": [
+          "PVD-05",
+          "EDGE-14"
+        ],
+        "title": "Vimeo disabilitato e riattivato senza alterare progresso",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_PATHWAY_AND_DELIVERY_RESTORE.md#plugin-vimeo-disabilitato-dopo-un-completamento",
+        "evidence_note": "Play osservato prima/dopo, zero iframe e nessun pulsante implicito mentre disabilitato, Completed/50% invariati."
+      },
+      {
+        "id": "QA-07469-DEC18-YOUTUBE-METADATA-ONLY-TEXT-FALLBACK",
+        "requirement_ids": [
+          "PVD-02",
+          "PVD-03",
+          "PVD-05",
+          "SCR-08"
+        ],
+        "title": "YouTube: metadati e alternativa, playback non verificato",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_PATHWAY_AND_DELIVERY_RESTORE.md#youtube-metadati-reali-e-alternativa-senza-credito-video",
+        "evidence_note": "1.344 s persistiti; sia iframe sia pagina pubblica non avanzano nel browser. Alternativa testuale porta il corso al 50%, senza completare il video."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-18T14:13:34Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50311739985/artifacts/17233828377"
+    "createdAt": "2026-12-18T14:26:58Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50313866409/artifacts/17233589781"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
