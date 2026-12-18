@@ -16,7 +16,7 @@
     "state": "Completata",
     "scope": "Misto",
     "manual": "Superata",
-    "prs": "162;207;468;500;522;686;738;893;895;1465;1553;1587;1759;1841",
+    "prs": "162;207;468;500;522;686;738;893;895;1465;1553;1587;1759;1841;1957",
     "todo": "Nessuno nel perimetro software core CAT-02 della release 1.0.0: 5/5 criteri implemented. Restano solo verifiche di accettazione Joomla e integrazioni non incluse o non verificabili.",
     "tests": "Nessuna per AC-41/42/121/124 nella scheda core 1.0.0; verificati anche soglia video esplicita e assenza nella variante solo testo. Il preflight video è distinto e tracciato in #1563.",
     "criteria": "Scheda e azioni di accesso/avvio/ripresa, docenti e programma non quiz."
@@ -236,7 +236,7 @@
     "state": "Completata",
     "scope": "Misto",
     "manual": "Superata",
-    "prs": "70;143;187;449;452;457;1276;1458;1462;1472;1603;1693;1700",
+    "prs": "70;143;187;449;452;457;1276;1458;1462;1472;1603;1693;1700;1957",
     "todo": "Nessuno nel perimetro software 1.0.0; verifiche automatiche e collaudo manuale distinti.",
     "tests": "Nessuna nel perimetro applicativo del requisito. La configurazione della capienza nel verbale è di fixture, non una verifica di una UI di gestione edizioni.",
     "criteria": "Inizia automatico e ammissione manuale singola con controllo livello Joomla."
@@ -940,7 +940,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Superata",
-    "prs": "68;120;162;202;208;368;1039;1043;1070;1107;1108;1137;1155;1160;1156;1168;1169;1172;1177;1182;1251;1252;1253;1254;1383;1384;1759;1955",
+    "prs": "68;120;162;202;208;368;1039;1043;1070;1107;1108;1137;1155;1160;1156;1168;1169;1172;1177;1182;1251;1252;1253;1254;1383;1384;1759;1955;1957",
     "todo": "Nessuno nel perimetro software AC-68/124; eventuali difetti emersi dal collaudo saranno tracciati separatamente.",
     "tests": "Nessuna per AC-68/124 nella baseline CORE-13: menu e routing Joomla, lingua, breadcrumb, accesso diretto e ACL. Il redirect del vecchio alias non fa parte di questo esito.",
     "criteria": "Menu, moduli e routing;  Voci menu native per catalogo, categoria, percorso, corso, area personale, Pagina docente e Corsi di un docente; selezione del profilo, parametri, breadcrumbs, URL SEF e associazioni lingua. Le viste docente rispettano pubblicazione, lingua e accesso di profilo, campi e corsi, anche su URL diretto."
@@ -1809,7 +1809,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Superata",
-    "prs": "143;1267",
+    "prs": "143;1267;1957",
     "todo": "Nessuno nel perimetro core approvato.",
     "tests": "Nessuna per i sette criteri 1.0.0 di EDGE-13; import massivo e trasferimenti tra identità esclusi dalla baseline.",
     "criteria": "Iscrizione e identità.  Per il primo avvio selezionare la versione pubblicata corrente. Duplicazioni concorrenti restituiscono la stessa iscrizione. Un'iscrizione manuale/import può preassegnare il corso a un utente senza livello, ma non abilitarlo alla fruizione: mostrare l'avviso. Il LMS non aggiunge gruppi commerciali. Account ricreato con stessa email non eredita lo storico; trasferimenti fra identità sono fuori perimetro e non avvengono tramite import"
@@ -2029,7 +2029,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Superata",
-    "prs": "86;202;1183;1271;1273;1551",
+    "prs": "86;202;1183;1271;1273;1551;1957",
     "todo": "Nessuno nel perimetro software 1.0.0; verifiche automatiche e collaudo ambientale sono distinti.",
     "tests": "Nessuna per AC-100 nel perimetro MAT-01: due ambiti, regioni aula/scheda, paginazione indipendente e limiti di upload collaudati.",
     "criteria": "Due ambiti.  Ogni versione di corso puo avere materiali generali e ogni lezione materiali propri, senza limite funzionale di un solo allegato. Nell'aula mostrare gruppi separati Materiali del corso e Materiali della lezione; nella scheda corso regione #jlms-course-materials. Liste paginate e limiti di upload reali configurati"
@@ -2040,7 +2040,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Parziale",
-    "prs": "86;202;465;1271;1273;1551",
+    "prs": "86;202;465;1271;1273;1551;1957",
     "todo": "Nessuno nel perimetro software 1.0.0; verifiche automatiche e collaudo ambientale sono distinti.",
     "tests": "Restano scanner effettivo, sostituzione e combinazioni con altri ruoli, override CSS e ambienti storage; finestra e download del solo TXT provati. #1527 ricollaudata in 0.74.69-dev: errore contestuale e valori conservati; unico allegato creato dopo correzione.",
     "criteria": "Campi.  Materiale con ID, ambito/proprietario, titolo obbligatorio, descrizione, asset/revisione, nome file sanificato, formato/MIME, dimensione, ordine, stato, date e pubblicabilita esplicita. Il proprietario e il corso sono ricavati e validati dal server. File in staging non visibili nel frontend"

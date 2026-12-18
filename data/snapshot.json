@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-18T01:16:45.069151+00:00",
+  "generatedAt": "2026-12-18T02:06:24.718480+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "725b688be8e07a1aa5890e2330e5c629b0425c40",
+  "sourceCommit": "ec74d2b7512e07d8839c3f82f960eab977a1dbac",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.48,
@@ -165,7 +165,7 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 17,
+    "prOpen": 16,
     "issuesOpen": 37,
     "p0": 0,
     "p1": 21
@@ -189,25 +189,6 @@
         "status": "completed",
         "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50194171287"
-      }
-    },
-    {
-      "number": 1957,
-      "title": "Correggi sei difetti di collaudo di materiali, docenti e iscrizioni",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1957",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-18T01:01:44Z",
-      "mergedAt": null,
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "5940b95398cfdb400d588dc114a88b775a73fc10",
-      "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50192750220"
       }
     },
     {
@@ -262,9 +243,9 @@
       "milestone": "1.0.0",
       "headSha": "1d8cd6388f226fdac4ec72f24fa04a05564a6a74",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50192568603"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -500,6 +481,25 @@
         "status": "unknown",
         "conclusion": null,
         "url": null
+      }
+    },
+    {
+      "number": 1957,
+      "title": "Correggi sei difetti di collaudo di materiali, docenti e iscrizioni",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1957",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-18T02:06:21Z",
+      "mergedAt": "2026-12-18T02:06:19Z",
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "2b1892efba0aa191568c94c03f7427f580dca69b",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50204764534"
       }
     },
     {
@@ -2058,26 +2058,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "25f017ff391351ce543998a9775740fe1d512f20",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1826,
-      "title": "fix(jlms): rispetta il blocco del docente e il landmark del template",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1826",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-16T18:49:28Z",
-      "mergedAt": "2026-12-16T18:49:26Z",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "284b9b3e12763bb4dca90e786ef77d421b85c3e4",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -21480,8 +21460,8 @@
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-18T01:15:52Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50198429200/artifacts/17183856075"
+    "createdAt": "2026-12-18T01:59:19Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50204764534/artifacts/17186575482"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
