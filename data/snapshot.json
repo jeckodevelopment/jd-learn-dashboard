@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-18T14:57:03.213092+00:00",
+  "generatedAt": "2026-12-18T15:03:08.688307+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "84c1b60afd1956fd54a7867dd5de383485bc0fb3",
+  "sourceCommit": "2f9b22cf99b6b38f0f8763722940a0433844e4cf",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.91,
@@ -165,7 +165,7 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 1,
+    "prOpen": 0,
     "issuesOpen": 22,
     "p0": 1,
     "p1": 3
@@ -175,10 +175,10 @@
       "number": 2018,
       "title": "Registra collaudi su versioni audio, ACL e Vimeo",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/2018",
-      "status": "open",
+      "status": "merged",
       "draft": false,
-      "updated": "2026-12-18T14:54:36Z",
-      "mergedAt": null,
+      "updated": "2026-12-18T15:02:46Z",
+      "mergedAt": "2026-12-18T15:02:43Z",
       "labels": [
         "documentation",
         "P2"
@@ -186,8 +186,8 @@
       "milestone": "1.0.0",
       "headSha": "44db0c023d0aa18ceb69cbe9b71b8f0a3f67c547",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
+        "status": "completed",
+        "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50320430779"
       }
     },
@@ -426,9 +426,9 @@
       "milestone": "1.0.0",
       "headSha": "2448e8892944b4f0e1a256a38c93d8807bcf3461",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50290519662"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1758,26 +1758,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1879,
-      "title": "docs: verbale finale quiz, ciclo di vita e regressioni Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1879",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-17T16:11:34Z",
-      "mergedAt": "2026-12-17T16:11:31Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "f85e128cb8b3e2fdda36d4c2cf81b1322af9c6ac",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1790,7 +1770,7 @@
         "bug",
         "P2"
       ],
-      "updated": "2026-12-18T14:30:39Z",
+      "updated": "2026-12-18T14:57:45Z",
       "milestone": null
     },
     {
@@ -23081,13 +23061,89 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_AUDIO_AND_TRANSCRIPT.md#audio-nella-finestra-didattica-chiusa",
         "evidence_note": "Playback audio reale fuori finestra, reload a zero e progresso 25% immutato; la riapertura restituisce Mark sulla lezione incompleta."
+      },
+      {
+        "id": "QA-07469-DEC18-NATIVE-AUDIO-REPLACE-ONLY-WORKING-V8",
+        "requirement_ids": [
+          "MAT-02",
+          "LCM-05"
+        ],
+        "title": "Sostituzione MP3 distinti in V5 e V8",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_AUDIO_VERSION_REPLACEMENT.md#mp3-sostituito-soltanto-nella-bozza",
+        "evidence_note": "Audio vecchio 28 s e nuovo 14 s, trascrizioni e download propri con byte esatti; assegnazioni separate."
+      },
+      {
+        "id": "QA-07469-DEC18-NATIVE-COURSE-ASSET-ROSTER-ACCESS",
+        "requirement_ids": [
+          "ACL-DET-01"
+        ],
+        "title": "Manage enrolments distinto per singolo corso",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_AUDIO_VERSION_REPLACEMENT.md#permesso-di-iscrizione-sul-singolo-asset-corso",
+        "evidence_note": "Due corsi nella stessa categoria, grant/deny sugli asset; l’operatore vede solo roster A. Anteprima sospensione senza conferma lascia E6 Active 50%."
+      },
+      {
+        "id": "QA-07469-DEC18-VIMEO-SEEK-ENDING-NO-CREDIT-REAL",
+        "requirement_ids": [
+          "VID-03",
+          "PVD-03",
+          "UI-11"
+        ],
+        "title": "Vimeo reale: finale dopo seek non accredita",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_AUDIO_VERSION_REPLACEMENT.md#vimeo-salto-al-termine-replay-lineare-e-programma-da-tastiera",
+        "evidence_note": "Seek quasi alla fine ed ended lasciano 0%; replay lineare supera la soglia e porta 20%. Toggle desktop da tastiera mantiene playback/focus."
+      },
+      {
+        "id": "QA-07469-DEC18-VIMEO-HISTORICAL-CLOSED-SHOW-AND-BLOCK",
+        "requirement_ids": [
+          "UI-11",
+          "PVD-05"
+        ],
+        "title": "Consultazione storica Vimeo: Show e Blocked",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_AUDIO_VERSION_REPLACEMENT.md#vimeo-salto-al-termine-replay-lineare-e-programma-da-tastiera",
+        "evidence_note": "Durante la chiusura del corso Show riproduce senza cambiare 20%; Blocked rimuove iframe e mostra avviso, stesso stato."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-18T14:49:24Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50318114574/artifacts/17236561661"
+    "createdAt": "2026-12-18T15:02:10Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50320430779/artifacts/17237903342"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
