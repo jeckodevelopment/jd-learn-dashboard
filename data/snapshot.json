@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-18T04:27:13.690214+00:00",
+  "generatedAt": "2026-12-18T04:41:08.245658+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "8afc129b071eadb6ca13e9a1280818f096e99fc6",
+  "sourceCommit": "f1e8e5fcfbfadf6b06057051124231a32a2d6924",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.48,
@@ -165,8 +165,8 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 6,
-    "issuesOpen": 9,
+    "prOpen": 5,
+    "issuesOpen": 8,
     "p0": 0,
     "p1": 3
   },
@@ -211,26 +211,6 @@
       }
     },
     {
-      "number": 1970,
-      "title": "Distingue le lezioni omonime nei selettori di quiz e materiali",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1970",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-18T00:47:32Z",
-      "mergedAt": null,
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "d5bd4109a157c75f2a104554be90a0da7adc8260",
-      "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50195544183"
-      }
-    },
-    {
       "number": 1974,
       "title": "Separa il rifiuto della velocità dagli errori di riproduzione Vimeo",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1974",
@@ -265,9 +245,9 @@
       "milestone": "1.0.0",
       "headSha": "b1e9ae7ad6bc61caed01c2f913b4a82cb4de321d",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50194632576"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -287,6 +267,26 @@
         "status": "unknown",
         "conclusion": null,
         "url": null
+      }
+    },
+    {
+      "number": 1970,
+      "title": "Distingue le lezioni omonime nei selettori di quiz e materiali",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1970",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-18T04:40:42Z",
+      "mergedAt": "2026-12-18T04:40:40Z",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "7c870ae6bb5b9f1926e5e285e99e1d3eedf39454",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50225425026"
       }
     },
     {
@@ -1846,26 +1846,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1834,
-      "title": "Accetta MAT-08, EDGE-11 ed EDGE-01 e registra i ricollaudi Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1834",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-17T00:07:49Z",
-      "mergedAt": "2026-12-16T21:55:27Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "d97d641f29966322d1648a2bc73e575cfac1bcad",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1962,18 +1942,6 @@
         "P2"
       ],
       "updated": "2026-12-17T17:20:50Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1881,
-      "title": "Quiz e materiali: i selettori non distinguono lezioni con lo stesso titolo",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1881",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-17T17:20:39Z",
       "milestone": "1.0.0"
     }
   ],
@@ -20925,8 +20893,8 @@
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-18T04:26:26Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50223594226/artifacts/17195131562"
+    "createdAt": "2026-12-18T04:40:24Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50225425026/artifacts/17195174033"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

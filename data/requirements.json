@@ -478,7 +478,7 @@
     "state": "Parziale",
     "scope": "Fase 2",
     "manual": "Non eseguita",
-    "prs": "13",
+    "prs": "13;1970",
     "todo": "Non applicabile: fase 2.",
     "tests": "Non applicabile: fase 2; conservare le garanzie sui dati esistenti.",
     "criteria": "Non incluso."
@@ -2040,7 +2040,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Parziale",
-    "prs": "86;202;465;1271;1273;1551;1957;1958;1964;1969",
+    "prs": "86;202;465;1271;1273;1551;1957;1958;1964;1969;1970",
     "todo": "Nessuno nel perimetro software 1.0.0; verifiche automatiche e collaudo ambientale sono distinti.",
     "tests": "Restano scanner effettivo, sostituzione e combinazioni con altri ruoli, override CSS e ambienti storage; finestra e download del solo TXT provati. #1527 ricollaudata in 0.74.69-dev: errore contestuale e valori conservati; unico allegato creato dopo correzione.",
     "criteria": "Campi.  Materiale con ID, ambito/proprietario, titolo obbligatorio, descrizione, asset/revisione, nome file sanificato, formato/MIME, dimensione, ordine, stato, date e pubblicabilita esplicita. Il proprietario e il corso sono ricavati e validati dal server. File in staging non visibili nel frontend"
