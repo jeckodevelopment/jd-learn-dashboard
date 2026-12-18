@@ -51,7 +51,7 @@
     "manual": "Superata",
     "prs": "60;65;104;122;138;169;183;192;388;391;935;1605;1759;1960;1962",
     "todo": "Nessuno nel perimetro software AUT-01 1.0.0: editor corso e programma recuperano input dopo validazioni respinte e revisioni obsolete e modifiche ai campi Joomla nativi; i test controllano l’invariabilità dei dati. Le verifiche manuali di ruoli e browser e hosting e integrazioni terze restano distinte.",
-    "tests": "Nessuna verifica residua nel perimetro core non quiz 1.0.0: AC-127 ricollaudato nella candidata corrispondente; evidenza cumulativa 6/6 nel verbale del 18 dicembre.",
+    "tests": "AC-127 / native_workflows e recuperabilità dell’input: #2027, proteggere uscita Back to course (mouse/tastiera, corpo/titolo) e Teaching rules senza perdere la bozza. Restano validi i riscontri precedenti su cambio lezione, riordino, convalida/salvataggio e immutabilità delle versioni pubblicate.",
     "criteria": "Authoring corso/programma non quiz, duplicazione, riordino e salvataggi nativi."
   },
   {
@@ -73,7 +73,7 @@
     "manual": "Superata",
     "prs": "86;143;183;202;272;284;530;919;925;931;1554;1587;1699;1759",
     "todo": "Nessuno nel perimetro implementativo 1.0.0: checklist e blocchi locali dei quattro provider sono coperti da test automatici. La reale disponibilità di sottotitoli e lingue della singola sorgente remota richiede collaudo nel player e non viene certificata dalla checklist.",
-    "tests": "Nessuna per AC-86 nel perimetro dei cinque criteri AUT-03 1.0.0. Riproduzione effettiva, tracce remote, telemetria e configurazioni streaming reali restano collaudi separati.",
+    "tests": "required_lessons: #2020 — verificare che una lezione iniziale obbligatoria sia effettivamente fruibile al giorno 0, contando prerequisiti e modalità Sequential. Restano validi gli altri casi AC-86 già eseguiti. Riproduzione effettiva, tracce remote, telemetria e configurazioni streaming reali restano collaudi separati.",
     "criteria": "Preflight dei contenuti inclusi, dipendenze e risorse."
   },
   {
@@ -1701,7 +1701,7 @@
     "manual": "Superata",
     "prs": "138;141;143;183;187;1138;1201;1476",
     "todo": "Nessuno per i sette criteri implementativi della baseline; il collaudo Joomla resta distinto.",
-    "tests": "Nessuna per AC-43 e parte didattica AC-79 nel perimetro 1.0.0.",
+    "tests": "criterion_07: #2021 — il preflight e la pubblicazione devono rifiutare una lezione obbligatoria il cui rilascio relativo cade dopo il termine assoluto; la sola negazione all’iscrizione non basta. Restano validi gli altri casi di sequenza e denominatore già eseguiti.",
     "criteria": "Sequenza e rilascio delle lezioni.  In modalità sequenziale sommare il precedente obbligatorio ai prerequisiti dichiarati, anche per le lezioni facoltative; una facoltativa non crea blocchi automatici per le lezioni successive; alla creazione proporre la precedente attività obbligatoria come prerequisito. L'autore conferma la catena e il sistema impedisce cicli. In modalità libera sono comunque possibili prerequisiti espliciti, segnalati nella scheda. Una lezione futura obbligatoria resta nel denominatore del progresso e non permette completamenti anticipati. Scadenze di corso e lezioni non possono rendere irraggiungibile un requisito: validazione bloccante prima della pubblicazione"
   },
   {
@@ -2482,7 +2482,7 @@
     "manual": "Parziale",
     "prs": "313;415;429;439;440;442;1293;1846;1868;1968",
     "todo": "Nessuno nel perimetro software; candidato da validare in CI.",
-    "tests": "Super User: anteprima per un destinatario senza indirizzo e coda vuota; docente pubblicato e assegnato con delega riceve 403 (#1790). Restano il caso positivo e il confronto con corso estraneo e revoca.",
+    "tests": "Il vecchio 403 di #1790 è risolto da #1846. Verbali del 17/18 dicembre: anteprima delegata solo nel corso assegnato, destinatari idonei senza indirizzi esposti, azione assente nel corso estraneo e dopo rimozione dell’assegnazione nella stessa sessione. Restano la verifica del servizio di invio autorizzato, le combinazioni ambientali non osservate e SMTP di prova; nessun invio o accodamento attestato.",
     "criteria": "ACL Joomla per amministratore o docente autorizzato al solo corso assegnato, filtro destinatari server-side e nessuna esposizione di altri corsi/indirizzi."
   },
   {

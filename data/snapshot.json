@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-18T15:13:58.300908+00:00",
+  "generatedAt": "2026-12-18T21:06:10.032460+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "8ab9cd1d6ec9c2de529cb31d40334d800c5dc5e7",
+  "sourceCommit": "7f52e620b980737794f43513c6538d38ac9afafe",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.91,
@@ -165,12 +165,572 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 0,
-    "issuesOpen": 24,
+    "prOpen": 1,
+    "issuesOpen": 41,
     "p0": 1,
-    "p1": 5
+    "p1": 18
   },
   "prs": [
+    {
+      "number": 2066,
+      "title": "docs(qa): registra installazione pulita e transizioni native",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2066",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-12-18T20:55:33Z",
+      "mergedAt": null,
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "244b18656819617e888c1bf279a7a05ee05e1aa7",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50386561873"
+      }
+    },
+    {
+      "number": 2065,
+      "title": "docs: reconcile full QA acceptance statuses to unblock dashboard",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2065",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-18T21:05:46Z",
+      "mergedAt": "2026-12-18T21:05:44Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "75f30841f0cd520555d0d324f0021b196c7b7aa7",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50386471122"
+      }
+    },
+    {
+      "number": 2064,
+      "title": "Registra collaudi serali su conservazione modelli e chiusura del clone",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2064",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-18T20:50:09Z",
+      "mergedAt": "2026-12-18T20:50:07Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "ebb282904e084b68f230e3caebf744e7f7615ce8",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50384093110"
+      }
+    },
+    {
+      "number": 2063,
+      "title": "Registra collaudi serali su quiz a scelta multipla e preassegnazione",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2063",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-18T20:40:42Z",
+      "mergedAt": "2026-12-18T20:40:39Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "9959ad8e219bfe85a3a51a7c59d23c82f804a96e",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50382533855"
+      }
+    },
+    {
+      "number": 2062,
+      "title": "Registra collaudi serali su area personale e reinstallazione popolata",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2062",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-18T20:31:15Z",
+      "mergedAt": "2026-12-18T20:31:13Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "f4c79bc90cb64691111b5bdf8682bb69c99be44b",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50380769143"
+      }
+    },
+    {
+      "number": 2061,
+      "title": "Registra collaudi serali su scadenza allegati e titoli delle viste",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2061",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-18T20:20:55Z",
+      "mergedAt": "2026-12-18T20:20:53Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "b0e1bcf185dd05c299748480b55238eecd75bf5e",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50378985098"
+      }
+    },
+    {
+      "number": 2060,
+      "title": "Registra collaudi serali su locandina video e campi docente",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2060",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-18T20:10:35Z",
+      "mergedAt": "2026-12-18T20:10:32Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "e96c80c48e873525d8b4fe60296e65bf4e89eb8a",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50377098948"
+      }
+    },
+    {
+      "number": 2057,
+      "title": "Registra collaudi serali su attestato storico e quiz sospeso",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2057",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-18T19:58:53Z",
+      "mergedAt": "2026-12-18T19:58:50Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "a9f5280579578dd9f1bd36443fbe4fc221845306",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50375129969"
+      }
+    },
+    {
+      "number": 2056,
+      "title": "Registra collaudi serali su log, catalogo, cache e logout",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2056",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-18T19:46:54Z",
+      "mergedAt": "2026-12-18T19:46:51Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "cafbd469d1e3241c47ac7dedf18ce191bc9c1db9",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50373178848"
+      }
+    },
+    {
+      "number": 2054,
+      "title": "Redazione video delegata, anteprima e rimozione di lezioni in bozza",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2054",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-18T19:33:29Z",
+      "mergedAt": "2026-12-18T19:33:26Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "08facb403e63813c165757aea59e32f1323ec86b",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50370396625"
+      }
+    },
+    {
+      "number": 2051,
+      "title": "Rilascio delle lezioni e filtri Tag nativi",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2051",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-18T19:20:38Z",
+      "mergedAt": "2026-12-18T19:20:35Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "b5ee1fe9d77114f3111474db835af2a40ff03f6f",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50368476002"
+      }
+    },
+    {
+      "number": 2049,
+      "title": "Revisioni dei materiali e pubblicazione concorrente",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2049",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-18T19:09:22Z",
+      "mergedAt": "2026-12-18T19:09:20Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "ba18808e3037849f8f71be128c17b079fe044e0d",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50366321901"
+      }
+    },
+    {
+      "number": 2047,
+      "title": "Delega amministrativa per categoria nei percorsi",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2047",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-18T18:58:38Z",
+      "mergedAt": "2026-12-18T18:58:35Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "c15dc2c20696752874f2e52ddafd915741986da7",
+      "ci": {
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "number": 2045,
+      "title": "Ammissioni, sola consultazione e termine di pubblicazione",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2045",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-18T18:48:50Z",
+      "mergedAt": "2026-12-18T18:48:48Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "3e65917a7c3c896577869efb755dac165f090e33",
+      "ci": {
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "number": 2044,
+      "title": "Lezione documento, anteprima a finestra e filtri del registro",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2044",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-18T18:39:06Z",
+      "mergedAt": "2026-12-18T18:39:03Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "557d52817b2981897d1d298042460fb6f4ad4be1",
+      "ci": {
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "number": 2042,
+      "title": "Revoca dell’accesso durante una prova e ripresa dopo migrazione",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2042",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-18T18:25:58Z",
+      "mergedAt": "2026-12-18T18:25:56Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "cf51c23dbb753479a3c623799c9b652ac1053d89",
+      "ci": {
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "number": 2041,
+      "title": "docs(qa): registra docente Joomla e changelog su staging HTTPS",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2041",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-18T18:13:12Z",
+      "mergedAt": "2026-12-18T18:13:10Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "0f4332ec6486bbbe9761e241a35cfb15804d92f7",
+      "ci": {
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "number": 2040,
+      "title": "docs(qa): registra Vimeo, YouTube e recupero PDF limitato",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2040",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-18T18:04:08Z",
+      "mergedAt": "2026-12-18T18:04:05Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "8d2ef64134d502931372bfd00c4f346087f19cbe",
+      "ci": {
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "number": 2039,
+      "title": "docs(qa): registra localizzazione Joomla e scadenza quiz da Scheduler",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2039",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-18T17:52:54Z",
+      "mergedAt": "2026-12-18T17:52:52Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "7ce0e7b787e8dbcb1145f0bdcd484dc5c251a560",
+      "ci": {
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "number": 2037,
+      "title": "docs(qa): registra audio, attestato PDF e quiz ponderato",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2037",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-18T17:41:30Z",
+      "mergedAt": "2026-12-18T17:41:27Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "a41c86e94653a237d2917dccb98f30f362b39b10",
+      "ci": {
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "number": 2036,
+      "title": "docs(qa): registra campi lezione, percorsi e reindicizzazione Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2036",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-18T17:32:11Z",
+      "mergedAt": "2026-12-18T17:32:09Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "a1c5218292bf8a027bc387c7238d18fc63bd2262",
+      "ci": {
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "number": 2033,
+      "title": "docs(qa): registra progressi concorrenti e confronto tra template Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2033",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-18T17:18:21Z",
+      "mergedAt": "2026-12-18T17:18:19Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "a0d2816617d6a1cdb03b737b804ba11f1310d184",
+      "ci": {
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "number": 2032,
+      "title": "Registra gli esiti finali e la chiusura del collaudo Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2032",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-18T16:49:36Z",
+      "mergedAt": "2026-12-18T16:49:34Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "e5914fc029ae6025994eff375c7823eff4ed4753",
+      "ci": {
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "number": 2031,
+      "title": "Registra collaudi su materiali, metadati e chiusure",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2031",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-18T16:29:22Z",
+      "mergedAt": "2026-12-18T16:29:20Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "52fabb70a37cce6b2b705dda4b6d8d10047a3746",
+      "ci": {
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "number": 2028,
+      "title": "Riconcilia accettazione editor e registra verifiche native",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2028",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-18T16:13:16Z",
+      "mergedAt": "2026-12-18T16:13:13Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "f3c6e9c9ba746e53a7a16ef53bc96713a03ec067",
+      "ci": {
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "number": 2026,
+      "title": "Registra collaudi su lingua frontend e autore delegato",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2026",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-18T16:00:37Z",
+      "mergedAt": "2026-12-18T16:00:34Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "f87b0107b8e62bd186e8254aa7c3c8ba25c20483",
+      "ci": {
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "number": 2025,
+      "title": "Registra collaudi su consultazione, MFA e revoca",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2025",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-18T15:45:41Z",
+      "mergedAt": "2026-12-18T15:45:38Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "d328f40b28918022f812cb8fe7ffd38482dd4ae4",
+      "ci": {
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "number": 2023,
+      "title": "Riconcilia accettazione delle guardie di pubblicazione",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2023",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-18T15:32:31Z",
+      "mergedAt": "2026-12-18T15:32:29Z",
+      "labels": [
+        "documentation",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "39ebd982847fe1607d059c7bede3a7e450ac34ae",
+      "ci": {
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
     {
       "number": 2019,
       "title": "Registra collaudi su copertina, banca domande e anteprima",
@@ -186,9 +746,9 @@
       "milestone": "1.0.0",
       "headSha": "ffe5032bd7f9bfb43d3977edf58a10767a5d380d",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50322640418"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -206,9 +766,9 @@
       "milestone": "1.0.0",
       "headSha": "44db0c023d0aa18ceb69cbe9b71b8f0a3f67c547",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50320430779"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -226,9 +786,9 @@
       "milestone": "1.0.0",
       "headSha": "f5067d2286cacb6cd81e9ca5eb07b9f036bce8d0",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50318114574"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -246,9 +806,9 @@
       "milestone": "1.0.0",
       "headSha": "fc9471ab7d6e732ad3f428148443360346a97792",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50315976157"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -266,9 +826,9 @@
       "milestone": "1.0.0",
       "headSha": "197b9419797fb1688abe84f7547775f5fb5041da",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50313866409"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -286,9 +846,9 @@
       "milestone": "1.0.0",
       "headSha": "dd33b6401fcd1682693fd80caba02647ebb0d6f6",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50311739985"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -306,9 +866,9 @@
       "milestone": "1.0.0",
       "headSha": "e8a6ec6186aabe358aba8a0263e0f59466b94eed",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50309472026"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -326,9 +886,9 @@
       "milestone": "1.0.0",
       "headSha": "4459aac8d0a0b4c2b64cf00664d245648d87b82f",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50307455020"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -346,9 +906,9 @@
       "milestone": "1.0.0",
       "headSha": "611085562c8f5e97c8bf602728d795879fce146a",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50305410100"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -366,9 +926,9 @@
       "milestone": "1.0.0",
       "headSha": "3f2fd08f252e546f5764c50568894b8970cac0d2",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50303401757"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -386,9 +946,9 @@
       "milestone": "1.0.0",
       "headSha": "8f04b9af5cb9f77b92ed581306739e03dd3be810",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50301347789"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -406,9 +966,9 @@
       "milestone": "1.0.0",
       "headSha": "ec0c378241e0258384053681d22f23f67872ae57",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50299401636"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1218,572 +1778,44 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1944,
-      "title": "Registra il collaudo 9K di dashboard, docente e finestre",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1944",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-17T23:10:44Z",
-      "mergedAt": "2026-12-17T23:10:41Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "5fba7d95720409701937d9cb7dcd10bbd1edfde2",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1942,
-      "title": "Registra il collaudo 9K di moduli, lingua, attestati e menu",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1942",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-17T23:01:07Z",
-      "mergedAt": "2026-12-17T23:01:04Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "e55aa23abe845b543f7b77c45fa489b5109e139b",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1939,
-      "title": "Registra il collaudo 9K di fallback nativo, audit e storico",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1939",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-17T22:51:56Z",
-      "mergedAt": "2026-12-17T22:51:53Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "7e0eefda91128be03ec2023ea5e4e78bce67e425",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1938,
-      "title": "Registra il collaudo 9K di logout, pulizia, migrazione e calendario",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1938",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-17T22:42:26Z",
-      "mergedAt": "2026-12-17T22:42:24Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "327e4bc76ecf7cc4543b5d83312b70b431d81eee",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1935,
-      "title": "Registra il collaudo 9K di ACL corsi e check-in docenti",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1935",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-17T22:33:12Z",
-      "mergedAt": "2026-12-17T22:33:10Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "6166f3d4ebc098187577178806f271c7c74b12e5",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1932,
-      "title": "Registra il collaudo 9K di ammissioni, diagnostica ed editor",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1932",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-17T22:23:01Z",
-      "mergedAt": "2026-12-17T22:22:58Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "213e7501a52e598869a88311dfee004c370eaf13",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1931,
-      "title": "Registra il collaudo 9K di materiali, revisione e anteprima",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1931",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-17T22:04:58Z",
-      "mergedAt": "2026-12-17T22:04:55Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "d741beaf39c16d9ad482aee5c8af92fcdfefa37f",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1929,
-      "title": "Registra il collaudo 9K di percorsi, docente, opzioni e template email",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1929",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-17T21:55:56Z",
-      "mergedAt": "2026-12-17T21:55:54Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "9b41bd811be574e022c306b5cdbb74da7301d5f8",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1926,
-      "title": "Registra il collaudo 9K di quiz, permessi, attestato e template",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1926",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-17T21:45:30Z",
-      "mergedAt": "2026-12-17T21:45:28Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "5ed827115055a79a7026153b2d8133ea6e1a7803",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1922,
-      "title": "Registra il collaudo 9K di accessi, materiali e lingua italiana",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1922",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-17T21:36:01Z",
-      "mergedAt": "2026-12-17T21:35:59Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "f9cc763a6937a9c1f9d2223592b569ed3b1c8346",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1919,
-      "title": "Registra il collaudo 9K di progressi e materiali versionati",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1919",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-17T21:15:34Z",
-      "mergedAt": "2026-12-17T21:15:32Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "147aa06831df112aa831852f0f2fbaa4d3b65615",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1916,
-      "title": "Registra il collaudo 9K di installazione, Scheduler e Mail Templates",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1916",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-17T21:05:36Z",
-      "mergedAt": "2026-12-17T21:05:34Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "fa4f85a75bfd51b9025e718f80420d3bd0ba9a1d",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1914,
-      "title": "Registra collaudi su quiz, contatti e consultazione",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1914",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-17T20:17:53Z",
-      "mergedAt": "2026-12-17T20:17:52Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "c70589653324a763ed48d00889e95856fd0dfae8",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1912,
-      "title": "Registra collaudi su reinstallazione, quarantena e storico",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1912",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-17T20:06:57Z",
-      "mergedAt": "2026-12-17T20:06:55Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "f1c91ce49390468fc203b78550c1ce7ac6cf5fc4",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1911,
-      "title": "Registra collaudi su quiz, conservazione e anteprima",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1911",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-17T19:57:36Z",
-      "mergedAt": "2026-12-17T19:57:34Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "38b803f6da47ec43c994336f38a11bdcfb9f362e",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1908,
-      "title": "Registra collaudi su campi, iscrizioni, calendario e audio",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1908",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-17T19:49:13Z",
-      "mergedAt": "2026-12-17T19:49:10Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "ce30a1b7ecfb13e30999ec4819fef4d3b297e7e9",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1904,
-      "title": "Registra collaudi su materiali, Privacy e attestati",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1904",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-17T19:38:25Z",
-      "mergedAt": "2026-12-17T19:38:21Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "b52bbd9ca8c8ea2bbf14655f498a16a966ab10d1",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1901,
-      "title": "Registra collaudi su PDF storico, Scheduler e batch nativi",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1901",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-17T19:20:52Z",
-      "mergedAt": "2026-12-17T19:20:49Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "1a042e03dd8f277aa7c342754e43e3e2dd7aed2b",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1900,
-      "title": "Registra collaudi su Vimeo, consultazione e quiz a tempo",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1900",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-17T19:10:27Z",
-      "mergedAt": "2026-12-17T19:10:25Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "ada910d8167ff0f915ea9850bf1836d65d764f14",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1897,
-      "title": "Registra collaudi su recapiti, banca, iscritti e template",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1897",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-17T18:59:03Z",
-      "mergedAt": "2026-12-17T18:59:01Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "7e1db8d4cc7e9671b73a839e5016e70d1db7ee12",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1894,
-      "title": "Registra collaudi AUT-01 e perdita delle modifiche non salvate",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1894",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-17T18:49:40Z",
-      "mergedAt": "2026-12-17T18:49:38Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "58e26643cb7181cc060eaccf45226064d0323b0c",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1892,
-      "title": "Registra collaudi su elenco Docenti, riordino e copie di corso",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1892",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-17T18:33:02Z",
-      "mergedAt": "2026-12-17T18:33:00Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "e81d2025cbeb01a2df963cedcc48841868158f65",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1891,
-      "title": "Registra collaudi su iscrizioni, layout e riordino nativo",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1891",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-17T18:23:04Z",
-      "mergedAt": "2026-12-17T18:23:01Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "b37613a65dcee2bb19ab2ad665b69f393c35c90c",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1890,
-      "title": "Registra collaudi su materiali collegati, ruoli e calendario",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1890",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-17T18:09:23Z",
-      "mergedAt": "2026-12-17T18:09:21Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "ec23ee7cbea88f32360872c3ac7dcd232707a29b",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1887,
-      "title": "Registra collaudi su profilo docente, YouTube, MFA e materiali",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1887",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-17T17:53:18Z",
-      "mergedAt": "2026-12-17T17:53:15Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "b1ab817a53e36111a4e3f9c3e4e27661796d8f48",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1885,
-      "title": "Registra collaudi Joomla su Scheduler, materiali e percorsi",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1885",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-17T17:41:54Z",
-      "mergedAt": "2026-12-17T17:41:52Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "841e01ded8e00c344780ff8ee6612c303ff8ad9a",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1882,
-      "title": "Registra collaudi Joomla su campi bilingui, quiz e materiali",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1882",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-17T17:29:02Z",
-      "mergedAt": "2026-12-17T17:28:59Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "e23fbc0001f94d6f47a79549cf73b27814d07b05",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
     {
-      "number": 2021,
-      "title": "Pubblicazione di un aggiornamento: una lezione richiesta chiusa prima dello sblocco passa il controllo e blocca le iscrizioni",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2021",
-      "priority": "P1",
+      "number": 2052,
+      "title": "Anteprima editoriale: il redattore delegato può aprire il programma ma i link alle lezioni danno 403",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2052",
+      "priority": "P2",
       "labels": [
         "bug",
-        "P1"
+        "P2"
       ],
-      "updated": "2026-12-18T15:13:14Z",
-      "milestone": null
+      "updated": "2026-12-18T21:02:04Z",
+      "milestone": "1.0.0"
     },
     {
-      "number": 2020,
-      "title": "Programma sequenziale: la pubblicazione accetta un corso senza tappe iniziali fruibili",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2020",
-      "priority": "P1",
+      "number": 2059,
+      "title": "Aula: la locandina video riserva un riquadro vuoto quando la consegna PHP dei materiali è disattivata",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2059",
+      "priority": "P2",
       "labels": [
         "bug",
-        "P1"
+        "P2"
       ],
-      "updated": "2026-12-18T15:07:25Z",
-      "milestone": null
+      "updated": "2026-12-18T20:14:44Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 2058,
+      "title": "Programma: il controllo preliminare non segnala che «Blocked» impedisce di pubblicare un video esterno",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2058",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-18T20:14:43Z",
+      "milestone": "1.0.0"
     },
     {
       "number": 2016,
@@ -1794,98 +1826,20 @@
         "bug",
         "P2"
       ],
-      "updated": "2026-12-18T14:57:45Z",
-      "milestone": null
+      "updated": "2026-12-18T20:12:14Z",
+      "milestone": "1.0.0"
     },
     {
-      "number": 2014,
-      "title": "Il salvataggio del profilo docente dal sito rimuove i tag Joomla assegnati in amministrazione",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2014",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-18T14:26:09Z",
-      "milestone": null
-    },
-    {
-      "number": 2012,
-      "title": "Editor quiz: il messaggio sulle date invertite cita finestre di pubblicazione estranee",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2012",
+      "number": 2030,
+      "title": "Voce Catalogo corsi: «Page Heading» sovrascrive «Browser Page Title»",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2030",
       "priority": "P2",
       "labels": [
         "bug",
         "P2"
       ],
-      "updated": "2026-12-18T14:15:43Z",
-      "milestone": null
-    },
-    {
-      "number": 1995,
-      "title": "Teacher profile still renders a custom field set to Do not automatically display",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1995",
-      "priority": "Non assegnata",
-      "labels": [],
-      "updated": "2026-12-18T14:03:02Z",
-      "milestone": null
-    },
-    {
-      "number": 2007,
-      "title": "Recupero attestati: con zero documenti la conferma attiva mostra un falso conflitto",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2007",
-      "priority": "Non assegnata",
-      "labels": [],
-      "updated": "2026-12-18T13:25:36Z",
-      "milestone": null
-    },
-    {
-      "number": 2004,
-      "title": "I miei corsi: le schede di due edizioni dello stesso corso non sono distinguibili",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2004",
-      "priority": "Non assegnata",
-      "labels": [],
-      "updated": "2026-12-18T13:01:27Z",
-      "milestone": null
-    },
-    {
-      "number": 2003,
-      "title": "Dipendenze categorie: «Save» indica un salvataggio ma apre solo l’anteprima",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2003",
-      "priority": "Non assegnata",
-      "labels": [],
-      "updated": "2026-12-18T12:59:40Z",
-      "milestone": null
-    },
-    {
-      "number": 2001,
-      "title": "Voce Corsi di un docente: Browser Page Title e Page Heading salvati ma ignorati",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2001",
-      "priority": "Non assegnata",
-      "labels": [],
-      "updated": "2026-12-18T12:21:57Z",
-      "milestone": null
-    },
-    {
-      "number": 1999,
-      "title": "Editor corso: dopo un conflitto fra schede «Reload before saving» non mostra la revisione salvata",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1999",
-      "priority": "Non assegnata",
-      "labels": [],
-      "updated": "2026-12-18T12:06:52Z",
-      "milestone": null
-    },
-    {
-      "number": 1993,
-      "title": "Dipendenze categorie: una collisione di alias mostra l’errore del database",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1993",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-18T11:08:24Z",
-      "milestone": null
+      "updated": "2026-12-18T20:10:28Z",
+      "milestone": "1.0.0"
     },
     {
       "number": 1990,
@@ -1896,82 +1850,379 @@
         "bug",
         "P2"
       ],
-      "updated": "2026-12-18T10:49:32Z",
-      "milestone": null
+      "updated": "2026-12-18T20:07:59Z",
+      "milestone": "1.0.0"
     },
     {
       "number": 1986,
       "title": "I miei corsi: il logout nativo torna alla pagina protetta e mostra 401",
       "url": "https://github.com/jeckodevelopment/jd_learn/issues/1986",
-      "priority": "Non assegnata",
-      "labels": [],
-      "updated": "2026-12-18T10:26:41Z",
-      "milestone": null
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-18T19:36:06Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 1995,
+      "title": "Teacher profile still renders a custom field set to Do not automatically display",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1995",
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-18T19:28:55Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 1993,
+      "title": "Dipendenze categorie: una collisione di alias mostra l’errore del database",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1993",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-18T19:28:55Z",
+      "milestone": "1.0.0"
     },
     {
       "number": 1987,
       "title": "Calendario: l’avviso sul cambio dell’ora rimanda a UTC, ma il selettore non offre UTC",
       "url": "https://github.com/jeckodevelopment/jd_learn/issues/1987",
-      "priority": "Non assegnata",
-      "labels": [],
-      "updated": "2026-12-18T10:21:34Z",
-      "milestone": null
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-18T19:28:54Z",
+      "milestone": "1.0.0"
     },
     {
       "number": 1985,
       "title": "Migrazione: un’iscrizione appena creata mostra «Completed (legacy status)»",
       "url": "https://github.com/jeckodevelopment/jd_learn/issues/1985",
-      "priority": "Non assegnata",
-      "labels": [],
-      "updated": "2026-12-18T10:15:00Z",
-      "milestone": null
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-18T19:28:53Z",
+      "milestone": "1.0.0"
     },
     {
       "number": 1983,
       "title": "Scheda percorso: un corso con una sola lezione mostra «1 lessons»",
       "url": "https://github.com/jeckodevelopment/jd_learn/issues/1983",
-      "priority": "Non assegnata",
-      "labels": [],
-      "updated": "2026-12-18T10:13:17Z",
-      "milestone": null
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-18T19:28:52Z",
+      "milestone": "1.0.0"
     },
     {
       "number": 1980,
       "title": "Banca domande: si può pubblicare una domanda multipla senza opzioni errate",
       "url": "https://github.com/jeckodevelopment/jd_learn/issues/1980",
-      "priority": "Non assegnata",
-      "labels": [],
-      "updated": "2026-12-18T09:33:11Z",
-      "milestone": null
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-18T19:28:52Z",
+      "milestone": "1.0.0"
     },
     {
       "number": 1979,
       "title": "Banca domande: salvare un vero/falso con tre opzioni apre una pagina Joomla 422",
       "url": "https://github.com/jeckodevelopment/jd_learn/issues/1979",
-      "priority": "Non assegnata",
-      "labels": [],
-      "updated": "2026-12-18T09:31:58Z",
-      "milestone": null
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-18T19:28:52Z",
+      "milestone": "1.0.0"
     },
     {
       "number": 1978,
       "title": "Editor quiz: un nuovo quiz Practice conserva Required lesson = Yes",
       "url": "https://github.com/jeckodevelopment/jd_learn/issues/1978",
-      "priority": "Non assegnata",
-      "labels": [],
-      "updated": "2026-12-18T09:23:40Z",
-      "milestone": null
-    },
-    {
-      "number": 1898,
-      "title": "Collaudo Vimeo: metadati disponibili, ma la riproduzione non parte nell’aula di prova",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1898",
-      "priority": "P0",
+      "priority": "P1",
       "labels": [
         "bug",
-        "P0"
+        "P1"
       ],
-      "updated": "2026-12-18T09:19:00Z",
+      "updated": "2026-12-18T19:28:51Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 2007,
+      "title": "Recupero attestati: con zero documenti la conferma attiva mostra un falso conflitto",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2007",
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-18T19:27:05Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 2004,
+      "title": "I miei corsi: le schede di due edizioni dello stesso corso non sono distinguibili",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2004",
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-18T19:27:04Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 2003,
+      "title": "Dipendenze categorie: «Save» indica un salvataggio ma apre solo l’anteprima",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2003",
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-18T19:27:03Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 2001,
+      "title": "Voce Corsi di un docente: Browser Page Title e Page Heading salvati ma ignorati",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2001",
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-18T19:27:02Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 1999,
+      "title": "Editor corso: dopo un conflitto fra schede «Reload before saving» non mostra la revisione salvata",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1999",
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-18T19:27:01Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 2029,
+      "title": "Materiali: dopo aver reso obbligatoria la scansione, un file non scansionato appare «Ready» e offre un download che fallisce",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2029",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-18T19:26:17Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 2027,
+      "title": "Programma: «Back to course» scarta senza avviso le modifiche della lezione",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2027",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-18T19:26:17Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 2024,
+      "title": "Sola consultazione: «My courses» mostra insieme «In progress» e «Progress not applicable»",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2024",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-18T19:26:16Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 2022,
+      "title": "Migrazione dell’iscrizione: «Refresh preview» cancella la motivazione già scritta",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2022",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-18T19:26:16Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 2021,
+      "title": "Pubblicazione di un aggiornamento: una lezione richiesta chiusa prima dello sblocco passa il controllo e blocca le iscrizioni",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2021",
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-18T19:26:15Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 2020,
+      "title": "Programma sequenziale: la pubblicazione accetta un corso senza tappe iniziali fruibili",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2020",
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-18T19:26:15Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 2014,
+      "title": "Il salvataggio del profilo docente dal sito rimuove i tag Joomla assegnati in amministrazione",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2014",
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-18T19:26:14Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 2012,
+      "title": "Editor quiz: il messaggio sulle date invertite cita finestre di pubblicazione estranee",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2012",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-18T19:26:14Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 2055,
+      "title": "Registro azioni Joomla: i nomi dei plugin video appaiono come chiavi di lingua",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2055",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-18T19:25:59Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 2053,
+      "title": "Programma: impossibile eliminare una lezione di bozza che dipende da un’altra, anche se nessuno dipende da lei",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2053",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-18T19:25:59Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 2050,
+      "title": "Catalogo: ritirando un tag, il filtro salvato mostra «All tags» e «No published courses» insieme",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2050",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-18T19:25:59Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 2048,
+      "title": "Revisione del programma: la sostituzione di un file mostra lo stesso materiale come aggiunto e rimosso",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2048",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-18T19:25:58Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 2046,
+      "title": "Elenco percorsi: lucchetto anche con cambio di stato consentito nella categoria delegata",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2046",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-18T19:25:58Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 2043,
+      "title": "Scheda corso: il pannello dichiara che si può accedere anche dopo una richiesta rifiutata",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2043",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-18T19:25:58Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 2038,
+      "title": "Aula in italiano: «Inizia il quiz» resta visibile dopo il superamento e l’esaurimento dei tentativi",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2038",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-18T19:25:57Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 2035,
+      "title": "Percorsi: aggiungendo due volte lo stesso corso l’errore non indica il duplicato",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2035",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-18T19:25:57Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 2034,
+      "title": "Programma: riaprendo un campo Testo di una lezione si vedono le entità HTML",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2034",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-18T19:25:57Z",
       "milestone": "1.0.0"
     },
     {
@@ -1983,7 +2234,30 @@
         "bug",
         "P1"
       ],
-      "updated": "2026-12-18T08:45:37Z",
+      "updated": "2026-12-18T18:38:59Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 1575,
+      "title": "Collaudo 1.0.0: verificare feed e changelog nel gestore aggiornamenti Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1575",
+      "priority": "P2",
+      "labels": [
+        "P2"
+      ],
+      "updated": "2026-12-18T18:04:16Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 1898,
+      "title": "Collaudo Vimeo: metadati disponibili, ma la riproduzione non parte nell’aula di prova",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1898",
+      "priority": "P0",
+      "labels": [
+        "bug",
+        "P0"
+      ],
+      "updated": "2026-12-18T17:47:30Z",
       "milestone": "1.0.0"
     },
     {
@@ -1996,17 +2270,6 @@
         "P1"
       ],
       "updated": "2026-12-17T22:36:23Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1575,
-      "title": "Collaudo 1.0.0: verificare feed e changelog nel gestore aggiornamenti Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1575",
-      "priority": "P2",
-      "labels": [
-        "P2"
-      ],
-      "updated": "2026-12-17T20:45:28Z",
       "milestone": "1.0.0"
     }
   ],
@@ -23236,13 +23499,2042 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_COVER_AND_SOCIAL_METADATA.md#compositore-destinatari-e-nuova-anteprima-senza-invio",
         "evidence_note": "Docente con capacità e corso assegnato; revoca destinatario ricalcola e conserva bozza, niente queue/Send. Outbox 19 righe invariate e zero tentativi. #1866."
+      },
+      {
+        "id": "QA-07469-DEC18-NATIVE-REQUIRED-PASSWORD-RESET",
+        "requirement_ids": [
+          "CORE-02"
+        ],
+        "title": "Reset obbligatorio tramite com_users",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_REQUIRED_PASSWORD_RESET.md#reset-obbligatorio-e-conservazione-delle-iscrizioni",
+        "evidence_note": "Nessun Resume prima del reset; successivi login e area personale conservano 20%/0%. Nessuna mail, MFA o IdP."
+      },
+      {
+        "id": "QA-07469-DEC18-SEQUENTIAL-DAY0-BLOCKED-START-REGRESSION",
+        "requirement_ids": [
+          "AUT-03"
+        ],
+        "title": "Prima lezione giorno 0 nominale non fruibile all’avvio",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_REQUIRED_PASSWORD_RESET.md#avvio-sequenziale-e-guardia-di-pubblicazione",
+        "evidence_note": "V1 pubblicata con solo D a giorno 0 ma bloccata dalla sequenza; nuovo discente 0% senza Mark o lezione disponibile. #2020."
+      },
+      {
+        "id": "QA-07469-DEC18-SEQUENTIAL-NATIVE-PREREQ-AND-DENOMINATOR",
+        "requirement_ids": [
+          "EDGE-03",
+          "STU-04"
+        ],
+        "title": "Attività future nel denominatore e sequenza rispettata",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_REQUIRED_PASSWORD_RESET.md#avvio-sequenziale-e-guardia-di-pubblicazione",
+        "evidence_note": "V2 con prima attività disponibile: Mark da tastiera porta a 33%; B futura, C/D vincolate. V1 precedente resta 0%."
+      },
+      {
+        "id": "QA-07469-DEC18-PUBLICATION-UNREACHABLE-REQUIRED-LESSON",
+        "requirement_ids": [
+          "EDGE-03"
+        ],
+        "title": "Guardia assente per lezione obbligatoria irraggiungibile",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_REQUIRED_PASSWORD_RESET.md#finestra-conclusa-prima-del-rilascio-obbligatorio",
+        "evidence_note": "V3 pubblicata nonostante B giorno 1 e fine assoluta antecedente; iscrizione normale rifiutata 409 e nessuna nuova assegnazione. #2021."
+      },
+      {
+        "id": "QA-07469-DEC18-NATIVE-MIGRATION-ONE-TEXT-COMPLETION",
+        "requirement_ids": [
+          "AUT-04",
+          "SCR-15"
+        ],
+        "title": "Migrazione deliberata di un completamento testuale",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_REQUIRED_PASSWORD_RESET.md#migrazione-esplicita-di-un-completamento-testuale",
+        "evidence_note": "Una V10 Active 20% con solo testo mappato; V1 Migrated 100% e data originaria invariati, audio/Vimeo non accreditati."
+      },
+      {
+        "id": "QA-07469-DEC18-NATIVE-ISSUED-CERTIFICATE-NAME-SNAPSHOT",
+        "requirement_ids": [
+          "CORE-02",
+          "CERT-08"
+        ],
+        "title": "Nome Joomla attuale distinto dallo snapshot emesso",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_REQUIRED_PASSWORD_RESET.md#nome-joomla-corrente-e-snapshot-attestato",
+        "evidence_note": "Attestato mantiene nome originario/codice/data, PDF byte-identico; lista dei corsi non attestati mostra nome corrente. Ripristinato il Name."
+      },
+      {
+        "id": "QA-07469-DEC18-SEQUENTIAL-ABSOLUTE-WINDOW-POSITIVE",
+        "requirement_ids": [
+          "EDGE-03",
+          "STU-04"
+        ],
+        "title": "Rilascio assoluto e avanzamento sequenziale positivo",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_REQUIRED_PASSWORD_RESET.md#finestra-conclusa-prima-del-rilascio-obbligatorio",
+        "evidence_note": "V4: 33% prima di B, B apre all’orario senza nuovo credito; Mark B 66%, D 100% con C facoltativa non iniziata. V1/V2 invariate."
+      },
+      {
+        "id": "QA-07469-DEC18-NATIVE-CONSULTATION-FIRST-PUBLICATION",
+        "requirement_ids": [
+          "AUT-03"
+        ],
+        "title": "Prima pubblicazione Consultation only",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_FIRST_CONSULTATION.md#consultation-only-alla-prima-versione",
+        "evidence_note": "V1 realmente pubblicata con due testi facoltativi non vuoti e senza prerequisiti; consultazione senza accredito/attestato. #1763 non chiusa."
+      },
+      {
+        "id": "QA-07469-DEC18-NATIVE-CONSULTATION-IN-PROGRESS-LABEL",
+        "requirement_ids": [
+          "CORE-20"
+        ],
+        "title": "Etichetta In progress mischiata a stato non applicabile",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_FIRST_CONSULTATION.md#stato-in-progress-in-consultazione",
+        "evidence_note": "Solo presentazione UI: In progress accanto a Progress not applicable; nessuna percentuale o attestato nuovo. #2024."
+      },
+      {
+        "id": "QA-07469-DEC18-NATIVE-JOOMLA-MFA-COURSE-HISTORY",
+        "requirement_ids": [
+          "CORE-02"
+        ],
+        "title": "Secondo fattore Joomla e ripresa della propria edizione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_FIRST_CONSULTATION.md#secondo-fattore-joomla-e-iscrizione-storica",
+        "evidence_note": "My courses rimane su gate TOTP fino al codice valido; dopo, Resume apre E12 V5 25% senza modifica. Fattore rimosso."
+      },
+      {
+        "id": "QA-07469-DEC18-NATIVE-VIMEO-REVOKE-WHILE-CLASSROOM-OPEN",
+        "requirement_ids": [
+          "ISC-07",
+          "PVD-03"
+        ],
+        "title": "Sospensione con pagina Vimeo aperta",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_FIRST_CONSULTATION.md#revoca-di-iscrizione-con-vimeo-già-aperto",
+        "evidence_note": "Anteprima stale non muta; dopo conferma sospensione l’aggiornamento nativo rimuove player senza nuovo credito. Riattivazione conserva 40% ed E13."
+      },
+      {
+        "id": "QA-07469-DEC18-NATIVE-VIMEO-TWO-VERSIONS-SAME-ACCOUNT",
+        "requirement_ids": [
+          "VID-08"
+        ],
+        "title": "Due sorgenti e versioni in schede dello stesso account",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_FIRST_CONSULTATION.md#due-sorgenti-in-due-schede-dello-stesso-discente",
+        "evidence_note": "Una nuova V11 resta 0%, riprende a 9–10 s; V10 resta a circa 4 s/40%, attività distinte. Stessa sessione, non MP4."
+      },
+      {
+        "id": "QA-07469-DEC18-NATIVE-LEARNER-FRONTEND-LOCALE-IT-EN",
+        "requirement_ids": [
+          "CORE-06",
+          "CORE-02",
+          "AUT-05"
+        ],
+        "title": "Preferenza Joomla frontend IT e ritorno EN",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_LEARNER_FRONTEND_LOCALE.md#italiano-e-inglese-nello-stesso-account",
+        "evidence_note": "Lingua account IT e poi default EN verificata con nuovo login, quattro aree senza chiavi raw e progressi preservati. Non traduzione dei corsi."
+      },
+      {
+        "id": "QA-07469-DEC18-IT-CONSULTATION-IN-PROGRESS-LABEL",
+        "requirement_ids": [
+          "CORE-20"
+        ],
+        "title": "Ricollaudo italiano dello stato di consultazione",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_LEARNER_FRONTEND_LOCALE.md#etichette-della-consultazione-in-italiano",
+        "evidence_note": "In corso, Progresso non previsto e Riprendi coesistono senza barra o nuovo credito. #2024."
+      },
+      {
+        "id": "QA-07469-DEC18-NATIVE-DELEGATED-AUTHOR-EDIT-NO-PUBLISH",
+        "requirement_ids": [
+          "CORE-04",
+          "ACL-DET-01"
+        ],
+        "title": "Autore delegato salva solo la bozza, senza pubblicare",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_LEARNER_FRONTEND_LOCALE.md#autore-delegato-senza-pubblicazione-o-configurazione",
+        "evidence_note": "Edit consentito, stato e transizione negati; V2 salva e ripristina testo lasciando V1 pubblicata, no azioni Publish."
+      },
+      {
+        "id": "QA-07469-DEC18-NATIVE-DELEGATED-AUTHOR-OPTIONS-DENIED",
+        "requirement_ids": [
+          "ACL-DET-02"
+        ],
+        "title": "Autore delegato senza opzioni componente o provider",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_LEARNER_FRONTEND_LOCALE.md#autore-delegato-senza-pubblicazione-o-configurazione",
+        "evidence_note": "Editor normale senza credenziali; Options e plugin editor rifiutano l’utente ordinario. Nessuna deduzione su log o ciclo segreti."
+      },
+      {
+        "id": "QA-07469-DEC18-NATIVE-BULK-PDF-STALE-DOUBLE-CONFIRM",
+        "requirement_ids": [
+          "PERF-08",
+          "CORE-19",
+          "CERT-08",
+          "HTTP-04"
+        ],
+        "title": "Due conferme PDF concorrenti, un solo job",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_PDF_DUPLICATE_AND_ASSETS.md#due-conferme-normali-un-solo-job",
+        "evidence_note": "A accoda, B già aperta rifiuta duplicato, batch max-1 0→1/2→2/2; entrambi i PDF già emessi restano identici."
+      },
+      {
+        "id": "QA-07469-DEC18-NATIVE-FRONTEND-LOCAL-ASSETS-12-SURFACES",
+        "requirement_ids": [
+          "PERF-09",
+          "CORE-21"
+        ],
+        "title": "Asset locali e versionati in dodici viste",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_PDF_DUPLICATE_AND_ASSETS.md#asset-locali-nel-campione-cassiopeia",
+        "evidence_note": "Dodici viste DOM verificate, asset locali versionati, zero ID duplicati/iframe con Blocked; Joomla Home/Finder senza asset JD Learn."
+      },
+      {
+        "id": "QA-07469-DEC18-NATIVE-DRAFT-TOOLBAR-UNSAVED-LOSS",
+        "requirement_ids": [
+          "AUT-01",
+          "SCR-13",
+          "CORE-20"
+        ],
+        "title": "Back to course e Teaching rules perdono input non salvato",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_PDF_DUPLICATE_AND_ASSETS.md#dati-non-salvati-persi-dai-comandi-della-toolbar",
+        "evidence_note": "Controllo A→B mostra conferma e conserva l’input annullando; Back to course da mouse/tastiera e Teaching rules escono senza avviso e perdono corpo/titolo. Nessuna scrittura persistita. #2027."
+      },
+      {
+        "id": "QA-07469-DEC18-NATIVE-PREASSIGNMENT-WITHOUT-LEARNING-ACCESS",
+        "requirement_ids": [
+          "ISC-01",
+          "ISC-06",
+          "CORE-03",
+          "ISC-07"
+        ],
+        "title": "Preiscrizione distinta dal livello di accesso Joomla",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_PDF_DUPLICATE_AND_ASSETS.md#preiscrizione-senza-livello-di-accesso-e-ripristino-nativo",
+        "evidence_note": "Senza flag nessuna nuova assegnazione; flag crea una sola E22 chiusa fino al gruppo nativo, revoca 403 e ripristino della stessa E22."
+      },
+      {
+        "id": "QA-07469-DEC18-NATIVE-CONSULTATION-GUARDS-OPTIONAL-VIDEO",
+        "requirement_ids": [
+          "AUT-03",
+          "EDGE-02"
+        ],
+        "title": "Guardie nativa consultazione e video facoltativo senza credito",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_PDF_DUPLICATE_AND_ASSETS.md#regole-consultazione-e-video-senza-durata-verificata",
+        "evidence_note": "Required/prerequisito bloccano publish, video facoltativo senza durata consente V2 e non accredita. Bozza Learning mostra il blocco, publish finale non provato."
+      },
+      {
+        "id": "QA-07469-DEC18-NATIVE-MATERIAL-UPLOAD-VALIDATION",
+        "requirement_ids": [
+          "MAT-02",
+          "MAT-03",
+          "DAT-04",
+          "SIC-02"
+        ],
+        "title": "Due rifiuti upload nativi e ricupero contestuale",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_UPLOAD_AND_QUARANTINE.md#rifiuti-contestuali-in-bozza",
+        "evidence_note": "Dimensione e tipo incoerente respinti senza record, titolo conservato; TXT valido privato Ready."
+      },
+      {
+        "id": "QA-07469-DEC18-NATIVE-READY-ROW-QUARANTINE-DOWNLOAD",
+        "requirement_ids": [
+          "MAT-02",
+          "MAT-03"
+        ],
+        "title": "Azione Ready ancora mostrata con scansione obbligatoria",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_UPLOAD_AND_QUARANTINE.md#scanner-obbligatorio-indisponibile",
+        "evidence_note": "Nuovo allegato in quarantena senza link; vecchio Ready mostra link ma restituisce 503 senza byte. Dopo ripristino file esatto. #2029."
+      },
+      {
+        "id": "QA-07469-DEC18-NATIVE-CATALOG-BROWSER-TITLE-IGNORED",
+        "requirement_ids": [
+          "CAT-04",
+          "UI-09"
+        ],
+        "title": "Browser Page Title del Catalogo distinto ma non reso",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_UPLOAD_AND_QUARANTINE.md#titolo-browser-della-voce-catalogo",
+        "evidence_note": "Titolo browser persiste nel menu ma document.title riusa Page Heading, che funziona correttamente come H1. #2030."
+      },
+      {
+        "id": "QA-07469-DEC18-NATIVE-ARCHIVED-COURSE-HISTORICAL-CERTIFICATE",
+        "requirement_ids": [
+          "LCM-01",
+          "CERT-05",
+          "CERT-08"
+        ],
+        "title": "Corso archiviato, storico e attestato del titolare",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_UPLOAD_AND_QUARANTINE.md#corso-archiviato-storico-e-pdf-del-titolare",
+        "evidence_note": "C1 assente dal catalogo, storico 100% e 0% senza Resume; PDF proprio 1579 B identico."
+      },
+      {
+        "id": "QA-07469-DEC18-NATIVE-OUTBOX-FINAL-READONLY",
+        "requirement_ids": [
+          "MAIL-05"
+        ],
+        "title": "Controllo finale della coda senza consegna",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_UPLOAD_AND_QUARANTINE.md#corso-archiviato-storico-e-pdf-del-titolare",
+        "evidence_note": "Send Mail No, task Disabled/Never, 28 righe sintetiche Pending/zero tentativi; filtri Sent/course.message vuoti."
+      },
+      {
+        "id": "QA-07469-DEC18-NATIVE-WALLCLOCK-PUBLICATION-LEARNING-END",
+        "requirement_ids": [
+          "LCM-01",
+          "CORE-20",
+          "STU-04"
+        ],
+        "title": "Scadenze editoriali e didattiche al confine reale",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_UPLOAD_AND_QUARANTINE.md#scadenze-osservate-al-tempo-reale",
+        "evidence_note": "Catalogo ritira C3 a 16:10; E17 storica resta 33%, E19 corrente 100% con sola lettura dopo 16:13. Ripristino restituisce Mark senza usarlo."
+      },
+      {
+        "id": "QA-07469-DEC18-NATIVE-OPTIONAL-PRESERVES-COMPLETION",
+        "requirement_ids": [
+          "PRO-02",
+          "PRO-03",
+          "MAIL-05"
+        ],
+        "title": "Facoltativa dopo completamento senza secondo evento",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_SESSION_CLOSEOUT.md#lezione-facoltativa-dopo-il-completamento",
+        "evidence_note": "C diventa completata ma E19 conserva 100% e data 15:19:20 UTC; lo stesso evento sintetico ID23 resta l’unico del corso."
+      },
+      {
+        "id": "QA-07469-DEC18-NATIVE-DECLINED-STALE-ENROLLMENT",
+        "requirement_ids": [
+          "ISC-01",
+          "HTTP-04",
+          "CFG-03"
+        ],
+        "title": "Ricollaudo #1388 su due schede ordinarie",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_SESSION_CLOSEOUT.md#richiesta-rifiutata-da-una-scheda-obsoleta",
+        "evidence_note": "Rifiutata richiesta #1; seconda scheda torna al corso senza pagina 409, motivazione assente e nessun record duplicato."
+      },
+      {
+        "id": "QA-07469-DEC18-NATIVE-CLOSEOUT-OUTBOX",
+        "requirement_ids": [
+          "MAIL-05",
+          "LCM-01"
+        ],
+        "title": "Coda finale disattivata e chiusura dati sintetici",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_SESSION_CLOSEOUT.md#chiusura-della-sessione-e-controllo-della-coda",
+        "evidence_note": "Trenta eventi sintetici Pending/0, task mail Never; quattro corsi archiviati, storico preservato e sei account bloccati."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-TWO-TAB-COMPLETION",
+        "requirement_ids": [
+          "PRO-06",
+          "HTTP-04",
+          "MAIL-05"
+        ],
+        "title": "Completamento testuale simultaneo da due schede con un solo evento",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT01.md#completamento-da-due-schede",
+        "evidence_note": "Due conferme ordinarie nella stessa sessione danno 100%; registro con una riga e coda con un solo completamento Pending/0, nessun invio."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-TWO-TEMPLATES",
+        "requirement_ids": [
+          "JOO-02",
+          "PERF-09",
+          "UI-27"
+        ],
+        "title": "Catalogo, scheda e aula su Cassiopeia e template indipendente",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT01.md#frontend-con-due-template",
+        "evidence_note": "Tre viste con H1 e asset versionati; nel tema essenziale, ID di aula stabili, programma da tastiera, focus e progresso 100% conservati. Solo desktop."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-LESSON-FIELD-SNAPSHOTS",
+        "requirement_ids": [
+          "CORE-10"
+        ],
+        "title": "Campo lezione Joomla in tre snapshot e due livelli",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT02.md#campo-lezione-e-snapshot",
+        "evidence_note": "V1 non acquisisce il campo, V2 rimane visibile al proprio iscritto, V3 con livello Special resta leggibile ma non mostra quel campo al Registered."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-TEXT-SAVE-ENTITY",
+        "requirement_ids": [
+          "CORE-10",
+          "CORE-20"
+        ],
+        "title": "Entità HTML mostrate nel testo riaperto in una bozza",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT02.md#testo-nelleditor",
+        "evidence_note": "Salvataggio riuscito, ma il campo Text nella bozza V4 riapre con entità letterali invece dei caratteri. #2034."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-PATHWAY-REORDER",
+        "requirement_ids": [
+          "LCM-05",
+          "CORE-20"
+        ],
+        "title": "Riordino percorso senza alterare progresso o iscrizioni",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT02.md#percorso-e-validazione",
+        "evidence_note": "Il percorso mostra 50% e Not enrolled sulle rispettive tappe; il riordino conserva gli stati. Il duplicato viene rifiutato mantenendo input e pubblicato."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-PATHWAY-DUPLICATE-MESSAGE",
+        "requirement_ids": [
+          "CORE-20"
+        ],
+        "title": "Il messaggio del percorso non identifica la selezione duplicata",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT02.md#percorso-e-validazione",
+        "evidence_note": "Scelta duplicata respinta senza mutazioni; l’errore non indica il corso duplicato. #2035."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-FINDER-ARCHIVE",
+        "requirement_ids": [
+          "CORE-14",
+          "LCM-05"
+        ],
+        "title": "Ritiro e ripristino in Smart Search con accessi e categoria",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT02.md#ritiro-da-smart-search",
+        "evidence_note": "Smart Search reale del clone: titolo escluso e riammesso dopo archiviazione/ripristino e sospensione/ripubblicazione categoria, escluso con accesso Registered."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-AUDIO-TRANSCRIPT",
+        "requirement_ids": [
+          "SCR-06",
+          "MAT-02",
+          "UI-11"
+        ],
+        "title": "Audio sintetico protetto e trascrizione con completamento manuale",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT03.md#audio-e-trascrizione",
+        "evidence_note": "Preflight blocca audio senza file; riproduzione 4 s e trascrizione da tastiera; facoltativa segnata manualmente al 0% del corso, anche dopo ricarica."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-CERTIFICATE-SNAPSHOT",
+        "requirement_ids": [
+          "CERT-01",
+          "CERT-02",
+          "CERT-03",
+          "CERT-05"
+        ],
+        "title": "Attestato per edizione e PDF immutabile con nome accentato",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT03.md#attestato-e-snapshot",
+        "evidence_note": "Yes persiste, E5 ha unico attestato a 100% e E1 storico resta senza. Tre download PDF identici prima e dopo rinomina dell’utente."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-WEIGHTED-QUIZ",
+        "requirement_ids": [
+          "QUI-02",
+          "SCR-06"
+        ],
+        "title": "Due tentativi di quiz ponderato con revisione pubblicata stabile",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT03.md#quiz-ponderato-e-revisione-fissata",
+        "evidence_note": "Due tentativi, 1/4 fallito senza soluzioni e 3/4 superato con soluzioni. La revisione v2 in banca non sostituisce v1 in aula; avanzamento 33%."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-ITALIAN-NATIVE-UI",
+        "requirement_ids": [
+          "CORE-06",
+          "UI-02"
+        ],
+        "title": "Cinque viste amministrative italiane e pannelli da tastiera",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT04.md#interfacce-in-italiano",
+        "evidence_note": "Filtri Corsi/Percorsi e ritorno Attestati leggibili, sezioni Diagnostica chiuse all’apertura e accessibili da tastiera. Nessuna traduzione SMTP attestata."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-REVIEW-QUIZ-LABEL",
+        "requirement_ids": [
+          "CORE-06",
+          "UI-11"
+        ],
+        "title": "L’etichetta italiana invita a iniziare un quiz già valutato",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT04.md#dicitura-quiz-già-concluso",
+        "evidence_note": "Con 2/2 tentativi esauriti, Inizia il quiz porta unicamente allo storico. Esito e progressi restano corretti. #2038."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-SCHEDULER-QUIZ-CLOSED",
+        "requirement_ids": [
+          "CORE-19",
+          "QUI-02",
+          "STA-02"
+        ],
+        "title": "Scadenza quiz da Scheduler prima/dopo il termine",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT04.md#scadenza-da-scheduler",
+        "evidence_note": "Il primo run preserva l’apertura; il secondo chiude lo stesso tentativo scaduto e valuta solo la risposta salvata 3/4; il terzo non duplica. Task disabilitato."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-VIMEO-PUBLIC-PLAYBACK",
+        "requirement_ids": [
+          "PVD-02",
+          "PVD-03",
+          "PVD-05",
+          "VID-03",
+          "STU-05",
+          "PRO-04"
+        ],
+        "title": "Riproduzione e soglia reale su un campione pubblico Vimeo alternativo",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT05.md#campione-pubblico-vimeo-riprodotto",
+        "evidence_note": "162 s rilevati; riproduzione reale e lezione completata, selezione English e completamento conservati. Il salto senza riproduzione non accredita."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-YOUTUBE-AT-ZERO",
+        "requirement_ids": [
+          "PVD-02",
+          "PVD-05",
+          "VID-03"
+        ],
+        "title": "Campione YouTube a zero in anteprima e nel sito del provider",
+        "result": "blocked",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT05.md#campione-youtube-a-zero-secondi",
+        "evidence_note": "Durata rilevata 1344 s; stesso campione non avanza in entrambi i player nello stesso browser, causa non accertata. Bozza non pubblicata."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-PDF-RECOVERY-BATCH",
+        "requirement_ids": [
+          "PERF-08",
+          "CORE-19",
+          "CERT-04"
+        ],
+        "title": "Rigenerazione limitata a un PDF per esecuzione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT05.md#rigenerazione-pdf-a-lotti",
+        "evidence_note": "Due PDF sintetici; job 0/2 → 1/2 → 2/2, ripetizione neutra, diagnostica Verified per entrambi, byte/codici/date invariati."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-CONTACT-PORTRAIT",
+        "requirement_ids": [
+          "CORE-13",
+          "UI-23"
+        ],
+        "title": "Ritratto dal contatto Joomla con stato e livello distinti",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT06.md#ritratto-dal-contatto-joomla",
+        "evidence_note": "Il fallback del ritratto segue stato e accesso del contatto; profilo e corso non spariscono, email dell’account non esposta."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-TEACHER-EDIT-OWN",
+        "requirement_ids": [
+          "CORE-04",
+          "UI-24"
+        ],
+        "title": "Salvataggio profilo da docente con la sola autorizzazione Edit Own",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT06.md#modifica-da-docente-collegato",
+        "evidence_note": "Collegamento non basta; con Edit Own il docente salva due righe; la revoca nasconde il comando senza perdere il testo. Nessuna estensione ad altri profili."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-HTTPS-CHANGELOG-NATIVE",
+        "requirement_ids": [
+          "CORE-22",
+          "JOO-01",
+          "REL-03"
+        ],
+        "title": "Changelog della versione proposta nel pannello Joomla prima dell’installazione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT06.md#changelog-prima-dellinstallazione",
+        "evidence_note": "Feed HTTPS sintetico propone 0.74.70 da package 0.74.69; changelog mostra la nota senza upgrade. Ripristinati manifest e file; nessun asset di release."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-GROUP-REVOKE-QUIZ",
+        "requirement_ids": [
+          "ISC-07",
+          "CORE-03",
+          "REL-04",
+          "CORE-19"
+        ],
+        "title": "Revoca nativa durante quiz e scadenza con risposta salvata",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT07.md#revoca-dellaccesso-durante-un-quiz",
+        "evidence_note": "E7 V7: revoca del gruppo prima della scadenza, niente Resume; task manuale, ultimo salvataggio contato una volta, miglior risultato e progressi preservati."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-EXPLICIT-MIGRATION-RESUME",
+        "requirement_ids": [
+          "AUT-04",
+          "SCR-15",
+          "LCM-05"
+        ],
+        "title": "Migrazione esplicita con ripresa e storia separata",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT07.md#migrazione-con-mappa-esplicita",
+        "evidence_note": "E3 V3 Migrated 50%; E9 V8 Active 33%, ripresa da B; storico e nuovo avanzamento restano distinti."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-DOCUMENT-PRIVATE-AND-MANUAL-CREDIT",
+        "requirement_ids": [
+          "MAT-07",
+          "MAT-04",
+          "MAT-05",
+          "AUT-03",
+          "UI-11"
+        ],
+        "title": "Documento obbligatorio: download non accredita, azione manuale sì",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT08.md#lezione-documento-e-anteprima-pubblica",
+        "evidence_note": "Preflight chiede documento Ready; il PDF privato di 1.995 byte è identico; 0% dopo il solo download, 33% persistente dopo azione manuale."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-SMALL-PUBLIC-PDF",
+        "requirement_ids": [
+          "MAT-02",
+          "MAT-04",
+          "MAT-05"
+        ],
+        "title": "PDF pubblico piccolo solo dopo pubblicazione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT08.md#lezione-documento-e-anteprima-pubblica",
+        "evidence_note": "Retest #1917: 1.95 KiB per il file da 1.995 byte; nessuna anteprima in bozza o del PDF privato; download dalla scheda con SHA identico."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-ROSTER-INTERSECTION",
+        "requirement_ids": [
+          "REP-02",
+          "AUT-04"
+        ],
+        "title": "Filtri combinati, righe storiche e attive distinte",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT08.md#filtri-del-registro",
+        "evidence_note": "9 righe iniziali; V3+Migrated utente #614 → E3 50%; cambiando Active → 0; V8+Active → E9 33%, stabile al reload."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-MEDIA-COVER-ALT",
+        "requirement_ids": [
+          "CORE-12",
+          "UI-10",
+          "DOC-06"
+        ],
+        "title": "Media Manager con alt informativo e decorativo",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT08.md#immagine-informativa-e-decorativa",
+        "evidence_note": "PNG locale: alt richiesto se informativo, errore conserva l'immagine; alt valido in catalogo e corso, oppure alt vuoto esplicito decorativo. Ripristinata la configurazione originale."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-STALE-ADMISSION-DECISION",
+        "requirement_ids": [
+          "ISC-01",
+          "CAT-02",
+          "MAIL-02"
+        ],
+        "title": "Richiesta rifiutata, secondo invio da scheda obsoleta senza 409",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT08.md#richiesta-rifiutata-e-scheda-rimasta-aperta",
+        "evidence_note": "Unica richiesta, motivo nascosto, ritorno alla scheda con avviso, nessuna seconda iscrizione o nuova riga outbox; esclusi SMTP e approvazione da questo riscontro."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-DECLINED-CONFLICTING-MESSAGE",
+        "requirement_ids": [
+          "CAT-02",
+          "UI-10"
+        ],
+        "title": "Messaggio di accesso incompatibile con stato rifiutato",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT08.md#richiesta-rifiutata-e-scheda-rimasta-aperta",
+        "evidence_note": "La scheda dichiara che l'account può accedere e immediatamente dice richiesta rifiutata, senza ingresso o iscrizione. Tracciato in #2043, nessuna modifica runtime."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-PUBLIC-ASSET-WINDOW",
+        "requirement_ids": [
+          "MAT-02",
+          "MAT-04"
+        ],
+        "title": "Anteprima pubblica con finestra UTC inclusiva/esclusiva",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT08.md#finestra-utc-di-unanteprima-pubblica",
+        "evidence_note": "Ospite: non compare prima delle 18:24, compare e scarica il TXT esatto durante la finestra, assente alle 18:28:00.674; PHP No ripristinato dopo la verifica."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-PENDING-ADMISSIONS-RESUME",
+        "requirement_ids": [
+          "ISC-01",
+          "STA-03",
+          "CORE-15",
+          "REP-02"
+        ],
+        "title": "Richiesta pendente dopo chiusura e approvazione dopo riapertura",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT09.md#chiusura-delle-ammissioni-e-sospensione-della-didattica",
+        "evidence_note": "La stessa riga Pending riacquista Approve; una sola nuova E11 V3, poi interruzione e ripresa indipendenti, E10 ed E11 33%."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-CONSULTATION-UPDATE",
+        "requirement_ids": [
+          "EDGE-02",
+          "AUT-03",
+          "AUT-04",
+          "MAT-07"
+        ],
+        "title": "Revisione V3→V4 di sola consultazione preserva le assegnazioni",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT09.md#revisione-in-sola-consultazione",
+        "evidence_note": "Pubblicazione solo dopo tre Optional; E12 V4 legge e scarica il PDF byte-identico senza credito mentre E10 V1 ed E11 V3 conservano il 33%."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-PROMOTION-END-AULA-FINDER",
+        "requirement_ids": [
+          "CORE-14",
+          "CAT-04",
+          "STA-03",
+          "LCM-05"
+        ],
+        "title": "Termine promozione ritira il corso da catalogo e Finder, non dall’aula",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT09.md#termine-della-promozione-e-permanenza-dellaula",
+        "evidence_note": "Catalogo e Finder con positivi/negativi controllati; Resume di E12 resta disponibile senza termine didattico. Dopo prova ripristinati data finale vuota e Registered didattico."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-CONSULTATION-FIRST-AFTER-LESSONS",
+        "requirement_ids": [
+          "EDGE-02",
+          "AUT-03",
+          "CORE-15"
+        ],
+        "title": "Prima pubblicazione in consultazione dopo aver creato le lezioni",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT09.md#prima-pubblicazione-dopo-il-cambio-di-modalità",
+        "evidence_note": "Due testi facoltativi non vuoti, senza prerequisiti; impostazione successiva di Consultation only, V1 Published e due letture senza credito. #1763 resta aperta."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-PATHWAY-DELEGATED-SCOPE",
+        "requirement_ids": [
+          "CORE-04",
+          "CORE-20",
+          "ACL-DET-01"
+        ],
+        "title": "Operatore può intervenire sul percorso della sola categoria assegnata",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT10.md#delega-per-categoria-dei-percorsi",
+        "evidence_note": "Percorso 1 salvato e ripubblicato dal ruolo; percorso 2 fuori categoria rifiuta l’editor e resta immutato. Revocate tutte le deleghe temporanee."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-PATHWAY-STATE-LIST-LOCK",
+        "requirement_ids": [
+          "CORE-20",
+          "CORE-04"
+        ],
+        "title": "Lucchetto incoerente con lo stato modificabile dal form",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT10.md#delega-per-categoria-dei-percorsi",
+        "evidence_note": "In elenco State changes unavailable; nel form dello stesso ruolo Published → Unpublished → Published riesce. #2046; nessuna modifica applicativa."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-PDF-REPLACEMENT-BY-EDITION",
+        "requirement_ids": [
+          "MAT-02",
+          "MAT-06",
+          "AUT-04"
+        ],
+        "title": "Sostituzione PDF con byte storici e nuovi distinti",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT11.md#sostituzione-del-pdf-per-assegnazione",
+        "evidence_note": "V4 conserva i 1.995 B originali, V5 consegna i 1.916 B nuovi; due SHA precisi e due assegnazioni distinte."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-PDF-REPLACEMENT-REVIEW-LABEL",
+        "requirement_ids": [
+          "AUT-04",
+          "MAT-02"
+        ],
+        "title": "Il confronto presenta lo stesso allegato come aggiunto e rimosso",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT11.md#sostituzione-del-pdf-per-assegnazione",
+        "evidence_note": "1 Added e 1 Removed con titolo identico dopo Replace file; tracciato in #2048 come problema di riepilogo, non perdita di dati."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-STALE-TEACHING-REVISION-REVIEW",
+        "requirement_ids": [
+          "AUT-03",
+          "AUT-04",
+          "CORE-15",
+          "CORE-16"
+        ],
+        "title": "Riepilogo obsoleto respinto e seconda modifica di bozza conservata",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT11.md#riepilogo-di-pubblicazione-concorrente",
+        "evidence_note": "Due schede amministrative ordinarie: seconda modifica salvata dopo il confronto; conferma precedente respinta; V1 immutata e V2 Draft."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-WORKFLOW-REVIEW-ROUNDTRIP",
+        "requirement_ids": [
+          "CORE-15",
+          "AUT-04"
+        ],
+        "title": "Transizione In review e annullamento senza pubblicare",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT11.md#riepilogo-di-pubblicazione-concorrente",
+        "evidence_note": "V2 Draft → In review → Draft, l’aula resta su V1 senza cambiamenti al discente."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-LESSON-CYCLE-INPUT",
+        "requirement_ids": [
+          "EDGE-03",
+          "AUT-03",
+          "SCR-13"
+        ],
+        "title": "Il ciclo A→B→A è rifiutato e non persistito",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT12.md#ciclo-e-finestra-vuota-respinti",
+        "evidence_note": "Il form mantiene il tentativo; alla riapertura A conserva zero prerequisiti. V2 Draft e V1 stabile."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-LESSON-EQUAL-TIMESTAMPS",
+        "requirement_ids": [
+          "EDGE-03",
+          "STA-01",
+          "AUT-03"
+        ],
+        "title": "Finestra lezione con inizio uguale a fine non salvata",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT12.md#ciclo-e-finestra-vuota-respinti",
+        "evidence_note": "Errore nel form, entrambi i valori ancora presenti; alla riapertura fine vuota e inizio originale. Scenario assoluto, non #2021."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-SEQUENTIAL-PUBLICATION-BOTH-GATES",
+        "requirement_ids": [
+          "EDGE-03",
+          "STA-01",
+          "AUT-03",
+          "STU-03"
+        ],
+        "title": "Orario e prerequisito distinti, attività opzionale esclusa dal denominatore",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT12.md#rilascio-progressivo-e-prerequisito",
+        "evidence_note": "Prima della soglia date gate, dopo la soglia permane prerequisito A. B diventa disponibile al 50% senza Glossario; B porta il controllo al 100%, altra iscrizione stabile 50%."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-NATIVE-TAG-ROLE-AND-CANONICAL",
+        "requirement_ids": [
+          "CAT-01",
+          "CAT-04",
+          "CORE-14",
+          "SCR-01"
+        ],
+        "title": "Tag nativo e catalogo: risultati per ruolo e riferimento canonico",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT12.md#tag-nativi-e-filtro-ritirato",
+        "evidence_note": "Guest: solo il corso promozionalmente pubblico; Registered: due corsi nel catalogo e in Tagged Items; contesto del corso e canonical pubblico coerenti."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-STALE-TAG-FILTER-MESSAGE",
+        "requirement_ids": [
+          "CAT-01",
+          "SCR-01",
+          "UI-09"
+        ],
+        "title": "Il filtro Tag ritirato mostra un motivo di zero risultati fuorviante",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT12.md#tag-nativi-e-filtro-ritirato",
+        "evidence_note": "Ricarica normale dopo Unpublish: All tags e No published courses insieme; Clear filters fa tornare i risultati. #2050, nessuna modifica runtime."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-DELEGATED-VIMEO-REFERENCE-NO-CREDENTIAL",
+        "requirement_ids": [
+          "ACL-DET-02",
+          "CORE-04",
+          "VID-02",
+          "PVD-04"
+        ],
+        "title": "Redattore salva riferimento Vimeo senza configurazione dei provider",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT13.md#redattore-senza-credenziali-applicative",
+        "evidence_note": "Riferimento sintetico nel plugin Stream spento non appare in diagnostica; redattore con Edit di categoria salva e riapre ID Vimeo senza credenziali. Mancano log e servizi reali."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-DELEGATED-EDITORIAL-PREVIEW-DENIED",
+        "requirement_ids": [
+          "AUT-03",
+          "CORE-04",
+          "SCR-13"
+        ],
+        "title": "Anteprima offerta: due link negati al redattore delegato",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT13.md#redattore-senza-credenziali-applicative",
+        "evidence_note": "Sommario apre, testo e video fanno 403 con chiave; amministratore apre entrambi e vede il blocco video atteso. #2052."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-DELETE-ONLY-OUTGOING-PREREQUISITE",
+        "requirement_ids": [
+          "AUT-01",
+          "EDGE-03",
+          "SCR-13"
+        ],
+        "title": "Eliminazione bloccata dal solo prerequisito della lezione stessa",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT13.md#eliminazione-con-il-solo-prerequisito-in-uscita",
+        "evidence_note": "Riprodotto con Video e Text, rimozione possibile dopo deselezione del solo prerequisito in uscita; V1 intatta. #2053."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-NATIVE-LOG-PROVIDERS",
+        "requirement_ids": [
+          "CORE-06",
+          "CORE-17",
+          "ACL-DET-02"
+        ],
+        "title": "Log nativo Joomla: nomi dei plugin non tradotti",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT14.md#log-nativo-e-lingua",
+        "evidence_note": "Metadati operativi visibili, valore sintetico non visibile nelle righe osservate; chiavi plugin esposte in IT e EN, #2055."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-CATALOG-INTRO",
+        "requirement_ids": [
+          "CFG-01",
+          "CORE-09",
+          "UI-09",
+          "CAT-01"
+        ],
+        "title": "Introduzione per voce del catalogo e link editoriali",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT14.md#introduzione-del-catalogo-per-voce-di-menu",
+        "evidence_note": "Editor e markup semantico; link attivato con Enter e filtri indipendenti; controlli su due voci native."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-CACHE-POSITIVE",
+        "requirement_ids": [
+          "PERF-06",
+          "CORE-21",
+          "CERT-05",
+          "CAT-04"
+        ],
+        "title": "Cache Joomla con Home di controllo e attestati per utente",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT14.md#cache-joomla-e-attestati",
+        "evidence_note": "Controllo positivo su Home, schede aggiornate subito e attestati distinti sullo stesso URL; nessuna prova CDN."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-CERT-LOGOUT",
+        "requirement_ids": [
+          "CORE-06",
+          "UI-13",
+          "CERT-05"
+        ],
+        "title": "Logout nativo da My certificates",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT14.md#uscita-da-my-certificates",
+        "evidence_note": "Sessione terminata senza dati personali, ma ritorno allo stesso URL con 401 e chiave non tradotta; supplemento #1986."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-HISTORIC-ISSUE",
+        "requirement_ids": [
+          "CERT-01",
+          "CERT-04",
+          "CERT-06",
+          "CERT-08"
+        ],
+        "title": "Emissione storica con conferma esplicita e PDF stabile",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT15.md#emissione-eccezionale-di-un-attestato-storico",
+        "evidence_note": "Conferma obbligatoria; un solo nuovo documento #3 su V1, due PDF identici e storico inalterato."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-QUIZ-EXPIRES-SUSPENDED",
+        "requirement_ids": [
+          "ISC-07",
+          "QUI-02",
+          "STA-02",
+          "SCR-07"
+        ],
+        "title": "Risposta salvata e naturale scadenza durante la sospensione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT15.md#sospensione-durante-un-quiz-con-timer",
+        "evidence_note": "Anteprima stale non muta lo stato; sospensione con un quiz aperto, riattivazione oltre scadenza, Expired 1/4 e risposta salvata."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-MAIL-QUIZ-HIST",
+        "requirement_ids": [
+          "MAIL-02",
+          "CERT-07"
+        ],
+        "title": "Eventi sintetici senza dispatch",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT15.md#coda-operativa-in-sola-lettura",
+        "evidence_note": "Tre eventi distinti, destinatari mascherati, zero tentativi e task Never; SMTP non collaudato."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-POSTER-PREFLIGHT",
+        "requirement_ids": [
+          "VID-02",
+          "PVD-02",
+          "AUT-03"
+        ],
+        "title": "Blocco della policy non anticipato nel preflight",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT16.md#salvataggio-e-preflight-di-una-lezione-video",
+        "evidence_note": "Provider abilitato, Blocked: nessun blocco preliminare, rifiuto finale corretto; #2058. Con Site consent integration V2 pubblicata."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-POSTER-NO-CONSENT",
+        "requirement_ids": [
+          "VID-06",
+          "PVD-03",
+          "CORE-12"
+        ],
+        "title": "Locandina reale senza consenso o iframe",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT16.md#locandina-locale-nellaula",
+        "evidence_note": "PNG locale 48×48 consegnato a discente, messaggi distinti, zero iframe e zero avanzamento."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-POSTER-NO-DELIVERY",
+        "requirement_ids": [
+          "VID-02",
+          "CORE-12",
+          "UI-11"
+        ],
+        "title": "Locandina indisponibile lascia un riquadro visibile",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT16.md#locandina-locale-nellaula",
+        "evidence_note": "Con consegna disattivata PNG non consegnato, area visibile vuota circa 671×378, #2059."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-TEACHER-OWN-FIELD",
+        "requirement_ids": [
+          "CORE-04",
+          "CORE-10",
+          "UI-24"
+        ],
+        "title": "Titolare, ACL del valore e controllo su altro docente",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT16.md#campo-docente-e-due-profili-distinti",
+        "evidence_note": "Valore disabilitato con eredità, modificabile con Allowed e persistente; altri dati e profili distinti; campo Registered assente all’ospite."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-DATED-MATERIAL-WINDOW",
+        "requirement_ids": [
+          "MAT-02",
+          "DAT-04",
+          "CORE-12"
+        ],
+        "title": "Anteprima materiale entro la finestra effettiva",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT17.md#finestra-reale-di-due-allegati-di-controllo",
+        "evidence_note": "Controllo sempre visibile, file programmato disponibile solo nella finestra, SHA identica, link nativo precedente restituisce 404 dopo la fine."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-ERASURE-PENDING",
+        "requirement_ids": [
+          "CORE-08",
+          "LIFE-09",
+          "PRI-02"
+        ],
+        "title": "Anteprima Privacy distingue attestato e coda attiva",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT17.md#anteprima-di-rimozione-in-sola-lettura",
+        "evidence_note": "Blocco corretto con e senza attestato in presenza di coda; nessuna rimozione, richiesta, export o e-mail."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-CATEGORY-MOVE-ONE",
+        "requirement_ids": [
+          "CORE-20",
+          "LIFE-02",
+          "SCR-02"
+        ],
+        "title": "Ricollocazione esplicita di un singolo corso redazionale",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT17.md#ricollocazione-valida",
+        "evidence_note": "Campo obbligatorio, singolo riferimento riassegnato, ID/alias/stato e assenza iscrizioni preservati."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-CATEGORY-MOVE-STALE",
+        "requirement_ids": [
+          "CORE-20",
+          "SCR-02"
+        ],
+        "title": "Anteprima di ricollocazione superata in due schede",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT17.md#anteprima-di-ricollocazione-superata",
+        "evidence_note": "Il conflitto protegge i dati correttamente, ma ritorna alla pagina 409 senza rientro nel flusso; #1990."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-MENU-TITLE-CAT-PATH",
+        "requirement_ids": [
+          "CORE-07",
+          "CFG-01",
+          "CAT-04",
+          "UI-18"
+        ],
+        "title": "Titoli indipendenti in Course categories e Learning pathways",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT17.md#titoli-separati-per-categorie-e-percorsi",
+        "evidence_note": "Browser Page Title ignorato nelle due viste; Hide non nasconde il Page Heading personalizzato nelle categorie; #2030."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-EDITOR-TRANSCRIPTS",
+        "requirement_ids": [
+          "DOC-06",
+          "ACC-01",
+          "UI-27"
+        ],
+        "title": "Editor semplice delle trascrizioni audio e video",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT18.md#trascrizioni-nelleditor-amministrativo",
+        "evidence_note": "Textarea visibile ma aria-hidden e senza nome nello snapshot; area contenuto positiva; #2016."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-CERT-REBUILD-NEW-TEMPLATE",
+        "requirement_ids": [
+          "CERT-03",
+          "CERT-08",
+          "EDGE-14"
+        ],
+        "title": "Modello globale modificato, PDF storico rigenerato identico",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT18.md#modello-nuovo-senza-cambiare-un-attestato-storico",
+        "evidence_note": "Una sola rigenerazione esplicita, job 3 1/1, stessa data, codice e SHA, configurazione ripristinata."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-PATH-ARCHIVE-HISTORY",
+        "requirement_ids": [
+          "LCM-05",
+          "CAT-04",
+          "CERT-05"
+        ],
+        "title": "Archiviazione e ripubblicazione percorso preservano storico",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT18.md#percorso-archiviato-con-storico-indipendente",
+        "evidence_note": "404 pubblico e registrato finché archiviato; attestato conservato, ordine e 100% dopo ripristino."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-REINSTALL-POPULATED",
+        "requirement_ids": [
+          "SECDEV-08",
+          "REL-02",
+          "DOC-04"
+        ],
+        "title": "Reinstallazione in-place con corsi, quiz, materiali e attestati",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT18.md#reinstallazione-sulla-base-popolata",
+        "evidence_note": "Stesso candidato: corsi e attestati invariati, quiz scaduto, PDF e percorsi identici; nessun upgrade reale."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-MY-LEARNING-START-SUSPENSION",
+        "requirement_ids": [
+          "UI-13",
+          "SCR-05",
+          "ISC-07"
+        ],
+        "title": "My learning distingue avvio, percentuale e disponibilità",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT18.md#area-personale-con-due-stati-allo-zero-per-cento",
+        "evidence_note": "3/1→4/0 allo 0%; suggerimento filtra il sospeso, torna dopo riattivazione; logout al catalogo, nessun invio."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-MULTI-EXACT-SCORES",
+        "requirement_ids": [
+          "SCR-07",
+          "ISC-07"
+        ],
+        "title": "Scelta multipla: punteggio esatto e migliore esito stabile",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT19.md#valutazione-della-scelta-multipla",
+        "evidence_note": "Quattro esiti 0/3, 0/3, 3/3, 0/3; limite rispettato, best 3/3, corso resta 100%."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-MULTI-QUESTION-REVISIONS",
+        "requirement_ids": [
+          "AUT-04",
+          "QUI-02"
+        ],
+        "title": "Revisione del quesito fissata per le coorti",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT19.md#revisione-del-quesito-e-due-coorti",
+        "evidence_note": "Quiz storico V1 immutato; scelta esplicita v2 e coorte E20 vede nuove opzioni e 3/3 distinto."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-SUCCESS-INVALIDATE-REFUND",
+        "requirement_ids": [
+          "SCR-15",
+          "ISC-07"
+        ],
+        "title": "Annullamento dell’unico risultato valido e ripetizione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT19.md#annullamento-e-ripetizione-del-singolo-tentativo",
+        "evidence_note": "V2 100→0→100%, originale 3/3 invalidato ma conservato, slot restituito, V1 invariata."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-PREASSIGN-DISTINCT-ACL",
+        "requirement_ids": [
+          "CORE-03",
+          "ISC-07",
+          "REL-04"
+        ],
+        "title": "Preassegnazione senza gruppo e assegnazione Joomla distinta",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT19.md#preassegnazione-senza-autorizzazione-implicita",
+        "evidence_note": "Nessun record senza consenso di preassegnazione; poi E21 senza Start, con gruppo si apre, dopo revoca si richiude, progresso invariato."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-MAIL-TEMPLATE-PRESERVE-REINSTALL",
+        "requirement_ids": [
+          "MAIL-01",
+          "MAIL-11",
+          "CORE-18",
+          "EDGE-14"
+        ],
+        "title": "Oggetti Mail Templates IT/EN conservati dopo reinstallazione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT20.md#modelli-joomla-preservati-e-ripristinati",
+        "evidence_note": "Oggetti personalizzati distinti persistenti; Reset To Default Subject e salvataggio ripristinano entrambi; SMTP non collaudato."
+      },
+      {
+        "id": "QA-07469-DEC18-YYD-ARCHIVE-COURSE-HISTORY-STATES",
+        "requirement_ids": [
+          "LIFE-01",
+          "LIFE-03",
+          "SCR-05"
+        ],
+        "title": "Archivio con storico per iscrizioni a 0 e 100 per cento",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT20.md#archivio-corso-e-storico-di-due-stati-diversi",
+        "evidence_note": "Catalogo non mostra il corso; E19/E20 100% ed E21 0% conservate; accesso aula non disponibile, controllo altro corso valido."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-18T15:13:02Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50322640418/artifacts/17239425272"
+    "createdAt": "2026-12-18T21:04:59Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50386561873/artifacts/17267455608"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
