@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-18T10:56:08.385515+00:00",
+  "generatedAt": "2026-12-18T11:10:00.001408+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "36cd755b7aa5938c44c6173f0d19758b2fd8a5a5",
+  "sourceCommit": "3ff3dd1df7a5e235f83a7df1f3567b3b844f70e0",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.48,
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 12,
+    "issuesOpen": 14,
     "p0": 1,
     "p1": 2
   },
   "prs": [
+    {
+      "number": 1991,
+      "title": "Registra collaudi su ricollocazione, Finder e sottotitoli",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1991",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-18T11:09:32Z",
+      "mergedAt": "2026-12-18T11:09:30Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "df90be574b73e6a0ce357a9ffa1a2965ee9ebc0d",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50281410215"
+      }
+    },
     {
       "number": 1989,
       "title": "Registra collaudi su etichette, ruoli e riproduzione",
@@ -404,9 +424,9 @@
       "milestone": "1.0.0",
       "headSha": "f99702d1b219d098df95cfcf5cc879588e36b4dc",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50227443265"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -424,9 +444,9 @@
       "milestone": "1.0.0",
       "headSha": "7c870ae6bb5b9f1926e5e285e99e1d3eedf39454",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50225425026"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1731,28 +1751,32 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1855,
-      "title": "fix(teachers): singolare nel contatore accessibile dei corsi",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1855",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-17T11:30:37Z",
-      "mergedAt": "2026-12-17T11:30:34Z",
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "d94bce9d48b3e5eebcfaaef562aa74ac70b32df3",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1993,
+      "title": "Dipendenze categorie: una collisione di alias mostra l’errore del database",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1993",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-18T11:08:24Z",
+      "milestone": null
+    },
+    {
+      "number": 1992,
+      "title": "STU-05: registrare come parziale i collaudi reali del player senza anticipare l’accettazione",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1992",
+      "priority": "P2",
+      "labels": [
+        "P2"
+      ],
+      "updated": "2026-12-18T11:00:12Z",
+      "milestone": null
+    },
     {
       "number": 1990,
       "title": "Dipendenze categorie: il conflitto 409 non riapre l’anteprima aggiornata",
@@ -21617,13 +21641,87 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_LABELS_ACL_AND_VIDEO_TABS.md#vimeo-due-schede",
         "evidence_note": "Due schede Chrome con lo stesso account, soglia 5%: entrambe 0% dopo intervalli solo iniziali sovrapposti; poi 100% raggiunto da una scheda e visibile anche nell’altra. Nessuna prova di ripresa posizione concorrente o di due dispositivi."
+      },
+      {
+        "id": "QA-07469-DEC18-CATEGORY-STALE-REASSIGNMENT",
+        "requirement_ids": [
+          "LCM-05",
+          "HTTP-04"
+        ],
+        "title": "Ricollocazione categorie con revisione non più attuale",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_CATEGORY_FINDER_AND_VIMEO_CAPTIONS.md#ricollocazione-con-riepilogo-superato",
+        "evidence_note": "Modifica del conteggio e sostituzione a conteggio invariato causano 409 senza scritture; anteprima fresca consente ricollocazione."
+      },
+      {
+        "id": "QA-07469-DEC18-CATEGORY-STALE-RECOVERY-UX",
+        "requirement_ids": [
+          "HTTP-04"
+        ],
+        "title": "Recupero contestuale assente dopo il conflitto di ricollocazione",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_CATEGORY_FINDER_AND_VIMEO_CAPTIONS.md#ricollocazione-con-riepilogo-superato",
+        "evidence_note": "Dopo il 409 è disponibile solo Return to Dashboard, non un ritorno contestuale alla verifica. #1990."
+      },
+      {
+        "id": "QA-07469-DEC18-FINDER-DISABLED-LIFECYCLE",
+        "requirement_ids": [
+          "LCM-05"
+        ],
+        "title": "Ciclo del corso con integrazione Finder disabilitata",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_CATEGORY_FINDER_AND_VIMEO_CAPTIONS.md#ciclo-del-corso-senza-il-plugin-finder",
+        "evidence_note": "Archive e Restore persistono e aggiornano il catalogo; con plugin disabilitato il ripristino non indicizza. Riattivazione e Index nativi ripristinano l’indice."
+      },
+      {
+        "id": "QA-07469-DEC18-VIMEO-CAPTION-LANGUAGE",
+        "requirement_ids": [
+          "STU-05",
+          "VID-02"
+        ],
+        "title": "Sottotitoli Vimeo effettivi e preferenza locale",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_CATEGORY_FINDER_AND_VIMEO_CAPTIONS.md#sottotitoli-vimeo",
+        "evidence_note": "English attiva la traccia effettiva nella lezione facoltativa, persiste e ritorna dopo la lezione senza traccia; 0% invariato. Vimeo/Chrome soltanto."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-18T10:55:27Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50279126924/artifacts/17219445939"
+    "createdAt": "2026-12-18T11:09:04Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50281410215/artifacts/17220796155"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
