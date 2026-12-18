@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-18T00:51:30.989994+00:00",
+  "generatedAt": "2026-12-18T01:05:33.015785+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "2b79693a87f4c36aebdc55bcddf0dd9a9a068017",
+  "sourceCommit": "1dcf5e5b00e287efbc5fe61f79d15defc254bf69",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.48,
@@ -165,12 +165,146 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 19,
-    "issuesOpen": 41,
+    "prOpen": 18,
+    "issuesOpen": 39,
     "p0": 0,
-    "p1": 25
+    "p1": 23
   },
   "prs": [
+    {
+      "number": 1969,
+      "title": "Rendi coerenti completamento audio, etichette e selezione percorsi",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1969",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-18T01:01:46Z",
+      "mergedAt": null,
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "dcd5a86173a5afe3e286617cfdcbec403f4fb940",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50194171287"
+      }
+    },
+    {
+      "number": 1957,
+      "title": "Correggi sei difetti di collaudo di materiali, docenti e iscrizioni",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1957",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-18T01:01:44Z",
+      "mergedAt": null,
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "5940b95398cfdb400d588dc114a88b775a73fc10",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50192750220"
+      }
+    },
+    {
+      "number": 1973,
+      "title": "Conserva i metadati dopo un rifiuto di anteprima materiale",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1973",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-18T00:59:55Z",
+      "mergedAt": null,
+      "labels": [
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "92fc49b48fb0045a3288074a5beb45a2532fc503",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50197316073"
+      }
+    },
+    {
+      "number": 1964,
+      "title": "Recupera la descrizione di un materiale dopo un conflitto di salvataggio",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1964",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-18T00:57:32Z",
+      "mergedAt": null,
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "019a05022899b2e793f25dd57b59cba56830dee0",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50196989481"
+      }
+    },
+    {
+      "number": 1963,
+      "title": "Impedisci l’iscrizione automatica senza avvio quando l’erogazione è sospesa",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1963",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-18T00:54:54Z",
+      "mergedAt": null,
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "1d8cd6388f226fdac4ec72f24fa04a05564a6a74",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50192568603"
+      }
+    },
+    {
+      "number": 1967,
+      "title": "Mostra una nuova anteprima dopo un conflitto di stato dell’iscrizione",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1967",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-18T00:53:01Z",
+      "mergedAt": null,
+      "labels": [
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "9f960281c63badf85691f1bf50735db5af80e9dc",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50193616813"
+      }
+    },
+    {
+      "number": 1956,
+      "title": "Conferma l’uscita dal quiz e mostra l’orario dell’ultimo salvataggio",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1956",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-12-18T00:51:46Z",
+      "mergedAt": null,
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "33ddb477c0746e49acbab2329c271ad59ad853ac",
+      "ci": {
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
     {
       "number": 1971,
       "title": "Riporta all’editor della domanda dopo un conflitto di revisione",
@@ -189,25 +323,6 @@
         "status": "completed",
         "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50195769064"
-      }
-    },
-    {
-      "number": 1957,
-      "title": "Correggi sei difetti di collaudo di materiali, docenti e iscrizioni",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1957",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-18T00:48:49Z",
-      "mergedAt": null,
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "5940b95398cfdb400d588dc114a88b775a73fc10",
-      "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50192750220"
       }
     },
     {
@@ -330,26 +445,6 @@
       }
     },
     {
-      "number": 1969,
-      "title": "Rendi coerenti completamento audio, etichette e selezione percorsi",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1969",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-18T00:38:30Z",
-      "mergedAt": null,
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "dcd5a86173a5afe3e286617cfdcbec403f4fb940",
-      "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50194171287"
-      }
-    },
-    {
       "number": 1972,
       "title": "Mantiene cliccabile il contatto in un campo URL Joomla configurato per MAILTO",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1972",
@@ -369,63 +464,6 @@
       }
     },
     {
-      "number": 1973,
-      "title": "Conserva i metadati dopo un rifiuto di anteprima materiale",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1973",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-18T00:36:36Z",
-      "mergedAt": null,
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "92fc49b48fb0045a3288074a5beb45a2532fc503",
-      "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50193883500"
-      }
-    },
-    {
-      "number": 1967,
-      "title": "Mostra una nuova anteprima dopo un conflitto di stato dell’iscrizione",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1967",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-18T00:34:50Z",
-      "mergedAt": null,
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "9f960281c63badf85691f1bf50735db5af80e9dc",
-      "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50193616813"
-      }
-    },
-    {
-      "number": 1963,
-      "title": "Impedisci l’iscrizione automatica senza avvio quando l’erogazione è sospesa",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1963",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-18T00:28:06Z",
-      "mergedAt": null,
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "1d8cd6388f226fdac4ec72f24fa04a05564a6a74",
-      "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50192568603"
-      }
-    },
-    {
       "number": 1960,
       "title": "Valida senza alterazioni l’ora locale nel calendario corsi",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1960",
@@ -442,44 +480,6 @@
         "status": "completed",
         "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50192385062"
-      }
-    },
-    {
-      "number": 1955,
-      "title": "Corregge il collegamento al menu I miei corsi da attestati e preferenze",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1955",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-18T00:26:53Z",
-      "mergedAt": null,
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "ff11b60086afff27307c0be450927a7ada918802",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1964,
-      "title": "Recupera la descrizione di un materiale dopo un conflitto di salvataggio",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1964",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-18T00:26:14Z",
-      "mergedAt": null,
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "019a05022899b2e793f25dd57b59cba56830dee0",
-      "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50192284971"
       }
     },
     {
@@ -503,25 +503,6 @@
       }
     },
     {
-      "number": 1956,
-      "title": "Conferma l’uscita dal quiz e mostra l’orario dell’ultimo salvataggio",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1956",
-      "status": "open",
-      "draft": false,
-      "updated": "2026-12-18T00:19:32Z",
-      "mergedAt": null,
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "33ddb477c0746e49acbab2329c271ad59ad853ac",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
       "number": 1959,
       "title": "Mostra subito la copertina corrente in scheda e catalogo",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1959",
@@ -538,6 +519,25 @@
         "status": "unknown",
         "conclusion": null,
         "url": null
+      }
+    },
+    {
+      "number": 1955,
+      "title": "Corregge il collegamento al menu I miei corsi da attestati e preferenze",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1955",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-18T01:05:03Z",
+      "mergedAt": "2026-12-18T01:05:01Z",
+      "labels": [
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "2f8cb44b8809ed19fe080336945730339439ceee",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50196654019"
       }
     },
     {
@@ -2103,41 +2103,9 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1823,
-      "title": "fix(jlms): traduce il messaggio di accesso nella dashboard del discente",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1823",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-16T18:16:56Z",
-      "mergedAt": "2026-12-16T18:16:54Z",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "85e692aac3c1ea5a4e2adb9141c4e8514c688c01",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
-    {
-      "number": 1941,
-      "title": "Toggle Editor mostra una textarea modificabile ma nascosta all’accessibilità",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1941",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-18T00:51:18Z",
-      "milestone": "1.0.0"
-    },
     {
       "number": 1952,
       "title": "Iscrizione manuale: il controllo su un discente non idoneo esce dal modulo con un errore rivolto all’operatore",
@@ -2161,18 +2129,6 @@
       ],
       "updated": "2026-12-17T23:42:38Z",
       "milestone": null
-    },
-    {
-      "number": 1937,
-      "title": "Il link «My courses» da My certificates non usa la voce di menu dedicata",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1937",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-17T23:21:17Z",
-      "milestone": "1.0.0"
     },
     {
       "number": 1945,
@@ -21568,8 +21524,8 @@
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-18T00:50:14Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50194652744/artifacts/17181752009"
+    "createdAt": "2026-12-18T01:04:21Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50196654019/artifacts/17183605210"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
