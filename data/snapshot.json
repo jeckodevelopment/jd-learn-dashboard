@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-18T13:51:01.154227+00:00",
+  "generatedAt": "2026-12-18T14:04:29.843606+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "60d9c15857026dafc7b0c76277df2557fcf74b23",
+  "sourceCommit": "b98e3b584dd4a1983b06f68a53f735c303da7a63",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.91,
@@ -171,6 +171,26 @@
     "p1": 2
   },
   "prs": [
+    {
+      "number": 2010,
+      "title": "Registra collaudi su campi, migrazioni e anteprime",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2010",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-18T14:04:10Z",
+      "mergedAt": "2026-12-18T14:04:08Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "e8a6ec6186aabe358aba8a0263e0f59466b94eed",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50309472026"
+      }
+    },
     {
       "number": 2009,
       "title": "Registra collaudi su blocco account e recupero PDF",
@@ -406,9 +426,9 @@
       "milestone": "1.0.0",
       "headSha": "a9673411df162a793a981b4a2bb2ac8f14866c56",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50279126924"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1735,26 +1755,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1871,
-      "title": "Registra collaudi Joomla su editor, PDF, video, privacy e docente",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1871",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-17T14:50:32Z",
-      "mergedAt": "2026-12-17T14:50:30Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "bdf754897845aa332ef218f99790e11935cf7ef0",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1764,7 +1764,7 @@
       "url": "https://github.com/jeckodevelopment/jd_learn/issues/1995",
       "priority": "Non assegnata",
       "labels": [],
-      "updated": "2026-12-18T13:37:42Z",
+      "updated": "2026-12-18T14:03:02Z",
       "milestone": null
     },
     {
@@ -22474,13 +22474,160 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_ACCOUNT_REVOCATION_AND_PDF_RECOVERY.md#due-documenti-una-unità-per-esecuzione",
         "evidence_note": "Job 0/2, 1/2, 2/2 e rerun invariato, secondo PDF identico prima/dopo; worker posta non eseguito."
+      },
+      {
+        "id": "QA-07469-DEC18-NATIVE-DELEGATED-TEACHER-CUSTOM-FIELD",
+        "requirement_ids": [
+          "CORE-10",
+          "DOC-03"
+        ],
+        "title": "Campo docente con scoping di permesso",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_FIELDS_MIGRATION_AND_PUBLIC_PREVIEW.md#campo-docente-e-permesso-delegato",
+        "evidence_note": "Solo titolare con Edit Own e permesso specifico salva; admin-only nasconde in frontend e il valore resta in backend."
+      },
+      {
+        "id": "QA-07469-DEC18-TEACHER-FIELD-OPTIONS-RETEST",
+        "requirement_ids": [
+          "CORE-10"
+        ],
+        "title": "Ricollaudo opzioni native ignorate nel profilo docente",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_FIELDS_MIGRATION_AND_PUBLIC_PREVIEW.md#campo-docente-e-permesso-delegato",
+        "evidence_note": "Label Hide e disattivazione display persistono senza effetto sul profilo pubblico. Unpublish rimuove il campo. #1995."
+      },
+      {
+        "id": "QA-07469-DEC18-MIGRATION-RETAINS-ORIGINAL-CERTIFICATE",
+        "requirement_ids": [
+          "AUT-04",
+          "CERT-04"
+        ],
+        "title": "Migrazione senza trasferimento e attestato storico invariato",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_FIELDS_MIGRATION_AND_PUBLIC_PREVIEW.md#migrazione-con-storico-non-trasferito",
+        "evidence_note": "Una V5 Active 0% e V1 Migrated 100%; quiz nuovo 0/2, PDF storico unico identico."
+      },
+      {
+        "id": "QA-07469-DEC18-VIDEO-EQUIVALENCE-STALE-PREVIEW",
+        "requirement_ids": [
+          "VID-08"
+        ],
+        "title": "Anteprima equivalenza video obsoleta fino al refresh",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_FIELDS_MIGRATION_AND_PUBLIC_PREVIEW.md#equivalenze-e-anteprima-da-aggiornare",
+        "evidence_note": "Sorgente diversa: zero di default, scelta invalida preview, refresh un solo completamento senza copertura; nessuna migrazione confermata."
+      },
+      {
+        "id": "QA-07469-DEC18-PRIVACY-ERASURE-PREVIEW-SCOPED",
+        "requirement_ids": [
+          "LIFE-09"
+        ],
+        "title": "Anteprima diagnostica privacy senza cancellazione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_FIELDS_MIGRATION_AND_PUBLIC_PREVIEW.md#diagnostica-privacy-e-richiesta-non-contestuale",
+        "evidence_note": "Due account con blocchi diversi e account vuoto senza blocchi; nessuna erasure/export o invio."
+      },
+      {
+        "id": "QA-07469-DEC18-BLOCKED-ENROLLMENT-CONTEXT-RETEST",
+        "requirement_ids": [
+          "CFG-03"
+        ],
+        "title": "403 contestuale mancante per account bloccato",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_FIELDS_MIGRATION_AND_PUBLIC_PREVIEW.md#diagnostica-privacy-e-richiesta-non-contestuale",
+        "evidence_note": "Controllo nativo account bloccato perde il form, account valido offre anteprima; nessuna nuova registrazione. #1952."
+      },
+      {
+        "id": "QA-07469-DEC18-LESSON-TXT-PREVIEW-PUBLISHED-V6",
+        "requirement_ids": [
+          "MAT-02"
+        ],
+        "title": "Anteprima lezione e allegato pubblici solo in V6",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_FIELDS_MIGRATION_AND_PUBLIC_PREVIEW.md#materiale-della-lezione-pubblicato-esplicitamente",
+        "evidence_note": "Flag incompatibile rifiutato; pubblicazione V6 con anteprima esplicita rende il solo TXT di 60 B identico, senza nuove iscrizioni."
+      },
+      {
+        "id": "QA-07469-DEC18-FINDER-NATIVE-INDEX-LEARNING-ACCESS",
+        "requirement_ids": [
+          "CORE-03",
+          "LCM-05"
+        ],
+        "title": "Finder nativo e accesso didattico distinto",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_FIELDS_MIGRATION_AND_PUBLIC_PREVIEW.md#finder-e-visibilità-promozionale",
+        "evidence_note": "Indice 3→4→3 senza reindex al passaggio Registered→Public→Registered; ricerca e apertura osservate, promozione resta visibile."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-18T13:50:18Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50307455020/artifacts/17231629272"
+    "createdAt": "2026-12-18T14:03:18Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50309472026/artifacts/17232582346"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
