@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-18T13:01:50.194359+00:00",
+  "generatedAt": "2026-12-18T13:14:58.340181+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "5b501605c258ae4dbc4c97a9a078b581970cbe6d",
+  "sourceCommit": "7a1f5176b1ce427384c5e5f298d90f64548f567f",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.91,
@@ -171,6 +171,26 @@
     "p1": 2
   },
   "prs": [
+    {
+      "number": 2005,
+      "title": "Registra collaudi su Scheduler, materiali e iscrizioni",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2005",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-18T13:14:37Z",
+      "mergedAt": "2026-12-18T13:14:35Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "8f04b9af5cb9f77b92ed581306739e03dd3be810",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50301347789"
+      }
+    },
     {
       "number": 2002,
       "title": "Registra collaudi su installazione Joomla pulita",
@@ -406,9 +426,9 @@
       "milestone": "1.0.0",
       "headSha": "627d8f38860d9366de6663aa860e77b023d0093d",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50268410789"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1728,26 +1748,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "ccff68340a0f18be02caf386f6fcb436a89c0a46",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1865,
-      "title": "Registra collaudi Joomla su snapshot, PDF storico e gruppi di campi",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1865",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-17T13:41:38Z",
-      "mergedAt": "2026-12-17T13:41:35Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "8f7d607ccccf5fb9b93691d2c5b22fb3390823f7",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -22145,13 +22145,123 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_CLEAN_BUILD_NATIVE_SCENARIOS.md#metadati-e-ordine-degli-allegati",
         "evidence_note": "Due TXT 51/60 B: rinomina, stato e ordine persistono; ID, nomi file, MIME e misure invariati. Ripristino verificato, V2 sempre bozza."
+      },
+      {
+        "id": "QA-07469-DEC18-NATIVE-SCHEDULER-QUIZ-EXPIRY",
+        "requirement_ids": [
+          "CORE-19",
+          "EDGE-08"
+        ],
+        "title": "Esecuzione manuale Scheduler con quiz a tempo",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_SCHEDULER_AND_TIMED_QUIZ.md#scheduler-prima-e-dopo-la-scadenza",
+        "evidence_note": "Controllo prima della scadenza, scadenza ordinaria dopo il limite e terza invocazione idempotente; un solo tentativo con risposta salvata, stesso login in due schede."
+      },
+      {
+        "id": "QA-07469-DEC18-NATIVE-SCHEDULER-OUTBOX-READONLY",
+        "requirement_ids": [
+          "CORE-19",
+          "MAIL-05"
+        ],
+        "title": "Coda Joomla consultata senza invio",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_SCHEDULER_AND_TIMED_QUIZ.md#riscontro-in-sola-lettura-della-coda",
+        "evidence_note": "Task posta Disabled/Never, righe sintetiche Pending/zero tentativi e filtro con un evento; nessun invio o worker."
+      },
+      {
+        "id": "QA-07469-DEC18-MATERIAL-PUBLIC-FLAG-V1-V2-V3",
+        "requirement_ids": [
+          "MAT-02"
+        ],
+        "title": "Anteprima materiale pubblico attraverso tre versioni",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_SCHEDULER_AND_TIMED_QUIZ.md#anteprima-dei-materiali-nelle-tre-versioni",
+        "evidence_note": "Ospite vede solo B in V2 pubblicata, non in V1 o V3; allegato privato A del discente V2 resta identico mentre V3 è corrente."
+      },
+      {
+        "id": "QA-07469-DEC18-DEPENDENCY-PREVIEW-LABELED-SAVE",
+        "requirement_ids": [
+          "CORE-20"
+        ],
+        "title": "Anteprima dipendenze categoria etichettata Save",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_SCHEDULER_AND_TIMED_QUIZ.md#azione-di-anteprima-etichettata-save",
+        "evidence_note": "Pulsante Save porta soltanto ad anteprima nativa, con GET e nessun dato modificato; azione di ricollocazione distinta. #2003."
+      },
+      {
+        "id": "QA-07469-DEC18-ENROLLMENT-PER-EDITION-DEDUP",
+        "requirement_ids": [
+          "CFG-03"
+        ],
+        "title": "Iscrizione per edizione e ripetizione senza duplicati",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_SCHEDULER_AND_TIMED_QUIZ.md#iscrizioni-per-edizione-e-schede-indistinguibili",
+        "evidence_note": "Nuova E3 distinta confermata una volta, E2 invariata; il controllo ripetuto rileva già iscritto, senza Confirm o nuovo record."
+      },
+      {
+        "id": "QA-07469-DEC18-MY-COURSES-EDITION-CARDS-INDISTINGUISHABLE",
+        "requirement_ids": [
+          "CFG-03"
+        ],
+        "title": "Schede di edizioni diverse indistinguibili in My courses",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_SCHEDULER_AND_TIMED_QUIZ.md#iscrizioni-per-edizione-e-schede-indistinguibili",
+        "evidence_note": "Due schede uguali senza versione/edizione; entrambe le destinazioni verificate aprendo da tastiera e distinte. #2004."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-18T13:00:52Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50299401636/artifacts/17228212236"
+    "createdAt": "2026-12-18T13:13:39Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50301347789/artifacts/17229815418"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
