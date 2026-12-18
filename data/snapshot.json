@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-18T14:04:29.843606+00:00",
+  "generatedAt": "2026-12-18T14:16:07.522553+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "b98e3b584dd4a1983b06f68a53f735c303da7a63",
+  "sourceCommit": "b2ef32889eb43dfa4ff70829a2089118056bdea8",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.91,
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 19,
+    "issuesOpen": 20,
     "p0": 1,
     "p1": 2
   },
   "prs": [
+    {
+      "number": 2011,
+      "title": "Registra collaudi su prerequisiti, finestre e ACL",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2011",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-18T14:15:43Z",
+      "mergedAt": "2026-12-18T14:15:41Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "dd33b6401fcd1682693fd80caba02647ebb0d6f6",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50311739985"
+      }
+    },
     {
       "number": 2010,
       "title": "Registra collaudi su campi, migrazioni e anteprime",
@@ -406,9 +426,9 @@
       "milestone": "1.0.0",
       "headSha": "df90be574b73e6a0ce357a9ffa1a2965ee9ebc0d",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50281410215"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1735,29 +1755,21 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1873,
-      "title": "docs: collaudi di ricerca, cache e archiviazione delegata",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1873",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-17T15:06:42Z",
-      "mergedAt": "2026-12-17T15:06:40Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "88eec89880346b356be292debce6476ca40f4aad",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 2012,
+      "title": "Editor quiz: il messaggio sulle date invertite cita finestre di pubblicazione estranee",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2012",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-18T14:15:43Z",
+      "milestone": null
+    },
     {
       "number": 1995,
       "title": "Teacher profile still renders a custom field set to Do not automatically display",
@@ -22621,13 +22633,108 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_FIELDS_MIGRATION_AND_PUBLIC_PREVIEW.md#finder-e-visibilità-promozionale",
         "evidence_note": "Indice 3→4→3 senza reindex al passaggio Registered→Public→Registered; ricerca e apertura osservate, promozione resta visibile."
+      },
+      {
+        "id": "QA-07469-DEC18-NATIVE-KEYBOARD-PREREQUISITE",
+        "requirement_ids": [
+          "STU-04",
+          "SCR-06",
+          "ISC-04"
+        ],
+        "title": "Prerequisito esplicito e percorso da tastiera",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_PREREQUISITES_AND_LEARNING_WINDOWS.md#percorso-tastiera-e-prerequisito",
+        "evidence_note": "Approfondimento bloccato a 0%; link al prerequisito, Mark con Invio 100%, Next apre opzionale."
+      },
+      {
+        "id": "QA-07469-DEC18-NATIVE-PROMOTIONAL-AND-LEARNING-WINDOWS",
+        "requirement_ids": [
+          "CORE-20",
+          "STU-04"
+        ],
+        "title": "Finestre promozionale e didattica indipendenti",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_PREREQUISITES_AND_LEARNING_WINDOWS.md#scadenza-promozionale-e-didattica",
+        "evidence_note": "Scadenza pubblica rimuove il catalogo ma conserva Review, scadenza didattica lascia lettura storica senza Mark e blocca CTA nuova iscrizione."
+      },
+      {
+        "id": "QA-07469-DEC18-NATIVE-VIEWING-LEVEL-EDIT-REVOKE",
+        "requirement_ids": [
+          "CORE-03",
+          "ISC-07"
+        ],
+        "title": "Revoca nella stessa sessione modificando il livello Joomla",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_PREREQUISITES_AND_LEARNING_WINDOWS.md#revoca-tramite-modifica-del-livello-joomla",
+        "evidence_note": "Rimosso gruppo dal livello, non dall’account: Review assente e aula 403, H1 promozionale e storico 100% restano. Ripristino riapre senza login."
+      },
+      {
+        "id": "QA-07469-DEC18-NATIVE-COURSES-MIXED-ACL-PUBLISHED",
+        "requirement_ids": [
+          "CORE-04",
+          "ACL-DET-01"
+        ],
+        "title": "Batch misto corsi pubblicati con deny esplicito",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_PREREQUISITES_AND_LEARNING_WINDOWS.md#batch-corsi-con-diniego-esplicito-di-categoria",
+        "evidence_note": "Nativo A+B respinto e entrambi Published; stesso operatore A solo riesce. Ripristino a stessa V6 e storico invariato."
+      },
+      {
+        "id": "QA-07469-DEC18-PUBLIC-LESSON-FIELD-DISPLAY-OPTIONS",
+        "requirement_ids": [
+          "CORE-10"
+        ],
+        "title": "Resa del campo lezione esplicitamente Public",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_PREREQUISITES_AND_LEARNING_WINDOWS.md#campo-lezione-esplicitamente-pubblico-e-opzioni-di-visualizzazione",
+        "evidence_note": "Campo esplicitamente Public in V2; Hide/no display persistono senza effetto sulla resa. Nessuna deduzione su ACL. #1995."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-18T14:03:18Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50309472026/artifacts/17232582346"
+    "createdAt": "2026-12-18T14:13:34Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50311739985/artifacts/17233828377"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
