@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-18T01:05:33.015785+00:00",
+  "generatedAt": "2026-12-18T01:16:45.069151+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "1dcf5e5b00e287efbc5fe61f79d15defc254bf69",
+  "sourceCommit": "725b688be8e07a1aa5890e2330e5c629b0425c40",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.48,
@@ -165,10 +165,10 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 18,
-    "issuesOpen": 39,
+    "prOpen": 17,
+    "issuesOpen": 37,
     "p0": 0,
-    "p1": 23
+    "p1": 21
   },
   "prs": [
     {
@@ -284,25 +284,6 @@
         "status": "completed",
         "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50193616813"
-      }
-    },
-    {
-      "number": 1956,
-      "title": "Conferma l’uscita dal quiz e mostra l’orario dell’ultimo salvataggio",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1956",
-      "status": "open",
-      "draft": false,
-      "updated": "2026-12-18T00:51:46Z",
-      "mergedAt": null,
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "33ddb477c0746e49acbab2329c271ad59ad853ac",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
       }
     },
     {
@@ -477,9 +458,9 @@
       "milestone": "1.0.0",
       "headSha": "c7d69282722be611d010d111133a0d3315e3314d",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50192385062"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -519,6 +500,25 @@
         "status": "unknown",
         "conclusion": null,
         "url": null
+      }
+    },
+    {
+      "number": 1956,
+      "title": "Conferma l’uscita dal quiz e mostra l’orario dell’ultimo salvataggio",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1956",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-18T01:16:23Z",
+      "mergedAt": "2026-12-18T01:16:22Z",
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "47edc6a811f825ea0039f77ecee21fb55975c07b",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50198429200"
       }
     },
     {
@@ -2083,26 +2083,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1825,
-      "title": "fix(jlms): conserva accesso e quiz aperti dopo la fine promozionale",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1825",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-16T18:36:00Z",
-      "mergedAt": "2026-12-16T18:35:57Z",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "e8e5add37ba8b2e8e9096b7d7edf395c865fda02",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -2129,18 +2109,6 @@
       ],
       "updated": "2026-12-17T23:42:38Z",
       "milestone": null
-    },
-    {
-      "number": 1945,
-      "title": "Quiz: «Back to the lesson» lascia perdere la risposta appena scelta senza un avviso",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1945",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-17T23:08:31Z",
-      "milestone": "1.0.0"
     },
     {
       "number": 1943,
@@ -2202,18 +2170,6 @@
         "P1"
       ],
       "updated": "2026-12-17T22:26:05Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1933,
-      "title": "Quiz: riaprendo un tentativo, l’orario «Answers saved» diventa quello del caricamento",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1933",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-17T22:25:49Z",
       "milestone": "1.0.0"
     },
     {
@@ -21524,8 +21480,8 @@
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-18T01:04:21Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50196654019/artifacts/17183605210"
+    "createdAt": "2026-12-18T01:15:52Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50198429200/artifacts/17183856075"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
