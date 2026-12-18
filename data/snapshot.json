@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-18T13:14:58.340181+00:00",
+  "generatedAt": "2026-12-18T13:27:10.150437+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "7a1f5176b1ce427384c5e5f298d90f64548f567f",
+  "sourceCommit": "8a594ec6e40ebd3681b14427a3d7a61e5e4fc2bd",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.91,
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 18,
+    "issuesOpen": 19,
     "p0": 1,
     "p1": 2
   },
   "prs": [
+    {
+      "number": 2006,
+      "title": "Registra collaudi su cache nativa, lingua e campi corso",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2006",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-18T13:26:44Z",
+      "mergedAt": "2026-12-18T13:26:41Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "3f2fd08f252e546f5764c50568894b8970cac0d2",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50303401757"
+      }
+    },
     {
       "number": 2005,
       "title": "Registra collaudi su Scheduler, materiali e iscrizioni",
@@ -406,9 +426,9 @@
       "milestone": "1.0.0",
       "headSha": "242316c5191bc31ba2d8872c1e6fa59cc7916903",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50272265532"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1733,29 +1753,18 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1867,
-      "title": "Registra collaudi Joomla su campi docente e anteprima destinatari",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1867",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-17T13:57:52Z",
-      "mergedAt": "2026-12-17T13:57:50Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "ccff68340a0f18be02caf386f6fcb436a89c0a46",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 2007,
+      "title": "Recupero attestati: con zero documenti la conferma attiva mostra un falso conflitto",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2007",
+      "priority": "Non assegnata",
+      "labels": [],
+      "updated": "2026-12-18T13:25:36Z",
+      "milestone": null
+    },
     {
       "number": 2004,
       "title": "I miei corsi: le schede di due edizioni dello stesso corso non sono distinguibili",
@@ -22255,13 +22264,69 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_SCHEDULER_AND_TIMED_QUIZ.md#iscrizioni-per-edizione-e-schede-indistinguibili",
         "evidence_note": "Due schede uguali senza versione/edizione; entrambe le destinazioni verificate aprendo da tastiera e distinte. #2004."
+      },
+      {
+        "id": "QA-07469-DEC18-NATIVE-PAGE-CACHE-POSITIVE-CONTROL",
+        "requirement_ids": [
+          "PERF-06",
+          "CORE-21",
+          "CORE-03"
+        ],
+        "title": "Cache pagina nativa e controllo positivo",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_CACHE_LANGUAGE_AND_FIELDS.md#cache-di-pagina-joomla",
+        "evidence_note": "Controllo Home genera un file; catalogo/aula/viste personali non lo incrementano. Due identità separate, revoca immediata e ripristino esatto; titolo editoriale fresco."
+      },
+      {
+        "id": "QA-07469-DEC18-NATIVE-EN-IT-OVERRIDE-QUIZ",
+        "requirement_ids": [
+          "CORE-06"
+        ],
+        "title": "Override EN/IT verificato nella stessa aula",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_CACHE_LANGUAGE_AND_FIELDS.md#override-e-lingua-per-utente",
+        "evidence_note": "Override EN/IT visualizzati nella lingua frontend del solo discente; rimozioni ripristinano originali e 0% invariato."
+      },
+      {
+        "id": "QA-07469-DEC18-NATIVE-COURSE-FIELD-LABEL-DISPLAY",
+        "requirement_ids": [
+          "CORE-10"
+        ],
+        "title": "Campo corso: etichetta, display e accesso nativi",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_CACHE_LANGUAGE_AND_FIELDS.md#campo-joomla-nel-contesto-corso",
+        "evidence_note": "Controllo corso positivo: Label Hide, Do not automatically display e Registered applicati; differente dal contesto docente #1995."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-18T13:13:39Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50301347789/artifacts/17229815418"
+    "createdAt": "2026-12-18T13:26:03Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50303401757/artifacts/17229568287"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
