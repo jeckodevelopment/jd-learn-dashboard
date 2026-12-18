@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-18T21:06:10.032460+00:00",
+  "generatedAt": "2026-12-18T21:16:07.301128+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "7f52e620b980737794f43513c6538d38ac9afafe",
+  "sourceCommit": "86c5155c6e2df1b8109664263a55d8bd97d359c3",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.91,
@@ -165,7 +165,7 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 1,
+    "prOpen": 0,
     "issuesOpen": 41,
     "p0": 1,
     "p1": 18
@@ -175,20 +175,40 @@
       "number": 2066,
       "title": "docs(qa): registra installazione pulita e transizioni native",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/2066",
-      "status": "open",
+      "status": "closed",
       "draft": false,
-      "updated": "2026-12-18T20:55:33Z",
+      "updated": "2026-12-18T21:15:50Z",
       "mergedAt": null,
       "labels": [
         "documentation",
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "244b18656819617e888c1bf279a7a05ee05e1aa7",
+      "headSha": "0dca9c1ffbab73798cfaec6936801c4d3ff6ca50",
+      "ci": {
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "number": 2067,
+      "title": "docs(qa): registra workflow delegato e accesso del discente",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2067",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-18T21:15:45Z",
+      "mergedAt": "2026-12-18T21:15:43Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "b52ef860c4b7935a1ee161f66838447283a12991",
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50386561873"
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50388510345"
       }
     },
     {
@@ -406,9 +426,9 @@
       "milestone": "1.0.0",
       "headSha": "ba18808e3037849f8f71be128c17b079fe044e0d",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50366321901"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1733,46 +1753,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "6a8cb2bfb355b43124b0a48b9d785745a5d986c7",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1948,
-      "title": "Registra collaudi su contrasto, quiz, override lingua e iscritti",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1948",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-17T23:33:09Z",
-      "mergedAt": "2026-12-17T23:33:06Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "7e326d0b2981b8ef9a2cd0fe294760a072f7ccb1",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1946,
-      "title": "Registra il collaudo 9K di copertine, consultazione ed editor nativo",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1946",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-17T23:20:21Z",
-      "mergedAt": "2026-12-17T23:20:19Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "444df8056d259d15db5692dcdd61ae7b4dd58a45",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -25528,13 +25508,147 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_YYD_NATIVE_LOT20.md#archivio-corso-e-storico-di-due-stati-diversi",
         "evidence_note": "Catalogo non mostra il corso; E19/E20 100% ed E21 0% conservate; accesso aula non disponibile, controllo altro corso valido."
+      },
+      {
+        "id": "QA-07469-DEC18-KX-CLEAN-INSTALL",
+        "requirement_ids": [
+          "CORE-22",
+          "JOO-01"
+        ],
+        "title": "Installazione ZIP pulita e accesso dal menu Joomla",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_KX_NATIVE_LOT02.md#installazione-pulita",
+        "evidence_note": "Installazione Joomla riuscita; dashboard aperta, categoria sintetica selezionata e corso salvato. Nessun feed o aggiornamento."
+      },
+      {
+        "id": "QA-07469-DEC18-KX-REVIEW-RESTORE",
+        "requirement_ids": [
+          "AUT-02",
+          "CORE-15"
+        ],
+        "title": "Giro completo revisione, pubblicazione, archiviazione e ripristino",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_KX_NATIVE_LOT02.md#revisione-e-pubblicazione",
+        "evidence_note": "Draft → In review con programma bloccato → Draft → Published → Archived → Published. Stessa V1 e lezione; solo ruolo amministratore."
+      },
+      {
+        "id": "QA-07469-DEC18-KX-TRANSITION-LOG",
+        "requirement_ids": [
+          "CORE-17"
+        ],
+        "title": "Cinque azioni del ciclo editoriale nel registro Joomla",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_KX_NATIVE_LOT02.md#registro-azioni",
+        "evidence_note": "Una riga per ciascuna azione review/return/publish/archive/restore, attore amministratore, corso #1 e versione 1."
+      },
+      {
+        "id": "QA-07469-DEC18-KX-REVIEWER-UPDATE",
+        "requirement_ids": [
+          "ACL-DET-01",
+          "CORE-15"
+        ],
+        "title": "Pubblicazione delegata distinta da report e rettifica",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_KX_NATIVE_LOT02.md#pubblicazione-con-revisore-delegato",
+        "evidence_note": "Con permesso di transizione conferma V1 → V2 riuscita; con diritto revocato non compaiono transizioni per V3. Report, export e correzione non concessi."
+      },
+      {
+        "id": "QA-07469-DEC18-KX-TRASH-DELETE-SEPARATION",
+        "requirement_ids": [
+          "ACL-DET-01",
+          "CORE-04"
+        ],
+        "title": "Cestino con permesso di eliminazione negato",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_KX_NATIVE_LOT02.md#cestino-e-diritto-di-eliminazione",
+        "evidence_note": "Con Edit State Allowed e Delete Denied resta possibile Restore; l'anteprima di eliminazione sparisce anche per il record senza dipendenze."
+      },
+      {
+        "id": "QA-07469-DEC18-KX-REVIEWER-LESSON-PREVIEW",
+        "requirement_ids": [
+          "AUT-03",
+          "CORE-04",
+          "SCR-13"
+        ],
+        "title": "Anteprima V3 in revisione propone una lezione che apre 403",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_KX_NATIVE_LOT02.md#anteprima-della-lezione-in-revisione",
+        "evidence_note": "Ricollaudato #2052 con un ruolo diverso e V3 In review: il programma è visibile, la lezione proposta apre 403 con chiave letterale."
+      },
+      {
+        "id": "QA-07469-DEC18-KX-RESTORED-LEARNER-E2E",
+        "requirement_ids": [
+          "AUT-02",
+          "STU-04",
+          "LCM-05"
+        ],
+        "title": "Riapertura separata e flusso discente fino al completamento",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_KX_NATIVE_LOT02.md#dalla-scheda-pubblica-al-completamento",
+        "evidence_note": "Il visitatore può navigare la scheda; accesso Joomla torna alla scheda. Aprire ammissioni non basta mentre l'erogazione è sospesa; dopo Resume, iscrizione e aula V2 funzionano, V3 resta in revisione. 0% → 100%."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-18T21:04:59Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50386561873/artifacts/17267455608"
+    "createdAt": "2026-12-18T21:13:40Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50388510345/artifacts/17267587104"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
