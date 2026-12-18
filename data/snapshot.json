@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-18T21:27:52.959100+00:00",
+  "generatedAt": "2026-12-18T21:36:58.663773+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "eebc60a0de786645efac95730874be06a7558b52",
+  "sourceCommit": "ac726a072bb8d6650fd1febf589c271d2b60790c",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.91,
@@ -171,6 +171,26 @@
     "p1": 18
   },
   "prs": [
+    {
+      "number": 2069,
+      "title": "docs(qa): registra gate video e blocco dei campi docente",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2069",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-18T21:36:38Z",
+      "mergedAt": "2026-12-18T21:36:34Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "a7831738208f7c587175442bb68df9c7afffd08f",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50392030797"
+      }
+    },
     {
       "number": 2068,
       "title": "docs(qa): registra isolamento delle edizioni e controllo autore/provider",
@@ -406,9 +426,9 @@
       "milestone": "1.0.0",
       "headSha": "08facb403e63813c165757aea59e32f1323ec86b",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50370396625"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1733,26 +1753,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "99e1a2be2d240d53d8799ee31af0c5c0569f033d",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1950,
-      "title": "Registra il collaudo 9K di uscita quiz, lezione a orario e materiali",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1950",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-17T23:52:39Z",
-      "mergedAt": "2026-12-17T23:52:37Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "b131b2a48e65fbed359f6fb9d3bf5eeef92d4ccb",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -25734,13 +25734,88 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_KX_NATIVE_LOT03.md#autore-senza-credenziali-del-provider",
         "evidence_note": "La configurazione del clone non fornisce un segreto server di prova: non verificati risposta con grant effettivo e rotazione. Non attribuita accettazione integrale."
+      },
+      {
+        "id": "QA-07469-DEC18-KX-VIDEO-PREFLIGHT-POSITIVE",
+        "requirement_ids": [
+          "PRO-05",
+          "VID-02"
+        ],
+        "title": "Preflight con provider inattivo e riproduzione tracciata con Vimeo attivo",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_KX_NATIVE_LOT04.md#preflight-e-video-tracciato",
+        "evidence_note": "Provider inattivo impedisce pubblicazione. Provider ripristinato, Vimeo 776515940 reale completa al 5% (V1, iscrizione #4, 100%) senza pulsante manuale."
+      },
+      {
+        "id": "QA-07469-DEC18-KX-VIDEO-ERROR-NO-FALLBACK",
+        "requirement_ids": [
+          "PRO-05",
+          "VID-08"
+        ],
+        "title": "Errore Vimeo non converte la regola di visione in manuale",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_KX_NATIVE_LOT04.md#errore-di-riproduzione-e-regola-manuale",
+        "evidence_note": "V2, sample 76979871: errore, nessun pulsante, 0%. V3 stesso campione ma regola manuale esplicita: 0 fino al clic, poi 100%. V1 e V2 invariati. #1898."
+      },
+      {
+        "id": "QA-07469-DEC18-KX-MP4-LAB-PREREQUISITES",
+        "requirement_ids": [
+          "PRO-05",
+          "VID-08"
+        ],
+        "title": "Collaudo MP4 privato bloccato dai prerequisiti del clone",
+        "result": "blocked",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_KX_NATIVE_LOT04.md#prerequisiti-mp4-privato",
+        "evidence_note": "Cartella privata e percorso ffprobe non configurati; consegna locale disabilitata. Nessun ripiego fuori scope."
+      },
+      {
+        "id": "QA-07469-DEC18-KX-TEACHER-AUTODISPLAY-RETEST",
+        "requirement_ids": [
+          "CORE-10"
+        ],
+        "title": "Campo docente Public con visualizzazione disattivata appare comunque",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_KX_NATIVE_LOT04.md#campo-docente-e-livello-di-accesso",
+        "evidence_note": "Campo e valore presenti da ospite con Do not automatically display; passare a Registered nasconde entrambi senza togliere il profilo. Conferma #1995, non controllo accesso fallito."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-18T21:27:07Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50390403167/artifacts/17268967650"
+    "createdAt": "2026-12-18T21:35:19Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50392030797/artifacts/17268707327"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
