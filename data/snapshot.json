@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-17T23:53:01.994643+00:00",
+  "generatedAt": "2026-12-18T00:10:05.718536+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "82cee430980a782a9b3454f305504ae03ab96347",
+  "sourceCommit": "5dc8c3e66756f1759b9207a29791e91874b1b65a",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.48,
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 41,
+    "issuesOpen": 42,
     "p0": 0,
-    "p1": 25
+    "p1": 26
   },
   "prs": [
+    {
+      "number": 1951,
+      "title": "Registra il collaudo 9K di materiali privati versionati e Preferenze",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1951",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-18T00:09:37Z",
+      "mergedAt": "2026-12-18T00:09:35Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "99e1a2be2d240d53d8799ee31af0c5c0569f033d",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50187341510"
+      }
+    },
     {
       "number": 1950,
       "title": "Registra il collaudo 9K di uscita quiz, lezione a orario e materiali",
@@ -446,9 +466,9 @@
       "milestone": "1.0.0",
       "headSha": "f9cc763a6937a9c1f9d2223592b569ed3b1c8346",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50160817363"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1735,29 +1755,21 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1816,
-      "title": "docs(qa): attestati e consenso di accesso all’audit",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1816",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-16T17:02:49Z",
-      "mergedAt": "2026-12-16T17:02:46Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "777e80b787b443a36df788009bc4b40f4594bc12",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1952,
+      "title": "Iscrizione manuale: il controllo su un discente non idoneo esce dal modulo con un errore rivolto all’operatore",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1952",
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-18T00:04:58Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1947,
       "title": "Aula: l’orario di apertura di una singola lezione non indica il fuso",
@@ -20898,13 +20910,70 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_QUIZ_EXIT_TIMED_LESSON_REPLACEMENT.md#dettagli-di-diagnostica-da-tastiera",
         "evidence_note": "Configuration checks si apre e si richiude con Invio, focus visibile; mostrati stati distinti. Nessun task eseguito o richiesta remota."
+      },
+      {
+        "id": "QA-07469-9K-CONSULTATION-VERSIONED-PRIVATE-TXT",
+        "requirement_ids": [
+          "MAT-02",
+          "AUT-04"
+        ],
+        "title": "Materiale privato distinto per versione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_PRIVATE_MATERIALS_AND_PREFERENCES.md#materiale-privato-distinto-per-versione",
+        "evidence_note": "Nel corso C la V4 pubblica il TXT privato #14, pronto, 59 byte. La V5 parte dalla copia #15, sostituita con il TXT da 93 byte. La revisione indica un materiale aggiunto, zero modificati e uno rimosso. Dopo pubblicazione l’iscritto #251 vede ancora V4/59 byte, mentre #252 su V5 vede 93 byte sotto lo stesso titolo. Roster: assegnazioni distinte V1/V4/V5; nessun completamento nella sola consultazione. Abilitata temporaneamente solo la consegna PHP, ciascuno ha usato il normale Download file sul proprio corso. File identici byte per byte alle sorgenti: V4 59 byte, SHA-256 d0e88aa619ee1626d1af58bfd283b1470249746aa9076498950aba5bc3f427c9; V5 93 byte, SHA-256 52f5d37efeeb320c96459f83f004757e26193d7988e84dfa8095b2fe55761eca. Ripristinato e verificato PHP No, scanner sempre No: metadati V4 presenti, collegamento assente. Nessuna verifica di altre identità, URL precedenti, scanner, proxy o hosting."
+      },
+      {
+        "id": "QA-07469-9K-PREFERENCES-KEYBOARD-NOSUBMIT",
+        "requirement_ids": [
+          "UI-16",
+          "CORE-07"
+        ],
+        "title": "Preferenze facoltative senza invio",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_PRIVATE_MATERIALS_AND_PREFERENCES.md#preferenze-facoltative-senza-invio",
+        "evidence_note": "Voce Joomla Registered Preferences #128 per #252. Il testo distingue comunicazioni educative/operative dalla casella facoltativa sui nuovi corsi, inizialmente non selezionata. Space seleziona e poi deseleziona; nessun submit o azione di consenso, outbox 0. Voce temporanea resa non pubblicata. Non prova salvataggio, conferma o revoca effettiva."
+      },
+      {
+        "id": "QA-07469-9K-PREFERENCES-DEDICATED-ROUTE",
+        "requirement_ids": [
+          "UI-16",
+          "CORE-07"
+        ],
+        "title": "Ritorno da Preferenze alla voce corsi",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_PRIVATE_MATERIALS_AND_PREFERENCES.md#ritorno-da-preferenze-alla-voce-corsi",
+        "evidence_note": "Il normale collegamento My courses nelle Preferenze sceglie /preferences/mycourses invece della voce Joomla configurata e mostra H1 e titolo browser generici. La voce dedicata dal menu principale apre alias e titolo personalizzati attesi. Riscontro aggiunto a #1937, senza cambio di stato o nuova issue."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-17T23:52:14Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50185798428/artifacts/17178136376"
+    "createdAt": "2026-12-18T00:09:18Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50187341510/artifacts/17177893983"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
