@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-18T08:06:11.318721+00:00",
+  "generatedAt": "2026-12-18T09:06:29.831389+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e",
+  "sourceCommit": "39de7e80311725614c071e364694df2e965a9e62",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.48,
@@ -167,10 +167,30 @@
     "requirements": 269,
     "prOpen": 0,
     "issuesOpen": 4,
-    "p0": 0,
+    "p0": 1,
     "p1": 2
   },
   "prs": [
+    {
+      "number": 1976,
+      "title": "Registra collaudi Vimeo e pubblicazione in consultazione",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1976",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-18T09:06:05Z",
+      "mergedAt": "2026-12-18T09:06:03Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "e728a92b77231e22e1411ea132570c5c2905df2f",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50261462485"
+      }
+    },
     {
       "number": 1975,
       "title": "Consenti di tornare ai percorsi dopo il rifiuto di pubblicazione o archiviazione",
@@ -497,9 +517,9 @@
       "milestone": "1.0.0",
       "headSha": "2b1892efba0aa191568c94c03f7427f580dca69b",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50204764534"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -516,9 +536,9 @@
       "milestone": "1.0.0",
       "headSha": "47edc6a811f825ea0039f77ecee21fb55975c07b",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50198429200"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1730,29 +1750,33 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1846,
-      "title": "Consenti ai docenti assegnati di aprire la composizione dal corso",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1846",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-17T09:41:34Z",
-      "mergedAt": "2026-12-17T09:41:31Z",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "1bf607ad08a7d84b64abadfc1b3f7e57f928d271",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1763,
+      "title": "Prima pubblicazione: corso di sola consultazione bloccato nonostante il preflight verde",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1763",
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-18T08:45:37Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 1898,
+      "title": "Collaudo Vimeo: metadati disponibili, ma la riproduzione non parte nell’aula di prova",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1898",
+      "priority": "P0",
+      "labels": [
+        "bug",
+        "P0"
+      ],
+      "updated": "2026-12-18T08:43:18Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1928,
       "title": "Verificare la visibilità dei campi aggiuntivi nelle lezioni pubblicate",
@@ -1766,18 +1790,6 @@
       "milestone": "1.0.0"
     },
     {
-      "number": 1898,
-      "title": "Collaudo Vimeo: metadati disponibili, ma la riproduzione non parte nell’aula di prova",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1898",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-17T20:46:00Z",
-      "milestone": "1.0.0"
-    },
-    {
       "number": 1575,
       "title": "Collaudo 1.0.0: verificare feed e changelog nel gestore aggiornamenti Joomla",
       "url": "https://github.com/jeckodevelopment/jd_learn/issues/1575",
@@ -1787,23 +1799,11 @@
       ],
       "updated": "2026-12-17T20:45:28Z",
       "milestone": "1.0.0"
-    },
-    {
-      "number": 1763,
-      "title": "Prima pubblicazione: corso di sola consultazione bloccato nonostante il preflight verde",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1763",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-17T18:57:19Z",
-      "milestone": "1.0.0"
     }
   ],
   "manualQa": {
     "schema": 1,
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "cases": [
       {
         "id": "QA-CERT-EXISTING-PDF-001",
@@ -20744,13 +20744,181 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_CONTENT_HISTORY_PLUGINS_CATALOG.md#immagine-del-contatto-nel-catalogo",
         "evidence_note": "Ospite vede iniziali e Registered il PNG decorativo atteso; stessa destinazione docente. Contatto/Public Unpublished, menu non pubblicato e account nuovamente bloccato."
+      },
+      {
+        "id": "QA-07469-DEC18-VIMEO-PLAYBACK-PROGRESS",
+        "requirement_ids": [
+          "VID-02",
+          "PVD-02"
+        ],
+        "title": "Vimeo: riproduzione effettiva e progresso persistente",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_VIMEO_AND_CONSULTATION.md#riproduzione-vimeo-e-progresso",
+        "evidence_note": "Durata 5 s; Play→Replay; Registered iscritto a 0% completa la lezione e resta al 100% dopo ricarica. Clip autorizzata non in elenco."
+      },
+      {
+        "id": "QA-07469-DEC18-VIMEO-PUBLIC-PREVIEW",
+        "requirement_ids": [
+          "VID-02",
+          "PVD-02",
+          "PVD-05"
+        ],
+        "title": "Vimeo: confronto con il campione pubblico in anteprima",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_VIMEO_AND_CONSULTATION.md#confronto-con-il-video-pubblico-originale",
+        "evidence_note": "Solo bozza V2; durata 62 s, Play termina con Video provider unavailable. V1 invariata. #1898 aperta, causa indeterminata."
+      },
+      {
+        "id": "QA-07469-DEC18-VIMEO-PLUGIN-DISABLE-RESTORE",
+        "requirement_ids": [
+          "PVD-05"
+        ],
+        "title": "Vimeo: disattivazione e ripristino del plugin",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_VIMEO_AND_CONSULTATION.md#disattivazione-e-riattivazione-del-provider",
+        "evidence_note": "V1 e discente già al 100%: plugin disattivato, avviso e zero iframe senza perdere il completamento; riattivazione ripristina un iframe e conserva il 100%. Nuovo Registered con plugin disattivato: zero iframe e 0% dopo ricarica, nessun completamento."
+      },
+      {
+        "id": "QA-07469-DEC18-VIMEO-SESSION-PROGRESS",
+        "requirement_ids": [
+          "STU-03"
+        ],
+        "title": "Progresso Vimeo in una nuova sessione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_VIMEO_AND_CONSULTATION.md#sessione-e-velocità-di-riproduzione",
+        "evidence_note": "Nuova sessione autenticata nello stesso browser: 100% conservato; nessun altro browser, dispositivo o uso offline."
+      },
+      {
+        "id": "QA-07469-DEC18-VIMEO-PLAYBACK-RATE",
+        "requirement_ids": [
+          "STU-05"
+        ],
+        "title": "Velocità Vimeo effettiva e persistente",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_VIMEO_AND_CONSULTATION.md#sessione-e-velocità-di-riproduzione",
+        "evidence_note": "1.25× selezionata e conservata dopo ricarica; velocità effettiva 1.25 e 100% invariato. Ripristinata 1×; lingue, sottotitoli e altri provider non provati."
+      },
+      {
+        "id": "QA-07469-DEC18-CURRICULUM-UNSAVED",
+        "requirement_ids": [
+          "AUT-01",
+          "SCR-13"
+        ],
+        "title": "Protezione del titolo non salvato in curriculum",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_VIMEO_AND_CONSULTATION.md#cambio-lezione-e-riordino-con-modifiche-non-salvate",
+        "evidence_note": "Annullamento del cambio lezione e di Move down preserva titolo digitato e ordine A/B; cambio esplicitamente confermato scarta solo la modifica non salvata."
+      },
+      {
+        "id": "QA-07469-DEC18-MATERIAL-STALE-DESCRIPTION",
+        "requirement_ids": [
+          "MAT-02",
+          "HTTP-04"
+        ],
+        "title": "Recupero contestuale descrizione materiale concorrente",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_VIMEO_AND_CONSULTATION.md#conflitto-su-descrizione-di-un-materiale",
+        "evidence_note": "Scheda B salva; A mostra bozza non salvata esatta e conserva il valore B persistito. ID e TXT di 51 byte invariati; descrizione originale ripristinata."
+      },
+      {
+        "id": "QA-07469-DEC18-SUSPENDED-DELIVERY-NO-ENROLMENT",
+        "requirement_ids": [
+          "ISC-01"
+        ],
+        "title": "Disponibilità iscrizione con erogazione sospesa",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_VIMEO_AND_CONSULTATION.md#avvio-in-erogazione-sospesa",
+        "evidence_note": "Ammissioni riaperte mentre V1 sospesa: nessun comando o 403, conteggio invariato a uno; Resume ripristina Enroll and start. Non provato il precedente da archivio."
+      },
+      {
+        "id": "QA-07469-DEC18-CONSULTATION-FIRST-PUBLISH",
+        "requirement_ids": [
+          "AUT-03",
+          "LES-01"
+        ],
+        "title": "Prima pubblicazione in sola consultazione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_VIMEO_AND_CONSULTATION.md#prima-pubblicazione-in-sola-consultazione",
+        "evidence_note": "V1 pubblicata con un modulo e due testi facoltativi senza prerequisiti; Registered legge entrambi senza progresso né comando di completamento. #1763 non riprodotta."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-18T05:45:02Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218"
+    "createdAt": "2026-12-18T09:03:21Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50261462485/artifacts/17211730131"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
