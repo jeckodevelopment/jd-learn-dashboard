@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-18T00:19:41.763215+00:00",
+  "generatedAt": "2026-12-18T00:30:24.394377+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "7968929d1d866a77ccbab4abd5e191c3fb79e165",
+  "sourceCommit": "24334363ade8922f0c720034a594b87232db0fba",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.48,
@@ -165,12 +165,186 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 6,
+    "prOpen": 11,
     "issuesOpen": 42,
     "p0": 0,
     "p1": 26
   },
   "prs": [
+    {
+      "number": 1957,
+      "title": "Correggi sei difetti di collaudo di materiali, docenti e iscrizioni",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1957",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-18T00:29:19Z",
+      "mergedAt": null,
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "5940b95398cfdb400d588dc114a88b775a73fc10",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50192750220"
+      }
+    },
+    {
+      "number": 1963,
+      "title": "Impedisci l’iscrizione automatica senza avvio quando l’erogazione è sospesa",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1963",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-18T00:28:06Z",
+      "mergedAt": null,
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "1d8cd6388f226fdac4ec72f24fa04a05564a6a74",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50192568603"
+      }
+    },
+    {
+      "number": 1965,
+      "title": "Richiede una nuova anteprima quando cambia l’iscrizione manuale",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1965",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-18T00:27:27Z",
+      "mergedAt": null,
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "50d66f46d4121b5a4a00d0e79565b0248b3e46b7",
+      "ci": {
+        "status": "completed",
+        "conclusion": "failure",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50192465464"
+      }
+    },
+    {
+      "number": 1960,
+      "title": "Valida senza alterazioni l’ora locale nel calendario corsi",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1960",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-18T00:26:54Z",
+      "mergedAt": null,
+      "labels": [
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "c7d69282722be611d010d111133a0d3315e3314d",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50192385062"
+      }
+    },
+    {
+      "number": 1955,
+      "title": "Corregge il collegamento al menu I miei corsi da attestati e preferenze",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1955",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-18T00:26:53Z",
+      "mergedAt": null,
+      "labels": [
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "ff11b60086afff27307c0be450927a7ada918802",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50190870650"
+      }
+    },
+    {
+      "number": 1954,
+      "title": "Collega gli aiuti e rende accessibile la sorgente degli editor JD Learn",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1954",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-12-18T00:26:37Z",
+      "mergedAt": null,
+      "labels": [
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "34feef27163e0145db43f44f8a9f69ddb9c677fb",
+      "ci": {
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50192342290"
+      }
+    },
+    {
+      "number": 1964,
+      "title": "Recupera la descrizione di un materiale dopo un conflitto di salvataggio",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1964",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-18T00:26:14Z",
+      "mergedAt": null,
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "019a05022899b2e793f25dd57b59cba56830dee0",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50192284971"
+      }
+    },
+    {
+      "number": 1958,
+      "title": "Correggi testo, diagnostica e accessibilità emersi dai collaudi",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1958",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-12-18T00:23:01Z",
+      "mergedAt": null,
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "7a1b80f670f861944e9dfb43f91fc51629de64f0",
+      "ci": {
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50191796679"
+      }
+    },
+    {
+      "number": 1962,
+      "title": "Protegge le modifiche nel programma e chiarisce il titolo della lezione",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1962",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-18T00:22:03Z",
+      "mergedAt": null,
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "21a553fc4bb686550d41170838c5c5265218817c",
+      "ci": {
+        "status": "completed",
+        "conclusion": "failure",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50191651204"
+      }
+    },
     {
       "number": 1956,
       "title": "Conferma l’uscita dal quiz e mostra l’orario dell’ultimo salvataggio",
@@ -185,48 +359,9 @@
       "milestone": "1.0.0",
       "headSha": "33ddb477c0746e49acbab2329c271ad59ad853ac",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50191262687"
-      }
-    },
-    {
-      "number": 1958,
-      "title": "Correggi testo, diagnostica e accessibilità emersi dai collaudi",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1958",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-18T00:18:40Z",
-      "mergedAt": null,
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "0f0774b01f853c1d3f72cfe8919e4f476171dea8",
-      "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50191141547"
-      }
-    },
-    {
-      "number": 1957,
-      "title": "Correggi sei difetti di collaudo di materiali, docenti e iscrizioni",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1957",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-18T00:18:20Z",
-      "mergedAt": null,
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "89e5d08db7351368671accc98545a79e79696128",
-      "ci": {
-        "status": "in_progress",
-        "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50191088911"
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50191262687"
       }
     },
     {
@@ -249,41 +384,23 @@
       }
     },
     {
-      "number": 1955,
-      "title": "Corregge il collegamento al menu I miei corsi da attestati e preferenze",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1955",
-      "status": "open",
+      "number": 1961,
+      "title": "Registra il collaudo 9K di catalogo, editor e filtri personali",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1961",
+      "status": "merged",
       "draft": false,
-      "updated": "2026-12-18T00:16:55Z",
-      "mergedAt": null,
+      "updated": "2026-12-18T00:29:52Z",
+      "mergedAt": "2026-12-18T00:29:50Z",
       "labels": [
+        "documentation",
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "ff11b60086afff27307c0be450927a7ada918802",
+      "headSha": "bf97287e81cfad1e3a950d252697f05c0cf3c804",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50190870650"
-      }
-    },
-    {
-      "number": 1954,
-      "title": "Collega gli aiuti e rende accessibile la sorgente degli editor JD Learn",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1954",
-      "status": "open",
-      "draft": false,
-      "updated": "2026-12-18T00:14:57Z",
-      "mergedAt": null,
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "ba590f77d1500ab28f5ed0f1be731f3d3e2bb77a",
-      "ci": {
-        "status": "in_progress",
-        "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50190560119"
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50191532058"
       }
     },
     {
@@ -341,9 +458,9 @@
       "milestone": "1.0.0",
       "headSha": "b131b2a48e65fbed359f6fb9d3bf5eeef92d4ccb",
       "ci": {
-        "status": "completed",
-        "conclusion": "cancelled",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50185798495"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -361,9 +478,9 @@
       "milestone": "1.0.0",
       "headSha": "6a8cb2bfb355b43124b0a48b9d785745a5d986c7",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50184193166"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -381,9 +498,9 @@
       "milestone": "1.0.0",
       "headSha": "7e326d0b2981b8ef9a2cd0fe294760a072f7ccb1",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50182713599"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -401,9 +518,9 @@
       "milestone": "1.0.0",
       "headSha": "444df8056d259d15db5692dcdd61ae7b4dd58a45",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50180560097"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -421,9 +538,9 @@
       "milestone": "1.0.0",
       "headSha": "5fba7d95720409701937d9cb7dcd10bbd1edfde2",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50178896882"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -441,9 +558,9 @@
       "milestone": "1.0.0",
       "headSha": "e55aa23abe845b543f7b77c45fa489b5109e139b",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50177333438"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1845,26 +1962,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "7e2c078190123356c3d8c9c39efeb531d3c8f610",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1819,
-      "title": "docs(qa): accetta LES-01 e SCR-06 e registra i task Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1819",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-16T17:35:44Z",
-      "mergedAt": "2026-12-16T17:35:41Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "a582c4c1f951c89b32843a21c0a66f811b46ad6b",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -21138,13 +21235,88 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_CONTACTS_FINDER_RESTORE.md#finder-su-archiviazione-e-ripristino-del-corso",
         "evidence_note": "Dato corso pubblico, indice ritirato all’archiviazione e ripristinato automaticamente; tornando a Registered sparisce. Stessi tre ID di iscrizione, didattica e ammissioni riaperte a parte."
+      },
+      {
+        "id": "QA-07469-9K-CATALOG-MENU-ORDER-SUMMARY",
+        "requirement_ids": [
+          "CFG-01",
+          "UI-09"
+        ],
+        "title": "Precedenza delle opzioni di ordinamento e riassunti del catalogo",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_CATALOG_LESSON_FILTERS.md#precedenza-delle-opzioni-catalogo",
+        "evidence_note": "La voce locale adotta titolo e zero riassunti; Most recent prevale fino a Clear filters; ripristinati entrambi Use Global."
+      },
+      {
+        "id": "QA-07469-9K-DRAFT-LESSON-TYPE-ROUNDTRIP",
+        "requirement_ids": [
+          "SCR-13",
+          "DOC-06"
+        ],
+        "title": "Valori non salvati nel passaggio fra tipi lezione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_CATALOG_LESSON_FILTERS.md#titolo-e-testo-non-salvati-nei-tipi-di-lezione",
+        "evidence_note": "Titolo e testo conservati nei tipi testo/documento/audio/video; guida contestuale; Cancel non aggiunge una lezione."
+      },
+      {
+        "id": "QA-07469-9K-PERSONAL-LEARNING-STATUS-FILTERS",
+        "requirement_ids": [
+          "SCR-05"
+        ],
+        "title": "Filtri dello stato di apprendimento nella lista personale",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_CATALOG_LESSON_FILTERS.md#filtri-dello-stato-di-apprendimento",
+        "evidence_note": "Tastiera e aria-current per tre stati; completati A/B, consultazione C in corso, vuoto per Non iniziati, ritorno a tutti."
+      },
+      {
+        "id": "QA-07469-9K-FINDER-CATEGORY-PUBLISH",
+        "requirement_ids": [
+          "CAT-04",
+          "CORE-01"
+        ],
+        "title": "Indice Finder e pubblicazione della categoria",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_CATALOG_LESSON_FILTERS.md#indice-finder-e-pubblicazione-della-categoria",
+        "evidence_note": "Unpublish Item ritira la riga Finder e tutte e tre le schede, Publish Item le ripristina senza Index; Registered ripristinato, tre iscrizioni invariate."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-18T00:18:54Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50189829045/artifacts/17178967590"
+    "createdAt": "2026-12-18T00:29:27Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50191796679/artifacts/17180108033"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
