@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-18T10:26:08.062923+00:00",
+  "generatedAt": "2026-12-18T10:37:57.923591+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "7b8ae198c3ce89ec95731ead0fdbad277b83e403",
+  "sourceCommit": "aaf2162faeba2ce4d4696a8f8abe234ac6321891",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.48,
@@ -171,6 +171,26 @@
     "p1": 2
   },
   "prs": [
+    {
+      "number": 1988,
+      "title": "Registra collaudi su migrazione, logout, calendario e copertina",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1988",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-18T10:37:33Z",
+      "mergedAt": "2026-12-18T10:37:30Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "d52c4216e07a3f418313b838619256409f7c9849",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50276360393"
+      }
+    },
     {
       "number": 1984,
       "title": "Registra collaudi su ciclo di vita, Finder e risorse video",
@@ -423,9 +443,9 @@
       "milestone": "1.0.0",
       "headSha": "bee92425bf54da4c06ff071f2cf8e7fbe78aabcd",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50221457142"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -442,9 +462,9 @@
       "milestone": "1.0.0",
       "headSha": "a5dbb0bf498358ab652f8e2457e6e83dde982b60",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50219946938"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1730,29 +1750,18 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1853,
-      "title": "Registra ricollaudi Joomla su iscrizioni e anteprima migrazione",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1853",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-17T10:59:19Z",
-      "mergedAt": "2026-12-17T10:59:16Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "6da2d0d9bd91a7bf03ea44de1aa8dfa2ad8ce8d6",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1986,
+      "title": "I miei corsi: il logout nativo torna alla pagina protetta e mostra 401",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1986",
+      "priority": "Non assegnata",
+      "labels": [],
+      "updated": "2026-12-18T10:26:41Z",
+      "milestone": null
+    },
     {
       "number": 1987,
       "title": "Calendario: l’avviso sul cambio dell’ora rimanda a UTC, ma il selettore non offre UTC",
@@ -1760,15 +1769,6 @@
       "priority": "Non assegnata",
       "labels": [],
       "updated": "2026-12-18T10:21:34Z",
-      "milestone": null
-    },
-    {
-      "number": 1986,
-      "title": "I miei corsi: il logout nativo torna alla pagina protetta e mostra 401",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1986",
-      "priority": "Non assegnata",
-      "labels": [],
-      "updated": "2026-12-18T10:18:52Z",
       "milestone": null
     },
     {
@@ -21417,13 +21417,122 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_LIFECYCLE_FINDER_AND_VIDEO.md#singolare-nel-dettaglio-percorso",
         "evidence_note": "Cassiopeia: 1 lessons in en-GB e 1 lezioni in it-IT; quattro lezioni corrette, scheda autonoma al singolare. Ripristinato en-GB. #1983, UI-19 invariata."
+      },
+      {
+        "id": "QA-07469-DEC18-VIDEO-MIGRATION-STATE-NOT-PLAYHEAD",
+        "requirement_ids": [
+          "VID-08"
+        ],
+        "title": "Migrazione esplicita dello stato, non della posizione video",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_MIGRATION_LOGOUT_AND_CALENDAR.md#migrazione-esplicita-stato-sì-posizione-no",
+        "evidence_note": "Una nuova V2 al 100%, V1 Migrated al 100% con data immutata, altre iscrizioni intatte; Review V2 e Play effettivo partono da quasi zero."
+      },
+      {
+        "id": "QA-07469-DEC18-VIDEO-MIGRATION-LEGACY-STATUS",
+        "requirement_ids": [
+          "VID-08"
+        ],
+        "title": "Stato legacy inatteso nella nuova iscrizione",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_MIGRATION_LOGOUT_AND_CALENDAR.md#stato-legacy-inatteso-dopo-la-migrazione",
+        "evidence_note": "Nuova V2 mostra Completed (legacy status) invece di Active + Completed, a differenza di una normale V2. #1985."
+      },
+      {
+        "id": "QA-07469-DEC18-PRIVATE-MENUS-DEFAULT-LOGOUT",
+        "requirement_ids": [
+          "CFG-03"
+        ],
+        "title": "Logout da My Courses, My Certificates e Preferences",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_MIGRATION_LOGOUT_AND_CALENDAR.md#logout-da-tre-viste-riservate",
+        "evidence_note": "Logout effettivo con destinazione Joomla vuota, ma ciascuna voce privata ritorna 401; il catalogo mostra login ospite. #1986."
+      },
+      {
+        "id": "QA-07469-DEC18-DST-GAP-AND-FOLD-CONTEXTUAL",
+        "requirement_ids": [
+          "CORE-20"
+        ],
+        "title": "Rifiuto contestuale delle ore inesistente e ambigua",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_MIGRATION_LOGOUT_AND_CALENDAR.md#ore-locali-inesistente-e-ambigua",
+        "evidence_note": "Europe/Rome gap e fold rifiutati conservando input; Use global con sito UTC salva l’orario esatto. Ripristinato calendario originale. #1906."
+      },
+      {
+        "id": "QA-07469-DEC18-DST-PER-COURSE-UTC-OPTION",
+        "requirement_ids": [
+          "CORE-20"
+        ],
+        "title": "Zona UTC suggerita ma assente nel selettore del corso",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_MIGRATION_LOGOUT_AND_CALENDAR.md#opzione-utc-non-selezionabile",
+        "evidence_note": "Nessuna voce UTC/Etc esplicita; Use global funziona sul clone UTC, globale non UTC non esercitata. #1987."
+      },
+      {
+        "id": "QA-07469-DEC18-NATIVE-COVER-PICKER-LOCAL-REFERENCE",
+        "requirement_ids": [
+          "CAT-02",
+          "CORE-12"
+        ],
+        "title": "Selezione nativa e copertina pubblica locale",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_MIGRATION_LOGOUT_AND_CALENDAR.md#selettore-nativo-della-copertina",
+        "evidence_note": "PNG 96×54 selezionato, riferimento trasferito, alt e percorso locale corretti. Ripulito mantenendo Published. Tastiera/seconda selezione non concluse."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-18T10:23:40Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50274287093/artifacts/17216392584"
+    "createdAt": "2026-12-18T10:36:22Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50276360393/artifacts/17217943456"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
