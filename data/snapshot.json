@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-18T11:45:25.132442+00:00",
+  "generatedAt": "2026-12-18T11:55:48.710838+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "33edc335c821d320887eada4cd8a44580ccaf8cd",
+  "sourceCommit": "ed2afcf028770499f5c4535cae15d373affba947",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.91,
@@ -171,6 +171,26 @@
     "p1": 2
   },
   "prs": [
+    {
+      "number": 1997,
+      "title": "Registra collaudi su riordino e autore delegato",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1997",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-18T11:55:29Z",
+      "mergedAt": "2026-12-18T11:55:26Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "9afd29ce81ab199de2be14a08464845a529bc62f",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50288960122"
+      }
+    },
     {
       "number": 1996,
       "title": "Registra collaudi su profili, ricollocazione e intervalli Vimeo",
@@ -386,9 +406,9 @@
       "milestone": "1.0.0",
       "headSha": "a785c98bb4ff8896c3917cceb4c204979b29b7e9",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1727,26 +1747,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "34faa78f9a1c780102eb7b232ba866c1ade4f150",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1860,
-      "title": "Corregge il ritorno dopo il logout nativo dal quiz",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1860",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-17T12:25:04Z",
-      "mergedAt": "2026-12-17T12:25:02Z",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "9c6b45a22244e39ddf667d420fc59fe78738230f",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -21864,13 +21864,50 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_TEACHER_FIELDS_PROFILE_AND_INTERVALS.md#policy-video-legacy-e-provider-non-disponibile",
         "evidence_note": "Blocked e Explicit load legacy: messaggio di blocco, nessun accredito; Show player con plugin disabilitato: messaggio indisponibile, nessun iframe o Mark e 0%."
+      },
+      {
+        "id": "QA-07469-DEC18-CURRICULUM-POINTER-WITH-CLEAN-AND-DIRTY-DRAFT",
+        "requirement_ids": [
+          "CORE-20",
+          "SCR-13"
+        ],
+        "title": "Riordino con puntatore e protezione della bozza in modifica",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_CURRICULUM_POINTER_AND_DELEGATED_AUTHOR.md#riordino-con-puntatore",
+        "evidence_note": "B/A persistito dopo reload, poi A/B ripristinato. In edit i grip non appaiono e l’input resta; Cancel confermato ripristina i grip senza modifiche persistenti."
+      },
+      {
+        "id": "QA-07469-DEC18-TEACHER-HELP-D2-DELEGATED-AUTHOR",
+        "requirement_ids": [
+          "DOC-03"
+        ],
+        "title": "Guida docente D2: autore delegato e discente V1",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_CURRICULUM_POINTER_AND_DELEGATED_AUTHOR.md#guida-d2-autore-delegato-e-discente-v1",
+        "evidence_note": "L’autore delegato crea/pubblica V1 e salva V2 solo come bozza. Altro discente iscritto realmente a V1 con lezione originale e 0%. In pubblicazione amministrativa V2 il catalogo cambia titolo ma l’unica iscrizione resta V1 Active 0%."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-18T11:31:28Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50285316574/artifacts/17222325619"
+    "createdAt": "2026-12-18T11:54:57Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50288960122/artifacts/17222642888"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
