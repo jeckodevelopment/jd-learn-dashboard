@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-18T12:08:27.641786+00:00",
+  "generatedAt": "2026-12-18T12:19:13.442406+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "c9b4dfcb510f4bf65416b6db87bc71555e8daa52",
+  "sourceCommit": "b2564f3eb96f130dc367bd52a1711e0f5eb2f93a",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.91,
@@ -171,6 +171,26 @@
     "p1": 2
   },
   "prs": [
+    {
+      "number": 2000,
+      "title": "Registra collaudi su finestre, storico e ripresa",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2000",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-18T12:18:52Z",
+      "mergedAt": "2026-12-18T12:18:49Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "4e573915507f7b9858aaad41cbcb7a3e27e59496",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50292558715"
+      }
+    },
     {
       "number": 1998,
       "title": "Registra override lingua e sostituzione selettiva dei materiali",
@@ -1728,26 +1748,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "00350d75fc80bb87dd995df61588d67b3fca0c3e",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1863,
-      "title": "Registra ricollaudi Joomla su storico discente, logout e campi",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1863",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-17T12:51:04Z",
-      "mergedAt": "2026-12-17T12:51:02Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "dfa9cebed60ad9e2fe5253c6d1389df3768632cc",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -21948,13 +21948,109 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_LANGUAGE_OVERRIDE.md#sostituzione-dellallegato-nel-corso",
         "evidence_note": "CSV 55 B collegato alla lezione come #11; sostituito soltanto il corso #10 con TXT 61 B; #11 e gli allegati preesistenti invariati, link sintetici rimossi dalla bozza."
+      },
+      {
+        "id": "QA-07469-DEC18-CATALOG-LEARNING-WINDOW-V1-V2",
+        "requirement_ids": [
+          "AUT-04",
+          "DOC-03",
+          "CORE-20"
+        ],
+        "title": "Scadenze editoriali e didattiche con iscrizione storica",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_WINDOWS_PDF_AND_VIDEO_RESUME.md#finestre-del-catalogo-e-della-didattica",
+        "evidence_note": "Fine pubblicazione ritira il catalogo ma non Resume della V1; fine didattica blocca nuova iscrizione V2 ma non cambia il risultato osservato sull’edizione V1 già assegnata."
+      },
+      {
+        "id": "QA-07469-DEC18-CERT-PDF-SNAPSHOT-AFTER-NATIVE-NAME-EDIT",
+        "requirement_ids": [
+          "CERT-04"
+        ],
+        "title": "PDF emesso invariato dopo variazione del nome Joomla",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_WINDOWS_PDF_AND_VIDEO_RESUME.md#pdf-emesso-prima-e-dopo-rinomina",
+        "evidence_note": "Due download del titolare, prima e dopo la modifica del Name, PDF identici byte per byte e SHA-256, 1.586 B; nessuna rigenerazione."
+      },
+      {
+        "id": "QA-07469-DEC18-VIMEO-ACTUAL-PLAYHEAD-AFTER-RELOGIN",
+        "requirement_ids": [
+          "STU-03",
+          "PRO-06",
+          "EDGE-08"
+        ],
+        "title": "Ripresa effettiva Vimeo attraverso nuovi login Joomla",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_WINDOWS_PDF_AND_VIDEO_RESUME.md#ripresa-vimeo-dopo-logout-e-login",
+        "evidence_note": "Dopo pausa a 14,99 s e nuovo login, currentTime 20,160 entro 6,10 s reali a 1×: offset minimo 14,06 s; 0% invariato, stesso dispositivo/browser."
+      },
+      {
+        "id": "QA-07469-DEC18-COURSE-STALE-FORM-RELOAD",
+        "requirement_ids": [
+          "HTTP-04",
+          "AUT-01"
+        ],
+        "title": "Ricarica ambigua dopo conflitto di revisione del corso",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_WINDOWS_PDF_AND_VIDEO_RESUME.md#conflitto-delleditor-e-ricarica",
+        "evidence_note": "A viene respinto e B resta persistito; reload di B mostra temporaneamente l’input non salvato di A. #1999."
+      },
+      {
+        "id": "QA-07469-DEC18-GUEST-TXT-PREVIEW-PRIVATE-CSV-NOT-LISTED",
+        "requirement_ids": [
+          "MAT-02",
+          "MAT-03"
+        ],
+        "title": "Anteprima ospite selettiva di un allegato",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_WINDOWS_PDF_AND_VIDEO_RESUME.md#anteprima-ospite-del-solo-txt-selezionato",
+        "evidence_note": "Con consegna protetta attiva il TXT preview 61 B è scaricato intatto dal link nativo; CSV privato non elencato. Disabilitando la consegna il link scompare."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-18T12:07:33Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50290519662/artifacts/17224877505"
+    "createdAt": "2026-12-18T12:17:47Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50292558715/artifacts/17226155500"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
