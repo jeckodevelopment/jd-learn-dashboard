@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-18T02:06:40.946107+00:00",
+  "generatedAt": "2026-12-18T02:20:26.079375+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "ec74d2b7512e07d8839c3f82f960eab977a1dbac",
+  "sourceCommit": "406d2088c152b0867b448f9e24db160eb81257e7",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.48,
@@ -165,10 +165,10 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 16,
-    "issuesOpen": 37,
+    "prOpen": 15,
+    "issuesOpen": 31,
     "p0": 0,
-    "p1": 21
+    "p1": 16
   },
   "prs": [
     {
@@ -445,26 +445,6 @@
       }
     },
     {
-      "number": 1958,
-      "title": "Correggi testo, diagnostica e accessibilità emersi dai collaudi",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1958",
-      "status": "open",
-      "draft": false,
-      "updated": "2026-12-18T00:23:01Z",
-      "mergedAt": null,
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "7a1b80f670f861944e9dfb43f91fc51629de64f0",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
       "number": 1959,
       "title": "Mostra subito la copertina corrente in scheda e catalogo",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1959",
@@ -481,6 +461,26 @@
         "status": "unknown",
         "conclusion": null,
         "url": null
+      }
+    },
+    {
+      "number": 1958,
+      "title": "Correggi testo, diagnostica e accessibilità emersi dai collaudi",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1958",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-18T02:20:07Z",
+      "mergedAt": "2026-12-18T02:20:05Z",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "528674b409ffb6a0c63c4ed4fc5d961b75f05a56",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50207216860"
       }
     },
     {
@@ -2043,41 +2043,9 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1827,
-      "title": "fix(jlms): corregge programma, anteprima email e limite del recupero PDF",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1827",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-16T19:17:38Z",
-      "mergedAt": "2026-12-16T19:17:33Z",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "25f017ff391351ce543998a9775740fe1d512f20",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
-    {
-      "number": 1952,
-      "title": "Iscrizione manuale: il controllo su un discente non idoneo esce dal modulo con un errore rivolto all’operatore",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1952",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-18T00:04:58Z",
-      "milestone": "1.0.0"
-    },
     {
       "number": 1947,
       "title": "Aula: l’orario di apertura di una singola lezione non indica il fuso",
@@ -2141,18 +2109,6 @@
       "milestone": "1.0.0"
     },
     {
-      "number": 1934,
-      "title": "Scheda corso: una iscrizione annullata è presentata come «You are already enrolled»",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1934",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-17T22:26:05Z",
-      "milestone": "1.0.0"
-    },
-    {
       "number": 1930,
       "title": "Diagnostica Scheduler: indicazione sugli invii manuali anche per pulizia materiali e recupero attestati",
       "url": "https://github.com/jeckodevelopment/jd_learn/issues/1930",
@@ -2162,30 +2118,6 @@
         "P2"
       ],
       "updated": "2026-12-17T21:59:54Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1927,
-      "title": "Materiali extra: il riuso già presente nello stesso ambito manda l'editor su una pagina 409",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1927",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-17T21:59:19Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1925,
-      "title": "Teacher profile: the Website field saves but no public link is shown",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1925",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-17T21:36:19Z",
       "milestone": "1.0.0"
     },
     {
@@ -2222,29 +2154,6 @@
         "P1"
       ],
       "updated": "2026-12-17T21:20:06Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1918,
-      "title": "Extra materials: a format rejection leaves the editor and loses the pending form inputs",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1918",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-17T21:19:50Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1917,
-      "title": "Public material preview shows 0.00 MiB for non-empty small files",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1917",
-      "priority": "P2",
-      "labels": [
-        "P2"
-      ],
-      "updated": "2026-12-17T21:19:17Z",
       "milestone": "1.0.0"
     },
     {
@@ -21460,8 +21369,8 @@
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-18T01:59:19Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50204764534/artifacts/17186575482"
+    "createdAt": "2026-12-18T02:19:23Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50207216860/artifacts/17188320022"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

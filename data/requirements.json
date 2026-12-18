@@ -60,7 +60,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Superata",
-    "prs": "153;159;162;177;179;183;235;1552;1844",
+    "prs": "153;159;162;177;179;183;235;1552;1844;1958",
     "todo": "Nessuno nel ciclo editoriale e preview read-only dei contenuti core; quiz non simulati.",
     "tests": "Nessuna nel perimetro AUT-02 1.0.0: ciclo editoriale, ruolo autorizzato, anteprima in sola lettura e copia di lavoro collaudati.",
     "criteria": "Ciclo editoriale.  Bozza → in revisione → pubblicato → archiviato. Pubblicazione riservata ai ruoli autorizzati; date di inizio/fine opzionali. Anteprima come studente senza alterare statistiche reali. Il workflow autorizza la pubblicazione degli aggiornamenti, senza imporre il ritiro del corso vigente per modificarlo; una versione di lavoro non sostituisce quella pubblicata fino alla transizione autorizzata."
@@ -357,7 +357,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Superata",
-    "prs": "138;141;143;183;187",
+    "prs": "138;141;143;183;187;1958",
     "todo": "Nessuno nel perimetro di implementazione core STU-04 1.0.0: tutti i criteri del registro funzionale sono implemented. Restano le verifiche manuali Joomla e le eventuali dipendenze di altri requisiti.",
     "tests": "Nessuna per i criteri core STU-04 verificati; i limiti e gli altri scenari sono indicati nel verbale.",
     "criteria": "Sequenza.  Corso libero oppure sequenziale. Lezioni facoltative escluse dai blocchi salvo prerequisito esplicito, evidenziato all'autore. Contenuti non ancora disponibili mostrano la data. Nessun requisito deve dipendere da un'attività nascosta o irraggiungibile"
@@ -467,7 +467,7 @@
     "state": "Completata",
     "scope": "Misto",
     "manual": "Superata",
-    "prs": "13;120;194;732;1455;1457;1461;1698;1759",
+    "prs": "13;120;194;732;1455;1457;1461;1698;1759;1958",
     "todo": "Nessuno nella sola eccezione amministrativa AC-131.",
     "tests": "Nessuna per AC-131 nel perimetro 1.0.0. La decisione non estende l’accettazione ad altri requisiti quiz.",
     "criteria": "Sola amministrazione banca esistente: elenco/form, crea/duplica/elimina (AC-131)."
@@ -1006,7 +1006,7 @@
     "state": "Completata",
     "scope": "Misto",
     "manual": "Parziale",
-    "prs": "202;1040;1041;1043;1071;1246;1249;1548;1585;1827",
+    "prs": "202;1040;1041;1043;1071;1246;1249;1548;1585;1827;1958",
     "todo": "Nessuno nel perimetro core delle quattro routine; notifiche e code avanzate differite restano fase 2.",
     "tests": "Scadenza quiz con risposta salvata, ripetizione, pulizia conservativa e warning duplicati, recupero PDF puntuale; task di prova ripristinati. Restano guasti e retry su storage reali, cron, ruoli ridotti e SMTP.",
     "criteria": "Criteri baseline applicabili ai flussi core definiti in RELEASE_SCOPE_MATRIX.md."
@@ -1017,7 +1017,7 @@
     "state": "Completata",
     "scope": "Misto",
     "manual": "Parziale",
-    "prs": "21;60;104;108;112;116;120;122;124;128;151;169;202;346;362;365;377;1038;1040;1087;1088;1089;1105;1136;1166;1167;1173;1175;1178;1185;1186;1188;1190;1192;1194;1196;1197;1198;1199;1200;1460;1464;1698;1840",
+    "prs": "21;60;104;108;112;116;120;122;124;128;151;169;202;346;362;365;377;1038;1040;1087;1088;1089;1105;1136;1166;1167;1173;1175;1178;1185;1186;1188;1190;1192;1194;1196;1197;1198;1199;1200;1460;1464;1698;1840;1958",
     "todo": "Nessuno nel perimetro software approvato; la mappa di regressione è in tests/secdev02-engineering-signoff.py.",
     "tests": "Supplemento: tre livelli di copia, riordino da tastiera e conferma nativa, spostamento, validazione con input conservato e rimozione dipendenze; restano trascinamento, assenza JS, viewport/ruoli e varianti non osservate. Collaudati da amministratore filtri e ricerca di Percorsi, editor unico e azioni contestuali nel programma da tastiera. Restano altri elenchi, ruoli, paginazione, azioni batch, gestione errori e resa mobile/desktop. Ricerca Docenti funzionante; etichetta inglese errata tracciata in #1743.",
     "criteria": "Criteri baseline applicabili ai flussi core definiti in RELEASE_SCOPE_MATRIX.md."
@@ -1094,7 +1094,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Superata",
-    "prs": "177;190;500;502;504;506;526;1284",
+    "prs": "177;190;500;502;504;506;526;1284;1958",
     "todo": "Nessuno nel perimetro approvato 1.0.0.",
     "tests": "Nessuna nel perimetro cascata e stile essenziale UI-04 1.0.0. Controlli interni dei player remoti e WCAG/UI-27 separati.",
     "criteria": "Cascata e layout.  CSS base con bassa specificità, selettori circoscritti e uso minimo giustificato di `!important`; ID forniti come punti di personalizzazione, senza usarli sistematicamente per rendere troppo specifico il foglio base. Documentare come caricare il foglio del template/personalizzazione dopo gli asset base tramite i meccanismi Joomla. Consentire una modalità di stile essenziale mantenendo funzionalità e accessibilità. Non inserire grandi fogli inline o imporre un framework UI globale al template"
@@ -2040,7 +2040,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Parziale",
-    "prs": "86;202;465;1271;1273;1551;1957",
+    "prs": "86;202;465;1271;1273;1551;1957;1958",
     "todo": "Nessuno nel perimetro software 1.0.0; verifiche automatiche e collaudo ambientale sono distinti.",
     "tests": "Restano scanner effettivo, sostituzione e combinazioni con altri ruoli, override CSS e ambienti storage; finestra e download del solo TXT provati. #1527 ricollaudata in 0.74.69-dev: errore contestuale e valori conservati; unico allegato creato dopo correzione.",
     "criteria": "Campi.  Materiale con ID, ambito/proprietario, titolo obbligatorio, descrizione, asset/revisione, nome file sanificato, formato/MIME, dimensione, ordine, stato, date e pubblicabilita esplicita. Il proprietario e il corso sono ricavati e validati dal server. File in staging non visibili nel frontend"
@@ -2590,7 +2590,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Superata",
-    "prs": "740;758;760;787;789;816;836;1173;1175;1308;1548",
+    "prs": "740;758;760;787;789;816;836;1173;1175;1308;1548;1958",
     "todo": "Nessuno nel perimetro implementativo: procedure sicure e diagnostica configurativa per Scheduler e provider video con rimedi localizzati e gate ACL/assenza side effect; collaudo reale e prove degradate esterne ancora da eseguire.",
     "tests": "Nessuna per i tre criteri DOC-07: procedure guidate, messaggi specifici e rispetto dei permessi nella diagnostica Joomla.",
     "criteria": "Procedure guidate, test di configurazione e messaggi attuabili per operazioni ad alto rischio."
@@ -2810,7 +2810,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Superata",
-    "prs": "1317;1466;1825",
+    "prs": "1317;1466;1825;1958",
     "todo": "Nessuno nel perimetro software approvato del candidato; CI richiesta prima del merge.",
     "tests": "Nessuna nel perimetro AC-141; retest #1805 e precedente prova integrale combinati.",
     "criteria": "I miei corsi. Filtri per stato, ordinamento attività e paginazione secondo proiezioni. Righe adattive con cover, docente, stato e progresso. Azioni autorizzate, storico anche senza accesso, attestati disponibili e stati vuoti."
