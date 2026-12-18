@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-18T21:48:58.209379+00:00",
+  "generatedAt": "2026-12-18T21:56:48.905117+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "905ea189fea4daa9ecd9e3e35ae8307232bc2c6f",
+  "sourceCommit": "473ccb8c54f0c9e4370c39ee14c13e315daa4866",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.91,
@@ -165,7 +165,7 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 1,
+    "prOpen": 0,
     "issuesOpen": 42,
     "p0": 1,
     "p1": 18
@@ -175,17 +175,20 @@
       "number": 2072,
       "title": "docs(qa): registra revoca, contesa iscrizione e delega docente",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/2072",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-18T21:48:54Z",
-      "mergedAt": null,
-      "labels": [],
-      "milestone": null,
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-18T21:56:26Z",
+      "mergedAt": "2026-12-18T21:56:23Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
       "headSha": "f4e71e25e6f1ce27a45fc995695e3e269fd731bc",
       "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50395433044"
       }
     },
     {
@@ -423,9 +426,9 @@
       "milestone": "1.0.0",
       "headSha": "a9f5280579578dd9f1bd36443fbe4fc221845306",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50375129969"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1750,26 +1753,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "bf97287e81cfad1e3a950d252697f05c0cf3c804",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1953,
-      "title": "Registra collaudi su contatti Joomla e indice dopo ripristino",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1953",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-18T00:19:17Z",
-      "mergedAt": "2026-12-18T00:19:15Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "6ed07204c8b88b913fb860c3e568db7efc478efb",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -25897,13 +25880,107 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_KX_NATIVE_LOT05.md#attestato-preservato",
         "evidence_note": "Il menu Registered scompare; l'attestato già emesso resta Available. Ripristino, stesso codice e URL; due PDF di 1.583 byte e digest identico. Nessuna navigazione diretta al PDF nel periodo di revoca."
+      },
+      {
+        "id": "QA-07469-DEC18-KX-MATERIAL-LEVEL-REVOCATION",
+        "requirement_ids": [
+          "ISC-07",
+          "CORE-03",
+          "MAT-04"
+        ],
+        "title": "Il download privato è negato con livello revocato e riprende invariato",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_KX_NATIVE_LOT06.md#materiale-privato-e-perdita-del-livello",
+        "evidence_note": "Nuovo iscritto su V7: download TXT 76 byte, revoca Registered dà HTTP 403 sullo stesso link nella stessa sessione, ripristino riprende. Hash identico all'originale."
+      },
+      {
+        "id": "QA-07469-DEC18-KX-CERTIFICATE-HEADING-SNAPSHOT",
+        "requirement_ids": [
+          "CERT-08",
+          "EDGE-14"
+        ],
+        "title": "La testata corrente non cambia il PDF storico neppure dopo rigenerazione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_KX_NATIVE_LOT06.md#rigenerazione-del-pdf-dopo-modifica-della-testata",
+        "evidence_note": "Attestato #1; testata nuova nelle opzioni; PDF originale, scaricato dopo modifica e rigenerato dallo snapshot hanno lo stesso digest. Testata originale ripristinata."
+      },
+      {
+        "id": "QA-07469-DEC18-KX-CROSS-ROLE-ENROLL-ONCE",
+        "requirement_ids": [
+          "HTTP-04"
+        ],
+        "title": "Il backend e l’autoiscrizione concorrenti non duplicano l’assegnazione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_KX_NATIVE_LOT06.md#iscrizione-concorrente-da-amministrazione-e-sito",
+        "evidence_note": "Due invii da interfaccia con ruoli distinti, stesso discente ed edizione: aula attiva, registro 4→5 con una sola nuova iscrizione."
+      },
+      {
+        "id": "QA-07469-DEC18-KX-MANUAL-ENROLL-CONFLICT-ROUTE",
+        "requirement_ids": [
+          "CFG-03"
+        ],
+        "title": "Il conflitto di iscrizione amministrativa non offre ritorno al flusso",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_KX_NATIVE_LOT06.md#iscrizione-concorrente-da-amministrazione-e-sito",
+        "evidence_note": "Backend HTTP 409 corretto come conflitto, ma pagina Joomla offre solo ritorno alla dashboard, benché chieda una nuova anteprima. Controllo ordinario riuscito; #2071."
+      },
+      {
+        "id": "QA-07469-DEC18-KX-TEACHER-OWN-FIELD-LIVE-REVOCATION",
+        "requirement_ids": [
+          "CORE-04",
+          "CORE-10"
+        ],
+        "title": "Delega del valore del campo docente e revoca senza nuovo accesso",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_KX_NATIVE_LOT06.md#edit-own-e-delega-del-valore-al-docente",
+        "evidence_note": "Edit Own abilita biografia, non il campo senza diritto puntuale. Campo consentito e persistito, poi revocato senza perdere il valore. Revoca Edit Own nasconde il link al titolare, mantenendo visibilità, stato e collegamento."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-18T21:46:02Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50393632476/artifacts/17269678230"
+    "createdAt": "2026-12-18T21:55:58Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50395433044/artifacts/17269463877"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
