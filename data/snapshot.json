@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-18T15:03:08.688307+00:00",
+  "generatedAt": "2026-12-18T15:13:58.300908+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "2f9b22cf99b6b38f0f8763722940a0433844e4cf",
+  "sourceCommit": "8ab9cd1d6ec9c2de529cb31d40334d800c5dc5e7",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.91,
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 22,
+    "issuesOpen": 24,
     "p0": 1,
-    "p1": 3
+    "p1": 5
   },
   "prs": [
+    {
+      "number": 2019,
+      "title": "Registra collaudi su copertina, banca domande e anteprima",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2019",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-18T15:13:35Z",
+      "mergedAt": "2026-12-18T15:13:33Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "ffe5032bd7f9bfb43d3977edf58a10767a5d380d",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50322640418"
+      }
+    },
     {
       "number": 2018,
       "title": "Registra collaudi su versioni audio, ACL e Vimeo",
@@ -406,9 +426,9 @@
       "milestone": "1.0.0",
       "headSha": "4e573915507f7b9858aaad41cbcb7a3e27e59496",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50292558715"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1738,29 +1758,33 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1880,
-      "title": "Registra collaudi Joomla: campi nativi e revoca sotto cache",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1880",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-17T17:18:30Z",
-      "mergedAt": "2026-12-17T17:18:28Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "6acc364feab8ffda1839d3b4f12ba06a706bb48f",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 2021,
+      "title": "Pubblicazione di un aggiornamento: una lezione richiesta chiusa prima dello sblocco passa il controllo e blocca le iscrizioni",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2021",
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-18T15:13:14Z",
+      "milestone": null
+    },
+    {
+      "number": 2020,
+      "title": "Programma sequenziale: la pubblicazione accetta un corso senza tappe iniziali fruibili",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2020",
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-18T15:07:25Z",
+      "milestone": null
+    },
     {
       "number": 2016,
       "title": "Trascrizione audio: il campo resta aria-hidden dopo Toggle Editor",
@@ -23137,13 +23161,88 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_AUDIO_VERSION_REPLACEMENT.md#vimeo-salto-al-termine-replay-lineare-e-programma-da-tastiera",
         "evidence_note": "Durante la chiusura del corso Show riproduce senza cambiare 20%; Blocked rimuove iframe e mostra avviso, stesso stato."
+      },
+      {
+        "id": "QA-07469-DEC18-NATIVE-COVER-LOCAL-ALT-AND-METADATA",
+        "requirement_ids": [
+          "CORE-12",
+          "CAT-04"
+        ],
+        "title": "Copertina reale, alt e metadati social",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_COVER_AND_SOCIAL_METADATA.md#copertina-locale-testo-alternativo-e-metadati",
+        "evidence_note": "Percorso locale, alt necessario o vuoto decorativo; social/canonical solo con contenuto Public, Registered mantiene promozione noindex. Selettore inconclusivo in Joomla nativo e JD Learn."
+      },
+      {
+        "id": "QA-07469-DEC18-NATIVE-QUIZ-QUESTION-VERSION-ISOLATION",
+        "requirement_ids": [
+          "QUI-02"
+        ],
+        "title": "Domanda versionata e due tentativi su edizioni distinte",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_COVER_AND_SOCIAL_METADATA.md#versione-della-domanda-già-assegnata-e-scelta-esplicita",
+        "evidence_note": "V1 rimane per V9, V2 esplicita solo in V10; estrazione 3/2 respinta, correzione salva. Due tentativi veri 1/2 e 2/2 nelle rispettive versioni."
+      },
+      {
+        "id": "QA-07469-DEC18-NATIVE-QUESTION-EDITOR-A11Y-RETEST",
+        "requirement_ids": [
+          "DOC-06",
+          "UI-27"
+        ],
+        "title": "Toggle Editor del testo domanda e albero accessibile",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_COVER_AND_SOCIAL_METADATA.md#versione-della-domanda-già-assegnata-e-scelta-esplicita",
+        "evidence_note": "Question text visibile con aria-hidden e nome assente; controlli delle opzioni ordinari no, salvataggio riuscito. #2016."
+      },
+      {
+        "id": "QA-07469-DEC18-NATIVE-STALE-TEACHER-RECIPIENTS-PREVIEW",
+        "requirement_ids": [
+          "MAIL-06",
+          "MAIL-07"
+        ],
+        "title": "Nuova anteprima docente con destinatario non più attivo",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_COVER_AND_SOCIAL_METADATA.md#compositore-destinatari-e-nuova-anteprima-senza-invio",
+        "evidence_note": "Docente con capacità e corso assegnato; revoca destinatario ricalcola e conserva bozza, niente queue/Send. Outbox 19 righe invariate e zero tentativi. #1866."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-18T15:02:10Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50320430779/artifacts/17237903342"
+    "createdAt": "2026-12-18T15:13:02Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50322640418/artifacts/17239425272"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
