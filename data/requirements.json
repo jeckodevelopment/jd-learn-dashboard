@@ -16,7 +16,7 @@
     "state": "Completata",
     "scope": "Misto",
     "manual": "Superata",
-    "prs": "162;207;468;500;522;686;738;893;895;1465;1553;1587;1759;1841;1957;1959",
+    "prs": "162;207;468;500;522;686;738;893;895;1465;1553;1587;1759;1841;1957;1959;1963",
     "todo": "Nessuno nel perimetro software core CAT-02 della release 1.0.0: 5/5 criteri implemented. Restano solo verifiche di accettazione Joomla e integrazioni non incluse o non verificabili.",
     "tests": "Nessuna per AC-41/42/121/124 nella scheda core 1.0.0; verificati anche soglia video esplicita e assenza nella variante solo testo. Il preflight video è distinto e tracciato in #1563.",
     "criteria": "Scheda e azioni di accesso/avvio/ripresa, docenti e programma non quiz."
@@ -236,7 +236,7 @@
     "state": "Completata",
     "scope": "Misto",
     "manual": "Superata",
-    "prs": "70;143;187;449;452;457;1276;1458;1462;1472;1603;1693;1700;1957",
+    "prs": "70;143;187;449;452;457;1276;1458;1462;1472;1603;1693;1700;1957;1963",
     "todo": "Nessuno nel perimetro software 1.0.0; verifiche automatiche e collaudo manuale distinti.",
     "tests": "Nessuna nel perimetro applicativo del requisito. La configurazione della capienza nel verbale è di fixture, non una verifica di una UI di gestione edizioni.",
     "criteria": "Inizia automatico e ammissione manuale singola con controllo livello Joomla."
@@ -1677,7 +1677,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Superata",
-    "prs": "187;693;1264;1604",
+    "prs": "187;693;1264;1604;1963",
     "todo": "Nessuno nel perimetro software candidato; subordinato a CI completa.",
     "tests": "Nessuna per la catena core EDGE-01/AC-60/61. #1786 ricollaudata anche dal comando già aperto nel verbale dell’aula storica. Restano separati proxy/cache hosting, audit dei task diretti e configurazioni di provider esterne.",
     "criteria": "Catena di accesso.  Verificare disponibilità di corso/versione, stato e accesso delle categorie applicabili, account, livello del corso, iscrizione didattica e prerequisiti. Il livello della scheda riguarda soltanto la presentazione promozionale. Le categorie limitano la visibilità secondo le proprie regole e non concedono mai accesso alle lezioni. L'implementazione deve verificare esplicitamente le categorie ascendenti: il viewing access level non va confuso con l'ereditarietà dei permessi di modifica. Una voce di menu nascosta non protegge una risorsa; un URL diretto applica gli stessi controlli del servizio. Un account Joomla bloccato non scarica attestati tramite vecchi collegamenti"
