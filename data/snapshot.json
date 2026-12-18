@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-18T00:10:05.718536+00:00",
+  "generatedAt": "2026-12-18T00:19:41.763215+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "5dc8c3e66756f1759b9207a29791e91874b1b65a",
+  "sourceCommit": "7968929d1d866a77ccbab4abd5e191c3fb79e165",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.48,
@@ -165,12 +165,147 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 0,
+    "prOpen": 6,
     "issuesOpen": 42,
     "p0": 0,
     "p1": 26
   },
   "prs": [
+    {
+      "number": 1956,
+      "title": "Conferma l’uscita dal quiz e mostra l’orario dell’ultimo salvataggio",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1956",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-12-18T00:19:32Z",
+      "mergedAt": null,
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "33ddb477c0746e49acbab2329c271ad59ad853ac",
+      "ci": {
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50191262687"
+      }
+    },
+    {
+      "number": 1958,
+      "title": "Correggi testo, diagnostica e accessibilità emersi dai collaudi",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1958",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-18T00:18:40Z",
+      "mergedAt": null,
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "0f0774b01f853c1d3f72cfe8919e4f476171dea8",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50191141547"
+      }
+    },
+    {
+      "number": 1957,
+      "title": "Correggi sei difetti di collaudo di materiali, docenti e iscrizioni",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1957",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-18T00:18:20Z",
+      "mergedAt": null,
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "89e5d08db7351368671accc98545a79e79696128",
+      "ci": {
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50191088911"
+      }
+    },
+    {
+      "number": 1959,
+      "title": "Mostra subito la copertina corrente in scheda e catalogo",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1959",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-18T00:17:24Z",
+      "mergedAt": null,
+      "labels": [
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "68f12db5ce2846bd19ed80c5807832c07f69a458",
+      "ci": {
+        "status": "completed",
+        "conclusion": "cancelled",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50190945770"
+      }
+    },
+    {
+      "number": 1955,
+      "title": "Corregge il collegamento al menu I miei corsi da attestati e preferenze",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1955",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-12-18T00:16:55Z",
+      "mergedAt": null,
+      "labels": [
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "ff11b60086afff27307c0be450927a7ada918802",
+      "ci": {
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50190870650"
+      }
+    },
+    {
+      "number": 1954,
+      "title": "Collega gli aiuti e rende accessibile la sorgente degli editor JD Learn",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1954",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-12-18T00:14:57Z",
+      "mergedAt": null,
+      "labels": [
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "ba590f77d1500ab28f5ed0f1be731f3d3e2bb77a",
+      "ci": {
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50190560119"
+      }
+    },
+    {
+      "number": 1953,
+      "title": "Registra collaudi su contatti Joomla e indice dopo ripristino",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1953",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-18T00:19:17Z",
+      "mergedAt": "2026-12-18T00:19:15Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "6ed07204c8b88b913fb860c3e568db7efc478efb",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50189829045"
+      }
+    },
     {
       "number": 1951,
       "title": "Registra il collaudo 9K di materiali privati versionati e Preferenze",
@@ -326,9 +461,9 @@
       "milestone": "1.0.0",
       "headSha": "7e0eefda91128be03ec2023ea5e4e78bce67e425",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50175710159"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -346,9 +481,9 @@
       "milestone": "1.0.0",
       "headSha": "327e4bc76ecf7cc4543b5d83312b70b431d81eee",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50174095532"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -366,9 +501,9 @@
       "milestone": "1.0.0",
       "headSha": "6166f3d4ebc098187577178806f271c7c74b12e5",
       "ci": {
-        "status": "completed",
-        "conclusion": "cancelled",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50172248569"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -386,9 +521,9 @@
       "milestone": "1.0.0",
       "headSha": "213e7501a52e598869a88311dfee004c370eaf13",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50170407261"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -406,9 +541,9 @@
       "milestone": "1.0.0",
       "headSha": "d741beaf39c16d9ad482aee5c8af92fcdfefa37f",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50167191316"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -426,9 +561,9 @@
       "milestone": "1.0.0",
       "headSha": "9b41bd811be574e022c306b5cdbb74da7301d5f8",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50165367687"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -446,9 +581,9 @@
       "milestone": "1.0.0",
       "headSha": "5ed827115055a79a7026153b2d8133ea6e1a7803",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50163490699"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1730,26 +1865,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "a582c4c1f951c89b32843a21c0a66f811b46ad6b",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1817,
-      "title": "docs(qa): ripresa, soglia e sostituzione video",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1817",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-16T17:20:15Z",
-      "mergedAt": "2026-12-16T17:20:13Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "496b23cc430d38894dea62839a5f5055f578e7ed",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -20967,13 +21082,69 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_PRIVATE_MATERIALS_AND_PREFERENCES.md#ritorno-da-preferenze-alla-voce-corsi",
         "evidence_note": "Il normale collegamento My courses nelle Preferenze sceglie /preferences/mycourses invece della voce Joomla configurata e mostra H1 e titolo browser generici. La voce dedicata dal menu principale apre alias e titolo personalizzati attesi. Riscontro aggiunto a #1937, senza cambio di stato o nuova issue."
+      },
+      {
+        "id": "QA-07469-9K-CONTACT-AVATAR-FALLBACK",
+        "requirement_ids": [
+          "CAT-01",
+          "CORE-13"
+        ],
+        "title": "Immagine da Contatti Joomla e fallback alle iniziali",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_CONTACTS_FINDER_RESTORE.md#immagine-da-contatti-e-ripristino-delle-iniziali",
+        "evidence_note": "Il contatto sintetico pubblico collegato allo stesso account fornisce il PNG a catalogo e scheda; togliendo la pubblicazione tornano le iniziali e il collegamento docente non cambia."
+      },
+      {
+        "id": "QA-07469-9K-CONTACT-PUBLISH-WINDOW",
+        "requirement_ids": [
+          "CAT-01"
+        ],
+        "title": "Immagine del contatto nella finestra di pubblicazione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_CONTACTS_FINDER_RESTORE.md#finestra-di-pubblicazione-del-contatto",
+        "evidence_note": "Foto assente alle 23:28:09 UTC, presente alle 23:30:44, assente alle 23:32:24; contatto nuovamente non pubblicato e date svuotate."
+      },
+      {
+        "id": "QA-07469-9K-FINDER-ARCHIVE-RESTORE",
+        "requirement_ids": [
+          "CAT-04",
+          "LCM-05"
+        ],
+        "title": "Finder su archiviazione e ripristino del corso C",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-17",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50090966816/artifacts/17134401775",
+          "pr": 1878,
+          "commit": "345c1d0f4a9a4fe480061612c70f8fbaeae7ebc0"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-17_9K_CONTACTS_FINDER_RESTORE.md#finder-su-archiviazione-e-ripristino-del-corso",
+        "evidence_note": "Dato corso pubblico, indice ritirato all’archiviazione e ripristinato automaticamente; tornando a Registered sparisce. Stessi tre ID di iscrizione, didattica e ammissioni riaperte a parte."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-18T00:09:18Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50187341510/artifacts/17177893983"
+    "createdAt": "2026-12-18T00:18:54Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50189829045/artifacts/17178967590"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
