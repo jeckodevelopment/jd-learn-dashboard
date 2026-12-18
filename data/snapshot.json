@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-18T11:10:00.001408+00:00",
+  "generatedAt": "2026-12-18T11:21:43.277531+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "3ff3dd1df7a5e235f83a7df1f3567b3b844f70e0",
+  "sourceCommit": "4267f5a54ed82a77371baf0da2eb7b7da366fedb",
   "progress": 100.0,
   "developmentProgress": 100.0,
-  "manualAcceptanceProgress": 82.48,
+  "manualAcceptanceProgress": 82.91,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 193,
-    "requirements_not_run": 41,
-    "requirements_partial": 72,
+    "requirements_with_recorded_result": 194,
+    "requirements_not_run": 40,
+    "requirements_partial": 73,
     "requirements_passed": 121,
     "requirements_failed": 0,
-    "coverage_percent": 82.48,
+    "coverage_percent": 82.91,
     "fully_accepted_percent": 51.71
   },
   "macroareas": [
@@ -58,7 +58,7 @@
       "software_missing_criteria": 0,
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 4,
-      "manual_acceptance_coverage_percent": 84.21,
+      "manual_acceptance_coverage_percent": 89.47,
       "manual_fully_accepted_percent": 68.42,
       "missing_criteria": 0,
       "unverifiable_criteria": 4,
@@ -171,6 +171,26 @@
     "p1": 2
   },
   "prs": [
+    {
+      "number": 1994,
+      "title": "Riconcilia lo stato parziale del collaudo STU-05",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1994",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-18T11:21:20Z",
+      "mergedAt": "2026-12-18T11:21:18Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "620a142fe1fbc873b213cc23cbeb5af04d8ab720",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50283379695"
+      }
+    },
     {
       "number": 1991,
       "title": "Registra collaudi su ricollocazione, Finder e sottotitoli",
@@ -404,9 +424,9 @@
       "milestone": "1.0.0",
       "headSha": "18deb2bb905bf837678b49e0b5a71dd26bf7613f",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50229362301"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1732,28 +1752,18 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1858,
-      "title": "Corregge l’avviso per le iscrizioni migrate in I miei corsi",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1858",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-17T11:49:43Z",
-      "mergedAt": "2026-12-17T11:49:40Z",
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "234d2bad00ead91bb69509f4bebdf61f6753163b",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1995,
+      "title": "Teacher profile still renders a custom field set to Do not automatically display",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1995",
+      "priority": "Non assegnata",
+      "labels": [],
+      "updated": "2026-12-18T11:11:30Z",
+      "milestone": null
+    },
     {
       "number": 1993,
       "title": "Dipendenze categorie: una collisione di alias mostra l’errore del database",
@@ -1764,17 +1774,6 @@
         "P2"
       ],
       "updated": "2026-12-18T11:08:24Z",
-      "milestone": null
-    },
-    {
-      "number": 1992,
-      "title": "STU-05: registrare come parziale i collaudi reali del player senza anticipare l’accettazione",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1992",
-      "priority": "P2",
-      "labels": [
-        "P2"
-      ],
-      "updated": "2026-12-18T11:00:12Z",
       "milestone": null
     },
     {
@@ -21720,8 +21719,8 @@
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-18T11:09:04Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50281410215/artifacts/17220796155"
+    "createdAt": "2026-12-18T11:20:29Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50283379695/artifacts/17221223095"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
