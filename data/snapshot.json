@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-18T21:36:58.663773+00:00",
+  "generatedAt": "2026-12-18T21:48:58.209379+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "ac726a072bb8d6650fd1febf589c271d2b60790c",
+  "sourceCommit": "905ea189fea4daa9ecd9e3e35ae8307232bc2c6f",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.91,
@@ -165,12 +165,49 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 0,
-    "issuesOpen": 41,
+    "prOpen": 1,
+    "issuesOpen": 42,
     "p0": 1,
     "p1": 18
   },
   "prs": [
+    {
+      "number": 2072,
+      "title": "docs(qa): registra revoca, contesa iscrizione e delega docente",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2072",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-18T21:48:54Z",
+      "mergedAt": null,
+      "labels": [],
+      "milestone": null,
+      "headSha": "f4e71e25e6f1ce27a45fc995695e3e269fd731bc",
+      "ci": {
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "number": 2070,
+      "title": "docs(qa): registra la revoca nativa durante quiz e recupero PDF",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2070",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-18T21:48:35Z",
+      "mergedAt": "2026-12-18T21:48:33Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "b33fe93c6f358bd2651205261f13b556a1a1b879",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50393632476"
+      }
+    },
     {
       "number": 2069,
       "title": "docs(qa): registra gate video e blocco dei campi docente",
@@ -406,9 +443,9 @@
       "milestone": "1.0.0",
       "headSha": "cafbd469d1e3241c47ac7dedf18ce191bc9c1db9",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50373178848"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1738,29 +1775,21 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1951,
-      "title": "Registra il collaudo 9K di materiali privati versionati e Preferenze",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1951",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-18T00:09:37Z",
-      "mergedAt": "2026-12-18T00:09:35Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "99e1a2be2d240d53d8799ee31af0c5c0569f033d",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 2071,
+      "title": "Iscrizione manuale: il conflitto con l’autoiscrizione apre un 409 senza ritorno all’anteprima",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2071",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-18T21:46:03Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1898,
       "title": "Collaudo Vimeo: metadati disponibili, ma la riproduzione non parte nell’aula di prova",
@@ -25809,13 +25838,72 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_KX_NATIVE_LOT04.md#campo-docente-e-livello-di-accesso",
         "evidence_note": "Campo e valore presenti da ospite con Do not automatically display; passare a Registered nasconde entrambi senza togliere il profilo. Conferma #1995, non controllo accesso fallito."
+      },
+      {
+        "id": "QA-07469-DEC18-KX-QUIZ-LEVEL-REVOCATION",
+        "requirement_ids": [
+          "ISC-07",
+          "CORE-03"
+        ],
+        "title": "Revoca nativa Registered durante un quiz aperto",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_KX_NATIVE_LOT05.md#revoca-nel-mezzo-di-un-quiz",
+        "evidence_note": "Con sessione ancora autenticata, la scheda perde Resume e la riapertura dell'URL ordinario del quiz dà HTTP 403, senza mostrare domanda o controlli."
+      },
+      {
+        "id": "QA-07469-DEC18-KX-QUIZ-EXPIRE-AND-RESTORE",
+        "requirement_ids": [
+          "ISC-07",
+          "CORE-19",
+          "STA-02"
+        ],
+        "title": "Scadenza con risposta salvata e ripristino della stessa sessione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_KX_NATIVE_LOT05.md#chiusura-e-recupero-del-quiz",
+        "evidence_note": "Il task manuale non chiude prima della scadenza; dopo, Expired 0/1, una sola riga. Ripristino Registered: storico immutato e nuovo tentativo Submitted 1/1. Task disabilitato."
+      },
+      {
+        "id": "QA-07469-DEC18-KX-IMMUTABLE-PDF-LEVEL-RESTORE",
+        "requirement_ids": [
+          "ISC-07",
+          "CERT-05",
+          "CORE-03"
+        ],
+        "title": "Attestato preservato dopo revoca e ripristino del livello",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_KX_NATIVE_LOT05.md#attestato-preservato",
+        "evidence_note": "Il menu Registered scompare; l'attestato già emesso resta Available. Ripristino, stesso codice e URL; due PDF di 1.583 byte e digest identico. Nessuna navigazione diretta al PDF nel periodo di revoca."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-18T21:35:19Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50392030797/artifacts/17268707327"
+    "createdAt": "2026-12-18T21:46:02Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50393632476/artifacts/17269678230"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
