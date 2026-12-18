@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-18T13:39:44.529357+00:00",
+  "generatedAt": "2026-12-18T13:51:01.154227+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "96646fcbe982ffa46e53d777659528bbe7899014",
+  "sourceCommit": "60d9c15857026dafc7b0c76277df2557fcf74b23",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.91,
@@ -171,6 +171,26 @@
     "p1": 2
   },
   "prs": [
+    {
+      "number": 2009,
+      "title": "Registra collaudi su blocco account e recupero PDF",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2009",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-18T13:50:40Z",
+      "mergedAt": "2026-12-18T13:50:38Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "4459aac8d0a0b4c2b64cf00664d245648d87b82f",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50307455020"
+      }
+    },
     {
       "number": 2008,
       "title": "Registra collaudi su Vimeo, aula e diagnostica",
@@ -406,9 +426,9 @@
       "milestone": "1.0.0",
       "headSha": "d52c4216e07a3f418313b838619256409f7c9849",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50276360393"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1730,25 +1750,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "bdf754897845aa332ef218f99790e11935cf7ef0",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1870,
-      "title": "fix(teachers): messaggio specifico per il conflitto del profilo",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1870",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-17T14:29:23Z",
-      "mergedAt": "2026-12-17T14:29:21Z",
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "3451b411bf0baef6915b3cc6271e329e8abbb26a",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -22416,13 +22417,70 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_VIMEO_SOURCE_VERSIONING.md#recupero-massivo-senza-documenti",
         "evidence_note": "Zero documenti, azione abilitata; nessun job creato, errore concorrente senza altre operazioni. #2007."
+      },
+      {
+        "id": "QA-07469-DEC18-NATIVE-ACCOUNT-BLOCK-DURING-QUIZ",
+        "requirement_ids": [
+          "ISC-07",
+          "CORE-02"
+        ],
+        "title": "Revoca e ripristino Joomla durante quiz",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_ACCOUNT_REVOCATION_AND_PDF_RECOVERY.md#blocco-joomla-durante-un-quiz",
+        "evidence_note": "Blocco nativo rifiuta il salvataggio, nuovo login recupera risposta/scadenza, 4/4 normale e V2 100/V3 0/V4 50 indipendenti."
+      },
+      {
+        "id": "QA-07469-DEC18-NATIVE-PDF-SINGLE-HISTORICAL-RECOVERY",
+        "requirement_ids": [
+          "PERF-08",
+          "CERT-04"
+        ],
+        "title": "Attestato storico e rigenerazione selettiva 1/1",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_ACCOUNT_REVOCATION_AND_PDF_RECOVERY.md#recupero-pdf-selettivo-su-un-attestato-già-disponibile",
+        "evidence_note": "Job 1/1, PDF del titolare identico prima/dopo, stesso ID/data, secondo PDF pending non alterato."
+      },
+      {
+        "id": "QA-07469-DEC18-NATIVE-PDF-MANUAL-MAX1-BATCH",
+        "requirement_ids": [
+          "PERF-08",
+          "CORE-19"
+        ],
+        "title": "Runner nativo massimo uno e due documenti",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_ACCOUNT_REVOCATION_AND_PDF_RECOVERY.md#due-documenti-una-unità-per-esecuzione",
+        "evidence_note": "Job 0/2, 1/2, 2/2 e rerun invariato, secondo PDF identico prima/dopo; worker posta non eseguito."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-18T13:37:52Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50305410100/artifacts/17230613427"
+    "createdAt": "2026-12-18T13:50:18Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50307455020/artifacts/17231629272"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
