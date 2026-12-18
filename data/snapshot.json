@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-18T21:56:48.905117+00:00",
+  "generatedAt": "2026-12-18T22:09:55.659994+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "473ccb8c54f0c9e4370c39ee14c13e315daa4866",
+  "sourceCommit": "9ab4d829648bc0c9bb6ed42d7db7e7f4241bc0cc",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.91,
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 42,
+    "issuesOpen": 43,
     "p0": 1,
     "p1": 18
   },
   "prs": [
+    {
+      "number": 2073,
+      "title": "docs(qa): registra il collaudo lifecycle di percorsi e corsi condivisi",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2073",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-18T22:09:38Z",
+      "mergedAt": "2026-12-18T22:09:35Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "3f69f4a96c73982ced573c0090b1e9df39ee4006",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50397303371"
+      }
+    },
     {
       "number": 2072,
       "title": "docs(qa): registra revoca, contesa iscrizione e delega docente",
@@ -406,9 +426,9 @@
       "milestone": "1.0.0",
       "headSha": "e96c80c48e873525d8b4fe60296e65bf4e89eb8a",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50377098948"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1738,29 +1758,21 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1961,
-      "title": "Registra il collaudo 9K di catalogo, editor e filtri personali",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1961",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-18T00:29:52Z",
-      "mergedAt": "2026-12-18T00:29:50Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "bf97287e81cfad1e3a950d252697f05c0cf3c804",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 2074,
+      "title": "Percorsi: i contatori italiani usano il plurale anche con un solo corso",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2074",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-18T22:05:22Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 2071,
       "title": "Iscrizione manuale: il conflitto con l’autoiscrizione apre un 409 senza ritorno all’anteprima",
@@ -25974,13 +25986,88 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_KX_NATIVE_LOT06.md#edit-own-e-delega-del-valore-al-docente",
         "evidence_note": "Edit Own abilita biografia, non il campo senza diritto puntuale. Campo consentito e persistito, poi revocato senza perdere il valore. Revoca Edit Own nasconde il link al titolare, mantenendo visibilità, stato e collegamento."
+      },
+      {
+        "id": "QA-07469-DEC18-KX-PATHWAY-SHARED-ARCHIVE-RESTORE",
+        "requirement_ids": [
+          "LCM-05"
+        ],
+        "title": "Percorsi condivisi: archivio, cestino, URL diretti e ripristino conservativo",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_KX_NATIVE_LOT07.md#archiviazione-cestino-e-ripristino",
+        "evidence_note": "Entrambi i ruoli site ottengono 404 per Archived/Trashed. Il secondo percorso e il corso condiviso restano pubblicati; progresso e certificato preesistenti conservati. Restore non pubblica, Publish riapre lo stesso URL."
+      },
+      {
+        "id": "QA-07469-DEC18-KX-PATHWAY-COURSE-FINDER-ISOLATION",
+        "requirement_ids": [
+          "LCM-05",
+          "CORE-03"
+        ],
+        "title": "L’indice del corso dipende dal livello del corso, non dall’archiviazione del percorso",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_KX_NATIVE_LOT07.md#isolamento-di-smart-search",
+        "evidence_note": "Con didattica Public il corso appare una volta nella ricerca ospite, anche dopo Archive del percorso; tornato Registered scompare, ma la scheda promozionale resta pubblica."
+      },
+      {
+        "id": "QA-07469-DEC18-KX-PATHWAY-MIGRATED-HISTORICAL-PDF",
+        "requirement_ids": [
+          "LCM-05",
+          "AUT-04"
+        ],
+        "title": "Il percorso usa il nuovo progresso, mentre attestato e quiz restano alla V6",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_KX_NATIVE_LOT07.md#migrazione-esplicita-e-attestato-storico",
+        "evidence_note": "Due equivalenze testuali: V6 Migrated 100%, V7 Active 66%, percorso 33%, nuovo quiz 0/3. PDF storico unico, stesso SHA-256."
+      },
+      {
+        "id": "QA-07469-DEC18-KX-PATHWAY-POPULATED-REINSTALL",
+        "requirement_ids": [
+          "LCM-05",
+          "CORE-22"
+        ],
+        "title": "Reinstallazione ZIP nativa con percorsi e attestato già popolati",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_KX_NATIVE_LOT07.md#reinstallazione-nativa-su-dati-popolati",
+        "evidence_note": "Stessa build 0.74.69-dev, nessuna disinstallazione. Due percorsi, ordine, sette iscrizioni, righe storica/attiva e attestato Available invariati. Non sostituisce un nuovo upgrade multilingue."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-18T21:55:58Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50395433044/artifacts/17269463877"
+    "createdAt": "2026-12-18T22:09:02Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50397303371/artifacts/17271518789"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
