@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-18T02:20:26.079375+00:00",
+  "generatedAt": "2026-12-18T02:30:32.789971+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "406d2088c152b0867b448f9e24db160eb81257e7",
+  "sourceCommit": "b28455d5ab17b56c833b5fc595a225b13a7338a6",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.48,
@@ -165,10 +165,10 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 15,
-    "issuesOpen": 31,
+    "prOpen": 14,
+    "issuesOpen": 22,
     "p0": 0,
-    "p1": 16
+    "p1": 9
   },
   "prs": [
     {
@@ -448,19 +448,19 @@
       "number": 1959,
       "title": "Mostra subito la copertina corrente in scheda e catalogo",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/1959",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-18T00:17:24Z",
-      "mergedAt": null,
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-18T02:30:12Z",
+      "mergedAt": "2026-12-18T02:30:10Z",
       "labels": [
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "68f12db5ce2846bd19ed80c5807832c07f69a458",
+      "headSha": "e296ebae1219e24ff8ead175810baf8a8d03c2ab",
       "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50208872380"
       }
     },
     {
@@ -574,9 +574,9 @@
       "milestone": "1.0.0",
       "headSha": "e5e57d37da0fe91f2e161d12368d18e11bb10c42",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50192934900"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -2023,67 +2023,9 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1828,
-      "title": "fix(jlms): mantiene l’aula consultabile senza nuovo progresso dopo la scadenza",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1828",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-16T19:34:47Z",
-      "mergedAt": "2026-12-16T19:34:44Z",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "ed3bdd3215e4e2e693dd72bcb61c55a1426706ff",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
-    {
-      "number": 1947,
-      "title": "Aula: l’orario di apertura di una singola lezione non indica il fuso",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1947",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-17T23:42:38Z",
-      "milestone": null
-    },
-    {
-      "number": 1943,
-      "title": "My courses: il testo del filtro attivo è quasi invisibile su Cassiopeia",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1943",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "accessibility",
-        "UX",
-        "P1"
-      ],
-      "updated": "2026-12-17T22:56:58Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1940,
-      "title": "La copertina salvata aggiorna subito la scheda del corso, ma non il catalogo",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1940",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-17T22:54:10Z",
-      "milestone": "1.0.0"
-    },
     {
       "number": 1928,
       "title": "Verificare la visibilità dei campi aggiuntivi nelle lezioni pubblicate",
@@ -2094,79 +2036,6 @@
         "P1"
       ],
       "updated": "2026-12-17T22:36:23Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1936,
-      "title": "Filtri backend IT: il comando accessibile dei selettori resta «Remove item»",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1936",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-17T22:35:39Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1930,
-      "title": "Diagnostica Scheduler: indicazione sugli invii manuali anche per pulizia materiali e recupero attestati",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1930",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-17T21:59:54Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1924,
-      "title": "Banca domande: il tipo risposta singola è mostrato come single nella lista italiana",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1924",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-17T21:21:11Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1923,
-      "title": "Riepilogo pubblicazione: usare il singolare con una sola iscrizione per versione",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1923",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-17T21:20:50Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1920,
-      "title": "Materiali extra: in italiano gli stati del file restano ready e quarantine",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1920",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-17T21:20:06Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1915,
-      "title": "Scheduler: fresh installs display an Italian title for the preconfigured outbox task in en-GB",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1915",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "UX",
-        "P1"
-      ],
-      "updated": "2026-12-17T20:58:31Z",
       "milestone": "1.0.0"
     },
     {
@@ -21369,8 +21238,8 @@
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-18T02:19:23Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50207216860/artifacts/17188320022"
+    "createdAt": "2026-12-18T02:29:51Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50208872380/artifacts/17188745117"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
