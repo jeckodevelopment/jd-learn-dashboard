@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-18T21:16:07.301128+00:00",
+  "generatedAt": "2026-12-18T21:27:52.959100+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "86c5155c6e2df1b8109664263a55d8bd97d359c3",
+  "sourceCommit": "eebc60a0de786645efac95730874be06a7558b52",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.91,
@@ -172,12 +172,32 @@
   },
   "prs": [
     {
+      "number": 2068,
+      "title": "docs(qa): registra isolamento delle edizioni e controllo autore/provider",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2068",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-18T21:27:27Z",
+      "mergedAt": "2026-12-18T21:27:25Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "f06d047c9400994d187209f0ff7f7ab9c2992f9f",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50390403167"
+      }
+    },
+    {
       "number": 2066,
       "title": "docs(qa): registra installazione pulita e transizioni native",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/2066",
       "status": "closed",
       "draft": false,
-      "updated": "2026-12-18T21:15:50Z",
+      "updated": "2026-12-18T21:18:02Z",
       "mergedAt": null,
       "labels": [
         "documentation",
@@ -406,9 +426,9 @@
       "milestone": "1.0.0",
       "headSha": "b5ee1fe9d77114f3111474db835af2a40ff03f6f",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50368476002"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1738,29 +1758,21 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1949,
-      "title": "Registra il collaudo 9K di profilo, asset, cache e pool quiz",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1949",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-17T23:43:22Z",
-      "mergedAt": "2026-12-17T23:43:19Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "6a8cb2bfb355b43124b0a48b9d785745a5d986c7",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1898,
+      "title": "Collaudo Vimeo: metadati disponibili, ma la riproduzione non parte nell’aula di prova",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1898",
+      "priority": "P0",
+      "labels": [
+        "bug",
+        "P0"
+      ],
+      "updated": "2026-12-18T21:23:38Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 2052,
       "title": "Anteprima editoriale: il redattore delegato può aprire il programma ma i link alle lezioni danno 403",
@@ -2226,18 +2238,6 @@
         "P2"
       ],
       "updated": "2026-12-18T18:04:16Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1898,
-      "title": "Collaudo Vimeo: metadati disponibili, ma la riproduzione non parte nell’aula di prova",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1898",
-      "priority": "P0",
-      "labels": [
-        "bug",
-        "P0"
-      ],
-      "updated": "2026-12-18T17:47:30Z",
       "milestone": "1.0.0"
     },
     {
@@ -25642,13 +25642,105 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_KX_NATIVE_LOT02.md#dalla-scheda-pubblica-al-completamento",
         "evidence_note": "Il visitatore può navigare la scheda; accesso Joomla torna alla scheda. Aprire ammissioni non basta mentre l'erogazione è sospesa; dopo Resume, iscrizione e aula V2 funzionano, V3 resta in revisione. 0% → 100%."
+      },
+      {
+        "id": "QA-07469-DEC18-KX-EDITION-END-TO-END",
+        "requirement_ids": [
+          "AUT-02",
+          "AUT-04",
+          "STU-04"
+        ],
+        "title": "Assegnazione storica V2 e nuova V3 con due lezioni",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_KX_NATIVE_LOT03.md#edizioni-v2-e-v3",
+        "evidence_note": "Il primo discente mantiene V2 a 100% con una lezione, il secondo è assegnato alla V3 e percorre 0→50→100%. Due righe distinte nel registro."
+      },
+      {
+        "id": "QA-07469-DEC18-KX-INDIVIDUAL-SUSPEND",
+        "requirement_ids": [
+          "ISC-07"
+        ],
+        "title": "Sospensione di un’iscrizione senza incidere sull’altra edizione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_KX_NATIVE_LOT03.md#sospensione-individuale-e-riattivazione",
+        "evidence_note": "V2 sospesa mantiene il 100%, V3 rimane accessibile, riattivazione ricollega alla V2 con 100%. Mail non esercitate."
+      },
+      {
+        "id": "QA-07469-DEC18-KX-REGISTERED-SPECIAL-FIELDS",
+        "requirement_ids": [
+          "CORE-10"
+        ],
+        "title": "Campo Registered visualizzato in aula V4, campo Special escluso",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_KX_NATIVE_LOT03.md#campi-nativi-nella-lezione-v4",
+        "evidence_note": "Dal menu Lesson fields, editor e aula reali: solo il campo Registered è mostrato dopo il testo al nuovo discente Registered; difetto Docenti #1995 distinto."
+      },
+      {
+        "id": "QA-07469-DEC18-KX-PROVIDER-REFERENCE-NO-CREDENTIAL",
+        "requirement_ids": [
+          "ACL-DET-02"
+        ],
+        "title": "Authoring Vimeo senza credenziali e diagnostica senza riferimento Stream",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_KX_NATIVE_LOT03.md#autore-senza-credenziali-del-provider",
+        "evidence_note": "Riferimento Cloudflare fittizio, non visibile a ruolo e registro, lezione salvata senza credenziali, sorgente preservata dopo disattivazione. Nessuna configurazione di segreto server."
+      },
+      {
+        "id": "QA-07469-DEC18-KX-PROVIDER-SECRET-NOT-CONFIGURED",
+        "requirement_ids": [
+          "ACL-DET-02"
+        ],
+        "title": "Verifica end-to-end con segreto server non configurato",
+        "result": "blocked",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_KX_NATIVE_LOT03.md#autore-senza-credenziali-del-provider",
+        "evidence_note": "La configurazione del clone non fornisce un segreto server di prova: non verificati risposta con grant effettivo e rotazione. Non attribuita accettazione integrale."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-18T21:13:40Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50388510345/artifacts/17267587104"
+    "createdAt": "2026-12-18T21:27:07Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50390403167/artifacts/17268967650"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
