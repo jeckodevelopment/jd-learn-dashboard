@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-18T22:59:28.676904+00:00",
+  "generatedAt": "2026-12-18T23:21:11.168396+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "6685debf354a056972837032d7579fa31c9b2923",
+  "sourceCommit": "092f46c1aa09bd537d4a8782c58acd78d5871b67",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.91,
   "manualAcceptance": {
     "requirements_with_recorded_result": 194,
     "requirements_not_run": 40,
-    "requirements_partial": 73,
-    "requirements_passed": 121,
+    "requirements_partial": 72,
+    "requirements_passed": 122,
     "requirements_failed": 0,
     "coverage_percent": 82.91,
-    "fully_accepted_percent": 51.71
+    "fully_accepted_percent": 52.14
   },
   "macroareas": [
     {
@@ -139,7 +139,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 52.94,
-      "manual_fully_accepted_percent": 25.49,
+      "manual_fully_accepted_percent": 27.45,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -171,6 +171,26 @@
     "p1": 18
   },
   "prs": [
+    {
+      "number": 2081,
+      "title": "Registra l’accettazione completa PERF-06 su Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2081",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-18T23:20:51Z",
+      "mergedAt": "2026-12-18T23:20:49Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "9cd1bca2ed8292009ce1c829893f74d2fecacc36",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50408058071"
+      }
+    },
     {
       "number": 2080,
       "title": "Registra collaudi Joomla della banca domande e ordinamento ID",
@@ -1737,25 +1757,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "528674b409ffb6a0c63c4ed4fc5d961b75f05a56",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1957,
-      "title": "Correggi sei difetti di collaudo di materiali, docenti e iscrizioni",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1957",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-18T02:06:21Z",
-      "mergedAt": "2026-12-18T02:06:19Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "2b1892efba0aa191568c94c03f7427f580dca69b",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -26252,13 +26253,31 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_KX_NATIVE_LOT11.md#ordinamento-id",
         "evidence_note": "Test con titoli in ordine alfabetico inverso all’ID: #4 precede #2 anche dopo le attivazioni. Issue #2079."
+      },
+      {
+        "id": "QA-07469-KX-PERF06-FULL-AC38",
+        "requirement_ids": [
+          "PERF-06"
+        ],
+        "title": "AC-38: cache Joomla reale, due sessioni e livelli, ospite, lingua e revoca",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-19_KX_PERF06.md#ac-38",
+        "evidence_note": "Controllo positivo cache di pagina, IT/EN, corso/aula/quiz, isolamento tra due discenti a livelli distinti e ospite, revoca nella stessa sessione, aggiornamento a cache calda e ripristino. Nessuna cache reverse proxy/CDN aggiuntiva configurata."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-18T22:58:24Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50404969637/artifacts/17273848599"
+    "createdAt": "2026-12-18T23:19:52Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50408058071/artifacts/17275887784"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
