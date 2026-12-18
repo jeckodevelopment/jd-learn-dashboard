@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-18T14:27:41.371706+00:00",
+  "generatedAt": "2026-12-18T14:39:23.143384+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "bd2ee51df735c30143b448bde7db5f3c862d7ee7",
+  "sourceCommit": "7a52944d66a543296810ce5d37820777f6cac556",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.91,
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 21,
+    "issuesOpen": 22,
     "p0": 1,
     "p1": 3
   },
   "prs": [
+    {
+      "number": 2015,
+      "title": "Registra collaudi su aiuti, date quiz e profilo docente",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2015",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-18T14:39:03Z",
+      "mergedAt": "2026-12-18T14:39:01Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "fc9471ab7d6e732ad3f428148443360346a97792",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50315976157"
+      }
+    },
     {
       "number": 2013,
       "title": "Registra collaudi su erogazione, percorso e player",
@@ -406,9 +426,9 @@
       "milestone": "1.0.0",
       "headSha": "53cd5a9e7a213f6d221b614bfa8278649ea3ea7c",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50285316574"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1737,28 +1757,21 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1876,
-      "title": "fix(classroom): omette i campi didattici vuoti",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1876",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-17T15:34:58Z",
-      "mergedAt": "2026-12-17T15:34:56Z",
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "ce184660849c1edabd078a908542811eb500816e",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 2016,
+      "title": "Trascrizione audio: il campo resta aria-hidden dopo Toggle Editor",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2016",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-18T14:30:39Z",
+      "milestone": null
+    },
     {
       "number": 2014,
       "title": "Il salvataggio del profilo docente dal sito rimuove i tag Joomla assegnati in amministrazione",
@@ -22819,13 +22832,145 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_PATHWAY_AND_DELIVERY_RESTORE.md#youtube-metadati-reali-e-alternativa-senza-credito-video",
         "evidence_note": "1.344 s persistiti; sia iframe sia pagina pubblica non avanzano nel browser. Alternativa testuale porta il corso al 50%, senza completare il video."
+      },
+      {
+        "id": "QA-07469-DEC18-NATIVE-HELP-16-IT-EN",
+        "requirement_ids": [
+          "DOC-06"
+        ],
+        "title": "Aiuti in italiano e inglese e campi condizionali",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_HELP_AND_QUIZ_WINDOWS.md#aiuti-e-controlli-condizionali-in-italiano-e-inglese",
+        "evidence_note": "16 aiuti per lingua, navigazione da tastiera, campi lezione e quiz condizionali, controlli descritti; no screen reader o inventario completo."
+      },
+      {
+        "id": "QA-07469-DEC18-QUIZ-WINDOW-DATES-VALIDATION",
+        "requirement_ids": [
+          "STA-02"
+        ],
+        "title": "Validazione e salvataggio date del quiz",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_HELP_AND_QUIZ_WINDOWS.md#finestra-di-disponibilità-del-quiz",
+        "evidence_note": "Intervallo invertito respinto, corretto persistito, entrambi cancellabili senza perdere timer; bozza non pubblicata durante la prova date."
+      },
+      {
+        "id": "QA-07469-DEC18-QUIZ-WINDOW-ERROR-COPY",
+        "requirement_ids": [
+          "STA-02",
+          "CORE-20"
+        ],
+        "title": "Messaggio della finestra quiz riferito alla pubblicazione",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_HELP_AND_QUIZ_WINDOWS.md#finestra-di-disponibilità-del-quiz",
+        "evidence_note": "La validazione rifiuta l’intervallo ma il messaggio cita erroneamente la finestra editoriale del corso. #2012."
+      },
+      {
+        "id": "QA-07469-DEC18-NATIVE-QUIZ-EXTENSION-INVALIDATION",
+        "requirement_ids": [
+          "CORE-20",
+          "PRO-01"
+        ],
+        "title": "Proroga e annullamento senza modifiche durante l’anteprima",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_HELP_AND_QUIZ_WINDOWS.md#proroga-e-annullamento-di-un-tentativo",
+        "evidence_note": "Una proroga confermata +60 s sullo stesso tentativo; annullamento restituisce tentativo e progresso, nuovo timer ordinario. #1644."
+      },
+      {
+        "id": "QA-07469-DEC18-NATIVE-QUIZ-LOGOUT-DELIVERY-SUSPENSION",
+        "requirement_ids": [
+          "ISC-07",
+          "CFG-03"
+        ],
+        "title": "Logout e sospensione erogazione nel quiz",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_HELP_AND_QUIZ_WINDOWS.md#logout-sospensione-e-scadenza-dello-stesso-tentativo",
+        "evidence_note": "Logout torna a scheda pubblica; nuovo login e Resume course preservano risposta, scadenza, contatore; aula negata durante la sospensione."
+      },
+      {
+        "id": "QA-07469-DEC18-NATIVE-EXPIRY-AND-CANCELLED-ENROLLMENT",
+        "requirement_ids": [
+          "CORE-19",
+          "CFG-03",
+          "PRO-01"
+        ],
+        "title": "Scadenza manuale e cancellazione finale iscrizione sintetica",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_HELP_AND_QUIZ_WINDOWS.md#logout-sospensione-e-scadenza-dello-stesso-tentativo",
+        "evidence_note": "Task non chiude prima della fine e poi scade una sola volta; cancellazione negata se aperto, confermata dopo expiry, tentativi storici invariati."
+      },
+      {
+        "id": "QA-07469-DEC18-TEACHER-BIO-REMOVES-TAGS",
+        "requirement_ids": [
+          "CORE-04",
+          "CORE-20"
+        ],
+        "title": "Salvataggio biografia docente perde i tag",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_HELP_AND_QUIZ_WINDOWS.md#tag-docente-persi-dopo-aggiornamento-della-biografia",
+        "evidence_note": "Controllo A/B/A su soli dati sintetici: due salvataggi biografia rimuovono tag del docente; tag corso conserva elenco e link. #2014."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-18T14:26:58Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50313866409/artifacts/17233589781"
+    "createdAt": "2026-12-18T14:38:33Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50315976157/artifacts/17236062057"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
