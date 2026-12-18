@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-18T13:27:10.150437+00:00",
+  "generatedAt": "2026-12-18T13:39:44.529357+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "8a594ec6e40ebd3681b14427a3d7a61e5e4fc2bd",
+  "sourceCommit": "96646fcbe982ffa46e53d777659528bbe7899014",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.91,
@@ -171,6 +171,26 @@
     "p1": 2
   },
   "prs": [
+    {
+      "number": 2008,
+      "title": "Registra collaudi su Vimeo, aula e diagnostica",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2008",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-18T13:39:24Z",
+      "mergedAt": "2026-12-18T13:39:21Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "611085562c8f5e97c8bf602728d795879fce146a",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50305410100"
+      }
+    },
     {
       "number": 2006,
       "title": "Registra collaudi su cache nativa, lingua e campi corso",
@@ -406,9 +426,9 @@
       "milestone": "1.0.0",
       "headSha": "38805b9a16f254e03ae843a0047ad1c29d2a43d6",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50274287093"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1734,28 +1754,18 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1868,
-      "title": "Mantiene la bozza se cambiano i destinatari dell’anteprima",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1868",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-17T14:15:30Z",
-      "mergedAt": "2026-12-17T14:15:27Z",
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "186ab2f3354031b7e7a9976c171f296b8fc52135",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1995,
+      "title": "Teacher profile still renders a custom field set to Do not automatically display",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1995",
+      "priority": "Non assegnata",
+      "labels": [],
+      "updated": "2026-12-18T13:37:42Z",
+      "milestone": null
+    },
     {
       "number": 2007,
       "title": "Recupero attestati: con zero documenti la conferma attiva mostra un falso conflitto",
@@ -1799,15 +1809,6 @@
       "priority": "Non assegnata",
       "labels": [],
       "updated": "2026-12-18T12:06:52Z",
-      "milestone": null
-    },
-    {
-      "number": 1995,
-      "title": "Teacher profile still renders a custom field set to Do not automatically display",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1995",
-      "priority": "Non assegnata",
-      "labels": [],
-      "updated": "2026-12-18T11:33:13Z",
       "milestone": null
     },
     {
@@ -22320,13 +22321,108 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_CACHE_LANGUAGE_AND_FIELDS.md#campo-joomla-nel-contesto-corso",
         "evidence_note": "Controllo corso positivo: Label Hide, Do not automatically display e Registered applicati; differente dal contesto docente #1995."
+      },
+      {
+        "id": "QA-07469-DEC18-NATIVE-VIMEO-V4-V5-REAL-SEPARATION",
+        "requirement_ids": [
+          "VID-08"
+        ],
+        "title": "Due sorgenti pubbliche Vimeo in versioni separate",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_VIMEO_SOURCE_VERSIONING.md#due-sorgenti-in-due-versioni",
+        "evidence_note": "V4 conserva sorgente e 50%; discente V5 parte a 0 e completa il video della nuova sorgente, V5 50% senza eredità di avanzamento."
+      },
+      {
+        "id": "QA-07469-DEC18-NATIVE-VIMEO-DISABLED-KEEPS-CREDIT",
+        "requirement_ids": [
+          "PVD-05",
+          "VID-08"
+        ],
+        "title": "Provider disabilitato conserva il credito già acquisito",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_VIMEO_SOURCE_VERSIONING.md#provider-disabilitato-e-osservazione-durata",
+        "evidence_note": "Video non disponibile, nessun iframe/Mark, progresso 50% invariato. Ripetizione rilevamento V6 inconclusiva e scartata."
+      },
+      {
+        "id": "QA-07469-DEC18-TWO-TAB-QUIZ-STALE-ANSWER-DISCARD",
+        "requirement_ids": [
+          "SCR-07",
+          "EDGE-08"
+        ],
+        "title": "Conflitto ordinario del quiz e scarto esplicito",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_VIMEO_SOURCE_VERSIONING.md#conflitto-ordinario-del-quiz-in-due-schede",
+        "evidence_note": "B respinto con testo locale, A conserva risposta persistita. Scarto B e riapertura confermano un solo tentativo e una sola submission."
+      },
+      {
+        "id": "QA-07469-DEC18-ITALIAN-ADMIN-QA-REGRESSION",
+        "requirement_ids": [
+          "CORE-06",
+          "DOC-06",
+          "CORE-20"
+        ],
+        "title": "Rilettura delle etichette e dei pannelli nativi in italiano",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_VIMEO_SOURCE_VERSIONING.md#etichette-tastiera-e-pannelli-amministrativi-it",
+        "evidence_note": "Filtro docente, foto docente, ritorno dashboard attestati, pannelli diagnostica e due etichette ACL verificati."
+      },
+      {
+        "id": "QA-07469-DEC18-EMPTY-CERT-RECOVERY-FALSE-CONFLICT",
+        "requirement_ids": [
+          "PERF-08",
+          "CFG-03"
+        ],
+        "title": "Conferma di recupero vuoto produce errore di conflitto",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_VIMEO_SOURCE_VERSIONING.md#recupero-massivo-senza-documenti",
+        "evidence_note": "Zero documenti, azione abilitata; nessun job creato, errore concorrente senza altre operazioni. #2007."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-18T13:26:03Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50303401757/artifacts/17229568287"
+    "createdAt": "2026-12-18T13:37:52Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50305410100/artifacts/17230613427"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
