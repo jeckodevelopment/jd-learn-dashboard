@@ -1019,7 +1019,7 @@
     "manual": "Parziale",
     "prs": "21;60;104;108;112;116;120;122;124;128;151;169;202;346;362;365;377;1038;1040;1087;1088;1089;1105;1136;1166;1167;1173;1175;1178;1185;1186;1188;1190;1192;1194;1196;1197;1198;1199;1200;1460;1464;1698;1840;1958;1969;1975",
     "todo": "Nessuno nel perimetro software approvato; la mappa di regressione è in tests/secdev02-engineering-signoff.py.",
-    "tests": "Supplemento: tre livelli di copia, riordino da tastiera e conferma nativa, spostamento, validazione con input conservato e rimozione dipendenze; restano trascinamento, assenza JS, viewport/ruoli e varianti non osservate. Collaudati da amministratore filtri e ricerca di Percorsi, editor unico e azioni contestuali nel programma da tastiera. Restano altri elenchi, ruoli, paginazione, azioni batch, gestione errori e resa mobile/desktop. Ricerca Docenti funzionante; etichetta inglese errata tracciata in #1743.",
+    "tests": "Supplemento: tre livelli di copia, riordino da tastiera e conferma nativa, spostamento, validazione con input conservato e rimozione dipendenze; trascinamento con puntatore ricollaudato nella V5 Atum/Chromium, ordine e input conservati nelle condizioni osservate (#1997); restano assenza JS, altri viewport/ruoli e varianti non osservate. Collaudati da amministratore filtri e ricerca di Percorsi, editor unico e azioni contestuali nel programma da tastiera. Restano altri elenchi, ruoli, paginazione, azioni batch, gestione errori e resa mobile/desktop. Ricerca Docenti funzionante; etichetta inglese errata tracciata in #1743.",
     "criteria": "Criteri baseline applicabili ai flussi core definiti in RELEASE_SCOPE_MATRIX.md."
   },
   {
@@ -1470,7 +1470,7 @@
     "manual": "Parziale",
     "prs": "60;65;68;104;120;122;138;162;169;183;192;202;365;388;391;1138;1307;1759;1855;1962",
     "todo": "Nessuno nel perimetro software approvato 1.0.0: 4/4 criteri implemented. Collaudo Joomla separato.",
-    "tests": "Supplemento: tre livelli di copia, riordino da tastiera e conferma nativa, spostamento, validazione con input conservato e rimozione dipendenze; restano trascinamento, assenza JS, viewport/ruoli e varianti non osservate. AC-53/86/119–121/126–127/129–134: collaudare editor e programma, ruoli ammessi/esclusi, campi, preflight, aggiornamento storico, navigazione Joomla, docenti, banca domande e Opzioni, IT/EN, desktop/mobile e tastiera. Collaudo preesistente invariato. #1749 ricollaudata: editor e valori conservati dopo errore di validazione nella copia. | criterion_02: perdita delle modifiche non salvate nel cambio lezione e in Move down (#1896).",
+    "tests": "Supplemento: tre livelli di copia, riordino da tastiera e conferma nativa, spostamento, validazione con input conservato e rimozione dipendenze; trascinamento con puntatore ricollaudato nella V5 Atum/Chromium, ordine e input conservati nelle condizioni osservate (#1997); restano assenza JS, altri viewport/ruoli e varianti non osservate. AC-53/86/119–121/126–127/129–134: collaudare editor e programma, ruoli ammessi/esclusi, campi, preflight, aggiornamento storico, navigazione Joomla, docenti, banca domande e Opzioni, IT/EN, desktop/mobile e tastiera. Collaudo preesistente invariato. #1749 ricollaudata: editor e valori conservati dopo errore di validazione nella copia. | criterion_02: #1896 chiusa, #1982 ricollauda cambio lezione e Move down annullati, conservazione dell’input e salvataggio esplicito; restano le altre varianti sopra, senza accettazione piena.",
     "criteria": "Editor corsi/programma e UX amministrativa AC-129–134."
   },
   {
@@ -2009,7 +2009,7 @@
     "manual": "Parziale",
     "prs": "1;177;183;1336",
     "todo": "Nessuno nel perimetro software 1.0.0.",
-    "tests": "Restano comportamento in errore e riproduzione effettiva per tutti i provider; opzione video legacy da chiarire in #1499.",
+    "tests": "Modalità legacy ricollaudata nel verbale #1996, #1499 chiusa: policy legacy blocca i video esterni; Show player con plugin Vimeo disabilitato dà indisponibilità senza accredito. Restano riproduzione ed errori effettivi per gli altri provider, browser/dispositivi e scenari di guasto reali.",
     "criteria": "Errori/disattivazione/compatibilità dei quattro plugin distribuiti."
   },
   {

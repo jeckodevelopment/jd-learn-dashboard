@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-18T11:55:48.710838+00:00",
+  "generatedAt": "2026-12-18T12:08:27.641786+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "ed2afcf028770499f5c4535cae15d373affba947",
+  "sourceCommit": "c9b4dfcb510f4bf65416b6db87bc71555e8daa52",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.91,
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 14,
+    "issuesOpen": 15,
     "p0": 1,
     "p1": 2
   },
   "prs": [
+    {
+      "number": 1998,
+      "title": "Registra override lingua e sostituzione selettiva dei materiali",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1998",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-18T12:08:07Z",
+      "mergedAt": "2026-12-18T12:08:05Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "2448e8892944b4f0e1a256a38c93d8807bcf3461",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50290519662"
+      }
+    },
     {
       "number": 1997,
       "title": "Registra collaudi su riordino e autore delegato",
@@ -386,9 +406,9 @@
       "milestone": "1.0.0",
       "headSha": "e728a92b77231e22e1411ea132570c5c2905df2f",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50261462485"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1733,28 +1753,18 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1861,
-      "title": "fix(fields): mostra il permesso nativo sul valore dei campi",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1861",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-17T12:35:58Z",
-      "mergedAt": "2026-12-17T12:35:55Z",
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "34faa78f9a1c780102eb7b232ba866c1ade4f150",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1999,
+      "title": "Editor corso: dopo un conflitto fra schede «Reload before saving» non mostra la revisione salvata",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1999",
+      "priority": "Non assegnata",
+      "labels": [],
+      "updated": "2026-12-18T12:06:52Z",
+      "milestone": null
+    },
     {
       "number": 1995,
       "title": "Teacher profile still renders a custom field set to Do not automatically display",
@@ -21901,13 +21911,50 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_CURRICULUM_POINTER_AND_DELEGATED_AUTHOR.md#guida-d2-autore-delegato-e-discente-v1",
         "evidence_note": "L’autore delegato crea/pubblica V1 e salva V2 solo come bozza. Altro discente iscritto realmente a V1 con lezione originale e 0%. In pubblicazione amministrativa V2 il catalogo cambia titolo ma l’unica iscrizione resta V1 Active 0%."
+      },
+      {
+        "id": "QA-07469-DEC18-NATIVE-CATALOG-LANGUAGE-OVERRIDE",
+        "requirement_ids": [
+          "CORE-06"
+        ],
+        "title": "Override nativo Joomla della CTA catalogo",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_LANGUAGE_OVERRIDE.md#override-del-catalogo",
+        "evidence_note": "Override en-GB Site visibile su Grid e List con gli stessi href; nessuna voce it-IT, rimozione dell’override ripristina le due CTA originali."
+      },
+      {
+        "id": "QA-07469-DEC18-REPLACE-COURSE-CSV-PRESERVE-LESSON",
+        "requirement_ids": [
+          "MAT-02",
+          "MAT-03"
+        ],
+        "title": "Sostituzione materiale corso senza cambiare il collegamento lezione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_NATIVE_LANGUAGE_OVERRIDE.md#sostituzione-dellallegato-nel-corso",
+        "evidence_note": "CSV 55 B collegato alla lezione come #11; sostituito soltanto il corso #10 con TXT 61 B; #11 e gli allegati preesistenti invariati, link sintetici rimossi dalla bozza."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-18T11:54:57Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50288960122/artifacts/17222642888"
+    "createdAt": "2026-12-18T12:07:33Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50290519662/artifacts/17224877505"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
