@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-18T22:21:28.089576+00:00",
+  "generatedAt": "2026-12-18T22:31:49.999470+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "d9a1b9b47358bac6f3e7bbf44f3e00bbdf89bd8c",
+  "sourceCommit": "e03502aec618300c59f3d1d38ef779dacd6049dd",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.91,
@@ -171,6 +171,26 @@
     "p1": 18
   },
   "prs": [
+    {
+      "number": 2077,
+      "title": "Registra upgrade 0.74.47 → 0.74.69 e migrazione video esplicita",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2077",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-18T22:31:30Z",
+      "mergedAt": "2026-12-18T22:31:28Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "5a1cbaf90369ba4d901dfd0078cc5e199f3bc91c",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50400717731"
+      }
+    },
     {
       "number": 2075,
       "title": "Registra collaudo percorsi bilingui e reinstallazione 0.74.69-dev",
@@ -406,9 +426,9 @@
       "milestone": "1.0.0",
       "headSha": "f4c79bc90cb64691111b5bdf8682bb69c99be44b",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50380769143"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1739,25 +1759,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1954,
-      "title": "Collega gli aiuti e rende accessibile la sorgente degli editor JD Learn",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1954",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-18T00:51:05Z",
-      "mergedAt": "2026-12-18T00:51:03Z",
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "b861e6ce300de674b349e488c5b534992b92b9c1",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1770,7 +1771,7 @@
         "bug",
         "P2"
       ],
-      "updated": "2026-12-18T22:13:16Z",
+      "updated": "2026-12-18T22:26:53Z",
       "milestone": "1.0.0"
     },
     {
@@ -1782,7 +1783,7 @@
         "bug",
         "P2"
       ],
-      "updated": "2026-12-18T22:05:22Z",
+      "updated": "2026-12-18T22:26:40Z",
       "milestone": "1.0.0"
     },
     {
@@ -1794,7 +1795,7 @@
         "bug",
         "P2"
       ],
-      "updated": "2026-12-18T21:46:03Z",
+      "updated": "2026-12-18T22:26:22Z",
       "milestone": "1.0.0"
     },
     {
@@ -26109,13 +26110,67 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_KX_NATIVE_LOT08.md#percorsi-inglese-e-italiano",
         "evidence_note": "Un corso presentato con il plurale nelle due viste, issue #2074."
+      },
+      {
+        "id": "KX-LCM05-BILINGUAL-047-069-UPGRADE",
+        "requirement_ids": [
+          "LCM-05"
+        ],
+        "title": "Upgrade Joomla nativo 0.74.47→0.74.69 con percorsi bilingui e storico",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_KX_NATIVE_LOT09.md#aggiornamento-reale-su-copia-locale",
+        "evidence_note": "Laboratorio Joomla locale separato: snapshot IT/EN, ordine, iscrizione, 100% e 12+12 registri identici; non confronto dei byte PDF."
+      },
+      {
+        "id": "KX-VID08-MIGRATE-ONLY-COMPLETION",
+        "requirement_ids": [
+          "VID-08"
+        ],
+        "title": "Migrazione esplicita senza copertura del video precedente",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_KX_NATIVE_LOT09.md#migrazione-esplicita-del-video",
+        "evidence_note": "Anteprima predefinita zero, equivalenza esplicita dopo refresh, esito registro/frontend coerente e storico invariato."
+      },
+      {
+        "id": "KX-UI11-MANUAL-VIDEO-AFTER-COMPLETION",
+        "requirement_ids": [
+          "UI-11"
+        ],
+        "title": "Comando manuale riproposto sul video completato",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_KX_NATIVE_LOT09.md#pulsante-dopo-completamento",
+        "evidence_note": "Due discenti, stessa V3; solo difetto UI osservato. Issue #2076."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-18T22:20:08Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50399136106/artifacts/17272187437"
+    "createdAt": "2026-12-18T22:30:38Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50400717731/artifacts/17271829922"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
