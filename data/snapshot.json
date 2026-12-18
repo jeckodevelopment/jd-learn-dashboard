@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-18T10:12:48.896870+00:00",
+  "generatedAt": "2026-12-18T10:26:08.062923+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "98b0ce4c9a3792a7a2eab5add016de38d9bec250",
+  "sourceCommit": "7b8ae198c3ce89ec95731ead0fdbad277b83e403",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.48,
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 8,
+    "issuesOpen": 11,
     "p0": 1,
     "p1": 2
   },
   "prs": [
+    {
+      "number": 1984,
+      "title": "Registra collaudi su ciclo di vita, Finder e risorse video",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1984",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-18T10:25:45Z",
+      "mergedAt": "2026-12-18T10:25:43Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "38805b9a16f254e03ae843a0047ad1c29d2a43d6",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50274287093"
+      }
+    },
     {
       "number": 1982,
       "title": "Registra l’accettazione AUT-01 e i ricollaudi editoriali",
@@ -442,9 +462,9 @@
       "milestone": "1.0.0",
       "headSha": "2d049a48419f4fbeeb6ba438c11e54dc7705ddc9",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50218449718"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1730,36 +1750,43 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1852,
-      "title": "Registra collaudi Joomla su catalogo, percorso pubblico e Smart Search",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1852",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-17T10:47:08Z",
-      "mergedAt": "2026-12-17T10:47:06Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "e7f60f036dc40424aba3b3f4bad6c3a8301bb304",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1987,
+      "title": "Calendario: l’avviso sul cambio dell’ora rimanda a UTC, ma il selettore non offre UTC",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1987",
+      "priority": "Non assegnata",
+      "labels": [],
+      "updated": "2026-12-18T10:21:34Z",
+      "milestone": null
+    },
+    {
+      "number": 1986,
+      "title": "I miei corsi: il logout nativo torna alla pagina protetta e mostra 401",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1986",
+      "priority": "Non assegnata",
+      "labels": [],
+      "updated": "2026-12-18T10:18:52Z",
+      "milestone": null
+    },
+    {
+      "number": 1985,
+      "title": "Migrazione: un’iscrizione appena creata mostra «Completed (legacy status)»",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1985",
+      "priority": "Non assegnata",
+      "labels": [],
+      "updated": "2026-12-18T10:15:00Z",
+      "milestone": null
+    },
     {
       "number": 1983,
       "title": "Scheda percorso: un corso con una sola lezione mostra «1 lessons»",
       "url": "https://github.com/jeckodevelopment/jd_learn/issues/1983",
       "priority": "Non assegnata",
       "labels": [],
-      "updated": "2026-12-18T10:11:32Z",
+      "updated": "2026-12-18T10:13:17Z",
       "milestone": null
     },
     {
@@ -21299,13 +21326,104 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_EDITOR_COVER_AND_MATERIALS.md#collegamento-duplicato-di-un-materiale",
         "evidence_note": "TXT di corso e riga collegata con ID distinti; duplicato rifiutato sul materiale d’origine con stesso filtro; rimossa solo riga di collegamento. #1927."
+      },
+      {
+        "id": "QA-07469-DEC18-FINDER-COURSE-ARCHIVE-RESTORE",
+        "requirement_ids": [
+          "EDGE-14"
+        ],
+        "title": "Ritiro e ripristino del corso in Finder e catalogo",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_LIFECYCLE_FINDER_AND_VIDEO.md#ritiro-e-ripristino-di-un-corso-indicizzato",
+        "evidence_note": "Archivio rimuove riga Finder e scheda; Restore ripristina senza reindicizzazione. Apertura ammissioni e Resume distinti; stato delle tre iscrizioni invariato."
+      },
+      {
+        "id": "QA-07469-DEC18-PATHWAY-ARCHIVE-TRASH-RESTORE",
+        "requirement_ids": [
+          "LCM-05"
+        ],
+        "title": "Ciclo del percorso e progressi dei corsi preservati",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_LIFECYCLE_FINDER_AND_VIDEO.md#percorso-nativo-archivio-cestino-e-ripristino",
+        "evidence_note": "Archive/Trash nascondono percorso e danno 404; Restore resta Unpublished. Publish ripristina ordine e aggregato 25%; My Courses conserva le due iscrizioni e progressi."
+      },
+      {
+        "id": "QA-07469-DEC18-HISTORICAL-VIMEO-PROVIDER-AVAILABILITY",
+        "requirement_ids": [
+          "EDGE-14",
+          "VID-08"
+        ],
+        "title": "Disponibilità provider su una versione video storica",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_LIFECYCLE_FINDER_AND_VIDEO.md#disponibilità-video-su-una-versione-storica",
+        "evidence_note": "Blocked o plugin/SDK inattivi: avvisi e nessun player attivo; SDK Yes rende un iframe a 0% senza avviare la riproduzione. Ripristinate opzioni."
+      },
+      {
+        "id": "QA-07469-DEC18-EXPLICIT-VIDEO-MIGRATION-PREVIEW",
+        "requirement_ids": [
+          "VID-08"
+        ],
+        "title": "Anteprima migrazione video con allineamento esplicito",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_LIFECYCLE_FINDER_AND_VIDEO.md#anteprima-di-migrazione-con-allineamento-esplicito",
+        "evidence_note": "Default nessun trasferimento. Allineamento e refresh propongono solo lo stato di completamento; non copertura, tentativi o attestati. Nessuna migrazione eseguita."
+      },
+      {
+        "id": "QA-07469-DEC18-PATHWAY-ONE-LESSON-PLURAL",
+        "requirement_ids": [
+          "UI-19"
+        ],
+        "title": "Singolare della card corso nel percorso",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_LIFECYCLE_FINDER_AND_VIDEO.md#singolare-nel-dettaglio-percorso",
+        "evidence_note": "Cassiopeia: 1 lessons in en-GB e 1 lezioni in it-IT; quattro lezioni corrette, scheda autonoma al singolare. Ripristinato en-GB. #1983, UI-19 invariata."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-18T10:10:56Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50272265532/artifacts/17215193107"
+    "createdAt": "2026-12-18T10:23:40Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50274287093/artifacts/17216392584"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
