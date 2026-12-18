@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-18T22:31:49.999470+00:00",
+  "generatedAt": "2026-12-18T22:42:33.762001+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "e03502aec618300c59f3d1d38ef779dacd6049dd",
+  "sourceCommit": "03158d03e48f8099d047b702af3dd1e3649868ed",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.91,
@@ -171,6 +171,26 @@
     "p1": 18
   },
   "prs": [
+    {
+      "number": 2078,
+      "title": "Registra collaudi Joomla su percorsi delegati e sostituzione del video",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2078",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-18T22:42:08Z",
+      "mergedAt": "2026-12-18T22:42:05Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "f82672f86da73faac518228c5a3950b86ed918ab",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50402320339"
+      }
+    },
     {
       "number": 2077,
       "title": "Registra upgrade 0.74.47 → 0.74.69 e migrazione video esplicita",
@@ -406,9 +426,9 @@
       "milestone": "1.0.0",
       "headSha": "9959ad8e219bfe85a3a51a7c59d23c82f804a96e",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50382533855"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1740,28 +1760,21 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1955,
-      "title": "Corregge il collegamento al menu I miei corsi da attestati e preferenze",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1955",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-18T01:05:03Z",
-      "mergedAt": "2026-12-18T01:05:01Z",
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "2f8cb44b8809ed19fe080336945730339439ceee",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 2046,
+      "title": "Elenco percorsi: lucchetto anche con cambio di stato consentito nella categoria delegata",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2046",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-18T22:33:51Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 2076,
       "title": "Aula: il pulsante di completamento rimane attivo su un video già completato in modalità manuale",
@@ -2186,18 +2199,6 @@
       "number": 2048,
       "title": "Revisione del programma: la sostituzione di un file mostra lo stesso materiale come aggiunto e rimosso",
       "url": "https://github.com/jeckodevelopment/jd_learn/issues/2048",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-18T19:25:58Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 2046,
-      "title": "Elenco percorsi: lucchetto anche con cambio di stato consentito nella categoria delegata",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2046",
       "priority": "P2",
       "labels": [
         "bug",
@@ -26164,13 +26165,50 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_KX_NATIVE_LOT09.md#pulsante-dopo-completamento",
         "evidence_note": "Due discenti, stessa V3; solo difetto UI osservato. Issue #2076."
+      },
+      {
+        "id": "KX-LCM05-DELEGATED-PATH-SELECT-ALL",
+        "requirement_ids": [
+          "LCM-05",
+          "CORE-04"
+        ],
+        "title": "Il revisore può aggiornare il solo percorso autorizzato",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_KX_NATIVE_LOT10.md#selezione-delegata-di-percorsi",
+        "evidence_note": "Selezione nativa protegge la seconda riga; archive/pubblica solo la prima; liste localizzate e permessi ripristinati."
+      },
+      {
+        "id": "KX-VID08-WITHOUT-EQUIVALENCE-AND-NEW-ENROLLEE",
+        "requirement_ids": [
+          "VID-08"
+        ],
+        "title": "Nuova sorgente: nessun credito senza equivalenza o iscrizione preesistente",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_KX_NATIVE_LOT10.md#nuova-sorgente-senza-equivalenza",
+        "evidence_note": "A conserva V3/100%; nuova V4 e nuovo discente 0%; C indipendente mantiene storico. Non attesta MP4 o playback."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-18T22:30:38Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50400717731/artifacts/17271829922"
+    "createdAt": "2026-12-18T22:39:46Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50402320339/artifacts/17273986239"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
