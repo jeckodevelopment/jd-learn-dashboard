@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-18T09:35:09.542579+00:00",
+  "generatedAt": "2026-12-18T09:49:27.448458+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "a8ab159d9bf5612cf20c9d2d8503ab867980575d",
+  "sourceCommit": "9aeaae86ba45573e2fb0b17bd023df2d7a3ec67e",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.48,
@@ -171,6 +171,26 @@
     "p1": 2
   },
   "prs": [
+    {
+      "number": 1981,
+      "title": "Registra collaudi su punteggio quiz, attestato e banca",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1981",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-18T09:49:07Z",
+      "mergedAt": "2026-12-18T09:49:05Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "627d8f38860d9366de6663aa860e77b023d0093d",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50268410789"
+      }
+    },
     {
       "number": 1977,
       "title": "Registra collaudi Vimeo pubblico, audio e ripristino",
@@ -460,9 +480,9 @@
       "milestone": "1.0.0",
       "headSha": "d26bc48d5d6c560c00c6840a1759a20c2311be9e",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50211845806"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -479,9 +499,9 @@
       "milestone": "1.0.0",
       "headSha": "a15ba64c04b342c3de9b3f84a2fcd0ddcda202b2",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50210321301"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1725,26 +1745,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "97be2490c9e535d7a0dc09c44c310f99add135e2",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1850,
-      "title": "Registra collaudi Joomla su docenti, programma e pubblicazione",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1850",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-17T10:12:21Z",
-      "mergedAt": "2026-12-17T10:12:19Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "bf5fe35fe969d65075b0b0b3cd3433b4c36501e1",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -21052,13 +21052,139 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_PUBLIC_VIMEO_AUDIO_AND_RESTORE.md#ripristino-da-archivio-con-erogazione-sospesa",
         "evidence_note": "V1 archiviata e ripristinata; sole ammissioni riaperte senza Resume non abilita Enroll and start, nessun 403 e conteggio invariato. Resume ripristina CTA."
+      },
+      {
+        "id": "QA-07469-DEC18-WEIGHTED-PRACTICE-EXACT-SET",
+        "requirement_ids": [
+          "EDGE-06"
+        ],
+        "title": "Punteggio esatto e limite dei tentativi",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_PRACTICE_SCORING_AND_BANK.md#punteggio-esatto-e-limite-dei-tentativi",
+        "evidence_note": "1/4, 4/4, 1/4 per risposta multipla incompleta, esatta, eccedente. Terzo avvio 3/3, migliore 4/4 conservato, nessun quarto avvio offerto."
+      },
+      {
+        "id": "QA-07469-DEC18-PRACTICE-CERTIFICATE-NO-DUPLICATE",
+        "requirement_ids": [
+          "EDGE-07"
+        ],
+        "title": "Esercitazione non attribuisce l’attestato",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_PRACTICE_SCORING_AND_BANK.md#attestato-dopo-le-attività-obbligatorie",
+        "evidence_note": "Practice lascia 0%; completare testo e audio porta 100% e un documento. Terzo tentativo dopo completamento conserva lo stesso documento e il 100%. PDF non provato."
+      },
+      {
+        "id": "QA-07469-DEC18-CERTIFICATE-OWNER-PDF",
+        "requirement_ids": [
+          "CERT-02"
+        ],
+        "title": "Scaricamento PDF dal titolare e lista di altro discente",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_PRACTICE_SCORING_AND_BANK.md#download-attestato-e-menu-dedicato-ai-corsi",
+        "evidence_note": "Titolare genera e scarica PDF 1.4 di una pagina e 1.586 byte. Altro Registered nella sola lista propria vede zero; nessuna richiesta a documenti altrui."
+      },
+      {
+        "id": "QA-07469-DEC18-MY-COURSES-MENU-FROM-PRIVATE-VIEWS",
+        "requirement_ids": [
+          "UI-13"
+        ],
+        "title": "Menu corsi dedicato da attestati e preferenze",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_PRACTICE_SCORING_AND_BANK.md#download-attestato-e-menu-dedicato-ai-corsi",
+        "evidence_note": "Entrambi i link My courses aprono voce dedicata con titolo e corso propri, non catalogo. Preferenze non modificate. #1937."
+      },
+      {
+        "id": "QA-07469-DEC18-TRUE-FALSE-VALID-BOUNDARY",
+        "requirement_ids": [
+          "EDGE-06"
+        ],
+        "title": "Vero/falso: due opzioni e una corretta",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_PRACTICE_SCORING_AND_BANK.md#vero-o-falso-cardinalità-e-messaggio",
+        "evidence_note": "Nessuna corretta: avviso contestuale, input conservato. Due opzioni e una corretta: nuova bozza salvata. Nessun tentativo discente su questo tipo."
+      },
+      {
+        "id": "QA-07469-DEC18-TRUE-FALSE-CARDINALITY-RECOVERY",
+        "requirement_ids": [
+          "EDGE-06"
+        ],
+        "title": "Vero/falso: recupero dopo cardinalità invalida",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_PRACTICE_SCORING_AND_BANK.md#vero-o-falso-cardinalità-e-messaggio",
+        "evidence_note": "Tre opzioni sono rifiutate senza riga salvata, ma con pagina generica 422, non recupero contestuale. #1979."
+      },
+      {
+        "id": "QA-07469-DEC18-MULTIPLE-CHOICE-MISSING-DISTRACTOR",
+        "requirement_ids": [
+          "EDGE-06"
+        ],
+        "title": "Risposta multipla senza distrattore",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_PRACTICE_SCORING_AND_BANK.md#risposta-multipla-senza-distrattore",
+        "evidence_note": "Due opzioni entrambe corrette accettate fino a Published. Subito ripristinata Unpublished, non inserita in un quiz. #1980."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-18T09:34:27Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50266101297/artifacts/17212773026"
+    "createdAt": "2026-12-18T09:48:16Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50268410789/artifacts/17213957261"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
