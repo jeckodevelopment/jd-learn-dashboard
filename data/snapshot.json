@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-18T09:49:27.448458+00:00",
+  "generatedAt": "2026-12-18T10:12:48.896870+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "9aeaae86ba45573e2fb0b17bd023df2d7a3ec67e",
+  "sourceCommit": "98b0ce4c9a3792a7a2eab5add016de38d9bec250",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.48,
   "manualAcceptance": {
     "requirements_with_recorded_result": 193,
     "requirements_not_run": 41,
-    "requirements_partial": 73,
-    "requirements_passed": 120,
+    "requirements_partial": 72,
+    "requirements_passed": 121,
     "requirements_failed": 0,
     "coverage_percent": 82.48,
-    "fully_accepted_percent": 51.28
+    "fully_accepted_percent": 51.71
   },
   "macroareas": [
     {
@@ -43,7 +43,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 100.0,
-      "manual_fully_accepted_percent": 70.0,
+      "manual_fully_accepted_percent": 75.0,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 7,
+    "issuesOpen": 8,
     "p0": 1,
     "p1": 2
   },
   "prs": [
+    {
+      "number": 1982,
+      "title": "Registra l’accettazione AUT-01 e i ricollaudi editoriali",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1982",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-18T10:12:29Z",
+      "mergedAt": "2026-12-18T10:12:28Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "242316c5191bc31ba2d8872c1e6fa59cc7916903",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50272265532"
+      }
+    },
     {
       "number": 1981,
       "title": "Registra collaudi su punteggio quiz, attestato e banca",
@@ -441,9 +461,9 @@
       "milestone": "1.0.0",
       "headSha": "a5a18275352dd9c1b2738624b6737803412f4b73",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50216979789"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -460,9 +480,9 @@
       "milestone": "1.0.0",
       "headSha": "10147c7d5ce8219576be932df53151f22c81fd8b",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50215352701"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1730,29 +1750,18 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1851,
-      "title": "Registra collaudi parziali sui percorsi e l'aiuto contestuale Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1851",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-17T10:29:16Z",
-      "mergedAt": "2026-12-17T10:29:14Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "97be2490c9e535d7a0dc09c44c310f99add135e2",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1983,
+      "title": "Scheda percorso: un corso con una sola lezione mostra «1 lessons»",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1983",
+      "priority": "Non assegnata",
+      "labels": [],
+      "updated": "2026-12-18T10:11:32Z",
+      "milestone": null
+    },
     {
       "number": 1980,
       "title": "Banca domande: si può pubblicare una domanda multipla senza opzioni errate",
@@ -21178,13 +21187,125 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_PRACTICE_SCORING_AND_BANK.md#risposta-multipla-senza-distrattore",
         "evidence_note": "Due opzioni entrambe corrette accettate fino a Published. Subito ripristinata Unpublished, non inserita in un quiz. #1980."
+      },
+      {
+        "id": "QA-07469-DEC18-AUT01-CORE-FULL-ACCEPTANCE",
+        "requirement_ids": [
+          "AUT-01"
+        ],
+        "title": "Accettazione AUT-01: authoring core e AC-127",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_EDITOR_COVER_AND_MATERIALS.md#accettazione-aut-01-nel-perimetro-100",
+        "evidence_note": "Mappa cumulativa 6/6 del 17 dicembre e #1976, più rifiuto titolo e annullamenti da tastiera con input preservato, salvataggio esplicito persistente in V5 e due versioni pubblicate intatte."
+      },
+      {
+        "id": "QA-07469-DEC18-COVER-IMMEDIATE-PUBLIC-UPDATE",
+        "requirement_ids": [
+          "CAT-02",
+          "CORE-12"
+        ],
+        "title": "Copertina aggiornata subito nella scheda e nel catalogo",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_EDITOR_COVER_AND_MATERIALS.md#copertina-pubblica-dopo-salvataggio",
+        "evidence_note": "Due PNG locali passano subito da A a B dopo Save, senza pubblicare; ripristinata assenza di copertina. Picker modale non attestato."
+      },
+      {
+        "id": "QA-07469-DEC18-TEACHER-URL-FIELD-SCHEMES",
+        "requirement_ids": [
+          "CORE-10"
+        ],
+        "title": "Campo URL docente: schemi e visibilità configurata",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_EDITOR_COVER_AND_MATERIALS.md#campo-url-nel-profilo-docente",
+        "evidence_note": "Profilo completo: href HTTPS e mailto esatti. Registered nasconde il campo al solo ospite, Registered continua a vederlo. Nessun invio."
+      },
+      {
+        "id": "QA-07469-DEC18-LESSON-TITLE-REQUIRED-RECOVERY",
+        "requirement_ids": [
+          "AUT-01",
+          "SCR-13"
+        ],
+        "title": "Titolo lezione non valido e recupero dei valori",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_EDITOR_COVER_AND_MATERIALS.md#titolo-lezione-non-valido-e-recupero",
+        "evidence_note": "Titolo di soli spazi rifiutato con messaggio specifico; valore 2 preservato e persistito correggendo solo il titolo. Nessuna pubblicazione."
+      },
+      {
+        "id": "QA-07469-DEC18-SAME-TITLE-LESSON-SELECTORS",
+        "requirement_ids": [
+          "SCR-13",
+          "MAT-02"
+        ],
+        "title": "Lezioni omonime distinguibili nei selettori",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_EDITOR_COVER_AND_MATERIALS.md#etichette-delle-lezioni-omonime",
+        "evidence_note": "Prerequisiti di Add Quiz, selettore allegati e filtro scope distinguono titolo/modulo/ID nella bozza. Nessun salvataggio di prerequisiti."
+      },
+      {
+        "id": "QA-07469-DEC18-MATERIAL-DUPLICATE-LINK-RECOVERY",
+        "requirement_ids": [
+          "MAT-02",
+          "MAT-06"
+        ],
+        "title": "Duplicato di collegamento materiale gestito in contesto",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-18",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50233518042/artifacts/17199595218",
+          "pr": 1975,
+          "commit": "e14f43728cd7559d01b430628f6b2d3cbd8c4d1e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-18_EDITOR_COVER_AND_MATERIALS.md#collegamento-duplicato-di-un-materiale",
+        "evidence_note": "TXT di corso e riga collegata con ID distinti; duplicato rifiutato sul materiale d’origine con stesso filtro; rimossa solo riga di collegamento. #1927."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-18T09:48:16Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50268410789/artifacts/17213957261"
+    "createdAt": "2026-12-18T10:10:56Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50272265532/artifacts/17215193107"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
