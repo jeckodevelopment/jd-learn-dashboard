@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-19T02:35:45.580061+00:00",
+  "generatedAt": "2026-12-19T02:42:40.332426+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "1288f65ed9ebe1ce8190c99731fad83a4c6f32c3",
+  "sourceCommit": "8d3a1bf90aa38f70ffeff9577c3bfb024eb51812",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.91,
@@ -165,32 +165,12 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 15,
-    "issuesOpen": 23,
+    "prOpen": 14,
+    "issuesOpen": 20,
     "p0": 0,
-    "p1": 7
+    "p1": 6
   },
   "prs": [
-    {
-      "number": 2096,
-      "title": "fix: chiarisce filtri ritirati ed edizioni nei corsi personali",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2096",
-      "status": "open",
-      "draft": false,
-      "updated": "2026-12-19T02:34:13Z",
-      "mergedAt": null,
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "3b3c95fdd31094c1ec788367a580e77a5d07741a",
-      "ci": {
-        "status": "in_progress",
-        "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50432403551"
-      }
-    },
     {
       "number": 2103,
       "title": "fix: nomi leggibili dei plugin video nel registro Joomla",
@@ -463,6 +443,26 @@
         "status": "unknown",
         "conclusion": null,
         "url": null
+      }
+    },
+    {
+      "number": 2096,
+      "title": "fix: chiarisce filtri ritirati ed edizioni nei corsi personali",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2096",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-19T02:42:22Z",
+      "mergedAt": "2026-12-19T02:42:20Z",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "3b3c95fdd31094c1ec788367a580e77a5d07741a",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50432403551"
       }
     },
     {
@@ -2036,25 +2036,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1968,
-      "title": "Recupera e localizza le anteprime delle comunicazioni e degli annunci",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1968",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-18T04:09:16Z",
-      "mergedAt": "2026-12-18T04:09:14Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "bee92425bf54da4c06ff071f2cf8e7fbe78aabcd",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -2143,18 +2124,6 @@
       "milestone": "1.0.0"
     },
     {
-      "number": 2004,
-      "title": "I miei corsi: le schede di due edizioni dello stesso corso non sono distinguibili",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2004",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-18T19:27:04Z",
-      "milestone": "1.0.0"
-    },
-    {
       "number": 2029,
       "title": "Materiali: dopo aver reso obbligatoria la scansione, un file non scansionato appare «Ready» e offre un download che fallisce",
       "url": "https://github.com/jeckodevelopment/jd_learn/issues/2029",
@@ -2164,18 +2133,6 @@
         "P2"
       ],
       "updated": "2026-12-18T19:26:17Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 2024,
-      "title": "Sola consultazione: «My courses» mostra insieme «In progress» e «Progress not applicable»",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2024",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-18T19:26:16Z",
       "milestone": "1.0.0"
     },
     {
@@ -2242,18 +2199,6 @@
       "number": 2053,
       "title": "Programma: impossibile eliminare una lezione di bozza che dipende da un’altra, anche se nessuno dipende da lei",
       "url": "https://github.com/jeckodevelopment/jd_learn/issues/2053",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-18T19:25:59Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 2050,
-      "title": "Catalogo: ritirando un tag, il filtro salvato mostra «All tags» e «No published courses» insieme",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2050",
       "priority": "P2",
       "labels": [
         "bug",
@@ -26305,8 +26250,8 @@
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-19T02:31:29Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50431225874/artifacts/17285854231"
+    "createdAt": "2026-12-19T02:42:06Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50432403551/artifacts/17286617554"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
