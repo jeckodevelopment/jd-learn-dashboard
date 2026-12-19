@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-19T01:16:56.844896+00:00",
+  "generatedAt": "2026-12-19T01:29:37.803968+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "3fda8d2653a9d8b5acba92a7ea85e5d359b3b74d",
+  "sourceCommit": "c8fffb5a71cd070a2d43c90f1247b128c36685df",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.91,
@@ -165,10 +165,10 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 20,
-    "issuesOpen": 34,
+    "prOpen": 19,
+    "issuesOpen": 30,
     "p0": 0,
-    "p1": 13
+    "p1": 12
   },
   "prs": [
     {
@@ -176,8 +176,8 @@
       "title": "fix: nomi leggibili dei plugin video nel registro Joomla",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/2103",
       "status": "open",
-      "draft": true,
-      "updated": "2026-12-19T01:15:04Z",
+      "draft": false,
+      "updated": "2026-12-19T01:20:58Z",
       "mergedAt": null,
       "labels": [
         "P2"
@@ -204,8 +204,8 @@
       "milestone": "1.0.0",
       "headSha": "81866fc70911f9f0d6b946707a2ae47e2ed9531c",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
+        "status": "completed",
+        "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50423729946"
       }
     },
@@ -223,8 +223,8 @@
       "milestone": "1.0.0",
       "headSha": "1bb1536598da1f25bfe28ee70e0fe750c48e755f",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
+        "status": "completed",
+        "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50423197657"
       }
     },
@@ -324,25 +324,6 @@
         "status": "completed",
         "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50422108864"
-      }
-    },
-    {
-      "number": 2084,
-      "title": "Chiarisce preflight, iscrizioni, fusi e percorsi in Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2084",
-      "status": "open",
-      "draft": false,
-      "updated": "2026-12-19T00:59:32Z",
-      "mergedAt": null,
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "4920cb8b04ad4e1abe41c90ed44a12ba16f0e406",
-      "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50422061915"
       }
     },
     {
@@ -518,9 +499,9 @@
       "milestone": "1.0.0",
       "headSha": "b21d512191cd0bc60f145643d25ae552793565ca",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50421613397"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -537,9 +518,9 @@
       "milestone": "1.0.0",
       "headSha": "2bbd4777362cafa293d966ec5d2dc97c20df14ff",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50421565026"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -556,9 +537,28 @@
       "milestone": "1.0.0",
       "headSha": "5f6fd885364410164b28e011a2edd9fb59cf0e2c",
       "ci": {
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "number": 2084,
+      "title": "Chiarisce preflight, iscrizioni, fusi e percorsi in Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2084",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-19T01:29:19Z",
+      "mergedAt": "2026-12-19T01:29:17Z",
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "d5d2ca7ccd7e1c521a4d29713722259dad0e4981",
+      "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50421561769"
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50424427185"
       }
     },
     {
@@ -2133,25 +2133,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1960,
-      "title": "Valida senza alterazioni l’ora locale nel calendario corsi",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1960",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-18T02:42:34Z",
-      "mergedAt": "2026-12-18T02:42:31Z",
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "a15ba64c04b342c3de9b3f84a2fcd0ddcda202b2",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -2204,18 +2185,6 @@
       "milestone": "1.0.0"
     },
     {
-      "number": 2058,
-      "title": "Programma: il controllo preliminare non segnala che «Blocked» impedisce di pubblicare un video esterno",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2058",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-18T20:14:43Z",
-      "milestone": "1.0.0"
-    },
-    {
       "number": 2016,
       "title": "Trascrizione audio: il campo resta aria-hidden dopo Toggle Editor",
       "url": "https://github.com/jeckodevelopment/jd_learn/issues/2016",
@@ -2261,18 +2230,6 @@
         "P2"
       ],
       "updated": "2026-12-18T19:28:55Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1987,
-      "title": "Calendario: l’avviso sul cambio dell’ora rimanda a UTC, ma il selettore non offre UTC",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1987",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-18T19:28:54Z",
       "milestone": "1.0.0"
     },
     {
@@ -2480,33 +2437,9 @@
       "milestone": "1.0.0"
     },
     {
-      "number": 2043,
-      "title": "Scheda corso: il pannello dichiara che si può accedere anche dopo una richiesta rifiutata",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2043",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-18T19:25:58Z",
-      "milestone": "1.0.0"
-    },
-    {
       "number": 2038,
       "title": "Aula in italiano: «Inizia il quiz» resta visibile dopo il superamento e l’esaurimento dei tentativi",
       "url": "https://github.com/jeckodevelopment/jd_learn/issues/2038",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-18T19:25:57Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 2035,
-      "title": "Percorsi: aggiungendo due volte lo stesso corso l’errore non indica il duplicato",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2035",
       "priority": "P2",
       "labels": [
         "bug",
@@ -26534,8 +26467,8 @@
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-19T01:16:06Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50423197657/artifacts/17283176957"
+    "createdAt": "2026-12-19T01:28:13Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50424427185/artifacts/17283611350"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
