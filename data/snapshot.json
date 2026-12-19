@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-19T01:57:28.289260+00:00",
+  "generatedAt": "2026-12-19T02:08:27.847153+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "481c031a11a44ec80638ceb03d42fc13da38a075",
+  "sourceCommit": "57d0d9df6924159994705e2dbc7ef802fe89f13f",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.91,
@@ -165,31 +165,12 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 18,
-    "issuesOpen": 29,
+    "prOpen": 17,
+    "issuesOpen": 27,
     "p0": 0,
-    "p1": 12
+    "p1": 10
   },
   "prs": [
-    {
-      "number": 2082,
-      "title": "fix: recupera la validazione della banca domande",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2082",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-19T01:57:25Z",
-      "mergedAt": null,
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "81866fc70911f9f0d6b946707a2ae47e2ed9531c",
-      "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50423729946"
-      }
-    },
     {
       "number": 2103,
       "title": "fix: nomi leggibili dei plugin video nel registro Joomla",
@@ -520,6 +501,25 @@
         "status": "unknown",
         "conclusion": null,
         "url": null
+      }
+    },
+    {
+      "number": 2082,
+      "title": "fix: recupera la validazione della banca domande",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2082",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-19T02:08:08Z",
+      "mergedAt": "2026-12-19T02:08:06Z",
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "5aade5ec77139e8322a5772f4b5461f44acf5c59",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50428710239"
       }
     },
     {
@@ -2094,25 +2094,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1964,
-      "title": "Recupera la descrizione di un materiale dopo un conflitto di salvataggio",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1964",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-18T03:33:56Z",
-      "mergedAt": "2026-12-18T03:33:53Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "a5a18275352dd9c1b2738624b6737803412f4b73",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -2210,30 +2191,6 @@
         "P2"
       ],
       "updated": "2026-12-18T19:28:55Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1980,
-      "title": "Banca domande: si può pubblicare una domanda multipla senza opzioni errate",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1980",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-18T19:28:52Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1979,
-      "title": "Banca domande: salvare un vero/falso con tre opzioni apre una pagina Joomla 422",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1979",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-18T19:28:52Z",
       "milestone": "1.0.0"
     },
     {
@@ -26435,8 +26392,8 @@
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-19T01:56:37Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50427782842/artifacts/17284683472"
+    "createdAt": "2026-12-19T02:07:54Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50428710239/artifacts/17285667475"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
