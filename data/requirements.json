@@ -27,7 +27,7 @@
     "state": "Completata",
     "scope": "Misto",
     "manual": "Superata",
-    "prs": "93;138;147;518;1307",
+    "prs": "93;138;147;518;1307;2083",
     "todo": "Nessuno nel sottoinsieme aggregazione della prima stabile.",
     "tests": "Nessuna per CAT-03 nel perimetro 1.0.0: quattro criteri superati nel verbale docs/QA_EVIDENCE_0.74.18_2026-12-11.md; sblocco sequenziale e attestato restano fase 2.",
     "criteria": "Aggregazione ordinata e progresso uniforme dei corsi, senza concedere accesso."
@@ -38,7 +38,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Superata",
-    "prs": "162;204;207;208;482;520;522;524;526;528;905;907;908;1471;1759",
+    "prs": "162;204;207;208;482;520;522;524;526;528;905;907;908;1471;1759;2083",
     "todo": "Nessuno nel perimetro implementativo core CAT-04 1.0.0: 5/5 criteri implemented. Le verifiche manuali di combinazioni menu, lingue, breadcrumb e risultati Finder sono separate.",
     "tests": "Nessuna per i cinque criteri CAT-04 nel loro perimetro 1.0.0. Verifiche HTTP e infrastrutturali non attestate da questo collaudo.",
     "criteria": "Ricerca Joomla e SEO.  Voci di menu, URL leggibili, metadati, immagini social per schede pubbliche; integrazione Smart Search. Area personale, risultati e contenuti protetti esclusi dall'indicizzazione. Il motore di ricerca applica gli stessi vincoli di accesso della navigazione"
@@ -940,7 +940,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Superata",
-    "prs": "68;120;162;202;208;368;1039;1043;1070;1107;1108;1137;1155;1160;1156;1168;1169;1172;1177;1182;1251;1252;1253;1254;1383;1384;1759;1955;1957",
+    "prs": "68;120;162;202;208;368;1039;1043;1070;1107;1108;1137;1155;1160;1156;1168;1169;1172;1177;1182;1251;1252;1253;1254;1383;1384;1759;1955;1957;2083",
     "todo": "Nessuno nel perimetro software AC-68/124; eventuali difetti emersi dal collaudo saranno tracciati separatamente.",
     "tests": "Nessuna per AC-68/124 nella baseline CORE-13: menu e routing Joomla, lingua, breadcrumb, accesso diretto e ACL. Il redirect del vecchio alias non fa parte di questo esito.",
     "criteria": "Menu, moduli e routing;  Voci menu native per catalogo, categoria, percorso, corso, area personale, Pagina docente e Corsi di un docente; selezione del profilo, parametri, breadcrumbs, URL SEF e associazioni lingua. Le viste docente rispettano pubblicazione, lingua e accesso di profilo, campi e corsi, anche su URL diretto."
@@ -1017,7 +1017,7 @@
     "state": "Completata",
     "scope": "Misto",
     "manual": "Parziale",
-    "prs": "21;60;104;108;112;116;120;122;124;128;151;169;202;346;362;365;377;1038;1040;1087;1088;1089;1105;1136;1166;1167;1173;1175;1178;1185;1186;1188;1190;1192;1194;1196;1197;1198;1199;1200;1460;1464;1698;1840;1958;1969;1975",
+    "prs": "21;60;104;108;112;116;120;122;124;128;151;169;202;346;362;365;377;1038;1040;1087;1088;1089;1105;1136;1166;1167;1173;1175;1178;1185;1186;1188;1190;1192;1194;1196;1197;1198;1199;1200;1460;1464;1698;1840;1958;1969;1975;2083",
     "todo": "Nessuno nel perimetro software approvato; la mappa di regressione è in tests/secdev02-engineering-signoff.py.",
     "tests": "Supplemento: tre livelli di copia, riordino da tastiera e conferma nativa, spostamento, validazione con input conservato e rimozione dipendenze; trascinamento con puntatore ricollaudato nella V5 Atum/Chromium, ordine e input conservati nelle condizioni osservate (#1997); restano assenza JS, altri viewport/ruoli e varianti non osservate. Collaudati da amministratore filtri e ricerca di Percorsi, editor unico e azioni contestuali nel programma da tastiera. Restano altri elenchi, ruoli, paginazione, azioni batch, gestione errori e resa mobile/desktop. Ricerca Docenti funzionante; etichetta inglese errata tracciata in #1743.",
     "criteria": "Criteri baseline applicabili ai flussi core definiti in RELEASE_SCOPE_MATRIX.md."
