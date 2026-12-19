@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-19T21:59:57.689422+00:00",
+  "generatedAt": "2026-12-19T22:02:13.508313+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "483c22d942b822023cfa1abc0adf4fa947277a19",
+  "sourceCommit": "444ebce2e53d9afd2a28a31c3b5e16d11d73dbb3",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.91,
@@ -165,7 +165,7 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 1,
+    "prOpen": 0,
     "issuesOpen": 19,
     "p0": 0,
     "p1": 5
@@ -175,10 +175,10 @@
       "number": 2139,
       "title": "docs(qa): registra uscite editor, richieste e navigazione dopo logout",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/2139",
-      "status": "open",
+      "status": "merged",
       "draft": false,
-      "updated": "2026-12-19T21:51:58Z",
-      "mergedAt": null,
+      "updated": "2026-12-19T22:01:55Z",
+      "mergedAt": "2026-12-19T22:01:53Z",
       "labels": [
         "documentation",
         "P2"
@@ -186,8 +186,8 @@
       "milestone": "1.0.0",
       "headSha": "63684b55fcfcc634629f4d6d5a50e97028ca234e",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
+        "status": "completed",
+        "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50544289571"
       }
     },
@@ -1753,26 +1753,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "f87b0107b8e62bd186e8254aa7c3c8ba25c20483",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2025,
-      "title": "Registra collaudi su consultazione, MFA e revoca",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2025",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-18T15:45:41Z",
-      "mergedAt": "2026-12-18T15:45:38Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "d328f40b28918022f812cb8fe7ffd38482dd4ae4",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -27633,6 +27613,100 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-19_SUZ_LAB_WINDOWS_AND_RETENTION.md#teacher-editown-checkout",
         "evidence_note": "Docente sintetico pubblicato, collegato al solo proprietario Registered con un gruppo temporaneo Edit Own e accesso amministrativo Inherited. L’admin apre e blocca; dal normale Edit profile il proprietario riceve avviso e torna al dettaglio, nessuna form e biografia invariata. Admin Cancel libera; proprietario apre col contenuto originale. Mentre è aperto il form docente, il checkout dell’admin viene rifiutato, nessun Save & Close. Il proprietario salva biografia sintetica e l’admin la legge dopo riapertura con stato Published/accesso Registered invariati. In una seconda apertura, testo distinto lasciato non salvato, rimosso solo gruppo temporaneo; il proprietario usa Cancel, e ricaricando nella stessa sessione vede la biografia salvata ma non l’azione Edit profile o testo scartato. Permesso ripristinato Inherited. Nessun tentativo di scrittura revocata o prova di tutti i campi/ruoli."
+      },
+      {
+        "id": "QA-SUZ-20261219-TEACHER-FIELD-GROUP-VISIBILITY",
+        "requirement_ids": [
+          "CORE-10"
+        ],
+        "title": "Gruppi di campi docente, accesso e occultamento etichetta",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "1.0.1",
+          "artifact_url": null,
+          "pr": 2116,
+          "commit": "553d02783be78bf9f222384cdddabb910e321bf8"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-19_SUZ_LAB_EDITOR_ADMISSIONS_HISTORY.md#teacher-field-group-visibility",
+        "evidence_note": "Gruppo nativo Teachers Registered e due campi Text Published, uno Registered e uno Special, After Display Content. Admin conserva entrambi i valori e il discente Registered vede solo il primo, senza email del profilo associato. Sospendere il gruppo o renderlo Special toglie campo/valore senza toccare biografia, ripristinare Registered lo riporta e i valori rimangono; svuotare il valore toglie anche l’eventuale intestazione vuota. #2108: cambiando solo Show→Hide, Hide è salvato ma la stessa etichetta e il valore restano in frontend. Ripristinate opzioni e valori; nessuna prova con tipo Email non disponibile o lingue miste."
+      },
+      {
+        "id": "QA-SUZ-20261219-AUT01-UNSAVED-EXIT-CONTROLS",
+        "requirement_ids": [
+          "AUT-01",
+          "SCR-13"
+        ],
+        "title": "Uscite da editor con dati non salvati: tre percorsi",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "1.0.1",
+          "artifact_url": null,
+          "pr": 2116,
+          "commit": "553d02783be78bf9f222384cdddabb910e321bf8"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-19_SUZ_LAB_EDITOR_ADMISSIONS_HISTORY.md#aut01-unsaved-exit-controls",
+        "evidence_note": "#2105: in V5 non pubblicata, il controllo positivo Back to course mostra conferma e dismiss conserva il titolo non salvato. Teaching rules invece apre la vista senza dialogo e il titolo non salvato è perso. Con sola modifica del corpo TinyMCE, Editorial preview via Enter naviga senza dialogo e alla riapertura il corpo è quello originale. Con sola modifica del titolo, Lesson fields apre i campi Lessons senza dialogo e alla riapertura compare il titolo originale. Nessun campo salvato, nessuna pubblicazione o correzione."
+      },
+      {
+        "id": "QA-SUZ-20261219-ADMISSION-MODE-AND-STALE-DECISION",
+        "requirement_ids": [
+          "HTTP-04",
+          "CFG-03"
+        ],
+        "title": "Richiesta pendente attraverso tre modalità e decisione admin obsoleta",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "1.0.1",
+          "artifact_url": null,
+          "pr": 2116,
+          "commit": "553d02783be78bf9f222384cdddabb910e321bf8"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-19_SUZ_LAB_EDITOR_ADMISSIONS_HISTORY.md#admission-mode-and-stale-decision",
+        "evidence_note": "Richiesta nativa pendente unica senza iscrizione. Cambiando solo Enrolment mode da Request with approval ad Automatic start with Start, stesso discente resta in attesa, nessuna CTA; anteprima manuale rifiuta l’assegnazione finché la richiesta è indecisa. Anche in Explicit enrolment resta la stessa richiesta pendente senza CTA. Ripristinata Request with approval, unica approvazione crea un’iscrizione attiva allo 0% e Start apre l’aula, stessa edizione. Esperimento separato con due tab admin ordinarie: una approva e crea una sola iscrizione attiva; il Reject dalla tab obsoleta risponde 409 Joomla con Return to Dashboard, non ripristina il contesto dell’elenco. Roster ancora con una sola nuova iscrizione attiva, nessuna richiesta pendente e Start visibile. #2137 per recupero UX; integrità osservata, nessuna conclusione per tutta HTTP-04."
+      },
+      {
+        "id": "QA-SUZ-20261219-PROMOTION-END-PRESENTATION-NAV",
+        "requirement_ids": [
+          "CAT-02",
+          "CORE-03"
+        ],
+        "title": "Fine promozione senza fine didattica e link Presentation",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "1.0.1",
+          "artifact_url": null,
+          "pr": 2116,
+          "commit": "553d02783be78bf9f222384cdddabb910e321bf8"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-19_SUZ_LAB_EDITOR_ADMISSIONS_HISTORY.md#promotion-end-presentation-nav",
+        "evidence_note": "Prima della modifica, corso visibile nel catalogo e aula aperta allo 0%. Impostato solo Publication ends (excluded) a un’ora già passata; senza fine didattica, il titolo scompare dal catalogo ma lo stesso iscritto apre aula, completa il testo al 100% e può usare Review dalla stessa edizione. L’aula però mantiene Presentation, che conduce a 404 della pagina promozionale (l’oscuramento in sé è previsto). Rimossa esclusivamente la data temporanea: catalogo e link riprendono, completamento resta 100%. #2138 per collegamento visibile non raggiungibile, non per la distinzione tra accessi."
+      },
+      {
+        "id": "QA-SUZ-20261219-HISTORY-AFTER-NATIVE-LOGOUT",
+        "requirement_ids": [
+          "CORE-21",
+          "CFG-03"
+        ],
+        "title": "Cronologia browser e ricarica dell’altra scheda dopo logout nativo",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "1.0.1",
+          "artifact_url": null,
+          "pr": 2116,
+          "commit": "553d02783be78bf9f222384cdddabb910e321bf8"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-19_SUZ_LAB_EDITOR_ADMISSIONS_HISTORY.md#history-after-native-logout",
+        "evidence_note": "Logout da Home in una normale sessione con due tab aperte. Back ritorna prima a Home, poi alla vista SEF My Certificates: nessun titolo/seriale di attestato o identità, ma ancora chiave letterale COM_JLMS_LOGIN_REQUIRED già tracciata in #2110. Ricaricando l’altra tab già aperta sui propri corsi appare 401 senza titolo corso o dati proprietario. Nessuna esposizione osservata su questo percorso, distinto dal logout direttamente dalla vista protetta; non attestati bfcache, proxy o altre topologie."
       }
     ]
   },
