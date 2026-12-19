@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-19T02:42:40.332426+00:00",
+  "generatedAt": "2026-12-19T02:53:14.651867+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "8d3a1bf90aa38f70ffeff9577c3bfb024eb51812",
+  "sourceCommit": "488b171ee569cb0aae4bac819b3c1f48934d28fa",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.91,
@@ -165,10 +165,10 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 14,
-    "issuesOpen": 20,
+    "prOpen": 13,
+    "issuesOpen": 18,
     "p0": 0,
-    "p1": 6
+    "p1": 5
   },
   "prs": [
     {
@@ -342,9 +342,9 @@
       "milestone": "1.0.0",
       "headSha": "e51158a27b3d3ffab79a73fbcc6b4aa11f80d448",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50421985092"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -388,25 +388,6 @@
       }
     },
     {
-      "number": 2088,
-      "title": "fix: allinea i valori e i messaggi dell’editor quiz",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2088",
-      "status": "open",
-      "draft": false,
-      "updated": "2026-12-19T00:56:32Z",
-      "mergedAt": null,
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "1acb6ae26944ec0eef68e1d0cb0b9770a2e26548",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
       "number": 2094,
       "title": "Correggi il ritorno del logout da I miei corsi",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/2094",
@@ -443,6 +424,25 @@
         "status": "unknown",
         "conclusion": null,
         "url": null
+      }
+    },
+    {
+      "number": 2088,
+      "title": "fix: allinea i valori e i messaggi dell’editor quiz",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2088",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-19T02:52:52Z",
+      "mergedAt": "2026-12-19T02:52:50Z",
+      "labels": [
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "02a92079c405c65b71e56914d634c1bde2cdf9e4",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50433434883"
       }
     },
     {
@@ -2016,26 +2016,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1969,
-      "title": "Rendi coerenti completamento audio, etichette e selezione percorsi",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1969",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-18T04:26:48Z",
-      "mergedAt": "2026-12-18T04:26:46Z",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "9501881d4b477ae8aec1cd4f34bf35646fcfd0be",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -2112,18 +2092,6 @@
       "milestone": "1.0.0"
     },
     {
-      "number": 1978,
-      "title": "Editor quiz: un nuovo quiz Practice conserva Required lesson = Yes",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1978",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-18T19:28:51Z",
-      "milestone": "1.0.0"
-    },
-    {
       "number": 2029,
       "title": "Materiali: dopo aver reso obbligatoria la scansione, un file non scansionato appare «Ready» e offre un download che fallisce",
       "url": "https://github.com/jeckodevelopment/jd_learn/issues/2029",
@@ -2169,18 +2137,6 @@
         "P1"
       ],
       "updated": "2026-12-18T19:26:15Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 2012,
-      "title": "Editor quiz: il messaggio sulle date invertite cita finestre di pubblicazione estranee",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2012",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-18T19:26:14Z",
       "milestone": "1.0.0"
     },
     {
@@ -26250,8 +26206,8 @@
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-19T02:42:06Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50432403551/artifacts/17286617554"
+    "createdAt": "2026-12-19T02:51:37Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50433434883/artifacts/17286759428"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
