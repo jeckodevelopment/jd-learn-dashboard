@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-19T18:52:42.100675+00:00",
+  "generatedAt": "2026-12-19T19:07:47.349443+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "87086aef6eb24c8e0477348b860a669e444476b1",
+  "sourceCommit": "553d02783be78bf9f222384cdddabb910e321bf8",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.91,
@@ -171,6 +171,26 @@
     "p1": 5
   },
   "prs": [
+    {
+      "number": 2116,
+      "title": "docs(qa): registra le prove native di scadenza e recupero Scheduler",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2116",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-19T19:07:22Z",
+      "mergedAt": "2026-12-19T19:07:20Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "889668a2260d7a237e1dd81c44a8a633547b3184",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50526633061"
+      }
+    },
     {
       "number": 2115,
       "title": "docs(qa): registra il primo lotto serale sulla candidata Joomla",
@@ -424,9 +444,9 @@
       "milestone": "1.0.0",
       "headSha": "1ad093c37291e66f7f555a10ea2923bb2999fa22",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50442673064"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -444,9 +464,9 @@
       "milestone": "1.0.0",
       "headSha": "feb1b7a3b0e74902657c2e6d5b0a494a56cb18f1",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50441368345"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1738,29 +1758,21 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 2005,
-      "title": "Registra collaudi su Scheduler, materiali e iscrizioni",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2005",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-18T13:14:37Z",
-      "mergedAt": "2026-12-18T13:14:35Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "8f04b9af5cb9f77b92ed581306739e03dd3be810",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1763,
+      "title": "Prima pubblicazione: corso di sola consultazione bloccato nonostante il preflight verde",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1763",
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-19T19:01:40Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 2114,
       "title": "EDGE-14: saving course copy silently replaces a trashed category",
@@ -1807,18 +1819,6 @@
         "P1"
       ],
       "updated": "2026-12-19T14:58:12Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1763,
-      "title": "Prima pubblicazione: corso di sola consultazione bloccato nonostante il preflight verde",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1763",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-18T18:38:59Z",
       "milestone": "1.0.0"
     },
     {
@@ -26420,13 +26420,67 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-19_SUZ_FIRST_LOT.md#provider-indisponibili-e-bozza-non-pubblicata",
         "evidence_note": "Quattro stati Disabled→Playback not yet available→Disabled. Preflight V2 HTML5 senza storage/ffprobe respinto; aula V1 al 100%. Nessuna riproduzione attestata."
+      },
+      {
+        "id": "QA-07469-SUZ-CORE19-QUIZ-EXPIRE-OFFLINE",
+        "requirement_ids": [
+          "CORE-19"
+        ],
+        "title": "Scadenza del quiz con discente disconnesso",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50447932387/artifacts/17293922123",
+          "pr": 2102,
+          "commit": "51f54cc91ad4bcac7fd4c82066601876fb5285b6"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-19_SUZ_SCHEDULER.md#scadenza-del-quiz-senza-sessione-del-discente",
+        "evidence_note": "Attività scaduta tramite task #6 e roster già al 100% prima del rientro del discente; risposta confermata valutata 1/1; rilancio non modifica l’esito originale."
+      },
+      {
+        "id": "QA-07469-SUZ-CORE19-RECOVERY-STORAGE-RETRY",
+        "requirement_ids": [
+          "CORE-19"
+        ],
+        "title": "Recupero PDF ripreso dopo indisponibilità dello storage",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50447932387/artifacts/17293922123",
+          "pr": 2102,
+          "commit": "51f54cc91ad4bcac7fd4c82066601876fb5285b6"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-19_SUZ_SCHEDULER.md#anteprima-e-ripresa-del-recupero-pdf",
+        "evidence_note": "Selezione vuota non accoda; storage temporaneamente indisponibile fa fallire task #5 e conserva job. Ripristino e stessa coda portano a 1/1, senza differenza byte o duplicati."
+      },
+      {
+        "id": "QA-07469-SUZ-CORE19-LAZY-SCHEDULER",
+        "requirement_ids": [
+          "CORE-19"
+        ],
+        "title": "Scadenza in seguito a visita anonima tramite Lazy Scheduler",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50447932387/artifacts/17293922123",
+          "pr": 2102,
+          "commit": "51f54cc91ad4bcac7fd4c82066601876fb5285b6"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-19_SUZ_SCHEDULER.md#esecuzione-nativa-su-visita",
+        "evidence_note": "Task #6 eseguito per visita ospite dopo scadenza, non premuto Run. Tentativo non risposto 0/1, miglior punteggio storico 1/1 e completamento invariati. Non cron esterno."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-19T18:48:47Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50525096173/artifacts/17324399996"
+    "createdAt": "2026-12-19T19:03:50Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50526633061/artifacts/17325885391"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
