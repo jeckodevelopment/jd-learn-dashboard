@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-19T20:58:01.455698+00:00",
+  "generatedAt": "2026-12-19T21:15:05.146618+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "255b93ca0bf4f80d25d5de94d67edeebeb870475",
+  "sourceCommit": "b1ce47a268f6d76cae7260191d58ec9e21a6b803",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.91,
@@ -171,6 +171,26 @@
     "p1": 5
   },
   "prs": [
+    {
+      "number": 2130,
+      "title": "docs(qa): registra la localizzazione dopo upgrade nativo di prova",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2130",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-19T21:14:45Z",
+      "mergedAt": "2026-12-19T21:14:43Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "8984200ffdeaa24353f7b0524c415290dfd4a246",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50539622185"
+      }
+    },
     {
       "number": 2129,
       "title": "docs(qa): registra PDF, prerequisiti e reinstallazione conservativa",
@@ -406,9 +426,9 @@
       "milestone": "1.0.0",
       "headSha": "ee3bed750dab1f29c1d63241d4321162dc110ae3",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50514644077"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1738,29 +1758,33 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 2017,
-      "title": "Registra collaudi su audio, trascrizione e anteprime",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2017",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-18T14:51:25Z",
-      "mergedAt": "2026-12-18T14:51:23Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "f5067d2286cacb6cd81e9ca5eb07b9f036bce8d0",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 2110,
+      "title": "I miei attestati: il logout nativo torna alla vista protetta con 401 e chiave lingua",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2110",
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-19T21:05:53Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 2119,
+      "title": "La candidata 1.0.0 mostra descrizioni da versione di sviluppo e una chiave non tradotta nell’installatore",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2119",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-19T21:04:13Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 2127,
       "title": "Banca domande: il gruppo «Opzioni di risposta» non ha un nome accessibile",
@@ -1805,18 +1829,6 @@
         "P2"
       ],
       "updated": "2026-12-19T19:41:59Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 2119,
-      "title": "La candidata 1.0.0 mostra descrizioni da versione di sviluppo e una chiave non tradotta nell’installatore",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2119",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-19T19:30:59Z",
       "milestone": "1.0.0"
     },
     {
@@ -1865,18 +1877,6 @@
         "P1"
       ],
       "updated": "2026-12-19T18:35:29Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 2110,
-      "title": "I miei attestati: il logout nativo torna alla vista protetta con 401 e chiave lingua",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2110",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-19T17:23:08Z",
       "milestone": "1.0.0"
     },
     {
@@ -27219,13 +27219,85 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-19_SUZ_LOCAL_REINSTALL_AND_PDF.md#reinstall-populated-local100",
         "evidence_note": "Verificati prima dell’installazione ZIP 1.088.166 B e SHA-256 riportato sopra. Il nativo Upload Package File installa nuovamente senza disinstallare; Joomla segnala successo e System→Database strutture aggiornate, JD Learn 1.0.0 No Problems. Versione schema 0.56.18 distinta dalla versione pacchetto. Registrazione Update Sites intatta senza accesso al feed. Restano le tre coorti del corso materiali (due V1 e una V2 al 100%), le assegnazioni V1/V2 del corso quiz con stesso Expired 1/1 a tempo e Submitted 1/1 senza tempo, la V1 Vimeo al 100%, job #4 Completed 4/4 e mail Disabled/Never. Il proprietario riscarica PDF #4: 1.590 B e SHA-256 615a35317e643f4a72a8c62a77295a22860ab6dc2fd1c03dee1f76864c4ba635, identico al confronto precedente. Il testo Development increment già tracciato in #2119 resta osservato. Non uninstall/reinstall, restore a freddo, feed HTTPS o versione stabile."
+      },
+      {
+        "id": "QA-SUZ-20261219-CORE06-LANGUAGE-OVERRIDES-UPGRADE",
+        "requirement_ids": [
+          "CORE-06"
+        ],
+        "title": "Sopravvivenza dei quattro override Joomla al vero upgrade nativo",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "1.0.1",
+          "artifact_url": null,
+          "pr": 2116,
+          "commit": "553d02783be78bf9f222384cdddabb910e321bf8"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-19_SUZ_CORE06_NATIVE_UPGRADE.md#language-overrides-upgrade",
+        "evidence_note": "Quattro override Joomla con marker distinti: Site EN/IT COM_JLMS_ALL_COURSES e Administrator EN/IT COM_JLMS_TEACHER_FILTER_SELECT, For Both Locations non selezionato. Link e filtro reali mostrano i marcatori prima e dopo l’installazione dell’esatta candidata test-only 1.0.1. Rimossi solo gli override sintetici: verificate All courses / Tutti i corsi, preferenze frontend e backend ripristinate, altri valori globali non alterati."
+      },
+      {
+        "id": "QA-SUZ-20261219-CORE06-NATIVE-MAIL-TEMPLATES-BILINGUAL",
+        "requirement_ids": [
+          "CORE-06"
+        ],
+        "title": "Default localizzati e varianti Mail Templates indipendenti",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "1.0.1",
+          "artifact_url": null,
+          "pr": 2116,
+          "commit": "553d02783be78bf9f222384cdddabb910e321bf8"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-19_SUZ_CORE06_NATIVE_UPGRADE.md#native-mail-templates-bilingual",
+        "evidence_note": "Mail Format passato temporaneamente a Both da Plaintext. Per course.completed verificati subject, corpo testo e HTML tramite tre override Administrator per lingua, placeholder originali conservati; per certificate.available sei campi personalizzati e indipendenti per lingua. Dopo l’upgrade tutti i sei default di prova e i sei valori salvati si riaprono uguali, nessuna sovrascrittura EN modificando IT. Il default mostrato segue l’attuale lingua admin: record it-IT sotto backend EN mostra default EN, con backend IT risolve IT. Reset To Default dei tre campi in ciascuna lingua, salvataggio/riapertura conformi agli originali, override rimossi e Plaintext ripristinato. Nessun invio o accodamento; task email Disabled/Never. SMTP reale è distinto, CORE-18, e non è un prerequisito CORE-06."
+      },
+      {
+        "id": "QA-SUZ-20261219-CORE06-CERTIFICATE-LANGUAGE-SNAPSHOT",
+        "requirement_ids": [
+          "CORE-06"
+        ],
+        "title": "Lingua di emissione e prima generazione da snapshot congelato",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "1.0.1",
+          "artifact_url": null,
+          "pr": 2116,
+          "commit": "553d02783be78bf9f222384cdddabb910e321bf8"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-19_SUZ_CORE06_NATIVE_UPGRADE.md#certificate-language-snapshot",
+        "evidence_note": "Per corso Language All, default Site EN con profilo discente e iscrizione IT produce nuovo PDF EN; Site default IT produce un nuovo PDF italiano, ove un override Administrator non cambia il frontend. Due override Site IT su titolo e data, nuova emissione V5: ID7 PDF pending, non generato. Rimossi entrambi gli override e ripristinato il default Site EN prima del primo Generate PDF del proprietario: da UI inglese il PDF conserva «QA Attestato per il sito italiano» e «QA Data registrata dal sito IT 19/12/2026», SHA-256 cec717f7fd59307887bcf226238e3a18dca4a620c29ee4bb6c59395af84ef4c4. Due PDF storici invariati byte per byte, 1.598 B (f7edabdea883cda86d9177f2ef134cad26ebb9ab97618452fa7f88dff2cf4f48) e 1.590 B (615a35317e643f4a72a8c62a77295a22860ab6dc2fd1c03dee1f76864c4ba635). Rimossi solo gli override sintetici."
+      },
+      {
+        "id": "QA-SUZ-20261219-CORE06-CONTRACTS-LIBRARY-DESCRIPTION",
+        "requirement_ids": [
+          "CORE-06"
+        ],
+        "title": "Descrizione localizzata della libreria nella lista estensioni",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "1.0.1",
+          "artifact_url": null,
+          "pr": 2116,
+          "commit": "553d02783be78bf9f222384cdddabb910e321bf8"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-19_SUZ_CORE06_NATIVE_UPGRADE.md#contracts-library-description",
+        "evidence_note": "#2119: in System → Manage → Extensions, filtro JD Learn, la riga della libreria JD Learn - Contracts mostra il tooltip visibile e letterale JLMS_CONTRACTS_DESCRIPTION al focus da tastiera in entrambe le lingue (en-gb e it-it). La copertura delle stringhe richiesta da CORE-06 non è soddisfatta finché il difetto non è corretto e ricollaudato."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-19T20:56:26Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50537940283/artifacts/17329468537"
+    "createdAt": "2026-12-19T21:12:56Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50539622185/artifacts/17329854852"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
