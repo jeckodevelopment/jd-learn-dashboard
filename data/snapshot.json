@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-19T16:18:17.671455+00:00",
+  "generatedAt": "2026-12-19T16:54:52.786025+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "d61880c98b9bb37d077a2a9449401d1f87a03bf2",
+  "sourceCommit": "576d246c55878ddbcd3421e21a06bf994528dce1",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.91,
@@ -171,6 +171,26 @@
     "p1": 3
   },
   "prs": [
+    {
+      "number": 2109,
+      "title": "docs(qa): registra collaudi Joomla su attestati, categorie e campi docente",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2109",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-19T16:54:36Z",
+      "mergedAt": "2026-12-19T16:54:33Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "388e97b79e18a6b36dc3ca6796b58a31eaeb29ec",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50512844776"
+      }
+    },
     {
       "number": 2107,
       "title": "Registra l’accettazione Joomla di CORE-04",
@@ -461,9 +481,9 @@
       "milestone": "1.0.0",
       "headSha": "a2df9c4a40a13c8c587bda979908cae0f928b090",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50434467532"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -480,9 +500,9 @@
       "milestone": "1.0.0",
       "headSha": "02a92079c405c65b71e56914d634c1bde2cdf9e4",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50433434883"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1738,26 +1758,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1996,
-      "title": "Registra collaudi su profili, ricollocazione e intervalli Vimeo",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1996",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-18T11:45:06Z",
-      "mergedAt": "2026-12-18T11:45:03Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "53cd5a9e7a213f6d221b614bfa8278649ea3ea7c",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1823,7 +1823,7 @@
   ],
   "manualQa": {
     "schema": 1,
-    "updatedAt": "2026-12-18",
+    "updatedAt": "2026-12-19",
     "cases": [
       {
         "id": "QA-CERT-EXISTING-PDF-001",
@@ -25877,13 +25877,157 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-19_BQN_CORE04.md#esito-integrale-core-04",
         "evidence_note": "Collaudo nativo cumulativo CORE-04: permessi editoriali e salvataggio su corso e percorso; selezione mista respinta senza mutazioni per corsi, percorsi e docenti; modifica del profilo proprio limitata ai campi consentiti, permesso revocato e campi autorizzati verificati. Il verbale distingue le candidate e le relative verifiche; nessuna attestazione di penetration test."
+      },
+      {
+        "id": "QA-07469-BQN-EDGE14-CATEGORY-WITHDRAW-RESTORE",
+        "requirement_ids": [
+          "EDGE-14"
+        ],
+        "title": "Ritiro e ripristino della categoria con conservazione del progresso",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50447932387/artifacts/17293922123",
+          "pr": 2102,
+          "commit": "51f54cc91ad4bcac7fd4c82066601876fb5285b6"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-19_BQN_DEPENDENCIES.md#edge-14-categoria-e-storico",
+        "evidence_note": "Ritiro della categoria Joomla: il corso sparisce dal catalogo e l’aula dell’iscritto restituisce 404. Ripubblicazione: stessa V1 e avanzamento del 33%. La categoria ritirata non equivale a una categoria fisicamente assente."
+      },
+      {
+        "id": "QA-07469-BQN-EDGE14-CATEGORY-REASSIGNMENT",
+        "requirement_ids": [
+          "EDGE-14"
+        ],
+        "title": "Riassegnazione nativa dei corsi e conservazione dello storico",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50447932387/artifacts/17293922123",
+          "pr": 2102,
+          "commit": "51f54cc91ad4bcac7fd4c82066601876fb5285b6"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-19_BQN_DEPENDENCIES.md#edge-14-categoria-e-storico",
+        "evidence_note": "La diagnostica conta due riferimenti, nessuno da categorie discendenti. La riassegnazione nativa sposta entrambi i corsi e azzera i riferimenti di partenza; progresso del 33% e attestato invariati. Riassegnazione inversa completata a fine prova."
+      },
+      {
+        "id": "QA-07469-BQN-EDGE14-CERTIFICATE-REBUILD",
+        "requirement_ids": [
+          "EDGE-14"
+        ],
+        "title": "Rigenerazione dell'attestato storico dopo modifica del modello",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50447932387/artifacts/17293922123",
+          "pr": 2102,
+          "commit": "51f54cc91ad4bcac7fd4c82066601876fb5285b6"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-19_BQN_DEPENDENCIES.md#edge-14-rigenerazione-dellattestato",
+        "evidence_note": "Corso testuale completato al 100%, attestato emesso. Modifica globale di intestazione e piè di pagina non alterava il PDF esistente. Rigenerazione manuale limitata a quel documento: 1/1; PDF identico (SHA-256 c8d4559173cfd43241f2fcff5c05298e7ca220a2d18ee7014f63438a5f28c0d6), codice e data invariati. Impostazioni ripristinate e task disabilitato; nessun invio."
+      },
+      {
+        "id": "QA-07469-BQN-CORE10-TEACHER-FIELD-VISIBILITY",
+        "requirement_ids": [
+          "CORE-10"
+        ],
+        "title": "Visibilità del campo docente tra visualizzazione automatica e accesso",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50447932387/artifacts/17293922123",
+          "pr": 2102,
+          "commit": "51f54cc91ad4bcac7fd4c82066601876fb5285b6"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-19_BQN_DEPENDENCIES.md#core-10-comportamento-delletichetta-del-campo-docente",
+        "evidence_note": "Nel profilo pubblico, Do not automatically display nasconde interamente il campo sintetico pubblico. Con visualizzazione automatica attiva e Access Registered, l’ospite non vede né etichetta né valore."
+      },
+      {
+        "id": "QA-07469-BQN-CORE10-TEACHER-FIELD-LABEL-HIDE",
+        "requirement_ids": [
+          "CORE-10"
+        ],
+        "title": "Label Hide non nasconde l’etichetta del campo docente",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50447932387/artifacts/17293922123",
+          "pr": 2102,
+          "commit": "51f54cc91ad4bcac7fd4c82066601876fb5285b6"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-19_BQN_DEPENDENCIES.md#core-10-comportamento-delletichetta-del-campo-docente",
+        "evidence_note": "Con campo pubblico e visualizzazione automatica, etichetta e valore rimangono visibili con Label Hide. Il valore dovrebbe restare, l’etichetta no; Hide persiste al riaprire Options. Difetto #2108, non corretto in questo verbale."
+      },
+      {
+        "id": "QA-07469-BQN-ACLDET01-COURSE-ENROLMENT-LIST",
+        "requirement_ids": [
+          "ACL-DET-01"
+        ],
+        "title": "Elenco iscritti non disponibile all’editor senza delega iscrizioni",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50447932387/artifacts/17293922123",
+          "pr": 2102,
+          "commit": "51f54cc91ad4bcac7fd4c82066601876fb5285b6"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-19_BQN_DEPENDENCIES.md#acl-det-01-elenco-iscritti",
+        "evidence_note": "L’amministratore vede due iscrizioni; l’editor autorizzato a modificare il corso, senza gestione iscrizioni, non vede il collegamento e all’ordinaria apertura dell’URL nativo riceve 403, senza contenuto dell’elenco. Gli strumenti editoriali autorizzati restano disponibili; è una prova funzionale, non un collaudo di sicurezza."
+      },
+      {
+        "id": "QA-07469-BQN-CORE03-LIVE-GROUP-LEVEL-REVOCATION",
+        "requirement_ids": [
+          "CORE-03"
+        ],
+        "title": "Revoca di gruppi e livello con ripristino nella stessa sessione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50447932387/artifacts/17293922123",
+          "pr": 2102,
+          "commit": "51f54cc91ad4bcac7fd4c82066601876fb5285b6"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-19_BQN_DEPENDENCIES.md#core-03-revoca-e-ripristino-nella-stessa-sessione",
+        "evidence_note": "Sul discente sintetico #727 si rimuovono Registered e QA BQN Editorial senza logout, poi separatamente si rimuove Registered dal livello omonimo mantenendo i gruppi dell’utente. In entrambi i casi My courses conserva 33% e 100% senza Resume/Review, la scheda pubblica resta visibile e aula e link Resume già acquisito restituiscono 403. Ripristinati gruppi e livello originali: nella stessa sessione tornano Resume/Review e i progressi sono invariati. Proxy, provider e altri flussi non collaudati."
+      },
+      {
+        "id": "QA-07469-BQN-DOC06-EN-COURSE-FIELD-HELP",
+        "requirement_ids": [
+          "DOC-06"
+        ],
+        "title": "Descrizioni native nei form del corso in inglese",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50447932387/artifacts/17293922123",
+          "pr": 2102,
+          "commit": "51f54cc91ad4bcac7fd4c82066601876fb5285b6"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-19_BQN_DEPENDENCIES.md#doc-06-descrizioni-nei-form-del-corso-in-inglese",
+        "evidence_note": "Verificate nel backend inglese 32 descrizioni native associate in cinque schede: Course 7, Access and publication 7, Certificates 1, Email notifications 15, Options 2. Sono distinte finestre, unità e limiti e sono indicate le condizioni di override. Nessun invio; altri form, lingue e lettore di schermo non collaudati."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-19T15:46:31Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50506085513/artifacts/17316763898"
+    "createdAt": "2026-12-19T16:53:17Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50512844646/artifacts/17319713943"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
