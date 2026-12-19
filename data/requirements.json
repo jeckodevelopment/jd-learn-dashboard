@@ -48,10 +48,10 @@
     "area": "AUT",
     "state": "Completata",
     "scope": "Misto",
-    "manual": "Superata",
+    "manual": "Parziale",
     "prs": "60;65;104;122;138;169;183;192;388;391;935;1605;1759;1960;1962;2092;2089",
     "todo": "Nessuno nel perimetro software AUT-01 1.0.0: editor corso e programma recuperano input dopo validazioni respinte e revisioni obsolete e modifiche ai campi Joomla nativi; i test controllano l’invariabilità dei dati. Le verifiche manuali di ruoli e browser e hosting e integrazioni terze restano distinte.",
-    "tests": "AC-127 / native_workflows e recuperabilità dell’input: #2027, proteggere uscita Back to course (mouse/tastiera, corpo/titolo) e Teaching rules senza perdere la bozza. Restano validi i riscontri precedenti su cambio lezione, riordino, convalida/salvataggio e immutabilità delle versioni pubblicate.",
+    "tests": "AC-127: Back to course con titolo modificato chiede conferma e conserva l’input annullando. Teaching rules invece perde titolo e corpo non salvati senza conferma, rispettivamente tramite mouse e tastiera (#2105). Rieseguire le varianti dopo correzione; l’accettazione precedente resta prova storica.",
     "criteria": "Authoring corso/programma non quiz, duplicazione, riordino e salvataggi nativi."
   },
   {
@@ -73,7 +73,7 @@
     "manual": "Superata",
     "prs": "86;143;183;202;272;284;530;919;925;931;1554;1587;1699;1759;2084;2091;2099",
     "todo": "Nessuno nel perimetro implementativo 1.0.0: checklist e blocchi locali dei quattro provider sono coperti da test automatici. La reale disponibilità di sottotitoli e lingue della singola sorgente remota richiede collaudo nel player e non viene certificata dalla checklist.",
-    "tests": "required_lessons: #2020 — verificare che una lezione iniziale obbligatoria sia effettivamente fruibile al giorno 0, contando prerequisiti e modalità Sequential. Restano validi gli altri casi AC-86 già eseguiti. Riproduzione effettiva, tracce remote, telemetria e configurazioni streaming reali restano collaudi separati.",
+    "tests": "La regressione #2020 su avvio al giorno 0 e prima pubblicazione è stata ricollaudata sulla candidata: preflight, Approve and publish e avvio frontend verificati. Riproduzione effettiva, tracce remote, telemetria e configurazioni streaming reali restano collaudi separati.",
     "criteria": "Preflight dei contenuti inclusi, dipendenze e risorse."
   },
   {
@@ -840,10 +840,10 @@
     "area": "CORE",
     "state": "Completata",
     "scope": "Misto",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "18;1034;1040;1095;1101;1152;1306;1311;1820;1870",
     "todo": "Nessuno nel perimetro core; i tre criteri edit_acl, record_acl e teacher_edit risultano implementati nel registro canonico. Collaudi e porzioni differite separati.",
-    "tests": "Configurazione dei permessi categoria ricollaudata dopo #1820; restano ruoli ed esecuzione dei flussi delegati per percorsi/docenti e selezioni miste, oltre alla prova specifica su profilo e campi.",
+    "tests": "Nessuna per edit_acl, record_acl e teacher_edit nel perimetro core. Il verbale distingue le prove attuali e i riscontri storici su corsi, percorsi e campo docente.",
     "criteria": "Criteri baseline applicabili ai flussi core definiti in RELEASE_SCOPE_MATRIX.md."
   },
   {
@@ -1701,7 +1701,7 @@
     "manual": "Superata",
     "prs": "138;141;143;183;187;1138;1201;1476;2099",
     "todo": "Nessuno per i sette criteri implementativi della baseline; il collaudo Joomla resta distinto.",
-    "tests": "criterion_07: #2021 — il preflight e la pubblicazione devono rifiutare una lezione obbligatoria il cui rilascio relativo cade dopo il termine assoluto; la sola negazione all’iscrizione non basta. Restano validi gli altri casi di sequenza e denominatore già eseguiti.",
+    "tests": "La regressione #2021 (criterion_07) è stata ricollaudata: preflight, Publish update, esito positivo con finestra valida e assegnazione storica immutata. Non verificato il ripiego con una versione impossibile già pubblicata.",
     "criteria": "Sequenza e rilascio delle lezioni.  In modalità sequenziale sommare il precedente obbligatorio ai prerequisiti dichiarati, anche per le lezioni facoltative; una facoltativa non crea blocchi automatici per le lezioni successive; alla creazione proporre la precedente attività obbligatoria come prerequisito. L'autore conferma la catena e il sistema impedisce cicli. In modalità libera sono comunque possibili prerequisiti espliciti, segnalati nella scheda. Una lezione futura obbligatoria resta nel denominatore del progresso e non permette completamenti anticipati. Scadenze di corso e lezioni non possono rendere irraggiungibile un requisito: validazione bloccante prima della pubblicazione"
   },
   {

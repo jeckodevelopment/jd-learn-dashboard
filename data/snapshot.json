@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-19T14:34:20.314100+00:00",
+  "generatedAt": "2026-12-19T16:18:17.671455+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "16a39227acd56f5d4c146993e5c4c56443953996",
+  "sourceCommit": "d61880c98b9bb37d077a2a9449401d1f87a03bf2",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.91,
@@ -43,7 +43,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 100.0,
-      "manual_fully_accepted_percent": 75.0,
+      "manual_fully_accepted_percent": 70.0,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -123,7 +123,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 94.74,
-      "manual_fully_accepted_percent": 47.37,
+      "manual_fully_accepted_percent": 50.0,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -166,11 +166,51 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 4,
+    "issuesOpen": 5,
     "p0": 0,
-    "p1": 2
+    "p1": 3
   },
   "prs": [
+    {
+      "number": 2107,
+      "title": "Registra l’accettazione Joomla di CORE-04",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2107",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-19T15:48:17Z",
+      "mergedAt": "2026-12-19T15:48:14Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "0f4b177c683c0f747ef25778232e3cbc903e4a1a",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50506085513"
+      }
+    },
+    {
+      "number": 2106,
+      "title": "Registra collaudo Joomla della pubblicazione sequenziale",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2106",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-19T15:19:17Z",
+      "mergedAt": "2026-12-19T15:19:15Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "04867babfbed4501420f9f335e1e7e50e5598e87",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50502997329"
+      }
+    },
     {
       "number": 2102,
       "title": "Spiega quando un alias impedisce di ricollocare i riferimenti di categoria",
@@ -460,9 +500,9 @@
       "milestone": "1.0.0",
       "headSha": "3b3c95fdd31094c1ec788367a580e77a5d07741a",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50432403551"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -479,9 +519,9 @@
       "milestone": "1.0.0",
       "headSha": "2a6747a377eaefc16ac5a6462bb35bc8dbf21ebe",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50431225874"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -498,9 +538,9 @@
       "milestone": "1.0.0",
       "headSha": "a4aa7f913ea42896b6f9f2ff4f4e5b76f975a910",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50429996765"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -517,9 +557,9 @@
       "milestone": "1.0.0",
       "headSha": "5aade5ec77139e8322a5772f4b5461f44acf5c59",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50428710239"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -536,9 +576,9 @@
       "milestone": "1.0.0",
       "headSha": "0c78f08b67b5d2607e7eecd5aa3458c0601f52ba",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50427782842"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1718,57 +1758,32 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1994,
-      "title": "Riconcilia lo stato parziale del collaudo STU-05",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1994",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-18T11:21:20Z",
-      "mergedAt": "2026-12-18T11:21:18Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "620a142fe1fbc873b213cc23cbeb5af04d8ab720",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 1991,
-      "title": "Registra collaudi su ricollocazione, Finder e sottotitoli",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1991",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-18T11:09:32Z",
-      "mergedAt": "2026-12-18T11:09:30Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "df90be574b73e6a0ce357a9ffa1a2965ee9ebc0d",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
     {
+      "number": 2108,
+      "title": "Teacher custom field label remains visible with Label set to Hide",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2108",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-19T16:02:06Z",
+      "milestone": "1.0.0"
+    },
+    {
       "number": 2105,
       "title": "Programma: Teaching rules scarta le modifiche della lezione senza conferma",
       "url": "https://github.com/jeckodevelopment/jd_learn/issues/2105",
-      "priority": "Non assegnata",
-      "labels": [],
-      "updated": "2026-12-19T14:32:51Z",
-      "milestone": null
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-19T14:58:12Z",
+      "milestone": "1.0.0"
     },
     {
       "number": 1763,
@@ -25772,13 +25787,103 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-19_KX_PERF06.md#ac-38",
         "evidence_note": "Controllo positivo cache di pagina, IT/EN, corso/aula/quiz, isolamento tra due discenti a livelli distinti e ospite, revoca nella stessa sessione, aggiornamento a cache calda e ripristino. Nessuna cache reverse proxy/CDN aggiuntiva configurata."
+      },
+      {
+        "id": "QA-07469-BQN-AUT03-DAY0-PUBLISH-RETEST",
+        "requirement_ids": [
+          "AUT-03"
+        ],
+        "title": "Prima lezione sequenziale rinviata respinta",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50447932387/artifacts/17293922123",
+          "pr": 2102,
+          "commit": "51f54cc91ad4bcac7fd4c82066601876fb5285b6"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-19_NATIVE_SEQUENTIAL_PUBLICATION.md#aut-03--prima-lezione-disponibile-il-giorno-zero",
+        "evidence_note": "Prima pubblicazione rifiutata con A rinviata; A al giorno 0 sblocca sia pubblicazione V1 sia fruizione da discente, A completata al 33%. Ricollaudo #2020."
+      },
+      {
+        "id": "QA-07469-BQN-EDGE03-WINDOW-PUBLISH-RETEST",
+        "requirement_ids": [
+          "EDGE-03"
+        ],
+        "title": "Termine assoluto incompatibile respinto prima dell’aggiornamento",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50447932387/artifacts/17293922123",
+          "pr": 2102,
+          "commit": "51f54cc91ad4bcac7fd4c82066601876fb5285b6"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-19_NATIVE_SEQUENTIAL_PUBLICATION.md#edge-03--termine-assoluto-e-sblocco-relativo",
+        "evidence_note": "Preflight e Publish update respingono termine antecedente allo sblocco; con finestra valida V2 pubblicata, nuovo discente su V2 e storico V1 invariato al 33%. Ricollaudo #2021; non copre il ripiego su versione preesistente già pubblicata."
+      },
+      {
+        "id": "QA-07469-BQN-AUT01-BACK-TO-COURSE-CANCEL",
+        "requirement_ids": [
+          "AUT-01"
+        ],
+        "title": "Annullare Back to course conserva il titolo",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50447932387/artifacts/17293922123",
+          "pr": 2102,
+          "commit": "51f54cc91ad4bcac7fd4c82066601876fb5285b6"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-19_NATIVE_SEQUENTIAL_PUBLICATION.md#aut-01--navigazione-con-modifiche-non-salvate",
+        "evidence_note": "La conferma appare per titolo modificato, annullarla conserva l’input; questo controllo non copre Teaching rules."
+      },
+      {
+        "id": "QA-07469-BQN-AUT01-TEACHING-RULES-UNSAVED",
+        "requirement_ids": [
+          "AUT-01"
+        ],
+        "title": "Teaching rules scarta modifiche senza conferma",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50447932387/artifacts/17293922123",
+          "pr": 2102,
+          "commit": "51f54cc91ad4bcac7fd4c82066601876fb5285b6"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-19_NATIVE_SEQUENTIAL_PUBLICATION.md#aut-01--navigazione-con-modifiche-non-salvate",
+        "evidence_note": "Click con titolo modificato e Invio con corpo TinyMCE modificato entrano nelle regole senza conferma; riaprendo appaiono solo i valori salvati. Issue #2105."
+      },
+      {
+        "id": "QA-07469-BQN-CORE04-ACL-FULL",
+        "requirement_ids": [
+          "CORE-04"
+        ],
+        "title": "Accettazione Joomla dei permessi editoriali CORE-04",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50447932387/artifacts/17293922123",
+          "pr": 2102,
+          "commit": "51f54cc91ad4bcac7fd4c82066601876fb5285b6"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-19_BQN_CORE04.md#esito-integrale-core-04",
+        "evidence_note": "Collaudo nativo cumulativo CORE-04: permessi editoriali e salvataggio su corso e percorso; selezione mista respinta senza mutazioni per corsi, percorsi e docenti; modifica del profilo proprio limitata ai campi consentiti, permesso revocato e campi autorizzati verificati. Il verbale distingue le candidate e le relative verifiche; nessuna attestazione di penetration test."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-19T05:26:14Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50447932387/artifacts/17293922123"
+    "createdAt": "2026-12-19T15:46:31Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50506085513/artifacts/17316763898"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
