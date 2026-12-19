@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-19T05:03:38.253562+00:00",
+  "generatedAt": "2026-12-19T05:14:41.907902+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "81d55416099d3cdf528474f5f021f90d670a88dc",
+  "sourceCommit": "8e0403f0ad996b39cb45ff23c3d173f469aed0a3",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.91,
@@ -165,32 +165,12 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 2,
-    "issuesOpen": 5,
+    "prOpen": 1,
+    "issuesOpen": 4,
     "p0": 0,
     "p1": 2
   },
   "prs": [
-    {
-      "number": 2101,
-      "title": "Mostra la sostituzione del file come modifica nella revisione programma",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2101",
-      "status": "open",
-      "draft": false,
-      "updated": "2026-12-19T01:04:52Z",
-      "mergedAt": null,
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "2051d00321c138ab1819238afff31a5b574564a4",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
     {
       "number": 2102,
       "title": "Spiega quando un alias impedisce di ricollocare i riferimenti di categoria",
@@ -208,6 +188,26 @@
         "status": "unknown",
         "conclusion": null,
         "url": null
+      }
+    },
+    {
+      "number": 2101,
+      "title": "Mostra la sostituzione del file come modifica nella revisione programma",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2101",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-19T05:14:24Z",
+      "mergedAt": "2026-12-19T05:14:21Z",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "8a3a32e40a8a9ad63324793cd57b99e005415796",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50446882289"
       }
     },
     {
@@ -1778,26 +1778,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1988,
-      "title": "Registra collaudi su migrazione, logout, calendario e copertina",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1988",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-18T10:37:33Z",
-      "mergedAt": "2026-12-18T10:37:30Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "d52c4216e07a3f418313b838619256409f7c9849",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1811,18 +1791,6 @@
         "P2"
       ],
       "updated": "2026-12-18T19:28:55Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 2048,
-      "title": "Revisione del programma: la sostituzione di un file mostra lo stesso materiale come aggiunto e rimosso",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2048",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-18T19:25:58Z",
       "milestone": "1.0.0"
     },
     {
@@ -25832,8 +25800,8 @@
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-19T05:02:55Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50445796040/artifacts/17292577679"
+    "createdAt": "2026-12-19T05:12:26Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50446882289/artifacts/17293431657"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
