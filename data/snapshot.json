@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-19T04:18:36.582020+00:00",
+  "generatedAt": "2026-12-19T04:28:26.404699+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "deb09b01f3d097b685b1c92058cd3511a0aed906",
+  "sourceCommit": "843c7b959a5cc763e04c4607485ac92cd2369d68",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.91,
@@ -165,12 +165,32 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 6,
-    "issuesOpen": 10,
+    "prOpen": 5,
+    "issuesOpen": 9,
     "p0": 0,
     "p1": 4
   },
   "prs": [
+    {
+      "number": 2097,
+      "title": "Rileggi il valore nativo dei campi Joomla nell’editor lezione",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2097",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-19T04:28:20Z",
+      "mergedAt": null,
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "43fbfd841ddb8f5793f4f53f9e807ec1d909dd80",
+      "ci": {
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
     {
       "number": 2101,
       "title": "Mostra la sostituzione del file come modifica nella revisione programma",
@@ -250,43 +270,23 @@
       }
     },
     {
-      "number": 2097,
-      "title": "Rileggi il valore nativo dei campi Joomla nell’editor lezione",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2097",
-      "status": "open",
-      "draft": false,
-      "updated": "2026-12-19T00:57:33Z",
-      "mergedAt": null,
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "43fbfd841ddb8f5793f4f53f9e807ec1d909dd80",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
       "number": 2095,
       "title": "Rendi accessibile la textarea della trascrizione dopo Toggle Editor",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/2095",
-      "status": "open",
+      "status": "merged",
       "draft": false,
-      "updated": "2026-12-19T00:57:30Z",
-      "mergedAt": null,
+      "updated": "2026-12-19T04:28:02Z",
+      "mergedAt": "2026-12-19T04:28:00Z",
       "labels": [
         "bug",
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "25793bf70a96ffb4cb80b53fe32f38b9d7f84bab",
+      "headSha": "1ad093c37291e66f7f555a10ea2923bb2999fa22",
       "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50442673064"
       }
     },
     {
@@ -1858,41 +1858,9 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1977,
-      "title": "Registra collaudi Vimeo pubblico, audio e ripristino",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1977",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-18T09:34:46Z",
-      "mergedAt": "2026-12-18T09:34:43Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "2b6133b15f6f19d607d8263ffbcf3ca23cebb2f4",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
-    {
-      "number": 2016,
-      "title": "Trascrizione audio: il campo resta aria-hidden dopo Toggle Editor",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2016",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-18T20:12:14Z",
-      "milestone": "1.0.0"
-    },
     {
       "number": 1993,
       "title": "Dipendenze categorie: una collisione di alias mostra l’errore del database",
@@ -25972,8 +25940,8 @@
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-19T04:16:26Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50441368345/artifacts/17290564679"
+    "createdAt": "2026-12-19T04:26:32Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50442673064/artifacts/17291935248"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
