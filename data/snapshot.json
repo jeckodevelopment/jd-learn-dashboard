@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-19T01:04:38.629337+00:00",
+  "generatedAt": "2026-12-19T01:16:56.844896+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "0f938890a2361df3b96c8d639cc8e0ce8e2c2920",
+  "sourceCommit": "3fda8d2653a9d8b5acba92a7ea85e5d359b3b74d",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.91,
@@ -166,28 +166,47 @@
   "counts": {
     "requirements": 269,
     "prOpen": 20,
-    "issuesOpen": 40,
-    "p0": 1,
-    "p1": 16
+    "issuesOpen": 34,
+    "p0": 0,
+    "p1": 13
   },
   "prs": [
     {
-      "number": 2085,
-      "title": "Correggi cinque flussi amministrativi emersi dai collaudi Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2085",
+      "number": 2103,
+      "title": "fix: nomi leggibili dei plugin video nel registro Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2103",
       "status": "open",
       "draft": true,
-      "updated": "2026-12-19T01:04:19Z",
+      "updated": "2026-12-19T01:15:04Z",
+      "mergedAt": null,
+      "labels": [
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "10926db22a2abd428c4749fe1906980bc36a1bfb",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50423923823"
+      }
+    },
+    {
+      "number": 2082,
+      "title": "fix: recupera la validazione della banca domande",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2082",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-12-19T01:13:26Z",
       "mergedAt": null,
       "labels": [
         "P1"
       ],
       "milestone": "1.0.0",
-      "headSha": "be85b8c93418293a0015bc4c6b9a555b1b1c7d51",
+      "headSha": "81866fc70911f9f0d6b946707a2ae47e2ed9531c",
       "ci": {
-        "status": "queued",
+        "status": "in_progress",
         "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50422653712"
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50423729946"
       }
     },
     {
@@ -195,18 +214,38 @@
       "title": "Distingue i valori recuperati dai dati salvati del corso",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/2092",
       "status": "open",
-      "draft": true,
-      "updated": "2026-12-19T01:04:06Z",
+      "draft": false,
+      "updated": "2026-12-19T01:08:54Z",
       "mergedAt": null,
       "labels": [
         "P1"
       ],
       "milestone": "1.0.0",
-      "headSha": "9e8c95c624ca8e6f5312cc397e69e5ed00f66af9",
+      "headSha": "1bb1536598da1f25bfe28ee70e0fe750c48e755f",
       "ci": {
-        "status": "unknown",
+        "status": "in_progress",
         "conclusion": null,
-        "url": null
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50423197657"
+      }
+    },
+    {
+      "number": 2101,
+      "title": "Mostra la sostituzione del file come modifica nella revisione programma",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2101",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-12-19T01:04:52Z",
+      "mergedAt": null,
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "2051d00321c138ab1819238afff31a5b574564a4",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50422714260"
       }
     },
     {
@@ -224,29 +263,9 @@
       "milestone": "1.0.0",
       "headSha": "8537384fcc506230652b0a551006704eed56fc22",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
+        "status": "completed",
+        "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50422559617"
-      }
-    },
-    {
-      "number": 2101,
-      "title": "Mostra la sostituzione del file come modifica nella revisione programma",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2101",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-19T01:02:45Z",
-      "mergedAt": null,
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "2051d00321c138ab1819238afff31a5b574564a4",
-      "ci": {
-        "status": "in_progress",
-        "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50422468904"
       }
     },
     {
@@ -264,8 +283,8 @@
       "milestone": "1.0.0",
       "headSha": "2b61f5c726cca0c6861fe5e4ce74de6236ee24ce",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
+        "status": "completed",
+        "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50422450603"
       }
     },
@@ -283,8 +302,8 @@
       "milestone": "1.0.0",
       "headSha": "112e50166772cce7eb28249f445307585f0284f9",
       "ci": {
-        "status": "queued",
-        "conclusion": null,
+        "status": "completed",
+        "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50422367914"
       }
     },
@@ -302,8 +321,8 @@
       "milestone": "1.0.0",
       "headSha": "2e024ab7f3918f04609abd30faa2deff7f9c384f",
       "ci": {
-        "status": "queued",
-        "conclusion": null,
+        "status": "completed",
+        "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50422108864"
       }
     },
@@ -321,8 +340,8 @@
       "milestone": "1.0.0",
       "headSha": "4920cb8b04ad4e1abe41c90ed44a12ba16f0e406",
       "ci": {
-        "status": "queued",
-        "conclusion": null,
+        "status": "completed",
+        "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50422061915"
       }
     },
@@ -340,8 +359,8 @@
       "milestone": "1.0.0",
       "headSha": "386eeb7f772052b7c7b9eca8ae4eb9af949590f2",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
+        "status": "completed",
+        "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50422017516"
       }
     },
@@ -400,8 +419,8 @@
       "milestone": "1.0.0",
       "headSha": "0507e787a17ecbffc5cb2d71de12a75f850107a9",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
+        "status": "completed",
+        "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50421954120"
       }
     },
@@ -420,8 +439,8 @@
       "milestone": "1.0.0",
       "headSha": "43fbfd841ddb8f5793f4f53f9e807ec1d909dd80",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
+        "status": "completed",
+        "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50421843051"
       }
     },
@@ -440,8 +459,8 @@
       "milestone": "1.0.0",
       "headSha": "ada33d1c859597655a7519af823a9bc00a7d9917",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
+        "status": "completed",
+        "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50421841080"
       }
     },
@@ -460,28 +479,9 @@
       "milestone": "1.0.0",
       "headSha": "25793bf70a96ffb4cb80b53fe32f38b9d7f84bab",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50421838884"
-      }
-    },
-    {
-      "number": 2082,
-      "title": "fix: recupera la validazione della banca domande",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2082",
-      "status": "open",
-      "draft": false,
-      "updated": "2026-12-19T00:56:33Z",
-      "mergedAt": null,
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "96fc395c7ac1c17c1b7a4ee9c7fb2fabc4254359",
-      "ci": {
         "status": "completed",
-        "conclusion": "failure",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50421734950"
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50421838884"
       }
     },
     {
@@ -498,8 +498,8 @@
       "milestone": "1.0.0",
       "headSha": "1acb6ae26944ec0eef68e1d0cb0b9770a2e26548",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
+        "status": "completed",
+        "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50421732963"
       }
     },
@@ -562,6 +562,25 @@
       }
     },
     {
+      "number": 2085,
+      "title": "Correggi cinque flussi amministrativi emersi dai collaudi Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2085",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-19T01:16:37Z",
+      "mergedAt": "2026-12-19T01:16:34Z",
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "be85b8c93418293a0015bc4c6b9a555b1b1c7d51",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50423180684"
+      }
+    },
+    {
       "number": 2083,
       "title": "fix: ordinamento banca domande, conteggi e titoli frontend",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/2083",
@@ -576,9 +595,9 @@
       "milestone": "1.0.0",
       "headSha": "ef6360a2db5751b43faac39259df64ecb0b3772d",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50421534982"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -2133,25 +2152,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1959,
-      "title": "Mostra subito la copertina corrente in scheda e catalogo",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1959",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-18T02:30:12Z",
-      "mergedAt": "2026-12-18T02:30:10Z",
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "e296ebae1219e24ff8ead175810baf8a8d03c2ab",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -2177,30 +2177,6 @@
         "P2"
       ],
       "updated": "2026-12-18T22:26:53Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 2071,
-      "title": "Iscrizione manuale: il conflitto con l’autoiscrizione apre un 409 senza ritorno all’anteprima",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2071",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-18T22:26:22Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1898,
-      "title": "Collaudo Vimeo: metadati disponibili, ma la riproduzione non parte nell’aula di prova",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1898",
-      "priority": "P0",
-      "labels": [
-        "bug",
-        "P0"
-      ],
-      "updated": "2026-12-18T21:23:38Z",
       "milestone": "1.0.0"
     },
     {
@@ -2252,18 +2228,6 @@
       "milestone": "1.0.0"
     },
     {
-      "number": 1990,
-      "title": "Dipendenze categorie: il conflitto 409 non riapre l’anteprima aggiornata",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1990",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-18T20:07:59Z",
-      "milestone": "1.0.0"
-    },
-    {
       "number": 1986,
       "title": "I miei corsi: il logout nativo torna alla pagina protetta e mostra 401",
       "url": "https://github.com/jeckodevelopment/jd_learn/issues/1986",
@@ -2312,18 +2276,6 @@
       "milestone": "1.0.0"
     },
     {
-      "number": 1985,
-      "title": "Migrazione: un’iscrizione appena creata mostra «Completed (legacy status)»",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1985",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-18T19:28:53Z",
-      "milestone": "1.0.0"
-    },
-    {
       "number": 1980,
       "title": "Banca domande: si può pubblicare una domanda multipla senza opzioni errate",
       "url": "https://github.com/jeckodevelopment/jd_learn/issues/1980",
@@ -2360,18 +2312,6 @@
       "milestone": "1.0.0"
     },
     {
-      "number": 2007,
-      "title": "Recupero attestati: con zero documenti la conferma attiva mostra un falso conflitto",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2007",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-18T19:27:05Z",
-      "milestone": "1.0.0"
-    },
-    {
       "number": 2004,
       "title": "I miei corsi: le schede di due edizioni dello stesso corso non sono distinguibili",
       "url": "https://github.com/jeckodevelopment/jd_learn/issues/2004",
@@ -2381,18 +2321,6 @@
         "P1"
       ],
       "updated": "2026-12-18T19:27:04Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 2003,
-      "title": "Dipendenze categorie: «Save» indica un salvataggio ma apre solo l’anteprima",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2003",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-18T19:27:03Z",
       "milestone": "1.0.0"
     },
     {
@@ -26606,8 +26534,8 @@
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-19T01:04:28Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50421732963/artifacts/17282462253"
+    "createdAt": "2026-12-19T01:16:06Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50423197657/artifacts/17283176957"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

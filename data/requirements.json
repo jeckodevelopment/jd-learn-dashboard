@@ -236,7 +236,7 @@
     "state": "Completata",
     "scope": "Misto",
     "manual": "Superata",
-    "prs": "70;143;187;449;452;457;1276;1458;1462;1472;1603;1693;1700;1957;1963;1965",
+    "prs": "70;143;187;449;452;457;1276;1458;1462;1472;1603;1693;1700;1957;1963;1965;2085",
     "todo": "Nessuno nel perimetro software 1.0.0; verifiche automatiche e collaudo manuale distinti.",
     "tests": "Nessuna nel perimetro applicativo del requisito. La configurazione della capienza nel verbale è di fixture, non una verifica di una UI di gestione edizioni.",
     "criteria": "Inizia automatico e ammissione manuale singola con controllo livello Joomla."
@@ -808,7 +808,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Superata",
-    "prs": "122;162;215;1034;1040;1065;1152;1200;1297;1698;1820",
+    "prs": "122;162;215;1034;1040;1065;1152;1200;1297;1698;1820;2085",
     "todo": "Nessuno sul perimetro software approvato; verifiche manuali e ambientali separate.",
     "tests": "Nessuna per i due criteri core: #1809 corretta nella #1820 e ricollaudata su Joomla IT/EN; salvataggio ed eredità conservati, evidenza storica integrata. CORE-04, accessibilità e ruoli estesi restano distinti.",
     "criteria": "Categorie / com_categories;  Gestione categorie nativa per i contesti pertinenti, in particolare la classificazione dei corsi, con gerarchia, ordinamento, stato, lingua, accesso e permessi; nessuna tabella di tassonomia parallela. La gestione dei docenti non espone categorie o richiede una scelta di categoria. Eventuali contenitori tecnici preesistenti rimangono un dettaglio di compatibilità, con ACL conservate."
@@ -1017,7 +1017,7 @@
     "state": "Completata",
     "scope": "Misto",
     "manual": "Parziale",
-    "prs": "21;60;104;108;112;116;120;122;124;128;151;169;202;346;362;365;377;1038;1040;1087;1088;1089;1105;1136;1166;1167;1173;1175;1178;1185;1186;1188;1190;1192;1194;1196;1197;1198;1199;1200;1460;1464;1698;1840;1958;1969;1975;2083",
+    "prs": "21;60;104;108;112;116;120;122;124;128;151;169;202;346;362;365;377;1038;1040;1087;1088;1089;1105;1136;1166;1167;1173;1175;1178;1185;1186;1188;1190;1192;1194;1196;1197;1198;1199;1200;1460;1464;1698;1840;1958;1969;1975;2083;2085",
     "todo": "Nessuno nel perimetro software approvato; la mappa di regressione è in tests/secdev02-engineering-signoff.py.",
     "tests": "Supplemento: tre livelli di copia, riordino da tastiera e conferma nativa, spostamento, validazione con input conservato e rimozione dipendenze; trascinamento con puntatore ricollaudato nella V5 Atum/Chromium, ordine e input conservati nelle condizioni osservate (#1997); restano assenza JS, altri viewport/ruoli e varianti non osservate. Collaudati da amministratore filtri e ricerca di Percorsi, editor unico e azioni contestuali nel programma da tastiera. Restano altri elenchi, ruoli, paginazione, azioni batch, gestione errori e resa mobile/desktop. Ricerca Docenti funzionante; etichetta inglese errata tracciata in #1743.",
     "criteria": "Criteri baseline applicabili ai flussi core definiti in RELEASE_SCOPE_MATRIX.md."
@@ -1215,7 +1215,7 @@
     "state": "Completata",
     "scope": "Misto",
     "manual": "Parziale",
-    "prs": "1359",
+    "prs": "1359;2085",
     "todo": "Nessuno per coda mail, recupero PDF e download protetto nel perimetro core; nessun export massivo richiesto.",
     "tests": "AC-39/73 parziali: su Joomla verificato un solo PDF con job selettivo e completo, senza cambiare codice/data/byte. Restano concorrenza della sessione, batch oltre limite, lease/retry su storage, cron e SMTP; nessun benchmark.",
     "criteria": "Outbox ritentabile, Scheduler e recupero PDF a lotti, emissione e consegna idempotenti, sessione non trattenuta durante il rendering."
@@ -1490,7 +1490,7 @@
     "state": "Completata",
     "scope": "Misto",
     "manual": "Superata",
-    "prs": "70;1842",
+    "prs": "70;1842;2085",
     "todo": "Nessuno nel perimetro software approvato 1.0.0: 4/4 criteri implemented. Collaudo Joomla separato.",
     "tests": "Nessuna per le operazioni singole core di SCR-15; verifiche trasversali e fase 2 restano separate.",
     "criteria": "Azioni singole di ammissione/sospensione/riattivazione e migrazione esplicita non quiz."
