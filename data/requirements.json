@@ -896,7 +896,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Superata",
-    "prs": "222;1040;1081;1467;1555",
+    "prs": "222;1040;1081;1467;1555;2087",
     "todo": "Nessuno nel perimetro core di registrazione/esposizione dei tag per le entità editoriali previste: corsi, docenti e percorsi. Ricerca/ACL sul sito installato e accettazione Joomla sono verifiche manuali.",
     "tests": "Nessuna per i due criteri sui tag nativi Joomla 1.0.0. Aggiornamento installato, duplicazione e altri comportamenti AC-19 restano distinti.",
     "criteria": "Associazione nativa tag Joomla ai corsi; le altre entità editoriali restano fuori da questa PR."
@@ -907,7 +907,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Parziale",
-    "prs": "60;65;93;104;169;183;192;266;378;1036;1069;1073;1086;1111;1157;1176;1180;1324;1697;1759;1861;1864;1876;1972",
+    "prs": "60;65;93;104;169;183;192;266;378;1036;1069;1073;1086;1111;1157;1176;1180;1324;1697;1759;1861;1864;1876;1972;2087",
     "todo": "Nessuno: nessun residuo software nel perimetro nativo CORE-10 1.0.0. La gestione dei valori usa i form/plugin/layout Joomla e rispetta permessi, lingua, livello di accesso e snapshot didattico. Restano solo verifiche sul sito reale; non si presume l’accettazione di ogni plugin di terze parti.",
     "tests": "Provati contesti corso/docente/lezione, restore liste multiple a due e un valore, presenza del campo lezione sulla nuova V3 e assenza sulla V1. Restano AC-19/65/122/123/129 per combinazioni di lingua, accesso e ruolo, e altre viste. Legenda lezione #1731 ricollaudata in EN.",
     "criteria": "Campi personalizzati / com_fields;  Campi e gruppi di campi nativi per corsi, lezioni e profili docente, con lingua, accesso, permessi e resa nei layout; categorie solo nei contesti pertinenti. La segreteria può configurare campi di presentazione, email pubblica, riferimenti e altri dati senza codice o schema proprietario. Docente e segreteria modificano i valori secondo le ACL Joomla; l’email dell’account non viene pubblicata automaticamente. Dalle aree backend di corsi e lezioni è disponibile l’accesso alla vista nativa com_fields del contesto corretto."
@@ -1017,7 +1017,7 @@
     "state": "Completata",
     "scope": "Misto",
     "manual": "Parziale",
-    "prs": "21;60;104;108;112;116;120;122;124;128;151;169;202;346;362;365;377;1038;1040;1087;1088;1089;1105;1136;1166;1167;1173;1175;1178;1185;1186;1188;1190;1192;1194;1196;1197;1198;1199;1200;1460;1464;1698;1840;1958;1969;1975;2083;2084;2085",
+    "prs": "21;60;104;108;112;116;120;122;124;128;151;169;202;346;362;365;377;1038;1040;1087;1088;1089;1105;1136;1166;1167;1173;1175;1178;1185;1186;1188;1190;1192;1194;1196;1197;1198;1199;1200;1460;1464;1698;1840;1958;1969;1975;2083;2084;2085;2087",
     "todo": "Nessuno nel perimetro software approvato; la mappa di regressione è in tests/secdev02-engineering-signoff.py.",
     "tests": "Supplemento: tre livelli di copia, riordino da tastiera e conferma nativa, spostamento, validazione con input conservato e rimozione dipendenze; trascinamento con puntatore ricollaudato nella V5 Atum/Chromium, ordine e input conservati nelle condizioni osservate (#1997); restano assenza JS, altri viewport/ruoli e varianti non osservate. Collaudati da amministratore filtri e ricerca di Percorsi, editor unico e azioni contestuali nel programma da tastiera. Restano altri elenchi, ruoli, paginazione, azioni batch, gestione errori e resa mobile/desktop. Ricerca Docenti funzionante; etichetta inglese errata tracciata in #1743.",
     "criteria": "Criteri baseline applicabili ai flussi core definiti in RELEASE_SCOPE_MATRIX.md."

@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-19T02:08:27.847153+00:00",
+  "generatedAt": "2026-12-19T02:20:38.597304+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "57d0d9df6924159994705e2dbc7ef802fe89f13f",
+  "sourceCommit": "fa19b333e3f152009ba855954bdd8bd31dd1f25a",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.91,
@@ -165,12 +165,31 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 17,
-    "issuesOpen": 27,
+    "prOpen": 16,
+    "issuesOpen": 24,
     "p0": 0,
-    "p1": 10
+    "p1": 8
   },
   "prs": [
+    {
+      "number": 2092,
+      "title": "Distingue i valori recuperati dai dati salvati del corso",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2092",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-19T02:20:24Z",
+      "mergedAt": null,
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "1bb1536598da1f25bfe28ee70e0fe750c48e755f",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50423197657"
+      }
+    },
     {
       "number": 2103,
       "title": "fix: nomi leggibili dei plugin video nel registro Joomla",
@@ -188,25 +207,6 @@
         "status": "completed",
         "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50423923823"
-      }
-    },
-    {
-      "number": 2092,
-      "title": "Distingue i valori recuperati dai dati salvati del corso",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2092",
-      "status": "open",
-      "draft": false,
-      "updated": "2026-12-19T01:08:54Z",
-      "mergedAt": null,
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "1bb1536598da1f25bfe28ee70e0fe750c48e755f",
-      "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50423197657"
       }
     },
     {
@@ -466,25 +466,6 @@
       }
     },
     {
-      "number": 2087,
-      "title": "Conserva i tag dei docenti e rispetta la visualizzazione dei campi Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2087",
-      "status": "open",
-      "draft": false,
-      "updated": "2026-12-19T00:55:05Z",
-      "mergedAt": null,
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "2bbd4777362cafa293d966ec5d2dc97c20df14ff",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
       "number": 2091,
       "title": "Spiega quando le lezioni non sono apribili nell’anteprima editoriale",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/2091",
@@ -501,6 +482,25 @@
         "status": "unknown",
         "conclusion": null,
         "url": null
+      }
+    },
+    {
+      "number": 2087,
+      "title": "Conserva i tag dei docenti e rispetta la visualizzazione dei campi Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2087",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-19T02:20:18Z",
+      "mergedAt": "2026-12-19T02:20:16Z",
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "a4aa7f913ea42896b6f9f2ff4f4e5b76f975a910",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50429996765"
       }
     },
     {
@@ -2074,41 +2074,9 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1965,
-      "title": "Richiede una nuova anteprima quando cambia l’iscrizione manuale",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1965",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-18T03:45:47Z",
-      "mergedAt": "2026-12-18T03:45:44Z",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "2d049a48419f4fbeeb6ba438c11e54dc7705ddc9",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
-    {
-      "number": 2046,
-      "title": "Elenco percorsi: lucchetto anche con cambio di stato consentito nella categoria delegata",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2046",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-18T22:33:51Z",
-      "milestone": "1.0.0"
-    },
     {
       "number": 2076,
       "title": "Aula: il pulsante di completamento rimane attivo su un video già completato in modalità manuale",
@@ -2167,18 +2135,6 @@
         "P1"
       ],
       "updated": "2026-12-18T19:36:06Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1995,
-      "title": "Teacher profile still renders a custom field set to Do not automatically display",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1995",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-18T19:28:55Z",
       "milestone": "1.0.0"
     },
     {
@@ -2287,18 +2243,6 @@
         "P1"
       ],
       "updated": "2026-12-18T19:26:15Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 2014,
-      "title": "Il salvataggio del profilo docente dal sito rimuove i tag Joomla assegnati in amministrazione",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2014",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-18T19:26:14Z",
       "milestone": "1.0.0"
     },
     {
@@ -26392,8 +26336,8 @@
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-19T02:07:54Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50428710239/artifacts/17285667475"
+    "createdAt": "2026-12-19T02:19:59Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50429996765/artifacts/17285584084"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
