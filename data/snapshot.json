@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-19T17:26:09.942878+00:00",
+  "generatedAt": "2026-12-19T18:20:18.090147+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "19099343171ce3f90c76d634dd7644e476d0bfbe",
+  "sourceCommit": "e7ed161f20f29a9e3cace3ed0c84544976f9ffac",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.91,
@@ -171,6 +171,26 @@
     "p1": 4
   },
   "prs": [
+    {
+      "number": 2113,
+      "title": "docs(qa): registra il verbale finale delle regressioni Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2113",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-19T18:20:01Z",
+      "mergedAt": "2026-12-19T18:19:58Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "ec3a1bd7c6bd248b80ee0adaec11adc328e628a9",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50521758216"
+      }
+    },
     {
       "number": 2112,
       "title": "docs(qa): consolida materiali, ricerca e Vimeo end-to-end",
@@ -442,9 +462,9 @@
       "milestone": "1.0.0",
       "headSha": "b4638fced4966290d44a942c1c30e4fd4d2d02bd",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50439191553"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -462,9 +482,9 @@
       "milestone": "1.0.0",
       "headSha": "03142857a2d9db19c4d541c28d0516fa8152f54e",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50438165479"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1733,26 +1753,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "ec0c378241e0258384053681d22f23f67872ae57",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2000,
-      "title": "Registra collaudi su finestre, storico e ripresa",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2000",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-18T12:18:52Z",
-      "mergedAt": "2026-12-18T12:18:49Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "4e573915507f7b9858aaad41cbcb7a3e27e59496",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -26242,13 +26242,107 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-19_BQN_FINAL.md#logout-con-voce-joomla-sef",
         "evidence_note": "Da My learning ritorno al catalogo, da My certificates con menu Registered ritorno al login Joomla senza 401. Il difetto della rotta diretta senza menu resta aperto alla #2110."
+      },
+      {
+        "id": "QA-07469-BQN-LATE-DUAL-AVAILABILITY",
+        "requirement_ids": [
+          "EDGE-09"
+        ],
+        "title": "Ammissioni ed erogazione indipendenti",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50447932387/artifacts/17293922123",
+          "pr": 2102,
+          "commit": "51f54cc91ad4bcac7fd4c82066601876fb5285b6"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-19_BQN_LATE_REGRESSIONS.md#ammissioni-ed-erogazione",
+        "evidence_note": "A iscrizioni chiuse l’aula resta accessibile allo stesso iscritto; con erogazione sospesa la normale riapertura restituisce 403. Ripristinate entrambe le leve, iscrizioni e progressi invariati."
+      },
+      {
+        "id": "QA-07469-BQN-LATE-QUIZ-DELIVERY-RESUME",
+        "requirement_ids": [
+          "EDGE-05",
+          "EDGE-09",
+          "CFG-02"
+        ],
+        "title": "Tentativo interrotto e ripreso con risposta e timer invariati",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50447932387/artifacts/17293922123",
+          "pr": 2102,
+          "commit": "51f54cc91ad4bcac7fd4c82066601876fb5285b6"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-19_BQN_LATE_REGRESSIONS.md#quiz-in-corso-durante-la-sospensione",
+        "evidence_note": "Il quiz in corso torna disponibile dopo la riattivazione con risposta e scadenza originali; la normale consegna produce una sola riga Passed 1/1. La revisione pubblicata in banca non cambia la domanda fissata nella V5."
+      },
+      {
+        "id": "QA-07469-BQN-LATE-NATIVE-PAGE-CACHE",
+        "requirement_ids": [
+          "CORE-21",
+          "CORE-03"
+        ],
+        "title": "Cache pagina nativa e viste personali tra due utenti sintetici",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50447932387/artifacts/17293922123",
+          "pr": 2102,
+          "commit": "51f54cc91ad4bcac7fd4c82066601876fb5285b6"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-19_BQN_LATE_REGRESSIONS.md#cache-pagina-nativa",
+        "evidence_note": "La home ospite crea un file nella cache Joomla; aula e viste personali non ne aggiungono. Dopo logout login richiesto e al secondo account non appaiono attestati del primo. Non prova cache condivisa o CDN."
+      },
+      {
+        "id": "QA-07469-BQN-LATE-ENROLMENT-STALE-RETRY",
+        "requirement_ids": [
+          "ISC-02"
+        ],
+        "title": "Richiesta rifiutata e secondo invio dalla scheda rimasta aperta",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50447932387/artifacts/17293922123",
+          "pr": 2102,
+          "commit": "51f54cc91ad4bcac7fd4c82066601876fb5285b6"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-19_BQN_LATE_REGRESSIONS.md#richiesta-rifiutata-e-secondo-invio",
+        "evidence_note": "Dopo il rifiuto la seconda scheda torna al corso senza pagina 409 o motivazione interna. Nessun duplicato di richiesta o iscrizione. Ricollaudo del difetto #1388 già corretto."
+      },
+      {
+        "id": "QA-07469-BQN-LATE-VIMEO-RIGHT-REVOKED",
+        "requirement_ids": [
+          "CORE-03",
+          "UI-11"
+        ],
+        "title": "Revoca del diritto di accesso con la lezione video aperta",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50447932387/artifacts/17293922123",
+          "pr": 2102,
+          "commit": "51f54cc91ad4bcac7fd4c82066601876fb5285b6"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-19_BQN_LATE_REGRESSIONS.md#diritto-di-accesso-con-la-lezione-video-aperta",
+        "evidence_note": "Dopo la rimozione del gruppo Registered il player già aperto segnala accesso non disponibile, nessun progresso; nuova apertura nega l’accesso. Ripristinare il gruppo riporta alla stessa iscrizione allo 0%."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-19T17:22:22Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50516060883/artifacts/17321142141"
+    "createdAt": "2026-12-19T18:17:15Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50521758216/artifacts/17323576564"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
