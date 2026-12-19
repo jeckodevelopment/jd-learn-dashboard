@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-19T01:47:52.626086+00:00",
+  "generatedAt": "2026-12-19T01:57:28.289260+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "20deed57cf3baf41183a296ff22b49e0eb6b5a8a",
+  "sourceCommit": "481c031a11a44ec80638ceb03d42fc13da38a075",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.91,
@@ -165,29 +165,29 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 19,
-    "issuesOpen": 30,
+    "prOpen": 18,
+    "issuesOpen": 29,
     "p0": 0,
-    "p1": 13
+    "p1": 12
   },
   "prs": [
     {
-      "number": 2104,
-      "title": "fix: chiarisce il messaggio sulle ore locali ambigue nel calendario",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2104",
+      "number": 2082,
+      "title": "fix: recupera la validazione della banca domande",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2082",
       "status": "open",
       "draft": true,
-      "updated": "2026-12-19T01:46:24Z",
+      "updated": "2026-12-19T01:57:25Z",
       "mergedAt": null,
       "labels": [
-        "P2"
+        "P1"
       ],
       "milestone": "1.0.0",
-      "headSha": "88029f2c86ca572be92485ad044cb29ce9829445",
+      "headSha": "81866fc70911f9f0d6b946707a2ae47e2ed9531c",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50427396402"
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50423729946"
       }
     },
     {
@@ -207,25 +207,6 @@
         "status": "completed",
         "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50423923823"
-      }
-    },
-    {
-      "number": 2082,
-      "title": "fix: recupera la validazione della banca domande",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2082",
-      "status": "open",
-      "draft": false,
-      "updated": "2026-12-19T01:13:26Z",
-      "mergedAt": null,
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "81866fc70911f9f0d6b946707a2ae47e2ed9531c",
-      "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50423729946"
       }
     },
     {
@@ -539,6 +520,25 @@
         "status": "unknown",
         "conclusion": null,
         "url": null
+      }
+    },
+    {
+      "number": 2104,
+      "title": "fix: chiarisce il messaggio sulle ore locali ambigue nel calendario",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2104",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-19T01:57:05Z",
+      "mergedAt": "2026-12-19T01:57:03Z",
+      "labels": [
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "0c78f08b67b5d2607e7eecd5aa3458c0601f52ba",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50427782842"
       }
     },
     {
@@ -2113,40 +2113,9 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1963,
-      "title": "Impedisci l’iscrizione automatica senza avvio quando l’erogazione è sospesa",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1963",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-18T03:21:50Z",
-      "mergedAt": "2026-12-18T03:21:49Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "10147c7d5ce8219576be932df53151f22c81fd8b",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
-    {
-      "number": 1987,
-      "title": "Calendario: l’avviso sul cambio dell’ora rimanda a UTC, ma il selettore non offre UTC",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1987",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-19T01:37:38Z",
-      "milestone": "1.0.0"
-    },
     {
       "number": 2046,
       "title": "Elenco percorsi: lucchetto anche con cambio di stato consentito nella categoria delegata",
@@ -26466,8 +26435,8 @@
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-19T01:44:57Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50426501953/artifacts/17284238547"
+    "createdAt": "2026-12-19T01:56:37Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50427782842/artifacts/17284683472"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
