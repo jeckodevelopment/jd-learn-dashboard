@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-19T18:20:18.090147+00:00",
+  "generatedAt": "2026-12-19T18:46:00.470906+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
   "sourceCommit": "e7ed161f20f29a9e3cace3ed0c84544976f9ffac",
   "progress": 100.0,
@@ -165,12 +165,32 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 0,
-    "issuesOpen": 6,
+    "prOpen": 1,
+    "issuesOpen": 7,
     "p0": 0,
-    "p1": 4
+    "p1": 5
   },
   "prs": [
+    {
+      "number": 2115,
+      "title": "docs(qa): registra il primo lotto serale sulla candidata Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2115",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-12-19T18:41:48Z",
+      "mergedAt": null,
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "635f2d396e227e2deaf2d7b78598b54e188058bb",
+      "ci": {
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50525096173"
+      }
+    },
     {
       "number": 2113,
       "title": "docs(qa): registra il verbale finale delle regressioni Joomla",
@@ -443,9 +463,9 @@
       "milestone": "1.0.0",
       "headSha": "ef03c43c611402bcf724d6e5ba9a70ab9b4d1234",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50440295252"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1761,6 +1781,18 @@
     }
   ],
   "issues": [
+    {
+      "number": 2114,
+      "title": "EDGE-14: saving course copy silently replaces a trashed category",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2114",
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-19T18:35:29Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 2110,
       "title": "I miei attestati: il logout nativo torna alla vista protetta con 401 e chiave lingua",
