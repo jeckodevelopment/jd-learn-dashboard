@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-19T22:46:14.138375+00:00",
+  "generatedAt": "2026-12-19T23:21:36.941067+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "08106e830d81a8d82ac35d8082c4e3960527e91e",
+  "sourceCommit": "32bca6227d0c870356b93b813672a91bdf8501e7",
   "progress": 100,
   "developmentProgress": 100,
   "manualAcceptanceProgress": 82.91,
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 19,
+    "issuesOpen": 21,
     "p0": 0,
     "p1": 9
   },
   "prs": [
+    {
+      "number": 2146,
+      "title": "docs(qa): registra PDF contemporaneo al quiz, aiuti e preparazione locale",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2146",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-19T23:21:16Z",
+      "mergedAt": "2026-12-19T23:21:13Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "27628cecf9803dafc31c70242e96b53fa1b813eb",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50552272830"
+      }
+    },
     {
       "number": 2143,
       "title": "docs(qa): registra l’accettazione Joomla di MAIL-01",
@@ -426,9 +446,9 @@
       "milestone": "1.0.0",
       "headSha": "4ade92cc1ce6870ba7495f9e217e59ae76addb5d",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50532000192"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1738,29 +1758,27 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 2032,
-      "title": "Registra gli esiti finali e la chiusura del collaudo Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2032",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-18T16:49:36Z",
-      "mergedAt": "2026-12-18T16:49:34Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "e5914fc029ae6025994eff375c7823eff4ed4753",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 2145,
+      "title": "DOC-06: l’aiuto del logo attestati dichiara solo JPEG, ma il PNG funziona",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2145",
+      "priority": "Non assegnata",
+      "labels": [],
+      "updated": "2026-12-19T23:07:04Z",
+      "milestone": null
+    },
+    {
+      "number": 2144,
+      "title": "DOC-06: l’aiuto della scelta multipla non indica che serve una risposta errata (IT/EN)",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2144",
+      "priority": "Non assegnata",
+      "labels": [],
+      "updated": "2026-12-19T23:01:39Z",
+      "milestone": null
+    },
     {
       "number": 2114,
       "title": "EDGE-14: saving course copy silently replaces a trashed category",
@@ -27863,13 +27881,85 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-19_U87_MAIL01.md#esito-integrale-mail-01",
         "evidence_note": "Cumulativo Joomla IT/EN: 17 modelli, 34 azioni; nativa course.updated con oggetto, testo, HTML e opzioni indipendenti. Upgrade in-place 0.74.69-dev→1.0.1 test-only e ripetizione: solo sei sostituzioni legacy, altri token/contenuto e layout distinti invariati; confronto stretto. #2130 verifica ulteriori default e personalizzazioni. SMTP separato MAIL-02/CORE-18, nessun invio."
+      },
+      {
+        "id": "QA-U87-20261219-PDF-QUIZ-OVERLAP-AND-BATCH",
+        "requirement_ids": [
+          "PERF-08"
+        ],
+        "title": "Generazione PDF sovrapposta al quiz e ripresa job tra lotti",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "1.0.1",
+          "artifact_url": null,
+          "pr": 2116,
+          "commit": "553d02783be78bf9f222384cdddabb910e321bf8"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-19_U87_PDF_AND_LOCAL_PREPARE.md#pdf-quiz-overlap-and-batch",
+        "evidence_note": "Due discenti distinti sullo stesso corso al 100%, un attestato ciascuno con seriali diversi. Nella stessa sessione autenticata del secondo discente, due azioni native avviate insieme in tab separate: Generate PDF produce un PDF effettivo; Save answers del tentativo quiz senza timer torna Answers saved e Alpha selezionata prima della conclusione del download. Callback browser circa 3.094 ms e 267 ms, non misure dei blocchi lato server o benchmark; invio quiz successivo 1/1. Job di recupero Full scope 2: 0/2, batch da uno 1/2, disabilitare il task fra batch lascia 1/2; riattivare e seconda esecuzione 2/2; terza non modifica il risultato. Entrambi Intact PDF e download rigenerati identici: #1 SHA-256 8ace11d3c3e42ff2982c99d8a432744531e730b907991b3d32d5b9ed2518db44, #2 SHA-256 07bcb5e5fb5fc9c7a87cbe342127a0e6f86a23abd24aac32e905eeca4c0ed49e. Task disabilitato a fine test. Non interruzione worker in volo, lease scaduta, errore storage/backoff, cron esterno, SMTP o carico rappresentativo."
+      },
+      {
+        "id": "QA-U87-20261219-DOC06-QUESTION-DISTRACTOR-HELP",
+        "requirement_ids": [
+          "DOC-06"
+        ],
+        "title": "Aiuti nativi IT/EN e distrattore non menzionato",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "1.0.1",
+          "artifact_url": null,
+          "pr": 2116,
+          "commit": "553d02783be78bf9f222384cdddabb910e321bf8"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-19_U87_PDF_AND_LOCAL_PREPARE.md#doc06-question-distractor-help",
+        "evidence_note": "Quattro nuovi form Atum in IT/EN: corso, percorso, docente, domanda, senza riferimenti aria-describedby orfani o chiavi letterali nel campione. Verificati aiuti immagine corso, gerarchia di accesso, identità docente, limiti MP4 1–250 MiB/attachment 1–20 MiB, PDF e retention 0. #2144: tooltip domanda in entrambe le lingue non menziona il distrattore. Due risposte corrette vengono respinte preservando i dati; aggiunto un terzo distrattore il quesito sintetico si salva non pubblicato. Il difetto è nella guida, non nella validazione osservata."
+      },
+      {
+        "id": "QA-U87-20261219-DOC06-PNG-HELP",
+        "requirement_ids": [
+          "DOC-06"
+        ],
+        "title": "Aiuto formato del logo PDF e PNG effettivamente supportato",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "1.0.1",
+          "artifact_url": null,
+          "pr": 2116,
+          "commit": "553d02783be78bf9f222384cdddabb910e321bf8"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-19_U87_PDF_AND_LOCAL_PREPARE.md#doc06-png-help",
+        "evidence_note": "#2145: opzioni attestato indicano solo JPEG, mentre PNG sintetico 100×40 è salvato come logo globale. Un iscritto completa, scarica il PDF di proprietà che incorpora l’immagine 100×40 conversione JPEG, osservata con pdfimages -list. Ripristinato il logo globale vuoto; il PDF storico rigenerato conserva l’immagine e i byte. Difetto testuale, nessuna correzione."
+      },
+      {
+        "id": "QA-U87-20261219-DOC10-LOCAL-PREPARE",
+        "requirement_ids": [
+          "DOC-10"
+        ],
+        "title": "Preparazione locale non pubblicante della candidata su main esatto",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "1.0.0",
+          "artifact_url": null,
+          "pr": 2143,
+          "commit": "08106e830d81a8d82ac35d8082c4e3960527e91e"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-19_U87_PDF_AND_LOCAL_PREPARE.md#doc10-local-prepare",
+        "evidence_note": "Comandi locali isolati della fase prepare di .github/workflows/release.yml sul commit 08106e830d81a8d82ac35d8082c4e3960527e91e. Generati pacchetto 1.0.0 con 12 componenti, manifest validati, XML feed e changelog, bundle documentale e dossier immutabile; note coerenti con sezione changelog. ZIP SHA-256 d382b4d38dc2b24a9a58a74e540f4978ddef1f3f1fb41e9373aad05c492f04bf. Stato candidate_not_approved, nessuna attestazione manual_joomla_acceptance. Non è un dispatch/dry run GitHub Actions, non esercita credenziali pubblicazione, nessun feed, tag o release. La vista del workflow mostrava soltanto esecuzione storica Nov12, non per il main attuale."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-19T22:45:29Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50548856883/artifacts/17334436955"
+    "createdAt": "2026-12-19T23:20:12Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50552272830/artifacts/17335891468"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
