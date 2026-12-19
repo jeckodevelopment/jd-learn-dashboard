@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-19T03:29:17.242505+00:00",
+  "generatedAt": "2026-12-19T03:41:04.370981+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "1018a1c03201ab4f429c754cc6e18f18de882cba",
+  "sourceCommit": "394ac22354edf347fc134e730f6ccb322dfff77a",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.91,
@@ -165,32 +165,12 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 10,
-    "issuesOpen": 15,
+    "prOpen": 9,
+    "issuesOpen": 13,
     "p0": 0,
     "p1": 5
   },
   "prs": [
-    {
-      "number": 2090,
-      "title": "Correggi conferma manuale e locandina nella lezione video",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2090",
-      "status": "open",
-      "draft": false,
-      "updated": "2026-12-19T03:21:13Z",
-      "mergedAt": null,
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "7c80b24c11b728f7185cb6798ff0b5dfbe0fdeb8",
-      "ci": {
-        "status": "in_progress",
-        "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50437069964"
-      }
-    },
     {
       "number": 2101,
       "title": "Mostra la sostituzione del file come modifica nella revisione programma",
@@ -206,9 +186,9 @@
       "milestone": "1.0.0",
       "headSha": "2051d00321c138ab1819238afff31a5b574564a4",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50422714260"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -226,9 +206,9 @@
       "milestone": "1.0.0",
       "headSha": "8537384fcc506230652b0a551006704eed56fc22",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50422559617"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -365,6 +345,26 @@
         "status": "unknown",
         "conclusion": null,
         "url": null
+      }
+    },
+    {
+      "number": 2090,
+      "title": "Correggi conferma manuale e locandina nella lezione video",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2090",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-19T03:40:48Z",
+      "mergedAt": "2026-12-19T03:40:45Z",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "03142857a2d9db19c4d541c28d0516fa8152f54e",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50438165479"
       }
     },
     {
@@ -1938,40 +1938,9 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1973,
-      "title": "Conserva i metadati dopo un rifiuto di anteprima materiale",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1973",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-18T05:23:15Z",
-      "mergedAt": "2026-12-18T05:23:13Z",
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "82f8c7423cbf4cf3e080ea8f4f80f4fb7ef29f94",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
-    {
-      "number": 2076,
-      "title": "Aula: il pulsante di completamento rimane attivo su un video già completato in modalità manuale",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2076",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-18T22:26:53Z",
-      "milestone": "1.0.0"
-    },
     {
       "number": 2052,
       "title": "Anteprima editoriale: il redattore delegato può aprire il programma ma i link alle lezioni danno 403",
@@ -1982,18 +1951,6 @@
         "P2"
       ],
       "updated": "2026-12-18T21:02:04Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 2059,
-      "title": "Aula: la locandina video riserva un riquadro vuoto quando la consegna PHP dei materiali è disattivata",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2059",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-18T20:14:44Z",
       "milestone": "1.0.0"
     },
     {
@@ -26111,8 +26068,8 @@
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-19T03:27:44Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50437061425/artifacts/17288637716"
+    "createdAt": "2026-12-19T03:39:18Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50438165479/artifacts/17289063679"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
