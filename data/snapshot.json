@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-19T03:52:53.039521+00:00",
+  "generatedAt": "2026-12-19T04:04:56.130977+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "7c9ec35f0c88c97af4c99635f36f05000b7bd65a",
+  "sourceCommit": "8389e016572e3b7c2d8f143be76ecc8232e50ea9",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.91,
@@ -165,31 +165,12 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 8,
-    "issuesOpen": 12,
+    "prOpen": 7,
+    "issuesOpen": 11,
     "p0": 0,
     "p1": 5
   },
   "prs": [
-    {
-      "number": 2093,
-      "title": "fix: mostra l’azione risultati quando i tentativi quiz sono esauriti",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2093",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-19T03:52:48Z",
-      "mergedAt": null,
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "386eeb7f772052b7c7b9eca8ae4eb9af949590f2",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
     {
       "number": 2101,
       "title": "Mostra la sostituzione del file come modifica nella revisione programma",
@@ -326,6 +307,25 @@
         "status": "unknown",
         "conclusion": null,
         "url": null
+      }
+    },
+    {
+      "number": 2093,
+      "title": "fix: mostra l’azione risultati quando i tentativi quiz sono esauriti",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2093",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-19T04:04:37Z",
+      "mergedAt": "2026-12-19T04:04:35Z",
+      "labels": [
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "ef03c43c611402bcf724d6e5ba9a70ab9b4d1234",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50440295252"
       }
     },
     {
@@ -1898,26 +1898,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1975,
-      "title": "Consenti di tornare ai percorsi dopo il rifiuto di pubblicazione o archiviazione",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1975",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-18T05:45:27Z",
-      "mergedAt": "2026-12-18T05:45:25Z",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "a785c98bb4ff8896c3917cceb4c204979b29b7e9",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -2003,18 +1983,6 @@
         "P2"
       ],
       "updated": "2026-12-18T19:25:58Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 2038,
-      "title": "Aula in italiano: «Inizia il quiz» resta visibile dopo il superamento e l’esaurimento dei tentativi",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2038",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-18T19:25:57Z",
       "milestone": "1.0.0"
     },
     {
@@ -26036,8 +26004,8 @@
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-19T03:51:46Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50439191553/artifacts/17290150938"
+    "createdAt": "2026-12-19T04:04:21Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50440295252/artifacts/17289934861"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
