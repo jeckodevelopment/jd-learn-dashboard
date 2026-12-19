@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-19T21:51:05.531014+00:00",
+  "generatedAt": "2026-12-19T21:59:57.689422+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
   "sourceCommit": "483c22d942b822023cfa1abc0adf4fa947277a19",
   "progress": 100.0,
@@ -165,12 +165,32 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 0,
-    "issuesOpen": 18,
+    "prOpen": 1,
+    "issuesOpen": 19,
     "p0": 0,
     "p1": 5
   },
   "prs": [
+    {
+      "number": 2139,
+      "title": "docs(qa): registra uscite editor, richieste e navigazione dopo logout",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2139",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-12-19T21:51:58Z",
+      "mergedAt": null,
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "63684b55fcfcc634629f4d6d5a50e97028ca234e",
+      "ci": {
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50544289571"
+      }
+    },
     {
       "number": 2136,
       "title": "docs(qa): registra finestre, conservazione e checkout docente",
@@ -406,9 +426,9 @@
       "milestone": "1.0.0",
       "headSha": "889668a2260d7a237e1dd81c44a8a633547b3184",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50526633061"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1761,6 +1781,17 @@
     }
   ],
   "issues": [
+    {
+      "number": 2140,
+      "title": "Quiz senza timer: il tentativo bloccato dalla scadenza originaria resta Open e non spiega come riprendere",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2140",
+      "priority": "Non assegnata",
+      "labels": [
+        "bug"
+      ],
+      "updated": "2026-12-19T21:59:07Z",
+      "milestone": null
+    },
     {
       "number": 2138,
       "title": "Aula: il link Presentazione resta visibile dopo la fine promozionale e apre un 404",
@@ -27607,8 +27638,8 @@
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-19T21:49:29Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50543145964/artifacts/17332023387"
+    "createdAt": "2026-12-19T21:59:24Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50544289571/artifacts/17331894623"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
