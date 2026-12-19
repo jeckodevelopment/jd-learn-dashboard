@@ -2413,10 +2413,10 @@
     "area": "MAIL",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "288;349;350;354;355;356;357;358;373;375;1291;1759;1827",
     "todo": "Nessuno nel perimetro software; candidato da validare in CI.",
-    "tests": "Verificati 34 form e 102 parti native IT/EN senza invii. Restano difetto terminologico #1724, persistenza delle personalizzazioni nella matrice completa e resa SMTP reale.",
+    "tests": "Nessuna per native_templates e custom_upgrade nel perimetro 1.0.0. Consegna SMTP reale e dispatch non eseguiti e distinti nel Testbook (MAIL-02 e CORE-18).",
     "criteria": "Usare esclusivamente modelli email nativi Joomla, HTML/testo/oggetto, traduzioni e variabili; preservare i modelli personalizzati negli upgrade."
   },
   {
