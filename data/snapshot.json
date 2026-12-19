@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-19T20:33:52.472613+00:00",
+  "generatedAt": "2026-12-19T20:47:36.170497+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "a7d912ca10ba21becd4ee71eba3a9d38f1034480",
+  "sourceCommit": "1e913515c03d74bb883dc6f40e9a20f410672b81",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.91,
@@ -171,6 +171,26 @@
     "p1": 5
   },
   "prs": [
+    {
+      "number": 2128,
+      "title": "docs(qa): registra form bilingui, modalità Essential e ripresa Vimeo",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2128",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-19T20:47:17Z",
+      "mergedAt": "2026-12-19T20:47:15Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "4128c3fbfa415558db2fe9dffb0435507790ee21",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50536888207"
+      }
+    },
     {
       "number": 2126,
       "title": "docs(qa): registra consultazione, ACL e revoca nativa",
@@ -1733,26 +1753,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "fc9471ab7d6e732ad3f428148443360346a97792",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2013,
-      "title": "Registra collaudi su erogazione, percorso e player",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2013",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-18T14:27:17Z",
-      "mergedAt": "2026-12-18T14:27:15Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "197b9419797fb1688abe84f7547775f5fb5041da",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -27044,13 +27044,95 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-19_SUZ_LOCAL_REVOCATION.md#isc07-session-revocation",
         "evidence_note": "Esercitati i percorsi AC-59 con quiz a tempo e senza tempo, insieme a verifiche dei confini AC-25/26, D-09 e AC-47. Identità Registered e sessione attiva conservate; rimosso solo gruppo sintetico del livello didattico, scheda pubblica ancora visibile e aula/quiz a 403. PDF storico personale ancora disponibile e identico (1.598 B, SHA-256 f7edabdea883cda86d9177f2ef134cad26ebb9ab97618452fa7f88dff2cf4f48); al ripristino aula al 100%. Materiali privati: durante revoca aula 403 senza download, al ripristino TXT 51 B identico (SHA-256 de19b5ec14ed64817a42027af67407f80a5028e0008bbf4c5698d3549762dbaa) e progresso 0%. Quiz 60 s: risposta salvata prima, Open prima della scadenza, Scheduler effettivo Completed dopo termine e soltanto quella risposta valutata (Expired 1/1). Quiz senza timer: risposta salvata, durante revoca Open e Scheduler non la scade; al ripristino stessa risposta e tentativo, normale Submit solo dopo ripristino, Submitted/Passed 1/1 senza duplicato. Storico V1 al 100% invariato, V2 al 100% dopo invio. Livelli Registered, gruppo dedicato rimosso e consegna PHP No ripristinati. Non provati rinnovo effettivo di token esterno, matrice su altri dispositivi/browser o richieste modificate. Nessuna promozione ISC-07."
+      },
+      {
+        "id": "QA-SUZ-20261219-BILINGUAL-ADMIN-KEYBOARD",
+        "requirement_ids": [
+          "DOC-06",
+          "UI-02",
+          "CORE-06"
+        ],
+        "title": "Form nativi bilingui e diagnostica da tastiera",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "1.0.0",
+          "artifact_url": null,
+          "pr": 2116,
+          "commit": "553d02783be78bf9f222384cdddabb910e321bf8"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-19_SUZ_LOCAL_ESSENTIAL_VIMEO.md#bilingual-admin-keyboard",
+        "evidence_note": "In EN/IT, form nuovo corso, cinque pannelli: Course 15 etichette visibili / 8 elementi descritti, Access and publication 11/7, Certificates 1/1, Email notifications 15/15 e Options 2/2. Testi per alt/copertina decorativa, quattro date UTC con estremi inclusivi/esclusivi e livelli promozionale/didattico distinti; nessun target visibile assente, aria-describedby rotto o chiave raw nei pannelli. Foto del docente/Teacher photo corretti; percorsi Tutti tranne i cestinati e stati tradotti; Docente/Seleziona docente. Diagnostica Config e Bulk recovery chiuse all’apertura, Enter apre, Space richiude conservando focus; Errore/Da verificare e dettagli Non configurata/Disabilitata. Impostazione personale backend ripristinata e en-gb verificato; nessun salvataggio dei form o operazione diagnostica. Browser DOM/tastiera, non screen reader né zoom 200%."
+      },
+      {
+        "id": "QA-SUZ-20261219-QUESTION-ANSWER-GROUP-LABEL",
+        "requirement_ids": [
+          "DOC-06",
+          "UI-02"
+        ],
+        "title": "Etichetta delle risposte question bank non associata",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "1.0.0",
+          "artifact_url": null,
+          "pr": 2116,
+          "commit": "553d02783be78bf9f222384cdddabb910e321bf8"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-19_SUZ_LOCAL_ESSENTIAL_VIMEO.md#question-answer-group-label",
+        "evidence_note": "#2127: i due subform hanno un target generico for assente, ma il percorso espone effettivamente il gruppo Required courses in this pathway / Corsi necessari del percorso. Nel nuovo quesito Answer options / Opzioni di risposta non ha gruppo nominato: rimane la tabella generica Repeatable Fields / Campi ripetibili. EN/IT; nessun dato salvato, nessuna conclusione su punteggi o mutazioni, nessuna correzione."
+      },
+      {
+        "id": "QA-SUZ-20261219-ESSENTIAL-INDEPENDENT-FUNCTIONAL",
+        "requirement_ids": [
+          "JOO-02",
+          "UI-11",
+          "UI-27"
+        ],
+        "title": "Template indipendente con soli asset Essential: otto viste e fruizione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "1.0.0",
+          "artifact_url": null,
+          "pr": 2116,
+          "commit": "553d02783be78bf9f222384cdddabb910e321bf8"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-19_SUZ_LOCAL_ESSENTIAL_VIMEO.md#essential-independent-functional",
+        "evidence_note": "Fixture nativa indipendente assegnata solo al menu catalogo sintetico; disabilita esclusivamente com_jlms.site, non usa installer o cambi ai controller. Otto viste EN: catalogo, corso, docente, dashboard, My courses, My certificates, aula e quiz; tutte con marker indipendente, essential.css presente, site.css assente, larghezza desktop senza overflow (1348 o 1363). Asset outline/progress e quiz ancora presenti. Da tastiera i controlli rispondono; iframe Joomla same-origin a larghezze nominali 320/768/1280, contenuto 305/768/1280 senza overflow, programma chiuso nei primi due e aperto nell’ultimo, Enter/Space apre/chiude a 320. PDF storico di proprietà 1.598 B identico a Cassiopeia. Con consegna PHP temporanea, MP3 privato 24.676 B audio/mpeg: Space riproduce 4 s senza credito automatico, player 273 px entro 305; Enter su completamento manuale porta al 50%. Apertura lezione TXT dal programma, verifica dei download protetti già effettuati e completamento manuale → 100% dopo ricarica. Consegna PHP No, wrapper non pubblicato, template Use Default e presenza di entrambi i CSS ripristinati. Non hardware mobile, lettori di schermo, zoom reale 200% o matrice completa."
+      },
+      {
+        "id": "QA-SUZ-20261219-VIMEO-HALF-SPEED-RESUME",
+        "requirement_ids": [
+          "VID-02",
+          "VID-03",
+          "VID-06",
+          "PVD-02",
+          "PVD-05",
+          "PRO-04"
+        ],
+        "title": "Vimeo effettivo a 0,5×, ripresa dopo indisponibilità e consenso assente",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "1.0.0",
+          "artifact_url": null,
+          "pr": 2116,
+          "commit": "553d02783be78bf9f222384cdddabb910e321bf8"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-19_SUZ_LOCAL_ESSENTIAL_VIMEO.md#vimeo-half-speed-resume",
+        "evidence_note": "Una lezione video obbligatoria tracciata, soglia 80% visibile, Manual fallback 5 s; preflight e prima pubblicazione riusciti, nessuna marcatura manuale. Vimeo effettivo 4,970666 s e playbackRate 0,5. Pausa a 1,697 s e 0%; disabilitato solo l’adapter, dopo reload zero iframe e avviso di indisponibilità, 0%. Riabilitato nella stessa sessione: velocità conservata, soltanto dopo Play il player reale riprende a 1,697 s. A 3,959752 s ancora 0%; ended=true a 4,970666 s, Video lesson completed e 100% persistente anche nell’unica iscrizione backend. Site consent integration senza CMP/consenso: zero iframe e Video consent is required; 100% conserva. Ripristinati Blocked e Vimeo Disabled/SDK No; altri provider invariati. Non CMP reale, traffico SDK o altri dispositivi/provider."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-19T20:31:49Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50535608381/artifacts/17329067300"
+    "createdAt": "2026-12-19T20:46:25Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50536888207/artifacts/17329258065"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
