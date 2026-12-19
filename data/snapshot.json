@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-19T22:02:13.508313+00:00",
+  "generatedAt": "2026-12-19T22:12:37.397699+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "444ebce2e53d9afd2a28a31c3b5e16d11d73dbb3",
+  "sourceCommit": "4a0c2f8fc46d69feb8e2d6b812490527ea9869f0",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.91,
@@ -168,9 +168,29 @@
     "prOpen": 0,
     "issuesOpen": 19,
     "p0": 0,
-    "p1": 5
+    "p1": 9
   },
   "prs": [
+    {
+      "number": 2141,
+      "title": "docs(qa): registra scadenze quiz e recupero amministrativo",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2141",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-19T22:12:15Z",
+      "mergedAt": "2026-12-19T22:12:13Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "97f15c7dc8d78ac50c4453975f958ca004fa39b7",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50545373364"
+      }
+    },
     {
       "number": 2139,
       "title": "docs(qa): registra uscite editor, richieste e navigazione dopo logout",
@@ -1738,50 +1758,104 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 2026,
-      "title": "Registra collaudi su lingua frontend e autore delegato",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2026",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-18T16:00:37Z",
-      "mergedAt": "2026-12-18T16:00:34Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "f87b0107b8e62bd186e8254aa7c3c8ba25c20483",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
     {
-      "number": 2140,
-      "title": "Quiz senza timer: il tentativo bloccato dalla scadenza originaria resta Open e non spiega come riprendere",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2140",
-      "priority": "Non assegnata",
+      "number": 2114,
+      "title": "EDGE-14: saving course copy silently replaces a trashed category",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2114",
+      "priority": "P1",
       "labels": [
-        "bug"
+        "bug",
+        "P1"
       ],
-      "updated": "2026-12-19T21:59:07Z",
-      "milestone": null
+      "updated": "2026-12-19T22:09:08Z",
+      "milestone": "1.0.0"
     },
     {
-      "number": 2138,
-      "title": "Aula: il link Presentazione resta visibile dopo la fine promozionale e apre un 404",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2138",
+      "number": 2119,
+      "title": "La candidata 1.0.0 mostra descrizioni da versione di sviluppo e una chiave non tradotta nell’installatore",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2119",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-19T22:08:13Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 2121,
+      "title": "DOC-03/D2: guida docente punta a una scheda Teachers inesistente e il riepilogo ACL descrive l’approvazione come futura",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2121",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-19T22:08:00Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 2125,
+      "title": "Aula in sola consultazione: le letture visitate mostrano «In progress»",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2125",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-19T22:07:33Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 2127,
+      "title": "Banca domande: il gruppo «Opzioni di risposta» non ha un nome accessibile",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2127",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "accessibility",
+        "P2"
+      ],
+      "updated": "2026-12-19T22:07:07Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 2132,
+      "title": "Aula: dopo una risposta di manutenzione il completamento già salvato non viene riconciliato",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2132",
       "priority": "Non assegnata",
       "labels": [
         "bug"
       ],
-      "updated": "2026-12-19T21:50:29Z",
-      "milestone": null
+      "updated": "2026-12-19T22:06:46Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 2133,
+      "title": "Editor video: modificare solo il titolo può sovrascrivere la durata manuale",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2133",
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-19T22:06:36Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 2135,
+      "title": "Confronto versioni: una lezione video con alternativa risulta modificata in una copia identica",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2135",
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-19T22:06:22Z",
+      "milestone": "1.0.0"
     },
     {
       "number": 2137,
@@ -1791,8 +1865,32 @@
       "labels": [
         "bug"
       ],
-      "updated": "2026-12-19T21:49:25Z",
-      "milestone": null
+      "updated": "2026-12-19T22:05:31Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 2138,
+      "title": "Aula: il link Presentazione resta visibile dopo la fine promozionale e apre un 404",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2138",
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-19T22:05:15Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 2140,
+      "title": "Quiz senza timer: il tentativo bloccato dalla scadenza originaria resta Open e non spiega come riprendere",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2140",
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-19T22:04:25Z",
+      "milestone": "1.0.0"
     },
     {
       "number": 2105,
@@ -1819,39 +1917,6 @@
       "milestone": "1.0.0"
     },
     {
-      "number": 2135,
-      "title": "Confronto versioni: una lezione video con alternativa risulta modificata in una copia identica",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2135",
-      "priority": "Non assegnata",
-      "labels": [
-        "bug"
-      ],
-      "updated": "2026-12-19T21:37:59Z",
-      "milestone": null
-    },
-    {
-      "number": 2133,
-      "title": "Editor video: modificare solo il titolo può sovrascrivere la durata manuale",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2133",
-      "priority": "Non assegnata",
-      "labels": [
-        "bug"
-      ],
-      "updated": "2026-12-19T21:37:58Z",
-      "milestone": null
-    },
-    {
-      "number": 2132,
-      "title": "Aula: dopo una risposta di manutenzione il completamento già salvato non viene riconciliato",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2132",
-      "priority": "Non assegnata",
-      "labels": [
-        "bug"
-      ],
-      "updated": "2026-12-19T21:37:57Z",
-      "milestone": null
-    },
-    {
       "number": 2110,
       "title": "I miei attestati: il logout nativo torna alla vista protetta con 401 e chiave lingua",
       "url": "https://github.com/jeckodevelopment/jd_learn/issues/2110",
@@ -1864,40 +1929,6 @@
       "milestone": "1.0.0"
     },
     {
-      "number": 2119,
-      "title": "La candidata 1.0.0 mostra descrizioni da versione di sviluppo e una chiave non tradotta nell’installatore",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2119",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-19T21:04:13Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 2127,
-      "title": "Banca domande: il gruppo «Opzioni di risposta» non ha un nome accessibile",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2127",
-      "priority": "P2",
-      "labels": [
-        "P2"
-      ],
-      "updated": "2026-12-19T20:27:38Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 2125,
-      "title": "Aula in sola consultazione: le letture visitate mostrano «In progress»",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2125",
-      "priority": "P2",
-      "labels": [
-        "P2"
-      ],
-      "updated": "2026-12-19T20:14:00Z",
-      "milestone": "1.0.0"
-    },
-    {
       "number": 2123,
       "title": "La selezione file standard di una lezione Audio non propone MP3 o OGG",
       "url": "https://github.com/jeckodevelopment/jd_learn/issues/2123",
@@ -1907,18 +1938,6 @@
         "P2"
       ],
       "updated": "2026-12-19T19:58:07Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 2121,
-      "title": "DOC-03/D2: guida docente punta a una scheda Teachers inesistente e il riepilogo ACL descrive l’approvazione come futura",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2121",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-19T19:41:59Z",
       "milestone": "1.0.0"
     },
     {
@@ -1943,18 +1962,6 @@
         "P1"
       ],
       "updated": "2026-12-19T19:01:40Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 2114,
-      "title": "EDGE-14: saving course copy silently replaces a trashed category",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2114",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-19T18:35:29Z",
       "milestone": "1.0.0"
     },
     {
@@ -27707,13 +27714,70 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-19_SUZ_LAB_EDITOR_ADMISSIONS_HISTORY.md#history-after-native-logout",
         "evidence_note": "Logout da Home in una normale sessione con due tab aperte. Back ritorna prima a Home, poi alla vista SEF My Certificates: nessun titolo/seriale di attestato o identità, ma ancora chiave letterale COM_JLMS_LOGIN_REQUIRED già tracciata in #2110. Ricaricando l’altra tab già aperta sui propri corsi appare 401 senza titolo corso o dati proprietario. Nessuna esposizione osservata su questo percorso, distinto dal logout direttamente dalla vista protetta; non attestati bfcache, proxy o altre topologie."
+      },
+      {
+        "id": "QA-SUZ-20261219-UNTIMED-CUTOFF-RECOVERY",
+        "requirement_ids": [
+          "STA-02",
+          "CFG-03"
+        ],
+        "title": "Tentativo senza timer, limite originario e recupero motivato",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "1.0.1",
+          "artifact_url": null,
+          "pr": 2116,
+          "commit": "553d02783be78bf9f222384cdddabb910e321bf8"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-19_SUZ_LAB_QUIZ_CUTOFF.md#untimed-cutoff-recovery",
+        "evidence_note": "Candidata di prova, V2, prima dell’avvio il quiz mostra 0/3, durata 0 s, termine didattico 21:55 UTC. Avvio #1 21:51:56 UTC: Beta salvata, una risposta su una. Esteso solo Learning ends alle 22:03, persistito e verificato; dopo reload stesso tentativo e risposta, ma il timer attivo è senza testo e nessuno dei due termini è mostrato. Alle 21:55 reali radio e azioni diventano disabilitati con messaggio sulla finestra didattica; reload 403, risposta conservata e tentativo Open senza voto, V2 allo 0%. #2140 riguarda la mancata indicazione della scadenza congelata e la guida di recupero, non il rispetto del termine originario. Recupero nativo: Cancellation impact → Return consumed attempt Yes, previsione 0 tentativi usati, motivazione operativa e conferma; riga invalidata senza voto, discente 0/3 e disponibile Start a new attempt senza avviarlo. Nessun dato ricalcolato."
+      },
+      {
+        "id": "QA-SUZ-20261219-TIMED-LEARNING-AND-PROMOTION-END",
+        "requirement_ids": [
+          "STA-02",
+          "QUI-05"
+        ],
+        "title": "Due tentativi a tempo: fine didattica e sola fine promozionale",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "1.0.1",
+          "artifact_url": null,
+          "pr": 2116,
+          "commit": "553d02783be78bf9f222384cdddabb910e321bf8"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-19_SUZ_LAB_QUIZ_CUTOFF.md#timed-learning-and-promotion-end",
+        "evidence_note": "V3 distinta con 120 s, vecchie coorti preservate. Primo tentativo avviato 21:57:26, scadenza 21:59:26 UTC. Impostato solo Learning ends nel passato; reload conserva scadenza e Save/Submit. Alpha salvata e invio 21:57:40: Passed/Submitted 1/1, V3 100%, V2 0%; nessun nuovo Start durante la chiusura. Ripristinata fine didattica vuota. Secondo tentativo distinto avviato 22:00:58, scadenza 22:02:58. Con fine didattica vuota impostata solo Publication ends nel passato: aula rimane accessibile, quiz riprende dalla stessa scadenza, Beta salvata e inviata entro termine; #2 Submitted 0/1, #1 resta 1/1 e best 1/1, nessun nuovo Start durante la chiusura promozionale. Ripristinati entrambi i campi a vuoto. L’indicazione effettiva 22:03 resta sulla pagina quiz: coerente con finestra dell’edizione congelata al momento della pubblicazione e regola dell’estremo più anticipato; attribuzione all’edizione dedotta da data/contratto, non letta nel DB."
+      },
+      {
+        "id": "QA-SUZ-20261219-NATIVE-TIMED-PREFLIGHT",
+        "requirement_ids": [
+          "STA-02",
+          "QUI-05"
+        ],
+        "title": "Preflight nativo 120 secondi richiesti contro 68 residui",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "1.0.1",
+          "artifact_url": null,
+          "pr": 2116,
+          "commit": "553d02783be78bf9f222384cdddabb910e321bf8"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-19_SUZ_LAB_QUIZ_CUTOFF.md#native-timed-preflight",
+        "evidence_note": "In V3, dopo il precedente 1/1 e con fine didattica vuota, 1/3 usati, durata futura 120 s e Start a new attempt disponibile. Impostato solo Learning ends alle 22:00:40 UTC. La UI pre-avvio indica 120 s necessari contro 68 residui senza ridurre il timer o consumare un tentativo; Start assente, 1/3 e Passed 1/1 intatti. Ripristinato il campo vuoto durante questa prova, Start torna con 120 s e 1/3. Distinto il successivo controllo dopo secondo tentativo/ripristino della fine promozionale: durata effettiva residua 102 s, ancora sotto 120 s, nuova partenza rifiutata e 2/3 invariati. Nessun POST modificato o nuova prova avviata per il preflight. Non verificati fine iscrizione individuale, tutte le combinazioni lezione/edizione/calendario o accessibilità con lettore."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-19T21:59:24Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50544289571/artifacts/17331894623"
+    "createdAt": "2026-12-19T22:10:10Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50545373364/artifacts/17333365815"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
