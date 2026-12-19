@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-19T21:15:05.146618+00:00",
+  "generatedAt": "2026-12-19T21:26:49.022319+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "b1ce47a268f6d76cae7260191d58ec9e21a6b803",
+  "sourceCommit": "27a70d18e0923e6fe9e486e894e19bad28e7c4d4",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.91,
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 13,
+    "issuesOpen": 15,
     "p0": 0,
     "p1": 5
   },
   "prs": [
+    {
+      "number": 2131,
+      "title": "docs(qa): registra versioni di video e materiali e il ricollaudo logout",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2131",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-19T21:26:33Z",
+      "mergedAt": "2026-12-19T21:26:30Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "7b9587228fe2050942016aa0952920cd538990f8",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50540759264"
+      }
+    },
     {
       "number": 2130,
       "title": "docs(qa): registra la localizzazione dopo upgrade nativo di prova",
@@ -406,9 +426,9 @@
       "milestone": "1.0.0",
       "headSha": "22a2665bb5a3db4dcac3c007ea95a59e1279fa44",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50516060883"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1738,29 +1758,27 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 2018,
-      "title": "Registra collaudi su versioni audio, ACL e Vimeo",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2018",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-18T15:02:46Z",
-      "mergedAt": "2026-12-18T15:02:43Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "44db0c023d0aa18ceb69cbe9b71b8f0a3f67c547",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 2133,
+      "title": "Editor video: modificare solo il titolo può sovrascrivere la durata manuale",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2133",
+      "priority": "Non assegnata",
+      "labels": [],
+      "updated": "2026-12-19T21:23:31Z",
+      "milestone": null
+    },
+    {
+      "number": 2132,
+      "title": "Aula: dopo una risposta di manutenzione il completamento già salvato non viene riconciliato",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2132",
+      "priority": "Non assegnata",
+      "labels": [],
+      "updated": "2026-12-19T21:19:26Z",
+      "milestone": null
+    },
     {
       "number": 2110,
       "title": "I miei attestati: il logout nativo torna alla vista protetta con 401 e chiave lingua",
@@ -27291,13 +27309,104 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-19_SUZ_CORE06_NATIVE_UPGRADE.md#contracts-library-description",
         "evidence_note": "#2119: in System → Manage → Extensions, filtro JD Learn, la riga della libreria JD Learn - Contracts mostra il tooltip visibile e letterale JLMS_CONTRACTS_DESCRIPTION al focus da tastiera in entrambe le lingue (en-gb e it-it). La copertura delle stringhe richiesta da CORE-06 non è soddisfatta finché il difetto non è corretto e ricollaudato."
+      },
+      {
+        "id": "QA-SUZ-20261219-VID08-HISTORICAL-V1",
+        "requirement_ids": [
+          "VID-08"
+        ],
+        "title": "V1 effettivamente fruibile dopo la sostituzione del video in V2",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "1.0.1",
+          "artifact_url": null,
+          "pr": 2116,
+          "commit": "553d02783be78bf9f222384cdddabb910e321bf8"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-19_SUZ_LAB_VERSIONING_AND_LOGOUT.md#vid08-historical-v1",
+        "evidence_note": "Edit curriculum crea V2, sostituzione con URL del campione pubblico YouTube già usato dal repository, soglia 80% e fallback 1.344 s. Anteprima pubblicazione: una lezione modificata, zero aggiunte o rimozioni, due assegnazioni restano V1. Sulla V1 un discente allo 0% mette in pausa il video originario a 2,117 s a velocità 0,5×. Nella stessa sessione, la seconda scheda V1 avviata dopo la pubblicazione mostra il playhead già in movimento a 2,860 s e termina a 4,971 s. Il 100% compare anche dopo reload nella prima scheda; il secondo discente storico resta al 100%. Non un altro dispositivo o una prova di interleaving simultaneo lato server."
+      },
+      {
+        "id": "QA-SUZ-20261219-VID08-EXPLICIT-MIGRATION",
+        "requirement_ids": [
+          "VID-08"
+        ],
+        "title": "Migrazione tra versioni: nessun trasferimento implicito, mappatura esplicita",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "1.0.1",
+          "artifact_url": null,
+          "pr": 2116,
+          "commit": "553d02783be78bf9f222384cdddabb910e321bf8"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-19_SUZ_LAB_VERSIONING_AND_LOGOUT.md#vid08-explicit-migration",
+        "evidence_note": "Anteprima nativa senza equivalenza: zero stati da trasferire, vecchio completamento preservato; copertura del video, tentativi e attestati non trasferiti secondo l’anteprima. Una prima conferma con attività recente in altra scheda ritorna 409 e chiede di aggiornare l’anteprima, senza mutazioni; con Refresh preview e zero ancora verificato la conferma riesce. Storico migrato al 100%, nuova V2 al 0% con Resume sulla lezione sostituita. Su seconda iscrizione anteprima da zero a uno soltanto selezionando esplicitamente l’equivalenza e aggiornando; dopo conferma storico resta 100% e nuova V2 100%, l’altra destinazione resta 0%. Nessuna nuova issue per il conflitto gestito. Nessuna attestazione sulla telemetria di copertura sottostante."
+      },
+      {
+        "id": "QA-SUZ-20261219-VID08-PLAYBACK-LIMIT",
+        "requirement_ids": [
+          "VID-08"
+        ],
+        "title": "Limite del ricollaudo: riproduzione YouTube e MP4 locale non confermate",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "1.0.1",
+          "artifact_url": null,
+          "pr": 2116,
+          "commit": "553d02783be78bf9f222384cdddabb910e321bf8"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-19_SUZ_LAB_VERSIONING_AND_LOGOUT.md#vid08-playback-limit",
+        "evidence_note": "Iframe YouTube con metadata di durata 1.344 s; dopo Play e oltre l’attesa del watchdog resta a 0 e readyState=0 con «YouTube is not loading the video. You can try again without losing saved progress.» Non osservato un motivo specifico né individuata la causa. Il caso MP4 protetto locale non è stato eseguito perché manca la directory privata richiesta con ffprobe. Nessuna accettazione VID-08 o avvio riuscito attribuiti a YouTube."
+      },
+      {
+        "id": "QA-SUZ-20261219-MAT02-V3-THREE-VERSIONS",
+        "requirement_ids": [
+          "MAT-02",
+          "DAT-04"
+        ],
+        "title": "Documento sostituito in V3 e confronto autorevole dei download V1/V2/V3",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "1.0.1",
+          "artifact_url": null,
+          "pr": 2116,
+          "commit": "553d02783be78bf9f222384cdddabb910e321bf8"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-19_SUZ_LAB_VERSIONING_AND_LOGOUT.md#mat02-v3-three-versions",
+        "evidence_note": "Replace file su V3 conserva l’ID del materiale e la lezione associata, Ready/Private e audio intatto; il riepilogo mostra Extra materials 0 1 0 e un solo file modificato, mantenute due iscrizioni V1 e una V2. Dopo pubblicazione, nuovo discente V3 0%, V1/V2 100%; stesso account autorizzato scarica V3 nuovo 100 B SHA-256 20ff5fbbe207ab0fc824a754d8dd0d02deb60a1db253a5840e0b9554e59b937c, V1 e V2 entrambe il vecchio 51 B SHA-256 de19b5ec14ed64817a42027af67407f80a5028e0008bbf4c5698d3549762dbaa, entrambi confrontati byte per byte con le rispettive sorgenti. PHP delivery riportato a No; quattro righe di roster corrette, nessuna migrazione o email. Nessuna prova scanner, permessi estesi, storage o altro hosting."
+      },
+      {
+        "id": "QA-SUZ-20261219-CFG03-2110-LOGOUT-RECHECK",
+        "requirement_ids": [
+          "CFG-03"
+        ],
+        "title": "Ricollaudo logout nativo dagli attestati e confronto corsi",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "1.0.1",
+          "artifact_url": null,
+          "pr": 2116,
+          "commit": "553d02783be78bf9f222384cdddabb910e321bf8"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-19_SUZ_LAB_VERSIONING_AND_LOGOUT.md#cfg03-2110-logout-recheck",
+        "evidence_note": "#2110: in Cassiopeia en-GB, proprietario con tre PDF propri. Logout nativo da My certificates con percorso SEF chiude la sessione e mostra successo, ma resta sulla vista protetta con HTTP 401 e COM_JLMS_LOGIN_REQUIRED letterale, senza link PDF o identità. Stesso account, dopo nuovo login normale, logout da My courses torna al catalogo pubblico con login e senza 401, quindi #1986 resta positivo. Non si generalizza all’italiano (status/chiave non rilevati). Nessun fix o nuova issue."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-19T21:12:56Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50539622185/artifacts/17329854852"
+    "createdAt": "2026-12-19T21:25:15Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50540759264/artifacts/17330738715"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
