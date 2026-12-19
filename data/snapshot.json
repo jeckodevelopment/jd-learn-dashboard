@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-19T17:11:29.660936+00:00",
+  "generatedAt": "2026-12-19T17:26:09.942878+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "e1367d41ef57caffa9ab54044b5526e5c6530bdf",
+  "sourceCommit": "19099343171ce3f90c76d634dd7644e476d0bfbe",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.91,
@@ -168,9 +168,29 @@
     "prOpen": 0,
     "issuesOpen": 6,
     "p0": 0,
-    "p1": 3
+    "p1": 4
   },
   "prs": [
+    {
+      "number": 2112,
+      "title": "docs(qa): consolida materiali, ricerca e Vimeo end-to-end",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2112",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-19T17:25:51Z",
+      "mergedAt": "2026-12-19T17:25:48Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "22a2665bb5a3db4dcac3c007ea95a59e1279fa44",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50516060883"
+      }
+    },
     {
       "number": 2111,
       "title": "docs(qa): consolida recupero PDF, Vimeo e materiali versionati",
@@ -462,9 +482,9 @@
       "milestone": "1.0.0",
       "headSha": "20c0337fceedfff78aea25715005e966f4b21c10",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50437061425"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1738,26 +1758,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1998,
-      "title": "Registra override lingua e sostituzione selettiva dei materiali",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1998",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-18T12:08:07Z",
-      "mergedAt": "2026-12-18T12:08:05Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "2448e8892944b4f0e1a256a38c93d8807bcf3461",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1765,10 +1765,13 @@
       "number": 2110,
       "title": "I miei attestati: il logout nativo torna alla vista protetta con 401 e chiave lingua",
       "url": "https://github.com/jeckodevelopment/jd_learn/issues/2110",
-      "priority": "Non assegnata",
-      "labels": [],
-      "updated": "2026-12-19T17:03:05Z",
-      "milestone": null
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-19T17:23:08Z",
+      "milestone": "1.0.0"
     },
     {
       "number": 2108,
@@ -26124,13 +26127,128 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-19_BQN_BATCH_AND_VERSIONING.md#sostituzione-di-un-materiale-tra-due-versioni",
         "evidence_note": "V2 conserva lo stesso link e il file A di 49 B, V3 con distinto discente consegna solo B di 73 B; confronto binario e SHA nel verbale. Nessuna migrazione, prova scanner o altra topologia di storage."
+      },
+      {
+        "id": "QA-07469-BQN-MAT03-DAT04-UPLOAD-LIMIT",
+        "requirement_ids": [
+          "MAT-03",
+          "DAT-04"
+        ],
+        "title": "Limite di upload e quarantena obbligatoria",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50447932387/artifacts/17293922123",
+          "pr": 2102,
+          "commit": "51f54cc91ad4bcac7fd4c82066601876fb5285b6"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-19_BQN_FINAL.md#limite-e-quarantena-dei-materiali",
+        "evidence_note": "1.048.577 B rifiutati senza registrazione, 1.048.576 B Ready/Private; scanner obbligatorio non configurato, nuovo file in quarantena anche dopo ripristino. Nessuna prova con scanner reale."
+      },
+      {
+        "id": "QA-07469-BQN-FINDER-PRIVATE-MATERIAL",
+        "requirement_ids": [
+          "CORE-03",
+          "CAT-04",
+          "MAT-02"
+        ],
+        "title": "Indicizzazione a livello pubblico con materiale privato escluso",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50447932387/artifacts/17293922123",
+          "pr": 2102,
+          "commit": "51f54cc91ad4bcac7fd4c82066601876fb5285b6"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-19_BQN_FINAL.md#indicizzazione-joomla-e-materiale-privato",
+        "evidence_note": "Finder indicizza automaticamente il corso con accesso didattico Public, mai il nome o la frase del TXT privato; torna vuoto con Registered e la scheda pubblica resta raggiungibile. Non motori esterni o cache."
+      },
+      {
+        "id": "QA-07469-BQN-DOC06-ENROLMENT-PREVIEWS",
+        "requirement_ids": [
+          "DOC-06"
+        ],
+        "title": "Anteprime cancellazione e migrazione senza conferma",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50447932387/artifacts/17293922123",
+          "pr": 2102,
+          "commit": "51f54cc91ad4bcac7fd4c82066601876fb5285b6"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-19_BQN_FINAL.md#anteprime-delle-operazioni-sulle-iscrizioni",
+        "evidence_note": "Anteprime con motivi e conferme esplicite, storia e limiti di trasferimento visibili. Uscita senza confermare: tre iscrizioni rimaste Active con percentuali invariate."
+      },
+      {
+        "id": "QA-07469-BQN-VIMEO-LEARNER-CERTIFICATE",
+        "requirement_ids": [
+          "UI-11",
+          "SCR-08",
+          "PRO-04",
+          "VID-06"
+        ],
+        "title": "Vimeo in aula e completamento del corso con attestato",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50447932387/artifacts/17293922123",
+          "pr": 2102,
+          "commit": "51f54cc91ad4bcac7fd4c82066601876fb5285b6"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-19_BQN_FINAL.md#vimeo-del-discente-fino-allattestato",
+        "evidence_note": "Riproduzione integrale del discente: 50% persistente; assenza di consenso e blocco ripristinato lasciano zero iframe e progresso invariato. Lezione testuale porta al 100% e attestato disponibile, non scaricato. Non CMP reale."
+      },
+      {
+        "id": "QA-07469-BQN-VIMEO-SEEK-NO-CREDIT",
+        "requirement_ids": [
+          "PRO-04",
+          "VID-03"
+        ],
+        "title": "Salto alla fine senza credito, riproduzione integrale con credito",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50447932387/artifacts/17293922123",
+          "pr": 2102,
+          "commit": "51f54cc91ad4bcac7fd4c82066601876fb5285b6"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-19_BQN_FINAL.md#salto-alla-fine-e-riproduzione-integrale",
+        "evidence_note": "Da 0% portato il cursore nativo a 4/5 s e raggiunto Replay senza credito. Riproduzione intera da zero: video completato e 50% corso nel frontend e backend, conservato dopo blocco."
+      },
+      {
+        "id": "QA-07469-BQN-CFG03-LOGOUT-SEF-NATIVE-MENU",
+        "requirement_ids": [
+          "CFG-03"
+        ],
+        "title": "Controllo positivo del logout da due menu nativi SEF",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50447932387/artifacts/17293922123",
+          "pr": 2102,
+          "commit": "51f54cc91ad4bcac7fd4c82066601876fb5285b6"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-19_BQN_FINAL.md#logout-con-voce-joomla-sef",
+        "evidence_note": "Da My learning ritorno al catalogo, da My certificates con menu Registered ritorno al login Joomla senza 401. Il difetto della rotta diretta senza menu resta aperto alla #2110."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-19T17:10:02Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50514644077/artifacts/17320129492"
+    "createdAt": "2026-12-19T17:22:22Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50516060883/artifacts/17321142141"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
