@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-19T18:46:00.470906+00:00",
+  "generatedAt": "2026-12-19T18:52:42.100675+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "e7ed161f20f29a9e3cace3ed0c84544976f9ffac",
+  "sourceCommit": "87086aef6eb24c8e0477348b860a669e444476b1",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.91,
@@ -165,7 +165,7 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 1,
+    "prOpen": 0,
     "issuesOpen": 7,
     "p0": 0,
     "p1": 5
@@ -175,10 +175,10 @@
       "number": 2115,
       "title": "docs(qa): registra il primo lotto serale sulla candidata Joomla",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/2115",
-      "status": "open",
+      "status": "merged",
       "draft": false,
-      "updated": "2026-12-19T18:41:48Z",
-      "mergedAt": null,
+      "updated": "2026-12-19T18:52:25Z",
+      "mergedAt": "2026-12-19T18:52:23Z",
       "labels": [
         "documentation",
         "P2"
@@ -186,8 +186,8 @@
       "milestone": "1.0.0",
       "headSha": "635f2d396e227e2deaf2d7b78598b54e188058bb",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
+        "status": "completed",
+        "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50525096173"
       }
     },
@@ -1753,26 +1753,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "8f04b9af5cb9f77b92ed581306739e03dd3be810",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2002,
-      "title": "Registra collaudi su installazione Joomla pulita",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2002",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-18T13:01:31Z",
-      "mergedAt": "2026-12-18T13:01:29Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "ec0c378241e0258384053681d22f23f67872ae57",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -26368,13 +26348,85 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-19_BQN_LATE_REGRESSIONS.md#diritto-di-accesso-con-la-lezione-video-aperta",
         "evidence_note": "Dopo la rimozione del gruppo Registered il player già aperto segnala accesso non disponibile, nessun progresso; nuova apertura nega l’accesso. Ripristinare il gruppo riporta alla stessa iscrizione allo 0%."
+      },
+      {
+        "id": "QA-07469-SUZ-EDGE14-CATEGORY-IMPLICIT-REPLACE",
+        "requirement_ids": [
+          "EDGE-14"
+        ],
+        "title": "Salvataggio descrittivo sostituisce la categoria cestinata",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50447932387/artifacts/17293922123",
+          "pr": 2102,
+          "commit": "51f54cc91ad4bcac7fd4c82066601876fb5285b6"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-19_SUZ_FIRST_LOT.md#categoria-cestinata-e-salvataggio-della-descrizione",
+        "evidence_note": "Riprodotto #2114 su Joomla: protezione da cancellazione valida ma la selezione implicita in editor riassegna al salvataggio di un altro campo. Nessun cambio stato."
+      },
+      {
+        "id": "QA-07469-SUZ-LCM05-PATH-ISOLATION-HISTORICAL-PDF",
+        "requirement_ids": [
+          "LCM-05"
+        ],
+        "title": "Ciclo del percorso senza effetti su corso condiviso o attestato",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50447932387/artifacts/17293922123",
+          "pr": 2102,
+          "commit": "51f54cc91ad4bcac7fd4c82066601876fb5285b6"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-19_SUZ_FIRST_LOT.md#percorso-ritirato-e-corso-condiviso",
+        "evidence_note": "404 durante archiviazione e cestino; restore in due passaggi dal cestino, altro percorso e indice del corso invariati, PDF byte-identico. Eliminazione consentita solo dopo rimozione dell’associazione."
+      },
+      {
+        "id": "QA-07469-SUZ-LCM05-DELEGATED-STALE-UI",
+        "requirement_ids": [
+          "LCM-05"
+        ],
+        "title": "Ruolo delegato e scheda rimasta aperta dopo logout",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50447932387/artifacts/17293922123",
+          "pr": 2102,
+          "commit": "51f54cc91ad4bcac7fd4c82066601876fb5285b6"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-19_SUZ_FIRST_LOT.md#percorsi-delegati-e-normale-uscita-dalla-sessione",
+        "evidence_note": "Check All e azioni native cambiano solo il percorso consentito; richiesta dalla normale scheda rimasta aperta dopo logout ritorna al login, nessun cambio. Non matrice CSRF esaustiva."
+      },
+      {
+        "id": "QA-07469-SUZ-PVD05-NOT-READY-SOURCE-FROZEN",
+        "requirement_ids": [
+          "PVD-05"
+        ],
+        "title": "Provider disattivati o privi di prerequisiti non pubblicano il video locale",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50447932387/artifacts/17293922123",
+          "pr": 2102,
+          "commit": "51f54cc91ad4bcac7fd4c82066601876fb5285b6"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-19_SUZ_FIRST_LOT.md#provider-indisponibili-e-bozza-non-pubblicata",
+        "evidence_note": "Quattro stati Disabled→Playback not yet available→Disabled. Preflight V2 HTML5 senza storage/ffprobe respinto; aula V1 al 100%. Nessuna riproduzione attestata."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-19T18:17:15Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50521758216/artifacts/17323576564"
+    "createdAt": "2026-12-19T18:48:47Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50525096173/artifacts/17324399996"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
