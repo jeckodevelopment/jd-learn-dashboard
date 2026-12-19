@@ -117,6 +117,60 @@ def validate_macroareas(requirements, progress):
     return areas
 
 
+def validate_manual_qa(requirements, qa, current_acceptance):
+    if qa.get("schema") != 1 or not isinstance(qa.get("cases"), list):
+        raise RuntimeError("Unsupported manual QA evidence registry")
+    known_ids = {r["id"] for r in requirements}
+    cases_by_id = {}
+    allowed_results = {"passed", "failed", "blocked", "not_run"}
+    for case in qa["cases"]:
+        case_id = case.get("id")
+        refs = case.get("requirement_ids")
+        build = case.get("build")
+        if not isinstance(case_id, str) or not case_id or case_id in cases_by_id:
+            raise RuntimeError("Empty or duplicate QA case ID")
+        cases_by_id[case_id] = case
+        if not isinstance(refs, list) or not refs or any(r not in known_ids for r in refs):
+            raise RuntimeError("QA case references unknown requirements")
+        if case.get("result") not in allowed_results or case.get("scope") not in {"partial", "full"}:
+            raise RuntimeError("Unknown QA evidence result or scope")
+        if not isinstance(build, dict) or not isinstance(case.get("tested_at"), str) or not case.get("evidence_url"):
+            raise RuntimeError("QA record missing build, date or evidence reference")
+        dt.date.fromisoformat(case["tested_at"])
+        if not case["evidence_url"].startswith("https://github.com/jeckodevelopment/jd_learn/"):
+            raise RuntimeError("QA evidence URL must point to a project source")
+        artifact_url = build.get("artifact_url")
+        if artifact_url and not artifact_url.startswith("https://github.com/jeckodevelopment/jd_learn/actions/"):
+            raise RuntimeError("QA artifact URL must point to a project build")
+
+    # A full pass is an observation at a point in time. A later regression may
+    # downgrade the requirement without invalidating that historic QA record.
+    # Only the canonical current index determines which observations count now.
+    accepted_states = {"accettata", "superata", "completata", "verificata"}
+    current_ids = {row["id"] for row in requirements
+                   if row["manual"].strip().lower() in accepted_states}
+    if not isinstance(current_acceptance, dict):
+        raise RuntimeError("Missing canonical current full acceptance index")
+    if set(current_acceptance) != current_ids:
+        missing = ", ".join(sorted(current_ids - set(current_acceptance))) or "-"
+        extra = ", ".join(sorted(set(current_acceptance) - current_ids)) or "-"
+        raise RuntimeError(f"Current full acceptance disagrees with canonical CSV "
+                           f"(missing: {missing}; extra: {extra})")
+    for requirement_id, entry in current_acceptance.items():
+        if not isinstance(entry, dict) or not isinstance(entry.get("evidence_case"), str):
+            raise RuntimeError(f"Malformed current full acceptance entry for {requirement_id}")
+        case = cases_by_id.get(entry["evidence_case"])
+        report = entry.get("report")
+        if (case is None or requirement_id not in case["requirement_ids"]
+                or case["scope"] != "full" or case["result"] != "passed"
+                or case["tested_at"] != entry.get("tested_at")
+                or case["build"] != entry.get("build")
+                or entry.get("scope") != "1.0.0"
+                or not isinstance(report, str) or not report.startswith("docs/")
+                or not case["evidence_url"].split("#", 1)[0].endswith("/" + report)):
+            raise RuntimeError(f"Invalid current full acceptance evidence for {requirement_id}")
+
+
 def main():
     source_commit = api("/commits/main").get("sha")
     if not isinstance(source_commit, str) or len(source_commit) != 40:
@@ -140,33 +194,7 @@ def main():
     if any(not r["id"] for r in requirements):
         raise RuntimeError("Empty requirement ID")
     qa = json.loads(get(raw + "/docs/MANUAL_QA_EVIDENCE.json"))
-    if qa.get("schema") != 1 or not isinstance(qa.get("cases"), list):
-        raise RuntimeError("Unsupported manual QA evidence registry")
-    known_ids = {r["id"] for r in requirements}
-    seen_cases = set()
-    allowed_results = {"passed", "failed", "blocked", "not_run"}
-    for case in qa["cases"]:
-        case_id = case.get("id")
-        refs = case.get("requirement_ids")
-        build = case.get("build")
-        if not isinstance(case_id, str) or not case_id or case_id in seen_cases:
-            raise RuntimeError("Empty or duplicate QA case ID")
-        seen_cases.add(case_id)
-        if not isinstance(refs, list) or not refs or any(r not in known_ids for r in refs):
-            raise RuntimeError("QA case references unknown requirements")
-        if case.get("result") not in allowed_results or case.get("scope") not in {"partial", "full"}:
-            raise RuntimeError("Unknown QA evidence result or scope")
-        if not isinstance(build, dict) or not isinstance(case.get("tested_at"), str) or not case.get("evidence_url"):
-            raise RuntimeError("QA record missing build, date or evidence reference")
-        dt.date.fromisoformat(case["tested_at"])
-        if not case["evidence_url"].startswith("https://github.com/jeckodevelopment/jd_learn/"):
-            raise RuntimeError("QA evidence URL must point to a project source")
-        artifact_url = build.get("artifact_url")
-        if artifact_url and not artifact_url.startswith("https://github.com/jeckodevelopment/jd_learn/actions/"):
-            raise RuntimeError("QA artifact URL must point to a project build")
-        if case.get("scope") == "full" and case.get("result") == "passed":
-            if any(r["manual"].lower() not in {"accettata", "superata", "completata", "verificata"} for r in requirements if r["id"] in refs):
-                raise RuntimeError("Full acceptance evidence is inconsistent with the canonical CSV")
+    validate_manual_qa(requirements, qa, evidence.get("full_requirement_acceptance"))
     pulls = paged("/pulls", {"state": "open", "sort": "updated", "direction": "desc"})
     # The dashboard displays only the 80 most recently updated closed PRs.
     # Ask GitHub for exactly that window instead of enumerating all history.
