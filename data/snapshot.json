@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-19T03:41:04.370981+00:00",
+  "generatedAt": "2026-12-19T03:52:53.039521+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "394ac22354edf347fc134e730f6ccb322dfff77a",
+  "sourceCommit": "7c9ec35f0c88c97af4c99635f36f05000b7bd65a",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.91,
@@ -165,12 +165,31 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 9,
-    "issuesOpen": 13,
+    "prOpen": 8,
+    "issuesOpen": 12,
     "p0": 0,
     "p1": 5
   },
   "prs": [
+    {
+      "number": 2093,
+      "title": "fix: mostra l’azione risultati quando i tentativi quiz sono esauriti",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2093",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-19T03:52:48Z",
+      "mergedAt": null,
+      "labels": [
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "386eeb7f772052b7c7b9eca8ae4eb9af949590f2",
+      "ci": {
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
     {
       "number": 2101,
       "title": "Mostra la sostituzione del file come modifica nella revisione programma",
@@ -250,25 +269,6 @@
       }
     },
     {
-      "number": 2093,
-      "title": "fix: mostra l’azione risultati quando i tentativi quiz sono esauriti",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2093",
-      "status": "open",
-      "draft": false,
-      "updated": "2026-12-19T00:59:08Z",
-      "mergedAt": null,
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "386eeb7f772052b7c7b9eca8ae4eb9af949590f2",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
       "number": 2097,
       "title": "Rileggi il valore nativo dei campi Joomla nell’editor lezione",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/2097",
@@ -332,19 +332,19 @@
       "number": 2091,
       "title": "Spiega quando le lezioni non sono apribili nell’anteprima editoriale",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/2091",
-      "status": "open",
+      "status": "merged",
       "draft": false,
-      "updated": "2026-12-19T00:55:04Z",
-      "mergedAt": null,
+      "updated": "2026-12-19T03:52:25Z",
+      "mergedAt": "2026-12-19T03:52:23Z",
       "labels": [
         "P1"
       ],
       "milestone": "1.0.0",
-      "headSha": "5f6fd885364410164b28e011a2edd9fb59cf0e2c",
+      "headSha": "b4638fced4966290d44a942c1c30e4fd4d2d02bd",
       "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50439191553"
       }
     },
     {
@@ -594,9 +594,9 @@
       "milestone": "1.0.0",
       "headSha": "be85b8c93418293a0015bc4c6b9a555b1b1c7d51",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50423180684"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1918,41 +1918,9 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1974,
-      "title": "Separa il rifiuto della velocità dagli errori di riproduzione Vimeo",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1974",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-18T05:33:32Z",
-      "mergedAt": "2026-12-18T05:33:31Z",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "cc905bff6ae7fa10fa89f5094231c33b2ba888de",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
-    {
-      "number": 2052,
-      "title": "Anteprima editoriale: il redattore delegato può aprire il programma ma i link alle lezioni danno 403",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2052",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-18T21:02:04Z",
-      "milestone": "1.0.0"
-    },
     {
       "number": 2016,
       "title": "Trascrizione audio: il campo resta aria-hidden dopo Toggle Editor",
@@ -26068,8 +26036,8 @@
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-19T03:39:18Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50438165479/artifacts/17289063679"
+    "createdAt": "2026-12-19T03:51:46Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50439191553/artifacts/17290150938"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
