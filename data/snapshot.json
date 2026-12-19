@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-19T20:47:36.170497+00:00",
+  "generatedAt": "2026-12-19T20:58:01.455698+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "1e913515c03d74bb883dc6f40e9a20f410672b81",
+  "sourceCommit": "255b93ca0bf4f80d25d5de94d67edeebeb870475",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.91,
@@ -171,6 +171,26 @@
     "p1": 5
   },
   "prs": [
+    {
+      "number": 2129,
+      "title": "docs(qa): registra PDF, prerequisiti e reinstallazione conservativa",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2129",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-19T20:57:42Z",
+      "mergedAt": "2026-12-19T20:57:40Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "a2649e6fffc36caf293bcd11eca66448a5a1a922",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50537940283"
+      }
+    },
     {
       "number": 2128,
       "title": "docs(qa): registra form bilingui, modalità Essential e ripresa Vimeo",
@@ -406,9 +426,9 @@
       "milestone": "1.0.0",
       "headSha": "388e97b79e18a6b36dc3ca6796b58a31eaeb29ec",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50512844776"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1733,26 +1753,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "f5067d2286cacb6cd81e9ca5eb07b9f036bce8d0",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2015,
-      "title": "Registra collaudi su aiuti, date quiz e profilo docente",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2015",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-18T14:39:03Z",
-      "mergedAt": "2026-12-18T14:39:01Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "fc9471ab7d6e732ad3f428148443360346a97792",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -27126,13 +27126,106 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-19_SUZ_LOCAL_ESSENTIAL_VIMEO.md#vimeo-half-speed-resume",
         "evidence_note": "Una lezione video obbligatoria tracciata, soglia 80% visibile, Manual fallback 5 s; preflight e prima pubblicazione riusciti, nessuna marcatura manuale. Vimeo effettivo 4,970666 s e playbackRate 0,5. Pausa a 1,697 s e 0%; disabilitato solo l’adapter, dopo reload zero iframe e avviso di indisponibilità, 0%. Riabilitato nella stessa sessione: velocità conservata, soltanto dopo Play il player reale riprende a 1,697 s. A 3,959752 s ancora 0%; ended=true a 4,970666 s, Video lesson completed e 100% persistente anche nell’unica iscrizione backend. Site consent integration senza CMP/consenso: zero iframe e Video consent is required; 100% conserva. Ripristinati Blocked e Vimeo Disabled/SDK No; altri provider invariati. Non CMP reale, traffico SDK o altri dispositivi/provider."
+      },
+      {
+        "id": "QA-SUZ-20261219-FIRST-PDF-ORDINARY-CONCURRENCY",
+        "requirement_ids": [
+          "PERF-08",
+          "CERT-04"
+        ],
+        "title": "Primo PDF con due schede ordinarie nella stessa sessione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "1.0.0",
+          "artifact_url": null,
+          "pr": 2116,
+          "commit": "553d02783be78bf9f222384cdddabb910e321bf8"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-19_SUZ_LOCAL_REINSTALL_AND_PDF.md#first-pdf-ordinary-concurrency",
+        "evidence_note": "Due schede dello stesso proprietario, entrambe con Generate PDF prima della generazione, inviano due azioni ordinarie mentre una terza ricarica l’aula: entrambi i PDF sono consegnati, la terza scheda mostra 100% prima che i download si concludano lato browser. Un solo record ID4, codice e data immutati, 1 pagina PDF 1.4, 1.590 B, SHA-256 615a35317e643f4a72a8c62a77295a22860ab6dc2fd1c03dee1f76864c4ba635 e confronto byte identico. Ricaricando: Download PDF, nessun Generate. L’assegnazione storica V2 resta al suo 0%; V3 separata e completata. Nessuna misurazione di tempi o sovrapposizione sul server."
+      },
+      {
+        "id": "QA-SUZ-20261219-PDF-BULK-FOUR-NATIVE-RUNS",
+        "requirement_ids": [
+          "PERF-08",
+          "CORE-19"
+        ],
+        "title": "Recupero di quattro attestati con batch da uno",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "1.0.0",
+          "artifact_url": null,
+          "pr": 2116,
+          "commit": "553d02783be78bf9f222384cdddabb910e321bf8"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-19_SUZ_LOCAL_REINSTALL_AND_PDF.md#pdf-bulk-four-native-runs",
+        "evidence_note": "Preview esattamente quattro certificati sintetici; job #4 da 0/4, limite 1. Quattro esecuzioni native distinte del task #5, ciascuna Completed; job Queued 1/4, Queued 2/4, Queued 3/4, Completed 4/4. Quinta esecuzione Completed 0.00 s visualizzati; lavoro già finito e invariato. Limite ripristinato 5, task Manual/Disabled; task email Disabled/Never. Confronti binari di tutti e quattro prima/dopo identici: #1 1.589 B, SHA-256 278407acee2e0219b6e89addd2e0ef035ec7c62186bb51be8191d0fdf37462de; #2 1.598 B, 1824320b58477f9742e06b305bec7395543e26539d49a7ff8dc673907c5ffaaa; #3 1.598 B, f7edabdea883cda86d9177f2ef134cad26ebb9ab97618452fa7f88dff2cf4f48; #4 1.590 B, 615a35317e643f4a72a8c62a77295a22860ab6dc2fd1c03dee1f76864c4ba635. Non interruzione worker, lease, cron esterno, SMTP o throughput."
+      },
+      {
+        "id": "QA-SUZ-20261219-PREREQUISITE-V2-HISTORY",
+        "requirement_ids": [
+          "CFG-03",
+          "MAT-02"
+        ],
+        "title": "Prerequisito nativo in V2 senza alterare V1",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "1.0.0",
+          "artifact_url": null,
+          "pr": 2116,
+          "commit": "553d02783be78bf9f222384cdddabb910e321bf8"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-19_SUZ_LOCAL_REINSTALL_AND_PDF.md#prerequisite-v2-history",
+        "evidence_note": "Aula V2 nuova iscrizione allo 0%: lezione audio senza link/player, messaggio contestuale e link nativo al prerequisito. Il TXT autorizzato V2 51 B è identico al V1, SHA-256 de19b5ec14ed64817a42027af67407f80a5028e0008bbf4c5698d3549762dbaa. Completare il documento sblocca il link e Next lesson (50%); audio di 4 s non dà credito automatico, Mark audio porta a 100% salvato. Due iscrizioni V1 restano al 100%, con date storiche inalterate. PHP delivery temporaneo riportato a No; nessuna richiesta modificata o prova di tutte le classi HTTP."
+      },
+      {
+        "id": "QA-SUZ-20261219-QUESTION-CONFLICT-1910-RETEST",
+        "requirement_ids": [
+          "CFG-03"
+        ],
+        "title": "Validazione/form recovery e ricollaudo conflitto domanda #1910",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "1.0.0",
+          "artifact_url": null,
+          "pr": 2116,
+          "commit": "553d02783be78bf9f222384cdddabb910e321bf8"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-19_SUZ_LOCAL_REINSTALL_AND_PDF.md#question-conflict-1910-retest",
+        "evidence_note": "Domanda sintetica non pubblicata e isolata, due opzioni. Senza risposta corretta viene mostrata la validazione esplicita e sono conservati testo TinyMCE e opzioni. Una sola risposta corretta salva V1. Due tab ordinarie stesso admin leggono V1; salvataggio seconda tab crea V2, poi quello della tab obsoleta mostra warning nativo, conserva il testo non salvato in textarea read-only e ricarica il V2 attuale nell’editor. Banca indipendente mostra una sola riga V2, nessuna sovrascrittura o V3. Si riproduce lo scenario di #1910, non il suo vecchio difetto; non è una verifica dello status HTTP o di altri ruoli."
+      },
+      {
+        "id": "QA-SUZ-20261219-REINSTALL-POPULATED-LOCAL100",
+        "requirement_ids": [
+          "LCM-03"
+        ],
+        "title": "Reinstallazione conservativa della stessa candidata locale popolata",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "1.0.0",
+          "artifact_url": null,
+          "pr": 2116,
+          "commit": "553d02783be78bf9f222384cdddabb910e321bf8"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-19_SUZ_LOCAL_REINSTALL_AND_PDF.md#reinstall-populated-local100",
+        "evidence_note": "Verificati prima dell’installazione ZIP 1.088.166 B e SHA-256 riportato sopra. Il nativo Upload Package File installa nuovamente senza disinstallare; Joomla segnala successo e System→Database strutture aggiornate, JD Learn 1.0.0 No Problems. Versione schema 0.56.18 distinta dalla versione pacchetto. Registrazione Update Sites intatta senza accesso al feed. Restano le tre coorti del corso materiali (due V1 e una V2 al 100%), le assegnazioni V1/V2 del corso quiz con stesso Expired 1/1 a tempo e Submitted 1/1 senza tempo, la V1 Vimeo al 100%, job #4 Completed 4/4 e mail Disabled/Never. Il proprietario riscarica PDF #4: 1.590 B e SHA-256 615a35317e643f4a72a8c62a77295a22860ab6dc2fd1c03dee1f76864c4ba635, identico al confronto precedente. Il testo Development increment già tracciato in #2119 resta osservato. Non uninstall/reinstall, restore a freddo, feed HTTPS o versione stabile."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-19T20:46:25Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50536888207/artifacts/17329258065"
+    "createdAt": "2026-12-19T20:56:26Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50537940283/artifacts/17329468537"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
