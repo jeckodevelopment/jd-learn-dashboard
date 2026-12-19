@@ -161,7 +161,7 @@
     "manual": "Parziale",
     "prs": "138;198;456;460;537;1287;1474;1843",
     "todo": "Nessuno nel perimetro software 1.0.0; vedere evidenze e verifiche residue, non equivale a collaudo.",
-    "tests": "Anteprime SDK YouTube e Vimeo rilevano 1344 s e 62 s; Vimeo espone il selettore dei sottotitoli. Restano riproduzione, tracce effettive, diagnostica e altri provider.",
+    "tests": "Anteprime SDK YouTube e Vimeo rilevano 1344 s e 62 s; Vimeo espone il selettore dei sottotitoli. Riproduzione Vimeo e autodetect su campione da 5 s verificati. Restano tracce effettive, altre fonti e provider.",
     "criteria": "Editor.  Campi: provider, URL/ID video, titolo, poster locale, trascrizione, eventuali sottotitoli, regola e soglia di completamento. Anteprima e verifica della configurazione; durata letta dal player o dalle API quando disponibile, altrimenti inserita come valore dichiarato. Niente credenziali per singola lezione o codice embed arbitrario come modalità normale. L'importazione automatica di metadati è limitata agli endpoint ufficiali e non deve trasformarsi in un recupero server di URL arbitrari"
   },
   {
@@ -172,7 +172,7 @@
     "manual": "Parziale",
     "prs": "198;278;533;535;570;572;1287;1381",
     "todo": "Nessuno nel perimetro software 1.0.0; vedere evidenze e verifiche residue, non equivale a collaudo.",
-    "tests": "Su Joomla con provider sintetico HTML5 riproduzione, pausa, ripresa dopo reload, velocità, salto e copertura parziale verificati. Restano chiusura improvvisa e browser mobili, provider distribuiti e matrice AC-27/44/91.",
+    "tests": "Su Joomla con provider sintetico HTML5 riproduzione, pausa, ripresa dopo reload, velocità, salto e copertura parziale verificati. Restano chiusura improvvisa e browser mobili, provider distribuiti e matrice AC-27/44/91. Vimeo 5 s su Chrome completa e conserva il progresso dopo caricamento. Restano chiusura improvvisa, browser mobili e matrice provider.",
     "criteria": "Tracking.  Gestire play, pausa, fine, ricerca di posizione, durata, errori e intervalli riprodotti. Salvare posizione e progresso periodicamente e nei punti di pausa/uscita per quanto consentito dal browser; un ultimo evento di chiusura può andare perso. La ripresa usa l'ultimo salvataggio confermato. Nessuna lezione viene completata solo perché il player segnala “fine”. Rientrano nei test iOS Safari, Android Chrome e browser desktop della matrice concordata"
   },
   {
@@ -821,7 +821,7 @@
     "manual": "Parziale",
     "prs": "122;187;1297;2094",
     "todo": "Nessuno sul perimetro software approvato; verifiche manuali e ambientali separate.",
-    "tests": "Verificati blocco Joomla, perdita di accesso nella sessione preesistente e nuovo login con storico invariato. Restano registrazione/attivazione, recupero, profilo, MFA e IdP.",
+    "tests": "Verificati blocco Joomla, perdita di accesso nella sessione preesistente e nuovo login con storico invariato. Secondo fattore nativo Joomla provato al login con utente sintetico. Restano registrazione/attivazione, recupero, varianti profilo e IdP.",
     "criteria": "Utenti / com_users; Account, registrazione, attivazione, autenticazione, recupero credenziali, blocco e profilo tramite Joomla; rispettare MFA e provider configurati"
   },
   {
@@ -909,7 +909,7 @@
     "manual": "Parziale",
     "prs": "60;65;93;104;169;183;192;266;378;1036;1069;1073;1086;1111;1157;1176;1180;1324;1697;1759;1861;1864;1876;1972;2087;2097",
     "todo": "Nessuno: nessun residuo software nel perimetro nativo CORE-10 1.0.0. La gestione dei valori usa i form/plugin/layout Joomla e rispetta permessi, lingua, livello di accesso e snapshot didattico. Restano solo verifiche sul sito reale; non si presume l’accettazione di ogni plugin di terze parti.",
-    "tests": "Provati contesti corso/docente/lezione, restore liste multiple a due e un valore, presenza del campo lezione sulla nuova V3 e assenza sulla V1. Restano AC-19/65/122/123/129 per combinazioni di lingua, accesso e ruolo, e altre viste. Legenda lezione #1731 ricollaudata in EN.",
+    "tests": "Provati contesti corso/docente/lezione, restore liste multiple a due e un valore, presenza del campo lezione sulla nuova V3 e assenza sulla V1. Restano AC-19/65/122/123/129 per combinazioni di lingua, accesso e ruolo, e altre viste. Legenda lezione #1731 ricollaudata in EN. Campo docente con accesso Registered e No automatic display verificato; Label: Hide resta in #2108. Restano varianti di lingua, ruolo e contesti.",
     "criteria": "Campi personalizzati / com_fields;  Campi e gruppi di campi nativi per corsi, lezioni e profili docente, con lingua, accesso, permessi e resa nei layout; categorie solo nei contesti pertinenti. La segreteria può configurare campi di presentazione, email pubblica, riferimenti e altri dati senza codice o schema proprietario. Docente e segreteria modificano i valori secondo le ACL Joomla; l’email dell’account non viene pubblicata automaticamente. Dalle aree backend di corsi e lezioni è disponibile l’accesso alla vista nativa com_fields del contesto corretto."
   },
   {
@@ -1976,7 +1976,7 @@
     "manual": "Parziale",
     "prs": "1;177;183;1335",
     "todo": "Nessuno nel perimetro software 1.0.0.",
-    "tests": "YouTube e Vimeo configurati con durata SDK rilevata rispettivamente 1344 s e 62 s; iframe in anteprima/aula. Restano riproduzione effettiva, Stream/MP4 e configurazioni reali dei provider.",
+    "tests": "YouTube e Vimeo configurati con durata SDK rilevata rispettivamente 1344 s e 62 s; iframe in anteprima/aula. Riproduzione reale Vimeo confermata su una sorgente. Restano Stream/MP4 e altre configurazioni e provider reali.",
     "criteria": "Registro e contratto.  Il componente importa il gruppo nei contesti necessari ed emette il proprio evento `onJlmsRegisterVideoProviders`; i plugin registrano factory in un registry. L'evento è del progetto, non un evento core preesistente. Provider key univoca e contratto con versione; errori su collisione o incompatibilita. Operazioni comuni: descrizione, capacita, normalizzazione/validazione sorgente, metadati, descrittore playback e asset frontend. Contratto dettagliato nell'allegato Servizi_endpoint_LMS_Joomla_1.0.md"
   },
   {

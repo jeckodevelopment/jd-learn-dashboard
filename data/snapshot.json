@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-19T19:07:47.349443+00:00",
+  "generatedAt": "2026-12-19T19:32:40.404362+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "553d02783be78bf9f222384cdddabb910e321bf8",
+  "sourceCommit": "82e005db8f2c0e9c7d0710c1086b2cc9ec555d40",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.91,
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 7,
+    "issuesOpen": 9,
     "p0": 0,
     "p1": 5
   },
   "prs": [
+    {
+      "number": 2117,
+      "title": "docs(qa): registra identità, campi Joomla e completamento Vimeo",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2117",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-19T19:32:14Z",
+      "mergedAt": "2026-12-19T19:32:12Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "72fb4003738940876b51e88bcb3e23458774fe6e",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50529408754"
+      }
+    },
     {
       "number": 2116,
       "title": "docs(qa): registra le prove native di scadenza e recupero Scheduler",
@@ -404,9 +424,9 @@
       "milestone": "1.0.0",
       "headSha": "9915e5b5b8a4a67d80645c8f0d826174b1cb78ce",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50444764595"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -424,9 +444,9 @@
       "milestone": "1.0.0",
       "headSha": "4be0dd6dc230a9166c28f2c5a4d0b1b9dce02c19",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50443608918"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1738,29 +1758,45 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 2006,
-      "title": "Registra collaudi su cache nativa, lingua e campi corso",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2006",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-18T13:26:44Z",
-      "mergedAt": "2026-12-18T13:26:41Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "3f2fd08f252e546f5764c50568894b8970cac0d2",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 2119,
+      "title": "La candidata 1.0.0 mostra descrizioni da versione di sviluppo e una chiave non tradotta nell’installatore",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2119",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-19T19:30:59Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 2118,
+      "title": "DOC-10: il checksum del rilascio non si verifica accanto allo ZIP scaricato",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2118",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-19T19:28:46Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 2108,
+      "title": "Teacher custom field label remains visible with Label set to Hide",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2108",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-19T19:11:26Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1763,
       "title": "Prima pubblicazione: corso di sola consultazione bloccato nonostante il preflight verde",
@@ -1795,18 +1831,6 @@
         "P1"
       ],
       "updated": "2026-12-19T17:23:08Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 2108,
-      "title": "Teacher custom field label remains visible with Label set to Hide",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2108",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-19T16:02:06Z",
       "milestone": "1.0.0"
     },
     {
@@ -26474,13 +26498,87 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-19_SUZ_SCHEDULER.md#esecuzione-nativa-su-visita",
         "evidence_note": "Task #6 eseguito per visita ospite dopo scadenza, non premuto Run. Tentativo non risposto 0/1, miglior punteggio storico 1/1 e completamento invariati. Non cron esterno."
+      },
+      {
+        "id": "QA-07469-SUZ-CORE02-NATIVE-TOTP",
+        "requirement_ids": [
+          "CORE-02"
+        ],
+        "title": "Accesso Joomla con secondo fattore nativo",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50447932387/artifacts/17293922123",
+          "pr": 2102,
+          "commit": "51f54cc91ad4bcac7fd4c82066601876fb5285b6"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-19_SUZ_IDENTITY_VIMEO_FIELDS.md#accesso-joomla-con-secondo-fattore",
+        "evidence_note": "Richiesta e verifica nativa dopo nuovo login; nessuna iscrizione o PDF ereditati. Nessun recupero password o IdP."
+      },
+      {
+        "id": "QA-07469-SUZ-CORE10-TEACHER-FIELD-ACCESS",
+        "requirement_ids": [
+          "CORE-10"
+        ],
+        "title": "Persistenza e visibilità del campo docente nativo",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50447932387/artifacts/17293922123",
+          "pr": 2102,
+          "commit": "51f54cc91ad4bcac7fd4c82066601876fb5285b6"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-19_SUZ_IDENTITY_VIMEO_FIELDS.md#contesto-e-visibilità-dei-campi-docente",
+        "evidence_note": "Gestore Joomla nel contesto Lessons, selettore Teachers/Courses. Valore docente persistente; Registered nasconde agli ospiti e Automatic Display disattivato elimina la resa."
+      },
+      {
+        "id": "QA-07469-SUZ-CORE10-TEACHER-FIELD-LABEL-HIDE",
+        "requirement_ids": [
+          "CORE-10"
+        ],
+        "title": "Opzione Label: Hide ignorata sulla scheda docente",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50447932387/artifacts/17293922123",
+          "pr": 2102,
+          "commit": "51f54cc91ad4bcac7fd4c82066601876fb5285b6"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-19_SUZ_IDENTITY_VIMEO_FIELDS.md#etichetta-nativa-ignorata-sulla-scheda-docente",
+        "evidence_note": "Il campo pubblico mantiene l’etichetta per l’ospite dopo salvataggio con Label: Hide. Issue #2108, diversa da #1995."
+      },
+      {
+        "id": "QA-07469-SUZ-VIMEO-LIVE-COMPLETION",
+        "requirement_ids": [
+          "VID-02",
+          "VID-03",
+          "PVD-02"
+        ],
+        "title": "Riproduzione Vimeo e attestato nella seconda versione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50447932387/artifacts/17293922123",
+          "pr": 2102,
+          "commit": "51f54cc91ad4bcac7fd4c82066601876fb5285b6"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-19_SUZ_IDENTITY_VIMEO_FIELDS.md#vimeo-reale-dalla-durata-rilevata-allattestato",
+        "evidence_note": "Rilevati 5 s; video reale completato senza azione manuale, progresso 50% dopo ricarica. Con la lettura: 100% e PDF scaricato. V1 precedente resta 100%."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-19T19:03:50Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50526633061/artifacts/17325885391"
+    "createdAt": "2026-12-19T19:30:34Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50529408754/artifacts/17326661374"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
