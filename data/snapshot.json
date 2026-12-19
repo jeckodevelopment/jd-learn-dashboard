@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-19T20:17:59.535930+00:00",
+  "generatedAt": "2026-12-19T20:33:52.472613+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "03a497b71a1a9af46c9c09df75f669288680ff01",
+  "sourceCommit": "a7d912ca10ba21becd4ee71eba3a9d38f1034480",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.91,
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 12,
+    "issuesOpen": 13,
     "p0": 0,
     "p1": 5
   },
   "prs": [
+    {
+      "number": 2126,
+      "title": "docs(qa): registra consultazione, ACL e revoca nativa",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2126",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-19T20:33:33Z",
+      "mergedAt": "2026-12-19T20:33:31Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "67e2d93835fe5f351e047ff2adf2bb5b35967433",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50535608381"
+      }
+    },
     {
       "number": 2124,
       "title": "docs(qa): registra reflow, materiali protetti e template indipendente",
@@ -386,9 +406,9 @@
       "milestone": "1.0.0",
       "headSha": "0f4b177c683c0f747ef25778232e3cbc903e4a1a",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50506085513"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1738,29 +1758,20 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 2011,
-      "title": "Registra collaudi su prerequisiti, finestre e ACL",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2011",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-18T14:15:43Z",
-      "mergedAt": "2026-12-18T14:15:41Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "dd33b6401fcd1682693fd80caba02647ebb0d6f6",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 2127,
+      "title": "Banca domande: il gruppo «Opzioni di risposta» non ha un nome accessibile",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2127",
+      "priority": "P2",
+      "labels": [
+        "P2"
+      ],
+      "updated": "2026-12-19T20:27:38Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 2125,
       "title": "Aula in sola consultazione: le letture visitate mostrano «In progress»",
@@ -26942,13 +26953,104 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-19_SUZ_LOCAL_ACCESS_AND_MEDIA.md#independent-template",
         "evidence_note": "Fixture già esistente installata senza script/override di com_jlms e assegnata solo alla voce Catalog. Marker indipendente in catalogo, corso, docente, dashboard, aula e quiz. Nelle cinque viste di dettaglio desktop scrollWidth e clientWidth coincidono (1348 o 1363 secondo la vista); due fogli JD Learn locali, nessun iframe nelle pagine non multimediali campionate. Aula nel wrapper 320 px: 305/305, programma chiuso di default, Enter lo apre e il titolo V2 resta. Ripristinati template Use Default e Wrapper non pubblicato; fixture inutilizzata lasciata nel clone. Non dispositivo reale, tecnologia assistiva o tutte le viste."
+      },
+      {
+        "id": "QA-SUZ-20261219-ACL-TRANSLATED-ROUNDTRIP",
+        "requirement_ids": [
+          "ACL-DET-01"
+        ],
+        "title": "Azioni Joomla tradotte e persistenti nella categoria",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "1.0.0",
+          "artifact_url": null,
+          "pr": 2116,
+          "commit": "553d02783be78bf9f222384cdddabb910e321bf8"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-19_SUZ_LOCAL_REVOCATION.md#acl-translated-roundtrip",
+        "evidence_note": "Nella categoria sintetica, per il gruppo di prova: Edit Own e Edit State tradotte, inizialmente Inherited / Not Allowed (Inherited). Modificate entrambe in Allowed; salvataggio e ricarica confermano Allowed selezionato e calcolato, nessun Locked. Ripristinate entrambe a Inherited, calcolato Not Allowed (Inherited). Nessun cambiamento del genitore ACL, nessuna conclusione per altri ruoli o la build originaria."
+      },
+      {
+        "id": "QA-SUZ-20261219-UI27-1723-TEACHER-REFLOW",
+        "requirement_ids": [
+          "UI-27"
+        ],
+        "title": "Ricollaudo del profilo docente indipendente a 320 px",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "1.0.0",
+          "artifact_url": null,
+          "pr": 2116,
+          "commit": "553d02783be78bf9f222384cdddabb910e321bf8"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-19_SUZ_LOCAL_REVOCATION.md#ui27-1723-teacher-reflow",
+        "evidence_note": "#1723, già chiusa: Chrome, template indipendente e wrapper Registered-only largo 320 px. Profilo Edit Own effettivo, contenuto 305/305 senza sporgenze, switcher Decorative image a bordo 273 con entrambi i radio abilitati. Da Title Tab dà focus a jform_bio, focus-visible e outline solid 3 px. Form frontend non salvato; ripristinati template, wrapper, permesso, gruppo e associazione docente, sbloccato solo il record sintetico. Difetto non riprodotto nella configurazione equivalente a 320 px, non prova zoom 200%, dispositivo reale o lettore di schermo."
+      },
+      {
+        "id": "QA-SUZ-20261219-CONSULTATION-UPDATE-V1-V2",
+        "requirement_ids": [
+          "AUT-03"
+        ],
+        "title": "Aggiornamento V2 di un corso di sola consultazione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "1.0.0",
+          "artifact_url": null,
+          "pr": 2116,
+          "commit": "553d02783be78bf9f222384cdddabb910e321bf8"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-19_SUZ_LOCAL_REVOCATION.md#consultation-update-v1-v2",
+        "evidence_note": "Corso V1 con due lezioni Text · Optional e due iscrizioni; modificato solo il titolo di B, preflight senza blocchi. Revisione mostra che entrambe conservano V1. Senza conferma esplicita Publish update non parte, con conferma V2 pubblicata. Entrambi i precedenti rimangono in V1; uno riprende la B originale. Il nuovo iscritto apre A, Next lesson va alla B V2, ultima lettura conservata dopo reload. Tre sole righe nell’elenco, nessuna data completamento o nuovo attestato. Distinto dalla prima pubblicazione #1763."
+      },
+      {
+        "id": "QA-SUZ-20261219-CONSULTATION-CLASSROOM-BADGE",
+        "requirement_ids": [
+          "AUT-03"
+        ],
+        "title": "Badge dell’aula di sola consultazione incoerente con il testo",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "1.0.0",
+          "artifact_url": null,
+          "pr": 2116,
+          "commit": "553d02783be78bf9f222384cdddabb910e321bf8"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-19_SUZ_LOCAL_REVOCATION.md#consultation-classroom-badge",
+        "evidence_note": "#2125: banner aula dichiara che avanzamento/completamento non si applicano ma le lezioni visitate mostrano In progress; il report registra attività e orari, non completamento. My courses invece mostra correttamente Consultation started, Progress not applicable e Resume dopo #2024, verificato separatamente. Non attribuito credito di avanzamento, non revocata un’accettazione."
+      },
+      {
+        "id": "QA-SUZ-20261219-ISC07-SESSION-REVOCATION",
+        "requirement_ids": [
+          "ISC-07",
+          "CORE-03"
+        ],
+        "title": "Revoca e ripristino nella stessa sessione: storico, materiali e quiz",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "1.0.0",
+          "artifact_url": null,
+          "pr": 2116,
+          "commit": "553d02783be78bf9f222384cdddabb910e321bf8"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-19_SUZ_LOCAL_REVOCATION.md#isc07-session-revocation",
+        "evidence_note": "Esercitati i percorsi AC-59 con quiz a tempo e senza tempo, insieme a verifiche dei confini AC-25/26, D-09 e AC-47. Identità Registered e sessione attiva conservate; rimosso solo gruppo sintetico del livello didattico, scheda pubblica ancora visibile e aula/quiz a 403. PDF storico personale ancora disponibile e identico (1.598 B, SHA-256 f7edabdea883cda86d9177f2ef134cad26ebb9ab97618452fa7f88dff2cf4f48); al ripristino aula al 100%. Materiali privati: durante revoca aula 403 senza download, al ripristino TXT 51 B identico (SHA-256 de19b5ec14ed64817a42027af67407f80a5028e0008bbf4c5698d3549762dbaa) e progresso 0%. Quiz 60 s: risposta salvata prima, Open prima della scadenza, Scheduler effettivo Completed dopo termine e soltanto quella risposta valutata (Expired 1/1). Quiz senza timer: risposta salvata, durante revoca Open e Scheduler non la scade; al ripristino stessa risposta e tentativo, normale Submit solo dopo ripristino, Submitted/Passed 1/1 senza duplicato. Storico V1 al 100% invariato, V2 al 100% dopo invio. Livelli Registered, gruppo dedicato rimosso e consegna PHP No ripristinati. Non provati rinnovo effettivo di token esterno, matrice su altri dispositivi/browser o richieste modificate. Nessuna promozione ISC-07."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-19T20:15:04Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50533766862/artifacts/17328327045"
+    "createdAt": "2026-12-19T20:31:49Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50535608381/artifacts/17329067300"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
