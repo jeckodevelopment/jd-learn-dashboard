@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-19T02:20:38.597304+00:00",
+  "generatedAt": "2026-12-19T02:32:19.999658+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "fa19b333e3f152009ba855954bdd8bd31dd1f25a",
+  "sourceCommit": "1288f65ed9ebe1ce8190c99731fad83a4c6f32c3",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.91,
@@ -165,29 +165,30 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 16,
-    "issuesOpen": 24,
+    "prOpen": 15,
+    "issuesOpen": 23,
     "p0": 0,
-    "p1": 8
+    "p1": 7
   },
   "prs": [
     {
-      "number": 2092,
-      "title": "Distingue i valori recuperati dai dati salvati del corso",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2092",
+      "number": 2096,
+      "title": "fix: chiarisce filtri ritirati ed edizioni nei corsi personali",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2096",
       "status": "open",
       "draft": true,
-      "updated": "2026-12-19T02:20:24Z",
+      "updated": "2026-12-19T02:32:14Z",
       "mergedAt": null,
       "labels": [
-        "P1"
+        "bug",
+        "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "1bb1536598da1f25bfe28ee70e0fe750c48e755f",
+      "headSha": "0507e787a17ecbffc5cb2d71de12a75f850107a9",
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50423197657"
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50421954120"
       }
     },
     {
@@ -367,26 +368,6 @@
       }
     },
     {
-      "number": 2096,
-      "title": "fix: chiarisce filtri ritirati ed edizioni nei corsi personali",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2096",
-      "status": "open",
-      "draft": false,
-      "updated": "2026-12-19T00:58:33Z",
-      "mergedAt": null,
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "0507e787a17ecbffc5cb2d71de12a75f850107a9",
-      "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50421954120"
-      }
-    },
-    {
       "number": 2097,
       "title": "Rileggi il valore nativo dei campi Joomla nell’editor lezione",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/2097",
@@ -421,9 +402,9 @@
       "milestone": "1.0.0",
       "headSha": "25793bf70a96ffb4cb80b53fe32f38b9d7f84bab",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50421838884"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -482,6 +463,25 @@
         "status": "unknown",
         "conclusion": null,
         "url": null
+      }
+    },
+    {
+      "number": 2092,
+      "title": "Distingue i valori recuperati dai dati salvati del corso",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2092",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-19T02:31:57Z",
+      "mergedAt": "2026-12-19T02:31:55Z",
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "2a6747a377eaefc16ac5a6462bb35bc8dbf21ebe",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50431225874"
       }
     },
     {
@@ -2055,25 +2055,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1967,
-      "title": "Mostra una nuova anteprima dopo un conflitto di stato dell’iscrizione",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1967",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-18T03:57:09Z",
-      "mergedAt": "2026-12-18T03:57:06Z",
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "a5dbb0bf498358ab652f8e2457e6e83dde982b60",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -2171,18 +2152,6 @@
         "P1"
       ],
       "updated": "2026-12-18T19:27:04Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1999,
-      "title": "Editor corso: dopo un conflitto fra schede «Reload before saving» non mostra la revisione salvata",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1999",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-18T19:27:01Z",
       "milestone": "1.0.0"
     },
     {
@@ -26336,8 +26305,8 @@
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-19T02:19:59Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50429996765/artifacts/17285584084"
+    "createdAt": "2026-12-19T02:31:29Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50431225874/artifacts/17285854231"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
