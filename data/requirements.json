@@ -71,7 +71,7 @@
     "state": "Completata",
     "scope": "Misto",
     "manual": "Superata",
-    "prs": "86;143;183;202;272;284;530;919;925;931;1554;1587;1699;1759;2084;2091",
+    "prs": "86;143;183;202;272;284;530;919;925;931;1554;1587;1699;1759;2084;2091;2099",
     "todo": "Nessuno nel perimetro implementativo 1.0.0: checklist e blocchi locali dei quattro provider sono coperti da test automatici. La reale disponibilità di sottotitoli e lingue della singola sorgente remota richiede collaudo nel player e non viene certificata dalla checklist.",
     "tests": "required_lessons: #2020 — verificare che una lezione iniziale obbligatoria sia effettivamente fruibile al giorno 0, contando prerequisiti e modalità Sequential. Restano validi gli altri casi AC-86 già eseguiti. Riproduzione effettiva, tracce remote, telemetria e configurazioni streaming reali restano collaudi separati.",
     "criteria": "Preflight dei contenuti inclusi, dipendenze e risorse."
@@ -1699,7 +1699,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Superata",
-    "prs": "138;141;143;183;187;1138;1201;1476",
+    "prs": "138;141;143;183;187;1138;1201;1476;2099",
     "todo": "Nessuno per i sette criteri implementativi della baseline; il collaudo Joomla resta distinto.",
     "tests": "criterion_07: #2021 — il preflight e la pubblicazione devono rifiutare una lezione obbligatoria il cui rilascio relativo cade dopo il termine assoluto; la sola negazione all’iscrizione non basta. Restano validi gli altri casi di sequenza e denominatore già eseguiti.",
     "criteria": "Sequenza e rilascio delle lezioni.  In modalità sequenziale sommare il precedente obbligatorio ai prerequisiti dichiarati, anche per le lezioni facoltative; una facoltativa non crea blocchi automatici per le lezioni successive; alla creazione proporre la precedente attività obbligatoria come prerequisito. L'autore conferma la catena e il sistema impedisce cicli. In modalità libera sono comunque possibili prerequisiti espliciti, segnalati nella scheda. Una lezione futura obbligatoria resta nel denominatore del progresso e non permette completamenti anticipati. Scadenze di corso e lezioni non possono rendere irraggiungibile un requisito: validazione bloccante prima della pubblicazione"

@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-19T04:40:47.202693+00:00",
+  "generatedAt": "2026-12-19T04:51:44.140742+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "3feff747befd5262af0bce517844a8710e395d42",
+  "sourceCommit": "b01a20a9b1fd7d1402296d446d08531abb20f6cf",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.91,
@@ -165,10 +165,10 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 4,
-    "issuesOpen": 8,
+    "prOpen": 3,
+    "issuesOpen": 6,
     "p0": 0,
-    "p1": 4
+    "p1": 2
   },
   "prs": [
     {
@@ -212,25 +212,6 @@
       }
     },
     {
-      "number": 2099,
-      "title": "Blocca la pubblicazione con avvio sequenziale o finestra obbligatoria impossibili",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2099",
-      "status": "open",
-      "draft": false,
-      "updated": "2026-12-19T01:01:54Z",
-      "mergedAt": null,
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "112e50166772cce7eb28249f445307585f0284f9",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
       "number": 2102,
       "title": "Spiega quando un alias impedisce di ricollocare i riferimenti di categoria",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/2102",
@@ -247,6 +228,25 @@
         "status": "unknown",
         "conclusion": null,
         "url": null
+      }
+    },
+    {
+      "number": 2099,
+      "title": "Blocca la pubblicazione con avvio sequenziale o finestra obbligatoria impossibili",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2099",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-19T04:51:20Z",
+      "mergedAt": "2026-12-19T04:51:18Z",
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "9915e5b5b8a4a67d80645c8f0d826174b1cb78ce",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50444764595"
       }
     },
     {
@@ -556,9 +556,9 @@
       "milestone": "1.0.0",
       "headSha": "63618a34cd7a9d17ff0a6cb8f2425440a7c1ba47",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50426501953"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1818,26 +1818,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1982,
-      "title": "Registra l’accettazione AUT-01 e i ricollaudi editoriali",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1982",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-18T10:12:29Z",
-      "mergedAt": "2026-12-18T10:12:28Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "242316c5191bc31ba2d8872c1e6fa59cc7916903",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1863,30 +1843,6 @@
         "P2"
       ],
       "updated": "2026-12-18T19:26:16Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 2021,
-      "title": "Pubblicazione di un aggiornamento: una lezione richiesta chiusa prima dello sblocco passa il controllo e blocca le iscrizioni",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2021",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-18T19:26:15Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 2020,
-      "title": "Programma sequenziale: la pubblicazione accetta un corso senza tappe iniziali fruibili",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2020",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-18T19:26:15Z",
       "milestone": "1.0.0"
     },
     {
@@ -25908,8 +25864,8 @@
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-19T04:39:53Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50443608918/artifacts/17291762504"
+    "createdAt": "2026-12-19T04:49:41Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50444764595/artifacts/17292521777"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
