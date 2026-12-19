@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-19T21:26:49.022319+00:00",
+  "generatedAt": "2026-12-19T21:37:37.847815+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "27a70d18e0923e6fe9e486e894e19bad28e7c4d4",
+  "sourceCommit": "7b9a8c48770cab4cfae28c270c2313cd34735061",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.91,
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 15,
+    "issuesOpen": 16,
     "p0": 0,
     "p1": 5
   },
   "prs": [
+    {
+      "number": 2134,
+      "title": "docs(qa): registra manutenzione, durata e alternativa video interna",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2134",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-19T21:37:21Z",
+      "mergedAt": "2026-12-19T21:37:19Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "e6c0cdda122061c5936497b85e54139b11788a67",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50541914986"
+      }
+    },
     {
       "number": 2131,
       "title": "docs(qa): registra versioni di video e materiali e il ricollaudo logout",
@@ -406,9 +426,9 @@
       "milestone": "1.0.0",
       "headSha": "ec3a1bd7c6bd248b80ee0adaec11adc328e628a9",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50521758216"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1738,29 +1758,18 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 2019,
-      "title": "Registra collaudi su copertina, banca domande e anteprima",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2019",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-18T15:13:35Z",
-      "mergedAt": "2026-12-18T15:13:33Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "ffe5032bd7f9bfb43d3977edf58a10767a5d380d",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 2135,
+      "title": "Confronto versioni: una lezione video con alternativa risulta modificata in una copia identica",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2135",
+      "priority": "Non assegnata",
+      "labels": [],
+      "updated": "2026-12-19T21:33:33Z",
+      "milestone": null
+    },
     {
       "number": 2133,
       "title": "Editor video: modificare solo il titolo può sovrascrivere la durata manuale",
@@ -27400,13 +27409,106 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-19_SUZ_LAB_VERSIONING_AND_LOGOUT.md#cfg03-2110-logout-recheck",
         "evidence_note": "#2110: in Cassiopeia en-GB, proprietario con tre PDF propri. Logout nativo da My certificates con percorso SEF chiude la sessione e mostra successo, ma resta sulla vista protetta con HTTP 401 e COM_JLMS_LOGIN_REQUIRED letterale, senza link PDF o identità. Stesso account, dopo nuovo login normale, logout da My courses torna al catalogo pubblico con login e senza 401, quindi #1986 resta positivo. Non si generalizza all’italiano (status/chiave non rilevati). Nessun fix o nuova issue."
+      },
+      {
+        "id": "QA-SUZ-20261219-MAINTENANCE-ACK-503",
+        "requirement_ids": [
+          "UI-11",
+          "SCR-07"
+        ],
+        "title": "Conferma non ricevuta sotto manutenzione applicativa Joomla",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "1.0.1",
+          "artifact_url": null,
+          "pr": 2116,
+          "commit": "553d02783be78bf9f222384cdddabb910e321bf8"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-19_SUZ_LAB_MAINTENANCE_AND_ALTERNATIVE.md#maintenance-ack-503",
+        "evidence_note": "#2132: in aula V2 allo 0% il normale pulsante Mark lesson as completed è stato premuto una volta con Site Offline attivato temporaneamente da Atum. Risposta Joomla HTTP 503 «This site is down for maintenance.» senza conferma applicativa. Ripristinato subito Site Offline No e verificato il salvataggio. Riaperte la stessa aula e la riga admin: Active Completed 100%, pulsante assente, data 21:18:54 UTC, senza secondo clic. Distingue salvataggio dall’avvenuta consegna della conferma; non era disconnessione di rete e non copre quiz, video o tutto AC-52."
+      },
+      {
+        "id": "QA-SUZ-20261219-DOC06-VIDEO-CONDITIONAL-FORM",
+        "requirement_ids": [
+          "DOC-06"
+        ],
+        "title": "Aiuti condizionali di Video, Testo e Audio senza salvare",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "1.0.1",
+          "artifact_url": null,
+          "pr": 2116,
+          "commit": "553d02783be78bf9f222384cdddabb910e321bf8"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-19_SUZ_LAB_MAINTENANCE_AND_ALTERNATIVE.md#doc06-video-conditional-form",
+        "evidence_note": "In V3 bozza, riferimento video pubblico già presente, soglia 80% e fallback manuale 1.341 s non ancora salvato: passando Video→Text→Audio lesson→Video, URL, durata, trascrizione e aiuti video spariscono in Text/Audio; la trascrizione audio col proprio aiuto appare solo in Audio. Due pulsanti del calendario e Days after enrollment starts restano; tornando a Video si ritrovano 1.341 s, riferimento e campi. Nessun salvataggio in questa sottoprova."
+      },
+      {
+        "id": "QA-SUZ-20261219-VIDEO-MANUAL-DURATION-DRIFT",
+        "requirement_ids": [
+          "VID-08",
+          "PRO-05"
+        ],
+        "title": "Riapertura cambia modalità e salvataggio del titolo cambia durata",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "1.0.1",
+          "artifact_url": null,
+          "pr": 2116,
+          "commit": "553d02783be78bf9f222384cdddabb910e321bf8"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-19_SUZ_LAB_MAINTENANCE_AND_ALTERNATIVE.md#video-manual-duration-drift",
+        "evidence_note": "#2133: V3 bozza, SDK YouTube e Show player temporanei. Salvato Manual fallback 1.341 s; dopo riapertura il valore sottostante è 1.341 ma il selettore mostra Detect automatically. L’editor ottiene metadata 1.344 s (non playback). Modificando solo il titolo e salvando, riferimento e soglia 80% intatti ma durata salvata diventa 1.344. V2 pubblicata non toccata da questa sottoprova; non si attribuisce a quei campi la mancata riproduzione. Ripristinati SDK No, adapter YouTube/Vimeo Disabled e policy Blocked."
+      },
+      {
+        "id": "QA-SUZ-20261219-SCR08-INTERNAL-ALTERNATIVE",
+        "requirement_ids": [
+          "SCR-08",
+          "PRO-05"
+        ],
+        "title": "Alternativa interna, nessun credito video implicito, completamento reale",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "1.0.1",
+          "artifact_url": null,
+          "pr": 2116,
+          "commit": "553d02783be78bf9f222384cdddabb910e321bf8"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-19_SUZ_LAB_MAINTENANCE_AND_ALTERNATIVE.md#scr08-internal-alternative",
+        "evidence_note": "V3 con due lezioni richieste: video Vimeo con 80% e fallback manuale 5 s; alternativa collegata alla lezione Text interna, senza prerequisito o credito automatico. Preview: una aggiunta e una modifica, due V1 e tre V2 conservano edizione. Pubblicazione clone e nuova iscrizione V3. Con policy Blocked il discente allo 0% vede il link interno/avviso, nessun Mark del video, nessun iframe né URL remoto Vimeo/YouTube nel DOM (non traccia rete). Aprire il testo lascia 0%; completare soltanto la lettura porta al 50%, video non completato anche dopo riapertura. Riabilitando temporaneamente Vimeo, stesso account riprende a 50%; fine effettiva del video a 4,970666 s → 100% e due Completed, anche al reload, con registro V3 100% e V2 storiche invariate. Ripristinati Blocked e Vimeo Disabled/SDK No; 100% e zero iframe. Non CMP reale, altri provider o tutto AC-30."
+      },
+      {
+        "id": "QA-SUZ-20261219-VID08-PROVIDER-CONTROL",
+        "requirement_ids": [
+          "VID-08"
+        ],
+        "title": "Controllo supplementare campione pubblico e nuova iscrizione senza storico",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "1.0.1",
+          "artifact_url": null,
+          "pr": 2116,
+          "commit": "553d02783be78bf9f222384cdddabb910e321bf8"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-19_SUZ_LAB_MAINTENANCE_AND_ALTERNATIVE.md#vid08-provider-control",
+        "evidence_note": "Nel controllo con Watch on YouTube, anche il player nativo del provider resta 0:00, readyState=0, durata 1.344 s; riproduzione non confermata, nessuna causa specifica attribuita a JD Learn. Un Registered indipendente senza storico, iscritto direttamente alla V2 mediante UI nativa, appare Active, Not started 0% e senza orari di attività; le quattro righe storiche o migrate non cambiano. Il controllo riguarda assegnazione e confronto, non successo della riproduzione. Ripristinati entrambe le integrazioni Disabled/SDK No e policy Blocked."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-19T21:25:15Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50540759264/artifacts/17330738715"
+    "createdAt": "2026-12-19T21:36:20Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50541914986/artifacts/17331338925"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
