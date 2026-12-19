@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-19T19:43:43.131454+00:00",
+  "generatedAt": "2026-12-19T19:58:34.903335+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "df60aec1e27fd107cd23829fb5831beb01ec28c9",
+  "sourceCommit": "b4332d28b34424725cdc97b736b24ea1ffd91fec",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.91,
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 10,
+    "issuesOpen": 11,
     "p0": 0,
     "p1": 5
   },
   "prs": [
+    {
+      "number": 2122,
+      "title": "docs(qa): registra i percorsi per ruolo sulla candidata locale",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2122",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-19T19:58:18Z",
+      "mergedAt": "2026-12-19T19:58:16Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "4ade92cc1ce6870ba7495f9e217e59ae76addb5d",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50532000192"
+      }
+    },
     {
       "number": 2120,
       "title": "docs(qa): collega i collaudi Joomla alla candidata locale 1.0.0",
@@ -385,9 +405,9 @@
       "milestone": "1.0.0",
       "headSha": "51f54cc91ad4bcac7fd4c82066601876fb5285b6",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50447932387"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1738,29 +1758,21 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 2009,
-      "title": "Registra collaudi su blocco account e recupero PDF",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2009",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-18T13:50:40Z",
-      "mergedAt": "2026-12-18T13:50:38Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "4459aac8d0a0b4c2b64cf00664d245648d87b82f",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 2123,
+      "title": "La selezione file standard di una lezione Audio non propone MP3 o OGG",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2123",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-19T19:58:07Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 2121,
       "title": "DOC-03/D2: guida docente punta a una scheda Teachers inesistente e il riepilogo ACL descrive l’approvazione come futura",
@@ -26696,13 +26708,122 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-19_SUZ_LOCAL_CANDIDATE.md#descrizioni-della-candidata-installata",
         "evidence_note": "Descrizione componente/installer ancora di sviluppo e descrizione libreria non tradotta. Issue #2119; non invalidata l'installazione delle 13 voci."
+      },
+      {
+        "id": "QA-SUZ-20261219-DOC03-S1",
+        "requirement_ids": [
+          "DOC-03"
+        ],
+        "title": "S1 richiesta con approvazione, ripresa e rifiuto",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "1.0.0",
+          "artifact_url": null,
+          "pr": 2116,
+          "commit": "553d02783be78bf9f222384cdddabb910e321bf8"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-19_SUZ_LOCAL_ROLE_SCENARIOS.md#s1-approvazione-ripresa-e-rifiuto",
+        "evidence_note": "Anteprima guest, richiesta, una iscrizione approvata, Resume e completamento. Altro discente rifiutato, prova da scheda stale senza 409 o doppia iscrizione, messaggio IT verificato."
+      },
+      {
+        "id": "QA-SUZ-20261219-DOC03-D1",
+        "requirement_ids": [
+          "DOC-03"
+        ],
+        "title": "D1 docente collegato con Edit Own",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "1.0.0",
+          "artifact_url": null,
+          "pr": 2116,
+          "commit": "553d02783be78bf9f222384cdddabb910e321bf8"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-19_SUZ_LOCAL_ROLE_SCENARIOS.md#d1-modifica-del-proprio-profilo-docente",
+        "evidence_note": "La sola associazione non dà Edit profile; grant minimo Edit Own consente di salvare la biografia senza mutare campo protetto, stato o identità. Non proprietario senza CTA."
+      },
+      {
+        "id": "QA-SUZ-20261219-DOC03-D2",
+        "requirement_ids": [
+          "DOC-03"
+        ],
+        "title": "D2 redazione Manager e separazione delle versioni",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "1.0.0",
+          "artifact_url": null,
+          "pr": 2116,
+          "commit": "553d02783be78bf9f222384cdddabb910e321bf8"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-19_SUZ_LOCAL_ROLE_SCENARIOS.md#d2-corso-redatto-dal-manager-e-due-versioni",
+        "evidence_note": "Manager ha pubblicato V1 e V2 dal normale flusso. Il primo discente resta V1 e il secondo entra in V2; entrambi Registered. Non verificata esclusività della categoria."
+      },
+      {
+        "id": "QA-SUZ-20261219-DOC03-S2",
+        "requirement_ids": [
+          "DOC-03"
+        ],
+        "title": "S2 completamento V3 e attestato isolato per proprietario",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "1.0.0",
+          "artifact_url": null,
+          "pr": 2116,
+          "commit": "553d02783be78bf9f222384cdddabb910e321bf8"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-19_SUZ_LOCAL_ROLE_SCENARIOS.md#s2-attestato-della-v3-e-confronto-fra-due-discenti",
+        "evidence_note": "Nuovo discente V3 100%, PDF identico su due download SHA-256 f7edabdea883cda86d9177f2ef134cad26ebb9ab97618452fa7f88dff2cf4f48; l’altro discente vede solo il proprio storico."
+      },
+      {
+        "id": "QA-SUZ-20261219-TIMED-ALLOWANCE-SCHEDULER",
+        "requirement_ids": [
+          "CORE-19",
+          "UI-11"
+        ],
+        "title": "Scadenza tramite Scheduler dopo revoca della maggiorazione",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "1.0.0",
+          "artifact_url": null,
+          "pr": 2116,
+          "commit": "553d02783be78bf9f222384cdddabb910e321bf8"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-19_SUZ_LOCAL_ROLE_SCENARIOS.md#scadenza-programmata-dopo-modifica-della-maggiorazione",
+        "evidence_note": "Terzo tentativo mantiene risposta e 120 s dopo revoca; Scheduler Completed/exit 0 dopo la scadenza mentre il discente è disconnesso, backend Expired 1/1 e due precedenti invariati."
+      },
+      {
+        "id": "QA-SUZ-20261219-DOC03-GUIDE-DRIFT",
+        "requirement_ids": [
+          "DOC-03"
+        ],
+        "title": "Divergenze tra guide e UI della candidata",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "1.0.0",
+          "artifact_url": null,
+          "pr": 2116,
+          "commit": "553d02783be78bf9f222384cdddabb910e321bf8"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-19_SUZ_LOCAL_ROLE_SCENARIOS.md#riscontro-sulle-guide-e-limiti-di-doc-03",
+        "evidence_note": "Teachers è nel tab Course, Request with approval è disponibile oggi. Issue #2121, nessuna correzione; collaudo con utenti indipendenti e mobile/tecnologia assistiva non dimostrato."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-19T19:40:50Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50530430979/artifacts/17327250987"
+    "createdAt": "2026-12-19T19:56:29Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50532000192/artifacts/17327552870"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
