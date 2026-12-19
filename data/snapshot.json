@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-19T01:29:37.803968+00:00",
+  "generatedAt": "2026-12-19T01:47:52.626086+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "c8fffb5a71cd070a2d43c90f1247b128c36685df",
+  "sourceCommit": "20deed57cf3baf41183a296ff22b49e0eb6b5a8a",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.91,
@@ -168,9 +168,28 @@
     "prOpen": 19,
     "issuesOpen": 30,
     "p0": 0,
-    "p1": 12
+    "p1": 13
   },
   "prs": [
+    {
+      "number": 2104,
+      "title": "fix: chiarisce il messaggio sulle ore locali ambigue nel calendario",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2104",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-19T01:46:24Z",
+      "mergedAt": null,
+      "labels": [
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "88029f2c86ca572be92485ad044cb29ce9829445",
+      "ci": {
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50427396402"
+      }
+    },
     {
       "number": 2103,
       "title": "fix: nomi leggibili dei plugin video nel registro Joomla",
@@ -426,26 +445,6 @@
       }
     },
     {
-      "number": 2086,
-      "title": "Preserva le modifiche della lezione tornando al corso",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2086",
-      "status": "open",
-      "draft": false,
-      "updated": "2026-12-19T00:57:32Z",
-      "mergedAt": null,
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "ada33d1c859597655a7519af823a9bc00a7d9917",
-      "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50421841080"
-      }
-    },
-    {
       "number": 2095,
       "title": "Rendi accessibile la textarea della trascrizione dopo Toggle Editor",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/2095",
@@ -479,9 +478,9 @@
       "milestone": "1.0.0",
       "headSha": "1acb6ae26944ec0eef68e1d0cb0b9770a2e26548",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50421732963"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -540,6 +539,26 @@
         "status": "unknown",
         "conclusion": null,
         "url": null
+      }
+    },
+    {
+      "number": 2086,
+      "title": "Preserva le modifiche della lezione tornando al corso",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2086",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-19T01:47:32Z",
+      "mergedAt": "2026-12-19T01:47:30Z",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "63618a34cd7a9d17ff0a6cb8f2425440a7c1ba47",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50426501953"
       }
     },
     {
@@ -2113,29 +2132,21 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1962,
-      "title": "Protegge le modifiche nel programma e chiarisce il titolo della lezione",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1962",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-18T02:59:44Z",
-      "mergedAt": "2026-12-18T02:59:41Z",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "d26bc48d5d6c560c00c6840a1759a20c2311be9e",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1987,
+      "title": "Calendario: l’avviso sul cambio dell’ora rimanda a UTC, ma il selettore non offre UTC",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1987",
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-19T01:37:38Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 2046,
       "title": "Elenco percorsi: lucchetto anche con cambio di stato consentito nella categoria delegata",
@@ -2296,18 +2307,6 @@
       "number": 2029,
       "title": "Materiali: dopo aver reso obbligatoria la scansione, un file non scansionato appare «Ready» e offre un download che fallisce",
       "url": "https://github.com/jeckodevelopment/jd_learn/issues/2029",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-18T19:26:17Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 2027,
-      "title": "Programma: «Back to course» scarta senza avviso le modifiche della lezione",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2027",
       "priority": "P2",
       "labels": [
         "bug",
@@ -26467,8 +26466,8 @@
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-19T01:28:13Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50424427185/artifacts/17283611350"
+    "createdAt": "2026-12-19T01:44:57Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50426501953/artifacts/17284238547"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
