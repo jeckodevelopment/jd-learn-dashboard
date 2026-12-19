@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-19T16:54:52.786025+00:00",
+  "generatedAt": "2026-12-19T17:11:29.660936+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "576d246c55878ddbcd3421e21a06bf994528dce1",
+  "sourceCommit": "e1367d41ef57caffa9ab54044b5526e5c6530bdf",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.91,
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 5,
+    "issuesOpen": 6,
     "p0": 0,
     "p1": 3
   },
   "prs": [
+    {
+      "number": 2111,
+      "title": "docs(qa): consolida recupero PDF, Vimeo e materiali versionati",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2111",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-19T17:11:09Z",
+      "mergedAt": "2026-12-19T17:11:07Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "ee3bed750dab1f29c1d63241d4321162dc110ae3",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50514644077"
+      }
+    },
     {
       "number": 2109,
       "title": "docs(qa): registra collaudi Joomla su attestati, categorie e campi docente",
@@ -462,9 +482,9 @@
       "milestone": "1.0.0",
       "headSha": "c4111f3f1f57556ccaf229ebbbde72739ffa67f6",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50435445664"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1738,29 +1758,18 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 1997,
-      "title": "Registra collaudi su riordino e autore delegato",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/1997",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-18T11:55:29Z",
-      "mergedAt": "2026-12-18T11:55:26Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "9afd29ce81ab199de2be14a08464845a529bc62f",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 2110,
+      "title": "I miei attestati: il logout nativo torna alla vista protetta con 401 e chiave lingua",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2110",
+      "priority": "Non assegnata",
+      "labels": [],
+      "updated": "2026-12-19T17:03:05Z",
+      "milestone": null
+    },
     {
       "number": 2108,
       "title": "Teacher custom field label remains visible with Label set to Hide",
@@ -26021,13 +26030,107 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-19_BQN_DEPENDENCIES.md#doc-06-descrizioni-nei-form-del-corso-in-inglese",
         "evidence_note": "Verificate nel backend inglese 32 descrizioni native associate in cinque schede: Course 7, Access and publication 7, Certificates 1, Email notifications 15, Options 2. Sono distinte finestre, unità e limiti e sono indicate le condizioni di override. Nessun invio; altri form, lingue e lettore di schermo non collaudati."
+      },
+      {
+        "id": "QA-07469-BQN-PERF08-PDF-BATCH",
+        "requirement_ids": [
+          "PERF-08"
+        ],
+        "title": "Recupero di due PDF in due esecuzioni del task Joomla",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50447932387/artifacts/17293922123",
+          "pr": 2102,
+          "commit": "51f54cc91ad4bcac7fd4c82066601876fb5285b6"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-19_BQN_BATCH_AND_VERSIONING.md#recupero-pdf-a-lotti",
+        "evidence_note": "Con limite 1 il job nativo passa 0/2→1/2→2/2; il secondo PDF confrontato prima/dopo è byte-identico. Nessuna prova di cron, retry o lock di sessione."
+      },
+      {
+        "id": "QA-07469-BQN-VIMEO-EDITORIAL-POLICY",
+        "requirement_ids": [
+          "SCR-08",
+          "PVD-05",
+          "VID-06",
+          "PVD-02"
+        ],
+        "title": "Riproduzione Vimeo editoriale e configurazioni di blocco",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50447932387/artifacts/17293922123",
+          "pr": 2102,
+          "commit": "51f54cc91ad4bcac7fd4c82066601876fb5285b6"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-19_BQN_BATCH_AND_VERSIONING.md#vimeo-in-anteprima-editoriale",
+        "evidence_note": "Blocked, consenso non integrato e SDK disattivato non montano iframe; con SDK ufficiale attivo il player in anteprima esegue Play→Pause→Replay. Nessun credito né prova di CMP o aula discente."
+      },
+      {
+        "id": "QA-07469-BQN-DOC06-BILINGUAL-FIELD-HELP",
+        "requirement_ids": [
+          "DOC-06"
+        ],
+        "title": "Aiuti Joomla IT/EN per corso e form editoriali",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50447932387/artifacts/17293922123",
+          "pr": 2102,
+          "commit": "51f54cc91ad4bcac7fd4c82066601876fb5285b6"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-19_BQN_BATCH_AND_VERSIONING.md#aiuti-nativi-in-italiano-e-inglese",
+        "evidence_note": "32 descrizioni per lingua in cinque pannelli corso, più campioni docente, percorso, domanda e quiz; Enter su Add e riferimenti aria-describedby verificati nelle due righe inglesi. Nessun lettore di schermo o copertura completa di schermate e ruoli."
+      },
+      {
+        "id": "QA-07469-BQN-CFG03-MYCERTIFICATES-LOGOUT",
+        "requirement_ids": [
+          "CFG-03"
+        ],
+        "title": "Logout nativo da My certificates con confronto My courses",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50447932387/artifacts/17293922123",
+          "pr": 2102,
+          "commit": "51f54cc91ad4bcac7fd4c82066601876fb5285b6"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-19_BQN_BATCH_AND_VERSIONING.md#logout-da-my-certificates",
+        "evidence_note": "Da My certificates il logout termina la sessione ma ritorna alla schermata protetta con 401 e chiave non tradotta; due riproduzioni. My courses torna correttamente al catalogo nella stessa build. Nessun bypass o accesso al PDF. Issue #2110."
+      },
+      {
+        "id": "QA-07469-BQN-MAT02-V2-V3-MATERIAL-SNAPSHOT",
+        "requirement_ids": [
+          "MAT-02",
+          "AUT-04"
+        ],
+        "title": "Sostituzione materiale V3 con persistenza della consegna V2",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-19",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50447932387/artifacts/17293922123",
+          "pr": 2102,
+          "commit": "51f54cc91ad4bcac7fd4c82066601876fb5285b6"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-19_BQN_BATCH_AND_VERSIONING.md#sostituzione-di-un-materiale-tra-due-versioni",
+        "evidence_note": "V2 conserva lo stesso link e il file A di 49 B, V3 con distinto discente consegna solo B di 73 B; confronto binario e SHA nel verbale. Nessuna migrazione, prova scanner o altra topologia di storage."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-19T16:53:17Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50512844646/artifacts/17319713943"
+    "createdAt": "2026-12-19T17:10:02Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50514644077/artifacts/17320129492"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
