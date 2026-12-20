@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-20T21:06:21.768572+00:00",
+  "generatedAt": "2026-12-20T21:32:01.570231+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "ae9dd58743c31bc661557e49070f16147c0ba283",
+  "sourceCommit": "22f5011d7ca7bc5e1ed524c312907753795748d6",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 83.33,
   "manualAcceptance": {
     "requirements_with_recorded_result": 195,
     "requirements_not_run": 39,
-    "requirements_partial": 63,
-    "requirements_passed": 132,
+    "requirements_partial": 62,
+    "requirements_passed": 133,
     "requirements_failed": 0,
     "coverage_percent": 83.33,
-    "fully_accepted_percent": 56.41
+    "fully_accepted_percent": 56.84
   },
   "macroareas": [
     {
@@ -27,7 +27,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 100.0,
-      "manual_fully_accepted_percent": 88.37,
+      "manual_fully_accepted_percent": 90.7,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -165,30 +165,30 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 1,
-    "issuesOpen": 6,
+    "prOpen": 0,
+    "issuesOpen": 7,
     "p0": 0,
-    "p1": 5
+    "p1": 6
   },
   "prs": [
     {
       "number": 2181,
       "title": "docs(qa): accetta SCR-07 per il recupero dei salvataggi",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/2181",
-      "status": "open",
+      "status": "merged",
       "draft": false,
-      "updated": "2026-12-20T21:06:03Z",
-      "mergedAt": null,
+      "updated": "2026-12-20T21:31:36Z",
+      "mergedAt": "2026-12-20T21:31:35Z",
       "labels": [
         "documentation",
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "faa179597ee2314ea58bbcbb840bf8df8bdae742",
+      "headSha": "e461a3e2cc4fb40485d283ef3792cbc5c66ed35b",
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50678774678"
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50681555737"
       }
     },
     {
@@ -322,9 +322,9 @@
       "milestone": "1.0.0",
       "headSha": "983ccefce185488edf211b63a167c4b87c6f51d1",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50663540817"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1744,29 +1744,21 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 2080,
-      "title": "Registra collaudi Joomla della banca domande e ordinamento ID",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2080",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-18T22:59:08Z",
-      "mergedAt": "2026-12-18T22:59:06Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "012622750974dd61411f981e461182ed10bf499b",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 2182,
+      "title": "HTML5: il primo salvataggio si interrompe entrando con «Enroll and start»",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2182",
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-20T21:20:47Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 2168,
       "title": "Manual enrollment: UI says no automatic notifications, but queues enrollment confirmation",
@@ -28092,13 +28084,31 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-20_CORE08_PRIVACY_ACCEPTANCE.md#esito-integrale-core-08",
         "evidence_note": "Su Joomla nativo 0.74.70-dev: sei classi IT/EN, anteprima in sola lettura con cinque finestre, export rifiutato se pendente e dieci domini sulla richiesta confermata; richiesta e consenso propri presenti, soggetto estraneo e segreto esclusi. Rimozione rifiutata con attestato conservato e se pendente, dissociazione idempotente senza alterare lo storico. Conferma email, risposte e ripristino già registrati in PRI-02."
+      },
+      {
+        "id": "QA-20261220-SCR07-SAVE-RECOVERY-FULL",
+        "requirement_ids": [
+          "SCR-07"
+        ],
+        "title": "SCR-07: risposte, progresso e recupero dopo la disconnessione",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-20",
+        "build": {
+          "version": "0.74.70-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50676777807/artifacts/17386811876",
+          "pr": 2176,
+          "commit": "261e728ba2abfc3913c791e36c86d2efd6ed1e3a"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-20_SCR07_SAVE_RECOVERY.md#esito-integrale-scr-07",
+        "evidence_note": "Quiz offline su Joomla, quattro tentativi stesso identificativo, avviso di uscita, retry con una sola revisione, conferma su seconda scheda e chiusura forzata senza salvataggio implicito. Niente storage browser. MP4 locale su due sessioni: cadenza predefinita misurata, sovrapposizione accreditata una volta, conflitto di ripresa segnalato, retry con identico corpo e ripresa server. Auto-save quiz raggruppa due modifiche, non riscrive dati immutati. Prove Vimeo complementari su dispositivi fisici. PERF-05 separato."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.70-dev",
-    "createdAt": "2026-12-20T21:03:44Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50678774678/artifacts/17387413751"
+    "createdAt": "2026-12-20T21:28:28Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50681555737/artifacts/17388078588"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
