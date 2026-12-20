@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-20T06:06:27.499200+00:00",
+  "generatedAt": "2026-12-20T11:56:28.243258+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "1574cf0ccf1c0776151dc348c94c65495771d8d2",
+  "sourceCommit": "4616ddc8afd83e15a5128e3e2cba45607365f5b6",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.91,
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 4,
+    "issuesOpen": 5,
     "p0": 0,
     "p1": 3
   },
   "prs": [
+    {
+      "number": 2165,
+      "title": "Record CORE-20 Joomla checks for delegated roles and filters",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2165",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-20T11:56:10Z",
+      "mergedAt": "2026-12-20T11:56:08Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "982e1fae2da2fb9328c471db4937560c7f2ef32a",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50621143649"
+      }
+    },
     {
       "number": 2163,
       "title": "Documenta il collaudo EDGE-14 su fixture di laboratorio",
@@ -358,9 +378,9 @@
       "milestone": "1.0.0",
       "headSha": "51f7fee99b2c22f49d81adc4b563e4c246d54196",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50570999937"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1728,29 +1748,18 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 2061,
-      "title": "Registra collaudi serali su scadenza allegati e titoli delle viste",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2061",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-18T20:20:55Z",
-      "mergedAt": "2026-12-18T20:20:53Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "b0e1bcf185dd05c299748480b55238eecd75bf5e",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 2164,
+      "title": "CORE-20: Clear in Banca domande azzera i risultati ma mantiene i filtri mostrati",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2164",
+      "priority": "Non assegnata",
+      "labels": [],
+      "updated": "2026-12-20T11:41:22Z",
+      "milestone": null
+    },
     {
       "number": 1763,
       "title": "Prima pubblicazione: corso di sola consultazione bloccato nonostante il preflight verde",
@@ -27836,13 +27845,49 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-20_AUT01_TOOLBAR_ACCEPTANCE.md#esito-integrale-aut-01",
         "evidence_note": "Riconcilia prova integrale precedente e ricollaudo #2105 su Joomla 6.2.2, Atum, build di prova 1.0.4. Clic con solo titolo modificato, Invio con solo corpo TinyMCE, annullamento preserva input, conferma apre regole e lascia la coppia persistita originaria; editor pulito senza dialogo. Torna al corso, Aggiungi modulo e Anteprima confermano con input modificato. Accettazione core AUT-01 soltanto. Su 1.0.5 anche dopo salvataggio respinto il testo recuperato resta con Annulla (mouse e Invio); salvataggio valido pulisce il recupero e Regole didattiche si apre senza dialogo."
+      },
+      {
+        "id": "QA-20261220-CORE20-DELEGATED",
+        "requirement_ids": [
+          "CORE-20"
+        ],
+        "title": "Liste e programma con ruolo limitato",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-20",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50578548114/artifacts/17347410208",
+          "pr": 2163,
+          "commit": "a2fac7e8e2d80409c2db10fd7dd3a272d06fe45d"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-20_CORE20_DELEGATED.md#qa-20261220-core20-delegated",
+        "evidence_note": "Su clone Joomla 6.2.2 Atum/Chromium, dati sintetici e Send Mail No. Amministratore: corsi, docenti e percorsi in ordine alfabetico, pagina 2 con solo Foxtrot su 6 elementi (per i percorsi limite applicato con Search). Operatore con accesso al componente e permessi funzionali, senza Create/Edit State/Delete/Configure: nelle quattro liste compare Search, ma non New, Options o Trash. Registro Alfa accessibile con campi ricerca, senza iscritti nel campione. Programma di Alfa: creati V1 Draft e un modulo; video con riferimento non supportato rifiutato, titolo e riferimento conservati, zero lezioni. Corretto a Text, salvata una lezione. Avviso esplicito di mancanza del permesso di pubblicare. Nessuna prova del roster popolato, assenza JS, viewport o operazioni dirette fuori UI."
+      },
+      {
+        "id": "QA-20261220-CORE20-QUESTION-CLEAR",
+        "requirement_ids": [
+          "CORE-20"
+        ],
+        "title": "Reset filtri in Banca domande",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-20",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50578548114/artifacts/17347410208",
+          "pr": 2163,
+          "commit": "a2fac7e8e2d80409c2db10fd7dd3a272d06fe45d"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-20_CORE20_DELEGATED.md#qa-20261220-core20-question-clear",
+        "evidence_note": "Ricerca Foxtrot e filtri Categoria/Unpublished mostrano solo la domanda attesa; il controllo ID conserva i filtri. Clear torna all’URL senza filtri e mostra le sei righe, ma testo Foxtrot, categoria e stato restano selezionati anche dopo reload; Foxtrot è anche il valore iniziale dell’input. Tracciato #2164. CORE-20 resta Parziale."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-20T04:09:18Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50578548114/artifacts/17347410208"
+    "createdAt": "2026-12-20T11:55:40Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50621143649/artifacts/17363658965"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
