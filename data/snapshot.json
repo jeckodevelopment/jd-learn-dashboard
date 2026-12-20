@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-20T17:53:39.513425+00:00",
+  "generatedAt": "2026-12-20T18:20:10.283081+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "75a8f4089d05329f16c0de51f6918e3e9a37ed12",
+  "sourceCommit": "5802fcb9b45163b1994da58b4a4a0a73e697891a",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 83.33,
   "manualAcceptance": {
     "requirements_with_recorded_result": 195,
     "requirements_not_run": 39,
-    "requirements_partial": 67,
-    "requirements_passed": 128,
+    "requirements_partial": 66,
+    "requirements_passed": 129,
     "requirements_failed": 0,
     "coverage_percent": 83.33,
-    "fully_accepted_percent": 54.7
+    "fully_accepted_percent": 55.13
   },
   "macroareas": [
     {
@@ -139,7 +139,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 52.94,
-      "manual_fully_accepted_percent": 27.45,
+      "manual_fully_accepted_percent": 29.41,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -171,6 +171,26 @@
     "p1": 5
   },
   "prs": [
+    {
+      "number": 2172,
+      "title": "docs(qa): accetta PRI-02 su Joomla Privacy",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2172",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-20T18:19:45Z",
+      "mergedAt": "2026-12-20T18:19:44Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "f5e95d72c17835c166e760236ea79bcd80ca3009",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50661517500"
+      }
+    },
     {
       "number": 2171,
       "title": "docs(qa): verbale parziale di recapito NOT-01",
@@ -440,9 +460,9 @@
       "milestone": "1.0.0",
       "headSha": "1bdcb5474b6b24145a233808be79d2bb248d6142",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50572552584"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1723,26 +1743,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "f06d047c9400994d187209f0ff7f7ab9c2992f9f",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2066,
-      "title": "docs(qa): registra installazione pulita e transizioni native",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2066",
-      "status": "closed",
-      "draft": false,
-      "updated": "2026-12-18T21:18:02Z",
-      "mergedAt": null,
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "0dca9c1ffbab73798cfaec6936801c4d3ff6ca50",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -28004,13 +28004,31 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-20_NOT01_OPERATIONAL_DELIVERY.md#collaudo-parziale-not-01",
         "evidence_note": "Conferma iscrizione precedente, sospensione e riattivazione, promemoria da edizione in scadenza senza duplicato, completamento da testo, ricezione richiesta, approvazione, rifiuto, completamento da quiz e attestato disponibile verificati in Roundcube. Il rifiuto non contiene il marcatore privato. Pianificazione lasciata disabilitata; nessuna prova SMTP negativa o di fallback di lingua. PDF di attestato scaricato con il discente autenticato."
+      },
+      {
+        "id": "QA-20261220-PRI02-EXPORT-RESTORE-FULL",
+        "requirement_ids": [
+          "PRI-02"
+        ],
+        "title": "PRI-02: esportazione Joomla Privacy e ripristino isolato",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-20",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50633110120/artifacts/17369365996",
+          "pr": 2166,
+          "commit": "0f96d9a9572369438bb675917d0b0476182b16ce"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-20_PRI02_EXPORT_RESTORE.md",
+        "evidence_note": "Su Joomla 6.2.2 la richiesta Export è stata creata da backend, confermata dal discente con il token ricevuto via email e scaricata come XML; verificati domini JD Learn e assenza dell’identità dell’altro account. Evidenza nativa precedente a due soggetti per export e rimozione. In laboratorio backup a freddo, ripristino isolato e riapplicazione della richiesta confermata hanno dissociato identità e risposta, senza alterare risultato, altro discente o attestato; ripetizione idempotente."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-20T17:33:46Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50656673298/artifacts/17378202918"
+    "createdAt": "2026-12-20T18:18:55Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50661517467/artifacts/17380637539"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
