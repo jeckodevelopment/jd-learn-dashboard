@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-20T13:56:13.790323+00:00",
+  "generatedAt": "2026-12-20T14:32:50.663713+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "1aa83845ca018a21d09138655fdde360eb72cc7c",
+  "sourceCommit": "d26ff9f6ba4da09a5cb32c8fcde9a3d9b37f4c23",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.91,
   "manualAcceptance": {
     "requirements_with_recorded_result": 194,
     "requirements_not_run": 40,
-    "requirements_partial": 69,
-    "requirements_passed": 125,
+    "requirements_partial": 68,
+    "requirements_passed": 126,
     "requirements_failed": 0,
     "coverage_percent": 82.91,
-    "fully_accepted_percent": 53.42
+    "fully_accepted_percent": 53.85
   },
   "macroareas": [
     {
@@ -123,7 +123,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 94.74,
-      "manual_fully_accepted_percent": 50.0,
+      "manual_fully_accepted_percent": 52.63,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -171,6 +171,26 @@
     "p1": 3
   },
   "prs": [
+    {
+      "number": 2167,
+      "title": "docs(qa): accettazione CORE-06 sul collaudo IT/EN",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2167",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-20T14:32:35Z",
+      "mergedAt": "2026-12-20T14:32:32Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "ed3a441d1c80de6672129194ec41d3d74acf3958",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50636836565"
+      }
+    },
     {
       "number": 2166,
       "title": "docs(qa): collaudo CORE-20 di programma, filtri e cestino corsi",
@@ -1723,26 +1743,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "ebb282904e084b68f230e3caebf744e7f7615ce8",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2063,
-      "title": "Registra collaudi serali su quiz a scelta multipla e preassegnazione",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2063",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-18T20:40:42Z",
-      "mergedAt": "2026-12-18T20:40:39Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "9959ad8e219bfe85a3a51a7c59d23c82f804a96e",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -27917,13 +27917,31 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-20_CORE20_DELEGATED.md#qa-20261220-core20-courses-trash-restore",
         "evidence_note": "Amministratore, Atum/Chromium: Foxtrot + Unpublished produce una riga; Clear via Invio ripristina le sei righe e azzera testo e stato, diversamente dalla Banca domande (#2164). Con Space selezionate le sole bozze Echo e Foxtrot (ID 5 e 6), quindi Trash via Invio. Il filtro Trashed mostra le due bozze; Restore su entrambe le rimuove dal cestino e restituisce gli stessi ID alla lista ordinaria con stato Unpublished. Nessuna eliminazione definitiva o pubblicazione."
+      },
+      {
+        "id": "QA-20261220-CORE06-LOCALIZATION-FULL",
+        "requirement_ids": [
+          "CORE-06"
+        ],
+        "title": "CORE-06: localizzazione Joomla 1.0.0 IT/EN, accettazione cumulativa",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-20",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50578548114/artifacts/17347410208",
+          "pr": 2163,
+          "commit": "a2fac7e8e2d80409c2db10fd7dd3a272d06fe45d"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-20_CORE06_LOCALIZATION_ACCEPTANCE.md#esito-integrale-core-06",
+        "evidence_note": "Riconcilia AC-20/62: quattro override Joomla Site/Administrator IT/EN e fallback dopo upgrade, frontend e associazioni native, conservazione dei modelli email personalizzati, lingua del PDF congelata e storico invariato. Oggi verificati tredici stati di vista/forma in ciascuna lingua e errore video localizzato senza nuova lezione; #2119 corretto e ricollaudato separatamente. Nessun recapito SMTP, che appartiene a CORE-18."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-20T13:53:24Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50633110120/artifacts/17369365996"
+    "createdAt": "2026-12-20T14:30:16Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50636836565/artifacts/17370812291"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
