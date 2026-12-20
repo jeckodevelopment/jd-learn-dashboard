@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-20T12:00:25.835146+00:00",
+  "generatedAt": "2026-12-20T13:56:13.790323+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "4616ddc8afd83e15a5128e3e2cba45607365f5b6",
+  "sourceCommit": "1aa83845ca018a21d09138655fdde360eb72cc7c",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.91,
@@ -171,6 +171,26 @@
     "p1": 3
   },
   "prs": [
+    {
+      "number": 2166,
+      "title": "docs(qa): collaudo CORE-20 di programma, filtri e cestino corsi",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2166",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-20T13:55:55Z",
+      "mergedAt": "2026-12-20T13:55:52Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "0f96d9a9572369438bb675917d0b0476182b16ce",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50633110120"
+      }
+    },
     {
       "number": 2165,
       "title": "Record CORE-20 Joomla checks for delegated roles and filters",
@@ -1723,26 +1743,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "9959ad8e219bfe85a3a51a7c59d23c82f804a96e",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2062,
-      "title": "Registra collaudi serali su area personale e reinstallazione popolata",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2062",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-18T20:31:15Z",
-      "mergedAt": "2026-12-18T20:31:13Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "f4c79bc90cb64691111b5bdf8682bb69c99be44b",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -27881,13 +27881,49 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-20_CORE20_DELEGATED.md#qa-20261220-core20-question-clear",
         "evidence_note": "Ricerca Foxtrot e filtri Categoria/Unpublished mostrano solo la domanda attesa; il controllo ID conserva i filtri. Clear torna all’URL senza filtri e mostra le sei righe, ma testo Foxtrot, categoria e stato restano selezionati anche dopo reload; Foxtrot è anche il valore iniziale dell’input. Tracciato #2164. CORE-20 resta Parziale."
+      },
+      {
+        "id": "QA-20261220-CORE20-ADMIN-KEYBOARD",
+        "requirement_ids": [
+          "CORE-20"
+        ],
+        "title": "Programma e salvataggio da tastiera",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-20",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50578548114/artifacts/17347410208",
+          "pr": 2163,
+          "commit": "a2fac7e8e2d80409c2db10fd7dd3a272d06fe45d"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-20_CORE20_DELEGATED.md#qa-20261220-core20-admin-keyboard",
+        "evidence_note": "Amministratore, Atum/Chromium, 1348 px: Space chiude il modulo, Invio lo riapre e il focus resta sul controllo. Invio apre la lezione in un solo editor, senza overflow orizzontale. Save and open curriculum salva il titolo prima di tornare al programma; versione e lezione persistono. Un riferimento video non supportato è respinto con valori conservati; nessuna lezione aggiunta. Da Actions, Tab/Invio aprono Duplicate lesson e si conferma la copia; Move up sposta la copia prima dell’originale."
+      },
+      {
+        "id": "QA-20261220-CORE20-COURSES-TRASH-RESTORE",
+        "requirement_ids": [
+          "CORE-20"
+        ],
+        "title": "Reset filtri in Corsi e ripristino multiplo",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-20",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50578548114/artifacts/17347410208",
+          "pr": 2163,
+          "commit": "a2fac7e8e2d80409c2db10fd7dd3a272d06fe45d"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-20_CORE20_DELEGATED.md#qa-20261220-core20-courses-trash-restore",
+        "evidence_note": "Amministratore, Atum/Chromium: Foxtrot + Unpublished produce una riga; Clear via Invio ripristina le sei righe e azzera testo e stato, diversamente dalla Banca domande (#2164). Con Space selezionate le sole bozze Echo e Foxtrot (ID 5 e 6), quindi Trash via Invio. Il filtro Trashed mostra le due bozze; Restore su entrambe le rimuove dal cestino e restituisce gli stessi ID alla lista ordinaria con stato Unpublished. Nessuna eliminazione definitiva o pubblicazione."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-20T11:55:40Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50621143649/artifacts/17363658965"
+    "createdAt": "2026-12-20T13:53:24Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50633110120/artifacts/17369365996"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
