@@ -1822,7 +1822,7 @@
     "manual": "Parziale",
     "prs": "110;1267",
     "todo": "Nessuno nel perimetro core approvato.",
-    "tests": "Sul clone categoria in uso non eliminabile via Joomla, ripubblicata con tre corsi; assenza reale non riprodotta. Restano scenario di categoria già assente, aula con provider e cancellazione di modello attestato referenziato. Upgrade nativi preservano custom mail, ACL, override e identificativi/PDF storico, come da QA-20261220-EDGE14-NATIVE-UPGRADES.",
+    "tests": "Sul clone categoria in uso non eliminabile via Joomla; cestinata nasconde il corso e blocca l’aula (404), ripubblicata ripristina lo stesso accesso. Vimeo disabilitato senza player o credito implicito; progresso preesistente conservato. Restano categoria già fisicamente assente con diagnostica e cancellazione di modello attestato referenziato. Upgrade nativi preservano custom mail, ACL, override e identificativi/PDF storico.",
     "criteria": "Rimozione delle configurazioni.  Livello Joomla eliminato o categoria mancante: nessun fallback a Public; corso non fruibile con avviso amministrativo. Provider disabilitato non cancella i video né consente completamenti manuali impliciti. Modello attestato usato non eliminabile senza conservare gli snapshot già emessi. Un aggiornamento del pacchetto conserva template email personalizzati, permessi, file di override e identificatori dei documenti"
   },
   {

@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-20T00:27:16.228278+00:00",
+  "generatedAt": "2026-12-20T00:46:28.805480+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "85dc1697aa9b6935f93dd0e8bfb00108aeffa3a6",
+  "sourceCommit": "b331e46e5bb394ef87c5cdc52c050f7cc3fa2263",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.91,
@@ -171,6 +171,26 @@
     "p1": 11
   },
   "prs": [
+    {
+      "number": 2149,
+      "title": "docs(qa): collauda in aula provider e categoria EDGE-14",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2149",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-20T00:46:12Z",
+      "mergedAt": "2026-12-20T00:46:09Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "22b507a1dc019508a2c721890c191b8a8ff05d17",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50560319508"
+      }
+    },
     {
       "number": 2148,
       "title": "docs(qa): registra gli upgrade nativi EDGE-14",
@@ -426,9 +446,9 @@
       "milestone": "1.0.0",
       "headSha": "4128c3fbfa415558db2fe9dffb0435507790ee21",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50536888207"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1733,26 +1753,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "7ce0e7b787e8dbcb1145f0bdcd484dc5c251a560",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2037,
-      "title": "docs(qa): registra audio, attestato PDF e quiz ponderato",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2037",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-18T17:41:30Z",
-      "mergedAt": "2026-12-18T17:41:27Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "a41c86e94653a237d2917dccb98f30f362b39b10",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -27995,13 +27995,31 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-20_EDGE14_NATIVE_UPGRADES.md#verifiche-native",
         "evidence_note": "Su due cloni Joomla 6.2.2: 0.74.69-dev→1.0.0 conserva oggetto mail, ACL e override identico; 1.0.1→1.0.2 solo di prova conserva ID, codice e PDF byte-identico; il Delete standard non rimuove la categoria ID 9 con tre dipendenze, ripubblicata. Nessuna categoria assente o rimozione diretta di modello referenziato."
+      },
+      {
+        "id": "QA-20261220-EDGE14-VIMEO-AND-TRASHED-CATEGORY",
+        "requirement_ids": [
+          "EDGE-14"
+        ],
+        "title": "Disabilitazione reversibile di Vimeo e categoria cestinata",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-20",
+        "build": {
+          "version": "1.0.2",
+          "artifact_url": null,
+          "pr": null,
+          "commit": "c7a3b9baea64daf2f7eb56bf9b38a6229ef82eaa"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-20_EDGE14_NATIVE_UPGRADES.md#aula-e-catalogo-provider-e-categoria",
+        "evidence_note": "Nuovo discente sintetico su Joomla 6.2.2: iframe Vimeo 1→0→1, 0% e nessuna azione manuale durante l’indisponibilità, iscrizione storica invariata al 100%; con categoria cestinata catalogo senza corso e aula 404, dopo ripubblicazione riapre a 0% senza nuova iscrizione. Impostazioni ripristinate. Nessuna prova di categoria fisicamente assente o modello referenziato."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-20T00:24:25Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50558428749/artifacts/17338197563"
+    "createdAt": "2026-12-20T00:43:53Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50560319508/artifacts/17338832644"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
