@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-20T00:00:22.742958+00:00",
+  "generatedAt": "2026-12-20T00:27:16.228278+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "c7a3b9baea64daf2f7eb56bf9b38a6229ef82eaa",
+  "sourceCommit": "85dc1697aa9b6935f93dd0e8bfb00108aeffa3a6",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.91,
@@ -171,6 +171,26 @@
     "p1": 11
   },
   "prs": [
+    {
+      "number": 2148,
+      "title": "docs(qa): registra gli upgrade nativi EDGE-14",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2148",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-20T00:26:57Z",
+      "mergedAt": "2026-12-20T00:26:55Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "105aaafea9f8e50716ef84a5a572514fc573928e",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50558428749"
+      }
+    },
     {
       "number": 2147,
       "title": "docs(qa): accettazione DOC-10 della candidata 1.0.0",
@@ -426,9 +446,9 @@
       "milestone": "1.0.0",
       "headSha": "67e2d93835fe5f351e047ff2adf2bb5b35967433",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50535608381"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1733,26 +1753,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "a41c86e94653a237d2917dccb98f30f362b39b10",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2036,
-      "title": "docs(qa): registra campi lezione, percorsi e reindicizzazione Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2036",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-18T17:32:11Z",
-      "mergedAt": "2026-12-18T17:32:09Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "a1c5218292bf8a027bc387c7238d18fc63bd2262",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -27977,13 +27977,31 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-19_DOC10_HOSTED_CANDIDATE.md#esito-integrale-doc-10",
         "evidence_note": "Quattro criteri documentali verificati sullo stesso artefatto del dry run senza pubblicazione e installazione pulita dello ZIP esatto su Joomla 6.2.2; package + 12 componenti 1.0.0 e dashboard accessibile. Nessuna approvazione o pubblicazione della stabile."
+      },
+      {
+        "id": "QA-20261220-EDGE14-NATIVE-UPGRADES",
+        "requirement_ids": [
+          "EDGE-14"
+        ],
+        "title": "Upgrade nativi con personalizzazioni, attestato storico e categoria in uso",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-20",
+        "build": {
+          "version": "1.0.2",
+          "artifact_url": null,
+          "pr": null,
+          "commit": "c7a3b9baea64daf2f7eb56bf9b38a6229ef82eaa"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-20_EDGE14_NATIVE_UPGRADES.md#verifiche-native",
+        "evidence_note": "Su due cloni Joomla 6.2.2: 0.74.69-dev→1.0.0 conserva oggetto mail, ACL e override identico; 1.0.1→1.0.2 solo di prova conserva ID, codice e PDF byte-identico; il Delete standard non rimuove la categoria ID 9 con tre dipendenze, ripubblicata. Nessuna categoria assente o rimozione diretta di modello referenziato."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-19T23:59:12Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50555803332/artifacts/17336754914"
+    "createdAt": "2026-12-20T00:24:25Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50558428749/artifacts/17338197563"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

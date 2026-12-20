@@ -1822,7 +1822,7 @@
     "manual": "Parziale",
     "prs": "110;1267",
     "todo": "Nessuno nel perimetro core approvato.",
-    "tests": "Provati rimozione livello senza fallback, diagnostica e ripristino esplicito, cestino con dipendenza, conservazione della lezione dopo disattivazione provider. Ricollaudata anche #1654 sul livello promozionale. Restano categoria realmente assente, aula con provider, modello attestato e upgrade/personalizzazioni. #1726 ricollaudata: livello didattico mancante esplicito e accesso ripristinato dopo scelta Registered.",
+    "tests": "Sul clone categoria in uso non eliminabile via Joomla, ripubblicata con tre corsi; assenza reale non riprodotta. Restano scenario di categoria già assente, aula con provider e cancellazione di modello attestato referenziato. Upgrade nativi preservano custom mail, ACL, override e identificativi/PDF storico, come da QA-20261220-EDGE14-NATIVE-UPGRADES.",
     "criteria": "Rimozione delle configurazioni.  Livello Joomla eliminato o categoria mancante: nessun fallback a Public; corso non fruibile con avviso amministrativo. Provider disabilitato non cancella i video né consente completamenti manuali impliciti. Modello attestato usato non eliminabile senza conservare gli snapshot già emessi. Un aggiornamento del pacchetto conserva template email personalizzati, permessi, file di override e identificatori dei documenti"
   },
   {
