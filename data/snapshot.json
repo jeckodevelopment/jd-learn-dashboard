@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-20T03:22:17.540878+00:00",
+  "generatedAt": "2026-12-20T03:31:37.868897+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "664417dd2df9fcd53bc1d604bbd8cd5227f9b5b6",
+  "sourceCommit": "d78cb8d066133586177268e8ce33bd0b763de2a4",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.91,
@@ -165,10 +165,10 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 5,
-    "issuesOpen": 13,
+    "prOpen": 4,
+    "issuesOpen": 10,
     "p0": 0,
-    "p1": 8
+    "p1": 6
   },
   "prs": [
     {
@@ -188,26 +188,6 @@
         "status": "completed",
         "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50572541466"
-      }
-    },
-    {
-      "number": 2154,
-      "title": "Allinea aiuti bilingui e guida docente ai comportamenti Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2154",
-      "status": "open",
-      "draft": false,
-      "updated": "2026-12-20T03:03:28Z",
-      "mergedAt": null,
-      "labels": [
-        "documentation",
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "4e8595d92c27450cca3605c74201b76a936fcfb3",
-      "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50573536226"
       }
     },
     {
@@ -266,6 +246,26 @@
         "status": "completed",
         "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50571052110"
+      }
+    },
+    {
+      "number": 2154,
+      "title": "Allinea aiuti bilingui e guida docente ai comportamenti Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2154",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-20T03:31:18Z",
+      "mergedAt": "2026-12-20T03:31:16Z",
+      "labels": [
+        "documentation",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "300ceb0a4b22771c331359a64d7e8764df163566",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50575228804"
       }
     },
     {
@@ -1828,26 +1828,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 2051,
-      "title": "Rilascio delle lezioni e filtri Tag nativi",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2051",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-18T19:20:38Z",
-      "mergedAt": "2026-12-18T19:20:35Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "b5ee1fe9d77114f3111474db835af2a40ff03f6f",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1888,30 +1868,6 @@
       "milestone": "1.0.0"
     },
     {
-      "number": 2145,
-      "title": "DOC-06: l’aiuto del logo attestati dichiara solo JPEG, ma il PNG funziona",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2145",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-19T23:41:09Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 2144,
-      "title": "DOC-06: l’aiuto della scelta multipla non indica che serve una risposta errata (IT/EN)",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2144",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-19T23:40:52Z",
-      "milestone": "1.0.0"
-    },
-    {
       "number": 2114,
       "title": "EDGE-14: saving course copy silently replaces a trashed category",
       "url": "https://github.com/jeckodevelopment/jd_learn/issues/2114",
@@ -1921,18 +1877,6 @@
         "P1"
       ],
       "updated": "2026-12-19T22:09:08Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 2121,
-      "title": "DOC-03/D2: guida docente punta a una scheda Teachers inesistente e il riepilogo ACL descrive l’approvazione come futura",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2121",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-19T22:08:00Z",
       "milestone": "1.0.0"
     },
     {
@@ -28049,8 +27993,8 @@
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-20T03:21:33Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50574350085/artifacts/17345176451"
+    "createdAt": "2026-12-20T03:29:45Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50575228751/artifacts/17345770567"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
