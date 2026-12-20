@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-20T01:00:08.180428+00:00",
+  "generatedAt": "2026-12-20T01:12:32.326112+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "2d8671914af108b1456fb0f65f2f8f59e547f357",
+  "sourceCommit": "e2093f7051c3b508ffa36d5f716a659a1ba7ffb6",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.91,
   "manualAcceptance": {
     "requirements_with_recorded_result": 194,
     "requirements_not_run": 40,
-    "requirements_partial": 70,
-    "requirements_passed": 124,
+    "requirements_partial": 69,
+    "requirements_passed": 125,
     "requirements_failed": 0,
     "coverage_percent": 82.91,
-    "fully_accepted_percent": 52.99
+    "fully_accepted_percent": 53.42
   },
   "macroareas": [
     {
@@ -43,7 +43,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 100.0,
-      "manual_fully_accepted_percent": 70.0,
+      "manual_fully_accepted_percent": 75.0,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -165,29 +165,29 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 1,
-    "issuesOpen": 21,
+    "prOpen": 0,
+    "issuesOpen": 20,
     "p0": 0,
-    "p1": 11
+    "p1": 10
   },
   "prs": [
     {
       "number": 2151,
       "title": "fix(curriculum): conserva le modifiche quando si apre Regole didattiche",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/2151",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-20T00:59:04Z",
-      "mergedAt": null,
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-20T01:12:07Z",
+      "mergedAt": "2026-12-20T01:12:05Z",
       "labels": [
         "P1"
       ],
       "milestone": "1.0.0",
-      "headSha": "2005e7653e46e6d10703952b3fa32e2ed9e7ff13",
+      "headSha": "6d6bc4d4bbf73a2d7ac5431bfe40e65f952c8e07",
       "ci": {
         "status": "completed",
-        "conclusion": "failure",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50562310348"
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50562758231"
       }
     },
     {
@@ -425,9 +425,9 @@
       "milestone": "1.0.0",
       "headSha": "7b9587228fe2050942016aa0952920cd538990f8",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50540759264"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1757,26 +1757,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 2040,
-      "title": "docs(qa): registra Vimeo, YouTube e recupero PDF limitato",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2040",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-18T18:04:08Z",
-      "mergedAt": "2026-12-18T18:04:05Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "8d2ef64134d502931372bfd00c4f346087f19cbe",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1933,18 +1913,6 @@
         "P1"
       ],
       "updated": "2026-12-19T22:04:25Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 2105,
-      "title": "Programma: Teaching rules scarta le modifiche della lezione senza conferma",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2105",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-19T21:44:11Z",
       "milestone": "1.0.0"
     },
     {
@@ -28050,13 +28018,31 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-20_NATIVE_TEACHER_TOOLBAR.md#docenti-ricerca-stato-e-versioni",
         "evidence_note": "Su Joomla: Search teachers EN via Invio per nome e id, Clear; Publish/Unpublish multipli da selezione tastiera, ID decrescente, 5+1 senza duplicati tra pagine, filtro Trashed e Restore ritornano al medesimo profilo Unpublished; nativo Versions ripristina la biografia. Ruolo amministratore e viewport desktop, non le altre liste."
+      },
+      {
+        "id": "QA-20261220-AUT01-TOOLBAR-RECOVERY-FULL",
+        "requirement_ids": [
+          "AUT-01"
+        ],
+        "title": "AUT-01: accettazione cumulativa e ricollaudo della toolbar",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-20",
+        "build": {
+          "version": "1.0.5",
+          "artifact_url": null,
+          "pr": 2151,
+          "commit": "d84959ebb8046d7fbe50f9c18638daec39a391a6"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-20_AUT01_TOOLBAR_ACCEPTANCE.md#esito-integrale-aut-01",
+        "evidence_note": "Riconcilia prova integrale precedente e ricollaudo #2105 su Joomla 6.2.2, Atum, build di prova 1.0.4. Clic con solo titolo modificato, Invio con solo corpo TinyMCE, annullamento preserva input, conferma apre regole e lascia la coppia persistita originaria; editor pulito senza dialogo. Torna al corso, Aggiungi modulo e Anteprima confermano con input modificato. Accettazione core AUT-01 soltanto. Su 1.0.5 anche dopo salvataggio respinto il testo recuperato resta con Annulla (mouse e Invio); salvataggio valido pulisce il recupero e Regole didattiche si apre senza dialogo."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-20T00:59:15Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50561611305/artifacts/17338998998"
+    "createdAt": "2026-12-20T01:10:47Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50562758231/artifacts/17339907824"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
