@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-20T21:32:01.570231+00:00",
+  "generatedAt": "2026-12-20T23:44:29.878957+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "22f5011d7ca7bc5e1ed524c312907753795748d6",
+  "sourceCommit": "736ac2fadd1a08bdc7b1e6383023c92d2de645ba",
   "progress": 100.0,
   "developmentProgress": 100.0,
-  "manualAcceptanceProgress": 83.33,
+  "manualAcceptanceProgress": 84.19,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 195,
-    "requirements_not_run": 39,
-    "requirements_partial": 62,
-    "requirements_passed": 133,
+    "requirements_with_recorded_result": 197,
+    "requirements_not_run": 37,
+    "requirements_partial": 60,
+    "requirements_passed": 137,
     "requirements_failed": 0,
-    "coverage_percent": 83.33,
-    "fully_accepted_percent": 56.84
+    "coverage_percent": 84.19,
+    "fully_accepted_percent": 58.55
   },
   "macroareas": [
     {
@@ -59,7 +59,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 4,
       "manual_acceptance_coverage_percent": 89.47,
-      "manual_fully_accepted_percent": 73.68,
+      "manual_fully_accepted_percent": 78.95,
       "missing_criteria": 0,
       "unverifiable_criteria": 4,
       "unassessed_criteria": 0
@@ -74,8 +74,8 @@
       "software_missing_criteria": 0,
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 9,
-      "manual_acceptance_coverage_percent": 66.67,
-      "manual_fully_accepted_percent": 27.78,
+      "manual_acceptance_coverage_percent": 77.78,
+      "manual_fully_accepted_percent": 38.89,
       "missing_criteria": 0,
       "unverifiable_criteria": 9,
       "unassessed_criteria": 0
@@ -107,7 +107,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 69.23,
-      "manual_fully_accepted_percent": 23.08,
+      "manual_fully_accepted_percent": 30.77,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -171,6 +171,86 @@
     "p1": 6
   },
   "prs": [
+    {
+      "number": 2187,
+      "title": "QA: accept VID-05 real Cloudflare token expiry",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2187",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-20T23:44:09Z",
+      "mergedAt": "2026-12-20T23:44:07Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "44c3405e53a771ca057ed4115756c75be635bc07",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50695453738"
+      }
+    },
+    {
+      "number": 2186,
+      "title": "QA: accept MAIL-07 delegated notification delivery",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2186",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-20T23:28:42Z",
+      "mergedAt": "2026-12-20T23:28:38Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "28b6e3623017daa28442d39c0eb9942fd2332c3e",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50693983546"
+      }
+    },
+    {
+      "number": 2185,
+      "title": "docs(qa): accetta VID-08 con versioni e video locali",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2185",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-20T22:28:39Z",
+      "mergedAt": "2026-12-20T22:28:37Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "e3ceb54333a58712bf96768183458f0fd5cb4875",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50687663295"
+      }
+    },
+    {
+      "number": 2184,
+      "title": "fix(stream): ripristina il playback con scadenza e origine verificate",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2184",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-20T22:18:44Z",
+      "mergedAt": "2026-12-20T22:18:42Z",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "55744e25b99e7b3fe11cd7b47ae866059e1beebe",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50686604091"
+      }
+    },
     {
       "number": 2181,
       "title": "docs(qa): accetta SCR-07 per il recupero dei salvataggi",
@@ -265,9 +345,9 @@
       "milestone": "1.0.0",
       "headSha": "9774a893a752cb117f1a76bb243fd4d32bb82dcd",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50673309169"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -285,9 +365,9 @@
       "milestone": "1.0.0",
       "headSha": "2c1566f75d48b65ba0e572bd17bfce15d1b03799",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50669172240"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -302,9 +382,9 @@
       "milestone": null,
       "headSha": "522810122a8d31dc589f3617db1e07495936045b",
       "ci": {
-        "status": "completed",
-        "conclusion": "failure",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50670255416"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1661,84 +1741,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "63618a34cd7a9d17ff0a6cb8f2425440a7c1ba47",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2084,
-      "title": "Chiarisce preflight, iscrizioni, fusi e percorsi in Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2084",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-19T01:29:19Z",
-      "mergedAt": "2026-12-19T01:29:17Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "d5d2ca7ccd7e1c521a4d29713722259dad0e4981",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2085,
-      "title": "Correggi cinque flussi amministrativi emersi dai collaudi Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2085",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-19T01:16:37Z",
-      "mergedAt": "2026-12-19T01:16:34Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "be85b8c93418293a0015bc4c6b9a555b1b1c7d51",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2083,
-      "title": "fix: ordinamento banca domande, conteggi e titoli frontend",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2083",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-19T01:03:10Z",
-      "mergedAt": "2026-12-19T01:03:08Z",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "ef6360a2db5751b43faac39259df64ecb0b3772d",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2081,
-      "title": "Registra l’accettazione completa PERF-06 su Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2081",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-18T23:20:51Z",
-      "mergedAt": "2026-12-18T23:20:49Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "9cd1bca2ed8292009ce1c829893f74d2fecacc36",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -28102,13 +28104,103 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-20_SCR07_SAVE_RECOVERY.md#esito-integrale-scr-07",
         "evidence_note": "Quiz offline su Joomla, quattro tentativi stesso identificativo, avviso di uscita, retry con una sola revisione, conferma su seconda scheda e chiusura forzata senza salvataggio implicito. Niente storage browser. MP4 locale su due sessioni: cadenza predefinita misurata, sovrapposizione accreditata una volta, conflitto di ripresa segnalato, retry con identico corpo e ripresa server. Auto-save quiz raggruppa due modifiche, non riscrive dati immutati. Prove Vimeo complementari su dispositivi fisici. PERF-05 separato."
+      },
+      {
+        "id": "QA-20261220-ISC07-ACCESS-RENEWAL-FULL",
+        "requirement_ids": [
+          "ISC-07"
+        ],
+        "title": "ISC-07: revoca e recupero con rinnovo Stream",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-20",
+        "build": {
+          "version": "0.74.70-dev",
+          "pr": 2184,
+          "commit": "002ff8c5cda53b01db40ebca18eef40085754799",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50686604050/artifacts/17390358401"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-20_ISC07_ACCESS_RENEWAL.md",
+        "evidence_note": "Prove cumulative AC-25/59: Joomla e Stream reali per rinnovo autorizzato e sospensione/recupero a 100%, clone Joomla installato per diniego nativo 403 dopo revoca del gruppo senza chiamata remota e copertura invariata, verbali precedenti per quiz/download/PDF e cache. Non attesta durata residua di un token già consegnato."
+      },
+      {
+        "id": "QA-20261220-VID04-STREAM-PLAYBACK-RENEWAL",
+        "requirement_ids": [
+          "VID-04"
+        ],
+        "title": "Stream reale: emissione, visione e rinnovo",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-20",
+        "build": {
+          "version": "0.74.70-dev",
+          "pr": 2184,
+          "commit": "002ff8c5cda53b01db40ebca18eef40085754799",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50686604050/artifacts/17390358401"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-20_ISC07_ACCESS_RENEWAL.md",
+        "evidence_note": "MP4 25 s fino a 100%, rinnovo reale a 18,505 s. Nessuna prova completa sul traffico previo al consenso o cache proxy."
+      },
+      {
+        "id": "QA-20261220-VID08-VERSIONED-LOCAL-FULL",
+        "requirement_ids": [
+          "VID-08"
+        ],
+        "title": "VID-08: sorgente video versionata ed equivalenze esplicite",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-20",
+        "build": {
+          "version": "0.74.70-dev",
+          "pr": 2176,
+          "commit": "261e728ba2abfc3913c791e36c86d2efd6ed1e3a",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50676777807/artifacts/17386811876"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-20_VID08_VERSIONED_LOCAL_VIDEO.md",
+        "evidence_note": "Prove cumulative: sorgente MP4 storica 110 s ancora servita a V1 e nuova 75 s a V2, intervalli HTTP identici ai rispettivi file; due sessioni senza raddoppiare copertura; Vimeo reale e migrazione nativa senza trasferimento implicito, con trasferimento dello stato solo dopo equivalenza confermata."
+      },
+      {
+        "id": "QA-20261221-MAIL07-DELEGATED-DISPATCH-FULL",
+        "requirement_ids": [
+          "MAIL-07"
+        ],
+        "title": "MAIL-07: autorizzazione docente, revoca e consegna delegata",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-21",
+        "build": {
+          "version": "0.74.70-dev",
+          "pr": 2184,
+          "commit": "002ff8c5cda53b01db40ebca18eef40085754799",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50686604050/artifacts/17390358401"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-21_MAIL07_DELEGATED_DISPATCH.md",
+        "evidence_note": "Clone Joomla 6.2.2 isolato: docente limitato al corso, un recapito SMTP loopback con oggetto e corpo attesi, stessa conferma deduplicata e job revocato prima dell’invio senza altri messaggi; integra le prove UI precedenti."
+      },
+      {
+        "id": "QA-20261221-VID05-STREAM-EXPIRY-FULL",
+        "requirement_ids": [
+          "VID-05"
+        ],
+        "title": "VID-05: revoca Joomla e scadenza reale del token Cloudflare",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-21",
+        "build": {
+          "version": "0.74.70-dev",
+          "pr": 2184,
+          "commit": "002ff8c5cda53b01db40ebca18eef40085754799",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50686604050/artifacts/17390358401"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-21_VID05_STREAM_EXPIRY.md",
+        "evidence_note": "Sulla stessa autorizzazione firmata, Cloudflare HLS valido con 200 a −7 s e rifiutato con 401 a +3 s dalla scadenza; rinnovo Joomla dopo la sospensione negato con 403 COM_JLMS_LEARNING_DENIED; 77 s residui nominali alla revoca, storico conservato."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.70-dev",
-    "createdAt": "2026-12-20T21:28:28Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50681555737/artifacts/17388078588"
+    "createdAt": "2026-12-20T23:42:54Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50695453738/artifacts/17393788431"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
