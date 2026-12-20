@@ -150,7 +150,7 @@
     "manual": "Non eseguita",
     "prs": "198;456;460;533;535;539;541;543;570;572;1120;1287",
     "todo": "Nessuno nel perimetro software 1.0.0; vedere evidenze e verifiche residue, non equivale a collaudo.",
-    "tests": "Collaudo sui tre provider in perimetro operativo (YouTube, Vimeo, HTML5), capacità opzionali, consenso e controlli/attribuzioni native. La componente operativa Cloudflare Stream non è un gate 1.0.0; le altre prove restano previste.",
+    "tests": "Collaudo sui quattro provider reali, capacità opzionali, consenso e controlli/attribuzioni native.",
     "criteria": "Astrazione comune.  Implementare adapter come plugin Joomla del gruppo dedicato jlmsvideo, secondo il contratto della sezione 37, con elenco esplicito delle capacità disponibili: durata, seek/ripresa, cambio velocità, sottotitoli, eventi e riproduzione protetta. SDK e differenze di provider non devono entrare nelle regole di calcolo del completamento. Ogni adapter applica le condizioni del proprio servizio; non altera o oscura arbitrariamente controlli, attribuzioni o elementi del player"
   },
   {
@@ -161,7 +161,7 @@
     "manual": "Parziale",
     "prs": "138;198;456;460;537;1287;1474;1843",
     "todo": "Nessuno nel perimetro software 1.0.0; vedere evidenze e verifiche residue, non equivale a collaudo.",
-    "tests": "Anteprime SDK YouTube e Vimeo rilevano 1344 s e 62 s; Vimeo espone il selettore dei sottotitoli. Riproduzione Vimeo e autodetect su campione da 5 s verificati. Restano tracce effettive, altre fonti e provider. La componente operativa Cloudflare Stream non è un gate 1.0.0; le altre prove restano previste.",
+    "tests": "Anteprime SDK YouTube e Vimeo rilevano 1344 s e 62 s; Vimeo espone il selettore dei sottotitoli. Riproduzione Vimeo e autodetect su campione da 5 s verificati. Restano tracce effettive, altre fonti e provider.",
     "criteria": "Editor.  Campi: provider, URL/ID video, titolo, poster locale, trascrizione, eventuali sottotitoli, regola e soglia di completamento. Anteprima e verifica della configurazione; durata letta dal player o dalle API quando disponibile, altrimenti inserita come valore dichiarato. Niente credenziali per singola lezione o codice embed arbitrario come modalità normale. L'importazione automatica di metadati è limitata agli endpoint ufficiali e non deve trasformarsi in un recupero server di URL arbitrari"
   },
   {
@@ -172,7 +172,7 @@
     "manual": "Parziale",
     "prs": "198;278;533;535;570;572;1287;1381",
     "todo": "Nessuno nel perimetro software 1.0.0; vedere evidenze e verifiche residue, non equivale a collaudo.",
-    "tests": "Su Joomla con provider sintetico HTML5 riproduzione, pausa, ripresa dopo reload, velocità, salto e copertura parziale verificati. Restano chiusura improvvisa e browser mobili, provider distribuiti e matrice AC-27/44/91. Vimeo 5 s su Chrome completa e conserva il progresso dopo caricamento. Restano chiusura improvvisa, browser mobili e matrice provider. La componente operativa Cloudflare Stream non è un gate 1.0.0; le altre prove restano previste.",
+    "tests": "Su Joomla con provider sintetico HTML5 riproduzione, pausa, ripresa dopo reload, velocità, salto e copertura parziale verificati. Restano chiusura improvvisa e browser mobili, provider distribuiti e matrice AC-27/44/91. Vimeo 5 s su Chrome completa e conserva il progresso dopo caricamento. Restano chiusura improvvisa, browser mobili e matrice provider.",
     "criteria": "Tracking.  Gestire play, pausa, fine, ricerca di posizione, durata, errori e intervalli riprodotti. Salvare posizione e progresso periodicamente e nei punti di pausa/uscita per quanto consentito dal browser; un ultimo evento di chiusura può andare perso. La ripresa usa l'ultimo salvataggio confermato. Nessuna lezione viene completata solo perché il player segnala “fine”. Rientrano nei test iOS Safari, Android Chrome e browser desktop della matrice concordata"
   },
   {
@@ -183,8 +183,8 @@
     "manual": "Non eseguita",
     "prs": "198;1124;1267;1288",
     "todo": "Nessuno nel perimetro software 1.0.0: 2 criteri implementati con evidenze. I due criteri non verificabili dipendono da scansioni su browser, provider e hosting configurati.",
-    "tests": "Collaudo reale del token rinviato oltre la 1.0.0; stato manuale non promosso.",
-    "criteria": "Contratto implementato e prove automatiche con trasporto controllato; nessun gate di collaudo operativo Cloudflare Stream per la 1.0.0."
+    "tests": "Collaudo AC-28/29 su account Cloudflare di prova: protezione signed URL e origin esatta, emissione/rinnovo autorizzato, download negato, assenza di segreti in Network/cache/log e comportamento delle risorse remote prima, durante e dopo consenso/revoca. Nessun test live eseguito.",
+    "criteria": "Token Cloudflare.  Per i video riservati verificare sul server identità, livello di accesso corrente, disponibilità del corso e ulteriori vincoli didattici prima di rilasciare un token. Richiedere signed URLs sul contenuto, impostare durata limitata e rinnovo autorizzato, non abilitare il download salvo scelta esplicita. Nessuna chiave API o chiave di firma nel browser, nei contenuti o nei log. La restrizione di dominio è complementare, non sostituisce il controllo utente. Anche poster e altre risorse esterne devono rispettare la configurazione di riservatezza e consenso"
   },
   {
     "id": "VID-05",
@@ -194,7 +194,7 @@
     "manual": "Non eseguita",
     "prs": "198;1267;1288",
     "todo": "Nessuno nel perimetro software 1.0.0: autorizzazione corrente, scadenza limitata e rinnovo sono implementati e coperti da fixture. Resta non verificabile in CI la durata residua effettiva del token remoto.",
-    "tests": "Collaudo AC-25/29 con utente autorizzato: annotare TTL e scadenza del token, revocare il livello durante la riproduzione, verificare che un rinnovo successivo sia negato e registrare il massimo tempo residuo osservato senza attribuire revoca istantanea. Nessun test live eseguito. La componente operativa Cloudflare Stream non è un gate 1.0.0; le altre prove restano previste.",
+    "tests": "Collaudo AC-25/29 con utente autorizzato: annotare TTL e scadenza del token, revocare il livello durante la riproduzione, verificare che un rinnovo successivo sia negato e registrare il massimo tempo residuo osservato senza attribuire revoca istantanea. Nessun test live eseguito.",
     "criteria": "Revoca durante la visione.  La perdita del livello di accesso impedisce nuove autorizzazioni e rinnovi. Un token Cloudflare già emesso può restare valido fino a scadenza e il buffer già ricevuto può proseguire: documentare il tempo massimo residuo, senza promettere revoca istantanea. La durata dei token è un parametro tecnico da fissare e collaudare. La restrizione embed Vimeo non costituisce un controllo per singolo abbonato. Nessun provider elimina il rischio di copia dello schermo"
   },
   {
@@ -205,7 +205,7 @@
     "manual": "Parziale",
     "prs": "533;535;1125;1288;1385;1386",
     "todo": "Nessuno nel perimetro software 1.0.0: consenso, errori provider e assenza di completamenti impliciti sono coperti da test. Due criteri restano non verificabili con SDK simulati: risposte live e CMP reale.",
-    "tests": "In Joomla provato YouTube con integrazione di consenso simulata: iframe 0→1→0 e progresso invariato. Restano CMP reale, traffico e SDK/poster, altre configurazioni e messaggi provider. La componente operativa Cloudflare Stream non è un gate 1.0.0; le altre prove restano previste.",
+    "tests": "In Joomla provato YouTube con integrazione di consenso simulata: iframe 0→1→0 e progresso invariato. Restano CMP reale, traffico e SDK/poster, altre configurazioni e messaggi provider.",
     "criteria": "Privacy e disponibilità.  Non caricare iframe, SDK, poster remoti o richieste al provider prima delle condizioni di caricamento configurate dal sito. Gestire consenso non disponibile/rifiutato, video eliminato, embed disabilitato, errore rete e restrizione di dominio con messaggi distinti. Nessun errore attribuisce un completamento automatico. La compatibilità con il gestore consensi adottato dal sito e l'eventuale alternativa didattica sono da definire"
   },
   {
@@ -216,7 +216,7 @@
     "manual": "Non eseguita",
     "prs": "1289",
     "todo": "Nessuno nel software del rilascio 1; nessuna nuova API di upload, libreria remota o gestione portale è richiesta.",
-    "tests": "AC-27/93: creare e amministrare un video nel portale provider, collegare ID/URL consentito, validare metadati/pubblicazione/riproduzione; provare i permessi minimi Cloudflare con account reale. Vedere docs/QA_TESTBOOK.md. La componente operativa Cloudflare Stream non è un gate 1.0.0; le altre prove restano previste.",
+    "tests": "AC-27/93: creare e amministrare un video nel portale provider, collegare ID/URL consentito, validare metadati/pubblicazione/riproduzione; provare i permessi minimi Cloudflare con account reale. Vedere docs/QA_TESTBOOK.md.",
     "criteria": "Gestione della libreria.  Nel primo rilascio caricare e amministrare i video nei portali dei provider, poi collegarli dal LMS. Upload diretto da Joomla, selettore remoto dell'intera libreria e sincronizzazione editoriale sono evoluzioni fuori dal rilascio 1, non implicite nel supporto del player. Gli accessi API necessari alla firma Cloudflare restano comunque nel primo rilascio"
   },
   {
@@ -227,7 +227,7 @@
     "manual": "Parziale",
     "prs": "1289;2155",
     "todo": "Nessuno; la matrice delle identità/equivalenze e la regressione di rifiuto delle sessioni obsolete sono documentate in docs/VIDEO.md.",
-    "tests": "AC-31 parziale: sorgente remota sostituita su V2; già iscritto su V1 conserva 50% e nuovo iscritto su V2 parte da zero. Restano sessioni contemporanee dello stesso utente, ripetizione con MP4 locale nativo ed equivalenza/migrazione esplicita. La componente operativa Cloudflare Stream non è un gate 1.0.0; le altre prove restano previste.",
+    "tests": "AC-31 parziale: sorgente remota sostituita su V2; già iscritto su V1 conserva 50% e nuovo iscritto su V2 parte da zero. Restano sessioni contemporanee dello stesso utente, ripetizione con MP4 locale nativo ed equivalenza/migrazione esplicita.",
     "criteria": "Sostituzione del video.  Posizione e intervalli fruiti sono associati all'identità/versione della risorsa. La sostituzione sostanziale del video segue AUT-04, con nuova versione o equivalenza esplicita; un semplice cambio di URL non deve applicare percentuali del vecchio video a un contenuto diverso"
   },
   {
@@ -304,7 +304,7 @@
     "manual": "Parziale",
     "prs": "13;484;486;488;913;915;917",
     "todo": "Nessuno: implementazione software completa; i collaudi manuali Joomla e la verifica operativa dei provider remoti restano separati. I token video gia emessi da terzi non possono essere revocati retroattivamente dal solo LMS, ma il server non autorizza nuove operazioni dopo la revoca.",
-    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-25; AC-59; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Collaudo completo browser/dispositivi/provider, scadenze/notifiche e integrazione esterna; token già emessi non revocabili istantaneamente. La componente operativa Cloudflare Stream non è un gate 1.0.0; le altre prove restano previste.",
+    "tests": "Eseguire e registrare gli scenari previsti sul solo sottoinsieme core: AC-25; AC-59; docs/QA_TESTBOOK.md. Limiti della precedente evidenza (da applicare al solo core): Collaudo completo browser/dispositivi/provider, scadenze/notifiche e integrazione esterna; token già emessi non revocabili istantaneamente.",
     "criteria": "Perdita e recupero dell'accesso.  Il controllo del livello si applica a ogni richiesta protetta, inclusi salvataggi, consegna quiz, download e rilascio/rinnovo token video. Non basta verificarlo al login: eliminare le autorizzazioni obsolete nelle sessioni persistenti e nelle cache secondo i meccanismi supportati dalla release Joomla target. La perdita del livello blocca nuove operazioni LMS e non cancella progressi, tentativi o attestati già emessi. Al ripristino del livello lo studente ritrova il proprio storico, salvo nuova edizione formativa o cancellazione prevista dalla politica adottata. Un quiz già avviato non attribuisce più risultati da nuove risposte non autorizzate: il server può chiuderlo sulle risposte già salvate secondo la sua scadenza. Questa regola prevale sulla tolleranza per la sola scadenza didattica descritta in QUI-05"
   },
   {
@@ -370,7 +370,7 @@
     "manual": "Parziale",
     "prs": "258;276;1282",
     "todo": "Nessuno nel perimetro approvato 1.0.0.",
-    "tests": "AC-91/93 parziali: Vimeo/Chrome verificati per velocità 1,25× e sottotitoli English, persistenza locale e passaggio tra lezioni con capacità diverse. Restano altri provider/browser e account, storage negato, consenso e anteprima senza progressi; nessun risultato generale. Segnalibri e appunti esclusi. La componente operativa Cloudflare Stream non è un gate 1.0.0; le altre prove restano previste.",
+    "tests": "AC-91/93 parziali: Vimeo/Chrome verificati per velocità 1,25× e sottotitoli English, persistenza locale e passaggio tra lezioni con capacità diverse. Restano altri provider/browser e account, storage negato, consenso e anteprima senza progressi; nessun risultato generale. Segnalibri e appunti esclusi.",
     "criteria": "Lingua e velocità quando supportate dai player."
   },
   {
@@ -425,7 +425,7 @@
     "manual": "Parziale",
     "prs": "198;278;1278;1386;1974;2155",
     "todo": "Nessuno nel perimetro 1.0.0; comportamento software implementato.",
-    "tests": "AC-05/30: provider e account reali, capacità incomplete, errore temporaneo, consenso e regola tracciata invariata. Collaudo Joomla in attesa. Vimeo non riprodotto nel browser di prova nemmeno nel player diretto; nessuna inferenza sul completamento. La componente operativa Cloudflare Stream non è un gate 1.0.0; le altre prove restano previste.",
+    "tests": "AC-05/30: provider e account reali, capacità incomplete, errore temporaneo, consenso e regola tracciata invariata. Collaudo Joomla in attesa. Vimeo non riprodotto nel browser di prova nemmeno nel player diretto; nessuna inferenza sul completamento.",
     "criteria": "Se un provider non permette il tracciamento, l'autore deve scegliere una regola supportata prima della pubblicazione. Un errore momentaneo del player non converte automaticamente il requisito in completamento manuale"
   },
   {
@@ -733,7 +733,7 @@
     "manual": "Parziale",
     "prs": "177;198;1337;1592",
     "todo": "Nessuno nel perimetro software 1.0.0.",
-    "tests": "Su Joomla provato YouTube con rifiuto, consenso e revoca nel DOM tramite integrazione simulata. Restano CMP reale, CSP, tracce di rete, browser e provider sul sito target. La componente operativa Cloudflare Stream non è un gate 1.0.0; le altre prove restano previste.",
+    "tests": "Su Joomla provato YouTube con rifiuto, consenso e revoca nel DOM tramite integrazione simulata. Restano CMP reale, CSP, tracce di rete, browser e provider sul sito target.",
     "criteria": "Provider video esterni caricati solo secondo la configurazione del sito e le scelte di consenso applicabili; prima del caricamento usare una schermata locale e indicare il provider. Il consenso per un embed non va confuso con la base del trattamento dei progressi. Nessuna telemetria esterna del componente attiva per default"
   },
   {
@@ -744,7 +744,7 @@
     "manual": "Non eseguita",
     "prs": "190;530;1332;2095;2161",
     "todo": "Nessuno.",
-    "tests": "Collaudo manuale Joomla AC-16/90 e FE12-04/05, lettori schermo, tastiera, contrasto, zoom, override/dispositivi e media reali; verificare CI della candidata. Nessuna attestazione WCAG 2.2 AA. La componente operativa Cloudflare Stream non è un gate 1.0.0; le altre prove restano previste.",
+    "tests": "Collaudo manuale Joomla AC-16/90 e FE12-04/05, lettori schermo, tastiera, contrasto, zoom, override/dispositivi e media reali; verificare CI della candidata. Nessuna attestazione WCAG 2.2 AA.",
     "criteria": "Obiettivo progettuale WCAG 2.2 AA per le schermate realizzate: tastiera, focus visibile, etichette, errori comprensibili, contrasto, zoom, ridisposizione, alternative testuali, sottotitoli e trascrizioni dove pertinenti. Verifica automatica e manuale; il componente non può rendere accessibile da solo un PDF o un video caricato dall'autore"
   },
   {
@@ -832,7 +832,7 @@
     "manual": "Parziale",
     "prs": "122;187;1066;1079;1297",
     "todo": "Nessuno sul perimetro software approvato; verifiche manuali e ambientali separate.",
-    "tests": "Verificati gruppo/livello nativi, revoca di aula e download nella sessione, nuovo login, progresso conservato e ritiro dall’indice. Restano rinnovi provider esterni, cache/proxy del sito di destinazione e ulteriori superfici AC-22/25/38. La componente operativa Cloudflare Stream non è un gate 1.0.0; le altre prove restano previste.",
+    "tests": "Verificati gruppo/livello nativi, revoca di aula e download nella sessione, nuovo login, progresso conservato e ritiro dall’indice. Restano rinnovi provider esterni, cache/proxy del sito di destinazione e ulteriori superfici AC-22/25/38.",
     "criteria": "Gruppi utenti e livelli di accesso; Usare gruppi e viewing access levels Joomla; nessun elenco parallelo di identità o livelli; gruppi didattici restano oggetti distinti"
   },
   {
@@ -1184,7 +1184,7 @@
     "manual": "Non eseguita",
     "prs": "13;177;1357;1385",
     "todo": "Nessuno. La misura del budget su hosting/browser/provider reali è collaudo, non sviluppo residuo.",
-    "tests": "Restano AC-37/52: cadenza, ripresa/retry lato browser, rete e provider operativi 1.0.0. La componente operativa Cloudflare Stream non è un gate 1.0.0; le altre prove restano previste.",
+    "tests": "Restano AC-37/52: cadenza, ripresa/retry lato browser, rete e quattro provider reali.",
     "criteria": "Frequenza dei salvataggi.  Normalizzare gli eventi dei player nel browser e aggregare il progresso; non inviare una richiesta al server per ogni `timeupdate`. Intervallo di 20 s, configurabile fra 15 e 30 s durante riproduzione, con salvataggi aggiuntivi limitati su pausa, cambio lezione e completamento. Quiz con salvataggio raggruppato su modifica e periodico secondo il budget concordato. Distribuire temporalmente i salvataggi per evitare picchi sincronizzati, limitare payload e batch e gestire ritentativi con backoff senza duplicare eventi. Con 500 video attivi e un intervallo di 20 s si attendono circa 25 richieste/s di solo progresso: navigazione, quiz e altri eventi sono carico aggiuntivo"
   },
   {
@@ -1976,7 +1976,7 @@
     "manual": "Parziale",
     "prs": "1;177;183;1335",
     "todo": "Nessuno nel perimetro software 1.0.0.",
-    "tests": "YouTube e Vimeo configurati con durata SDK rilevata rispettivamente 1344 s e 62 s; iframe in anteprima/aula. Riproduzione reale Vimeo confermata su una sorgente. Restano Stream/MP4 e altre configurazioni e provider reali. La componente operativa Cloudflare Stream non è un gate 1.0.0; le altre prove restano previste.",
+    "tests": "YouTube e Vimeo configurati con durata SDK rilevata rispettivamente 1344 s e 62 s; iframe in anteprima/aula. Riproduzione reale Vimeo confermata su una sorgente. Restano Stream/MP4 e altre configurazioni e provider reali.",
     "criteria": "Registro e contratto.  Il componente importa il gruppo nei contesti necessari ed emette il proprio evento `onJlmsRegisterVideoProviders`; i plugin registrano factory in un registry. L'evento è del progetto, non un evento core preesistente. Provider key univoca e contratto con versione; errori su collisione o incompatibilita. Operazioni comuni: descrizione, capacita, normalizzazione/validazione sorgente, metadati, descrittore playback e asset frontend. Contratto dettagliato nell'allegato Servizi_endpoint_LMS_Joomla_1.0.md"
   },
   {
@@ -1987,7 +1987,7 @@
     "manual": "Parziale",
     "prs": "1;198;1335",
     "todo": "Nessuno nel perimetro software 1.0.0.",
-    "tests": "AC-99: con YouTube verificati presenza del player, blocco senza iframe, e alternativa con 50% senza credito video. Restano riproduzione, salvataggi, ripresa, consenso, errori e copertura degli altri provider. La componente operativa Cloudflare Stream non è un gate 1.0.0; le altre prove restano previste.",
+    "tests": "AC-99: con YouTube verificati presenza del player, blocco senza iframe, e alternativa con 50% senza credito video. Restano riproduzione, salvataggi, ripresa, consenso, errori e copertura degli altri provider.",
     "criteria": "Player uniforme.  Eventi player normalizzati e distruzione ordinata al cambio lezione/consenso. Il nucleo mantiene le regole di copertura, salvataggio e completamento. L'adapter dichiara le capacita effettive della sorgente; una regola non supportata non puo essere pubblicata. Nessuna chiamata remota a ogni evento di progresso"
   },
   {
@@ -1998,7 +1998,7 @@
     "manual": "Non eseguita",
     "prs": "1;198;1336;1759",
     "todo": "Nessuno nel perimetro software 1.0.0.",
-    "tests": "AC-99/107: verificare revoca accesso e consenso, header no-store attraverso proxy/CDN, grant e rinnovo con tutti i provider reali. La componente operativa Cloudflare Stream non è un gate 1.0.0; le altre prove restano previste.",
+    "tests": "AC-99/107: verificare revoca accesso e consenso, header no-store attraverso proxy/CDN, grant e rinnovo con tutti i provider reali.",
     "criteria": "Autorizzazione e segreti.  AccessPolicyService verifica l'accesso prima del plugin. Il provider non assegna livelli, voti o attestati. Parametri API server separati dai token playback temporanei restituibili al browser; cache personale/no-store e nessuna chiave privata nei payload"
   },
   {
@@ -2009,8 +2009,8 @@
     "manual": "Parziale",
     "prs": "1;177;183;1336",
     "todo": "Nessuno nel perimetro software 1.0.0.",
-    "tests": "Modalità legacy ricollaudata nel verbale #1996, #1499 chiusa: policy legacy blocca i video esterni; Show player con plugin Vimeo disabilitato dà indisponibilità senza accredito. Restano riproduzione ed errori effettivi per gli altri provider, browser/dispositivi e scenari di guasto reali. La componente operativa Cloudflare Stream non è un gate 1.0.0; le altre prove restano previste.",
-    "criteria": "Errori, disattivazione e compatibilità di YouTube, Vimeo e HTML5; contratto, disattivazione e regressioni automatiche restano obbligatori anche per Cloudflare Stream."
+    "tests": "Modalità legacy ricollaudata nel verbale #1996, #1499 chiusa: policy legacy blocca i video esterni; Show player con plugin Vimeo disabilitato dà indisponibilità senza accredito. Restano riproduzione ed errori effettivi per gli altri provider, browser/dispositivi e scenari di guasto reali.",
+    "criteria": "Errori/disattivazione/compatibilità dei quattro plugin distribuiti."
   },
   {
     "id": "PVD-06",
@@ -2306,7 +2306,7 @@
     "manual": "Non eseguita",
     "prs": "202;1261",
     "todo": "Nessuno nel perimetro implementativo PBASE-04; eventuali difetti di collaudo saranno tracciati separatamente.",
-    "tests": "AC-109/117/118: eseguire i casi comuni e quelli operativi YouTube/Vimeo/HTML5; conservare i 40 scenari e i gate automatici. Le prove reali PV-CLOUDFLARESTREAM-01–08 sono rinviate.",
+    "tests": "Eseguire e registrare AC-109; AC-117; AC-118 e i 40 scenari secondo docs/PBASE04_COVERAGE.csv e docs/QA_TESTBOOK.md. Account, servizi remoti, CMP/CSP, browser, codec, override, backup e carico reale non certificati da CI.",
     "criteria": "Collaudo completo.  La matrice dedicata Matrice_collaudo_plugin_video_1.0.csv copre contratto comune e quattro provider. Verificare incluso/attivo/configurato come stati diversi, dipendenze compatibili e update che preserva stato, segreti esterni, riferimenti, dati e override. Nessuna cancellazione remota di video all'installazione/disinstallazione"
   },
   {
