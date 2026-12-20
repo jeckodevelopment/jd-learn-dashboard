@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-20T17:11:36.385789+00:00",
+  "generatedAt": "2026-12-20T17:53:39.513425+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "9a5a9e33f2527b9cbb3612112a3074c037ba73d3",
+  "sourceCommit": "75a8f4089d05329f16c0de51f6918e3e9a37ed12",
   "progress": 100.0,
   "developmentProgress": 100.0,
-  "manualAcceptanceProgress": 82.91,
+  "manualAcceptanceProgress": 83.33,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 194,
-    "requirements_not_run": 40,
-    "requirements_partial": 66,
+    "requirements_with_recorded_result": 195,
+    "requirements_not_run": 39,
+    "requirements_partial": 67,
     "requirements_passed": 128,
     "requirements_failed": 0,
-    "coverage_percent": 82.91,
+    "coverage_percent": 83.33,
     "fully_accepted_percent": 54.7
   },
   "macroareas": [
@@ -106,7 +106,7 @@
       "software_missing_criteria": 0,
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
-      "manual_acceptance_coverage_percent": 61.54,
+      "manual_acceptance_coverage_percent": 69.23,
       "manual_fully_accepted_percent": 23.08,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
@@ -171,6 +171,26 @@
     "p1": 5
   },
   "prs": [
+    {
+      "number": 2171,
+      "title": "docs(qa): verbale parziale di recapito NOT-01",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2171",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-20T17:53:21Z",
+      "mergedAt": "2026-12-20T17:53:18Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "76a9315455375a19e0c774b375ca8f2f4f8f2e6f",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50656673298"
+      }
+    },
     {
       "number": 2170,
       "title": "docs(qa): accettazione Joomla STU-03 su macOS, iOS e Android",
@@ -439,9 +459,9 @@
       "milestone": "1.0.0",
       "headSha": "e1668362d30d8c443d18ee2d05a17cfce18473a6",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50571778293"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1723,26 +1743,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "0dca9c1ffbab73798cfaec6936801c4d3ff6ca50",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2067,
-      "title": "docs(qa): registra workflow delegato e accesso del discente",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2067",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-18T21:15:45Z",
-      "mergedAt": "2026-12-18T21:15:43Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "b52ef860c4b7935a1ee161f66838447283a12991",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -27986,13 +27986,31 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-20_STU03_CROSS_DEVICE_RETRY.md#accettazione-integrale-stu-03",
         "evidence_note": "Su Joomla 6.2.2, stesso account sintetico: Safari Mac in pausa a 0:20 e Safari iPhone riparte da 0:20. Prima disconnessione: avviso esplicito, alla riapertura resta 0:20. Nella ripetizione isolata, dopo disconnessione e pausa a 1:28, riconnessione senza ricaricare il Mac; Safari iPhone e Chrome Android riprendono da 1:28. Evidenze precedenti su progressi e conflitti del quiz; idempotenza del batch verificata dalla regressione automatica."
+      },
+      {
+        "id": "QA-20261220-NOT01-OPERATIONAL-DELIVERY",
+        "requirement_ids": [
+          "NOT-01"
+        ],
+        "title": "NOT-01: recapito effettivo di nove tipi di notifiche operative",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-20",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50633110120/artifacts/17369365996",
+          "pr": 2166,
+          "commit": "0f96d9a9572369438bb675917d0b0476182b16ce"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-20_NOT01_OPERATIONAL_DELIVERY.md#collaudo-parziale-not-01",
+        "evidence_note": "Conferma iscrizione precedente, sospensione e riattivazione, promemoria da edizione in scadenza senza duplicato, completamento da testo, ricezione richiesta, approvazione, rifiuto, completamento da quiz e attestato disponibile verificati in Roundcube. Il rifiuto non contiene il marcatore privato. Pianificazione lasciata disabilitata; nessuna prova SMTP negativa o di fallback di lingua. PDF di attestato scaricato con il discente autenticato."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-20T16:59:12Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50652706748/artifacts/17377371411"
+    "createdAt": "2026-12-20T17:33:46Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50656673298/artifacts/17378202918"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
