@@ -181,7 +181,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "198;1124;1267;1288",
+    "prs": "198;1124;1267;1288;2178",
     "todo": "Nessuno nel perimetro software 1.0.0: 2 criteri implementati con evidenze. I due criteri non verificabili dipendono da scansioni su browser, provider e hosting configurati.",
     "tests": "Collaudo AC-28/29 su account Cloudflare di prova: protezione signed URL e origin esatta, emissione/rinnovo autorizzato, download negato, assenza di segreti in Network/cache/log e comportamento delle risorse remote prima, durante e dopo consenso/revoca. Nessun test live eseguito.",
     "criteria": "Token Cloudflare.  Per i video riservati verificare sul server identità, livello di accesso corrente, disponibilità del corso e ulteriori vincoli didattici prima di rilasciare un token. Richiedere signed URLs sul contenuto, impostare durata limitata e rinnovo autorizzato, non abilitare il download salvo scelta esplicita. Nessuna chiave API o chiave di firma nel browser, nei contenuti o nei log. La restrizione di dominio è complementare, non sostituisce il controllo utente. Anche poster e altre risorse esterne devono rispettare la configurazione di riservatezza e consenso"
@@ -2238,7 +2238,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "1;1342",
+    "prs": "1;1342;2178",
     "todo": "Nessuno nel perimetro software approvato. Mantiene i gate; nuove lacune riproducibili richiedono correzioni.",
     "tests": "AC-115: configurazione server e rotazione Stream reali; ispezione config, export, log, browser, ZIP, protezione backup e storage, proxy/cache e ruoli. Eventuali token letterali preesistenti richiedono sostituzione/rotazione e valutazione delle copie. Collaudo non eseguito.",
     "criteria": "Segreti e dati.  SecretProvider/configurazione server protetta, chiavi separate dal database ove necessarie, nessun segreto nei form lezione, DTO, export, log o pacchetti. Primitive crittografiche sicure mantenute, cache personale corretta, risposte quiz non anticipate e nessuna crittografia proprietaria improvvisata. Un normale campo password del form non viene considerato automaticamente cifratura a riposo"

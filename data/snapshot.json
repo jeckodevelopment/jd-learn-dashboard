@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-20T19:35:23.291436+00:00",
+  "generatedAt": "2026-12-20T20:14:56.038516+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "406c6ea346f40d66d3a71e9341bcca50329888ae",
+  "sourceCommit": "066823e13d3b20aee0f63423e7418a2fbb3ab4dc",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 83.33,
@@ -165,7 +165,7 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 2,
+    "prOpen": 1,
     "issuesOpen": 6,
     "p0": 0,
     "p1": 5
@@ -173,41 +173,41 @@
   "prs": [
     {
       "number": 2176,
-      "title": "Video locali su hosting condiviso senza ffprobe obbligatorio",
+      "title": "Supporta video MP4 su hosting condiviso senza ffprobe obbligatorio",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/2176",
       "status": "open",
       "draft": false,
-      "updated": "2026-12-20T19:34:12Z",
+      "updated": "2026-12-20T20:13:08Z",
       "mergedAt": null,
       "labels": [
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "80f1195f6d48c8a204c23b64e62945bf4589dba6",
+      "headSha": "f9a0bf2d740e8ec5082cf1dec7cdc18435fc6a1e",
       "ci": {
         "status": "in_progress",
         "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50670311442"
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50674344118"
       }
     },
     {
       "number": 2178,
       "title": "fix: configura Cloudflare Stream su hosting Joomla condiviso",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/2178",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-20T19:32:27Z",
-      "mergedAt": null,
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-20T20:14:36Z",
+      "mergedAt": "2026-12-20T20:14:34Z",
       "labels": [
         "bug",
         "P1"
       ],
       "milestone": "1.0.0",
-      "headSha": "063eb1934ff5925d92bbbe739aaaa4e65e17b55b",
+      "headSha": "9774a893a752cb117f1a76bb243fd4d32bb82dcd",
       "ci": {
         "status": "completed",
-        "conclusion": "failure",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50670123327"
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50673309169"
       }
     },
     {
@@ -362,9 +362,9 @@
       "milestone": "1.0.0",
       "headSha": "c79fe68c0976761ccbd5351c3e9e2a7819280cd4",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50644972665"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -382,9 +382,9 @@
       "milestone": "1.0.0",
       "headSha": "ed3a441d1c80de6672129194ec41d3d74acf3958",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50636836565"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -402,9 +402,9 @@
       "milestone": "1.0.0",
       "headSha": "0f96d9a9572369438bb675917d0b0476182b16ce",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50633110120"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1759,26 +1759,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "6ff292b5e6f208b65b4e954803d53417dde23381",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2073,
-      "title": "docs(qa): registra il collaudo lifecycle di percorsi e corsi condivisi",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2073",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-18T22:09:38Z",
-      "mergedAt": "2026-12-18T22:09:35Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "3f69f4a96c73982ced573c0090b1e9df39ee4006",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -28080,9 +28060,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-20T19:32:28Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50669172240/artifacts/17383083933"
+    "name": "JD-Learn-0.74.70-dev",
+    "createdAt": "2026-12-20T20:10:29Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50673309169/artifacts/17385710236"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
