@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-20T18:20:10.283081+00:00",
+  "generatedAt": "2026-12-20T18:58:23.869953+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "5802fcb9b45163b1994da58b4a4a0a73e697891a",
+  "sourceCommit": "40a7bc05fd02a53dfbc78d79264d19237da596df",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 83.33,
   "manualAcceptance": {
     "requirements_with_recorded_result": 195,
     "requirements_not_run": 39,
-    "requirements_partial": 66,
-    "requirements_passed": 129,
+    "requirements_partial": 65,
+    "requirements_passed": 130,
     "requirements_failed": 0,
     "coverage_percent": 83.33,
-    "fully_accepted_percent": 55.13
+    "fully_accepted_percent": 55.56
   },
   "macroareas": [
     {
@@ -27,7 +27,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 100.0,
-      "manual_fully_accepted_percent": 86.05,
+      "manual_fully_accepted_percent": 88.37,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -171,6 +171,46 @@
     "p1": 5
   },
   "prs": [
+    {
+      "number": 2174,
+      "title": "docs(qa): accetta UI-16 dopo conferma e revoca del consenso",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2174",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-20T18:58:17Z",
+      "mergedAt": "2026-12-20T18:58:15Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "983ccefce185488edf211b63a167c4b87c6f51d1",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50663540817"
+      }
+    },
+    {
+      "number": 2173,
+      "title": "docs(release): rinvia Cloudflare Stream oltre la 1.0.0",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2173",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-20T18:58:05Z",
+      "mergedAt": "2026-12-20T18:58:03Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "e8cb67e18c4a0866160a3bc81cb1ffe57d42f30d",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50663409024"
+      }
+    },
     {
       "number": 2172,
       "title": "docs(qa): accetta PRI-02 su Joomla Privacy",
@@ -403,9 +443,9 @@
       "milestone": "1.0.0",
       "headSha": "300ceb0a4b22771c331359a64d7e8764df163566",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50575228804"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -422,9 +462,9 @@
       "milestone": "1.0.0",
       "headSha": "11577a4631c270a03a8ca283f3a959683367f032",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50574350107"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -441,9 +481,9 @@
       "milestone": "1.0.0",
       "headSha": "5db4e4fc3a8a590f8ac4eb68ecb4d646b02b0b6a",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50573529216"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1703,46 +1743,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "b33fe93c6f358bd2651205261f13b556a1a1b879",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2069,
-      "title": "docs(qa): registra gate video e blocco dei campi docente",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2069",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-18T21:36:38Z",
-      "mergedAt": "2026-12-18T21:36:34Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "a7831738208f7c587175442bb68df9c7afffd08f",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2068,
-      "title": "docs(qa): registra isolamento delle edizioni e controllo autore/provider",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2068",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-18T21:27:27Z",
-      "mergedAt": "2026-12-18T21:27:25Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "f06d047c9400994d187209f0ff7f7ab9c2992f9f",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -28022,13 +28022,31 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-20_PRI02_EXPORT_RESTORE.md",
         "evidence_note": "Su Joomla 6.2.2 la richiesta Export è stata creata da backend, confermata dal discente con il token ricevuto via email e scaricata come XML; verificati domini JD Learn e assenza dell’identità dell’altro account. Evidenza nativa precedente a due soggetti per export e rimozione. In laboratorio backup a freddo, ripristino isolato e riapplicazione della richiesta confermata hanno dissociato identità e risposta, senza alterare risultato, altro discente o attestato; ripetizione idempotente."
+      },
+      {
+        "id": "QA-20261220-UI16-CONSENT-FULL",
+        "requirement_ids": [
+          "UI-16"
+        ],
+        "title": "UI-16: preferenze, conferma e revoca senza alterare gli avvisi di corso",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-20",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50633110120/artifacts/17369365996",
+          "pr": 2166,
+          "commit": "0f96d9a9572369438bb675917d0b0476182b16ce"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-20_UI16_CONSENT.md",
+        "evidence_note": "Scenario AC-143 su Joomla reale: da tastiera la casella vuota non invia; adesione esplicita, stato pendente, conferma via link ricevuto, persistenza dopo reload e revoca. Registro con tre timestamp; due comunicazioni operative dopo la revoca recapitate via SMTP una sola volta ciascuna. Titoli Joomla distinti, colonna e viewport già verbalizzati."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-20T18:18:55Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50661517467/artifacts/17380637539"
+    "createdAt": "2026-12-20T18:39:13Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50663540817/artifacts/17381222509"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
