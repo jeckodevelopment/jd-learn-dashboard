@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-20T20:47:37.957216+00:00",
+  "generatedAt": "2026-12-20T21:06:21.768572+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "261e728ba2abfc3913c791e36c86d2efd6ed1e3a",
+  "sourceCommit": "ae9dd58743c31bc661557e49070f16147c0ba283",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 83.33,
   "manualAcceptance": {
     "requirements_with_recorded_result": 195,
     "requirements_not_run": 39,
-    "requirements_partial": 64,
-    "requirements_passed": 131,
+    "requirements_partial": 63,
+    "requirements_passed": 132,
     "requirements_failed": 0,
     "coverage_percent": 83.33,
-    "fully_accepted_percent": 55.98
+    "fully_accepted_percent": 56.41
   },
   "macroareas": [
     {
@@ -123,7 +123,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 94.74,
-      "manual_fully_accepted_percent": 52.63,
+      "manual_fully_accepted_percent": 55.26,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -172,23 +172,43 @@
   },
   "prs": [
     {
-      "number": 2180,
-      "title": "docs(qa): accetta CORE-08 per l’integrazione nativa Privacy Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2180",
+      "number": 2181,
+      "title": "docs(qa): accetta SCR-07 per il recupero dei salvataggi",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2181",
       "status": "open",
       "draft": false,
-      "updated": "2026-12-20T20:46:33Z",
+      "updated": "2026-12-20T21:06:03Z",
       "mergedAt": null,
       "labels": [
         "documentation",
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "caad74926ed40e6e1733bcd664678fbc40e0c8d9",
+      "headSha": "faa179597ee2314ea58bbcbb840bf8df8bdae742",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50677863926"
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50678774678"
+      }
+    },
+    {
+      "number": 2180,
+      "title": "docs(qa): accetta CORE-08 per l’integrazione nativa Privacy Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2180",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-20T21:06:04Z",
+      "mergedAt": "2026-12-20T21:06:01Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "1c2f5ea536cc0c363e80d6ce8378598f659e9a38",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50678395706"
       }
     },
     {
@@ -322,9 +342,9 @@
       "milestone": "1.0.0",
       "headSha": "e8cb67e18c4a0866160a3bc81cb1ffe57d42f30d",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50663409024"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -342,9 +362,9 @@
       "milestone": "1.0.0",
       "headSha": "f5e95d72c17835c166e760236ea79bcd80ca3009",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50661517500"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1739,26 +1759,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "012622750974dd61411f981e461182ed10bf499b",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2078,
-      "title": "Registra collaudi Joomla su percorsi delegati e sostituzione del video",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2078",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-18T22:42:08Z",
-      "mergedAt": "2026-12-18T22:42:05Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "f82672f86da73faac518228c5a3950b86ed918ab",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -28074,13 +28074,31 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-20_DOC04_TECHNICAL_REFERENCE.md#esito-integrale-doc-04",
         "evidence_note": "Adozione cumulativa: installazione pulita 1.0.0 con checksum, upgrade nativo della build esatta .70 con dati preservati, menu e ACL Joomla, Smart Search reale, Privacy ed SMTP reali, Vimeo, Scheduler disabilitato e ripristino a freddo di DB, allegati e attestati su cloni separati. Nessuna pubblicazione o verifica Cloudflare inferita."
+      },
+      {
+        "id": "QA-20261220-CORE08-NATIVE-PRIVACY-FULL",
+        "requirement_ids": [
+          "CORE-08"
+        ],
+        "title": "CORE-08: capacità bilingui, export nativo e rimozione con conservazione",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-20",
+        "build": {
+          "version": "0.74.70-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50673309169/artifacts/17385710236",
+          "pr": 2178,
+          "commit": "066823e13d3b20aee0f63423e7418a2fbb3ab4dc"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-20_CORE08_PRIVACY_ACCEPTANCE.md#esito-integrale-core-08",
+        "evidence_note": "Su Joomla nativo 0.74.70-dev: sei classi IT/EN, anteprima in sola lettura con cinque finestre, export rifiutato se pendente e dieci domini sulla richiesta confermata; richiesta e consenso propri presenti, soggetto estraneo e segreto esclusi. Rimozione rifiutata con attestato conservato e se pendente, dissociazione idempotente senza alterare lo storico. Conferma email, risposte e ripristino già registrati in PRI-02."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.70-dev",
-    "createdAt": "2026-12-20T20:43:34Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50676777807/artifacts/17386811876"
+    "createdAt": "2026-12-20T21:03:44Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50678774678/artifacts/17387413751"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
