@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-20T20:41:23.216263+00:00",
+  "generatedAt": "2026-12-20T20:43:26.134701+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "066823e13d3b20aee0f63423e7418a2fbb3ab4dc",
+  "sourceCommit": "7c8d6082566224e5e491a2e261995867ace01633",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 83.33,
   "manualAcceptance": {
     "requirements_with_recorded_result": 195,
     "requirements_not_run": 39,
-    "requirements_partial": 65,
-    "requirements_passed": 130,
+    "requirements_partial": 64,
+    "requirements_passed": 131,
     "requirements_failed": 0,
     "coverage_percent": 83.33,
-    "fully_accepted_percent": 55.56
+    "fully_accepted_percent": 55.98
   },
   "macroareas": [
     {
@@ -155,7 +155,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 8,
       "manual_acceptance_coverage_percent": 100.0,
-      "manual_fully_accepted_percent": 40.0,
+      "manual_fully_accepted_percent": 46.67,
       "missing_criteria": 5,
       "unverifiable_criteria": 3,
       "unassessed_criteria": 0
@@ -165,12 +165,32 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 3,
+    "prOpen": 2,
     "issuesOpen": 6,
     "p0": 0,
     "p1": 5
   },
   "prs": [
+    {
+      "number": 2180,
+      "title": "docs(qa): accetta CORE-08 per l’integrazione nativa Privacy Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2180",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-12-20T20:43:01Z",
+      "mergedAt": null,
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "11f8e6af144bea7823bb6d450053e11b075d8756",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50675626652"
+      }
+    },
     {
       "number": 2176,
       "title": "Supporta video MP4 su hosting condiviso senza ffprobe obbligatorio",
@@ -191,33 +211,13 @@
       }
     },
     {
-      "number": 2180,
-      "title": "docs(qa): accetta CORE-08 per l’integrazione nativa Privacy Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2180",
-      "status": "open",
-      "draft": false,
-      "updated": "2026-12-20T20:25:06Z",
-      "mergedAt": null,
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "11f8e6af144bea7823bb6d450053e11b075d8756",
-      "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50675626652"
-      }
-    },
-    {
       "number": 2179,
       "title": "docs(qa): accetta DOC-04 dopo verifica del riferimento tecnico",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/2179",
-      "status": "open",
+      "status": "merged",
       "draft": false,
-      "updated": "2026-12-20T20:22:04Z",
-      "mergedAt": null,
+      "updated": "2026-12-20T20:43:02Z",
+      "mergedAt": "2026-12-20T20:42:59Z",
       "labels": [
         "documentation",
         "P2"
@@ -1779,26 +1779,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "5a1cbaf90369ba4d901dfd0078cc5e199f3bc91c",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2075,
-      "title": "Registra collaudo percorsi bilingui e reinstallazione 0.74.69-dev",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2075",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-18T22:21:08Z",
-      "mergedAt": "2026-12-18T22:21:06Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "6ff292b5e6f208b65b4e954803d53417dde23381",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -28096,6 +28076,24 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-20_UI16_CONSENT.md",
         "evidence_note": "Scenario AC-143 su Joomla reale: da tastiera la casella vuota non invia; adesione esplicita, stato pendente, conferma via link ricevuto, persistenza dopo reload e revoca. Registro con tre timestamp; due comunicazioni operative dopo la revoca recapitate via SMTP una sola volta ciascuna. Titoli Joomla distinti, colonna e viewport già verbalizzati."
+      },
+      {
+        "id": "QA-20261220-DOC04-TECHNICAL-REFERENCE-FULL",
+        "requirement_ids": [
+          "DOC-04"
+        ],
+        "title": "DOC-04: riferimento tecnico, installazione, upgrade e ripristino",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-20",
+        "build": {
+          "version": "0.74.70-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50673309169/artifacts/17385710236",
+          "pr": 2178,
+          "commit": "066823e13d3b20aee0f63423e7418a2fbb3ab4dc"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-20_DOC04_TECHNICAL_REFERENCE.md#esito-integrale-doc-04",
+        "evidence_note": "Adozione cumulativa: installazione pulita 1.0.0 con checksum, upgrade nativo della build esatta .70 con dati preservati, menu e ACL Joomla, Smart Search reale, Privacy ed SMTP reali, Vimeo, Scheduler disabilitato e ripristino a freddo di DB, allegati e attestati su cloni separati. Nessuna pubblicazione o verifica Cloudflare inferita."
       }
     ]
   },
