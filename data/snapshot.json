@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-20T03:51:07.843734+00:00",
+  "generatedAt": "2026-12-20T04:00:45.494109+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "9cc05d4c8bf5c37000ffb1b64b91e1c3288af39e",
+  "sourceCommit": "b40f88c7517c6fb9b3ff7923322481f17107595f",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.91,
@@ -165,31 +165,12 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 2,
-    "issuesOpen": 7,
+    "prOpen": 1,
+    "issuesOpen": 4,
     "p0": 0,
-    "p1": 4
+    "p1": 3
   },
   "prs": [
-    {
-      "number": 2161,
-      "title": "Correggi categoria corso, decisione obsoleta e gruppo risposte",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2161",
-      "status": "open",
-      "draft": false,
-      "updated": "2026-12-20T03:04:44Z",
-      "mergedAt": null,
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "d3b1755d7b70d54f07df9521b76dce8a5be8cff8",
-      "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50572541466"
-      }
-    },
     {
       "number": 2163,
       "title": "Documenta il collaudo EDGE-14 su fixture di laboratorio",
@@ -208,6 +189,25 @@
         "status": "completed",
         "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50571052110"
+      }
+    },
+    {
+      "number": 2161,
+      "title": "Correggi categoria corso, decisione obsoleta e gruppo risposte",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2161",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-20T04:00:24Z",
+      "mergedAt": "2026-12-20T04:00:22Z",
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "ad82c66be3a6751ec447065144b66123ad368a29",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50577761312"
       }
     },
     {
@@ -1768,26 +1768,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 2057,
-      "title": "Registra collaudi serali su attestato storico e quiz sospeso",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2057",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-18T19:58:53Z",
-      "mergedAt": "2026-12-18T19:58:50Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "a9f5280579578dd9f1bd36443fbe4fc221845306",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1813,42 +1793,6 @@
         "P1"
       ],
       "updated": "2026-12-20T01:46:05Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 2114,
-      "title": "EDGE-14: saving course copy silently replaces a trashed category",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2114",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-19T22:09:08Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 2127,
-      "title": "Banca domande: il gruppo «Opzioni di risposta» non ha un nome accessibile",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2127",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "accessibility",
-        "P2"
-      ],
-      "updated": "2026-12-19T22:07:07Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 2137,
-      "title": "Registro richieste: una decisione da scheda obsoleta apre una pagina 409 invece di tornare al roster",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2137",
-      "priority": "Non assegnata",
-      "labels": [
-        "bug"
-      ],
-      "updated": "2026-12-19T22:05:31Z",
       "milestone": "1.0.0"
     },
     {
@@ -27917,8 +27861,8 @@
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-20T03:49:49Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50576922072/artifacts/17345933592"
+    "createdAt": "2026-12-20T03:58:09Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50577761223/artifacts/17346183673"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

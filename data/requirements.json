@@ -236,7 +236,7 @@
     "state": "Completata",
     "scope": "Misto",
     "manual": "Superata",
-    "prs": "70;143;187;449;452;457;1276;1458;1462;1472;1603;1693;1700;1957;1963;1965;2085",
+    "prs": "70;143;187;449;452;457;1276;1458;1462;1472;1603;1693;1700;1957;1963;1965;2085;2161",
     "todo": "Nessuno nel perimetro software 1.0.0; verifiche automatiche e collaudo manuale distinti.",
     "tests": "Nessuna nel perimetro applicativo del requisito. La configurazione della capienza nel verbale è di fixture, non una verifica di una UI di gestione edizioni.",
     "criteria": "Inizia automatico e ammissione manuale singola con controllo livello Joomla."
@@ -467,7 +467,7 @@
     "state": "Completata",
     "scope": "Misto",
     "manual": "Superata",
-    "prs": "13;120;194;732;1455;1457;1461;1698;1759;1958;1971",
+    "prs": "13;120;194;732;1455;1457;1461;1698;1759;1958;1971;2161",
     "todo": "Nessuno nella sola eccezione amministrativa AC-131.",
     "tests": "Nessuna per AC-131 nel perimetro 1.0.0. La decisione non estende l’accettazione ad altri requisiti quiz.",
     "criteria": "Sola amministrazione banca esistente: elenco/form, crea/duplica/elimina (AC-131)."
@@ -742,7 +742,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "190;530;1332;2095",
+    "prs": "190;530;1332;2095;2161",
     "todo": "Nessuno.",
     "tests": "Collaudo manuale Joomla AC-16/90 e FE12-04/05, lettori schermo, tastiera, contrasto, zoom, override/dispositivi e media reali; verificare CI della candidata. Nessuna attestazione WCAG 2.2 AA.",
     "criteria": "Obiettivo progettuale WCAG 2.2 AA per le schermate realizzate: tastiera, focus visibile, etichette, errori comprensibili, contrasto, zoom, ridisposizione, alternative testuali, sottotitoli e trascrizioni dove pertinenti. Verifica automatica e manuale; il componente non può rendere accessibile da solo un PDF o un video caricato dall'autore"
@@ -1820,7 +1820,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Parziale",
-    "prs": "110;1267",
+    "prs": "110;1267;2161",
     "todo": "Nessuno nel perimetro core approvato.",
     "tests": "Sul clone categoria in uso non eliminabile via Joomla; cestinata nasconde il corso e blocca l’aula (404), ripubblicata ripristina lo stesso accesso. Vimeo disabilitato senza player o credito implicito; progresso preesistente conservato. Restano categoria già fisicamente assente con diagnostica e cancellazione di modello attestato referenziato. Upgrade nativi preservano custom mail, ACL, override e identificativi/PDF storico.",
     "criteria": "Rimozione delle configurazioni.  Livello Joomla eliminato o categoria mancante: nessun fallback a Public; corso non fruibile con avviso amministrativo. Provider disabilitato non cancella i video né consente completamenti manuali impliciti. Modello attestato usato non eliminabile senza conservare gli snapshot già emessi. Un aggiornamento del pacchetto conserva template email personalizzati, permessi, file di override e identificatori dei documenti"
