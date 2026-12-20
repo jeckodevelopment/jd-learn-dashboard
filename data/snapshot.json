@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-20T00:47:20.518759+00:00",
+  "generatedAt": "2026-12-20T01:00:08.180428+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "b331e46e5bb394ef87c5cdc52c050f7cc3fa2263",
+  "sourceCommit": "2d8671914af108b1456fb0f65f2f8f59e547f357",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.91,
@@ -165,12 +165,51 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 0,
+    "prOpen": 1,
     "issuesOpen": 21,
     "p0": 0,
     "p1": 11
   },
   "prs": [
+    {
+      "number": 2151,
+      "title": "fix(curriculum): conserva le modifiche quando si apre Regole didattiche",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2151",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-20T00:59:04Z",
+      "mergedAt": null,
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "2005e7653e46e6d10703952b3fa32e2ed9e7ff13",
+      "ci": {
+        "status": "completed",
+        "conclusion": "failure",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50562310348"
+      }
+    },
+    {
+      "number": 2150,
+      "title": "docs(qa): collauda la gestione nativa dei docenti",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2150",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-20T00:59:49Z",
+      "mergedAt": "2026-12-20T00:59:47Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "a745509566c58e1989acf0afc20b9905e80f219c",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50561611305"
+      }
+    },
     {
       "number": 2149,
       "title": "docs(qa): collauda in aula provider e categoria EDGE-14",
@@ -406,9 +445,9 @@
       "milestone": "1.0.0",
       "headSha": "8984200ffdeaa24353f7b0524c415290dfd4a246",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50539622185"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -426,9 +465,9 @@
       "milestone": "1.0.0",
       "headSha": "a2649e6fffc36caf293bcd11eca66448a5a1a922",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50537940283"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1733,26 +1772,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "8d2ef64134d502931372bfd00c4f346087f19cbe",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2039,
-      "title": "docs(qa): registra localizzazione Joomla e scadenza quiz da Scheduler",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2039",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-18T17:52:54Z",
-      "mergedAt": "2026-12-18T17:52:52Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "7ce0e7b787e8dbcb1145f0bdcd484dc5c251a560",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -28013,13 +28032,31 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-20_EDGE14_NATIVE_UPGRADES.md#aula-e-catalogo-provider-e-categoria",
         "evidence_note": "Nuovo discente sintetico su Joomla 6.2.2: iframe Vimeo 1→0→1, 0% e nessuna azione manuale durante l’indisponibilità, iscrizione storica invariata al 100%; con categoria cestinata catalogo senza corso e aula 404, dopo ripubblicazione riapre a 0% senza nuova iscrizione. Impostazioni ripristinate. Nessuna prova di categoria fisicamente assente o modello referenziato."
+      },
+      {
+        "id": "QA-20261220-CORE20-TEACHERS-TOOLBAR-AND-HISTORY",
+        "requirement_ids": [
+          "CORE-20"
+        ],
+        "title": "Toolbar, paginazione e versioni native docenti",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-20",
+        "build": {
+          "version": "1.0.2",
+          "artifact_url": null,
+          "pr": null,
+          "commit": "c7a3b9baea64daf2f7eb56bf9b38a6229ef82eaa"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-20_NATIVE_TEACHER_TOOLBAR.md#docenti-ricerca-stato-e-versioni",
+        "evidence_note": "Su Joomla: Search teachers EN via Invio per nome e id, Clear; Publish/Unpublish multipli da selezione tastiera, ID decrescente, 5+1 senza duplicati tra pagine, filtro Trashed e Restore ritornano al medesimo profilo Unpublished; nativo Versions ripristina la biografia. Ruolo amministratore e viewport desktop, non le altre liste."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-20T00:43:53Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50560319508/artifacts/17338832644"
+    "createdAt": "2026-12-20T00:59:15Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50561611305/artifacts/17338998998"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
