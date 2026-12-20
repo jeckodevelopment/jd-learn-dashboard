@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-20T15:47:32.976852+00:00",
+  "generatedAt": "2026-12-20T17:00:31.636315+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "530ec06a8dcf1410a14bf8d9dfb504dec56c75c7",
+  "sourceCommit": "9a5a9e33f2527b9cbb3612112a3074c037ba73d3",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.91,
   "manualAcceptance": {
     "requirements_with_recorded_result": 194,
     "requirements_not_run": 40,
-    "requirements_partial": 67,
-    "requirements_passed": 127,
+    "requirements_partial": 66,
+    "requirements_passed": 128,
     "requirements_failed": 0,
     "coverage_percent": 82.91,
-    "fully_accepted_percent": 54.27
+    "fully_accepted_percent": 54.7
   },
   "macroareas": [
     {
@@ -59,7 +59,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 4,
       "manual_acceptance_coverage_percent": 89.47,
-      "manual_fully_accepted_percent": 68.42,
+      "manual_fully_accepted_percent": 73.68,
       "missing_criteria": 0,
       "unverifiable_criteria": 4,
       "unassessed_criteria": 0
@@ -171,6 +171,26 @@
     "p1": 5
   },
   "prs": [
+    {
+      "number": 2170,
+      "title": "docs(qa): accettazione Joomla STU-03 su macOS, iOS e Android",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2170",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-20T17:00:08Z",
+      "mergedAt": "2026-12-20T17:00:05Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "78d885f51df4c61a9fa446912f9a3df771062c00",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50652706748"
+      }
+    },
     {
       "number": 2169,
       "title": "docs(qa): accettazione integrale MAIL-06 su Joomla e SMTP reale",
@@ -1723,26 +1743,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "b52ef860c4b7935a1ee161f66838447283a12991",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2065,
-      "title": "docs: reconcile full QA acceptance statuses to unblock dashboard",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2065",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-18T21:05:46Z",
-      "mergedAt": "2026-12-18T21:05:44Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "75f30841f0cd520555d0d324f0021b196c7b7aa7",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -27968,13 +27968,31 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-20_SMTP_DELIVERY.md#accettazione-integrale-mail-06",
         "evidence_note": "Selezione parziale e sospensione già verificate su Joomla il 17/18 dicembre. Su istanza permanente: sospensione e riattivazione escludono/ripristinano l’unico corsista; il corso B non offre il corsista iscritto solo ad A. Anteprima con un destinatario e tag espanso, conferma esplicita e doppio clic: un job, una riga Sent con un tentativo, un recapito verificato in Roundcube."
+      },
+      {
+        "id": "QA-20261220-STU03-CROSS-DEVICE-RETRY-FULL",
+        "requirement_ids": [
+          "STU-03"
+        ],
+        "title": "STU-03: ripresa tra dispositivi e recupero dopo la perdita di rete",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-20",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50633110120/artifacts/17369365996",
+          "pr": 2166,
+          "commit": "0f96d9a9572369438bb675917d0b0476182b16ce"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-20_STU03_CROSS_DEVICE_RETRY.md#accettazione-integrale-stu-03",
+        "evidence_note": "Su Joomla 6.2.2, stesso account sintetico: Safari Mac in pausa a 0:20 e Safari iPhone riparte da 0:20. Prima disconnessione: avviso esplicito, alla riapertura resta 0:20. Nella ripetizione isolata, dopo disconnessione e pausa a 1:28, riconnessione senza ricaricare il Mac; Safari iPhone e Chrome Android riprendono da 1:28. Evidenze precedenti su progressi e conflitti del quiz; idempotenza del batch verificata dalla regressione automatica."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-20T15:46:05Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50644972665/artifacts/17374151381"
+    "createdAt": "2026-12-20T16:59:12Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50652706748/artifacts/17377371411"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
