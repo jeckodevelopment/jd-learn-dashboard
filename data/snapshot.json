@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-20T14:32:50.663713+00:00",
+  "generatedAt": "2026-12-20T15:47:32.976852+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "d26ff9f6ba4da09a5cb32c8fcde9a3d9b37f4c23",
+  "sourceCommit": "530ec06a8dcf1410a14bf8d9dfb504dec56c75c7",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 82.91,
   "manualAcceptance": {
     "requirements_with_recorded_result": 194,
     "requirements_not_run": 40,
-    "requirements_partial": 68,
-    "requirements_passed": 126,
+    "requirements_partial": 67,
+    "requirements_passed": 127,
     "requirements_failed": 0,
     "coverage_percent": 82.91,
-    "fully_accepted_percent": 53.85
+    "fully_accepted_percent": 54.27
   },
   "macroareas": [
     {
@@ -107,7 +107,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 61.54,
-      "manual_fully_accepted_percent": 15.38,
+      "manual_fully_accepted_percent": 23.08,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 5,
+    "issuesOpen": 6,
     "p0": 0,
-    "p1": 3
+    "p1": 5
   },
   "prs": [
+    {
+      "number": 2169,
+      "title": "docs(qa): accettazione integrale MAIL-06 su Joomla e SMTP reale",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2169",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-20T15:47:16Z",
+      "mergedAt": "2026-12-20T15:47:14Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "c79fe68c0976761ccbd5351c3e9e2a7819280cd4",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50644972665"
+      }
+    },
     {
       "number": 2167,
       "title": "docs(qa): accettazione CORE-06 sul collaudo IT/EN",
@@ -1728,37 +1748,32 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 2064,
-      "title": "Registra collaudi serali su conservazione modelli e chiusura del clone",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2064",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-18T20:50:09Z",
-      "mergedAt": "2026-12-18T20:50:07Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "ebb282904e084b68f230e3caebf744e7f7615ce8",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
     {
+      "number": 2168,
+      "title": "Manual enrollment: UI says no automatic notifications, but queues enrollment confirmation",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2168",
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-20T15:08:00Z",
+      "milestone": "1.0.0"
+    },
+    {
       "number": 2164,
       "title": "CORE-20: Clear in Banca domande azzera i risultati ma mantiene i filtri mostrati",
       "url": "https://github.com/jeckodevelopment/jd_learn/issues/2164",
-      "priority": "Non assegnata",
-      "labels": [],
-      "updated": "2026-12-20T11:41:22Z",
-      "milestone": null
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-20T14:35:35Z",
+      "milestone": "1.0.0"
     },
     {
       "number": 1763,
@@ -27935,13 +27950,31 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-20_CORE06_LOCALIZATION_ACCEPTANCE.md#esito-integrale-core-06",
         "evidence_note": "Riconcilia AC-20/62: quattro override Joomla Site/Administrator IT/EN e fallback dopo upgrade, frontend e associazioni native, conservazione dei modelli email personalizzati, lingua del PDF congelata e storico invariato. Oggi verificati tredici stati di vista/forma in ciascuna lingua e errore video localizzato senza nuova lezione; #2119 corretto e ricollaudato separatamente. Nessun recapito SMTP, che appartiene a CORE-18."
+      },
+      {
+        "id": "QA-20261220-MAIL06-FULL",
+        "requirement_ids": [
+          "MAIL-06"
+        ],
+        "title": "MAIL-06: comunicazione operativa selettiva e consegna SMTP unica",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-20",
+        "build": {
+          "version": "0.74.69-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50633110120/artifacts/17369365996",
+          "pr": 2166,
+          "commit": "0f96d9a9572369438bb675917d0b0476182b16ce"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_0.74.69_2026-12-20_SMTP_DELIVERY.md#accettazione-integrale-mail-06",
+        "evidence_note": "Selezione parziale e sospensione già verificate su Joomla il 17/18 dicembre. Su istanza permanente: sospensione e riattivazione escludono/ripristinano l’unico corsista; il corso B non offre il corsista iscritto solo ad A. Anteprima con un destinatario e tag espanso, conferma esplicita e doppio clic: un job, una riga Sent con un tentativo, un recapito verificato in Roundcube."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.69-dev",
-    "createdAt": "2026-12-20T14:30:16Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50636836565/artifacts/17370812291"
+    "createdAt": "2026-12-20T15:46:05Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50644972665/artifacts/17374151381"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
