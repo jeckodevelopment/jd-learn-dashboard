@@ -82,7 +82,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Superata",
-    "prs": "65;183;192;861;863;920;927;928;1469;2100;2101",
+    "prs": "65;183;192;861;863;920;927;928;1469;2100;2101;2155",
     "todo": "Nessuno: non vi sono residui implementativi AUT-04 nel perimetro software approvato 1.0.0; i cinque criteri risultano implementati con evidenza CI. Non equivale a collaudo Joomla.",
     "tests": "Nessuna per i cinque criteri AUT-04 in 1.0.0: cronologia, bozza didattica, impatto, migrazione esplicita e integrità dello storico.",
     "criteria": "Versioni.  La revisione editoriale usa Joomla Content History, con confronto e ripristino autorizzati. Il normale salvataggio dei dati promozionali di un corso pubblicato aggiorna la scheda corrente e conserva lo stato pubblicato. Il percorso di modifica distingue chiaramente dati editoriali e programma didattico, senza una classificazione aggiuntiva obbligatoria per ogni normale salvataggio. Modifiche di struttura, lezioni, materiali, obbligatorietà o valutazione si preparano in una copia di lavoro completa del programma corrente e si pubblicano come nuova versione didattica, con conferma dell’impatto. Gli iscritti esistenti restano sulla versione assegnata; i nuovi usano la versione attiva. Migrazione degli iscritti solo esplicita, con anteprima dell’impatto e mappatura delle equivalenze. Un aggiornamento o un ripristino editoriale non revoca attestati, non azzera risultati e non sovrascrive contenuti didattici storici."
@@ -225,7 +225,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Parziale",
-    "prs": "1289",
+    "prs": "1289;2155",
     "todo": "Nessuno; la matrice delle identità/equivalenze e la regressione di rifiuto delle sessioni obsolete sono documentate in docs/VIDEO.md.",
     "tests": "AC-31 parziale: sorgente remota sostituita su V2; già iscritto su V1 conserva 50% e nuovo iscritto su V2 parte da zero. Restano sessioni contemporanee dello stesso utente, ripetizione con MP4 locale nativo ed equivalenza/migrazione esplicita.",
     "criteria": "Sostituzione del video.  Posizione e intervalli fruiti sono associati all'identità/versione della risorsa. La sostituzione sostanziale del video segue AUT-04, con nuova versione o equivalenza esplicita; un semplice cambio di URL non deve applicare percentuali del vecchio video a un contenuto diverso"
@@ -423,7 +423,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Parziale",
-    "prs": "198;278;1278;1386;1974",
+    "prs": "198;278;1278;1386;1974;2155",
     "todo": "Nessuno nel perimetro 1.0.0; comportamento software implementato.",
     "tests": "AC-05/30: provider e account reali, capacità incomplete, errore temporaneo, consenso e regola tracciata invariata. Collaudo Joomla in attesa. Vimeo non riprodotto nel browser di prova nemmeno nel player diretto; nessuna inferenza sul completamento.",
     "criteria": "Se un provider non permette il tracciamento, l'autore deve scegliere una regola supportata prima della pubblicazione. Un errore momentaneo del player non converte automaticamente il requisito in completamento manuale"
