@@ -411,10 +411,10 @@
     "area": "PRO",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "138;183;198;1278;1758",
     "todo": "Nessuno nel perimetro 1.0.0; comportamento software implementato.",
-    "tests": "AC-44: provider/SDK e dispositivi reali, pause, velocità, seek e ripresa. Collaudo Joomla in attesa. Nel browser si riproducono circa 6,77, 10,64 e 8,57 secondi sovrapposti a 1,5×/2×; seek alla fine non dà credito. La visione lineare successiva accredita dopo la ricarica. Non copre altri dispositivi/provider o concorrenza.",
+    "tests": "Nessuna per i criteri 1.0.0 di PRO-04/AC-44. Matrice completa provider/dispositivi e benchmark restano separati.",
     "criteria": "Per video tracciabili, soglia predefinita: 90% degli intervalli unici del contenuto riprodotti. La soglia è configurabile, non una misura di apprendimento. Saltare alla fine non deve contare gli intervalli saltati. Non si sommano due volte le stesse porzioni viste. Cambio velocità, ripresa e sovrapposizione di sessioni hanno regole uniformi. L'evento ricevuto dal player non prova presenza o identità"
   },
   {
@@ -1599,10 +1599,10 @@
     "area": "LIFE",
     "state": "Completata",
     "scope": "Misto",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "102;1269;1270",
     "todo": "Nessuno nel perimetro software 1.0.0; vedere evidenze e verifiche residue, non equivale a collaudo.",
-    "tests": "AC-63: clone Joomla, rimozione nativa parziale con successivo riuso indirizzo da nuovo account, rifiuto per documento trattenuto; restano job/mail, policy, export/backup e conferma via email su sito.",
+    "tests": "Nessuna per LIFE-09/AC-63 nel perimetro del prodotto 1.0.0. Valutazione delle policy dell’installazione e approvazione del titolare restano separate.",
     "criteria": "Criteri baseline applicabili ai flussi core definiti in RELEASE_SCOPE_MATRIX.md."
   },
   {
@@ -2149,10 +2149,10 @@
     "area": "HTTP",
     "state": "Completata",
     "scope": "Misto",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "13;1256;1257;1964",
     "todo": "Nessuno riscontrato nel perimetro software dei contratti HTTP core; eventuali difetti di collaudo saranno tracciati.",
-    "tests": "Due azioni native in due schede sulla stessa identità convergono a una sola iscrizione e al 33%; restano altre operazioni core, contesa cross-account e retry/rete non collaudati.",
+    "tests": "Nessuna per HTTP-04/AC-105/106 nel perimetro 1.0.0. Matrice multi-provider e concorrenza degli attestati restano separate.",
     "criteria": "Criteri baseline applicabili ai flussi core definiti in RELEASE_SCOPE_MATRIX.md."
   },
   {

@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-21T11:32:49.540704+00:00",
+  "generatedAt": "2026-12-21T12:54:46.393373+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "9fbe641dd4c1801734c8f1dc0664d110ab8d92cd",
+  "sourceCommit": "7fff9af675e1638595cc13f278616b314275d9fd",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 86.32,
   "manualAcceptance": {
     "requirements_with_recorded_result": 202,
     "requirements_not_run": 32,
-    "requirements_partial": 50,
-    "requirements_passed": 152,
+    "requirements_partial": 47,
+    "requirements_passed": 155,
     "requirements_failed": 0,
     "coverage_percent": 86.32,
-    "fully_accepted_percent": 64.96
+    "fully_accepted_percent": 66.24
   },
   "macroareas": [
     {
@@ -43,7 +43,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 100.0,
-      "manual_fully_accepted_percent": 75.0,
+      "manual_fully_accepted_percent": 85.0,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -139,7 +139,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 52.94,
-      "manual_fully_accepted_percent": 33.33,
+      "manual_fully_accepted_percent": 35.29,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -165,12 +165,52 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 0,
-    "issuesOpen": 11,
+    "prOpen": 1,
+    "issuesOpen": 12,
     "p0": 0,
     "p1": 9
   },
   "prs": [
+    {
+      "number": 2205,
+      "title": "docs(qa): accetta LCM-05, PVD-05 e PERF-09 su Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2205",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-21T12:54:36Z",
+      "mergedAt": null,
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "80a9e25ecc706a78a6e43ed4b4e8c9532160202a",
+      "ci": {
+        "status": "queued",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50805152399"
+      }
+    },
+    {
+      "number": 2204,
+      "title": "docs(qa): accetta PRO-04, HTTP-04 e LIFE-09 su Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2204",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-21T12:54:22Z",
+      "mergedAt": "2026-12-21T12:54:18Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "ccd606637198799bd71204142c106cdcf20175a8",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50803458964"
+      }
+    },
     {
       "number": 2201,
       "title": "docs(qa): accetta EDGE-08 su sessioni Joomla concorrenti",
@@ -382,9 +422,9 @@
       "milestone": "1.0.0",
       "headSha": "eabd5eff23152b0b96fa72877d3597ccfefb0c5d",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50698950215"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -402,9 +442,9 @@
       "milestone": "1.0.0",
       "headSha": "b7df250e3cf160a9c80fbad12b0dffc6b64b8964",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50697502726"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -422,9 +462,9 @@
       "milestone": "1.0.0",
       "headSha": "44c3405e53a771ca057ed4115756c75be635bc07",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50695453738"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1732,28 +1772,21 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 2091,
-      "title": "Spiega quando le lezioni non sono apribili nell’anteprima editoriale",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2091",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-19T03:52:25Z",
-      "mergedAt": "2026-12-19T03:52:23Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "b4638fced4966290d44a942c1c30e4fd4d2d02bd",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 2203,
+      "title": "Aula: il programma a destra non resta sticky con Cassiopeia",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2203",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "updated": "2026-12-21T12:40:23Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 2202,
       "title": "CORE-10 / AC-129: i collegamenti ai campi Joomla non seguono i permessi del contesto",
@@ -28517,13 +28550,67 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-21_EDGE08_CONCURRENT_OFFLINE.md",
         "evidence_note": "AC-81: due browser e sessioni Joomla indipendenti; un tentativo quiz, salvataggio obsoleto respinto e ripristino rete durante salvataggio/consegna. Video HTML5: intervalli uniti, nessun credito al salto, ripresa dall’ultima posizione e batch ripetuto dopo risposta persa senza doppio accredito."
+      },
+      {
+        "id": "QA-20261221-PRO04-VIDEO-COVERAGE-FULL",
+        "requirement_ids": [
+          "PRO-04"
+        ],
+        "title": "Copertura video senza accredito doppio",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-21",
+        "build": {
+          "version": "0.74.71-dev",
+          "pr": 2192,
+          "commit": "41a8c73d1f89d631452bbcc35c538d48bdb7099e",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50704394331/artifacts/17398017110"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-21_PRO04_VIDEO_COVERAGE.md",
+        "evidence_note": "AC-44: player HTML5 su due sessioni Chromium, sovrapposizioni e seek senza credito indebito; ripresa, salvataggi concorrenti, velocità e soglia configurabile con passaggio a completato solo oltre la soglia. Evidenze Vimeo precedenti separate."
+      },
+      {
+        "id": "QA-20261221-HTTP04-CONCURRENT-MVC-FULL",
+        "requirement_ids": [
+          "HTTP-04"
+        ],
+        "title": "Iscrizioni, completamenti e quiz concorrenti",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-21",
+        "build": {
+          "version": "0.74.71-dev",
+          "pr": 2192,
+          "commit": "41a8c73d1f89d631452bbcc35c538d48bdb7099e",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50704394331/artifacts/17398017110"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-21_HTTP04_CONCURRENT_MVC.md",
+        "evidence_note": "AC-105/106: una sola iscrizione e un completamento per lezione su richieste concorrenti e retry; comando confliggente respinto senza accredito; revoca efficace anche sul replay. Due browser: consegna quiz solo dopo la conferma di salvataggio, tentativo singolo e persistito."
+      },
+      {
+        "id": "QA-20261221-LIFE09-PRIVACY-LIFECYCLE-FULL",
+        "requirement_ids": [
+          "LIFE-09"
+        ],
+        "title": "Rimozione privacy Joomla, conservazione e ripristino",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-21",
+        "build": {
+          "version": "0.74.71-dev",
+          "pr": 2192,
+          "commit": "41a8c73d1f89d631452bbcc35c538d48bdb7099e",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50704394331/artifacts/17398017110"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-21_LIFE09_PRIVACY_LIFECYCLE.md",
+        "evidence_note": "AC-63: richiesta e conferma native con SMTP; dipendenze in conservazione bloccate senza modifiche parziali. Rimozione autorizzata, dissociazione e minimizzazione persistenti; ripetizione idempotente, storico estraneo invariato, ripristino allineato e riapplicazione."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.71-dev",
-    "createdAt": "2026-12-21T11:29:16Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50789222958/artifacts/17433915567"
+    "createdAt": "2026-12-21T12:54:07Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50803458964/artifacts/17440090210"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
