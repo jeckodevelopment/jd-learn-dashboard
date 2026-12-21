@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-20T23:44:29.878957+00:00",
+  "generatedAt": "2026-12-21T00:09:22.433196+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "736ac2fadd1a08bdc7b1e6383023c92d2de645ba",
+  "sourceCommit": "a89e4798bfe1cbf493a23855b1bd924b2fd615fa",
   "progress": 100.0,
   "developmentProgress": 100.0,
-  "manualAcceptanceProgress": 84.19,
+  "manualAcceptanceProgress": 84.62,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 197,
-    "requirements_not_run": 37,
+    "requirements_with_recorded_result": 198,
+    "requirements_not_run": 36,
     "requirements_partial": 60,
-    "requirements_passed": 137,
+    "requirements_passed": 138,
     "requirements_failed": 0,
-    "coverage_percent": 84.19,
-    "fully_accepted_percent": 58.55
+    "coverage_percent": 84.62,
+    "fully_accepted_percent": 58.97
   },
   "macroareas": [
     {
@@ -106,8 +106,8 @@
       "software_missing_criteria": 0,
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
-      "manual_acceptance_coverage_percent": 69.23,
-      "manual_fully_accepted_percent": 30.77,
+      "manual_acceptance_coverage_percent": 76.92,
+      "manual_fully_accepted_percent": 38.46,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -165,12 +165,49 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 0,
+    "prOpen": 1,
     "issuesOpen": 7,
     "p0": 0,
     "p1": 6
   },
   "prs": [
+    {
+      "number": 2189,
+      "title": "QA: accept MAIL-09 SMTP recovery and MAIL-10 audit retention",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2189",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-21T00:09:19Z",
+      "mergedAt": null,
+      "labels": [],
+      "milestone": "1.0.0",
+      "headSha": "eabd5eff23152b0b96fa72877d3597ccfefb0c5d",
+      "ci": {
+        "status": "queued",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50698930673"
+      }
+    },
+    {
+      "number": 2188,
+      "title": "QA: accept MAIL-04 course expiry reminders",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2188",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-21T00:09:02Z",
+      "mergedAt": "2026-12-21T00:09:00Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "b7df250e3cf160a9c80fbad12b0dffc6b64b8964",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50697502726"
+      }
+    },
     {
       "number": 2187,
       "title": "QA: accept VID-05 real Cloudflare token expiry",
@@ -1721,26 +1758,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "0c78f08b67b5d2607e7eecd5aa3458c0601f52ba",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2086,
-      "title": "Preserva le modifiche della lezione tornando al corso",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2086",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-19T01:47:32Z",
-      "mergedAt": "2026-12-19T01:47:30Z",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "63618a34cd7a9d17ff0a6cb8f2425440a7c1ba47",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -28194,13 +28211,31 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-21_VID05_STREAM_EXPIRY.md",
         "evidence_note": "Sulla stessa autorizzazione firmata, Cloudflare HLS valido con 200 a −7 s e rifiutato con 401 a +3 s dalla scadenza; rinnovo Joomla dopo la sospensione negato con 403 COM_JLMS_LEARNING_DENIED; 77 s residui nominali alla revoca, storico conservato."
+      },
+      {
+        "id": "QA-20261221-MAIL04-EXPIRY-REMINDERS-FULL",
+        "requirement_ids": [
+          "MAIL-04"
+        ],
+        "title": "MAIL-04: promemoria di scadenza, Scheduler e recapito SMTP",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-21",
+        "build": {
+          "version": "0.74.70-dev",
+          "pr": 2184,
+          "commit": "002ff8c5cda53b01db40ebca18eef40085754799",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50686604050/artifacts/17390358401"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-21_MAIL04_EXPIRY_REMINDERS.md",
+        "evidence_note": "Clone Joomla 6.2.1: promemoria facoltativo, soglie 1/3/30 giorni, precedenza scadenza individuale su edizione, override, batch e deduplica. Proroga, sospensione e completamento dopo accodamento: zero invii e dati rimossi. Recapito IT/EN via Scheduler e SMTP loopback; riscontro supplementare su tst/Roundcube."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.70-dev",
-    "createdAt": "2026-12-20T23:42:54Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50695453738/artifacts/17393788431"
+    "createdAt": "2026-12-21T00:04:25Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50697502726/artifacts/17395091787"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
