@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-21T16:03:58.689027+00:00",
+  "generatedAt": "2026-12-21T17:25:26.533419+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "248393e68f76d03ecd459cd50aafdd2465b15184",
+  "sourceCommit": "bcd2489d41250af7cdb7a655aa7b135b065b3c37",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 86.75,
@@ -165,12 +165,52 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 0,
+    "prOpen": 1,
     "issuesOpen": 8,
     "p0": 0,
-    "p1": 6
+    "p1": 7
   },
   "prs": [
+    {
+      "number": 2223,
+      "title": "Ripristina l’anteprima HTML5 e il salvataggio video con scritture concorrenti",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2223",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-12-21T17:25:06Z",
+      "mergedAt": null,
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "01a1a0af0011c2b45e5e75dc31ade2adf6e72862",
+      "ci": {
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50857301185"
+      }
+    },
+    {
+      "number": 2221,
+      "title": "Non mostrare nel menu Joomla le voci JD Learn escluse",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2221",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-21T17:25:07Z",
+      "mergedAt": "2026-12-21T17:25:04Z",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "7faa27c6bd97dfdcf10ea27272b9ac8e41a44e92",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50855721299"
+      }
+    },
     {
       "number": 2220,
       "title": "fix: limita il filtro discente alla pagina del registro",
@@ -323,9 +363,9 @@
       "milestone": "1.0.0",
       "headSha": "a3932e5ff535e1c93022fe2b4d7076e810d5c963",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50811926248"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1732,29 +1772,21 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 2109,
-      "title": "docs(qa): registra collaudi Joomla su attestati, categorie e campi docente",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2109",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-19T16:54:36Z",
-      "mergedAt": "2026-12-19T16:54:33Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "388e97b79e18a6b36dc3ca6796b58a31eaeb29ec",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 2222,
+      "title": "Anteprima editoriale: il video HTML5 protetto non parte con la sessione amministrativa",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2222",
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-21T17:14:22Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 2207,
       "title": "PRO-06: salvataggio video intermittente in completamento concorrente",
@@ -1765,15 +1797,6 @@
         "P1"
       ],
       "updated": "2026-12-21T15:32:21Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 2217,
-      "title": "Menu amministrativo: Percorsi e Banca domande restano visibili a un ruolo con voci escluse",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2217",
-      "priority": "Non assegnata",
-      "labels": [],
-      "updated": "2026-12-21T14:25:07Z",
       "milestone": "1.0.0"
     },
     {
@@ -28899,9 +28922,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.74.76-dev",
-    "createdAt": "2026-12-21T15:51:12Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50837213555/artifacts/17453782157"
+    "name": "JD-Learn-0.74.77-dev",
+    "createdAt": "2026-12-21T17:24:09Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50855721273/artifacts/17462965137"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
