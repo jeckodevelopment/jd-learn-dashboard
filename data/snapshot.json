@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-21T13:58:50.952399+00:00",
+  "generatedAt": "2026-12-21T14:09:54.008154+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "d03734dcfcedb892e9a4a283685657ac6333aa05",
+  "sourceCommit": "bf1219b78d0e1e80b87512c14dd005f2ae95f2f8",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 86.32,
   "manualAcceptance": {
     "requirements_with_recorded_result": 202,
     "requirements_not_run": 32,
-    "requirements_partial": 39,
-    "requirements_passed": 163,
+    "requirements_partial": 34,
+    "requirements_passed": 168,
     "requirements_failed": 0,
     "coverage_percent": 86.32,
-    "fully_accepted_percent": 69.66
+    "fully_accepted_percent": 71.79
   },
   "macroareas": [
     {
@@ -27,7 +27,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 100.0,
-      "manual_fully_accepted_percent": 90.7,
+      "manual_fully_accepted_percent": 95.35,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -91,7 +91,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 1,
       "manual_acceptance_coverage_percent": 100.0,
-      "manual_fully_accepted_percent": 88.24,
+      "manual_fully_accepted_percent": 94.12,
       "missing_criteria": 0,
       "unverifiable_criteria": 1,
       "unassessed_criteria": 0
@@ -107,7 +107,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 100.0,
-      "manual_fully_accepted_percent": 92.31,
+      "manual_fully_accepted_percent": 100.0,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -139,7 +139,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 52.94,
-      "manual_fully_accepted_percent": 39.22,
+      "manual_fully_accepted_percent": 41.18,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -165,7 +165,7 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 1,
+    "prOpen": 0,
     "issuesOpen": 12,
     "p0": 0,
     "p1": 10
@@ -175,20 +175,20 @@
       "number": 2214,
       "title": "docs(qa): accetta DAT-04, MAT-03, UI-11, MAIL-11 e SCR-08",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/2214",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-21T13:58:20Z",
-      "mergedAt": null,
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-21T14:09:28Z",
+      "mergedAt": "2026-12-21T14:09:25Z",
       "labels": [
         "documentation",
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "ce63d93f2250b72ec865cc9952298b61bad289ea",
+      "headSha": "b7a37c1a28d00d8f3169c81831a541f8fe99aec5",
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50815033580"
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50816710218"
       }
     },
     {
@@ -344,9 +344,9 @@
       "milestone": "1.0.0",
       "headSha": "57336af566c56715066be38cba92d6798490487b",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50780186538"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1747,26 +1747,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "8a3a32e40a8a9ad63324793cd57b99e005415796",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2100,
-      "title": "Conserva la motivazione nell’anteprima di migrazione",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2100",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-19T05:03:21Z",
-      "mergedAt": "2026-12-19T05:03:19Z",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "dceb3bdd9136aaf3b0af57c8640de3a5bac4ca69",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -28748,13 +28728,103 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-21_CFG03_NATIVE_ERROR_TAXONOMY.md",
         "evidence_note": "24 verifiche sulle ammissioni native, incluse convalida, conflitto e iscrizione unica. Stati applicativi distinti, recupero byte-identico dopo storage indisponibile e correlazione Joomla di tre errori server senza payload."
+      },
+      {
+        "id": "QA-20261221-DAT04-NATIVE-RESOURCE-VALIDATION-FULL",
+        "requirement_ids": [
+          "DAT-04"
+        ],
+        "title": "Convalida sorgenti, upload e consegna",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-21",
+        "build": {
+          "version": "0.74.71-dev",
+          "pr": 2192,
+          "commit": "41a8c73d1f89d631452bbcc35c538d48bdb7099e",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50704394331/artifacts/17398017110"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-21_DAT04_MAT03_NATIVE_VALIDATION.md",
+        "evidence_note": "Sorgente non supportata e MP4 troncato rifiutati, contenuto previgente conservato. Upload nativo con limiti server distinti, tipo/contenuto non ammesso, storage fuori radice, scanner reale in CI e nessun ripiego pubblico dei quattro adapter."
+      },
+      {
+        "id": "QA-20261221-MAT03-NATIVE-MATERIAL-POLICY-FULL",
+        "requirement_ids": [
+          "MAT-03"
+        ],
+        "title": "Formati, scanner e limiti effettivi",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-21",
+        "build": {
+          "version": "0.74.71-dev",
+          "pr": 2192,
+          "commit": "41a8c73d1f89d631452bbcc35c538d48bdb7099e",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50704394331/artifacts/17398017110"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-21_DAT04_MAT03_NATIVE_VALIDATION.md",
+        "evidence_note": "Tredici tipi e limite 20 MiB su Joomla ospitato; .71 nativa con 1/2 MiB effettivi: gli stessi 1.126.400 B rispettivamente rifiutati e accettati. Scanner obbligatorio indisponibile resta chiuso; ClamAV operativo nei due job nativi CI."
+      },
+      {
+        "id": "QA-20261221-UI11-CLASSROOM-LAYOUT-OFFLINE-FULL",
+        "requirement_ids": [
+          "UI-11"
+        ],
+        "title": "Aula Cassiopeia, tastiera e feedback offline",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-21",
+        "build": {
+          "version": "0.74.72-dev",
+          "pr": 2210,
+          "commit": "a34c74e14ca8ac5af19167e78a699dc7294449f9",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50813118512/artifacts/17443781056"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_UI11_CLASSROOM_LAYOUT_OFFLINE.md",
+        "evidence_note": "AC-138: 14 configurazioni IT/EN native, quattro prove senza JS, programma desktop sticky e mobile statico, tastiera, materiali, quiz e risposta reale di ripristino offline. Fix #2203 ricollaudato sul pacchetto congiunto."
+      },
+      {
+        "id": "QA-20261221-MAIL11-NATIVE-CAMPAIGN-FULL",
+        "requirement_ids": [
+          "MAIL-11"
+        ],
+        "title": "Consenso facoltativo e campagna nativa con SMTP",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-21",
+        "build": {
+          "version": "0.74.73-dev",
+          "pr": 2213,
+          "commit": "ad44950b4534620e40b104bb2be8781d636beb98",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50814883918/artifacts/17443269271"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-21_MAIL11_NOMINAL_CAMPAIGN.md",
+        "evidence_note": "Origini registrazione/iscrizione/dashboard, scelta esplicita, link conferma/revoca, migrazione storica IT/EN preservata, conferma unica e recapiti multipart IT/EN con SMTP reale; tre destinatari non più idonei saltati, retry senza doppioni, redazione finale."
+      },
+      {
+        "id": "QA-20261221-SCR08-KLARO-PLACEHOLDER-FULL",
+        "requirement_ids": [
+          "SCR-08"
+        ],
+        "title": "Segnaposto video, consenso Klaro e alternativa locale",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-21",
+        "build": {
+          "version": "0.74.73-dev",
+          "pr": 2213,
+          "commit": "ad44950b4534620e40b104bb2be8781d636beb98",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50814883918/artifacts/17443269271"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-21_SCR08_KLARO_PLACEHOLDER.md",
+        "evidence_note": "AC-30: 23 prove EN e 3 IT con Klaro reale; tre provider, rifiuto/revoca, nome/motivo/azione, retry locale, assenza di fallback esterno, alternativa esplicita con solo progresso proprio. Provider remoti interrotti a fini di prova."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.73-dev",
-    "createdAt": "2026-12-21T13:55:45Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50814883918/artifacts/17443269271"
+    "createdAt": "2026-12-21T14:08:09Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50816710218/artifacts/17445606696"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

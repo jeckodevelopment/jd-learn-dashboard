@@ -1412,10 +1412,10 @@
     "area": "SCR",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "198;1063;2213",
     "todo": "Nessuno per l’alternativa formativa interna esplicita. Restano i collaudi manuali di AC-30, CMP, provider e browser reali.",
-    "tests": "Provati YouTube, alternativa con 50% senza credito, Bloccato e revoca in integrazione simulata; in Joomla provato anche Bloccato senza alternativa, nessun credito. Restano CMP reale, altri provider e stati di accesso; riproduzione YouTube non attestata.",
+    "tests": "Nessuna per i cinque criteri 1.0.0 del segnaposto. Non dichiara collaudati tutti gli SDK remoti, cookie di terze parti o CMP di destinazione.",
     "criteria": "Contenuto esterno bloccato.  Placeholder locale con provider, motivo e azione disponibile (preferenze di consenso, riprova o assistenza). Nessun poster/SDK remoto prima delle condizioni configurate. Un link esterno alternativo non deve aggirare una scelta di consenso o un controllo di accesso; l'alternativa formativa va configurata esplicitamente"
   },
   {
@@ -1863,10 +1863,10 @@
     "area": "DAT",
     "state": "Completata",
     "scope": "Misto",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "202;1331",
     "todo": "Nessuno.",
-    "tests": "Riferimento video non supportato rifiutato, titolo e valore conservati in bozza. Restano upload, percorso, MIME, dimensione effettivamente esercitata, scanner/provider reali e consegna.",
+    "tests": "Nessuna per i tre criteri 1.0.0. Non certifica tutti gli ambienti di hosting, tutte le combinazioni di provider o assenza generale di vulnerabilità.",
     "criteria": "Validazione risorse/provider e limiti upload dei materiali core."
   },
   {
@@ -2050,10 +2050,10 @@
     "area": "MAT",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "86;202;229;1271;1273;1837;1973;2098;2160",
     "todo": "Nessuno nel perimetro software 1.0.0; verifiche automatiche e collaudo ambientale sono distinti.",
-    "tests": "Su clone Joomla verificati quarantena con scanner necessario ma indisponibile, dinieghi estensione/MIME e limite configurato. Restano scanner operativo e limiti di più hosting; nessuna attestazione di sicurezza generale.",
+    "tests": "Nessuna per allowlist, MIME, scansione configurata e rispetto dei limiti nei profili verificati. L'operatività dello scanner sul singolo sito resta al gestore.",
     "criteria": "Formati.  PDF, documenti, fogli di calcolo, presentazioni, immagini, TXT/CSV e ZIP ammessi da allowlist. Default pdf/docx/xlsx/pptx/odt/ods/odp/txt/csv/jpg/jpeg/png/webp/zip, massimo 20 MiB per allegato entro il limite dell'hosting. Niente eseguibili, HTML/SVG attivi o estrazione automatica di archivi. Controllare contenuto/MIME, estensione, dimensione e permessi, con scansione se configurata"
   },
   {
@@ -2402,10 +2402,10 @@
     "area": "MAIL",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "315;317;319;321;323;325;327;364;403;421;464;512;2210;2213",
     "todo": "Nessuno dichiarato per MAIL-11; il componente crea campagne una tantum, accoda destinatari con consenso e applica guardie e deduplica prima del dispatch. PR #464 completa l'arricchimento sicuro dei placeholder per gli annunci.",
-    "tests": "Eseguire e registrare i test manuali in docs/QA_TESTBOOK.md su sito Joomla isolato con SMTP di prova; verificare inoltre l'upgrade 0.56.15→0.56.16 e conservazione delle personalizzazioni del template. Collaudo manuale Joomla IT/EN, checkout, ruoli, anteprima non inviante e viewport mobile/desktop; CI verde non equivale ad accettazione. #1659: token letterali nell’anteprima HTML; nessuna distribuzione testata.",
+    "tests": "Nessuna per i criteri 1.0.0 nel Joomla e SMTP di laboratorio. Nessun messaggio a indirizzi reali, nessuna campagna di produzione.",
     "criteria": "Modello com_jlms.course.published (ID proposto) con immagine di anteprima HTTPS pubblica e alt, intro, titoli/descrizioni soltanto delle lezioni pubbliche in ordine, CTA e link revoca; modificabile su Joomla e preservato agli upgrade. Opt-in volontario predefinito OFF in registrazione, iscrizione, profilo; double opt-in e prova del consenso; conferma esplicita admin dopo prima pubblicazione visibile; outbox Scheduler con verifica preferenza/visibilità all'invio, retry e deduplicazione."
   },
   {
@@ -2776,10 +2776,10 @@
     "area": "UI",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "1316;1522;1691;1696;1828;2162;2210",
     "todo": "Nessuno nel perimetro software approvato del candidato; CI richiesta prima del merge.",
-    "tests": "Ricollaudato #1786: la lezione manuale rimane leggibile senza nuovo progresso dopo la fine didattica; navigazione, fallback senza script e riscontro persistente provati. Restano tracciamento provider/CMP in consultazione storica, interruzione reale della rete e varianti di accessibilità non osservate (AC-138).",
+    "tests": "Nessuna per i cinque criteri 1.0.0. Non certifica tutti gli override, dispositivi, browser o lettori di schermo.",
     "criteria": "Aula didattica. Intestazione compatta e progresso didattico distinto dal playback. Contenuto sinistro e programma destro sticky richiudibile, mobile inizialmente chiuso. Modulo corrente aperto, stati e navigazione manuale autorizzata. Contenuto multimediale/testuale/quiz e materiali con accessi esistenti. Feedback salvataggio reale, errori persistenti e hook preservati."
   },
   {
