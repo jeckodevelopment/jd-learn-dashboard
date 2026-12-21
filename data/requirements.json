@@ -2380,10 +2380,10 @@
     "area": "CERT",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Superata",
     "prs": "307",
     "todo": "Nessuno per l’emissione e l’accodamento della notifica CERT-D.",
-    "tests": "Collaudo manuale SMTP, retry, lingua, preferenze, replay e accesso autenticato sul sito Joomla di prova.",
+    "tests": "Nessuna per i criteri del requisito sulla candidata 1.0.0; produzione e vecchi pacchetti di sviluppo non inclusi.",
     "criteria": "Notifica operativa di disponibilità attestato usando i Mail Templates nativi Joomla e l'outbox approvata (MAIL-01/02/09). Il fallimento della mail non annulla il completamento né l'emissione; nessun doppio invio su replay."
   },
   {
@@ -2490,10 +2490,10 @@
     "area": "MAIL",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "313;325;415;429;439;440;442;444;646;720",
     "todo": "Nessuno dei due criteri tecnici MAIL-08; eventuali bug rilevati dal collaudo saranno tracciati separatamente.",
-    "tests": "Collaudo Joomla/SMTP reale: stessa anteprima dopo refresh e doppio clic senza duplicati; nuova anteprima nuovo test; autorizzazioni, conteggio, upgrade 0.60.8 a 0.60.9, CSRF e incertezze SMTP. Non dichiarare invio recapitato sulla sola base della coda.",
+    "tests": "Nessuna per i criteri del requisito sulla candidata 1.0.0; produzione e vecchi pacchetti di sviluppo non inclusi.",
     "criteria": "Anteprima resa, conteggio destinatari, conferma esplicita e test verso indirizzo autorizzato; impedire doppi invii da doppio click."
   },
   {
