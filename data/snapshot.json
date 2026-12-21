@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-21T13:48:03.329766+00:00",
+  "generatedAt": "2026-12-21T13:58:50.952399+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "c6af6a073661cd7093709fafb2f6b80fa6461603",
+  "sourceCommit": "d03734dcfcedb892e9a4a283685657ac6333aa05",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 86.32,
@@ -165,49 +165,49 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 2,
-    "issuesOpen": 14,
+    "prOpen": 1,
+    "issuesOpen": 12,
     "p0": 0,
-    "p1": 12
+    "p1": 10
   },
   "prs": [
-    {
-      "number": 2213,
-      "title": "fix: conferma nativa degli annunci e segnaposto video con consenso",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2213",
-      "status": "open",
-      "draft": false,
-      "updated": "2026-12-21T13:47:42Z",
-      "mergedAt": null,
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "bf6b51b2d838b888d45d575d32762024e90d388e",
-      "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50814224766"
-      }
-    },
     {
       "number": 2214,
       "title": "docs(qa): accetta DAT-04, MAT-03, UI-11, MAIL-11 e SCR-08",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/2214",
       "status": "open",
       "draft": true,
-      "updated": "2026-12-21T13:42:06Z",
+      "updated": "2026-12-21T13:58:20Z",
       "mergedAt": null,
       "labels": [
         "documentation",
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "5b7f7fe48a4e3010340c7d5429d7aa65a120b915",
+      "headSha": "ce63d93f2250b72ec865cc9952298b61bad289ea",
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50812906723"
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50815033580"
+      }
+    },
+    {
+      "number": 2213,
+      "title": "fix: conferma nativa degli annunci e segnaposto video con consenso",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2213",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-21T13:58:21Z",
+      "mergedAt": "2026-12-21T13:58:17Z",
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "ad44950b4534620e40b104bb2be8781d636beb98",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50814884275"
       }
     },
     {
@@ -364,9 +364,9 @@
       "milestone": "1.0.0",
       "headSha": "e4485c9f2f144e530568284d73695eefe11a8854",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50777613576"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1772,52 +1772,9 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 2099,
-      "title": "Blocca la pubblicazione con avvio sequenziale o finestra obbligatoria impossibili",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2099",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-19T04:51:20Z",
-      "mergedAt": "2026-12-19T04:51:18Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "9915e5b5b8a4a67d80645c8f0d826174b1cb78ce",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
-    {
-      "number": 2212,
-      "title": "MAIL-11: la registrazione Joomla non inoltra il consenso facoltativo",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2212",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-21T13:45:31Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 2211,
-      "title": "SCR-08: segnaposto video senza nome del provider né azione",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2211",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-21T13:45:17Z",
-      "milestone": "1.0.0"
-    },
     {
       "number": 2207,
       "title": "PRO-06: salvataggio video intermittente in completamento concorrente",
@@ -28795,9 +28752,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.74.72-dev",
-    "createdAt": "2026-12-21T13:45:59Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50813118512/artifacts/17443781056"
+    "name": "JD-Learn-0.74.73-dev",
+    "createdAt": "2026-12-21T13:55:45Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50814883918/artifacts/17443269271"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
