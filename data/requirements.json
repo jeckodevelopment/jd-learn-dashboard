@@ -1820,9 +1820,9 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Parziale",
-    "prs": "110;1267;2161",
+    "prs": "110;1267;2161;2224",
     "todo": "Nessuno nel perimetro core approvato.",
-    "tests": "Sul clone categoria in uso non eliminabile via Joomla; cestinata nasconde il corso e blocca l’aula (404), ripubblicata ripristina lo stesso accesso. Vimeo disabilitato senza player o credito implicito; progresso preesistente conservato. Restano la prova del riferimento a una categoria fisicamente assente e la verifica sul database installato del rifiuto di eliminazione del modello attestato referenziato; procedura di laboratorio e limiti in docs/QA_TESTBOOK.md (AC-84). Upgrade nativi preservano custom mail, ACL, override e identificativi/PDF storico.",
+    "tests": "Sul clone categoria in uso non eliminabile via Joomla; cestinata nasconde il corso e blocca l’aula (404), ripubblicata ripristina lo stesso accesso. Vimeo disabilitato senza player o credito implicito; progresso preesistente conservato. Il modello di attestato referenziato è protetto dalle prove Joomla native della candidata 0.74.78-dev; la #2224 impedisce l’aggiornamento parziale con una categoria fisicamente assente. Resta non osservato sulla candidata il comportamento dell’aula e della diagnostica quando un corso già installato punta direttamente alla categoria fisicamente assente (AC-84). Upgrade nativi preservano custom mail, ACL, override e identificativi/PDF storico.",
     "criteria": "Rimozione delle configurazioni.  Livello Joomla eliminato o categoria mancante: nessun fallback a Public; corso non fruibile con avviso amministrativo. Provider disabilitato non cancella i video né consente completamenti manuali impliciti. Modello attestato usato non eliminabile senza conservare gli snapshot già emessi. Un aggiornamento del pacchetto conserva template email personalizzati, permessi, file di override e identificatori dei documenti"
   },
   {
