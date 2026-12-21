@@ -829,10 +829,10 @@
     "area": "CORE",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "122;187;1066;1079;1297",
     "todo": "Nessuno sul perimetro software approvato; verifiche manuali e ambientali separate.",
-    "tests": "Verificati gruppo/livello nativi, revoca di aula e download nella sessione, nuovo login, progresso conservato e ritiro dall’indice. Restano rinnovi provider esterni, cache/proxy del sito di destinazione e ulteriori superfici AC-22/25/38.",
+    "tests": "Nessuna nel perimetro CORE-03 1.0.0. Non certifica ogni topologia proxy/CDN né l’invalidazione retroattiva dei token emessi.",
     "criteria": "Gruppi utenti e livelli di accesso; Usare gruppi e viewing access levels Joomla; nessun elenco parallelo di identità o livelli; gruppi didattici restano oggetti distinti"
   },
   {
@@ -1247,10 +1247,10 @@
     "area": "PERF",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "1361",
     "todo": "Nessuno per diagnostica core e consultazione passiva; report e code avanzati non richiesti.",
-    "tests": "Resta AC-73: cron, worker, code, storage e ripresa su hosting reale; multi-nodo distinto. Provati ruoli e redazione con quattro letture Joomla senza mutazioni; cron, worker e servizi reali non verificati.",
+    "tests": "Nessuna per la diagnostica operativa 1.0.0 su Joomla. Dimensionamento dell’hosting, AC-36 e deployment multi-nodo separati.",
     "criteria": "Operabilità.  Diagnostica di task, code, storage e configurazione; errori tecnici correlabili senza registrare risposte, credenziali o token in chiaro. L'hosting va dimensionato e verificato prima della messa in produzione: il supporto a centinaia di studenti non è una promessa valida su qualsiasi piano condiviso. L'architettura rimane compatibile con crescita successiva su risorse maggiori; un'eventuale distribuzione su più nodi richiede sessioni, cache, file e lock condivisi e un collaudo dedicato"
   },
   {
@@ -2611,10 +2611,10 @@
     "area": "DOC",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "1143;1147;1352",
     "todo": "Nessuno per i criteri implementativi.",
-    "tests": "DOC09-CI parzialmente coperto sul repository e sulla candidata installata. Restano DOC09-SMTP, DOC09-VIDEO e DOC09-STORAGE-ACL con servizi di prova reali.",
+    "tests": "Nessuna per i quattro runbook DOC-09 della 1.0.0. Non certifica tutti i provider o l’infrastruttura.",
     "criteria": "Manuale di troubleshooting e FAQ per SMTP, video, storage, ACL e CI con soluzioni collaudate."
   },
   {

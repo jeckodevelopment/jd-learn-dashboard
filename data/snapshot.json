@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-21T10:21:08.761740+00:00",
+  "generatedAt": "2026-12-21T10:49:57.911686+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "775e712b6e97c4ae8ceecc5922014e718c64dd9f",
+  "sourceCommit": "f16743f7deaa063d1b8850a5ac6b935c964d0c76",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 86.32,
   "manualAcceptance": {
     "requirements_with_recorded_result": 202,
     "requirements_not_run": 32,
-    "requirements_partial": 54,
-    "requirements_passed": 148,
+    "requirements_partial": 51,
+    "requirements_passed": 151,
     "requirements_failed": 0,
     "coverage_percent": 86.32,
-    "fully_accepted_percent": 63.25
+    "fully_accepted_percent": 64.53
   },
   "macroareas": [
     {
@@ -123,7 +123,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 94.74,
-      "manual_fully_accepted_percent": 60.53,
+      "manual_fully_accepted_percent": 63.16,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -139,7 +139,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 52.94,
-      "manual_fully_accepted_percent": 29.41,
+      "manual_fully_accepted_percent": 31.37,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -155,7 +155,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 8,
       "manual_acceptance_coverage_percent": 100.0,
-      "manual_fully_accepted_percent": 46.67,
+      "manual_fully_accepted_percent": 53.33,
       "missing_criteria": 5,
       "unverifiable_criteria": 3,
       "unassessed_criteria": 0
@@ -171,6 +171,26 @@
     "p1": 9
   },
   "prs": [
+    {
+      "number": 2200,
+      "title": "docs(qa): accettazioni CORE-03, PERF-11 e DOC-09",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2200",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-21T10:49:31Z",
+      "mergedAt": "2026-12-21T10:49:28Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "57336af566c56715066be38cba92d6798490487b",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50780186538"
+      }
+    },
     {
       "number": 2198,
       "title": "docs(qa): accettazione completa di CORE-02 su Joomla",
@@ -402,9 +422,9 @@
       "milestone": "1.0.0",
       "headSha": "28b6e3623017daa28442d39c0eb9942fd2332c3e",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50693983546"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -422,9 +442,9 @@
       "milestone": "1.0.0",
       "headSha": "e3ceb54333a58712bf96768183458f0fd5cb4875",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50687663295"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1726,26 +1746,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "03142857a2d9db19c4d541c28d0516fa8152f54e",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2098,
-      "title": "Allinea lo stato dei materiali alla policy di scansione corrente",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2098",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-19T03:28:59Z",
-      "mergedAt": "2026-12-19T03:28:58Z",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "20c0337fceedfff78aea25715005e966f4b21c10",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -28433,13 +28433,67 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-21_CORE02_NATIVE_IDENTITY.md",
         "evidence_note": "Registrazione e recupero com_users con due recapiti su SMTP isolato; attivazione, cambio password, profilo e I miei corsi verificati. Due login via OpenLDAP reale, una sola identità Joomla Registered. Consolidati MFA nativo, blocco, integrità storica e revoca AC-22/25; nessun IdP non configurato attestato."
+      },
+      {
+        "id": "QA-20261221-CORE03-VIEW-LEVEL-PROXY-FULL",
+        "requirement_ids": [
+          "CORE-03"
+        ],
+        "title": "CORE-03: livelli Joomla, revoca e isolamento con cache attiva",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-21",
+        "build": {
+          "version": "0.74.71-dev",
+          "pr": 2192,
+          "commit": "41a8c73d1f89d631452bbcc35c538d48bdb7099e",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50704394331/artifacts/17398017110"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-21_CORE03_VIEW_LEVEL_CACHE.md",
+        "evidence_note": "Cache Joomla e proxy Nginx: HIT su asset pubblico, isolamento tra due iscritti e 401 per l’ospite. Revoca del livello dal form Users e ripristino nella stessa sessione, senza modifiche a iscrizione o storico. Evidenze cumulative di aula, quiz, materiali, storico e rinnovo AC-22/25/38."
+      },
+      {
+        "id": "QA-20261221-PERF11-OPERATIONAL-DIAGNOSTICS-FULL",
+        "requirement_ids": [
+          "PERF-11"
+        ],
+        "title": "PERF-11: diagnostica reale di code, Scheduler e storage",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-21",
+        "build": {
+          "version": "0.74.71-dev",
+          "pr": 2192,
+          "commit": "41a8c73d1f89d631452bbcc35c538d48bdb7099e",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50704394331/artifacts/17398017110"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-21_PERF11_OPERATIONAL_DIAGNOSTICS.md",
+        "evidence_note": "Su Joomla: cinque stati per coda distinti, storage disponibile/indisponibile/ripristinato, diagnostica senza dati privati o mutazioni. Consolidati cron reale, SMTP incerto, permessi, sovrapposizione e recupero lease/storage (AC-73), senza promozione del benchmark."
+      },
+      {
+        "id": "QA-20261221-DOC09-FOUR-RUNBOOKS-FULL",
+        "requirement_ids": [
+          "DOC-09"
+        ],
+        "title": "DOC-09: quattro procedure di troubleshooting esercitate",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-21",
+        "build": {
+          "version": "0.74.71-dev",
+          "pr": 2192,
+          "commit": "41a8c73d1f89d631452bbcc35c538d48bdb7099e",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50704394331/artifacts/17398017110"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-21_DOC09_TROUBLESHOOTING.md",
+        "evidence_note": "SMTP con trasporto e modello guasti, invio incerto e riconciliazione; video reale con ended e riscontro server assente, provider e consenso; quarantena, consegna privata e revoca; run CI distinti e log di installazione effettivo con esito di recupero."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.71-dev",
-    "createdAt": "2026-12-21T10:20:13Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50777613576/artifacts/17428810887"
+    "createdAt": "2026-12-21T10:35:08Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50780186538/artifacts/17428128655"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
