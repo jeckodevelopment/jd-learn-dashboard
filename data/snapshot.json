@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-21T19:20:47.959130+00:00",
+  "generatedAt": "2026-12-21T20:14:24.001253+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "7bbeea3ab74380c13319d493f272a645da9159e4",
+  "sourceCommit": "1dd671ba2f9addf5ae15925a19c364c449f80613",
   "progress": 100.0,
   "developmentProgress": 100.0,
-  "manualAcceptanceProgress": 86.75,
+  "manualAcceptanceProgress": 87.18,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 203,
-    "requirements_not_run": 31,
+    "requirements_with_recorded_result": 204,
+    "requirements_not_run": 30,
     "requirements_partial": 28,
-    "requirements_passed": 175,
+    "requirements_passed": 176,
     "requirements_failed": 0,
-    "coverage_percent": 86.75,
-    "fully_accepted_percent": 74.79
+    "coverage_percent": 87.18,
+    "fully_accepted_percent": 75.21
   },
   "macroareas": [
     {
@@ -138,8 +138,8 @@
       "software_missing_criteria": 0,
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
-      "manual_acceptance_coverage_percent": 54.9,
-      "manual_fully_accepted_percent": 47.06,
+      "manual_acceptance_coverage_percent": 56.86,
+      "manual_fully_accepted_percent": 49.02,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 6,
+    "issuesOpen": 7,
     "p0": 0,
     "p1": 5
   },
   "prs": [
+    {
+      "number": 2225,
+      "title": "Accetta HTTP-05: protezione dell’output effettivo di Joomla Scheduler",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2225",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-21T20:14:00Z",
+      "mergedAt": "2026-12-21T20:13:58Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "8d88b3e51ac953064e8ded2f03955d9e905f3d51",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50887230057"
+      }
+    },
     {
       "number": 2224,
       "title": "Blocca l’aggiornamento di JD Learn prima di scrivere se manca una categoria",
@@ -344,9 +364,9 @@
       "milestone": "1.0.0",
       "headSha": "ad44950b4534620e40b104bb2be8781d636beb98",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50814884275"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1732,29 +1752,22 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 2113,
-      "title": "docs(qa): registra il verbale finale delle regressioni Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2113",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-19T18:20:01Z",
-      "mergedAt": "2026-12-19T18:19:58Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "ec3a1bd7c6bd248b80ee0adaec11adc328e628a9",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 2226,
+      "title": "La lista Percorsi allarga il backend Atum su schermi stretti",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2226",
+      "priority": "P2",
+      "labels": [
+        "bug",
+        "UX",
+        "P2"
+      ],
+      "updated": "2026-12-21T20:04:16Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 2182,
       "title": "HTML5: il primo salvataggio si interrompe entrando con «Enroll and start»",
@@ -28874,13 +28887,31 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-21_PERF08_PARALLEL_CERTIFICATES_RETEST.md",
         "evidence_note": "AC-39/73: 36 completamenti simultanei senza errore o duplicati, PDF e replay identici, tre deadlock rilevati nel secondo lotto. Scheduler 5+1, 299,93 s di lease, retry storage 30/60 s, SMTP reale e normale aula/quiz durante il rendering della stessa sessione."
+      },
+      {
+        "id": "QA-20261221-HTTP05-NATIVE-JOB-OUTPUT-FULL",
+        "requirement_ids": [
+          "HTTP-05"
+        ],
+        "title": "Output del job Scheduler: consegna, titolarità e revoca",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-21",
+        "build": {
+          "version": "0.74.79-dev",
+          "pr": 2224,
+          "commit": "a87f1bb1e9bfa326dc04784b8669ecb55bd8ea31",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50877465503/artifacts/17471682169"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-21_HTTP05_NATIVE_JOB_OUTPUT.md",
+        "evidence_note": "AC-108: anteprima nativa non accoda; conferma e Joomla Scheduler completano 1/1, nuovo asset e stessa emissione. PDF titolare 200, altro discente 404, ospite 401; revoca dell'operatore delegato nella stessa sessione nega GET e normale POST con token valido, poi ripristino 200; no-store e nessun HIT su Nginx."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.79-dev",
-    "createdAt": "2026-12-21T19:17:39Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50877465503/artifacts/17471682169"
+    "createdAt": "2026-12-21T20:10:27Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50887230057/artifacts/17474613962"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
