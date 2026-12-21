@@ -818,10 +818,10 @@
     "area": "CORE",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "122;187;1297;2094",
     "todo": "Nessuno sul perimetro software approvato; verifiche manuali e ambientali separate.",
-    "tests": "Verificati blocco Joomla, perdita di accesso nella sessione preesistente e nuovo login con storico invariato. Secondo fattore nativo Joomla provato al login con utente sintetico. Restano registrazione/attivazione, recupero, varianti profilo e IdP.",
+    "tests": "Nessuna nel perimetro CORE-02 1.0.0. Non attesta distribuzione LDAP/TLS o altri provider non configurati.",
     "criteria": "Utenti / com_users; Account, registrazione, attivazione, autenticazione, recupero credenziali, blocco e profilo tramite Joomla; rispettare MFA e provider configurati"
   },
   {

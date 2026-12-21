@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-21T06:11:15.345027+00:00",
+  "generatedAt": "2026-12-21T10:21:08.761740+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "b45bdeaa8e538f076f0e904161232c9a37005665",
+  "sourceCommit": "775e712b6e97c4ae8ceecc5922014e718c64dd9f",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 86.32,
   "manualAcceptance": {
     "requirements_with_recorded_result": 202,
     "requirements_not_run": 32,
-    "requirements_partial": 55,
-    "requirements_passed": 147,
+    "requirements_partial": 54,
+    "requirements_passed": 148,
     "requirements_failed": 0,
     "coverage_percent": 86.32,
-    "fully_accepted_percent": 62.82
+    "fully_accepted_percent": 63.25
   },
   "macroareas": [
     {
@@ -123,7 +123,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 94.74,
-      "manual_fully_accepted_percent": 57.89,
+      "manual_fully_accepted_percent": 60.53,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 9,
+    "issuesOpen": 10,
     "p0": 0,
-    "p1": 8
+    "p1": 9
   },
   "prs": [
+    {
+      "number": 2198,
+      "title": "docs(qa): accettazione completa di CORE-02 su Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2198",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-21T10:20:43Z",
+      "mergedAt": "2026-12-21T10:20:41Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "e4485c9f2f144e530568284d73695eefe11a8854",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50777613576"
+      }
+    },
     {
       "number": 2197,
       "title": "docs(qa): verbali parziali CORE-18 e PERF-08",
@@ -422,9 +442,9 @@
       "milestone": "1.0.0",
       "headSha": "55744e25b99e7b3fe11cd7b47ae866059e1beebe",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50686604091"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1731,29 +1751,21 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 2089,
-      "title": "Consenti di eliminare una lezione di bozza con prerequisiti propri",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2089",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-19T03:12:17Z",
-      "mergedAt": "2026-12-19T03:12:15Z",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "c4111f3f1f57556ccaf229ebbbde72739ffa67f6",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 2199,
+      "title": "PVD-02 / AC-98: provider incompatibile rende indisponibile il Programma didattico",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2199",
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-21T10:13:43Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 2196,
       "title": "PERF-08: un completamento concorrente può interrompersi prima dell’emissione dell’attestato",
@@ -1864,7 +1876,7 @@
   ],
   "manualQa": {
     "schema": 1,
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-21",
     "cases": [
       {
         "id": "QA-CERT-EXISTING-PDF-001",
@@ -28403,13 +28415,31 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-21_NOT01_CORE_OPERATIONAL_DELIVERY.md",
         "evidence_note": "Joomla 6.2.1: sei ricevute SMTP reali, IT/EN e fallback, precedenza globale/corso, retry autorizzato del modello non valido, nessun duplicato né invio promozionale implicito. Evidenza cumulativa AC-57/92 e MAIL-04."
+      },
+      {
+        "id": "QA-20261221-CORE02-NATIVE-IDENTITY-FULL",
+        "requirement_ids": [
+          "CORE-02"
+        ],
+        "title": "CORE-02: identità, recupero credenziali e autenticazione LDAP nativi Joomla",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-21",
+        "build": {
+          "version": "0.74.71-dev",
+          "pr": 2192,
+          "commit": "41a8c73d1f89d631452bbcc35c538d48bdb7099e",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50704394331/artifacts/17398017110"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-21_CORE02_NATIVE_IDENTITY.md",
+        "evidence_note": "Registrazione e recupero com_users con due recapiti su SMTP isolato; attivazione, cambio password, profilo e I miei corsi verificati. Due login via OpenLDAP reale, una sola identità Joomla Registered. Consolidati MFA nativo, blocco, integrità storica e revoca AC-22/25; nessun IdP non configurato attestato."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.71-dev",
-    "createdAt": "2026-12-21T01:32:19Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50707390440/artifacts/17399401100"
+    "createdAt": "2026-12-21T10:20:13Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50777613576/artifacts/17428810887"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
