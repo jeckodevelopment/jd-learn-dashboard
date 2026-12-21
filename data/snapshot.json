@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-21T01:08:55.738202+00:00",
+  "generatedAt": "2026-12-21T01:21:21.168522+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "5dfe774b52997d0175a2ed691906f2e7b70a30be",
+  "sourceCommit": "ecab9acaa798cd332e4126a6999d2b6fe088b0bf",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 86.32,
   "manualAcceptance": {
     "requirements_with_recorded_result": 202,
     "requirements_not_run": 32,
-    "requirements_partial": 58,
-    "requirements_passed": 144,
+    "requirements_partial": 56,
+    "requirements_passed": 146,
     "requirements_failed": 0,
     "coverage_percent": 86.32,
-    "fully_accepted_percent": 61.54
+    "fully_accepted_percent": 62.39
   },
   "macroareas": [
     {
@@ -107,7 +107,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 100.0,
-      "manual_fully_accepted_percent": 76.92,
+      "manual_fully_accepted_percent": 84.62,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -123,7 +123,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 94.74,
-      "manual_fully_accepted_percent": 55.26,
+      "manual_fully_accepted_percent": 57.89,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -171,6 +171,26 @@
     "p1": 6
   },
   "prs": [
+    {
+      "number": 2193,
+      "title": "QA: accept MAIL-03 notices and CORE-19 Scheduler",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2193",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-21T01:21:03Z",
+      "mergedAt": "2026-12-21T01:21:01Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "37b8469e9e91566156271fa44acd413975233f5a",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50705824188"
+      }
+    },
     {
       "number": 2192,
       "title": "Fix MAIL-03 lesson release and migration notices before SMTP",
@@ -382,9 +402,9 @@
       "milestone": "1.0.0",
       "headSha": "e461a3e2cc4fb40485d283ef3792cbc5c66ed35b",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50681555737"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1724,26 +1744,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "02a92079c405c65b71e56914d634c1bde2cdf9e4",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2096,
-      "title": "fix: chiarisce filtri ritirati ed edizioni nei corsi personali",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2096",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-19T02:42:22Z",
-      "mergedAt": "2026-12-19T02:42:20Z",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "3b3c95fdd31094c1ec788367a580e77a5d07741a",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -28323,13 +28323,49 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-21_CERT07_SMTP_CERTIFICATE.md",
         "evidence_note": "Clone Joomla 6.2.1: template inglese personalizzato preservato in upgrade, lingua e preferenze IT/EN, PDF scaricabili a SMTP indisponibile; tre recapiti dopo retry senza duplicati e quarto claim incerto riconciliato dopo ricevuta verificata."
+      },
+      {
+        "id": "QA-20261221-MAIL03-LESSON-MIGRATION-DELIVERY-FULL",
+        "requirement_ids": [
+          "MAIL-03"
+        ],
+        "title": "MAIL-03: rilascio lezioni e aggiornamenti didattici via SMTP",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-21",
+        "build": {
+          "version": "0.74.71-dev",
+          "pr": 2192,
+          "commit": "41a8c73d1f89d631452bbcc35c538d48bdb7099e",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50704394331/artifacts/17398017110"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-21_MAIL03_LESSON_AND_MIGRATION_SMTP.md",
+        "evidence_note": "Joomla 6.2.1: 25 recapiti per rilascio assoluto/relativo IT/EN in batch limitati; revoca verificata prima dell’invio. Salvataggio nativo e migrazione cosmetica silenziosi; una notifica reale dopo migrazione significativa, override e replay verificati. SHA-256 del pacchetto installato identico al build CI."
+      },
+      {
+        "id": "QA-20261221-CORE19-NATIVE-SCHEDULER-FULL",
+        "requirement_ids": [
+          "CORE-19"
+        ],
+        "title": "CORE-19: Scheduler nativo, accesso per ruolo e recupero idempotente",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-21",
+        "build": {
+          "version": "0.74.70-dev",
+          "pr": 2184,
+          "commit": "002ff8c5cda53b01db40ebca18eef40085754799",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50686604050/artifacts/17390358401"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-21_CORE19_NATIVE_SCHEDULER.md",
+        "evidence_note": "Due esecuzioni CLI sovrapposte sul clone Joomla 6.2.1; secondo task escluso mentre il primo attende SMTP, un solo recapito e replay neutro. Diagnostica per ruoli, fallback senza Scheduler, cleanup conservativo e ripristino PDF verificati nelle prove cumulative AC-18/73."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.71-dev",
-    "createdAt": "2026-12-21T01:05:38Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50704394331/artifacts/17398017110"
+    "createdAt": "2026-12-21T01:18:09Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50705824188/artifacts/17398641440"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
