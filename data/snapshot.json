@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-21T20:14:24.001253+00:00",
+  "generatedAt": "2026-12-21T20:27:41.405447+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "1dd671ba2f9addf5ae15925a19c364c449f80613",
+  "sourceCommit": "cb707592ee91d01c355e97783beb607b71db024b",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 87.18,
   "manualAcceptance": {
     "requirements_with_recorded_result": 204,
     "requirements_not_run": 30,
-    "requirements_partial": 28,
-    "requirements_passed": 176,
+    "requirements_partial": 27,
+    "requirements_passed": 177,
     "requirements_failed": 0,
     "coverage_percent": 87.18,
-    "fully_accepted_percent": 75.21
+    "fully_accepted_percent": 75.64
   },
   "macroareas": [
     {
@@ -123,7 +123,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 94.74,
-      "manual_fully_accepted_percent": 73.68,
+      "manual_fully_accepted_percent": 76.32,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -165,12 +165,52 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 0,
+    "prOpen": 1,
     "issuesOpen": 7,
     "p0": 0,
     "p1": 5
   },
   "prs": [
+    {
+      "number": 2228,
+      "title": "Corregge lo scorrimento orizzontale della lista Percorsi in Atum",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2228",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-21T20:24:56Z",
+      "mergedAt": null,
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "b9411b6e6b0a816031e16b4f26ab89440ea5bb3e",
+      "ci": {
+        "status": "completed",
+        "conclusion": "failure",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50891250423"
+      }
+    },
+    {
+      "number": 2227,
+      "title": "Accetta CORE-12 e registra il collaudo Windows di LES-03",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2227",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-21T20:27:13Z",
+      "mergedAt": "2026-12-21T20:27:11Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "1d4b820f1c342a8b5e1a21ab945e71c6a23dde34",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50889983210"
+      }
+    },
     {
       "number": 2225,
       "title": "Accetta HTTP-05: protezione dell’output effettivo di Joomla Scheduler",
@@ -325,9 +365,9 @@
       "milestone": "1.0.0",
       "headSha": "a14c65476cd0424bd4edd5e7a46e0872a1ab47ec",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50820179166"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -345,9 +385,9 @@
       "milestone": "1.0.0",
       "headSha": "b7a37c1a28d00d8f3169c81831a541f8fe99aec5",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50816710218"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1727,26 +1767,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "889668a2260d7a237e1dd81c44a8a633547b3184",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2115,
-      "title": "docs(qa): registra il primo lotto serale sulla candidata Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2115",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-19T18:52:25Z",
-      "mergedAt": "2026-12-19T18:52:23Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "635f2d396e227e2deaf2d7b78598b54e188058bb",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -28905,13 +28925,49 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-21_HTTP05_NATIVE_JOB_OUTPUT.md",
         "evidence_note": "AC-108: anteprima nativa non accoda; conferma e Joomla Scheduler completano 1/1, nuovo asset e stessa emissione. PDF titolare 200, altro discente 404, ospite 401; revoca dell'operatore delegato nella stessa sessione nega GET e normale POST con token valido, poi ripristino 200; no-store e nessun HIT su Nginx."
+      },
+      {
+        "id": "QA-20261221-CORE12-MEDIA-PROVIDER-BOUNDARY-FULL",
+        "requirement_ids": [
+          "CORE-12"
+        ],
+        "title": "Media Manager delegato, provider effettivi e consegna privata dietro proxy",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-21",
+        "build": {
+          "version": "0.74.79-dev",
+          "pr": 2224,
+          "commit": "a87f1bb1e9bfa326dc04784b8669ecb55bd8ea31",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50877465503/artifacts/17471682169"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-21_CORE12_MEDIA_PROVIDER_BOUNDARY.md",
+        "evidence_note": "AC-02/67: Joomla .79 ruolo con selezione ma senza upload, JPEG pubblico + alt persistiti; tst .78 scheda anonima con PNG pubblico e senza link privati, quattro adapter configurati. Proxy .79: GET/HEAD/Range 200/200/206 per titolare, 404 altro discente, 401 ospite, 403 sospeso; ripristino stessi byte, nessun HIT."
+      },
+      {
+        "id": "QA-20261221-LES03-CROSS-PLATFORM-STORAGE-PARTIAL",
+        "requirement_ids": [
+          "LES-03"
+        ],
+        "title": "Radici private Windows e Unix: upload, rifiuto della radice pubblica e Range",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-21",
+        "build": {
+          "version": "0.74.79-dev",
+          "pr": 2224,
+          "commit": "a87f1bb1e9bfa326dc04784b8669ecb55bd8ea31",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50877465503/artifacts/17471682169"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-21_LES03_WINDOWS_UNIX_STORAGE.md",
+        "evidence_note": "Windows nativo Joomla/Apache: file autorizzato 200/200/206, guest 401 e altro discente 404; root pubblica 503 senza scritture, ripristino riuscito. Unix managed ed esterno, proxy con alias pubblico distinto, Range MP4 esatto; resta verifica del blob managed via alias/CDN del sito di destinazione."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.79-dev",
-    "createdAt": "2026-12-21T20:10:27Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50887230057/artifacts/17474613962"
+    "createdAt": "2026-12-21T20:26:53Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50889983210/artifacts/17476222950"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

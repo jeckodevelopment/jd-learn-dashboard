@@ -128,7 +128,7 @@
     "manual": "Parziale",
     "prs": "202;865;940;945;1268;1270;1474",
     "todo": "Nessuno nel perimetro software 1.0.0; vedere evidenze e verifiche residue, non equivale a collaudo.",
-    "tests": "AC-02; AC-67: topologie hosting, alias, proxy, GET/HEAD/Range e configurazioni reali. Il criterio public_storage resta non verificabile su tutte le installazioni.",
+    "tests": "AC-02/67: Windows e Unix verificati (radice esterna, rifiuto della radice pubblica, GET/HEAD/Range con protezione). Resta il caso diretto su blob locale managed attraverso alias/CDN del sito di destinazione; nessuna promozione integrale.",
     "criteria": "I file riservati sono consegnati tramite controllo autorizzativo o URL temporanei. Un MP4 collocato in una cartella pubblica resta accessibile a chi ne conosce l'URL. La protezione dall'accesso diretto non impedisce registrazione dello schermo o copia da parte di un utente autorizzato"
   },
   {
@@ -928,10 +928,10 @@
     "area": "CORE",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "1325",
     "todo": "Nessuno nel perimetro software approvato 1.0.0: capacità dei provider, selezione Media Manager e consegna protetta sono implementate e coperte da test. Provider/account, proxy, hosting e configurazione reale restano accettazione manuale.",
-    "tests": "Verificati selezione della copertina pubblica, testo alternativo, stato decorativo e rimozione. Restano provider configurati e verifica completa della consegna privata e dell’hosting/proxy AC-02/67.",
+    "tests": "Nessuna per media e media_providers/AC-02/67 nel perimetro 1.0.0. Non attesta playback completo multiprovider, tutti gli hosting/alias di LES-03 o audit indipendente.",
     "criteria": "Media Manager; Selezione immagini e risorse pubbliche tramite gestore media e provider configurati; materiali didattici riservati attraverso consegna protetta"
   },
   {
