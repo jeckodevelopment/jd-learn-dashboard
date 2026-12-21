@@ -159,7 +159,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Parziale",
-    "prs": "138;198;456;460;537;1287;1474;1843;2176",
+    "prs": "138;198;456;460;537;1287;1474;1843;2176;2216",
     "todo": "Nessuno nel perimetro software 1.0.0; vedere evidenze e verifiche residue, non equivale a collaudo.",
     "tests": "Anteprime SDK YouTube e Vimeo rilevano 1344 s e 62 s; Vimeo espone il selettore dei sottotitoli. Riproduzione Vimeo e autodetect su campione da 5 s verificati. Restano tracce effettive, altre fonti e provider.",
     "criteria": "Editor.  Campi: provider, URL/ID video, titolo, poster locale, trascrizione, eventuali sottotitoli, regola e soglia di completamento. Anteprima e verifica della configurazione; durata letta dal player o dalle API quando disponibile, altrimenti inserita come valore dichiarato. Niente credenziali per singola lezione o codice embed arbitrario come modalità normale. L'importazione automatica di metadati è limitata agli endpoint ufficiali e non deve trasformarsi in un recupero server di URL arbitrari"
@@ -697,10 +697,10 @@
     "area": "SIC",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "202;1263",
     "todo": "Nessuno nel perimetro software core candidato; subordinato a CI completa.",
-    "tests": "Su clone Joomla verificati quarantena con scanner necessario ma indisponibile, dinieghi estensione/MIME e limite configurato. Restano scanner operativo e limiti di più hosting; nessuna attestazione di sicurezza generale.",
+    "tests": "Nessuna per i tre criteri 1.0.0. Import futuri, audit indipendente e configurazione del singolo hosting non attestati.",
     "criteria": "Upload con limiti di formato, dimensione, nome e MIME, conservazione non eseguibile e accesso controllato; scansione se prevista dall'ambiente. Import di pacchetti futuri in ambiente confinato, con protezione da percorsi malevoli e script non attendibili"
   },
   {
@@ -907,7 +907,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Parziale",
-    "prs": "60;65;93;104;169;183;192;266;378;1036;1069;1073;1086;1111;1157;1176;1180;1324;1697;1759;1861;1864;1876;1972;2087;2097;2156",
+    "prs": "60;65;93;104;169;183;192;266;378;1036;1069;1073;1086;1111;1157;1176;1180;1324;1697;1759;1861;1864;1876;1972;2087;2097;2156;2216",
     "todo": "Nessuno: nessun residuo software nel perimetro nativo CORE-10 1.0.0. La gestione dei valori usa i form/plugin/layout Joomla e rispetta permessi, lingua, livello di accesso e snapshot didattico. Restano solo verifiche sul sito reale; non si presume l’accettazione di ogni plugin di terze parti.",
     "tests": "Provati contesti corso/docente/lezione, restore liste multiple a due e un valore, presenza del campo lezione sulla nuova V3 e assenza sulla V1. Restano AC-19/65/122/123/129 per combinazioni di lingua, accesso e ruolo, e altre viste. Legenda lezione #1731 ricollaudata in EN. Campo docente con accesso Registered e No automatic display verificato; Label: Hide resta in #2108. Restano varianti di lingua, ruolo e contesti.",
     "criteria": "Campi personalizzati / com_fields;  Campi e gruppi di campi nativi per corsi, lezioni e profili docente, con lingua, accesso, permessi e resa nei layout; categorie solo nei contesti pertinenti. La segreteria può configurare campi di presentazione, email pubblica, riferimenti e altri dati senza codice o schema proprietario. Docente e segreteria modificano i valori secondo le ACL Joomla; l’email dell’account non viene pubblicata automaticamente. Dalle aree backend di corsi e lezioni è disponibile l’accesso alla vista nativa com_fields del contesto corretto."
@@ -995,7 +995,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Parziale",
-    "prs": "288;291;295;297;299;300;307;313;315;317;319;321;323;325;327;332;338;349;350;354;355;356;357;358;360;361;366;367;373;376;364;375;395;397;399;401;424;474;545;548;551;555;1040;1041",
+    "prs": "288;291;295;297;299;300;307;313;315;317;319;321;323;325;327;332;338;349;350;354;355;356;357;358;360;361;366;367;373;376;364;375;395;397;399;401;424;474;545;548;551;555;1040;1041;2216",
     "todo": "Nessuno nel perimetro software approvato 1.0.0. Gli eventi e le preferenze MAIL approvati sono collegati; il trasporto SMTP reale, i modelli personalizzati e le policy operative sono collaudo separato.",
     "tests": "Collaudare su Joomla/SMTP il dispatch degli eventi approvati, modelli personalizzati IT/EN, errori e retry, preferenze, migrazione di template legacy, ACL e audit; verificare Scheduler/cron e policy di retention del sito. AC-13/24/57 in attesa.",
     "criteria": "Posta e Mail Templates; Mailer e configurazione SMTP Joomla; template LMS registrati nel sistema Mail Templates, traducibili e con variabili documentate"
@@ -1017,7 +1017,7 @@
     "state": "Completata",
     "scope": "Misto",
     "manual": "Parziale",
-    "prs": "21;60;104;108;112;116;120;122;124;128;151;169;202;346;362;365;377;1038;1040;1087;1088;1089;1105;1136;1166;1167;1173;1175;1178;1185;1186;1188;1190;1192;1194;1196;1197;1198;1199;1200;1460;1464;1698;1840;1958;1969;1975;2083;2084;2085;2087",
+    "prs": "21;60;104;108;112;116;120;122;124;128;151;169;202;346;362;365;377;1038;1040;1087;1088;1089;1105;1136;1166;1167;1173;1175;1178;1185;1186;1188;1190;1192;1194;1196;1197;1198;1199;1200;1460;1464;1698;1840;1958;1969;1975;2083;2084;2085;2087;2216",
     "todo": "Nessuno nel perimetro software approvato; la mappa di regressione è in tests/secdev02-engineering-signoff.py.",
     "tests": "Supplemento: tre livelli di copia, riordino da tastiera e conferma nativa, spostamento, validazione con input conservato e rimozione dipendenze; trascinamento con puntatore ricollaudato nella V5 Atum/Chromium, ordine e input conservati nelle condizioni osservate (#1997); restano assenza JS, altri viewport/ruoli e varianti non osservate. Collaudati da amministratore filtri e ricerca di Percorsi, editor unico e azioni contestuali nel programma da tastiera. Restano altri elenchi, ruoli, paginazione, azioni batch, gestione errori e resa mobile/desktop. Ricollaudato #1743 in EN: Search teachers, ricerca per nome/ID, azioni multiple, paginazione, cestino e restore, dialogo Versions nativo per la biografia. Restano le altre liste, ruoli e viewport.",
     "criteria": "Criteri baseline applicabili ai flussi core definiti in RELEASE_SCOPE_MATRIX.md."
@@ -1148,10 +1148,10 @@
     "area": "PERF",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Superata",
     "prs": "1354;1365",
     "todo": "Nessuno per la definizione e il generatore offline; provisioning e validazione del clone appartengono alla preparazione della prova AC-36.",
-    "tests": "Restano picchi concentrati separati dal mix, non attestati dalla campagna.",
+    "tests": "Nessuna per modello e due picchi del perimetro PERF-02. Dimensionamento, saturazione, soglie di altri requisiti, ambienti reali e provider remoti non attestati.",
     "criteria": "Modello realistico.  Distribuzione di riferimento: 60% video, 20% quiz, 15% navigazione/consultazione materiali, 5% avvio/completamento corso e attestati. Gli utenti virtuali hanno account distinti e tempi di interazione realistici; non basta aprire sessioni inattive. Aggiungere prove concentrate di accesso ai corsi e invio quiz nello stesso momento. Dataset di riferimento: 10.000 utenti, 500 corsi e 100.000 iscrizioni con progressi/tentativi preesistenti. Volumi e distribuzione definitivi saranno riportati nel verbale di prova"
   },
   {
@@ -1974,7 +1974,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Parziale",
-    "prs": "1;177;183;1335",
+    "prs": "1;177;183;1335;2216",
     "todo": "Nessuno nel perimetro software 1.0.0.",
     "tests": "YouTube e Vimeo configurati con durata SDK rilevata rispettivamente 1344 s e 62 s; iframe in anteprima/aula. Riproduzione reale Vimeo confermata su una sorgente. Restano Stream/MP4 e altre configurazioni e provider reali.",
     "criteria": "Registro e contratto.  Il componente importa il gruppo nei contesti necessari ed emette il proprio evento `onJlmsRegisterVideoProviders`; i plugin registrano factory in un registry. L'evento è del progetto, non un evento core preesistente. Provider key univoca e contratto con versione; errori su collisione o incompatibilita. Operazioni comuni: descrizione, capacita, normalizzazione/validazione sorgente, metadati, descrittore playback e asset frontend. Contratto dettagliato nell'allegato Servizi_endpoint_LMS_Joomla_1.0.md"
@@ -2039,10 +2039,10 @@
     "area": "MAT",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "86;202;465;1271;1273;1551;1957;1958;1964;1969;1970;1973",
     "todo": "Nessuno nel perimetro software 1.0.0; verifiche automatiche e collaudo ambientale sono distinti.",
-    "tests": "Restano scanner effettivo, sostituzione e combinazioni con altri ruoli, override CSS e ambienti storage; finestra e download del solo TXT provati. #1527 ricollaudata in 0.74.69-dev: errore contestuale e valori conservati; unico allegato creato dopo correzione.",
+    "tests": "Nessuna per i quattro criteri 1.0.0 di MAT-02; non certifica tutti gli hosting né il perimetro storage LES-03.",
     "criteria": "Campi.  Materiale con ID, ambito/proprietario, titolo obbligatorio, descrizione, asset/revisione, nome file sanificato, formato/MIME, dimensione, ordine, stato, date e pubblicabilita esplicita. Il proprietario e il corso sono ricavati e validati dal server. File in staging non visibili nel frontend"
   },
   {

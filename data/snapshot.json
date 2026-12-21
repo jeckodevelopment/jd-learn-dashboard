@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-21T14:09:54.008154+00:00",
+  "generatedAt": "2026-12-21T14:27:19.815822+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "bf1219b78d0e1e80b87512c14dd005f2ae95f2f8",
+  "sourceCommit": "1bc32e2c2a4adf2a7eb964b311ed358ba99c0aed",
   "progress": 100.0,
   "developmentProgress": 100.0,
-  "manualAcceptanceProgress": 86.32,
+  "manualAcceptanceProgress": 86.75,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 202,
-    "requirements_not_run": 32,
-    "requirements_partial": 34,
-    "requirements_passed": 168,
+    "requirements_with_recorded_result": 203,
+    "requirements_not_run": 31,
+    "requirements_partial": 32,
+    "requirements_passed": 171,
     "requirements_failed": 0,
-    "coverage_percent": 86.32,
-    "fully_accepted_percent": 71.79
+    "coverage_percent": 86.75,
+    "fully_accepted_percent": 73.08
   },
   "macroareas": [
     {
@@ -91,7 +91,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 1,
       "manual_acceptance_coverage_percent": 100.0,
-      "manual_fully_accepted_percent": 94.12,
+      "manual_fully_accepted_percent": 100.0,
       "missing_criteria": 0,
       "unverifiable_criteria": 1,
       "unassessed_criteria": 0
@@ -138,8 +138,8 @@
       "software_missing_criteria": 0,
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
-      "manual_acceptance_coverage_percent": 52.94,
-      "manual_fully_accepted_percent": 41.18,
+      "manual_acceptance_coverage_percent": 54.9,
+      "manual_fully_accepted_percent": 45.1,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -166,11 +166,50 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 12,
+    "issuesOpen": 13,
     "p0": 0,
     "p1": 10
   },
   "prs": [
+    {
+      "number": 2216,
+      "title": "fix: corregge provider, campi, filtri e notifiche Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2216",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-21T14:27:15Z",
+      "mergedAt": "2026-12-21T14:27:13Z",
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "3177d9ed20c1c43cecae4a8f25a9ed0bf6a02b76",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50820634030"
+      }
+    },
+    {
+      "number": 2215,
+      "title": "docs(qa): accetta MAT-02, SIC-02 e PERF-02 su Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2215",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-21T14:26:50Z",
+      "mergedAt": "2026-12-21T14:26:47Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "a14c65476cd0424bd4edd5e7a46e0872a1ab47ec",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50820179166"
+      }
+    },
     {
       "number": 2214,
       "title": "docs(qa): accetta DAT-04, MAT-03, UI-11, MAIL-11 e SCR-08",
@@ -304,9 +343,9 @@
       "milestone": "1.0.0",
       "headSha": "ccd606637198799bd71204142c106cdcf20175a8",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50803458964"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -324,9 +363,9 @@
       "milestone": "1.0.0",
       "headSha": "1e41711ac45b41fd12604bf787fa1066b19e75d2",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50789222958"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1713,48 +1752,18 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 2102,
-      "title": "Spiega quando un alias impedisce di ricollocare i riferimenti di categoria",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2102",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-19T05:26:36Z",
-      "mergedAt": "2026-12-19T05:26:34Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "51f54cc91ad4bcac7fd4c82066601876fb5285b6",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2101,
-      "title": "Mostra la sostituzione del file come modifica nella revisione programma",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2101",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-19T05:14:24Z",
-      "mergedAt": "2026-12-19T05:14:21Z",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "8a3a32e40a8a9ad63324793cd57b99e005415796",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 2217,
+      "title": "Menu amministrativo: Percorsi e Banca domande restano visibili a un ruolo con voci escluse",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2217",
+      "priority": "Non assegnata",
+      "labels": [],
+      "updated": "2026-12-21T14:25:07Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 2207,
       "title": "PRO-06: salvataggio video intermittente in completamento concorrente",
@@ -1776,7 +1785,7 @@
         "bug",
         "P2"
       ],
-      "updated": "2026-12-21T13:44:08Z",
+      "updated": "2026-12-21T14:27:15Z",
       "milestone": "1.0.0"
     },
     {
@@ -1788,7 +1797,7 @@
         "bug",
         "P1"
       ],
-      "updated": "2026-12-21T13:43:54Z",
+      "updated": "2026-12-21T14:27:14Z",
       "milestone": "1.0.0"
     },
     {
@@ -1812,7 +1821,7 @@
         "bug",
         "P1"
       ],
-      "updated": "2026-12-21T13:43:09Z",
+      "updated": "2026-12-21T14:27:16Z",
       "milestone": "1.0.0"
     },
     {
@@ -1848,7 +1857,7 @@
         "bug",
         "P1"
       ],
-      "updated": "2026-12-20T14:35:35Z",
+      "updated": "2026-12-21T14:27:15Z",
       "milestone": "1.0.0"
     },
     {
@@ -28818,13 +28827,67 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-21_SCR08_KLARO_PLACEHOLDER.md",
         "evidence_note": "AC-30: 23 prove EN e 3 IT con Klaro reale; tre provider, rifiuto/revoca, nome/motivo/azione, retry locale, assenza di fallback esterno, alternativa esplicita con solo progresso proprio. Provider remoti interrotti a fini di prova."
+      },
+      {
+        "id": "QA-20261221-MAT02-NATIVE-VERSIONED-MATERIALS-FULL",
+        "requirement_ids": [
+          "MAT-02"
+        ],
+        "title": "Materiali versionati, campioni e quarantena",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-21",
+        "build": {
+          "version": "0.74.73-dev",
+          "pr": 2213,
+          "commit": "ad44950b4534620e40b104bb2be8781d636beb98",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50814883918/artifacts/17443269271"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-21_MAT02_NATIVE_VERSIONED_MATERIALS.md",
+        "evidence_note": "AC-100/103: 23 + 28 verifiche su Joomla standard e override nativo, con metadati e autore effettivo, upload e sostituzione, campioni pubblici isolati per versione e nuovi/storici iscritti con byte distinti. ClamAV reale in due job nativi; scanner indisponibile resta in quarantena."
+      },
+      {
+        "id": "QA-20261221-SIC02-NATIVE-UPLOAD-DELIVERY-FULL",
+        "requirement_ids": [
+          "SIC-02"
+        ],
+        "title": "Caricamento e consegna protetta sullo storage gestito",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-21",
+        "build": {
+          "version": "0.74.73-dev",
+          "pr": 2213,
+          "commit": "ad44950b4534620e40b104bb2be8781d636beb98",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50814883918/artifacts/17443269271"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-21_SIC02_NATIVE_UPLOAD_DELIVERY.md",
+        "evidence_note": "28 verifiche native .73 con storage gestito, ruoli e due versioni, quarantena senza scanner. Cumulati percorso privato esterno, limiti differenziati e 13 formati su hosting e ClamAV reale in due job nativi della candidata."
+      },
+      {
+        "id": "QA-20261221-PERF02-NATIVE-BURSTS-FULL",
+        "requirement_ids": [
+          "PERF-02"
+        ],
+        "title": "Modello di carico e picchi di ingresso e consegna quiz",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-21",
+        "build": {
+          "version": "0.74.73-dev",
+          "pr": 2213,
+          "commit": "ad44950b4534620e40b104bb2be8781d636beb98",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50814883918/artifacts/17443269271"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-21_PERF02_NATIVE_BURSTS.md",
+        "evidence_note": "AC-36: campagna mista precedente 60/20/15/5 su sessioni attive distinte, più nuovo laboratorio .73 a 10.000 utenti, 500 corsi e 100.000 iscrizioni: due coorti distinte da 20 richieste simultanee, 20/20 per ingresso e quiz, ripetute e riconciliate senza duplicati."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.73-dev",
-    "createdAt": "2026-12-21T14:08:09Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50816710218/artifacts/17445606696"
+    "createdAt": "2026-12-21T14:26:15Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50820179166/artifacts/17447231343"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
