@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-21T00:09:22.433196+00:00",
+  "generatedAt": "2026-12-21T00:18:27.513001+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "a89e4798bfe1cbf493a23855b1bd924b2fd615fa",
+  "sourceCommit": "cf6e236849de801cea5da72a49b15041ee4ce02d",
   "progress": 100.0,
   "developmentProgress": 100.0,
-  "manualAcceptanceProgress": 84.62,
+  "manualAcceptanceProgress": 85.04,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 198,
-    "requirements_not_run": 36,
-    "requirements_partial": 60,
-    "requirements_passed": 138,
+    "requirements_with_recorded_result": 199,
+    "requirements_not_run": 35,
+    "requirements_partial": 59,
+    "requirements_passed": 140,
     "requirements_failed": 0,
-    "coverage_percent": 84.62,
-    "fully_accepted_percent": 58.97
+    "coverage_percent": 85.04,
+    "fully_accepted_percent": 59.83
   },
   "macroareas": [
     {
@@ -106,8 +106,8 @@
       "software_missing_criteria": 0,
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
-      "manual_acceptance_coverage_percent": 76.92,
-      "manual_fully_accepted_percent": 38.46,
+      "manual_acceptance_coverage_percent": 84.62,
+      "manual_fully_accepted_percent": 53.85,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -165,7 +165,7 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 1,
+    "prOpen": 0,
     "issuesOpen": 7,
     "p0": 0,
     "p1": 6
@@ -175,17 +175,20 @@
       "number": 2189,
       "title": "QA: accept MAIL-09 SMTP recovery and MAIL-10 audit retention",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/2189",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-21T00:09:19Z",
-      "mergedAt": null,
-      "labels": [],
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-21T00:18:10Z",
+      "mergedAt": "2026-12-21T00:18:08Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
       "milestone": "1.0.0",
       "headSha": "eabd5eff23152b0b96fa72877d3597ccfefb0c5d",
       "ci": {
-        "status": "queued",
-        "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50698930673"
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50698950215"
       }
     },
     {
@@ -362,9 +365,9 @@
       "milestone": "1.0.0",
       "headSha": "78be523b45f0608cfbd731aba2f320b033fdb19c",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50675311177"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1739,25 +1742,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "5aade5ec77139e8322a5772f4b5461f44acf5c59",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2104,
-      "title": "fix: chiarisce il messaggio sulle ore locali ambigue nel calendario",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2104",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-19T01:57:05Z",
-      "mergedAt": "2026-12-19T01:57:03Z",
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "0c78f08b67b5d2607e7eecd5aa3458c0601f52ba",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -28229,13 +28213,49 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-21_MAIL04_EXPIRY_REMINDERS.md",
         "evidence_note": "Clone Joomla 6.2.1: promemoria facoltativo, soglie 1/3/30 giorni, precedenza scadenza individuale su edizione, override, batch e deduplica. Proroga, sospensione e completamento dopo accodamento: zero invii e dati rimossi. Recapito IT/EN via Scheduler e SMTP loopback; riscontro supplementare su tst/Roundcube."
+      },
+      {
+        "id": "QA-20261221-MAIL09-SMTP-RECOVERY-FULL",
+        "requirement_ids": [
+          "MAIL-09"
+        ],
+        "title": "MAIL-09: cron Joomla, rifiuto SMTP e riconciliazione verificata",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-21",
+        "build": {
+          "version": "0.74.70-dev",
+          "pr": 2184,
+          "commit": "002ff8c5cda53b01db40ebca18eef40085754799",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50686604050/artifacts/17390358401"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-21_MAIL09_SMTP_RECOVERY.md",
+        "evidence_note": "Clone Joomla 6.2.1: scheduler avviato da cron reale, SMTP loopback 451 prima di DATA, backoff e recupero singolo, esaurimento a cinque, claim trattenuto dopo ricezione e fault sul salvataggio finale; riconciliazione con ricevuta/assenza verificate, ACL/conferma e nessun duplicato."
+      },
+      {
+        "id": "QA-20261221-MAIL10-AUDIT-RETENTION-FULL",
+        "requirement_ids": [
+          "MAIL-10"
+        ],
+        "title": "MAIL-10: registro Joomla, minimizzazione Scheduler e ripristino",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-21",
+        "build": {
+          "version": "0.74.70-dev",
+          "pr": 2184,
+          "commit": "002ff8c5cda53b01db40ebca18eef40085754799",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50686604050/artifacts/17390358401"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-21_MAIL10_AUDIT_RETENTION.md",
+        "evidence_note": "Clone Joomla 6.2.1: filtri/ACL e mascheramento nella vista nativa; retention 7 giorni con batch unitario e replay, terminali redatti e attivi/recenti preservati, export/rimozione Privacy Joomla, conferma su ripristino a freddo. Trasporto reale sul medesimo runtime documentato in MAIL-09."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.70-dev",
-    "createdAt": "2026-12-21T00:04:25Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50697502726/artifacts/17395091787"
+    "createdAt": "2026-12-21T00:17:35Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50698950215/artifacts/17395572638"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
