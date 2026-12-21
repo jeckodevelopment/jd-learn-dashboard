@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-21T13:31:20.092714+00:00",
+  "generatedAt": "2026-12-21T13:42:30.955061+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "90314ecd6acba772b673932d903135d56bf99646",
+  "sourceCommit": "7fb5b77cd043f9995a57fcaf6a007f58ea91e307",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 86.32,
   "manualAcceptance": {
     "requirements_with_recorded_result": 202,
     "requirements_not_run": 32,
-    "requirements_partial": 43,
-    "requirements_passed": 159,
+    "requirements_partial": 39,
+    "requirements_passed": 163,
     "requirements_failed": 0,
     "coverage_percent": 86.32,
-    "fully_accepted_percent": 67.95
+    "fully_accepted_percent": 69.66
   },
   "macroareas": [
     {
@@ -43,7 +43,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 100.0,
-      "manual_fully_accepted_percent": 90.0,
+      "manual_fully_accepted_percent": 95.0,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -123,7 +123,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 94.74,
-      "manual_fully_accepted_percent": 65.79,
+      "manual_fully_accepted_percent": 68.42,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -139,7 +139,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 52.94,
-      "manual_fully_accepted_percent": 37.25,
+      "manual_fully_accepted_percent": 39.22,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -155,7 +155,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 8,
       "manual_acceptance_coverage_percent": 100.0,
-      "manual_fully_accepted_percent": 53.33,
+      "manual_fully_accepted_percent": 60.0,
       "missing_criteria": 5,
       "unverifiable_criteria": 3,
       "unassessed_criteria": 0
@@ -165,30 +165,49 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 2,
+    "prOpen": 3,
     "issuesOpen": 16,
     "p0": 0,
     "p1": 13
   },
   "prs": [
     {
-      "number": 2209,
-      "title": "docs(qa): accetta HTTP-02, REL-04, PRO-05 e CFG-03 su Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2209",
+      "number": 2214,
+      "title": "docs(qa): accetta DAT-04, MAT-03, UI-11, MAIL-11 e SCR-08",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2214",
       "status": "open",
       "draft": true,
-      "updated": "2026-12-21T13:31:02Z",
+      "updated": "2026-12-21T13:42:06Z",
       "mergedAt": null,
       "labels": [
         "documentation",
         "P2"
       ],
       "milestone": "1.0.0",
-      "headSha": "75ef007ae7ea2c6c12e7d0c739a594b1ce3cab63",
+      "headSha": "5b7f7fe48a4e3010340c7d5429d7aa65a120b915",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50811543839"
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50812906723"
+      }
+    },
+    {
+      "number": 2213,
+      "title": "fix: conferma nativa degli annunci e segnaposto video con consenso",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2213",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-12-21T13:41:50Z",
+      "mergedAt": null,
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "24ef4ff9daf0a8b8d7f306f50247d29aee63bc8a",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50813647456"
       }
     },
     {
@@ -197,17 +216,37 @@
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/2210",
       "status": "open",
       "draft": false,
-      "updated": "2026-12-21T13:28:53Z",
+      "updated": "2026-12-21T13:38:51Z",
       "mergedAt": null,
       "labels": [
         "P1"
       ],
       "milestone": "1.0.0",
-      "headSha": "55324bfe0cd5af69023a80358644ad26c8197177",
+      "headSha": "a34c74e14ca8ac5af19167e78a699dc7294449f9",
       "ci": {
         "status": "completed",
-        "conclusion": "failure",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50811307342"
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50813118547"
+      }
+    },
+    {
+      "number": 2209,
+      "title": "docs(qa): accetta HTTP-02, REL-04, PRO-05 e CFG-03 su Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2209",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-21T13:42:07Z",
+      "mergedAt": "2026-12-21T13:42:03Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "a3932e5ff535e1c93022fe2b4d7076e810d5c963",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50811926248"
       }
     },
     {
@@ -345,9 +384,9 @@
       "milestone": "1.0.0",
       "headSha": "c4a08540c05be1b3f16fd33792ef54db622d83c8",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50710015286"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -365,9 +404,9 @@
       "milestone": "1.0.0",
       "headSha": "24cadd44e31a7b3d8dea57aea8f2f830dccbcdf8",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50707390440"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -385,9 +424,9 @@
       "milestone": "1.0.0",
       "headSha": "37b8469e9e91566156271fa44acd413975233f5a",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50705824188"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -404,9 +443,9 @@
       "milestone": "1.0.0",
       "headSha": "41a8c73d1f89d631452bbcc35c538d48bdb7099e",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50704394331"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1767,26 +1806,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "4be0dd6dc230a9166c28f2c5a4d0b1b9dce02c19",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2095,
-      "title": "Rendi accessibile la textarea della trascrizione dopo Toggle Editor",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2095",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-19T04:28:02Z",
-      "mergedAt": "2026-12-19T04:28:00Z",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "1ad093c37291e66f7f555a10ea2923bb2999fa22",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -28744,13 +28763,85 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-21_CORE21_PRIVATE_WAM_CACHE.md",
         "evidence_note": "AC-38/75: WAM su 19 layout, asset pubblico realmente in HIT, 24 richieste alternate con sessioni isolate, modulo nativo di revoca (8/8 no-store), POST AJAX senza reload e PDF del titolare con policy privata sul proxy reale."
+      },
+      {
+        "id": "QA-20261221-HTTP02-NATIVE-TRANSPORT-FULL",
+        "requirement_ids": [
+          "HTTP-02"
+        ],
+        "title": "Trasporto MVC e pacchetto Joomla",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-21",
+        "build": {
+          "version": "0.74.71-dev",
+          "pr": 2192,
+          "commit": "41a8c73d1f89d631452bbcc35c538d48bdb7099e",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50704394331/artifacts/17398017110"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-21_HTTP02_NATIVE_TRANSPORT.md",
+        "evidence_note": "Form MVC amministrativi, azioni ordinarie JSON e PDF raw autentico; inventario nativo dei 12 costituenti e Scheduler Joomla senza API Web Services, account, gateway o cron paralleli."
+      },
+      {
+        "id": "QA-20261221-REL04-SERVICE-BOUNDARIES-FULL",
+        "requirement_ids": [
+          "REL-04"
+        ],
+        "title": "Confini di responsabilità, revoca e storico",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-21",
+        "build": {
+          "version": "0.74.71-dev",
+          "pr": 2192,
+          "commit": "41a8c73d1f89d631452bbcc35c538d48bdb7099e",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50704394331/artifacts/17398017110"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-21_REL04_SERVICE_BOUNDARIES.md",
+        "evidence_note": "AC-25/30/63: 403→200→403→200 nella stessa sessione con gruppo Joomla, storico invariato. Cumulati servizi reali e guasti controllati (Stream, SMTP, ripristino e consenso) senza dati didattici falsi."
+      },
+      {
+        "id": "QA-20261221-PRO05-TRACKED-VIDEO-RECOVERY-FULL",
+        "requirement_ids": [
+          "PRO-05"
+        ],
+        "title": "Regole video e recupero senza credito spurio",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-21",
+        "build": {
+          "version": "0.74.71-dev",
+          "pr": 2192,
+          "commit": "41a8c73d1f89d631452bbcc35c538d48bdb7099e",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50704394331/artifacts/17398017110"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-21_PRO05_TRACKED_VIDEO_RECOVERY.md",
+        "evidence_note": "AC-05/30: la normale pubblicazione rifiuta l'adapter installato privo di capacità richieste finché l'autore non sceglie una regola supportata. Trasporto HTML5 interrotto e ripristinato, nessun credito o fallback manuale implicito; riscontri negativi PVD-05 cumulati sui quattro provider."
+      },
+      {
+        "id": "QA-20261221-CFG03-NATIVE-ERROR-TAXONOMY-FULL",
+        "requirement_ids": [
+          "CFG-03"
+        ],
+        "title": "Tassonomia degli errori e iscrizione nativa",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-21",
+        "build": {
+          "version": "0.74.71-dev",
+          "pr": 2192,
+          "commit": "41a8c73d1f89d631452bbcc35c538d48bdb7099e",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50704394331/artifacts/17398017110"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-21_CFG03_NATIVE_ERROR_TAXONOMY.md",
+        "evidence_note": "24 verifiche sulle ammissioni native, incluse convalida, conflitto e iscrizione unica. Stati applicativi distinti, recupero byte-identico dopo storage indisponibile e correlazione Joomla di tre errori server senza payload."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.71-dev",
-    "createdAt": "2026-12-21T13:30:17Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50809996646/artifacts/17442846018"
+    "createdAt": "2026-12-21T13:40:51Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50811926248/artifacts/17442362500"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

@@ -422,10 +422,10 @@
     "area": "PRO",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "198;278;1278;1386;1974;2155",
     "todo": "Nessuno nel perimetro 1.0.0; comportamento software implementato.",
-    "tests": "AC-05/30: provider e account reali, capacità incomplete, errore temporaneo, consenso e regola tracciata invariata. Collaudo Joomla in attesa. Vimeo non riprodotto nel browser di prova nemmeno nel player diretto; nessuna inferenza sul completamento.",
+    "tests": "Nessuna per la scelta di regole supportate e l'assenza di fallback manuale implicito in PRO-05. Matrice di interoperabilità e preferenze per provider rimane distinta.",
     "criteria": "Se un provider non permette il tracciamento, l'autore deve scegliere una regola supportata prima della pubblicazione. Un errore momentaneo del player non converte automaticamente il requisito in completamento manuale"
   },
   {
@@ -1632,10 +1632,10 @@
     "area": "CFG",
     "state": "Completata",
     "scope": "Misto",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "21;1295;1549;1701;1703;1823;1878",
     "todo": "Nessuno nel perimetro implementativo 1.0.0.",
-    "tests": "Collaudo manuale Joomla: AC-30; AC-52; AC-84; docs/QA_TESTBOOK.md. Verifica automatica del candidato separata. La sola localizzazione del 401 dashboard è verificata; il perimetro complessivo non cambia.",
+    "tests": "Nessuna per convalide iscrizione e tassonomia/correlazione 1.0.0. Non certifica tutti gli ambienti, le lingue, né cause specifiche degli SDK.",
     "criteria": "Criteri baseline applicabili ai flussi core definiti in RELEASE_SCOPE_MATRIX.md."
   },
   {
@@ -1951,10 +1951,10 @@
     "area": "REL",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "1364",
     "todo": "Nessuno nel software del perimetro approvato; nessun gate di approvazione rimosso.",
-    "tests": "Assegnazione/revoca del gruppo Joomla con discente sintetico completata nella stessa sessione. Restano AC-25/30/63 su confini di servizio, provider reali, hosting, consensi e recupero; nessuna integrazione commerciale richiesta.",
+    "tests": "Nessuna per i sei criteri di separazione 1.0.0. Integrazione commerciale, policy del titolare e messa in produzione sono fuori da questo esito.",
     "criteria": "Separazione delle responsabilità.  Prodotto: identità Joomla, livelli, fruizione, progressi, valutazione e attestati. Estensione abbonamenti: assegnazione/revoca gruppi e flussi commerciali. Gestore sito: configurazione ambientale, informative/consensi e conservazione. Provider video: disponibilità e distribuzione secondo contratto. Nessun errore esterno deve generare dati didattici falsi o aprire contenuti protetti"
   },
   {
@@ -2127,10 +2127,10 @@
     "area": "HTTP",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "93;1256;1257",
     "todo": "Nessuno riscontrato nel perimetro software dei contratti HTTP core; eventuali difetti di collaudo saranno tracciati.",
-    "tests": "Riscontro Joomla MVC con quiz JSON e consegna raw; AC-104 trasversale, ruoli personalizzati, oggetti e proxy/cache non certificati da questo lotto.",
+    "tests": "Nessuna per i quattro criteri di trasporto HTTP-02. AC-104 trasversale, ruoli e altri requisiti HTTP non promossi.",
     "criteria": "Trasporto Joomla.  Nel rilascio 1 le azioni browser usano controller MVC site/backend del componente, con task dichiarati e formato JSON o raw. API REST per applicazioni esterne restano differite e si integreranno nei Web Services core. Il catalogo delle azioni non introduce gateway pagamento, servizi account paralleli o un cron pubblico"
   },
   {
