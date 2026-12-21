@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-21T01:21:21.168522+00:00",
+  "generatedAt": "2026-12-21T01:34:26.872312+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "ecab9acaa798cd332e4126a6999d2b6fe088b0bf",
+  "sourceCommit": "7546ce655d91e408a0c55b59787d92a04a7538d3",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 86.32,
   "manualAcceptance": {
     "requirements_with_recorded_result": 202,
     "requirements_not_run": 32,
-    "requirements_partial": 56,
-    "requirements_passed": 146,
+    "requirements_partial": 55,
+    "requirements_passed": 147,
     "requirements_failed": 0,
     "coverage_percent": 86.32,
-    "fully_accepted_percent": 62.39
+    "fully_accepted_percent": 62.82
   },
   "macroareas": [
     {
@@ -107,7 +107,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 100.0,
-      "manual_fully_accepted_percent": 84.62,
+      "manual_fully_accepted_percent": 92.31,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 7,
+    "issuesOpen": 8,
     "p0": 0,
-    "p1": 6
+    "p1": 7
   },
   "prs": [
+    {
+      "number": 2194,
+      "title": "docs(qa): accettazione integrale NOT-01",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2194",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-21T01:34:08Z",
+      "mergedAt": "2026-12-21T01:34:07Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "24cadd44e31a7b3d8dea57aea8f2f830dccbcdf8",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50707390440"
+      }
+    },
     {
       "number": 2193,
       "title": "QA: accept MAIL-03 notices and CORE-19 Scheduler",
@@ -1730,28 +1750,21 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 2088,
-      "title": "fix: allinea i valori e i messaggi dell’editor quiz",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2088",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-19T02:52:52Z",
-      "mergedAt": "2026-12-19T02:52:50Z",
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "02a92079c405c65b71e56914d634c1bde2cdf9e4",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 2195,
+      "title": "La coda non recapita le notifiche ai docenti assegnati e ai responsabili delle iscrizioni",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2195",
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-21T01:28:07Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 2182,
       "title": "HTML5: il primo salvataggio si interrompe entrando con «Enroll and start»",
@@ -28359,13 +28372,31 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-21_CORE19_NATIVE_SCHEDULER.md",
         "evidence_note": "Due esecuzioni CLI sovrapposte sul clone Joomla 6.2.1; secondo task escluso mentre il primo attende SMTP, un solo recapito e replay neutro. Diagnostica per ruoli, fallback senza Scheduler, cleanup conservativo e ripristino PDF verificati nelle prove cumulative AC-18/73."
+      },
+      {
+        "id": "QA-20261221-NOT01-CORE-OPERATIONAL-DELIVERY-FULL",
+        "requirement_ids": [
+          "NOT-01"
+        ],
+        "title": "NOT-01: consegna localizzata delle notifiche operative",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-21",
+        "build": {
+          "version": "0.74.71-dev",
+          "pr": 2192,
+          "commit": "41a8c73d1f89d631452bbcc35c538d48bdb7099e",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50704394331/artifacts/17398017110"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-21_NOT01_CORE_OPERATIONAL_DELIVERY.md",
+        "evidence_note": "Joomla 6.2.1: sei ricevute SMTP reali, IT/EN e fallback, precedenza globale/corso, retry autorizzato del modello non valido, nessun duplicato né invio promozionale implicito. Evidenza cumulativa AC-57/92 e MAIL-04."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.71-dev",
-    "createdAt": "2026-12-21T01:18:09Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50705824188/artifacts/17398641440"
+    "createdAt": "2026-12-21T01:32:19Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50707390440/artifacts/17399401100"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

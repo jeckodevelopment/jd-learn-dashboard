@@ -653,10 +653,10 @@
     "area": "NOT",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "288;291;295;297;299;313;344;361;366;367;397;399;401;464;643;1080;1262",
     "todo": "Nessuno nel perimetro software core; 4/4 criteri implementati nella candidata #1262, subordinati alla CI completa.",
-    "tests": "Restano copertura IT/EN e fallback, trasporto in errore e recupero isolato, copertura completa delle preferenze (AC-57/92 e MAIL-04).",
+    "tests": "Nessuna per NOT-01 core (AC-57, AC-92, MAIL-04). P1 e annunci con opt-in non inclusi.",
     "criteria": "NOT-01 core: template operativi Joomla e consegna idempotente; MAIL-04: promemoria facoltativo prima della scadenza, soglia 1–30 giorni (default 3), default disabilitato, override per corso, solo iscritti attivi non completati, Scheduler/outbox e rivalidazione all’invio."
   },
   {
