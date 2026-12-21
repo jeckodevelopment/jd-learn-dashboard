@@ -2403,7 +2403,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Parziale",
-    "prs": "315;317;319;321;323;325;327;364;403;421;464;512",
+    "prs": "315;317;319;321;323;325;327;364;403;421;464;512;2210",
     "todo": "Nessuno dichiarato per MAIL-11; il componente crea campagne una tantum, accoda destinatari con consenso e applica guardie e deduplica prima del dispatch. PR #464 completa l'arricchimento sicuro dei placeholder per gli annunci.",
     "tests": "Eseguire e registrare i test manuali in docs/QA_TESTBOOK.md su sito Joomla isolato con SMTP di prova; verificare inoltre l'upgrade 0.56.15→0.56.16 e conservazione delle personalizzazioni del template. Collaudo manuale Joomla IT/EN, checkout, ruoli, anteprima non inviante e viewport mobile/desktop; CI verde non equivale ad accettazione. #1659: token letterali nell’anteprima HTML; nessuna distribuzione testata.",
     "criteria": "Modello com_jlms.course.published (ID proposto) con immagine di anteprima HTTPS pubblica e alt, intro, titoli/descrizioni soltanto delle lezioni pubbliche in ordine, CTA e link revoca; modificabile su Joomla e preservato agli upgrade. Opt-in volontario predefinito OFF in registrazione, iscrizione, profilo; double opt-in e prova del consenso; conferma esplicita admin dopo prima pubblicazione visibile; outbox Scheduler con verifica preferenza/visibilità all'invio, retry e deduplicazione."
@@ -2777,7 +2777,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Parziale",
-    "prs": "1316;1522;1691;1696;1828;2162",
+    "prs": "1316;1522;1691;1696;1828;2162;2210",
     "todo": "Nessuno nel perimetro software approvato del candidato; CI richiesta prima del merge.",
     "tests": "Ricollaudato #1786: la lezione manuale rimane leggibile senza nuovo progresso dopo la fine didattica; navigazione, fallback senza script e riscontro persistente provati. Restano tracciamento provider/CMP in consultazione storica, interruzione reale della rete e varianti di accessibilità non osservate (AC-138).",
     "criteria": "Aula didattica. Intestazione compatta e progresso didattico distinto dal playback. Contenuto sinistro e programma destro sticky richiudibile, mobile inizialmente chiuso. Modulo corrente aperto, stati e navigazione manuale autorizzata. Contenuto multimediale/testuale/quiz e materiali con accessi esistenti. Feedback salvataggio reale, errori persistenti e hook preservati."

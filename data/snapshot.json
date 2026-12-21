@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-21T13:42:30.955061+00:00",
+  "generatedAt": "2026-12-21T13:48:03.329766+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "7fb5b77cd043f9995a57fcaf6a007f58ea91e307",
+  "sourceCommit": "c6af6a073661cd7093709fafb2f6b80fa6461603",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 86.32,
@@ -165,12 +165,31 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 3,
-    "issuesOpen": 16,
+    "prOpen": 2,
+    "issuesOpen": 14,
     "p0": 0,
-    "p1": 13
+    "p1": 12
   },
   "prs": [
+    {
+      "number": 2213,
+      "title": "fix: conferma nativa degli annunci e segnaposto video con consenso",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2213",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-12-21T13:47:42Z",
+      "mergedAt": null,
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "bf6b51b2d838b888d45d575d32762024e90d388e",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50814224766"
+      }
+    },
     {
       "number": 2214,
       "title": "docs(qa): accetta DAT-04, MAT-03, UI-11, MAIL-11 e SCR-08",
@@ -192,32 +211,13 @@
       }
     },
     {
-      "number": 2213,
-      "title": "fix: conferma nativa degli annunci e segnaposto video con consenso",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2213",
-      "status": "open",
-      "draft": false,
-      "updated": "2026-12-21T13:41:50Z",
-      "mergedAt": null,
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "24ef4ff9daf0a8b8d7f306f50247d29aee63bc8a",
-      "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50813647456"
-      }
-    },
-    {
       "number": 2210,
       "title": "fix: accoda gli annunci e corregge il programma fisso in Cassiopeia",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/2210",
-      "status": "open",
+      "status": "merged",
       "draft": false,
-      "updated": "2026-12-21T13:38:51Z",
-      "mergedAt": null,
+      "updated": "2026-12-21T13:47:44Z",
+      "mergedAt": "2026-12-21T13:47:40Z",
       "labels": [
         "P1"
       ],
@@ -1791,26 +1791,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 2097,
-      "title": "Rileggi il valore nativo dei campi Joomla nell’editor lezione",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2097",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-19T04:40:29Z",
-      "mergedAt": "2026-12-19T04:40:27Z",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "4be0dd6dc230a9166c28f2c5a4d0b1b9dce02c19",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1823,7 +1803,7 @@
         "bug",
         "P1"
       ],
-      "updated": "2026-12-21T13:29:48Z",
+      "updated": "2026-12-21T13:45:31Z",
       "milestone": "1.0.0"
     },
     {
@@ -1835,19 +1815,7 @@
         "bug",
         "P1"
       ],
-      "updated": "2026-12-21T13:29:47Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 2208,
-      "title": "MAIL-11: annuncio non accodato con destinatari confermati",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2208",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-21T13:23:54Z",
+      "updated": "2026-12-21T13:45:17Z",
       "milestone": "1.0.0"
     },
     {
@@ -1859,19 +1827,7 @@
         "bug",
         "P1"
       ],
-      "updated": "2026-12-21T13:23:53Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 2203,
-      "title": "Aula: il programma a destra non resta sticky con Cassiopeia",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2203",
-      "priority": "P2",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "updated": "2026-12-21T12:40:23Z",
+      "updated": "2026-12-21T13:44:37Z",
       "milestone": "1.0.0"
     },
     {
@@ -1883,7 +1839,7 @@
         "bug",
         "P2"
       ],
-      "updated": "2026-12-21T11:22:01Z",
+      "updated": "2026-12-21T13:44:08Z",
       "milestone": "1.0.0"
     },
     {
@@ -1895,7 +1851,7 @@
         "bug",
         "P1"
       ],
-      "updated": "2026-12-21T10:13:43Z",
+      "updated": "2026-12-21T13:43:54Z",
       "milestone": "1.0.0"
     },
     {
@@ -1907,7 +1863,7 @@
         "bug",
         "P1"
       ],
-      "updated": "2026-12-21T01:39:38Z",
+      "updated": "2026-12-21T13:43:39Z",
       "milestone": "1.0.0"
     },
     {
@@ -1919,7 +1875,7 @@
         "bug",
         "P1"
       ],
-      "updated": "2026-12-21T01:28:07Z",
+      "updated": "2026-12-21T13:43:09Z",
       "milestone": "1.0.0"
     },
     {
@@ -28839,9 +28795,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.74.71-dev",
-    "createdAt": "2026-12-21T13:40:51Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50811926248/artifacts/17442362500"
+    "name": "JD-Learn-0.74.72-dev",
+    "createdAt": "2026-12-21T13:45:59Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50813118512/artifacts/17443781056"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
