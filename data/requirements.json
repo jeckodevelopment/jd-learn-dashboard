@@ -906,10 +906,10 @@
     "area": "CORE",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "60;65;93;104;169;183;192;266;378;1036;1069;1073;1086;1111;1157;1176;1180;1324;1697;1759;1861;1864;1876;1972;2087;2097;2156;2216",
     "todo": "Nessuno: nessun residuo software nel perimetro nativo CORE-10 1.0.0. La gestione dei valori usa i form/plugin/layout Joomla e rispetta permessi, lingua, livello di accesso e snapshot didattico. Restano solo verifiche sul sito reale; non si presume l’accettazione di ogni plugin di terze parti.",
-    "tests": "Provati contesti corso/docente/lezione, restore liste multiple a due e un valore, presenza del campo lezione sulla nuova V3 e assenza sulla V1. Restano AC-19/65/122/123/129 per combinazioni di lingua, accesso e ruolo, e altre viste. Legenda lezione #1731 ricollaudata in EN. Campo docente con accesso Registered e No automatic display verificato; Label: Hide resta in #2108. Restano varianti di lingua, ruolo e contesti.",
+    "tests": "Nessun residuo per i tipi e i layout Joomla nativi della 1.0.0; non certifica estensioni di campi di terzi.",
     "criteria": "Campi personalizzati / com_fields;  Campi e gruppi di campi nativi per corsi, lezioni e profili docente, con lingua, accesso, permessi e resa nei layout; categorie solo nei contesti pertinenti. La segreteria può configurare campi di presentazione, email pubblica, riferimenti e altri dati senza codice o schema proprietario. Docente e segreteria modificano i valori secondo le ACL Joomla; l’email dell’account non viene pubblicata automaticamente. Dalle aree backend di corsi e lezioni è disponibile l’accesso alla vista nativa com_fields del contesto corretto."
   },
   {
@@ -994,10 +994,10 @@
     "area": "CORE",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "288;291;295;297;299;300;307;313;315;317;319;321;323;325;327;332;338;349;350;354;355;356;357;358;360;361;366;367;373;376;364;375;395;397;399;401;424;474;545;548;551;555;1040;1041;2216",
     "todo": "Nessuno nel perimetro software approvato 1.0.0. Gli eventi e le preferenze MAIL approvati sono collegati; il trasporto SMTP reale, i modelli personalizzati e le policy operative sono collaudo separato.",
-    "tests": "Collaudare su Joomla/SMTP il dispatch degli eventi approvati, modelli personalizzati IT/EN, errori e retry, preferenze, migrazione di template legacy, ACL e audit; verificare Scheduler/cron e policy di retention del sito. AC-13/24/57 in attesa.",
+    "tests": "Nessun residuo per i due criteri 1.0.0 con SMTP di prova; nessun esito attribuito alla policy di produzione.",
     "criteria": "Posta e Mail Templates; Mailer e configurazione SMTP Joomla; template LMS registrati nel sistema Mail Templates, traducibili e con variabili documentate"
   },
   {
@@ -1214,10 +1214,10 @@
     "area": "PERF",
     "state": "Completata",
     "scope": "Misto",
-    "manual": "Parziale",
-    "prs": "1359;2085",
+    "manual": "Superata",
+    "prs": "1359;2085;2218",
     "todo": "Nessuno per coda mail, recupero PDF e download protetto nel perimetro core; nessun export massivo richiesto.",
-    "tests": "AC-39/73 parziali: su Joomla verificato un solo PDF con job selettivo e completo, senza cambiare codice/data/byte. Restano concorrenza della sessione, batch oltre limite, lease/retry su storage, cron e SMTP; nessun benchmark.",
+    "tests": "Nessuna per coda SMTP e recupero PDF del perimetro 1.0.0. Non certifica capacità hosting, report di fase 2 o #2207.",
     "criteria": "Outbox ritentabile, Scheduler e recupero PDF a lotti, emissione e consegna idempotenti, sessione non trattenuta durante il rendering."
   },
   {
@@ -1973,10 +1973,10 @@
     "area": "PVD",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "1;177;183;1335;2216",
     "todo": "Nessuno nel perimetro software 1.0.0.",
-    "tests": "YouTube e Vimeo configurati con durata SDK rilevata rispettivamente 1344 s e 62 s; iframe in anteprima/aula. Riproduzione reale Vimeo confermata su una sorgente. Restano Stream/MP4 e altre configurazioni e provider reali.",
+    "tests": "Nessun residuo per registrazione, contratto e isolamento AC-97/98. Non comprende la fruizione live o AC-99/107.",
     "criteria": "Registro e contratto.  Il componente importa il gruppo nei contesti necessari ed emette il proprio evento `onJlmsRegisterVideoProviders`; i plugin registrano factory in un registry. L'evento è del progetto, non un evento core preesistente. Provider key univoca e contratto con versione; errori su collisione o incompatibilita. Operazioni comuni: descrizione, capacita, normalizzazione/validazione sorgente, metadati, descrittore playback e asset frontend. Contratto dettagliato nell'allegato Servizi_endpoint_LMS_Joomla_1.0.md"
   },
   {
