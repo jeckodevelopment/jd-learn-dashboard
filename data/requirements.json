@@ -159,7 +159,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Parziale",
-    "prs": "138;198;456;460;537;1287;1474;1843;2176;2216",
+    "prs": "138;198;456;460;537;1287;1474;1843;2176;2216;2223",
     "todo": "Nessuno nel perimetro software 1.0.0; vedere evidenze e verifiche residue, non equivale a collaudo.",
     "tests": "Anteprime SDK YouTube e Vimeo rilevano 1344 s e 62 s; Vimeo espone il selettore dei sottotitoli. Riproduzione Vimeo e autodetect su campione da 5 s verificati. Restano tracce effettive, altre fonti e provider.",
     "criteria": "Editor.  Campi: provider, URL/ID video, titolo, poster locale, trascrizione, eventuali sottotitoli, regola e soglia di completamento. Anteprima e verifica della configurazione; durata letta dal player o dalle API quando disponibile, altrimenti inserita come valore dichiarato. Niente credenziali per singola lezione o codice embed arbitrario come modalità normale. L'importazione automatica di metadati è limitata agli endpoint ufficiali e non deve trasformarsi in un recupero server di URL arbitrari"
@@ -434,7 +434,7 @@
     "state": "Completata",
     "scope": "Misto",
     "manual": "Parziale",
-    "prs": "13;196;280;282;573;1278;1382",
+    "prs": "13;196;280;282;573;1278;1382;2223",
     "todo": "Nessuno nel perimetro 1.0.0; comportamento software implementato.",
     "tests": "AC-07/37/81: dispositivi, browser, provider e rete reali; scritture, ripresa, completamenti concorrenti, attestato e conteggio. Collaudo Joomla in attesa.",
     "criteria": "Idempotenza/concorrenza di avvio, progressi e completamenti core."

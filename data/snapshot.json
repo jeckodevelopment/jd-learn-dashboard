@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-21T17:25:26.533419+00:00",
+  "generatedAt": "2026-12-21T17:45:59.385403+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "bcd2489d41250af7cdb7a655aa7b135b065b3c37",
+  "sourceCommit": "825d3a78ae48137e07a43a1c138a812dcaf0941a",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 86.75,
@@ -165,30 +165,30 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 1,
-    "issuesOpen": 8,
+    "prOpen": 0,
+    "issuesOpen": 6,
     "p0": 0,
-    "p1": 7
+    "p1": 5
   },
   "prs": [
     {
       "number": 2223,
       "title": "Ripristina l’anteprima HTML5 e il salvataggio video con scritture concorrenti",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/2223",
-      "status": "open",
+      "status": "merged",
       "draft": false,
-      "updated": "2026-12-21T17:25:06Z",
-      "mergedAt": null,
+      "updated": "2026-12-21T17:45:35Z",
+      "mergedAt": "2026-12-21T17:45:32Z",
       "labels": [
         "bug",
         "P1"
       ],
       "milestone": "1.0.0",
-      "headSha": "01a1a0af0011c2b45e5e75dc31ade2adf6e72862",
+      "headSha": "10f77894074edb163036d947840d516c2c6751ad",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50857301185"
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50857639118"
       }
     },
     {
@@ -1752,53 +1752,9 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 2111,
-      "title": "docs(qa): consolida recupero PDF, Vimeo e materiali versionati",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2111",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-19T17:11:09Z",
-      "mergedAt": "2026-12-19T17:11:07Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "ee3bed750dab1f29c1d63241d4321162dc110ae3",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
-    {
-      "number": 2222,
-      "title": "Anteprima editoriale: il video HTML5 protetto non parte con la sessione amministrativa",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2222",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-21T17:14:22Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 2207,
-      "title": "PRO-06: salvataggio video intermittente in completamento concorrente",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2207",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-21T15:32:21Z",
-      "milestone": "1.0.0"
-    },
     {
       "number": 2182,
       "title": "HTML5: il primo salvataggio si interrompe entrando con «Enroll and start»",
@@ -28922,9 +28878,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.74.77-dev",
-    "createdAt": "2026-12-21T17:24:09Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50855721273/artifacts/17462965137"
+    "name": "JD-Learn-0.74.78-dev",
+    "createdAt": "2026-12-21T17:35:13Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50857639118/artifacts/17463266645"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
