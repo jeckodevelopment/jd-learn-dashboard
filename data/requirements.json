@@ -1171,9 +1171,9 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Non eseguita",
-    "prs": "138;143;1356",
+    "prs": "138;143;1356;2220",
     "todo": "Nessuno per paginazione, accorpamento e regressione SQL; ulteriori affinamenti dipendono dalle misure della candidata.",
-    "tests": "Restano verifica dei piani effettivi e misure di contesa/slow queries sull’hosting di riferimento; i contatori non sono un EXPLAIN.",
+    "tests": "Restano verifica dei piani effettivi e misure di contesa/slow queries sull’hosting di riferimento; i contatori non sono un EXPLAIN. Il verbale del filtro discente riporta la prova con 10.003 iscritti su clone e il relativo EXPLAIN; non sostituisce la campagna completa.",
     "criteria": "Database.  Query paginated e filtri indicizzati; evitare query ripetute per ogni scheda o lezione (N+1). Indici coerenti con utente/iscrizione/versione/lezione/quiz, vincoli univoci e transazioni brevi per le operazioni sensibili. Aggiornamenti del progresso atomici e idempotenti, senza riscrivere l'intero storico del corso a ogni evento. Le viste di sintesi non devono ricostruire tutti gli eventi per ciascuno studente a ogni apertura pagina. Verificare piani di esecuzione e query lente sul dataset di riferimento"
   },
   {

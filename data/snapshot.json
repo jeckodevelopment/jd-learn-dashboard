@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-21T14:36:48.312071+00:00",
+  "generatedAt": "2026-12-21T15:53:21.244017+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "7321182490d90a694cd6f537ede16691b0d70f28",
+  "sourceCommit": "248393e68f76d03ecd459cd50aafdd2465b15184",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 86.75,
@@ -172,6 +172,26 @@
   },
   "prs": [
     {
+      "number": 2220,
+      "title": "fix: limita il filtro discente alla pagina del registro",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2220",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-21T15:52:53Z",
+      "mergedAt": "2026-12-21T15:52:51Z",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "7bfc4ad5de58667ccbb1dbc882714ef6ef42c100",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50837213555"
+      }
+    },
+    {
       "number": 2218,
       "title": "fix e collaudo: completamenti concorrenti e quattro accettazioni Joomla",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/2218",
@@ -323,9 +343,9 @@
       "milestone": "1.0.0",
       "headSha": "f2c2f3556ddf4271e5addce8390fd0140f27aee8",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50809996646"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -343,9 +363,9 @@
       "milestone": "1.0.0",
       "headSha": "80a9e25ecc706a78a6e43ed4b4e8c9532160202a",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50805459099"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1732,38 +1752,9 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 2107,
-      "title": "Registra l’accettazione Joomla di CORE-04",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2107",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-19T15:48:17Z",
-      "mergedAt": "2026-12-19T15:48:14Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "0f4b177c683c0f747ef25778232e3cbc903e4a1a",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
-    {
-      "number": 2217,
-      "title": "Menu amministrativo: Percorsi e Banca domande restano visibili a un ruolo con voci escluse",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2217",
-      "priority": "Non assegnata",
-      "labels": [],
-      "updated": "2026-12-21T14:25:07Z",
-      "milestone": "1.0.0"
-    },
     {
       "number": 2207,
       "title": "PRO-06: salvataggio video intermittente in completamento concorrente",
@@ -1773,7 +1764,16 @@
         "bug",
         "P1"
       ],
-      "updated": "2026-12-21T13:44:37Z",
+      "updated": "2026-12-21T15:32:21Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 2217,
+      "title": "Menu amministrativo: Percorsi e Banca domande restano visibili a un ruolo con voci escluse",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2217",
+      "priority": "Non assegnata",
+      "labels": [],
+      "updated": "2026-12-21T14:25:07Z",
       "milestone": "1.0.0"
     },
     {
@@ -28899,9 +28899,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.74.75-dev",
-    "createdAt": "2026-12-21T14:35:12Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50822401548/artifacts/17448355302"
+    "name": "JD-Learn-0.74.76-dev",
+    "createdAt": "2026-12-21T15:51:12Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50837213555/artifacts/17453782157"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
