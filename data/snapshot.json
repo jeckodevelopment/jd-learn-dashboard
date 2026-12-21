@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-21T13:06:14.618561+00:00",
+  "generatedAt": "2026-12-21T13:31:20.092714+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "0cbba655a591e14d5ee71798104a1a5160bf0b4c",
+  "sourceCommit": "90314ecd6acba772b673932d903135d56bf99646",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 86.32,
   "manualAcceptance": {
     "requirements_with_recorded_result": 202,
     "requirements_not_run": 32,
-    "requirements_partial": 44,
-    "requirements_passed": 158,
+    "requirements_partial": 43,
+    "requirements_passed": 159,
     "requirements_failed": 0,
     "coverage_percent": 86.32,
-    "fully_accepted_percent": 67.52
+    "fully_accepted_percent": 67.95
   },
   "macroareas": [
     {
@@ -123,7 +123,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 94.74,
-      "manual_fully_accepted_percent": 63.16,
+      "manual_fully_accepted_percent": 65.79,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -165,12 +165,71 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 0,
-    "issuesOpen": 12,
+    "prOpen": 2,
+    "issuesOpen": 16,
     "p0": 0,
-    "p1": 9
+    "p1": 13
   },
   "prs": [
+    {
+      "number": 2209,
+      "title": "docs(qa): accetta HTTP-02, REL-04, PRO-05 e CFG-03 su Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2209",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-21T13:31:02Z",
+      "mergedAt": null,
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "75ef007ae7ea2c6c12e7d0c739a594b1ce3cab63",
+      "ci": {
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50811543839"
+      }
+    },
+    {
+      "number": 2210,
+      "title": "fix: accoda gli annunci e corregge il programma fisso in Cassiopeia",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2210",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-12-21T13:28:53Z",
+      "mergedAt": null,
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "55324bfe0cd5af69023a80358644ad26c8197177",
+      "ci": {
+        "status": "completed",
+        "conclusion": "failure",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50811307342"
+      }
+    },
+    {
+      "number": 2206,
+      "title": "docs(qa): accetta CORE-21 su Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2206",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-21T13:31:03Z",
+      "mergedAt": "2026-12-21T13:30:59Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "f2c2f3556ddf4271e5addce8390fd0140f27aee8",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50809996646"
+      }
+    },
     {
       "number": 2205,
       "title": "docs(qa): accetta LCM-05, PVD-05 e PERF-09 su Joomla",
@@ -365,9 +424,9 @@
       "milestone": "1.0.0",
       "headSha": "813567ec6f0469c26f4935fe6026fa14d02172ff",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50703203886"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -402,9 +461,9 @@
       "milestone": "1.0.0",
       "headSha": "e759f4f3bea1392b06b5d739437078c0317f0bde",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50699988230"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1733,29 +1792,57 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 2094,
-      "title": "Correggi il ritorno del logout da I miei corsi",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2094",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-19T04:18:18Z",
-      "mergedAt": "2026-12-19T04:18:15Z",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "feb1b7a3b0e74902657c2e6d5b0a494a56cb18f1",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 2212,
+      "title": "MAIL-11: la registrazione Joomla non inoltra il consenso facoltativo",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2212",
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-21T13:29:48Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 2211,
+      "title": "SCR-08: segnaposto video senza nome del provider né azione",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2211",
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-21T13:29:47Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 2208,
+      "title": "MAIL-11: annuncio non accodato con destinatari confermati",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2208",
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-21T13:23:54Z",
+      "milestone": "1.0.0"
+    },
+    {
+      "number": 2207,
+      "title": "PRO-06: salvataggio video intermittente in completamento concorrente",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2207",
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-21T13:23:53Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 2203,
       "title": "Aula: il programma a destra non resta sticky con Cassiopeia",
@@ -28639,13 +28726,31 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-21_PERF09_WAM_PAYLOAD.md",
         "evidence_note": "AC-75: 152 caricamenti reali in IT/EN desktop/mobile su 19 layout; dimensioni e budget WAM misurati, lazy loading dopo scroll, paginazione senza duplicati, proxy con HIT sugli asset pubblici, player isolato in aula e ACK senza ricaricamento."
+      },
+      {
+        "id": "QA-20261221-CORE21-PRIVATE-WAM-CACHE-FULL",
+        "requirement_ids": [
+          "CORE-21"
+        ],
+        "title": "Asset Joomla e cache privata con proxy",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-21",
+        "build": {
+          "version": "0.74.71-dev",
+          "pr": 2192,
+          "commit": "41a8c73d1f89d631452bbcc35c538d48bdb7099e",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50704394331/artifacts/17398017110"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-21_CORE21_PRIVATE_WAM_CACHE.md",
+        "evidence_note": "AC-38/75: WAM su 19 layout, asset pubblico realmente in HIT, 24 richieste alternate con sessioni isolate, modulo nativo di revoca (8/8 no-store), POST AJAX senza reload e PDF del titolare con policy privata sul proxy reale."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.71-dev",
-    "createdAt": "2026-12-21T13:03:35Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50805459099/artifacts/17440596956"
+    "createdAt": "2026-12-21T13:30:17Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50809996646/artifacts/17442846018"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
