@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-21T12:54:46.393373+00:00",
+  "generatedAt": "2026-12-21T13:06:14.618561+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "7fff9af675e1638595cc13f278616b314275d9fd",
+  "sourceCommit": "0cbba655a591e14d5ee71798104a1a5160bf0b4c",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 86.32,
   "manualAcceptance": {
     "requirements_with_recorded_result": 202,
     "requirements_not_run": 32,
-    "requirements_partial": 47,
-    "requirements_passed": 155,
+    "requirements_partial": 44,
+    "requirements_passed": 158,
     "requirements_failed": 0,
     "coverage_percent": 86.32,
-    "fully_accepted_percent": 66.24
+    "fully_accepted_percent": 67.52
   },
   "macroareas": [
     {
@@ -43,7 +43,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 100.0,
-      "manual_fully_accepted_percent": 85.0,
+      "manual_fully_accepted_percent": 90.0,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -75,7 +75,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 9,
       "manual_acceptance_coverage_percent": 77.78,
-      "manual_fully_accepted_percent": 38.89,
+      "manual_fully_accepted_percent": 44.44,
       "missing_criteria": 0,
       "unverifiable_criteria": 9,
       "unassessed_criteria": 0
@@ -139,7 +139,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 52.94,
-      "manual_fully_accepted_percent": 35.29,
+      "manual_fully_accepted_percent": 37.25,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -165,7 +165,7 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 1,
+    "prOpen": 0,
     "issuesOpen": 12,
     "p0": 0,
     "p1": 9
@@ -175,10 +175,10 @@
       "number": 2205,
       "title": "docs(qa): accetta LCM-05, PVD-05 e PERF-09 su Joomla",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/2205",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-21T12:54:36Z",
-      "mergedAt": null,
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-21T13:05:57Z",
+      "mergedAt": "2026-12-21T13:05:54Z",
       "labels": [
         "documentation",
         "P2"
@@ -186,9 +186,9 @@
       "milestone": "1.0.0",
       "headSha": "80a9e25ecc706a78a6e43ed4b4e8c9532160202a",
       "ci": {
-        "status": "queued",
-        "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50805152399"
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50805459099"
       }
     },
     {
@@ -1748,25 +1748,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "feb1b7a3b0e74902657c2e6d5b0a494a56cb18f1",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2093,
-      "title": "fix: mostra l’azione risultati quando i tentativi quiz sono esauriti",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2093",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-19T04:04:37Z",
-      "mergedAt": "2026-12-19T04:04:35Z",
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "ef03c43c611402bcf724d6e5ba9a70ab9b4d1234",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -28604,13 +28585,67 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-21_LIFE09_PRIVACY_LIFECYCLE.md",
         "evidence_note": "AC-63: richiesta e conferma native con SMTP; dipendenze in conservazione bloccate senza modifiche parziali. Rimozione autorizzata, dissociazione e minimizzazione persistenti; ripetizione idempotente, storico estraneo invariato, ripristino allineato e riapplicazione."
+      },
+      {
+        "id": "QA-20261221-LCM05-NATIVE-PATHWAY-LIFECYCLE-FULL",
+        "requirement_ids": [
+          "LCM-05"
+        ],
+        "title": "Ciclo dei percorsi, accessi, Finder e storico",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-21",
+        "build": {
+          "version": "0.74.71-dev",
+          "pr": 2192,
+          "commit": "41a8c73d1f89d631452bbcc35c538d48bdb7099e",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50704394331/artifacts/17398017110"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-21_LCM05_NATIVE_PATHWAY_LIFECYCLE.md",
+        "evidence_note": "Toolbar Joomla con Archive/Trash, Restore conservativo e pubblicazione esplicita; rifiuto dei dettagli e zero mutazioni al corso condiviso e alle iscrizioni. Indice Finder verificato; prove native precedenti ACL, storico, PDF e upgrade, più matrice HTTP di CI distinta."
+      },
+      {
+        "id": "QA-20261221-PVD05-PROVIDER-FAILURES-FULL",
+        "requirement_ids": [
+          "PVD-05"
+        ],
+        "title": "Indisponibilità controllata dei quattro provider",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-21",
+        "build": {
+          "version": "0.74.71-dev",
+          "pr": 2192,
+          "commit": "41a8c73d1f89d631452bbcc35c538d48bdb7099e",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50704394331/artifacts/17398017110"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-21_PVD05_PROVIDER_FAILURES.md",
+        "evidence_note": "AC-98: quattro plugin disattivati separatamente; guasti controllati al trasporto degli SDK YouTube/Vimeo, Stream non configurato e configurato con interruzione locale del trasporto, file HTML5 assente e ripristinato. Progresso e storico invariati; compatibilità della distribuzione verificata in quattro job CI nativi."
+      },
+      {
+        "id": "QA-20261221-PERF09-WAM-PAYLOAD-FULL",
+        "requirement_ids": [
+          "PERF-09"
+        ],
+        "title": "Asset WAM, lazy loading, budget e paginazione",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-21",
+        "build": {
+          "version": "0.74.71-dev",
+          "pr": 2192,
+          "commit": "41a8c73d1f89d631452bbcc35c538d48bdb7099e",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50704394331/artifacts/17398017110"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-21_PERF09_WAM_PAYLOAD.md",
+        "evidence_note": "AC-75: 152 caricamenti reali in IT/EN desktop/mobile su 19 layout; dimensioni e budget WAM misurati, lazy loading dopo scroll, paginazione senza duplicati, proxy con HIT sugli asset pubblici, player isolato in aula e ACK senza ricaricamento."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.71-dev",
-    "createdAt": "2026-12-21T12:54:07Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50803458964/artifacts/17440090210"
+    "createdAt": "2026-12-21T13:03:35Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50805459099/artifacts/17440596956"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

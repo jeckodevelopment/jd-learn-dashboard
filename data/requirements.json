@@ -1225,10 +1225,10 @@
     "area": "PERF",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "1360",
     "todo": "Nessuno nel perimetro approvato. Le misure effettive sono collaudo, non implementazione.",
-    "tests": "AC-75: verificati CSS/JS locali versionati, lazy su immagine e assenza player dove non applicabile in quattro viste. Restano traffico/byte cache e CDN, altre viste, budget e player effettivi.",
+    "tests": "Nessuna per PERF-09/AC-75 nel perimetro Joomla 1.0.0. Carico, capacità hosting/CDN e payload dei provider esterni restano separati.",
     "criteria": "Frontend.  Asset versionati e caricati per vista tramite Web Asset Manager; player inizializzato solo nell'aula o nell'anteprima attivata, non un iframe per ogni scheda del catalogo. Immagini responsive e lazy loading ove opportuno; paginazione obbligatoria per elenchi grandi. Nessun polling continuo di tutte le lezioni o ricaricamento completo dell'aula per salvare il progresso"
   },
   {
@@ -2006,10 +2006,10 @@
     "area": "PVD",
     "state": "Completata",
     "scope": "Misto",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "1;177;183;1336",
     "todo": "Nessuno nel perimetro software 1.0.0.",
-    "tests": "Modalità legacy ricollaudata nel verbale #1996, #1499 chiusa: policy legacy blocca i video esterni; Show player con plugin Vimeo disabilitato dà indisponibilità senza accredito. Restano riproduzione ed errori effettivi per gli altri provider, browser/dispositivi e scenari di guasto reali.",
+    "tests": "Nessuna per l’errore controllato e la compatibilità dei quattro plugin 1.0.0 di PVD-05. Matrici browser e provider aggiuntivi, consenso e valutazione delle interruzioni remote restano distinti.",
     "criteria": "Errori/disattivazione/compatibilità dei quattro plugin distribuiti."
   },
   {
@@ -2732,10 +2732,10 @@
     "area": "LCM",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "581;582;584;586;627;629;633;639;961;962;963;964;965;966;1836",
     "todo": "Nessuno: core LCM-05 implementato 7/7; Finder eligibility SQL, eventi post-commit, metadati SEO HTTP e storico/backup/upgrade verificati in CI #45076048707 (4/4). Verifica dell'indice Smart Search su hosting, recovery operativo e accettazione manuale Joomla separati.",
-    "tests": "Verificati ciclo del percorso, URL diretti, conservazione dei passi e progresso, meta robots HTML. Restano ruoli, POST/CSRF, Finder, migrazione, attestati e copertura UI completa.",
+    "tests": "Nessuna per LCM-05 nel perimetro Joomla 1.0.0. Non riguarda CDN o integrazioni esterne non dichiarate.",
     "criteria": "Gate: test ACL, CSRF, endpoint diretti, Finder/catalogo, attestati/storico, migrazione dati, UI e accettazione Joomla"
   },
   {
