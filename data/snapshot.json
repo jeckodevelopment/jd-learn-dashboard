@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-21T00:20:55.273266+00:00",
+  "generatedAt": "2026-12-21T00:27:43.748587+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "cf6e236849de801cea5da72a49b15041ee4ce02d",
+  "sourceCommit": "858975819631a4e7fd2424adca61ede7535166ee",
   "progress": 100.0,
   "developmentProgress": 100.0,
-  "manualAcceptanceProgress": 85.04,
+  "manualAcceptanceProgress": 85.9,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 199,
-    "requirements_not_run": 35,
+    "requirements_with_recorded_result": 201,
+    "requirements_not_run": 33,
     "requirements_partial": 59,
-    "requirements_passed": 140,
+    "requirements_passed": 142,
     "requirements_failed": 0,
-    "coverage_percent": 85.04,
-    "fully_accepted_percent": 59.83
+    "coverage_percent": 85.9,
+    "fully_accepted_percent": 60.68
   },
   "macroareas": [
     {
@@ -106,8 +106,8 @@
       "software_missing_criteria": 0,
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
-      "manual_acceptance_coverage_percent": 84.62,
-      "manual_fully_accepted_percent": 53.85,
+      "manual_acceptance_coverage_percent": 100.0,
+      "manual_fully_accepted_percent": 69.23,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -165,7 +165,7 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 1,
+    "prOpen": 0,
     "issuesOpen": 7,
     "p0": 0,
     "p1": 6
@@ -175,10 +175,10 @@
       "number": 2190,
       "title": "QA: accept NOT-02 SMTP continuity and MAIL-02 notifications",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/2190",
-      "status": "open",
+      "status": "merged",
       "draft": false,
-      "updated": "2026-12-21T00:18:37Z",
-      "mergedAt": null,
+      "updated": "2026-12-21T00:27:22Z",
+      "mergedAt": "2026-12-21T00:27:20Z",
       "labels": [
         "documentation",
         "P2"
@@ -186,8 +186,8 @@
       "milestone": "1.0.0",
       "headSha": "e759f4f3bea1392b06b5d739437078c0317f0bde",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
+        "status": "completed",
+        "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50699988230"
       }
     },
@@ -1743,25 +1743,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "a4aa7f913ea42896b6f9f2ff4f4e5b76f975a910",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2082,
-      "title": "fix: recupera la validazione della banca domande",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2082",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-19T02:08:08Z",
-      "mergedAt": "2026-12-19T02:08:06Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "5aade5ec77139e8322a5772f4b5461f44acf5c59",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -28269,13 +28250,49 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-21_MAIL10_AUDIT_RETENTION.md",
         "evidence_note": "Clone Joomla 6.2.1: filtri/ACL e mascheramento nella vista nativa; retention 7 giorni con batch unitario e replay, terminali redatti e attivi/recenti preservati, export/rimozione Privacy Joomla, conferma su ripristino a freddo. Trasporto reale sul medesimo runtime documentato in MAIL-09."
+      },
+      {
+        "id": "QA-20261221-NOT02-SMTP-OUTAGE-FULL",
+        "requirement_ids": [
+          "NOT-02"
+        ],
+        "title": "NOT-02: quiz, completamento e attestati con SMTP indisponibile",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-21",
+        "build": {
+          "version": "0.74.70-dev",
+          "pr": 2184,
+          "commit": "002ff8c5cda53b01db40ebca18eef40085754799",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50686604050/artifacts/17390358401"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-21_NOT02_TRANSPORT_OUTAGE.md",
+        "evidence_note": "Joomla 6.2.1: SMTP di prova irraggiungibile, due completamenti nativi e due PDF scaricati nell’area personale; 4 retry e 4 recapiti effettivi dopo ripristino senza duplicati. Backoff, riconciliazione verificata, ACL e retention coperti dai verbali MAIL-09/10 sul medesimo runtime."
+      },
+      {
+        "id": "QA-20261221-MAIL02-ENROLLMENT-TRANSITIONS-FULL",
+        "requirement_ids": [
+          "MAIL-02"
+        ],
+        "title": "MAIL-02: notifiche SMTP delle transizioni d’iscrizione e di completamento",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-21",
+        "build": {
+          "version": "0.74.70-dev",
+          "pr": 2184,
+          "commit": "002ff8c5cda53b01db40ebca18eef40085754799",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50686604050/artifacts/17390358401"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-21_MAIL02_ENROLLMENT_TRANSITIONS.md",
+        "evidence_note": "Joomla 6.2.1: otto recapiti SMTP effettivi su richieste, decisioni, iscrizione manuale, sospensione, riattivazione e annullamento senza duplicati al replay. Il verbale NOT-02 copre il recapito idempotente per completamenti tramite quiz e lezione."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.70-dev",
-    "createdAt": "2026-12-21T00:17:35Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50698950215/artifacts/17395572638"
+    "createdAt": "2026-12-21T00:27:01Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50699988230/artifacts/17395094996"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
