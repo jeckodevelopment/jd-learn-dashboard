@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-21T00:58:50.587336+00:00",
+  "generatedAt": "2026-12-21T01:08:55.738202+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "fff8f27298fb5a7dd91918a899c73b67747f6fba",
+  "sourceCommit": "5dfe774b52997d0175a2ed691906f2e7b70a30be",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 86.32,
@@ -165,7 +165,7 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 1,
+    "prOpen": 0,
     "issuesOpen": 7,
     "p0": 0,
     "p1": 6
@@ -175,17 +175,19 @@
       "number": 2192,
       "title": "Fix MAIL-03 lesson release and migration notices before SMTP",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/2192",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-21T00:58:36Z",
-      "mergedAt": null,
-      "labels": [],
-      "milestone": null,
-      "headSha": "a20fe8f0e22268edc1eff56c3490598079da8b0c",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-21T01:08:35Z",
+      "mergedAt": "2026-12-21T01:08:33Z",
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "41a8c73d1f89d631452bbcc35c538d48bdb7099e",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50704355668"
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50704394331"
       }
     },
     {
@@ -1742,25 +1744,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "3b3c95fdd31094c1ec788367a580e77a5d07741a",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2092,
-      "title": "Distingue i valori recuperati dai dati salvati del corso",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2092",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-19T02:31:57Z",
-      "mergedAt": "2026-12-19T02:31:55Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "2a6747a377eaefc16ac5a6462bb35bc8dbf21ebe",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -28344,9 +28327,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.74.70-dev",
-    "createdAt": "2026-12-21T00:54:45Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50703203886/artifacts/17397114645"
+    "name": "JD-Learn-0.74.71-dev",
+    "createdAt": "2026-12-21T01:05:38Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50704394331/artifacts/17398017110"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
