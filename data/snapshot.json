@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-21T01:34:26.872312+00:00",
+  "generatedAt": "2026-12-21T01:57:44.833942+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "7546ce655d91e408a0c55b59787d92a04a7538d3",
+  "sourceCommit": "b45bdeaa8e538f076f0e904161232c9a37005665",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 86.32,
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 8,
+    "issuesOpen": 9,
     "p0": 0,
-    "p1": 7
+    "p1": 8
   },
   "prs": [
+    {
+      "number": 2197,
+      "title": "docs(qa): verbali parziali CORE-18 e PERF-08",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2197",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-21T01:57:24Z",
+      "mergedAt": "2026-12-21T01:57:22Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "c4a08540c05be1b3f16fd33792ef54db622d83c8",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50710015286"
+      }
+    },
     {
       "number": 2194,
       "title": "docs(qa): accettazione integrale NOT-01",
@@ -1731,28 +1751,21 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 2103,
-      "title": "fix: nomi leggibili dei plugin video nel registro Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2103",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-19T03:03:04Z",
-      "mergedAt": "2026-12-19T03:03:01Z",
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "a2df9c4a40a13c8c587bda979908cae0f928b090",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 2196,
+      "title": "PERF-08: un completamento concorrente può interrompersi prima dell’emissione dell’attestato",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2196",
+      "priority": "P1",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "updated": "2026-12-21T01:39:38Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 2195,
       "title": "La coda non recapita le notifiche ai docenti assegnati e ai responsabili delle iscrizioni",
