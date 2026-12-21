@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-21T10:49:57.911686+00:00",
+  "generatedAt": "2026-12-21T11:32:49.540704+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "f16743f7deaa063d1b8850a5ac6b935c964d0c76",
+  "sourceCommit": "9fbe641dd4c1801734c8f1dc0664d110ab8d92cd",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 86.32,
   "manualAcceptance": {
     "requirements_with_recorded_result": 202,
     "requirements_not_run": 32,
-    "requirements_partial": 51,
-    "requirements_passed": 151,
+    "requirements_partial": 50,
+    "requirements_passed": 152,
     "requirements_failed": 0,
     "coverage_percent": 86.32,
-    "fully_accepted_percent": 64.53
+    "fully_accepted_percent": 64.96
   },
   "macroareas": [
     {
@@ -139,7 +139,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 52.94,
-      "manual_fully_accepted_percent": 31.37,
+      "manual_fully_accepted_percent": 33.33,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 10,
+    "issuesOpen": 11,
     "p0": 0,
     "p1": 9
   },
   "prs": [
+    {
+      "number": 2201,
+      "title": "docs(qa): accetta EDGE-08 su sessioni Joomla concorrenti",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2201",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-21T11:32:29Z",
+      "mergedAt": "2026-12-21T11:32:26Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "1e41711ac45b41fd12604bf787fa1066b19e75d2",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50789222958"
+      }
+    },
     {
       "number": 2200,
       "title": "docs(qa): accettazioni CORE-03, PERF-11 e DOC-09",
@@ -1731,29 +1751,21 @@
         "conclusion": null,
         "url": null
       }
-    },
+    }
+  ],
+  "issues": [
     {
-      "number": 2090,
-      "title": "Correggi conferma manuale e locandina nella lezione video",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2090",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-19T03:40:48Z",
-      "mergedAt": "2026-12-19T03:40:45Z",
+      "number": 2202,
+      "title": "CORE-10 / AC-129: i collegamenti ai campi Joomla non seguono i permessi del contesto",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2202",
+      "priority": "P2",
       "labels": [
         "bug",
         "P2"
       ],
-      "milestone": "1.0.0",
-      "headSha": "03142857a2d9db19c4d541c28d0516fa8152f54e",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    }
-  ],
-  "issues": [
+      "updated": "2026-12-21T11:22:01Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 2199,
       "title": "PVD-02 / AC-98: provider incompatibile rende indisponibile il Programma didattico",
@@ -28487,13 +28499,31 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-21_DOC09_TROUBLESHOOTING.md",
         "evidence_note": "SMTP con trasporto e modello guasti, invio incerto e riconciliazione; video reale con ended e riscontro server assente, provider e consenso; quarantena, consegna privata e revoca; run CI distinti e log di installazione effettivo con esito di recupero."
+      },
+      {
+        "id": "QA-20261221-EDGE08-CONCURRENT-OFFLINE-FULL",
+        "requirement_ids": [
+          "EDGE-08"
+        ],
+        "title": "EDGE-08: sessioni concorrenti e recupero dopo disconnessione",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-21",
+        "build": {
+          "version": "0.74.71-dev",
+          "pr": 2192,
+          "commit": "41a8c73d1f89d631452bbcc35c538d48bdb7099e",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50704394331/artifacts/17398017110"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-21_EDGE08_CONCURRENT_OFFLINE.md",
+        "evidence_note": "AC-81: due browser e sessioni Joomla indipendenti; un tentativo quiz, salvataggio obsoleto respinto e ripristino rete durante salvataggio/consegna. Video HTML5: intervalli uniti, nessun credito al salto, ripresa dall’ultima posizione e batch ripetuto dopo risposta persa senza doppio accredito."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.71-dev",
-    "createdAt": "2026-12-21T10:35:08Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50780186538/artifacts/17428128655"
+    "createdAt": "2026-12-21T11:29:16Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50789222958/artifacts/17433915567"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

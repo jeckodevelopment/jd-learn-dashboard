@@ -1753,10 +1753,10 @@
     "area": "EDGE",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "13;1265",
     "todo": "Nessuno nel perimetro software candidato; subordinato a CI completa.",
-    "tests": "Verificato conflitto di revisione in due schede. Restano dispositivi distinti, interruzione rete, tracciamento video e posizione confermata (AC-81).",
+    "tests": "Nessuna per EDGE-08/AC-81 nel perimetro 1.0.0; matrice di dispositivi e provider dei requisiti video separati.",
     "criteria": "Concorrenza e disconnessione.  Una sola attività di quiz attiva per la stessa iscrizione/quiz, anche da più dispositivi. Aggiornamenti portano una revisione; una revisione obsoleta riceve conflitto e non sovrascrive una risposta più recente. Per il progresso video unire gli intervalli già fruiti; la ripresa usa l'ultima posizione confermata della sessione valida, non il massimo tempo mai raggiunto, per permettere ripassi. Identificativi di evento unici e validazione del tempo plausibile impediscono conteggi duplicati o salti attribuiti come visione. Gli eventi client restano una stima, non una prova di identità o presenza"
   },
   {
