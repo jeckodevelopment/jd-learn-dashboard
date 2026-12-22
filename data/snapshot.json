@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-22T21:29:29.613649+00:00",
+  "generatedAt": "2026-12-22T21:50:36.538911+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "0adfefc0526c268d14df10f13720c2367cc9817d",
+  "sourceCommit": "79445c5dc0340d718d4ab88d9db974ba3c358d4e",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 87.61,
   "manualAcceptance": {
     "requirements_with_recorded_result": 205,
     "requirements_not_run": 29,
-    "requirements_partial": 23,
-    "requirements_passed": 182,
+    "requirements_partial": 21,
+    "requirements_passed": 184,
     "requirements_failed": 0,
     "coverage_percent": 87.61,
-    "fully_accepted_percent": 77.78
+    "fully_accepted_percent": 78.63
   },
   "macroareas": [
     {
@@ -123,7 +123,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 94.74,
-      "manual_fully_accepted_percent": 81.58,
+      "manual_fully_accepted_percent": 86.84,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -172,23 +172,42 @@
   },
   "prs": [
     {
-      "number": 2242,
-      "title": "docs(qa): accept ACL-DET-02 and ACL-DET-04 on hosted Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2242",
+      "number": 2245,
+      "title": "Test CORE-20 su interfaccia Joomla nativa",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2245",
       "status": "open",
       "draft": false,
-      "updated": "2026-12-22T21:19:22Z",
+      "updated": "2026-12-22T21:49:02Z",
       "mergedAt": null,
+      "labels": [
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "5a12fc5c04102e54b556caf67f751f1e7e1b0453",
+      "ci": {
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51178669586"
+      }
+    },
+    {
+      "number": 2242,
+      "title": "docs(qa): accept ACL-DET-04 and CORE-20, record hosted ACL-DET-02",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2242",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-22T21:50:11Z",
+      "mergedAt": "2026-12-22T21:50:09Z",
       "labels": [
         "documentation",
         "P1"
       ],
       "milestone": "1.0.0",
-      "headSha": "6fa83bc6dff7b80254947498d55183cc1ba5f661",
+      "headSha": "ec8f79b3a5562375ae8f9f8e0e3931b880f32c57",
       "ci": {
         "status": "completed",
-        "conclusion": "failure",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51172608521"
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51177124285"
       }
     },
     {
@@ -205,8 +224,8 @@
       "milestone": "1.0.0",
       "headSha": "b2eaf03dcb54499136854068076befccddfd6cee",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
+        "status": "completed",
+        "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51174625390"
       }
     },
@@ -379,9 +398,9 @@
       "milestone": "1.0.0",
       "headSha": "47a8840d9418f266aecdb82c666327a47c73b3aa",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51063266692"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1740,26 +1759,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "27628cecf9803dafc31c70242e96b53fa1b813eb",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2143,
-      "title": "docs(qa): registra l’accettazione Joomla di MAIL-01",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2143",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-19T22:45:51Z",
-      "mergedAt": "2026-12-19T22:45:48Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "63289cab330574a67bc9ebd0b33cc828daaa64ac",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -29082,13 +29081,67 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-22_ACLDET02_FULL.md",
         "evidence_note": "AC-53 cumulativo. Autore con sessione Joomla e token valido riceve 403 su GET/POST di sostituzione e rimozione. Form e cifratura verificati su Joomla isolato, consultazioni e log nei verbali manuali pregressi."
+      },
+      {
+        "id": "QA-20261222-ACLDET02-JINSTANT-CREDENTIALS-FULL",
+        "requirement_ids": [
+          "ACL-DET-02"
+        ],
+        "title": "ACL-DET-02: credenziale Stream write-only e separazione dell’autore su Joomla reale",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-22",
+        "build": {
+          "version": "0.74.81-dev",
+          "pr": 2235,
+          "commit": "d35c60c44af275e11d01d3ecbfffa31fca547cc0",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51153438754/artifacts/17586659312"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-22_ACLDET02_JINSTANT_CREDENTIALS.md",
+        "evidence_note": "AC-53, clone JInstant Joomla 6.2.2: installazione ZIP verificato; Super User crea, rifiuta input non valido, sostituisce e rimuove token sintetici. Manager autorizzato al backend ma non a configurazione/ACL salva e riapre lezione Stream senza credenziali; Options HTTP 403, form credenziale assente. Due POST diretti replace/remove con CSRF della sessione Manager HTTP 403 e no-store; stato stored conservato, valori assenti nelle risposte HTML, anteprima/diagnostica e righe del registro azioni. GET Super User 405 e POST senza CSRF 403. Credenziale di prova rimossa. Evidenze pregresse completano revoca accesso e riferimenti ambientali; nessuna riproduzione o credenziale reale attestata."
+      },
+      {
+        "id": "QA-20261222-ACLDET04-JINSTANT-RESOURCE-MATRIX-FULL",
+        "requirement_ids": [
+          "ACL-DET-04"
+        ],
+        "title": "ACL-DET-04: matrice risorse private, ruoli e revoca su Joomla reale",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-22",
+        "build": {
+          "version": "0.74.81-dev",
+          "pr": 2235,
+          "commit": "d35c60c44af275e11d01d3ecbfffa31fca547cc0",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51153438754/artifacts/17586659312"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-22_ACLDET04_JINSTANT_RESOURCES.md",
+        "evidence_note": "AC-49/61 cumulativi: clone JInstant 6.2.2 .81, 48 richieste native GET/HEAD/Range sui PDF/MP4 privati. Titolare 200/200/206 byte-esatto; altro Registered 404, guest 401, sospeso 403 e riattivato 200/200/206 nella stessa sessione; Super User backend 200/200/206, Manager senza Manage materials 403. No-store, nessun range/byte privato nei dinieghi, iscrizione e 0/2 invariati. Riconciliazione con ACL-DET-01/02, REP-02, audit grant, export selettivo, CORE-08/PRI-02, CERT-05/06 ed ereditarietà Edit Own; nessun nuovo test CI."
+      },
+      {
+        "id": "QA-20261222-CORE20-JINSTANT-ADMIN-TOOLS-FULL",
+        "requirement_ids": [
+          "CORE-20"
+        ],
+        "title": "CORE-20: interfaccia amministrativa, Search Tools e autorizzazione server-side",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-22",
+        "build": {
+          "version": "0.74.81-dev",
+          "pr": 2235,
+          "commit": "d35c60c44af275e11d01d3ecbfffa31fca547cc0",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51153438754/artifacts/17586659312"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-22_CORE20_JINSTANT_ADMIN_TOOLS.md",
+        "evidence_note": "CORE-20 cumulativo AC-53/74/126/127/132: JInstant 6.2.2 .81, due corsi e programma con testo/MP4/materiale reali, pubblicazione amministratore, Manager credenziali/Options esclusi. POST transizione nativa modificata via CSRF Manager negato, corso immutato; export Joomla selettivo/integrale 403. Question bank: Clear combinato ricerca/categoria/stato/lingua ripristina i campi e risultati, id:1 e Clear via tastiera, sort ID 1-2-3/3-2-1, Duplicate/Trash/Restore copia #3 lascia #1/#2 v1 invariati; ricollaudi #2164/#2079. Evidenza cumulativa con SCR-13, prove native lista/toolbar/pagine/deleghe, senza JS e batch scope; fase 2 esclusa."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.81-dev",
-    "createdAt": "2026-12-22T21:27:30Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51172608521/artifacts/17595083692"
+    "createdAt": "2026-12-22T21:49:49Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51177124285/artifacts/17599021003"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
