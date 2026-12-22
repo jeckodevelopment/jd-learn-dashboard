@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-22T19:54:08.367172+00:00",
+  "generatedAt": "2026-12-22T19:59:47.648760+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "e29be29cb76e1850637ae8441b07219ee6ca96f0",
+  "sourceCommit": "b462cefc6cfbfb827409de97c973164691d9282a",
   "progress": 100,
   "developmentProgress": 100,
   "manualAcceptanceProgress": 87.61,
   "manualAcceptance": {
     "requirements_with_recorded_result": 205,
     "requirements_not_run": 29,
-    "requirements_partial": 27,
-    "requirements_passed": 178,
+    "requirements_partial": 26,
+    "requirements_passed": 179,
     "requirements_failed": 0,
     "coverage_percent": 87.61,
-    "fully_accepted_percent": 76.07
+    "fully_accepted_percent": 76.5
   },
   "macroareas": [
     {
@@ -123,7 +123,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 94.74,
-      "manual_fully_accepted_percent": 76.32,
+      "manual_fully_accepted_percent": 78.95,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -165,7 +165,7 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 1,
+    "prOpen": 0,
     "issuesOpen": 6,
     "p0": 0,
     "p1": 5
@@ -175,18 +175,18 @@
       "number": 2235,
       "title": "test(qa): AC-49 — verifica diretta per ACL-DET-01 su Joomla",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/2235",
-      "status": "open",
+      "status": "merged",
       "draft": false,
-      "updated": "2026-12-22T19:48:17Z",
-      "mergedAt": null,
+      "updated": "2026-12-22T19:59:21Z",
+      "mergedAt": "2026-12-22T19:59:18Z",
       "labels": [
         "P2"
       ],
       "milestone": "1.0.0",
       "headSha": "d35c60c44af275e11d01d3ecbfffa31fca547cc0",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
+        "status": "completed",
+        "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51153438754"
       }
     },
@@ -1746,26 +1746,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "7b9587228fe2050942016aa0952920cd538990f8",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2130,
-      "title": "docs(qa): registra la localizzazione dopo upgrade nativo di prova",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2130",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-19T21:14:45Z",
-      "mergedAt": "2026-12-19T21:14:43Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "8984200ffdeaa24353f7b0524c415290dfd4a246",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -29019,13 +28999,31 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-22_LES04_UPLOAD_LIMIT.md",
         "evidence_note": "Limite 6 MiB, stesso file 5840792 byte, HTTP 200; asset 3, revisione sorgente 3, SHA-256 memorizzato identico all'originale."
+      },
+      {
+        "id": "QA-20261222-ACLDET01-DIRECT-SCOPE-FULL",
+        "requirement_ids": [
+          "ACL-DET-01"
+        ],
+        "title": "ACL-DET-01: separazione capacità, docente e dinieghi diretti su corso escluso",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-22",
+        "build": {
+          "version": "0.74.81-dev",
+          "pr": 2235,
+          "commit": "ebd26bada0b6928cf32f39e24765a329707c5041",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51150100391/artifacts/17584599655"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-22_ACLDET01_DIRECT_SCOPE.md",
+        "evidence_note": "AC-49 cumulativo: 18 prove manuali pregresse per capacità, docente Registered, perimetro roster e rollback misto; Joomla 6.2.1 .81 MySQL/MariaDB con 77 controlli ACL e due sessioni native: corso A consentito, B GET editor/POST programma/cestino 403, salvataggio 200 dopo diniego esplicito Save not permitted; snapshot identici dopo ogni richiesta. Paginazione e owner/straniero documentati; report/export/rettifiche avanzate fuori perimetro. ACL-DET-04 separato."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.81-dev",
-    "createdAt": "2026-12-22T19:41:56Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51150100391/artifacts/17584599655"
+    "createdAt": "2026-12-22T19:55:45Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51153438754/artifacts/17586659312"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
