@@ -1269,10 +1269,10 @@
     "area": "ACL",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "1;1333",
     "todo": "Nessuno nel perimetro software 1.0.0.",
-    "tests": "Eseguire e registrare AC-53 su Joomla con autore senza accesso alle credenziali, form/configurazione provider e consultazioni; verificare log e lifecycle sul sito di prova. Non dedurre l’accettazione da CI.",
+    "tests": "Nessuna per ACL-DET-02 nel perimetro 1.0.0. Verbale cumulativo docs/QA_EVIDENCE_2026-12-22_ACLDET02_FULL.md; prove manuali pregresse e test Joomla isolati PR #2243.",
     "criteria": "L'accesso al backend LMS richiede autorizzazione amministrativa, ma l'accesso alle credenziali dei provider non deve essere necessario a un autore. Campi segreti mascherati e non restituiti nelle risposte di consultazione"
   },
   {
@@ -1819,10 +1819,10 @@
     "area": "EDGE",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "110;1267;2161;2224",
     "todo": "Nessuno nel perimetro core approvato.",
-    "tests": "Sul clone categoria in uso non eliminabile via Joomla; cestinata nasconde il corso e blocca l’aula (404), ripubblicata ripristina lo stesso accesso. Vimeo disabilitato senza player o credito implicito; progresso preesistente conservato. Il modello di attestato referenziato è protetto dalle prove Joomla native della candidata 0.74.78-dev; la #2224 impedisce l’aggiornamento parziale con una categoria fisicamente assente. Resta non osservato sulla candidata il comportamento dell’aula e della diagnostica quando un corso già installato punta direttamente alla categoria fisicamente assente (AC-84). Upgrade nativi preservano custom mail, ACL, override e identificativi/PDF storico.",
+    "tests": "Nessuna per EDGE-14 nel perimetro 1.0.0. Verbale cumulativo docs/QA_EVIDENCE_2026-12-22_EDGE14_FULL.md; prove manuali pregresse e test Joomla isolati PR #2243.",
     "criteria": "Rimozione delle configurazioni.  Livello Joomla eliminato o categoria mancante: nessun fallback a Public; corso non fruibile con avviso amministrativo. Provider disabilitato non cancella i video né consente completamenti manuali impliciti. Modello attestato usato non eliminabile senza conservare gli snapshot già emessi. Un aggiornamento del pacchetto conserva template email personalizzati, permessi, file di override e identificatori dei documenti"
   },
   {

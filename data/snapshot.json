@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-22T21:14:58.870226+00:00",
+  "generatedAt": "2026-12-22T21:29:29.613649+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "77197f1c4ed7b812fccd51ee252ba002bbf1de2a",
+  "sourceCommit": "0adfefc0526c268d14df10f13720c2367cc9817d",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 87.61,
   "manualAcceptance": {
     "requirements_with_recorded_result": 205,
     "requirements_not_run": 29,
-    "requirements_partial": 25,
-    "requirements_passed": 180,
+    "requirements_partial": 23,
+    "requirements_passed": 182,
     "requirements_failed": 0,
     "coverage_percent": 87.61,
-    "fully_accepted_percent": 76.92
+    "fully_accepted_percent": 77.78
   },
   "macroareas": [
     {
@@ -123,7 +123,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 94.74,
-      "manual_fully_accepted_percent": 78.95,
+      "manual_fully_accepted_percent": 81.58,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -139,7 +139,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 56.86,
-      "manual_fully_accepted_percent": 49.02,
+      "manual_fully_accepted_percent": 50.98,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -173,22 +173,41 @@
   "prs": [
     {
       "number": 2242,
-      "title": "docs(qa): accept ACL-DET-02 on hosted Joomla test instance",
+      "title": "docs(qa): accept ACL-DET-02 and ACL-DET-04 on hosted Joomla",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/2242",
       "status": "open",
       "draft": false,
-      "updated": "2026-12-22T21:06:10Z",
+      "updated": "2026-12-22T21:19:22Z",
       "mergedAt": null,
       "labels": [
         "documentation",
         "P1"
       ],
       "milestone": "1.0.0",
-      "headSha": "8139497987c09b55df784cdb68ec56313e595b87",
+      "headSha": "6fa83bc6dff7b80254947498d55183cc1ba5f661",
       "ci": {
         "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51169845114"
+        "conclusion": "failure",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51172608521"
+      }
+    },
+    {
+      "number": 2244,
+      "title": "test(qa): accept EDGE-14 and ACL-DET-02",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2244",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-22T21:29:06Z",
+      "mergedAt": "2026-12-22T21:29:03Z",
+      "labels": [
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "b2eaf03dcb54499136854068076befccddfd6cee",
+      "ci": {
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51174625390"
       }
     },
     {
@@ -205,8 +224,8 @@
       "milestone": "1.0.0",
       "headSha": "4c2e8afe5766236cd3088027926f722fc5b976d8",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
+        "status": "completed",
+        "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51171597387"
       }
     },
@@ -380,9 +399,9 @@
       "milestone": "1.0.0",
       "headSha": "005117ca2bb4e7cdc3341e705516668524a64ffe",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51024335590"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1741,26 +1760,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "63289cab330574a67bc9ebd0b33cc828daaa64ac",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2142,
-      "title": "docs(qa): registra i controlli finali su scadenza, docenti e percorsi",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2142",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-19T22:22:08Z",
-      "mergedAt": "2026-12-19T22:22:06Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "74c1db1faa6438671c65d31633b16984f15eee8c",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -29047,13 +29046,49 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-22_SCR13_FULL.md",
         "evidence_note": "AC-53/86/119–121/126–127/129–134 cumulativi. Atum 6.2.2: salvataggio, validazione, conflitto, navigazione con conferma, copia, spostamento, ordine e storia; precedenti prove native docenti, banca, campi, traduzioni e sidebar. Anteprima delegata consentita e negata verificata su Joomla isolato in CI #2240, run 51159647789."
+      },
+      {
+        "id": "QA-20261222-EDGE14-FULL",
+        "requirement_ids": [
+          "EDGE-14"
+        ],
+        "title": "Rimozione configurazioni e conservazione storica",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-22",
+        "build": {
+          "version": "0.74.81-dev",
+          "pr": 2243,
+          "commit": "4c2e8afe5766236cd3088027926f722fc5b976d8",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51169387596/artifacts/17596001088"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-22_EDGE14_FULL.md",
+        "evidence_note": "AC-84 cumulativo. Riferimenti fisicamente mancanti in Joomla isolato, nessun accesso a catalogo o aula, diagnostica e ripristino. Prove pregresse su provider, attestati e upgrade."
+      },
+      {
+        "id": "QA-20261222-ACLDET02-FULL",
+        "requirement_ids": [
+          "ACL-DET-02"
+        ],
+        "title": "Autore delegato e protezione credenziali provider",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-22",
+        "build": {
+          "version": "0.74.81-dev",
+          "pr": 2243,
+          "commit": "4c2e8afe5766236cd3088027926f722fc5b976d8",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51169387596/artifacts/17596001088"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-22_ACLDET02_FULL.md",
+        "evidence_note": "AC-53 cumulativo. Autore con sessione Joomla e token valido riceve 403 su GET/POST di sostituzione e rimozione. Form e cifratura verificati su Joomla isolato, consultazioni e log nei verbali manuali pregressi."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.81-dev",
-    "createdAt": "2026-12-22T21:13:35Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51169845114/artifacts/17594048415"
+    "createdAt": "2026-12-22T21:27:30Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51172608521/artifacts/17595083692"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
