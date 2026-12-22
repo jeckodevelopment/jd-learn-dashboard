@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-22T18:13:10.304641+00:00",
+  "generatedAt": "2026-12-22T19:54:08.367172+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "e90123203c96041bc5a8ff16d5c9af23998c6904",
+  "sourceCommit": "e29be29cb76e1850637ae8441b07219ee6ca96f0",
   "progress": 100,
   "developmentProgress": 100,
   "manualAcceptanceProgress": 87.61,
@@ -165,12 +165,71 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 0,
+    "prOpen": 1,
     "issuesOpen": 6,
     "p0": 0,
     "p1": 5
   },
   "prs": [
+    {
+      "number": 2235,
+      "title": "test(qa): AC-49 — verifica diretta per ACL-DET-01 su Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2235",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-12-22T19:48:17Z",
+      "mergedAt": null,
+      "labels": [
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "d35c60c44af275e11d01d3ecbfffa31fca547cc0",
+      "ci": {
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51153438754"
+      }
+    },
+    {
+      "number": 2237,
+      "title": "QA CORE-20: collaudo liste e ciclo percorsi su tst",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2237",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-22T19:53:44Z",
+      "mergedAt": "2026-12-22T19:53:41Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "5abdf9f751aae291b02fafab104db987d82d3402",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51153603306"
+      }
+    },
+    {
+      "number": 2236,
+      "title": "QA: verbale banca domande LES-02 su tst",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2236",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-22T19:53:41Z",
+      "mergedAt": "2026-12-22T19:53:38Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "2bdaef8168e9b82834cd6359398950b6dde3efa1",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51153598815"
+      }
+    },
     {
       "number": 2234,
       "title": "docs(qa): verbale LES-04 upload e limiti",
@@ -326,9 +385,9 @@
       "milestone": "1.0.0",
       "headSha": "8d88b3e51ac953064e8ded2f03955d9e905f3d51",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50887230057"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -346,9 +405,9 @@
       "milestone": "1.0.0",
       "headSha": "a87f1bb1e9bfa326dc04784b8669ecb55bd8ea31",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50877465503"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1707,46 +1766,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "8984200ffdeaa24353f7b0524c415290dfd4a246",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2129,
-      "title": "docs(qa): registra PDF, prerequisiti e reinstallazione conservativa",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2129",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-19T20:57:42Z",
-      "mergedAt": "2026-12-19T20:57:40Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "a2649e6fffc36caf293bcd11eca66448a5a1a922",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2128,
-      "title": "docs(qa): registra form bilingui, modalità Essential e ripresa Vimeo",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2128",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-19T20:47:17Z",
-      "mergedAt": "2026-12-19T20:47:15Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "4128c3fbfa415558db2fe9dffb0435507790ee21",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -29005,8 +29024,8 @@
   },
   "package": {
     "name": "JD-Learn-0.74.81-dev",
-    "createdAt": "2026-12-22T13:04:12Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51063266692/artifacts/17548974197"
+    "createdAt": "2026-12-22T19:41:56Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51150100391/artifacts/17584599655"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
