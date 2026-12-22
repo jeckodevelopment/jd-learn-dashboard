@@ -2171,10 +2171,10 @@
     "area": "HTTP",
     "state": "Completata",
     "scope": "Misto",
-    "manual": "Non eseguita",
+    "manual": "Superata",
     "prs": "831;1245;1256;1257",
     "todo": "Nessuno riscontrato nel perimetro software dei contratti HTTP core; eventuali difetti di collaudo saranno tracciati.",
-    "tests": "Eseguire e registrare AC-104; AC-93 sul sito reale secondo docs/QA_TESTBOOK.md; ruoli personalizzati, oggetti, proxy/cache e condizioni ambientali non esaustivi nella CI.",
+    "tests": "Nessuna per HTTP-06 nel perimetro core 1.0.0: 29 casi registrati; AC-93 limitato a catalogo, contratti e procedure HTTP. Gate generali di rilascio, assessment indipendente e quattro voci fase 2 separati.",
     "criteria": "Criteri baseline applicabili ai flussi core definiti in RELEASE_SCOPE_MATRIX.md."
   },
   {
@@ -2193,10 +2193,10 @@
     "area": "SECDEV",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "93;981;984;985;986;987;988;989;990;991;992;993;994;995;996;997;998;999;1000;1001;1002;1003;1004;1005;1006;1007;1008;1009;1010;1011;1012;1013;1014;1015;1016;1017;1018;1019;1021;1022;1023;1024;1025;1026;1027;1028;1029;1030;1031;1032;1033;1034;1037;1038;1039;1040;1041;1043;1044;1045;1046;1047;1048;1049;1050;1051;1052;1053;1054;1055;1056;1057;1058;1059;1341",
     "todo": "Nessuno nel perimetro software approvato. Mantenere i gate obbligatori; eventuali nuovi difetti vanno registrati e corretti.",
-    "tests": "Prima prova su Joomla 6.2.2 / PHP 8.4.28 / MariaDB 11.4.12, compat6 disabilitato. Restano AC-111 su hosting e configurazioni target, servizi terzi e verifica indipendente dei file core installati.",
+    "tests": "Nessuna per AC-111 nel perimetro 1.0.0 di core, PHP, package e riuso Joomla. Riscontri cumulativi .75 integrità core su clone e .81 runtime hosting/compat6 e reinstallazione. CORE-22 feed/backup target, SECDEV-07/08 e IMP-10/SEC-P5 restano distinti; nessun audit indipendente universale.",
     "criteria": "Core e PHP.  Applicare la matrice CORE-01–23 e le best practices Joomla/PHP, PSR-12, namespace e contratti tipizzati/documentati. Usare runtime supportati e verificare API della patch target; nessuna modifica del core o dipendenza intenzionale da API rimosse. Motivare ogni servizio core non pertinente senza duplicarlo automaticamente"
   },
   {

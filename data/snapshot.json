@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-22T23:32:38.709083+00:00",
+  "generatedAt": "2026-12-22T23:47:44.490652+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "30f8a5ff71a4256e417955f63f3d81a33bced943",
+  "sourceCommit": "e7eef15bdc58a5706e5c03df4f7cce908def94a2",
   "progress": 100,
   "developmentProgress": 100,
-  "manualAcceptanceProgress": 90.6,
+  "manualAcceptanceProgress": 91.03,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 212,
-    "requirements_not_run": 22,
-    "requirements_partial": 21,
-    "requirements_passed": 191,
+    "requirements_with_recorded_result": 213,
+    "requirements_not_run": 21,
+    "requirements_partial": 20,
+    "requirements_passed": 193,
     "requirements_failed": 0,
-    "coverage_percent": 90.6,
-    "fully_accepted_percent": 81.62
+    "coverage_percent": 91.03,
+    "fully_accepted_percent": 82.48
   },
   "macroareas": [
     {
@@ -138,8 +138,8 @@
       "software_missing_criteria": 0,
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
-      "manual_acceptance_coverage_percent": 68.63,
-      "manual_fully_accepted_percent": 62.75,
+      "manual_acceptance_coverage_percent": 70.59,
+      "manual_fully_accepted_percent": 66.67,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -171,6 +171,26 @@
     "p1": 5
   },
   "prs": [
+    {
+      "number": 2251,
+      "title": "Collaudo Joomla reale: accettazioni HTTP-06 e SECDEV-02",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2251",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-22T23:47:25Z",
+      "mergedAt": "2026-12-22T23:47:22Z",
+      "labels": [
+        "documentation",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "210dd232afe62bd14453d52c0f9ab540e2f14b4b",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51199639531"
+      }
+    },
     {
       "number": 2250,
       "title": "Collaudo Joomla reale: accettazione SEC-P1",
@@ -361,9 +381,9 @@
       "milestone": "1.0.0",
       "headSha": "fe65521664b47d44c95458da198c1131b4f020e3",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51164810783"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -380,9 +400,9 @@
       "milestone": "1.0.0",
       "headSha": "ec1428b30d85e69ecc57500de16a2521ba865b57",
       "ci": {
-        "status": "completed",
-        "conclusion": "cancelled",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51164806024"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1720,25 +1740,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "51f7fee99b2c22f49d81adc4b563e4c246d54196",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2153,
-      "title": "Fix Joomla installer product descriptions and Contracts localization",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2153",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-20T02:31:08Z",
-      "mergedAt": "2026-12-20T02:31:05Z",
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "e765bd16e0d547f167c4146ccbf61036e732e7ec",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -29259,13 +29260,49 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-23_SEC_P1_JINSTANT.md",
         "evidence_note": "Riesame package .81 exact: 12 costituenti, 395 PHP, 37 famiglie + due Display, 127 task, 10 plugin, quattro routine Scheduler. Cumulati HTTP-01/03/04/05, ACL-DET-01–04, SIC-01/02, LES-02, SECDEV-03/04, PVD-05, CORE-19/21, MAIL-07, Privacy. Prove native nuove: credenziale Stream sintetica invalida rifiutata, due sostituzioni write-only e rimozione verificata; roster sorting 200, 4x400 e Manager 403; conferma consenso 303 no-store/no-referrer/noindex; video grant/replay/close senza credito, errori 413/409; domanda duplicata, purga senza cestino 409, rimozione sola copia; replay iscrizione unica. Finding storici riesaminati; SEC-P2–P5 e assessment indipendente non attestati."
+      },
+      {
+        "id": "QA-20261223-HTTP06-JINSTANT-EDGE-FULL",
+        "requirement_ids": [
+          "HTTP-06"
+        ],
+        "title": "HTTP-06: 29 casi core e contratti Joomla nativi",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-23",
+        "build": {
+          "version": "0.74.81-dev",
+          "pr": 2235,
+          "commit": "d35c60c44af275e11d01d3ecbfffa31fca547cc0",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51153438754/artifacts/17586659312"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-23_HTTP06_JINSTANT.md",
+        "evidence_note": "AC-104: 29/29 casi core riconciliati con verbali reali cumulativi, incluso lotto .81 255/255 metodo/CSRF/dispatch, 6 History e 94 ACL; nuovi replay iscrizione unica, video transport senza credito (413/409, replay/close), roster 4x400 e 403, questionbank delete non cestinato 409, reale edizione UTC 23:28:02: reattivata dopo scadenza con aula/POST 403, COM_JLMS_LEARNING_WINDOW, stale enrollment 403 e unico storico 0%. AC-93 nel perimetro contratto: 22 guide/manuali IT/EN HTTP200 byte-esatti e 20 ancore, task reali documentati; quattro voci fase 2 e gate di release distinti."
+      },
+      {
+        "id": "QA-20261223-SECDEV02-JINSTANT-COMPAT-CORE-FULL",
+        "requirement_ids": [
+          "SECDEV-02"
+        ],
+        "title": "SECDEV-02: core Joomla, integrità e compatibilità sul clone",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-23",
+        "build": {
+          "version": "0.74.81-dev",
+          "pr": 2235,
+          "commit": "d35c60c44af275e11d01d3ecbfffa31fca547cc0",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51153438754/artifacts/17586659312"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-23_SECDEV02_JINSTANT.md",
+        "evidence_note": "AC-111: clone Joomla 6.2.2/PHP8.5.14/MariaDB11.4.12 nginx con compat6 disabilitato; due installazioni della .81 esatta dal form nativo. 13 righe estensione con stato/versione/package invariati (solo ID interno libreria 265→266 per reinstallazione nativa), 12 risorse core HTTP hash identici, 4 registri, 7 opzioni e 12 righe outbox invariati; PDF/MP4 byte identici, 0%/50%, scaduto 403, quiz 2 rev3 e unico Submitted 1/1. Cumulativo con .75 su Joomla isolata e 6714 hash file core invariati e .81 source boundary/API/PSR-12; non certifica l'intero filesystem dell'hosting o gate CORE-22/IMP-10/SECDEV07."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.81-dev",
-    "createdAt": "2026-12-22T23:31:53Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51196725463/artifacts/17606067120"
+    "createdAt": "2026-12-22T23:46:53Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51199639531/artifacts/17606563891"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
