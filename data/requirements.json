@@ -114,10 +114,10 @@
     "area": "LES",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Superata",
     "prs": "183;891;938;939;943;947;948;1060;1268;1270;2233",
     "todo": "Nessuno nel perimetro software 1.0.0; vedere evidenze e verifiche residue, non equivale a collaudo.",
-    "tests": "AC-66; AC-95: verificare editor e plugin esterni reali, link con credenziali arbitrarie e browser/provider effettivi. I due criteri esterni restano non verificabili.",
+    "tests": "Nessuna per LES-02 in 1.0.0: AC-66/95 in docs/QA_EVIDENCE_2026-12-22_LES02_SECDEV03_JINSTANT.md, CORE-11, SIC-02, PVD-01 e ricollaudo .81. Playback/provider e gate di sicurezza distinti.",
     "criteria": "Consentire solo provider e incorporamenti autorizzati; niente script o iframe arbitrari per autori non autorizzati. I collegamenti esterni non devono ricevere credenziali del sito"
   },
   {
@@ -2116,10 +2116,10 @@
     "area": "HTTP",
     "state": "Completata",
     "scope": "Misto",
-    "manual": "Non eseguita",
+    "manual": "Superata",
     "prs": "93;1256;1257",
     "todo": "Nessuno riscontrato nel perimetro software dei contratti HTTP core; eventuali difetti di collaudo saranno tracciati.",
-    "tests": "Eseguire e registrare AC-104 sul sito reale secondo docs/QA_TESTBOOK.md; ruoli personalizzati, oggetti, proxy/cache e condizioni ambientali non esaustivi nella CI.",
+    "tests": "Nessuna per HTTP-01 nel perimetro 1.0.0: AC-104 cumulativo in docs/QA_EVIDENCE_2026-12-22_HTTP_AC104_JINSTANT.md. HTTP-06/AC-93 e fase 2 restano separati.",
     "criteria": "Criteri baseline applicabili ai flussi core definiti in RELEASE_SCOPE_MATRIX.md."
   },
   {
@@ -2138,10 +2138,10 @@
     "area": "HTTP",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Superata",
     "prs": "93;1255;1256;1257",
     "todo": "Nessuno riscontrato nel perimetro software dei contratti HTTP core; eventuali difetti di collaudo saranno tracciati.",
-    "tests": "Eseguire e registrare AC-104 sul sito reale secondo docs/QA_TESTBOOK.md; ruoli personalizzati, oggetti, proxy/cache e condizioni ambientali non esaustivi nella CI.",
+    "tests": "Nessuna per HTTP-03 nel perimetro 1.0.0: AC-104 cumulativo in docs/QA_EVIDENCE_2026-12-22_HTTP_AC104_JINSTANT.md. HTTP-06/AC-93 e fase 2 restano separati.",
     "criteria": "Metodi e policy.  GET per letture, POST per azioni/mutazioni nel trasporto MVC, sessione Joomla, permessi backend e CSRF su POST. Tutti gli endpoint controllano oggetto e accesso correnti; GET non modifica voti, iscrizioni o completamenti. Errori con stato HTTP, codice applicativo e correlazione senza informazioni riservate. Dati personali e token non in cache condivisa"
   },
   {
@@ -2204,10 +2204,10 @@
     "area": "SECDEV",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Superata",
     "prs": "187;768;972;973;974;975",
     "todo": "Nessuno nel perimetro implementativo SECDEV-03 1.0.0: i quattro criteri software sono implemented; il gate blocca nuove superfici non classificate.",
-    "tests": "Collaudo manuale Joomla ancora Non eseguita, a cura dell’utente: scenari AC-112, matrice ruoli/oggetti, override installati, provider e hosting reale. Gate SEC-P2/SEC-P5 e revisione indipendente separati; la chiusura implementativa non equivale ad accettazione ASVS o penetration test.",
+    "tests": "Nessuna per AC-112 nel perimetro del pacchetto 1.0.0: docs/QA_EVIDENCE_2026-12-22_LES02_SECDEV03_JINSTANT.md; esportatore CSV applicativo fuori perimetro, SEC-P2/SEC-P5 e revisione indipendente separati.",
     "criteria": "Input, query e output.  Validazione server, campi allowlist, query con binding tramite servizi Joomla, output contestualmente codificato e HTML filtrato. Test contro SQL injection, XSS, mass assignment e formule CSV. Nessuna concatenazione di input come query o esecuzione dinamica di codice non attendibile"
   },
   {
@@ -2215,10 +2215,10 @@
     "area": "SECDEV",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Superata",
     "prs": "187;754;1339",
     "todo": "Nessuno nel perimetro software 1.0.0; CI candidata da verificare.",
-    "tests": "AC-113, ruoli e oggetti reali, revisione indipendente; nessuna certificazione ASVS.",
+    "tests": "Nessuna per AC-113 nel perimetro del requisito: docs/QA_EVIDENCE_2026-12-22_HTTP_AC104_JINSTANT.md; revisione indipendente e SEC-P5 restano gate separati.",
     "criteria": "Identita, autorizzazioni e richieste.  Utenti/sessioni e livelli Joomla; controllo oggetto/parent a ogni operazione, CSRF su mutazioni browser, metodo HTTP, concorrenza e idempotenza. La presenza di un token CSRF non equivale a un permesso. I job e i plugin non acquisiscono privilegi generici da super user"
   },
   {
