@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-22T23:29:53.052359+00:00",
+  "generatedAt": "2026-12-22T23:32:38.709083+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "37b4ad97f98eadc5464294f716339f6c22d4f114",
+  "sourceCommit": "30f8a5ff71a4256e417955f63f3d81a33bced943",
   "progress": 100,
   "developmentProgress": 100,
-  "manualAcceptanceProgress": 90.17,
+  "manualAcceptanceProgress": 90.6,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 211,
-    "requirements_not_run": 23,
+    "requirements_with_recorded_result": 212,
+    "requirements_not_run": 22,
     "requirements_partial": 21,
-    "requirements_passed": 190,
+    "requirements_passed": 191,
     "requirements_failed": 0,
-    "coverage_percent": 90.17,
-    "fully_accepted_percent": 81.2
+    "coverage_percent": 90.6,
+    "fully_accepted_percent": 81.62
   },
   "macroareas": [
     {
@@ -138,8 +138,8 @@
       "software_missing_criteria": 0,
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
-      "manual_acceptance_coverage_percent": 66.67,
-      "manual_fully_accepted_percent": 60.78,
+      "manual_acceptance_coverage_percent": 68.63,
+      "manual_fully_accepted_percent": 62.75,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -165,7 +165,7 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 1,
+    "prOpen": 0,
     "issuesOpen": 6,
     "p0": 0,
     "p1": 5
@@ -175,10 +175,10 @@
       "number": 2250,
       "title": "Collaudo Joomla reale: accettazione SEC-P1",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/2250",
-      "status": "open",
+      "status": "merged",
       "draft": false,
-      "updated": "2026-12-22T23:22:17Z",
-      "mergedAt": null,
+      "updated": "2026-12-22T23:32:21Z",
+      "mergedAt": "2026-12-22T23:32:18Z",
       "labels": [
         "documentation",
         "P1"
@@ -186,8 +186,8 @@
       "milestone": "1.0.0",
       "headSha": "8f4b4c5c323ab087d69d4109bbc5ee66942e50cc",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
+        "status": "completed",
+        "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51196725463"
       }
     },
@@ -1744,25 +1744,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 2151,
-      "title": "fix(curriculum): conserva le modifiche quando si apre Regole didattiche",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2151",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-20T01:12:07Z",
-      "mergedAt": "2026-12-20T01:12:05Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "6d6bc4d4bbf73a2d7ac5431bfe40e65f952c8e07",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1840,7 +1821,7 @@
   ],
   "manualQa": {
     "schema": 1,
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2026-12-23",
     "cases": [
       {
         "id": "QA-CERT-EXISTING-PDF-001",
@@ -29260,13 +29241,31 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-22_SIC01_CROSS_PARENT.md",
         "evidence_note": "AC-02: 12/12 richieste su JInstant .81, stessa identità con due iscrizioni; GET/HEAD PDF e MP4 corretti byte-esatti, parent sbagliato 404, GET quiz reale 200 con proprio tentativo, parent errato GET/state POST start/save 404 anche con CSRF del titolare. No-store, nessun asset/risposta protetta nei dinieghi, registri 0%/50%, unico Submitted 1/1 invariati. AC-49 cumulativo ACL-DET-01–04, HTTP-01/03/SECDEV-04; AC-95 LES-02/SECDEV-03 e SIC-02. Pen test, assessment indipendente, SEC-P5 distinti."
+      },
+      {
+        "id": "QA-20261223-SEC-P1-JINSTANT-REVIEW-FULL",
+        "requirement_ids": [
+          "SEC-P1"
+        ],
+        "title": "SEC-P1 – riesame delle minacce e dei finding sul package installato",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-23",
+        "build": {
+          "version": "0.74.81-dev",
+          "pr": 2235,
+          "commit": "d35c60c44af275e11d01d3ecbfffa31fca547cc0",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51153438754/artifacts/17586659312"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-23_SEC_P1_JINSTANT.md",
+        "evidence_note": "Riesame package .81 exact: 12 costituenti, 395 PHP, 37 famiglie + due Display, 127 task, 10 plugin, quattro routine Scheduler. Cumulati HTTP-01/03/04/05, ACL-DET-01–04, SIC-01/02, LES-02, SECDEV-03/04, PVD-05, CORE-19/21, MAIL-07, Privacy. Prove native nuove: credenziale Stream sintetica invalida rifiutata, due sostituzioni write-only e rimozione verificata; roster sorting 200, 4x400 e Manager 403; conferma consenso 303 no-store/no-referrer/noindex; video grant/replay/close senza credito, errori 413/409; domanda duplicata, purga senza cestino 409, rimozione sola copia; replay iscrizione unica. Finding storici riesaminati; SEC-P2–P5 e assessment indipendente non attestati."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.81-dev",
-    "createdAt": "2026-12-22T23:01:45Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51191132247/artifacts/17602823585"
+    "createdAt": "2026-12-22T23:31:53Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51196725463/artifacts/17606067120"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
