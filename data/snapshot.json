@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-22T11:22:00.995633+00:00",
+  "generatedAt": "2026-12-22T13:07:35.792164+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "2845bbc8670adc2bd88a1cc1ea22e3b04b4c2ac0",
+  "sourceCommit": "e90123203c96041bc5a8ff16d5c9af23998c6904",
   "progress": 100,
   "developmentProgress": 100,
-  "manualAcceptanceProgress": 87.18,
+  "manualAcceptanceProgress": 87.61,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 204,
-    "requirements_not_run": 30,
-    "requirements_partial": 26,
+    "requirements_with_recorded_result": 205,
+    "requirements_not_run": 29,
+    "requirements_partial": 27,
     "requirements_passed": 178,
     "requirements_failed": 0,
-    "coverage_percent": 87.18,
+    "coverage_percent": 87.61,
     "fully_accepted_percent": 76.07
   },
   "macroareas": [
@@ -58,7 +58,7 @@
       "software_missing_criteria": 0,
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 4,
-      "manual_acceptance_coverage_percent": 89.47,
+      "manual_acceptance_coverage_percent": 94.74,
       "manual_fully_accepted_percent": 84.21,
       "missing_criteria": 0,
       "unverifiable_criteria": 4,
@@ -171,6 +171,26 @@
     "p1": 5
   },
   "prs": [
+    {
+      "number": 2234,
+      "title": "docs(qa): verbale LES-04 upload e limiti",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2234",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-22T13:07:13Z",
+      "mergedAt": "2026-12-22T13:07:10Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "47a8840d9418f266aecdb82c666327a47c73b3aa",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51063266692"
+      }
+    },
     {
       "number": 2233,
       "title": "fix(quiz): uniformare il filtro dei collegamenti",
@@ -346,9 +366,9 @@
       "milestone": "1.0.0",
       "headSha": "10f77894074edb163036d947840d516c2c6751ad",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/50857639118"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1732,26 +1752,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 2126,
-      "title": "docs(qa): registra consultazione, ACL e revoca nativa",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2126",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-19T20:33:33Z",
-      "mergedAt": "2026-12-19T20:33:31Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "67e2d93835fe5f351e047ff2adf2bb5b35967433",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1829,7 +1829,7 @@
   ],
   "manualQa": {
     "schema": 1,
-    "updatedAt": "2026-12-21",
+    "updatedAt": "2026-12-22",
     "cases": [
       {
         "id": "QA-CERT-EXISTING-PDF-001",
@@ -28946,13 +28946,67 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-21_LES03_STANDARD_HOSTING.md",
         "evidence_note": "Hosting Joomla HTTPS .78: gestione locale predefinita e PHP protetto; discente iscritto 25 s e 100%, ospite zero link media/player e aula della stessa iscrizione 401. .79 Windows e Unix: upload privato, rifiuto della radice pubblica, Range privato esatto e nessuna consegna all’ospite. Alias/CDN personalizzati non attestati."
+      },
+      {
+        "id": "QA-LES04-20261222-A",
+        "requirement_ids": [
+          "LES-04"
+        ],
+        "title": "Upload MP4 sotto il limite JD Learn",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-22",
+        "build": {
+          "version": "0.74.81-dev",
+          "pr": 2233,
+          "commit": "2845bbc8670adc2bd88a1cc1ea22e3b04b4c2ac0",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51024335590/artifacts/17533057530"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-22_LES04_UPLOAD_LIMIT.md",
+        "evidence_note": "Limite 1 MiB, file 113815 byte, HTTP 200, asset 2, revisione sorgente 2."
+      },
+      {
+        "id": "QA-LES04-20261222-B",
+        "requirement_ids": [
+          "LES-04"
+        ],
+        "title": "Rifiuto MP4 oltre il limite JD Learn",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-22",
+        "build": {
+          "version": "0.74.81-dev",
+          "pr": 2233,
+          "commit": "2845bbc8670adc2bd88a1cc1ea22e3b04b4c2ac0",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51024335590/artifacts/17533057530"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-22_LES04_UPLOAD_LIMIT.md",
+        "evidence_note": "Limite 1 MiB, file 5840792 byte, HTTP 413, sorgente/versione/file/conteggio asset invariati."
+      },
+      {
+        "id": "QA-LES04-20261222-C",
+        "requirement_ids": [
+          "LES-04"
+        ],
+        "title": "Upload MP4 dopo aumento del limite JD Learn",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-22",
+        "build": {
+          "version": "0.74.81-dev",
+          "pr": 2233,
+          "commit": "2845bbc8670adc2bd88a1cc1ea22e3b04b4c2ac0",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51024335590/artifacts/17533057530"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-22_LES04_UPLOAD_LIMIT.md",
+        "evidence_note": "Limite 6 MiB, stesso file 5840792 byte, HTTP 200; asset 3, revisione sorgente 3, SHA-256 memorizzato identico all'originale."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.81-dev",
-    "createdAt": "2026-12-22T09:45:40Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51024335590/artifacts/17533057530"
+    "createdAt": "2026-12-22T13:04:12Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51063266692/artifacts/17548974197"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
