@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-22T22:13:43.255095+00:00",
+  "generatedAt": "2026-12-22T22:28:57.899912+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "ffa21dc900d8863bdbb85426c31a7fbdf30c5f30",
+  "sourceCommit": "686268cec6557d5040ec0cd72dfbd283c5bbc68f",
   "progress": 100.0,
   "developmentProgress": 100.0,
   "manualAcceptanceProgress": 87.61,
@@ -165,19 +165,59 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 0,
+    "prOpen": 1,
     "issuesOpen": 6,
     "p0": 0,
     "p1": 5
   },
   "prs": [
     {
+      "number": 2247,
+      "title": "Collaudo Joomla reale: HTTP-01, HTTP-03 e SECDEV-04",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2247",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-12-22T22:21:00Z",
+      "mergedAt": null,
+      "labels": [
+        "documentation",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "cc07dbdcf255e6b41ff666c41ea7a73490de1b3b",
+      "ci": {
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51185105163"
+      }
+    },
+    {
+      "number": 2248,
+      "title": "Registra matrice JOO-02 e verifiche residue",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2248",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-22T22:28:53Z",
+      "mergedAt": "2026-12-22T22:28:33Z",
+      "labels": [
+        "documentation",
+        "P2"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "f4a4ce298b06bf53411835d9b2ed64d40f580287",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51184513244"
+      }
+    },
+    {
       "number": 2246,
       "title": "Collaudo JOO-02 delle viste su template e viewport",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/2246",
       "status": "merged",
       "draft": false,
-      "updated": "2026-12-22T22:13:21Z",
+      "updated": "2026-12-22T22:28:52Z",
       "mergedAt": "2026-12-22T22:13:19Z",
       "labels": [
         "P2"
@@ -185,9 +225,9 @@
       "milestone": "1.0.0",
       "headSha": "f0305ebf575d4bf4c8605b21d43d016549d90427",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51181706410"
+        "status": "queued",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51186639472"
       }
     },
     {
@@ -196,7 +236,7 @@
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/2245",
       "status": "merged",
       "draft": false,
-      "updated": "2026-12-22T21:59:48Z",
+      "updated": "2026-12-22T22:28:51Z",
       "mergedAt": "2026-12-22T21:59:46Z",
       "labels": [
         "P2"
@@ -204,9 +244,9 @@
       "milestone": "1.0.0",
       "headSha": "5a12fc5c04102e54b556caf67f751f1e7e1b0453",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51178669586"
+        "status": "queued",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51186638223"
       }
     },
     {
@@ -357,9 +397,9 @@
       "milestone": "1.0.0",
       "headSha": "d35c60c44af275e11d01d3ecbfffa31fca547cc0",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51153438754"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -377,9 +417,9 @@
       "milestone": "1.0.0",
       "headSha": "5abdf9f751aae291b02fafab104db987d82d3402",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51153603306"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -397,9 +437,9 @@
       "milestone": "1.0.0",
       "headSha": "2bdaef8168e9b82834cd6359398950b6dde3efa1",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51153598815"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1718,26 +1758,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "22b507a1dc019508a2c721890c191b8a8ff05d17",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2148,
-      "title": "docs(qa): registra gli upgrade nativi EDGE-14",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2148",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-20T00:26:57Z",
-      "mergedAt": "2026-12-20T00:26:55Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "105aaafea9f8e50716ef84a5a572514fc573928e",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -29114,13 +29134,31 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-22_CORE20_JINSTANT_ADMIN_TOOLS.md",
         "evidence_note": "CORE-20 cumulativo AC-53/74/126/127/132: JInstant 6.2.2 .81, due corsi e programma con testo/MP4/materiale reali, pubblicazione amministratore, Manager credenziali/Options esclusi. POST transizione nativa modificata via CSRF Manager negato, corso immutato; export Joomla selettivo/integrale 403. Question bank: Clear combinato ricerca/categoria/stato/lingua ripristina i campi e risultati, id:1 e Clear via tastiera, sort ID 1-2-3/3-2-1, Duplicate/Trash/Restore copia #3 lascia #1/#2 v1 invariati; ricollaudi #2164/#2079. Evidenza cumulativa con SCR-13, prove native lista/toolbar/pagine/deleghe, senza JS e batch scope; fase 2 esclusa."
+      },
+      {
+        "id": "QA-20261222-JOO02-MATRIX",
+        "requirement_ids": [
+          "JOO-02"
+        ],
+        "title": "Template Joomla e matrice responsive Chromium",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-22",
+        "build": {
+          "version": "0.74.81-dev",
+          "pr": 2246,
+          "commit": "f0305ebf575d4bf4c8605b21d43d016549d90427",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51181706410/artifacts/17598823050"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-22_JOO02_MATRIX.md",
+        "evidence_note": "30 combinazioni Chromium su cinque viste, due template e tre viewport. Restano le prove manuali FE-12 di zoom reale e lettore di schermo."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.81-dev",
-    "createdAt": "2026-12-22T22:12:17Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51181706410/artifacts/17598823050"
+    "createdAt": "2026-12-22T22:25:49Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51184513244/artifacts/17600911673"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
