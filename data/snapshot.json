@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-22T22:49:48.179241+00:00",
+  "generatedAt": "2026-12-22T23:02:51.940486+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "7734cd645e5e54f707c995a29840eca2fd4b4b63",
+  "sourceCommit": "37b4ad97f98eadc5464294f716339f6c22d4f114",
   "progress": 100,
   "developmentProgress": 100,
-  "manualAcceptanceProgress": 89.74,
+  "manualAcceptanceProgress": 90.17,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 210,
-    "requirements_not_run": 24,
+    "requirements_with_recorded_result": 211,
+    "requirements_not_run": 23,
     "requirements_partial": 21,
-    "requirements_passed": 189,
+    "requirements_passed": 190,
     "requirements_failed": 0,
-    "coverage_percent": 89.74,
-    "fully_accepted_percent": 80.77
+    "coverage_percent": 90.17,
+    "fully_accepted_percent": 81.2
   },
   "macroareas": [
     {
@@ -138,8 +138,8 @@
       "software_missing_criteria": 0,
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
-      "manual_acceptance_coverage_percent": 64.71,
-      "manual_fully_accepted_percent": 58.82,
+      "manual_acceptance_coverage_percent": 66.67,
+      "manual_fully_accepted_percent": 60.78,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -171,6 +171,26 @@
     "p1": 5
   },
   "prs": [
+    {
+      "number": 2249,
+      "title": "Collaudo Joomla reale: accettazione SIC-01",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2249",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-22T23:02:30Z",
+      "mergedAt": "2026-12-22T23:02:29Z",
+      "labels": [
+        "documentation",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "72e989a1ba9a0d69bc2d49997b70b0bcdd402004",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51191132247"
+      }
+    },
     {
       "number": 2247,
       "title": "Collaudo Joomla reale: cinque accettazioni HTTP, ACL e input",
@@ -1718,26 +1738,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "6d6bc4d4bbf73a2d7ac5431bfe40e65f952c8e07",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2150,
-      "title": "docs(qa): collauda la gestione nativa dei docenti",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2150",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-20T00:59:49Z",
-      "mergedAt": "2026-12-20T00:59:47Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "a745509566c58e1989acf0afc20b9905e80f219c",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -29222,13 +29222,31 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-22_LES02_SECDEV03_JINSTANT.md",
         "evidence_note": "AC-112: ricerca frontend 3→1→0→0→3 con apici/SQL-like e wildcard letterali, amministrazione 4→1→0→4; 3 endpoint JSON reali SQL-like con token valido o GET rifiutati 400, una iscrizione 50% e unico quiz 1/1 invariati. Markup HTML attivo inerte rimosso e link protetti in più contesti reali. Docente collegato invia cinque campi di sistema extra: alias/account/lingua/accesso/stato invariati al backend. Gate esistente di sorgente/SQL/HTML/CSV cumulativo; export CSV applicativo fuori 1.0.0, nessun audit assoluto/indipendente."
+      },
+      {
+        "id": "QA-20261222-SIC01-JINSTANT-CROSS-PARENT-FULL",
+        "requirement_ids": [
+          "SIC-01"
+        ],
+        "title": "SIC-01: relazioni corso/iscrizione/asset e controlli funzionali",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-22",
+        "build": {
+          "version": "0.74.81-dev",
+          "pr": 2235,
+          "commit": "d35c60c44af275e11d01d3ecbfffa31fca547cc0",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51153438754/artifacts/17586659312"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-22_SIC01_CROSS_PARENT.md",
+        "evidence_note": "AC-02: 12/12 richieste su JInstant .81, stessa identità con due iscrizioni; GET/HEAD PDF e MP4 corretti byte-esatti, parent sbagliato 404, GET quiz reale 200 con proprio tentativo, parent errato GET/state POST start/save 404 anche con CSRF del titolare. No-store, nessun asset/risposta protetta nei dinieghi, registri 0%/50%, unico Submitted 1/1 invariati. AC-49 cumulativo ACL-DET-01–04, HTTP-01/03/SECDEV-04; AC-95 LES-02/SECDEV-03 e SIC-02. Pen test, assessment indipendente, SEC-P5 distinti."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.81-dev",
-    "createdAt": "2026-12-22T22:48:31Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51188616891/artifacts/17602067871"
+    "createdAt": "2026-12-22T23:01:45Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51191132247/artifacts/17602823585"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
