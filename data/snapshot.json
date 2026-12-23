@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-23T10:59:08.574611+00:00",
+  "generatedAt": "2026-12-23T11:50:55.658259+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "5025f7045f80f6a0809a0f66e1a152606c65dcad",
+  "sourceCommit": "9419af6b148b6f772e577e9f4ba362b807fbb3a2",
   "progress": 100,
   "developmentProgress": 100,
-  "manualAcceptanceProgress": 91.45,
+  "manualAcceptanceProgress": 91.88,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 214,
-    "requirements_not_run": 20,
-    "requirements_partial": 20,
+    "requirements_with_recorded_result": 215,
+    "requirements_not_run": 19,
+    "requirements_partial": 21,
     "requirements_passed": 194,
     "requirements_failed": 0,
-    "coverage_percent": 91.45,
+    "coverage_percent": 91.88,
     "fully_accepted_percent": 82.91
   },
   "macroareas": [
@@ -138,7 +138,7 @@
       "software_missing_criteria": 0,
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
-      "manual_acceptance_coverage_percent": 70.59,
+      "manual_acceptance_coverage_percent": 72.55,
       "manual_fully_accepted_percent": 66.67,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
@@ -166,11 +166,32 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 5,
+    "issuesOpen": 4,
     "p0": 0,
-    "p1": 4
+    "p1": 3
   },
   "prs": [
+    {
+      "number": 2254,
+      "title": "fix(admin): chiarire la conferma di iscrizione amministrativa e verbale video tst",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2254",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-23T11:50:36Z",
+      "mergedAt": "2026-12-23T11:50:34Z",
+      "labels": [
+        "bug",
+        "documentation",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "788b5cf231d917bc54e8cd0d06d22d42fd5c9ea9",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51322880918"
+      }
+    },
     {
       "number": 2253,
       "title": "docs(qa): collaudo upgrade nativo .81 e grant Stream su tst",
@@ -402,9 +423,9 @@
       "milestone": "1.0.0",
       "headSha": "4c2e8afe5766236cd3088027926f722fc5b976d8",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51171597387"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1728,25 +1749,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 2159,
-      "title": "Correggi navigazione aula, sola consultazione e uscita dagli attestati",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2159",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-20T03:01:50Z",
-      "mergedAt": "2026-12-20T03:01:48Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "1bdcb5474b6b24145a233808be79d2bb248d6142",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1760,18 +1762,6 @@
         "P1"
       ],
       "updated": "2026-12-20T21:20:47Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 2168,
-      "title": "Manual enrollment: UI says no automatic notifications, but queues enrollment confirmation",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2168",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-20T15:08:00Z",
       "milestone": "1.0.0"
     },
     {
@@ -29343,13 +29333,89 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-23_TST_NATIVE_UPGRADE_STREAM.md#anteprima-editoriale-stream-con-account-reale-ac-2829",
         "evidence_note": "Grant editoriale reale 200 con 4 chiavi options pubbliche allowlisted, TTL residuo 898 s, download non autorizzato nel grant, no-store; coppia parent incoerente e lezione assente 404 no-store con codice/request ID. Timeout tunnel sul manifest diretto; nessuna prova di playback/download effettivo o log/risorse remote prima/dopo consenso."
+      },
+      {
+        "id": "QA-20261223-TST-STREAM-HTML5-EDITORIAL-PLAYBACK",
+        "requirement_ids": [
+          "VID-02",
+          "STU-05"
+        ],
+        "title": "Stream e HTML5 reale in anteprima editoriale",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-23",
+        "build": {
+          "version": "0.74.81-dev",
+          "pr": 2235,
+          "commit": "d35c60c44af275e11d01d3ecbfffa31fca547cc0",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51153438754/artifacts/17586659312"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-23_TST_BROWSER_VIDEO.md#riproduzione-e-preferenze-reali-editorial-preview",
+        "evidence_note": "Stream .81, 25.00789 s, readyState 4, pausa 3.122653, rate effettivo 1.5×, fine naturale, ripristino 1×. HTML5 preferenza 1.5× applicata e ripristinata in controllo JD Learn; 25 s e pausa a 3.298 s. Due iscrizioni preesistenti invariate, nuova 0%. No tracce effettive/screen reader/discente."
+      },
+      {
+        "id": "QA-20261223-TST-STREAM-NATIVE-DENIALS",
+        "requirement_ids": [
+          "VID-04",
+          "EDGE-12"
+        ],
+        "title": "Protezione Cloudflare Stream reale: firma e download",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-23",
+        "build": {
+          "version": "0.74.81-dev",
+          "pr": 2235,
+          "commit": "d35c60c44af275e11d01d3ecbfffa31fca547cc0",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51153438754/artifacts/17586659312"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-23_TST_BROWSER_VIDEO.md#protezioni-stream-e-policy-effettiva",
+        "evidence_note": "Iframe senza firma sullo stesso asset reale 401, download MP4 con grant di sola visione 403. Riproduzione effettiva 25 s; buffer intero osservato prima della revoca, non dopo. Policy Blocked tre provider zero iframe, ripristinata. Restano no-signed-URL remoto, buffer dopo revoca e CMP/cache/log."
+      },
+      {
+        "id": "QA-20261223-TST-PROVIDER-EDITORIAL-POLICY-LIVE",
+        "requirement_ids": [
+          "VID-02",
+          "VID-06"
+        ],
+        "title": "Durata, ripiego manuale e blocco provider sul target",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-23",
+        "build": {
+          "version": "0.74.81-dev",
+          "pr": 2235,
+          "commit": "d35c60c44af275e11d01d3ecbfffa31fca547cc0",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51153438754/artifacts/17586659312"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-23_TST_BROWSER_VIDEO.md#protezioni-stream-e-policy-effettiva",
+        "evidence_note": "YouTube 597 s, Vimeo 62 s e ripiego salvato; YouTube 0 e buffer assente anche sul sito ufficiale, Vimeo errore di diritti anche fuori Joomla. Policy Blocked 3/3 anteprime esterne senza iframe; HTML5 25 s readyState 4. Ripristinata policy embed. Non playback YouTube/Vimeo, CMP o matrice errori completa."
+      },
+      {
+        "id": "QA-20261223-TST-MANUAL-NOTIFICATION-2168",
+        "requirement_ids": [
+          "MAIL-02",
+          "ISC-01"
+        ],
+        "title": "Difformità del testo della conferma manuale #2168",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-23",
+        "build": {
+          "version": "0.74.81-dev",
+          "pr": 2235,
+          "commit": "d35c60c44af275e11d01d3ecbfffa31fca547cc0",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51153438754/artifacts/17586659312"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-23_TST_BROWSER_VIDEO.md#riscontro-2168-mail-02--isc-01",
+        "evidence_note": "Manual enrollment ID13 per utente sintetico Registered: una riga com_jlms.enrollment.confirmed Pending/0; task disattivo, nessun invio. Conforme a MAIL-02 e preferenze, il testo nega invece notifiche automatiche; correzione testuale della nuova candidata da verificare. Account bloccato."
       }
     ]
   },
   "package": {
-    "name": "JD-Learn-0.74.81-dev",
-    "createdAt": "2026-12-23T10:58:07Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51313330174/artifacts/17655545430"
+    "name": "JD-Learn-0.74.82-dev",
+    "createdAt": "2026-12-23T11:45:55Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51322880918/artifacts/17659535176"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

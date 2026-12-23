@@ -161,7 +161,7 @@
     "manual": "Parziale",
     "prs": "138;198;456;460;537;1287;1474;1843;2176;2216;2223",
     "todo": "Nessuno nel perimetro software 1.0.0; vedere evidenze e verifiche residue, non equivale a collaudo.",
-    "tests": "Anteprime SDK YouTube e Vimeo rilevano 1344 s e 62 s; Vimeo espone il selettore dei sottotitoli. Riproduzione Vimeo e autodetect su campione da 5 s verificati. Restano tracce effettive, altre fonti e provider.",
+    "tests": "Anteprima .81 su tst: Stream e HTML5 reali, YouTube 597 s e Vimeo 62 s con ripiego manuale; YouTube/Vimeo non riprodotti nel browser, riscontri uguali direttamente sui provider. Restano tracce effettive e matrice completa.",
     "criteria": "Editor.  Campi: provider, URL/ID video, titolo, poster locale, trascrizione, eventuali sottotitoli, regola e soglia di completamento. Anteprima e verifica della configurazione; durata letta dal player o dalle API quando disponibile, altrimenti inserita come valore dichiarato. Niente credenziali per singola lezione o codice embed arbitrario come modalità normale. L'importazione automatica di metadati è limitata agli endpoint ufficiali e non deve trasformarsi in un recupero server di URL arbitrari"
   },
   {
@@ -183,7 +183,7 @@
     "manual": "Parziale",
     "prs": "198;1124;1267;1288;2178;2184",
     "todo": "Nessuno nel perimetro software 1.0.0: 2 criteri implementati con evidenze. I due criteri non verificabili dipendono da scansioni su browser, provider e hosting configurati.",
-    "tests": "Grant Stream editoriale .81 reale su tst (200 no-store, options allowlist; due relazioni invalide 404). Restano download effettivo, assenza di segreti in Network/cache/log e comportamento delle risorse remote prima/dopo consenso e revoca sull’intera matrice AC-28/29.",
+    "tests": "Stream reale .81 su tst, playback 25 s, iframe senza firma 401 e download con grant di visione 403; policy Blocked zero iframe. Restano assenza segreti in Network/cache/log e risorse remote prima/dopo consenso e revoca nell’intera matrice AC-28/29.",
     "criteria": "Token Cloudflare.  Per i video riservati verificare sul server identità, livello di accesso corrente, disponibilità del corso e ulteriori vincoli didattici prima di rilasciare un token. Richiedere signed URLs sul contenuto, impostare durata limitata e rinnovo autorizzato, non abilitare il download salvo scelta esplicita. Nessuna chiave API o chiave di firma nel browser, nei contenuti o nei log. La restrizione di dominio è complementare, non sostituisce il controllo utente. Anche poster e altre risorse esterne devono rispettare la configurazione di riservatezza e consenso"
   },
   {
@@ -205,7 +205,7 @@
     "manual": "Parziale",
     "prs": "533;535;1125;1288;1385;1386",
     "todo": "Nessuno nel perimetro software 1.0.0: consenso, errori provider e assenza di completamenti impliciti sono coperti da test. Due criteri restano non verificabili con SDK simulati: risposte live e CMP reale.",
-    "tests": "In Joomla provato YouTube con integrazione di consenso simulata: iframe 0→1→0 e progresso invariato. Restano CMP reale, traffico e SDK/poster, altre configurazioni e messaggi provider.",
+    "tests": "Tre anteprime esterne bloccate realmente su tst, HTML5 locale disponibile; Vimeo mostra indisponibilità e la fonte stessa errore di diritti. Restano CMP reale, traffico e SDK/poster, altre configurazioni e messaggi provider.",
     "criteria": "Privacy e disponibilità.  Non caricare iframe, SDK, poster remoti o richieste al provider prima delle condizioni di caricamento configurate dal sito. Gestire consenso non disponibile/rifiutato, video eliminato, embed disabilitato, errore rete e restrizione di dominio con messaggi distinti. Nessun errore attribuisce un completamento automatico. La compatibilità con il gestore consensi adottato dal sito e l'eventuale alternativa didattica sono da definire"
   },
   {
@@ -236,7 +236,7 @@
     "state": "Completata",
     "scope": "Misto",
     "manual": "Superata",
-    "prs": "70;143;187;449;452;457;1276;1458;1462;1472;1603;1693;1700;1957;1963;1965;2085;2161",
+    "prs": "70;143;187;449;452;457;1276;1458;1462;1472;1603;1693;1700;1957;1963;1965;2085;2161;2254",
     "todo": "Nessuno nel perimetro software 1.0.0; verifiche automatiche e collaudo manuale distinti.",
     "tests": "Nessuna nel perimetro applicativo del requisito. La configurazione della capienza nel verbale è di fixture, non una verifica di una UI di gestione edizioni.",
     "criteria": "Inizia automatico e ammissione manuale singola con controllo livello Joomla."
@@ -370,7 +370,7 @@
     "manual": "Parziale",
     "prs": "258;276;1282",
     "todo": "Nessuno nel perimetro approvato 1.0.0.",
-    "tests": "AC-91/93 parziali: Vimeo/Chrome verificati per velocità 1,25× e sottotitoli English, persistenza locale e passaggio tra lezioni con capacità diverse. Restano altri provider/browser e account, storage negato, consenso e anteprima senza progressi; nessun risultato generale. Segnalibri e appunti esclusi.",
+    "tests": "AC-91/93 parziali: Vimeo/Chrome precedente, Stream .81 in anteprima e HTML5 applicano velocità 1,5× effettiva; preferenza locale verificata, ripristinata. Restano discente, tracce effettive, YouTube, browser/account, storage negato e consenso. Segnalibri e appunti esclusi.",
     "criteria": "Lingua e velocità quando supportate dai player."
   },
   {
@@ -1797,10 +1797,10 @@
     "area": "EDGE",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "198;1202;1203;1204;1205;1267",
     "todo": "Nessuno nel perimetro core approvato.",
-    "tests": "AC-28/29: collaudo account/provider, browser e buffer reali; limiti dei bearer token già emessi.",
+    "tests": "AC-28/29: Stream reale sul clone .81, iframe senza firma 401 e download con grant di visione 403, buffer 25 s prima della revoca. Restano buffer dopo revoca del discente, sorgente realmente senza signed URLs e risorse/poster protetti.",
     "criteria": "Protezione provider.  Default Stream: token temporaneo 15 minuti, rinnovo anticipato con nuova verifica autorizzativa; durata configurabile e dichiarata in diagnostica. Non superare una scadenza didattica nota quando il modello di fruizione la rende vincolante. Token già emesso e buffer mantengono la validità residua; non promettere invalidazione immediata. Poster riservati non caricati da endpoint pubblici. Download disabilitato per default. Configurazione errata di dominio/privacy produce errore distinto, non ripiego a link pubblico o provider alternativo"
   },
   {
@@ -2425,7 +2425,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Superata",
-    "prs": "291;297;299;361;366;367;643;1291",
+    "prs": "291;297;299;361;366;367;643;1291;2254",
     "todo": "Nessuno nel perimetro software; candidato da validare in CI.",
     "tests": "Nessuna nel perimetro del requisito: esito completo verificato su clone Joomla; configurazione reale di produzione esclusa.",
     "criteria": "Inviare notifiche sulle reali transizioni di richiesta/conferma iscrizione, iscrizione amministrativa, sospensione, riattivazione, annullamento e completamento corso."
