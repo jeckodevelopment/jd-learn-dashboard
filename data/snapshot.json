@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-23T10:51:04.380899+00:00",
+  "generatedAt": "2026-12-23T10:59:08.574611+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "eb07b4164214e3248155b7c89c5bd68db5a072a4",
+  "sourceCommit": "5025f7045f80f6a0809a0f66e1a152606c65dcad",
   "progress": 100,
   "developmentProgress": 100,
   "manualAcceptanceProgress": 91.45,
@@ -165,7 +165,7 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 1,
+    "prOpen": 0,
     "issuesOpen": 5,
     "p0": 0,
     "p1": 4
@@ -175,10 +175,10 @@
       "number": 2253,
       "title": "docs(qa): collaudo upgrade nativo .81 e grant Stream su tst",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/2253",
-      "status": "open",
+      "status": "merged",
       "draft": false,
-      "updated": "2026-12-23T10:48:09Z",
-      "mergedAt": null,
+      "updated": "2026-12-23T10:58:48Z",
+      "mergedAt": "2026-12-23T10:58:45Z",
       "labels": [
         "documentation",
         "P1"
@@ -186,8 +186,8 @@
       "milestone": "1.0.0",
       "headSha": "01c78ea19b4f4ee68bd2baf2b87f4e489ca60462",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
+        "status": "completed",
+        "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51313330174"
       }
     },
@@ -1742,25 +1742,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "1bdcb5474b6b24145a233808be79d2bb248d6142",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2157,
-      "title": "Rende verificabili gli asset di rilascio scaricati",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2157",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-20T02:51:33Z",
-      "mergedAt": "2026-12-20T02:51:31Z",
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "e1668362d30d8c443d18ee2d05a17cfce18473a6",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -29323,13 +29304,52 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-23_PVD04_JINSTANT.md",
         "evidence_note": "AC-99/107: Joomla .81 reale, corso 6 V1 edizione 5, lezioni 10 YouTube/11 Vimeo, 34/34 grant/rinnovi/close nativi in due lotti, due iscritti autorizzati con sessioni distinte e scambio sessione close 404, con no-store, negazioni 403 consenso o revoca, 401 ospite, 404 Registered estraneo, 409 rinnovo non previsto, solo cinque chiavi pubbliche options, 0% e nessun completamento, sospensione e riattivazione; policy Blocked e SDK YouTube/Vimeo 0 ripristinati. Cumulativo HTML5 .81 reale e Stream vero tst (grant/renew/expiry/revoca già verificati); blob controller/provider/extension/store e metodi accesso/grant/renew identici tra build Stream e .81, CORE21 proxy reale no-store e assenza cross-user. Non è playback YouTube/Vimeo osservato, CMP effettiva, rotazione credenziale reale o audit di ogni log/hosting."
+      },
+      {
+        "id": "QA-20261223-TST-081-NATIVE-UPGRADE",
+        "requirement_ids": [
+          "CORE-22",
+          "REL-02",
+          "REL-03",
+          "SECDEV-08"
+        ],
+        "title": "Upgrade nativo .78→.81 sul clone tst",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-23",
+        "build": {
+          "version": "0.74.81-dev",
+          "pr": 2235,
+          "commit": "d35c60c44af275e11d01d3ecbfffa31fca547cc0",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51153438754/artifacts/17586659312"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-23_TST_NATIVE_UPGRADE_STREAM.md#upgrade-nativo-sul-sito-di-prova-ac-147693117",
+        "evidence_note": "Joomla 6.2.2 su hosting tst: ZIP esatto .81 SHA-256 c1e5c754…e9b9, installer HTTP200 messaggio successo, 13 estensioni alla .81; 9 corsi, 10 iscrizioni in 5 registri con progressi/timestamp, 8 righe attestati, 38 outbox e 7 opzioni identici. Non prova PDF byte-identici, feed staging ZIP o restore coordinato target."
+      },
+      {
+        "id": "QA-20261223-TST-081-STREAM-EDITORIAL-GRANT",
+        "requirement_ids": [
+          "VID-04"
+        ],
+        "title": "Anteprima Stream protetta .81 su tst",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-23",
+        "build": {
+          "version": "0.74.81-dev",
+          "pr": 2235,
+          "commit": "d35c60c44af275e11d01d3ecbfffa31fca547cc0",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51153438754/artifacts/17586659312"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-23_TST_NATIVE_UPGRADE_STREAM.md#anteprima-editoriale-stream-con-account-reale-ac-2829",
+        "evidence_note": "Grant editoriale reale 200 con 4 chiavi options pubbliche allowlisted, TTL residuo 898 s, download non autorizzato nel grant, no-store; coppia parent incoerente e lezione assente 404 no-store con codice/request ID. Timeout tunnel sul manifest diretto; nessuna prova di playback/download effettivo o log/risorse remote prima/dopo consenso."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.81-dev",
-    "createdAt": "2026-12-23T00:01:29Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51202100208/artifacts/17609530189"
+    "createdAt": "2026-12-23T10:58:07Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51313330174/artifacts/17655545430"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

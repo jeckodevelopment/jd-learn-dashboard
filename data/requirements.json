@@ -183,7 +183,7 @@
     "manual": "Parziale",
     "prs": "198;1124;1267;1288;2178;2184",
     "todo": "Nessuno nel perimetro software 1.0.0: 2 criteri implementati con evidenze. I due criteri non verificabili dipendono da scansioni su browser, provider e hosting configurati.",
-    "tests": "Restano download, assenza di segreti in Network/cache/log e comportamento delle risorse remote prima/dopo consenso e revoca sull’intera matrice di AC-28/29.",
+    "tests": "Grant Stream editoriale .81 reale su tst (200 no-store, options allowlist; due relazioni invalide 404). Restano download effettivo, assenza di segreti in Network/cache/log e comportamento delle risorse remote prima/dopo consenso e revoca sull’intera matrice AC-28/29.",
     "criteria": "Token Cloudflare.  Per i video riservati verificare sul server identità, livello di accesso corrente, disponibilità del corso e ulteriori vincoli didattici prima di rilasciare un token. Richiedere signed URLs sul contenuto, impostare durata limitata e rinnovo autorizzato, non abilitare il download salvo scelta esplicita. Nessuna chiave API o chiave di firma nel browser, nei contenuti o nei log. La restrizione di dominio è complementare, non sostituisce il controllo utente. Anche poster e altre risorse esterne devono rispettare la configurazione di riservatezza e consenso"
   },
   {
@@ -1041,7 +1041,7 @@
     "manual": "Parziale",
     "prs": "1;110;128;203;236;243;249;1340",
     "todo": "Nessuno nel perimetro software approvato 1.0.0.",
-    "tests": "AC-14/76: rilevamento, changelog e aggiornamento nativo verificati con un feed HTTPS locale, sia tra build di sviluppo sia verso la candidata 1.0.0 non pubblicata. Rifiuto del checksum errato verificato sulle build di sviluppo. Restano compatibilità, feed reale, browser e accettazione su hosting.",
+    "tests": "Upgrade nativo della .78 alla .81 riuscito sul target tst con corsi/iscrizioni/attestati/configurazioni invariati nel campione; restano feed HTTPS di staging con ZIP, backup/ripristino coordinato e gate stabile.",
     "criteria": "Installazione e aggiornamenti; Manifest, update server, gestione dipendenze e migrazioni supportate; messaggi post-installazione dove necessari; US-07: visualizzare il changelog della versione stabile proposta nella schermata nativa Aggiornamenti prima di installarla."
   },
   {
@@ -1932,7 +1932,7 @@
     "manual": "Parziale",
     "prs": "1363",
     "todo": "Nessuno per la raccolta software 1.0.0; accettazione finale separata.",
-    "tests": "Upgrade e ripristino coerente a freddo verificati su un campione locale con PDF protetto. Restano prove su hosting di destinazione e ulteriori riscontri di accessibilità, sicurezza e provider; nessuna decisione di rilascio derivata.",
+    "tests": "Upgrade nativo .78→.81 vero su tst, con 9 corsi, 10 iscrizioni campionate, 8 attestati, 38 outbox e 7 opzioni invariati. Restano ripristino coordinato sul target, accessibilità, sicurezza e provider; nessuna decisione di rilascio derivata.",
     "criteria": "Accettazione non funzionale.  Prove accessibilità automatiche e manuali, controllo ID unici, test sicurezza degli oggetti e dei ruoli, carico misto e picco, aggiornamento con dati esistenti e ripristino. Il report prestazionale contiene l'ambiente e i risultati reali, non solo il numero di utenti virtuali impostato. Testare i provider reali su browser supportati con contenuti autorizzati"
   },
   {
@@ -1943,7 +1943,7 @@
     "manual": "Parziale",
     "prs": "1364",
     "todo": "Nessuno nel software del perimetro approvato; nessun gate di approvazione rimosso.",
-    "tests": "AC-93: installazione e upgrade verificati in ambiente di prova tramite ZIP e tramite feed HTTPS locale; ripristino a freddo verificato localmente. Restano ambiente di destinazione, verifica completa delle guide e consegna stabile approvata.",
+    "tests": "Upgrade nativo .78→.81 riuscito su tst, con registri e configurazioni preservati. Restano upgrade da feed HTTPS di staging con ZIP, ripristino coordinato sull’hosting e consegna stabile approvata.",
     "criteria": "Documentazione del rilascio.  Consegnare ZIP installabile, checksum, changelog, guida amministrazione/autore/studente, guida personalizzazione, mappa permessi e istruzioni task/storage/provider. La documentazione è parte della verifica, non un'attività facoltativa successiva"
   },
   {
@@ -2262,7 +2262,7 @@
     "manual": "Parziale",
     "prs": "1;110;128;203;236;243;249;1345",
     "todo": "Nessuno nel perimetro software approvato. CI candidata obbligatoria; nessuna autorizzazione alla pubblicazione.",
-    "tests": "Installazione pulita e upgrade con registro/quiz/PDF/snapshot conservati, build riproducibile e controllo file ZIP. Restano recupero coerente DB/files/configurazione, feed HTTPS sul target e gate finale AC-117/IMP-10.",
+    "tests": "Upgrade nativo .78→.81 sul target tst con registri, attestati e opzioni invariati. Restano recupero coerente DB/files/configurazione, upgrade da feed HTTPS sul target e gate finale AC-117/IMP-10.",
     "criteria": "Rilascio e manutenzione.  Build riproducibile, pacchetto senza segreti/file dev, checksum, changelog e aggiornamenti Joomla su HTTPS. Collaudare installazione, aggiornamenti con dati/configurazioni esistenti e recupero; ripetere le verifiche pertinenti per modifiche sensibili. Nessuna checklist viene dichiarata superata prima dell'esecuzione"
   },
   {
