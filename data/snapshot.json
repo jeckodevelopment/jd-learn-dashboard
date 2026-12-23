@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-23T13:21:44.741882+00:00",
+  "generatedAt": "2026-12-23T13:44:30.178239+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "3993127ed80cb27063f81e2cd850d6896d1890c1",
+  "sourceCommit": "ecd818fb914a170075a5d4103e69d16a8d80d152",
   "progress": 100,
   "developmentProgress": 100,
   "manualAcceptanceProgress": 91.88,
   "manualAcceptance": {
     "requirements_with_recorded_result": 215,
     "requirements_not_run": 19,
-    "requirements_partial": 21,
-    "requirements_passed": 194,
+    "requirements_partial": 20,
+    "requirements_passed": 195,
     "requirements_failed": 0,
     "coverage_percent": 91.88,
-    "fully_accepted_percent": 82.91
+    "fully_accepted_percent": 83.33
   },
   "macroareas": [
     {
@@ -123,7 +123,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 94.74,
-      "manual_fully_accepted_percent": 86.84,
+      "manual_fully_accepted_percent": 89.47,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -171,6 +171,26 @@
     "p1": 3
   },
   "prs": [
+    {
+      "number": 2256,
+      "title": "docs(qa): accettazione completa JOO-01 su evidenza Joomla reale",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2256",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-23T13:44:04Z",
+      "mergedAt": "2026-12-23T13:44:02Z",
+      "labels": [
+        "documentation",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "c28fc686fa91fc0d077c3215d8d8aed07143156a",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51345244953"
+      }
+    },
     {
       "number": 2255,
       "title": "docs(qa): collaudo reale aggiornamento HTTPS .82 su tst",
@@ -405,9 +425,9 @@
       "milestone": "1.0.0",
       "headSha": "ec8f79b3a5562375ae8f9f8e0e3931b880f32c57",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51177124285"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1726,25 +1746,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "300ceb0a4b22771c331359a64d7e8764df163566",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2162,
-      "title": "Aula: riconciliare il completamento senza riemettere il POST",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2162",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-20T03:22:00Z",
-      "mergedAt": "2026-12-20T03:21:57Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "11577a4631c270a03a8ca283f3a959683367f032",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -29451,13 +29452,31 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-23_TST_082_HOSTED_UPDATE.md#ricollaudo-2168-mail-02--isc-01",
         "evidence_note": "Form nativo EN .82 e guide native installate IT/EN distinguono ammissione idonea (coda rispettando preferenze) e preassegnazione senza accesso (nessuna conferma). Nessun nuovo invio o iscrizione; 39 righe outbox invariate."
+      },
+      {
+        "id": "QA-20261223-JOO01-PACKAGE-NATIVE-FEED-FULL",
+        "requirement_ids": [
+          "JOO-01"
+        ],
+        "title": "Package Joomla e update nativo HTTPS su hosting con governance di distribuzione cumulativa",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-23",
+        "build": {
+          "version": "0.74.82-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51322880918/artifacts/17659535176",
+          "pr": 2254,
+          "commit": "788b5cf231d917bc54e8cd0d06d22d42fd5c9ea9"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-23_JOO01_HOSTED_PACKAGE_FULL.md",
+        "evidence_note": "Riconciliazione cumulativa 3/3: .82 installata e aggiornata su tst vero tramite feed HTTPS staging con changelog e 13/13 estensioni, registri invariati; SECDEV-02 nativo .75/.81 integrità core; JOO-03 backup/ripristino e disinstallazione conservativa, AC14/76 negativo checksum/ZIP assente/incompatibilità nella prova locale. FTPS temporaneo run 43131327572 superato e dry-run 43131931497 publish skipped; script FTPS invariati e gate release ancora protetti. Nessuna pubblicazione stabile, restore hosting tst o gate IMP-10; CORE-22/REL/SECDEV-08 non promossi."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.82-dev",
-    "createdAt": "2026-12-23T13:20:30Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51340691710/artifacts/17664484810"
+    "createdAt": "2026-12-23T13:42:08Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51345244953/artifacts/17668825903"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
