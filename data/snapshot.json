@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-23T13:44:30.178239+00:00",
+  "generatedAt": "2026-12-23T15:21:19.258101+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "ecd818fb914a170075a5d4103e69d16a8d80d152",
+  "sourceCommit": "2d785be776a6f61e6c574357c5b3e6c480ded1d7",
   "progress": 100,
   "developmentProgress": 100,
   "manualAcceptanceProgress": 91.88,
@@ -171,6 +171,26 @@
     "p1": 3
   },
   "prs": [
+    {
+      "number": 2257,
+      "title": "QA: collaudo trascrizioni video e versioni su tst .82",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2257",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-23T15:20:52Z",
+      "mergedAt": "2026-12-23T15:20:49Z",
+      "labels": [
+        "documentation",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "81c5e29fc31cb97f1a9f715e348935de8d32681a",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51365108911"
+      }
+    },
     {
       "number": 2256,
       "title": "docs(qa): accettazione completa JOO-01 su evidenza Joomla reale",
@@ -1726,26 +1746,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "6dbfc7459b22ffe73c8e2a81f2bb08a6cf8c8fab",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2154,
-      "title": "Allinea aiuti bilingui e guida docente ai comportamenti Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2154",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-20T03:31:18Z",
-      "mergedAt": "2026-12-20T03:31:16Z",
-      "labels": [
-        "documentation",
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "300ceb0a4b22771c331359a64d7e8764df163566",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -29470,13 +29470,31 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-23_JOO01_HOSTED_PACKAGE_FULL.md",
         "evidence_note": "Riconciliazione cumulativa 3/3: .82 installata e aggiornata su tst vero tramite feed HTTPS staging con changelog e 13/13 estensioni, registri invariati; SECDEV-02 nativo .75/.81 integrità core; JOO-03 backup/ripristino e disinstallazione conservativa, AC14/76 negativo checksum/ZIP assente/incompatibilità nella prova locale. FTPS temporaneo run 43131327572 superato e dry-run 43131931497 publish skipped; script FTPS invariati e gate release ancora protetti. Nessuna pubblicazione stabile, restore hosting tst o gate IMP-10; CORE-22/REL/SECDEV-08 non promossi."
+      },
+      {
+        "id": "QA-20261223-TST-082-VID02-TRANSCRIPTS",
+        "requirement_ids": [
+          "VID-02"
+        ],
+        "title": "Trascrizioni editoriali, pubblicazione protetta e copia della versione su Joomla hosted",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-23",
+        "build": {
+          "version": "0.74.82-dev",
+          "pr": 2254,
+          "commit": "788b5cf231d917bc54e8cd0d06d22d42fd5c9ea9",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51322880918/artifacts/17659535176"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-23_TST_082_VIDEO_TRANSCRIPTS.md",
+        "evidence_note": "Due trascrizioni native su V1 #14 del corso sintetico #10, successo Save & Close e rilettura; avviso trascrizione scompare ma resta avviso caption. Pubblicazione V1 con accesso Super Users e V2 #15 Draft: entrambe le trascrizioni e i riferimenti invariati. YouTube Play resta a 0:00, non è playback positivo. Nessuna accettazione integrale."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.82-dev",
-    "createdAt": "2026-12-23T13:42:08Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51345244953/artifacts/17668825903"
+    "createdAt": "2026-12-23T15:19:02Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51365108911/artifacts/17677486095"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
