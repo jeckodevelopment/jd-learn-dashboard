@@ -755,7 +755,7 @@
     "manual": "Parziale",
     "prs": "1;110;128;203;236;243;249;734;1286",
     "todo": "Nessuno nel perimetro approvato (3/3 criteri implemented).",
-    "tests": "AC-14/76: rilevamento/upgrade nativo, changelog e controllo checksum verificati su HTTPS locale per due build di sviluppo. Restano feed pubblico, configurazione FTPS/HTTPS reale, compatibilità e consegna stabile.",
+    "tests": "Feed HTTPS di staging con ZIP esatto .82, changelog prima dell'installazione e upgrade nativo su tst superati. Restano feed pubblico/FTPS, compatibilità, consegna stabile e gate di release.",
     "criteria": "Pacchetto installabile contenente componente principale, estensioni necessarie e moduli di visualizzazione opzionali. Usare utenti, ACL, editor, lingue, menu, routing e aggiornamenti Joomla; nessuna modifica al core. Nome tecnico e marchio da definire"
   },
   {
@@ -1041,7 +1041,7 @@
     "manual": "Parziale",
     "prs": "1;110;128;203;236;243;249;1340",
     "todo": "Nessuno nel perimetro software approvato 1.0.0.",
-    "tests": "Upgrade nativo della .78 alla .81 riuscito sul target tst con corsi/iscrizioni/attestati/configurazioni invariati nel campione; restano feed HTTPS di staging con ZIP, backup/ripristino coordinato e gate stabile.",
+    "tests": "Upgrade nativo .78→.81 e .81→.82 via feed HTTPS staging con changelog su tst, 13 estensioni e registri campionati invariati. Restano backup/ripristino coordinato sul target e gate stabile.",
     "criteria": "Installazione e aggiornamenti; Manifest, update server, gestione dipendenze e migrazioni supportate; messaggi post-installazione dove necessari; US-07: visualizzare il changelog della versione stabile proposta nella schermata nativa Aggiornamenti prima di installarla."
   },
   {
@@ -1932,7 +1932,7 @@
     "manual": "Parziale",
     "prs": "1363",
     "todo": "Nessuno per la raccolta software 1.0.0; accettazione finale separata.",
-    "tests": "Upgrade nativo .78→.81 vero su tst, con 9 corsi, 10 iscrizioni campionate, 8 attestati, 38 outbox e 7 opzioni invariati. Restano ripristino coordinato sul target, accessibilità, sicurezza e provider; nessuna decisione di rilascio derivata.",
+    "tests": "Upgrade nativo .78→.81 e .81→.82 da feed staging reale su tst, dati campionati preservati. Restano ripristino coordinato sul target, accessibilità, sicurezza e provider; gate finale non promosso.",
     "criteria": "Accettazione non funzionale.  Prove accessibilità automatiche e manuali, controllo ID unici, test sicurezza degli oggetti e dei ruoli, carico misto e picco, aggiornamento con dati esistenti e ripristino. Il report prestazionale contiene l'ambiente e i risultati reali, non solo il numero di utenti virtuali impostato. Testare i provider reali su browser supportati con contenuti autorizzati"
   },
   {
@@ -1943,7 +1943,7 @@
     "manual": "Parziale",
     "prs": "1364",
     "todo": "Nessuno nel software del perimetro approvato; nessun gate di approvazione rimosso.",
-    "tests": "Upgrade nativo .78→.81 riuscito su tst, con registri e configurazioni preservati. Restano upgrade da feed HTTPS di staging con ZIP, ripristino coordinato sull’hosting e consegna stabile approvata.",
+    "tests": "Upgrade nativo .81→.82 da feed HTTPS staging con ZIP e changelog su tst superato, dati preservati. Restano ripristino coordinato sull'hosting e consegna stabile approvata.",
     "criteria": "Documentazione del rilascio.  Consegnare ZIP installabile, checksum, changelog, guida amministrazione/autore/studente, guida personalizzazione, mappa permessi e istruzioni task/storage/provider. La documentazione è parte della verifica, non un'attività facoltativa successiva"
   },
   {
@@ -2262,7 +2262,7 @@
     "manual": "Parziale",
     "prs": "1;110;128;203;236;243;249;1345",
     "todo": "Nessuno nel perimetro software approvato. CI candidata obbligatoria; nessuna autorizzazione alla pubblicazione.",
-    "tests": "Upgrade nativo .78→.81 sul target tst con registri, attestati e opzioni invariati. Restano recupero coerente DB/files/configurazione, upgrade da feed HTTPS sul target e gate finale AC-117/IMP-10.",
+    "tests": "Upgrade nativo .81→.82 da feed HTTPS staging sul target tst, registri campionati invariati. Restano recupero coerente DB/files/configurazione e gate finale AC-117/IMP-10.",
     "criteria": "Rilascio e manutenzione.  Build riproducibile, pacchetto senza segreti/file dev, checksum, changelog e aggiornamenti Joomla su HTTPS. Collaudare installazione, aggiornamenti con dati/configurazioni esistenti e recupero; ripetere le verifiche pertinenti per modifiche sensibili. Nessuna checklist viene dichiarata superata prima dell'esecuzione"
   },
   {
