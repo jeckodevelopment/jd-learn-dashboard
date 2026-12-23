@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-23T16:40:08.637340+00:00",
+  "generatedAt": "2026-12-23T17:38:00.385266+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "6ad742998ad401699cbe7e6e50b8aaf4e97249a6",
+  "sourceCommit": "e792743f60279d9103daec1eb5e180a1622e26a3",
   "progress": 100,
   "developmentProgress": 100,
-  "manualAcceptanceProgress": 91.88,
+  "manualAcceptanceProgress": 92.31,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 215,
-    "requirements_not_run": 19,
+    "requirements_with_recorded_result": 216,
+    "requirements_not_run": 18,
     "requirements_partial": 19,
-    "requirements_passed": 196,
+    "requirements_passed": 197,
     "requirements_failed": 0,
-    "coverage_percent": 91.88,
-    "fully_accepted_percent": 83.76
+    "coverage_percent": 92.31,
+    "fully_accepted_percent": 84.19
   },
   "macroareas": [
     {
@@ -138,8 +138,8 @@
       "software_missing_criteria": 0,
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
-      "manual_acceptance_coverage_percent": 72.55,
-      "manual_fully_accepted_percent": 68.63,
+      "manual_acceptance_coverage_percent": 74.51,
+      "manual_fully_accepted_percent": 70.59,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -171,6 +171,26 @@
     "p1": 3
   },
   "prs": [
+    {
+      "number": 2260,
+      "title": "QA: accettazione completa SECDEV-05 su tst (.83)",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2260",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-23T17:37:39Z",
+      "mergedAt": "2026-12-23T17:37:36Z",
+      "labels": [
+        "documentation",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "e82ff19d5c076a0e90a9b92a24c0d5eb9870e98a",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51394562266"
+      }
+    },
     {
       "number": 2259,
       "title": "fix(stream): selezione esplicita dei driver HTTP compatibili",
@@ -387,9 +407,9 @@
       "milestone": "1.0.0",
       "headSha": "72e989a1ba9a0d69bc2d49997b70b0bcdd402004",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51191132247"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -407,9 +427,9 @@
       "milestone": "1.0.0",
       "headSha": "fe5a9c43ce482211e1314baf1b775f9e5afa32db",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51188616891"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1729,25 +1749,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "a2fac7e8e2d80409c2db10fd7dd3a272d06fe45d",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2161,
-      "title": "Correggi categoria corso, decisione obsoleta e gruppo risposte",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2161",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-20T04:00:24Z",
-      "mergedAt": "2026-12-20T04:00:22Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "ad82c66be3a6751ec447065144b66123ad368a29",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -29526,13 +29527,31 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-23_SECDEV08_TST_082_RECOVERY.md",
         "evidence_note": "5/5: ZIP .82 esatto e gate reproducibili, clean install locale reale 13/13, upgrade popolato .67→.82 con 22 iscrizioni, 21 progressi, 3 tentativi, 18 attestati, 6 PDF integri; guasti controllati e recupero coordinato stessa build, snapshot identici e 15 file privati byte-identici. Tst checksum errato rifiutato e retry corretto, registri invariati e Stream end 25s. Nessuna pubblicazione stabile, restore specifico hosting o GO SEC-P5/IMP-10."
+      },
+      {
+        "id": "QA-20261223-SECDEV05-TST-083-FULL",
+        "requirement_ids": [
+          "SECDEV-05"
+        ],
+        "title": "AC-114 collaudo file e chiamate esterne, Stream .83 su tst",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-23",
+        "build": {
+          "version": "0.74.83-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51377245297/artifacts/17681724065",
+          "pr": 2259,
+          "commit": "405b938555afa8c3aa24236e8e13334a33ab8fb9"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-23_SECDEV05_TST_083.md",
+        "evidence_note": "5/5 cumulativi AC-114: .83 su tst 13/13, Stream reale 25 s end, sorgente assente senza iframe/credito e ripresa 25 s, tre upload rifiutati e ZIP valido privato; bozza riportata a 3 lezioni e 0 materiali. Storage/accesso e limiti su Joomla reali già documentati; ClamAV reale e 214 verifiche per ciascuna matrice PHP 8.3 .83. Redirect/TLS controllati e logger Joomla realmente scritto con marker sintetico assente. Nessun audit indipendente o certificazione di ambienti terzi, SEC-P5 separato."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.83-dev",
-    "createdAt": "2026-12-23T16:17:16Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51377245297/artifacts/17681724065"
+    "createdAt": "2026-12-23T17:37:17Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51394562266/artifacts/17688019631"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
