@@ -1041,7 +1041,7 @@
     "manual": "Parziale",
     "prs": "1;110;128;203;236;243;249;1340",
     "todo": "Nessuno nel perimetro software approvato 1.0.0.",
-    "tests": "Upgrade nativo .78→.81 e .81→.82 via feed HTTPS staging con changelog su tst, 13 estensioni e registri campionati invariati. Restano backup/ripristino coordinato sul target e gate stabile.",
+    "tests": "Upgrade e rifiuto del digest errato su tst, retry .82 con registri invariati; restore coordinato stessa .82 su clone locale. Resta backup/ripristino specifico sul target di hosting e gate stabile.",
     "criteria": "Installazione e aggiornamenti; Manifest, update server, gestione dipendenze e migrazioni supportate; messaggi post-installazione dove necessari; US-07: visualizzare il changelog della versione stabile proposta nella schermata nativa Aggiornamenti prima di installarla."
   },
   {
@@ -2259,10 +2259,10 @@
     "area": "SECDEV",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "1;110;128;203;236;243;249;1345",
     "todo": "Nessuno nel perimetro software approvato. CI candidata obbligatoria; nessuna autorizzazione alla pubblicazione.",
-    "tests": "Upgrade nativo .81→.82 da feed HTTPS staging sul target tst, registri campionati invariati. Restano recupero coerente DB/files/configurazione e gate finale AC-117/IMP-10.",
+    "tests": "Nessuna per AC-117/SECDEV-08 nel perimetro di manutenzione, installazione nativa, staging HTTPS con errore e recupero coordinato stessa .82 su clone isolato. Restore specifico del provider e gate CORE-22/REL/SEC-P5/IMP-10 restano separati.",
     "criteria": "Rilascio e manutenzione.  Build riproducibile, pacchetto senza segreti/file dev, checksum, changelog e aggiornamenti Joomla su HTTPS. Collaudare installazione, aggiornamenti con dati/configurazioni esistenti e recupero; ripetere le verifiche pertinenti per modifiche sensibili. Nessuna checklist viene dichiarata superata prima dell'esecuzione"
   },
   {

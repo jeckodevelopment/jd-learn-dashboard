@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-23T15:21:19.258101+00:00",
+  "generatedAt": "2026-12-23T16:03:39.054109+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "2d785be776a6f61e6c574357c5b3e6c480ded1d7",
+  "sourceCommit": "9cfa20653a59fa1b03baa308ed29086569b441b1",
   "progress": 100,
   "developmentProgress": 100,
   "manualAcceptanceProgress": 91.88,
   "manualAcceptance": {
     "requirements_with_recorded_result": 215,
     "requirements_not_run": 19,
-    "requirements_partial": 20,
-    "requirements_passed": 195,
+    "requirements_partial": 19,
+    "requirements_passed": 196,
     "requirements_failed": 0,
     "coverage_percent": 91.88,
-    "fully_accepted_percent": 83.33
+    "fully_accepted_percent": 83.76
   },
   "macroareas": [
     {
@@ -139,7 +139,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 72.55,
-      "manual_fully_accepted_percent": 66.67,
+      "manual_fully_accepted_percent": 68.63,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -165,12 +165,52 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 0,
+    "prOpen": 1,
     "issuesOpen": 4,
     "p0": 0,
     "p1": 3
   },
   "prs": [
+    {
+      "number": 2259,
+      "title": "fix(stream): selezione esplicita dei driver HTTP compatibili",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2259",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-23T16:03:33Z",
+      "mergedAt": null,
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "943da2b8562c3c444e860d892c636aa27410a8f3",
+      "ci": {
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "number": 2258,
+      "title": "QA: accettazione SECDEV-08 — aggiornamento, errore e recupero .82",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2258",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-23T16:03:16Z",
+      "mergedAt": "2026-12-23T16:03:12Z",
+      "labels": [
+        "documentation",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "7bad77ce97b93213a0aab0ac39ded94aac220911",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51374466350"
+      }
+    },
     {
       "number": 2257,
       "title": "QA: collaudo trascrizioni video e versioni su tst .82",
@@ -425,9 +465,9 @@
       "milestone": "1.0.0",
       "headSha": "5a12fc5c04102e54b556caf67f751f1e7e1b0453",
       "ci": {
-        "status": "completed",
-        "conclusion": "cancelled",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51186638223"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1727,25 +1767,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "0f9cb7725b9b6553109c151e57ba4b5f42619292",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2155,
-      "title": "Correggi durata manuale e confronto delle alternative video",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2155",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-20T03:40:55Z",
-      "mergedAt": "2026-12-20T03:40:53Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "6dbfc7459b22ffe73c8e2a81f2bb08a6cf8c8fab",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -29488,13 +29509,49 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-23_TST_082_VIDEO_TRANSCRIPTS.md",
         "evidence_note": "Due trascrizioni native su V1 #14 del corso sintetico #10, successo Save & Close e rilettura; avviso trascrizione scompare ma resta avviso caption. Pubblicazione V1 con accesso Super Users e V2 #15 Draft: entrambe le trascrizioni e i riferimenti invariati. YouTube Play resta a 0:00, non è playback positivo. Nessuna accettazione integrale."
+      },
+      {
+        "id": "QA-20261223-TST-082-CHECKSUM-FAIL-RETRY",
+        "requirement_ids": [
+          "CORE-22"
+        ],
+        "title": "Checksum errato e ripresa nativa dell’upgrade HTTPS su hosting tst",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-23",
+        "build": {
+          "version": "0.74.82-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51322880918/artifacts/17659535176",
+          "pr": 2254,
+          "commit": "788b5cf231d917bc54e8cd0d06d22d42fd5c9ea9"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-23_SECDEV08_TST_082_RECOVERY.md#1-aggiornamento-reale-su-tst-con-errore-intenzionale-e-retry",
+        "evidence_note": "Rilevata solo .82 compatibile sopra .81; SHA256 errato rifiutato, 13 extension e registri invariati; SHA256 corretto installa .82, feed e Media ripristinati. CORE-22 resta Parziale per restore specifico dell’hosting e gate stabile."
+      },
+      {
+        "id": "QA-20261223-SECDEV08-TST-082-RECOVERY-FULL",
+        "requirement_ids": [
+          "SECDEV-08"
+        ],
+        "title": "AC-117 installazione, upgrade hosted, errore parziale e recovery coordinato della candidata",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-23",
+        "build": {
+          "version": "0.74.82-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51322880918/artifacts/17659535176",
+          "pr": 2254,
+          "commit": "788b5cf231d917bc54e8cd0d06d22d42fd5c9ea9"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-23_SECDEV08_TST_082_RECOVERY.md",
+        "evidence_note": "5/5: ZIP .82 esatto e gate reproducibili, clean install locale reale 13/13, upgrade popolato .67→.82 con 22 iscrizioni, 21 progressi, 3 tentativi, 18 attestati, 6 PDF integri; guasti controllati e recupero coordinato stessa build, snapshot identici e 15 file privati byte-identici. Tst checksum errato rifiutato e retry corretto, registri invariati e Stream end 25s. Nessuna pubblicazione stabile, restore specifico hosting o GO SEC-P5/IMP-10."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.82-dev",
-    "createdAt": "2026-12-23T15:19:02Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51365108911/artifacts/17677486095"
+    "createdAt": "2026-12-23T16:01:33Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51374466350/artifacts/17681765008"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
