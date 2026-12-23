@@ -1995,10 +1995,10 @@
     "area": "PVD",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Superata",
     "prs": "1;198;1336;1759",
     "todo": "Nessuno nel perimetro software 1.0.0.",
-    "tests": "AC-99/107: verificare revoca accesso e consenso, header no-store attraverso proxy/CDN, grant e rinnovo con tutti i provider reali.",
+    "tests": "Nessuna per PVD-04 nel perimetro 1.0.0 del confine autorizzativo/credenziali e no-store. Riscontri .81 YouTube/Vimeo/HTML5, Stream reale precedente e codice grant/renew invariato, proxy reale cumulativo. VID-04, SECDEV-06, PRI-03, PVD-03 e gate privacy/sicurezza indipendenti restano separati.",
     "criteria": "Autorizzazione e segreti.  AccessPolicyService verifica l'accesso prima del plugin. Il provider non assegna livelli, voti o attestati. Parametri API server separati dai token playback temporanei restituibili al browser; cache personale/no-store e nessuna chiave privata nei payload"
   },
   {

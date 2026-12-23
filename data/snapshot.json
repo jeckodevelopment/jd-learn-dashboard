@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-22T23:47:44.490652+00:00",
+  "generatedAt": "2026-12-23T00:02:27.403664+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "e7eef15bdc58a5706e5c03df4f7cce908def94a2",
+  "sourceCommit": "eb07b4164214e3248155b7c89c5bd68db5a072a4",
   "progress": 100,
   "developmentProgress": 100,
-  "manualAcceptanceProgress": 91.03,
+  "manualAcceptanceProgress": 91.45,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 213,
-    "requirements_not_run": 21,
+    "requirements_with_recorded_result": 214,
+    "requirements_not_run": 20,
     "requirements_partial": 20,
-    "requirements_passed": 193,
+    "requirements_passed": 194,
     "requirements_failed": 0,
-    "coverage_percent": 91.03,
-    "fully_accepted_percent": 82.48
+    "coverage_percent": 91.45,
+    "fully_accepted_percent": 82.91
   },
   "macroareas": [
     {
@@ -74,8 +74,8 @@
       "software_missing_criteria": 0,
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 9,
-      "manual_acceptance_coverage_percent": 77.78,
-      "manual_fully_accepted_percent": 50,
+      "manual_acceptance_coverage_percent": 83.33,
+      "manual_fully_accepted_percent": 55.56,
       "missing_criteria": 0,
       "unverifiable_criteria": 9,
       "unassessed_criteria": 0
@@ -171,6 +171,26 @@
     "p1": 5
   },
   "prs": [
+    {
+      "number": 2252,
+      "title": "Collaudo Joomla reale: accettazione PVD-04",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2252",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-23T00:02:06Z",
+      "mergedAt": "2026-12-23T00:02:04Z",
+      "labels": [
+        "documentation",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "33fb1601587627a1a03825b1e4d31c5548dc4827",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51202100208"
+      }
+    },
     {
       "number": 2251,
       "title": "Collaudo Joomla reale: accettazioni HTTP-06 e SECDEV-02",
@@ -1721,25 +1741,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "e1668362d30d8c443d18ee2d05a17cfce18473a6",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2160,
-      "title": "Mostra MP3 e OGG nel selettore dei materiali Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2160",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-20T02:42:37Z",
-      "mergedAt": "2026-12-20T02:42:35Z",
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "51f7fee99b2c22f49d81adc4b563e4c246d54196",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -29296,13 +29297,31 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-23_SECDEV02_JINSTANT.md",
         "evidence_note": "AC-111: clone Joomla 6.2.2/PHP8.5.14/MariaDB11.4.12 nginx con compat6 disabilitato; due installazioni della .81 esatta dal form nativo. 13 righe estensione con stato/versione/package invariati (solo ID interno libreria 265→266 per reinstallazione nativa), 12 risorse core HTTP hash identici, 4 registri, 7 opzioni e 12 righe outbox invariati; PDF/MP4 byte identici, 0%/50%, scaduto 403, quiz 2 rev3 e unico Submitted 1/1. Cumulativo con .75 su Joomla isolata e 6714 hash file core invariati e .81 source boundary/API/PSR-12; non certifica l'intero filesystem dell'hosting o gate CORE-22/IMP-10/SECDEV07."
+      },
+      {
+        "id": "QA-20261223-PVD04-JINSTANT-AUTH-GRANTS-FULL",
+        "requirement_ids": [
+          "PVD-04"
+        ],
+        "title": "PVD-04: autorizzazione, grant e confine delle credenziali",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-23",
+        "build": {
+          "version": "0.74.81-dev",
+          "pr": 2235,
+          "commit": "d35c60c44af275e11d01d3ecbfffa31fca547cc0",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51153438754/artifacts/17586659312"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-23_PVD04_JINSTANT.md",
+        "evidence_note": "AC-99/107: Joomla .81 reale, corso 6 V1 edizione 5, lezioni 10 YouTube/11 Vimeo, 34/34 grant/rinnovi/close nativi in due lotti, due iscritti autorizzati con sessioni distinte e scambio sessione close 404, con no-store, negazioni 403 consenso o revoca, 401 ospite, 404 Registered estraneo, 409 rinnovo non previsto, solo cinque chiavi pubbliche options, 0% e nessun completamento, sospensione e riattivazione; policy Blocked e SDK YouTube/Vimeo 0 ripristinati. Cumulativo HTML5 .81 reale e Stream vero tst (grant/renew/expiry/revoca già verificati); blob controller/provider/extension/store e metodi accesso/grant/renew identici tra build Stream e .81, CORE21 proxy reale no-store e assenza cross-user. Non è playback YouTube/Vimeo osservato, CMP effettiva, rotazione credenziale reale o audit di ogni log/hosting."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.81-dev",
-    "createdAt": "2026-12-22T23:46:53Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51199639531/artifacts/17606563891"
+    "createdAt": "2026-12-23T00:01:29Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51202100208/artifacts/17609530189"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
