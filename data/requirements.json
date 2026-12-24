@@ -158,10 +158,10 @@
     "area": "VID",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "138;198;456;460;537;1287;1474;1843;2176;2216;2223",
     "todo": "Nessuno nel perimetro software 1.0.0; vedere evidenze e verifiche residue, non equivale a collaudo.",
-    "tests": "Metadati Stream 25 s e sorgente invalida distinta, YouTube 4 s rilevati ma non riprodotti; anteprima Vimeo reale, HTML5 disponibile; restano esiti playback e contesti/browser completi.",
+    "tests": "Nessuna per i quattro criteri editor/diagnosi/anteprima; capacità opzionali, matrice incrociata di tutti i browser e altri perimetri distinti.",
     "criteria": "Editor.  Campi: provider, URL/ID video, titolo, poster locale, trascrizione, eventuali sottotitoli, regola e soglia di completamento. Anteprima e verifica della configurazione; durata letta dal player o dalle API quando disponibile, altrimenti inserita come valore dichiarato. Niente credenziali per singola lezione o codice embed arbitrario come modalità normale. L'importazione automatica di metadati è limitata agli endpoint ufficiali e non deve trasformarsi in un recupero server di URL arbitrari"
   },
   {
@@ -1984,10 +1984,10 @@
     "area": "PVD",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "1;198;1335;2266",
     "todo": "Nessuno nel perimetro software 1.0.0.",
-    "tests": "Player Stream positivo, Vimeo/YouTube caricati dopo consenso; tutti rimossi alla revoca. Restano playback YouTube, progressi discente e matrice completa provider/browser. Stream reale .85 Safari: progresso, ripresa e completamento persistenti. Restano playback YouTube e matrice discente/provider/browser completa.",
+    "tests": "Nessuna per i sei criteri del player comune; capacità opzionali, ciascuna combinazione provider/browser, consenso/log estesi e benchmark restano separati.",
     "criteria": "Player uniforme.  Eventi player normalizzati e distruzione ordinata al cambio lezione/consenso. Il nucleo mantiene le regole di copertura, salvataggio e completamento. L'adapter dichiara le capacita effettive della sorgente; una regola non supportata non puo essere pubblicata. Nessuna chiamata remota a ogni evento di progresso"
   },
   {

@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-24T19:50:12.266561+00:00",
+  "generatedAt": "2026-12-24T21:09:52.107238+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "e5d021a7460c43753cc72318d2e994bf39782bc5",
+  "sourceCommit": "f803b8a6ab5c14cbd4af2b9e20164ea3d34aa967",
   "progress": 100,
   "developmentProgress": 100,
   "manualAcceptanceProgress": 93.59,
   "manualAcceptance": {
     "requirements_with_recorded_result": 219,
     "requirements_not_run": 15,
-    "requirements_partial": 17,
-    "requirements_passed": 202,
+    "requirements_partial": 15,
+    "requirements_passed": 204,
     "requirements_failed": 0,
     "coverage_percent": 93.59,
-    "fully_accepted_percent": 86.32
+    "fully_accepted_percent": 87.18
   },
   "macroareas": [
     {
@@ -75,7 +75,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 9,
       "manual_acceptance_coverage_percent": 83.33,
-      "manual_fully_accepted_percent": 61.11,
+      "manual_fully_accepted_percent": 72.22,
       "missing_criteria": 0,
       "unverifiable_criteria": 9,
       "unassessed_criteria": 0
@@ -171,6 +171,26 @@
     "p1": 3
   },
   "prs": [
+    {
+      "number": 2270,
+      "title": "docs(qa): accettazioni VID-02 e PVD-03 sui quattro provider reali",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2270",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-24T21:09:31Z",
+      "mergedAt": "2026-12-24T21:09:29Z",
+      "labels": [
+        "documentation",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "e287527f9c3b018992ff73442e0e1b3031428c22",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51666027471"
+      }
+    },
     {
       "number": 2269,
       "title": "docs(qa): accettazione EDGE-12 poster privato e signed URLs reali",
@@ -346,9 +366,9 @@
       "milestone": "1.0.0",
       "headSha": "405b938555afa8c3aa24236e8e13334a33ab8fb9",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51377245297"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1729,26 +1749,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "e8cb67e18c4a0866160a3bc81cb1ffe57d42f30d",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2172,
-      "title": "docs(qa): accetta PRI-02 su Joomla Privacy",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2172",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-20T18:19:45Z",
-      "mergedAt": "2026-12-20T18:19:44Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "f5e95d72c17835c166e760236ea79bcd80ca3009",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -29833,13 +29833,49 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-24_EDGE12_REAL_POSTER_AND_SIGNED_URLS.md",
         "evidence_note": "Prove reali del titolare su tst .85: poster PNG privato lezione #22 corso #10/V15, durante caricamento aula poi sostituito dal player; 200 image/png private,no-store,no-transform da discente, 401 senza credenziali/no-store. Copia video sintetico Cloudflare: con origine tst e signed URLs off metadati 5xx, con solo signed URLs on funzionano e anteprima riproduce; off di nuovo non avvia il player, protezione ripristinata confermata. Cumulativo con grant/TTL 898 s, rinnovo 60 s, expiry verificata 200 a -7/401 a +3 e residuo nominale 77 s dopo revoca/rinnovo 403; rewatch breve dopo revoca .85 e 403 al refresh, storico invariato; download 403. Deadline e codici distinti origin/privacy in prove native Joomla con trasporto controllato e suite esistente, non scadenza didattica live misurata o testo UI differenziato per ogni errore. Nove criteri EDGE-12 nel perimetro del componente; audit cache/log/CMP e altri provider distinti."
+      },
+      {
+        "id": "QA-20261224-VID02-REAL-PROVIDERS-FULL",
+        "requirement_ids": [
+          "VID-02"
+        ],
+        "title": "VID-02: editor e anteprima quattro provider con video reali",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-24",
+        "build": {
+          "version": "0.74.85-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51631404084/artifacts/17786009837",
+          "pr": 2266,
+          "commit": "c357e63bd562767235c9d4766a0fa73fe15e10df"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-24_VID02_PVD03_REAL_PROVIDERS.md",
+        "evidence_note": "Titolare su Safari macOS, Joomla .85 su tst: 21:50 conferma YouTube reale da QA Player nel corso #10; Vimeo demo 76979871 non disponibile nell'aula, riproduce direttamente nel suo browser (causa non determinata); nella nuova bozza sostituito soltanto il riferimento con video Vimeo di prova autorizzato del titolare, anteprima/metadati funzionanti confermati 21:55. YouTube come QA Player nella versione pubblicata: pausa/refresh/ripresa dalla posizione confermata (esito positivo 21:57, secondi esatti non misurati). Non registrati riferimenti privati o token. Cumulativo con editor/trascrizioni/versioning .82, poster reale .85, Vimeo reale .69 discente, HTML5 .85, Stream .85, CMP reale e no progress/remoto per batch in Joomla controllata; nessuna attestazione di ogni fonte, browser, capacità opzionale o benchmark."
+      },
+      {
+        "id": "QA-20261224-PVD03-REAL-PLAYER-FULL",
+        "requirement_ids": [
+          "PVD-03"
+        ],
+        "title": "PVD-03: player comune, ripresa YouTube e Vimeo reale cumulativi",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-24",
+        "build": {
+          "version": "0.74.85-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51631404084/artifacts/17786009837",
+          "pr": 2266,
+          "commit": "c357e63bd562767235c9d4766a0fa73fe15e10df"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-24_VID02_PVD03_REAL_PROVIDERS.md",
+        "evidence_note": "Titolare su Safari macOS, Joomla .85 su tst: 21:50 conferma YouTube reale da QA Player nel corso #10; Vimeo demo 76979871 non disponibile nell'aula, riproduce direttamente nel suo browser (causa non determinata); nella nuova bozza sostituito soltanto il riferimento con video Vimeo di prova autorizzato del titolare, anteprima/metadati funzionanti confermati 21:55. YouTube come QA Player nella versione pubblicata: pausa/refresh/ripresa dalla posizione confermata (esito positivo 21:57, secondi esatti non misurati). Non registrati riferimenti privati o token. Cumulativo con editor/trascrizioni/versioning .82, poster reale .85, Vimeo reale .69 discente, HTML5 .85, Stream .85, CMP reale e no progress/remoto per batch in Joomla controllata; nessuna attestazione di ogni fonte, browser, capacità opzionale o benchmark."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.85-dev",
-    "createdAt": "2026-12-24T19:47:19Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51654569379/artifacts/17795469382"
+    "createdAt": "2026-12-24T21:06:57Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51666027471/artifacts/17801735388"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
