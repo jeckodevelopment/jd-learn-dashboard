@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-24T18:11:27.703011+00:00",
+  "generatedAt": "2026-12-24T19:17:59.244893+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "93c4c23a85adef011c2ce25ecec0f2c73c880a91",
+  "sourceCommit": "6ef98cd08a5cd0a8b3652713594c0ae5bf1696f7",
   "progress": 100,
   "developmentProgress": 100,
   "manualAcceptanceProgress": 93.59,
   "manualAcceptance": {
     "requirements_with_recorded_result": 219,
     "requirements_not_run": 15,
-    "requirements_partial": 19,
-    "requirements_passed": 200,
+    "requirements_partial": 18,
+    "requirements_passed": 201,
     "requirements_failed": 0,
     "coverage_percent": 93.59,
-    "fully_accepted_percent": 85.47
+    "fully_accepted_percent": 85.9
   },
   "macroareas": [
     {
@@ -75,7 +75,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 9,
       "manual_acceptance_coverage_percent": 83.33,
-      "manual_fully_accepted_percent": 55.56,
+      "manual_fully_accepted_percent": 61.11,
       "missing_criteria": 0,
       "unverifiable_criteria": 9,
       "unassessed_criteria": 0
@@ -171,6 +171,26 @@
     "p1": 3
   },
   "prs": [
+    {
+      "number": 2268,
+      "title": "docs(qa): accettazione VID-03 tracking HTML5 e browser reali",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2268",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-24T19:17:42Z",
+      "mergedAt": "2026-12-24T19:17:39Z",
+      "labels": [
+        "documentation",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "5992133e36929ad0e46467d3214522259bbbc1ee",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51649922476"
+      }
+    },
     {
       "number": 2267,
       "title": "docs(qa): accettazioni JOO-02/UI-27/DOC-06 e ricollaudi Stream Safari .85",
@@ -326,9 +346,9 @@
       "milestone": "1.0.0",
       "headSha": "7bad77ce97b93213a0aab0ac39ded94aac220911",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51374466350"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1729,26 +1749,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "76a9315455375a19e0c774b375ca8f2f4f8f2e6f",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2170,
-      "title": "docs(qa): accettazione Joomla STU-03 su macOS, iOS e Android",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2170",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-20T17:00:08Z",
-      "mergedAt": "2026-12-20T17:00:05Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "78d885f51df4c61a9fa446912f9a3df771062c00",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -29797,13 +29797,31 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-24_DOC06_VOICEOVER.md",
         "evidence_note": "Verifica fisica a cura del titolare il 24/12/2026: Safari/macOS, VoiceOver e zoom in backend sul corso #7, editor lezione video in bozza e opzioni globali; risposta «fatto, funziona». Cumulativa con prove native IT/EN dal 13 al 19 dicembre sui campi non ovvi, unità/limiti/zero, campi dinamici e ripetibili, anteprime senza mutazioni, correzioni ricollaudate #2154. Coperti i tre criteri DOC-06; non prova universale di tutti i campi, ruoli e viewport backend né conformità WCAG."
+      },
+      {
+        "id": "QA-20261224-VID03-CUMULATIVE-FULL",
+        "requirement_ids": [
+          "VID-03"
+        ],
+        "title": "VID-03: tracking comune, ripresa HTML5 reale e matrix browser cumulativa",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-24",
+        "build": {
+          "version": "0.74.85-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51631404084/artifacts/17786009837",
+          "pr": 2266,
+          "commit": "c357e63bd562767235c9d4766a0fa73fe15e10df"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-24_VID03_HTML5_TRACKING_FULL.md",
+        "evidence_note": "Titolare su Safari macOS, Joomla 6.2.2/.85 tst, discente sintetico QA Player, corso HTML5 #6: chiusa scheda durante playback a 19 s, ripresa 12 s; pausa 21 s/refresh ripresa 21 s; seek diretto a fine senza Completed, poi visione 21 s→fine e lezione Completed. Prove cumulative Stream reale .85 (ripresa/ended), Vimeo reale .69 con seek senza credito, Safari Mac/iPhone e Chrome Android .69 ripresa su stesso account e retry di rete (STU-03). Coperti watched_intervals/resume/no_end_only/browser_matrix; non attesta ogni provider o ogni combinazione; YouTube non riprodotto, PVD-03 e gli altri perimetri restano distinti."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.85-dev",
-    "createdAt": "2026-12-24T18:09:52Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51639450648/artifacts/17789977358"
+    "createdAt": "2026-12-24T19:15:06Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51649922476/artifacts/17792924850"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

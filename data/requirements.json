@@ -169,10 +169,10 @@
     "area": "VID",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "198;278;533;535;570;572;1287;1381;2266",
     "todo": "Nessuno nel perimetro software 1.0.0; vedere evidenze e verifiche residue, non equivale a collaudo.",
-    "tests": "Su Joomla con provider sintetico HTML5 riproduzione, pausa, ripresa dopo reload, velocità, salto e copertura parziale verificati. Restano chiusura improvvisa e browser mobili, provider distribuiti e matrice AC-27/44/91. Vimeo 5 s su Chrome completa e conserva il progresso dopo caricamento. Restano chiusura improvvisa, browser mobili e matrice provider. Su .85 Stream reale Safari/macOS, ripresa 10/15 s dopo pausa e refresh, fine e stato Completed persistenti, #2265 chiusa. Restano chiusura improvvisa, browser mobili e matrice provider AC-27/44/91.",
+    "tests": "Nessuna per i quattro criteri del tracking comune VID-03; YouTube non riprodotto e matrice completa provider, velocità/lingua, benchmark e privacy restano distinti in VID-01/02/04/06, PVD-03, STU-05, PERF-05 e PBASE-04.",
     "criteria": "Tracking.  Gestire play, pausa, fine, ricerca di posizione, durata, errori e intervalli riprodotti. Salvare posizione e progresso periodicamente e nei punti di pausa/uscita per quanto consentito dal browser; un ultimo evento di chiusura può andare perso. La ripresa usa l'ultimo salvataggio confermato. Nessuna lezione viene completata solo perché il player segnala “fine”. Rientrano nei test iOS Safari, Android Chrome e browser desktop della matrice concordata"
   },
   {
