@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-24T22:13:16.152256+00:00",
+  "generatedAt": "2026-12-24T22:31:49.597311+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "470c6fabadf8cfe6e0d46a44a1056af53203df3b",
+  "sourceCommit": "83a6d1e9d7ff475c35d54603052029a1bb6f7fa5",
   "progress": 100,
   "developmentProgress": 100,
   "manualAcceptanceProgress": 94.87,
   "manualAcceptance": {
     "requirements_with_recorded_result": 222,
     "requirements_not_run": 12,
-    "requirements_partial": 12,
-    "requirements_passed": 210,
+    "requirements_partial": 10,
+    "requirements_passed": 212,
     "requirements_failed": 0,
     "coverage_percent": 94.87,
-    "fully_accepted_percent": 89.74
+    "fully_accepted_percent": 90.6
   },
   "macroareas": [
     {
@@ -139,7 +139,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 82.35,
-      "manual_fully_accepted_percent": 74.51,
+      "manual_fully_accepted_percent": 78.43,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 4,
+    "issuesOpen": 5,
     "p0": 0,
-    "p1": 3
+    "p1": 4
   },
   "prs": [
+    {
+      "number": 2274,
+      "title": "docs(qa): accettazioni PRI-03 e SEC-P4 su traffico e storage reali",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2274",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-24T22:31:29Z",
+      "mergedAt": "2026-12-24T22:31:27Z",
+      "labels": [
+        "documentation",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "0881050c78c588edd35e6bf8f35bffe09a4a9154",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51677263007"
+      }
+    },
     {
       "number": 2273,
       "title": "docs(qa): accettazione PRO-06 con dispositivi fisici e attestato unico",
@@ -366,9 +386,9 @@
       "milestone": "1.0.0",
       "headSha": "4bb2e77a0d1d4fd3d8e90cf9fcbb134015267897",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51558403604"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1734,29 +1754,21 @@
         "conclusion": null,
         "url": null
       }
-    },
+    }
+  ],
+  "issues": [
     {
-      "number": 2178,
-      "title": "fix: configura Cloudflare Stream su hosting Joomla condiviso",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2178",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-20T20:14:36Z",
-      "mergedAt": "2026-12-20T20:14:34Z",
+      "number": 2275,
+      "title": "Anteprima HTML5 senza file: messaggio di accesso revocato anziché sorgente mancante",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2275",
+      "priority": "P1",
       "labels": [
         "bug",
         "P1"
       ],
-      "milestone": "1.0.0",
-      "headSha": "9774a893a752cb117f1a76bb243fd4d32bb82dcd",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    }
-  ],
-  "issues": [
+      "updated": "2026-12-24T22:26:24Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1575,
       "title": "Collaudo 1.0.0: verificare feed e changelog nel gestore aggiornamenti Joomla",
@@ -29977,13 +29989,49 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-24_PRO06_PHYSICAL_DEVICES.md",
         "evidence_note": "Tst .85, stesso discente QA Player, corso #10 YouTube, Safari Mac e iPhone fisici: 22:35:08 entrambe sessioni inizialmente non completate; 22:36:17 il dispositivo già aperto parte dal punto precedente; 22:36:42 ricarica Mac inizialmente riferita alla posizione iPhone (nessuna traccia server o tempi precisi, non prova una regressione confermata). Dopo richiesta di ricontrollo il titolare riferisce 22:53:13 «tutto corretto, a posto». Richiesta prova completamento dai due dispositivi, corso 100%, unico attestato My Certificates con stesso seriale; conferma complessiva 22:56:10, non raccolti seriale/dati privati o sottosecondi. Cumulativo con prove precedenti su Joomla realmente installata: HTML5 concorrente .71, ACK resume_conflict=true con resume_ms 16025 invariato e copertura unita 24030 ms; .78 #2223 95/95 prove native con conflitto reale MariaDB ER_CHECKREAD, 3/3 primi salvataggi browser concorrenti e un solo attestato/riga course.completed per caso; Vimeo reale intervalli sovrapposti/disgiunti, quiz e testo a due schede, retry rete su dispositivi fisici STU-03. La conferma UI non sostituisce un trace server su Safari; nessuna misurazione di carico o matrice cartesiana su tutti i provider/browser."
+      },
+      {
+        "id": "QA-20261224-PRI03-REAL-CONSENT-NETWORK-FULL",
+        "requirement_ids": [
+          "PRI-03"
+        ],
+        "title": "PRI-03: Consenso, traffico reale e poster locale",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-24",
+        "build": {
+          "version": "0.74.85-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51631404084/artifacts/17786009837",
+          "pr": 2266,
+          "commit": "c357e63bd562767235c9d4766a0fa73fe15e10df"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-24_PRIVACY_REAL_NETWORK_STORAGE.md",
+        "evidence_note": "Tst .85, Safari Mac/QA Player e anteprima Vimeo: policy Site consent integration senza CMP attiva, Stream e YouTube aula e Vimeo anteprima dopo reload mostrano solo risorse same-origin tst e zero iframe esterni, HTML5 locale continua a funzionare; iPhone blocco confermato. Ripristinata Show player when the lesson opens; Resource Timing top-level: Stream dominio customer + embed.cloudflarestream.com, Vimeo player.vimeo.com, YouTube youtube-nocookie.com + youtube.com, oltre tst, nessun altro dominio osservato. Quattro localStorage same-origin invariati, solo jdlearn.video.language.v1 e .speed.v1 del componente, due chiavi TinyMCE; sessionStorage/IndexedDB/Cache Storage vuoti nel campione Vimeo e home. document.cookie zero, Inspector mostra cookie del dominio Joomla per Stream/YouTube, per Vimeo anche __cf_bm, __cf_ob, cf_clearance secondo titolare; nessun valore, durata/attributi effettivi non acquisiti, non si dimostra se preesistenti. Header CSP non presente sulla risposta tst riletta; configurazione hosting distinta. Cumulativo con Klaro reale .83 rifiuto/selezione/revoca separata per tre provider e HTML5 indipendente, poster privato .85, no-store, contratto/inventario e guide IT/EN. Non è HAR integrale dei frame o audit universale dei cookie/provider, né approvazione legale della policy; non attribuisce a JD Learn le tecnologie del sito o dei terzi."
+      },
+      {
+        "id": "QA-20261224-SECP4-REAL-STORAGE-FULL",
+        "requirement_ids": [
+          "SEC-P4"
+        ],
+        "title": "SEC-P4: Inventario storage/browser e consenso reale",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-24",
+        "build": {
+          "version": "0.74.85-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51631404084/artifacts/17786009837",
+          "pr": 2266,
+          "commit": "c357e63bd562767235c9d4766a0fa73fe15e10df"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-24_PRIVACY_REAL_NETWORK_STORAGE.md",
+        "evidence_note": "Tst .85, Safari Mac/QA Player e anteprima Vimeo: policy Site consent integration senza CMP attiva, Stream e YouTube aula e Vimeo anteprima dopo reload mostrano solo risorse same-origin tst e zero iframe esterni, HTML5 locale continua a funzionare; iPhone blocco confermato. Ripristinata Show player when the lesson opens; Resource Timing top-level: Stream dominio customer + embed.cloudflarestream.com, Vimeo player.vimeo.com, YouTube youtube-nocookie.com + youtube.com, oltre tst, nessun altro dominio osservato. Quattro localStorage same-origin invariati, solo jdlearn.video.language.v1 e .speed.v1 del componente, due chiavi TinyMCE; sessionStorage/IndexedDB/Cache Storage vuoti nel campione Vimeo e home. document.cookie zero, Inspector mostra cookie del dominio Joomla per Stream/YouTube, per Vimeo anche __cf_bm, __cf_ob, cf_clearance secondo titolare; nessun valore, durata/attributi effettivi non acquisiti, non si dimostra se preesistenti. Header CSP non presente sulla risposta tst riletta; configurazione hosting distinta. Cumulativo con Klaro reale .83 rifiuto/selezione/revoca separata per tre provider e HTML5 indipendente, poster privato .85, no-store, contratto/inventario e guide IT/EN. Non è HAR integrale dei frame o audit universale dei cookie/provider, né approvazione legale della policy; non attribuisce a JD Learn le tecnologie del sito o dei terzi."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.85-dev",
-    "createdAt": "2026-12-24T22:04:59Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51674197402/artifacts/17805090005"
+    "createdAt": "2026-12-24T22:29:40Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51677263007/artifacts/17805389711"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
