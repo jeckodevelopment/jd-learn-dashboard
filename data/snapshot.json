@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-24T10:52:06.795671+00:00",
+  "generatedAt": "2026-12-24T11:56:39.738026+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "ba8de60f3346fda8aca688989baf33f8883424a7",
+  "sourceCommit": "3cc61b85006c6c2b0164fe77a1e73ebb8f658789",
   "progress": 100,
   "developmentProgress": 100,
   "manualAcceptanceProgress": 93.16,
@@ -171,6 +171,26 @@
     "p1": 3
   },
   "prs": [
+    {
+      "number": 2264,
+      "title": "docs(qa): ricollaudo nativo .84 MP4 e Stream su tst",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2264",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-24T11:56:20Z",
+      "mergedAt": "2026-12-24T11:56:17Z",
+      "labels": [
+        "documentation",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "1a9a97f75f86da532d9ab4753c2daa8d192e97b0",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51578427380"
+      }
+    },
     {
       "number": 2263,
       "title": "fix(video): errore 413 per upload MP4 oltre il limite PHP",
@@ -367,9 +387,9 @@
       "milestone": "1.0.0",
       "headSha": "01c78ea19b4f4ee68bd2baf2b87f4e489ca60462",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51313330174"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1729,26 +1749,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "ed3a441d1c80de6672129194ec41d3d74acf3958",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2166,
-      "title": "docs(qa): collaudo CORE-20 di programma, filtri e cestino corsi",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2166",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-20T13:55:55Z",
-      "mergedAt": "2026-12-20T13:55:52Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "0f96d9a9572369438bb675917d0b0476182b16ce",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -29605,13 +29605,52 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-24_MP4_POST_LIMIT.md",
         "evidence_note": "Clone reale Joomla .83 installata, configurazione PHP 32M osservata su tst e riprodotta localmente. Prima: 31 MiB 303 e 33 MiB 200 dashboard senza errore. Dopo patch locale mirata del solo action, non artefatto .83 originale: 31 MiB 303, 33 MiB 413 localizzato con stato DB invariato, GET 405, POST senza CSRF 403. Candidata .84 e ricollaudo su tst ancora da verificare; nessuna accettazione integrale aggiunta."
+      },
+      {
+        "id": "QA-20261224-TST-084-MP4-LIMIT",
+        "requirement_ids": [
+          "LES-04",
+          "HTTP-06"
+        ],
+        "title": "Ricollaudo nativo su tst di upload MP4 al limite e oltre soglia",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-24",
+        "build": {
+          "version": "0.74.84-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51558403604/artifacts/17757081746",
+          "pr": 2263,
+          "commit": "ba8de60f3346fda8aca688989baf33f8883424a7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-24_MP4_POST_LIMIT.md",
+        "evidence_note": "Joomla 6.2.2, 13/13 .84, upload 31 MiB positivo, sostituzione 33 MiB pagina 413 localizzata, nuova lettura con durata 25 s e file allegato, riproduzione fino a 25 s a 2×, rimozione lezione temporanea #26 e ritorno alle due lezioni iniziali. Quota e capacità CDN/storage non verificate."
+      },
+      {
+        "id": "QA-20261224-TST-084-EDITORIAL-PLAYBACK",
+        "requirement_ids": [
+          "VID-02",
+          "STU-05",
+          "PVD-04"
+        ],
+        "title": "Retest editoriale reale HTML5 e Cloudflare Stream dopo aggiornamento .84",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-24",
+        "build": {
+          "version": "0.74.84-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51558403604/artifacts/17757081746",
+          "pr": 2263,
+          "commit": "ba8de60f3346fda8aca688989baf33f8883424a7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-24_MP4_POST_LIMIT.md",
+        "evidence_note": "HTML5: pausa, ripresa, readyState 4, fine 25 s a 2× e preferenza ripristinata; Stream protetto 25.00789 s effettivi fino a ended. Anteprima editoriale, nessun progresso o tentativo, prova discente non effettuata, non copre gli altri provider. Nessuna nuova accettazione."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.84-dev",
-    "createdAt": "2026-12-24T09:54:13Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51558403604/artifacts/17757081746"
+    "createdAt": "2026-12-24T11:55:34Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51578427380/artifacts/17764737897"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

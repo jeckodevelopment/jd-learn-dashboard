@@ -139,7 +139,7 @@
     "manual": "Parziale",
     "prs": "1268;1270;2263",
     "todo": "Nessuno nel perimetro software 1.0.0; vedere evidenze e verifiche residue, non equivale a collaudo.",
-    "tests": "AC-36; AC-91: collaudati upload entro limite, rifiuto oltre limite con conservazione della sorgente e nuovo upload dopo aumento del limite sul clone 0.74.81-dev; restano dimensionamento effettivo, storage e CDN/provider reali. Il criterio capacity_policy rimane operativo e non verificabile. Ricollaudo .84 sul target, errore 413 oltre post_max_size, quota/provider e dimensionamento.",
+    "tests": "AC-36; AC-91: confermati su tst .84 upload 31 MiB, rifiuto 413 a 33 MiB con sorgente conservata e riprodotta fino a 25 s. Restano quota/capacità storage e CDN/provider, dimensionamento effettivo e riscontri di carico; capacity_policy resta operativo e non verificato.",
     "criteria": "Il servizio LMS non include transcodifica o distribuzione video illimitata. Hosting video esterno o storage/CDN sono integrazioni da scegliere secondo volumi e riservatezza"
   },
   {
