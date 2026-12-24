@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-24T17:39:00.930341+00:00",
+  "generatedAt": "2026-12-24T18:11:27.703011+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "c357e63bd562767235c9d4766a0fa73fe15e10df",
+  "sourceCommit": "93c4c23a85adef011c2ce25ecec0f2c73c880a91",
   "progress": 100,
   "developmentProgress": 100,
-  "manualAcceptanceProgress": 93.16,
+  "manualAcceptanceProgress": 93.59,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 218,
-    "requirements_not_run": 16,
-    "requirements_partial": 21,
-    "requirements_passed": 197,
+    "requirements_with_recorded_result": 219,
+    "requirements_not_run": 15,
+    "requirements_partial": 19,
+    "requirements_passed": 200,
     "requirements_failed": 0,
-    "coverage_percent": 93.16,
-    "fully_accepted_percent": 84.19
+    "coverage_percent": 93.59,
+    "fully_accepted_percent": 85.47
   },
   "macroareas": [
     {
@@ -27,7 +27,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 100,
-      "manual_fully_accepted_percent": 97.67,
+      "manual_fully_accepted_percent": 100,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -123,7 +123,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 94.74,
-      "manual_fully_accepted_percent": 89.47,
+      "manual_fully_accepted_percent": 92.11,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -138,7 +138,7 @@
       "software_missing_criteria": 0,
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
-      "manual_acceptance_coverage_percent": 78.43,
+      "manual_acceptance_coverage_percent": 80.39,
       "manual_fully_accepted_percent": 70.59,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
@@ -155,7 +155,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 8,
       "manual_acceptance_coverage_percent": 100,
-      "manual_fully_accepted_percent": 60,
+      "manual_fully_accepted_percent": 66.67,
       "missing_criteria": 5,
       "unverifiable_criteria": 3,
       "unassessed_criteria": 0
@@ -165,7 +165,7 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 1,
+    "prOpen": 0,
     "issuesOpen": 4,
     "p0": 0,
     "p1": 3
@@ -173,22 +173,22 @@
   "prs": [
     {
       "number": 2267,
-      "title": "docs(qa): ricollaudo congiunto Stream 0.74.85 su Safari",
+      "title": "docs(qa): accettazioni JOO-02/UI-27/DOC-06 e ricollaudi Stream Safari .85",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/2267",
-      "status": "open",
+      "status": "merged",
       "draft": false,
-      "updated": "2026-12-24T17:37:25Z",
-      "mergedAt": null,
+      "updated": "2026-12-24T18:11:02Z",
+      "mergedAt": "2026-12-24T18:11:00Z",
       "labels": [
         "documentation",
         "P1"
       ],
       "milestone": "1.0.0",
-      "headSha": "c97942364a95fb11e16fa99a471152479be3b3b7",
+      "headSha": "55345557a3e4617b774a8fd95671e66a771076e2",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51635990223"
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51639450729"
       }
     },
     {
@@ -346,9 +346,9 @@
       "milestone": "1.0.0",
       "headSha": "81c5e29fc31cb97f1a9f715e348935de8d32681a",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51365108911"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -366,9 +366,9 @@
       "milestone": "1.0.0",
       "headSha": "c28fc686fa91fc0d077c3215d8d8aed07143156a",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51345244953"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1749,26 +1749,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "78d885f51df4c61a9fa446912f9a3df771062c00",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2169,
-      "title": "docs(qa): accettazione integrale MAIL-06 su Joomla e SMTP reale",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2169",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-20T15:47:16Z",
-      "mergedAt": "2026-12-20T15:47:14Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "c79fe68c0976761ccbd5351c3e9e2a7819280cd4",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -29686,13 +29666,144 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-24_STREAM_RESUME.md",
         "evidence_note": "Prova reale del titolare su Safari/macOS: Stream avviato, nessun download; pausa 10 s e reload rimuovono player. video.save 422 COM_JLMS_VIDEO_EVENTS_INVALID, durata 25000 ms e seeking position_ms:null tra campioni a 10630 ms. Non è revoca ACL dimostrata; candidato .85 ha regressione locale positiva, ricollaudo in attesa. Nessuna accettazione integrale."
+      },
+      {
+        "id": "QA-20261224-TST-085-SAFARI-RESUME-2265",
+        "requirement_ids": [
+          "VID-03",
+          "STU-05",
+          "PVD-03"
+        ],
+        "title": "Ripresa e completamento reale Stream su Safari dopo #2265",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-24",
+        "build": {
+          "version": "0.74.85-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51631404084/artifacts/17786009837",
+          "pr": 2266,
+          "commit": "c357e63bd562767235c9d4766a0fa73fe15e10df"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-24_STREAM_RESUME.md",
+        "evidence_note": "Titolare su Safari/macOS, .85 installata: ripresa a 00:10 e a 00:15 dopo pausa/refresh; fine naturale Completed, refresh consente rewatch dall’inizio e conserva Completed. Nessun HTTP 422 o rimozione anomala osservati. Non certifica tutte le velocità, lingue, provider e browser."
+      },
+      {
+        "id": "QA-20261224-TST-085-SAFARI-STREAM-REVOKE",
+        "requirement_ids": [
+          "VID-04",
+          "EDGE-12"
+        ],
+        "title": "Revoca e recupero reale Stream: playback residuo e storico",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-24",
+        "build": {
+          "version": "0.74.85-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51631404084/artifacts/17786009837",
+          "pr": 2266,
+          "commit": "c357e63bd562767235c9d4766a0fa73fe15e10df"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-24_STREAM_RESUME.md",
+        "evidence_note": "Safari .85: sospensione della sola iscrizione durante rewatch, resume breve del video già autorizzato; successiva pausa rimuove il player con messaggio di accesso non disponibile, refresh 403. Riattivazione ripristina player e Completed invariato. Durata esatta del buffer e sorgente senza signed URLs non verificate."
+      },
+      {
+        "id": "QA-20261224-TST-085-SAFARI-STREAM-CACHE",
+        "requirement_ids": [
+          "VID-04",
+          "PRI-03",
+          "SEC-P4"
+        ],
+        "title": "Cache dell’aula e domini Stream su Safari reale",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-24",
+        "build": {
+          "version": "0.74.85-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51631404084/artifacts/17786009837",
+          "pr": 2266,
+          "commit": "c357e63bd562767235c9d4766a0fa73fe15e10df"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-24_STREAM_RESUME.md",
+        "evidence_note": "GET aula Safari .85: no-store/no-cache/must-revalidate; iframe presente; Resource Timing top-level mostra solo origini Joomla/embed Stream/customer Stream. Poster non configurato, non prova del poster protetto; nessuna cattura HAR, cookie/storage, CSP, log o CMP coperta."
+      },
+      {
+        "id": "QA-20261224-JOO02-TEMPLATES-CUMULATIVE-FULL",
+        "requirement_ids": [
+          "JOO-02"
+        ],
+        "title": "Accettazione cumulativa AC-21/32/34: template nativi, upgrade e Safari/iPhone",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-24",
+        "build": {
+          "version": "0.74.85-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51631404084/artifacts/17786009837",
+          "pr": 2266,
+          "commit": "c357e63bd562767235c9d4766a0fa73fe15e10df"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-24_FRONTEND_REAL_DEVICES.md",
+        "evidence_note": "Cumulativo: override course/classroom e upgrade reali precedenti, variabili e 36 misure due template, 162 combinazioni tre modi, 30 viewport più conferma titolare Safari macOS 200%/VoiceOver/tastiera su sei viste e iPhone su corso/aula. AC-21/32/34 coperti; FE-12 complessivo e WCAG distinti."
+      },
+      {
+        "id": "QA-20261224-UI27-RESPONSIVE-CUMULATIVE-FULL",
+        "requirement_ids": [
+          "UI-27"
+        ],
+        "title": "Accettazione cumulativa AC-154: responsive, tastiera, override e riscontro fisico",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-24",
+        "build": {
+          "version": "0.74.85-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51631404084/artifacts/17786009837",
+          "pr": 2266,
+          "commit": "c357e63bd562767235c9d4766a0fa73fe15e10df"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-24_FRONTEND_REAL_DEVICES.md",
+        "evidence_note": "162 misure Joomla reali, 18 viste/layout e tre modi; 320 px su due temi, #1723 ricollaudata positivo, ruoli e IT/EN pertinenti, focus/contrasto e modalità essential. Titolare conferma Safari macOS 200%/VoiceOver/tastiera sei viste e iPhone apertura, programma, playback senza overflow. CI .85 7/7. AC-154 coperto cumulativamente, non certifica WCAG o ogni override/device."
+      },
+      {
+        "id": "QA-20261224-ACC01-REAL-SAFARI-VOICEOVER",
+        "requirement_ids": [
+          "ACC-01"
+        ],
+        "title": "Safari macOS con VoiceOver e zoom 200%; iPhone reale",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-24",
+        "build": {
+          "version": "0.74.85-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51631404084/artifacts/17786009837",
+          "pr": 2266,
+          "commit": "c357e63bd562767235c9d4766a0fa73fe15e10df"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-24_FRONTEND_REAL_DEVICES.md",
+        "evidence_note": "Titolare conferma 200% zoom e tastiera/VoiceOver su aula, cinque viste pubbliche, iPhone corso/aula e riproduzione senza overflow. Restano AC-16/90 estesi, quiz/timer, form/ruoli, altri browser e media reali con tracce; nessuna attestazione integrale WCAG."
+      },
+      {
+        "id": "QA-20261224-DOC06-HELP-CUMULATIVE-FULL",
+        "requirement_ids": [
+          "DOC-06"
+        ],
+        "title": "DOC-06: aiuti nativi IT/EN e VoiceOver reale su Joomla .85",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-24",
+        "build": {
+          "version": "0.74.85-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51631404084/artifacts/17786009837",
+          "pr": 2266,
+          "commit": "c357e63bd562767235c9d4766a0fa73fe15e10df"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-24_DOC06_VOICEOVER.md",
+        "evidence_note": "Verifica fisica a cura del titolare il 24/12/2026: Safari/macOS, VoiceOver e zoom in backend sul corso #7, editor lezione video in bozza e opzioni globali; risposta «fatto, funziona». Cumulativa con prove native IT/EN dal 13 al 19 dicembre sui campi non ovvi, unità/limiti/zero, campi dinamici e ripetibili, anteprime senza mutazioni, correzioni ricollaudate #2154. Coperti i tre criteri DOC-06; non prova universale di tutti i campi, ruoli e viewport backend né conformità WCAG."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.85-dev",
-    "createdAt": "2026-12-24T17:17:48Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51631404084/artifacts/17786009837"
+    "createdAt": "2026-12-24T18:09:52Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51639450648/artifacts/17789977358"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

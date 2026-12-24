@@ -172,7 +172,7 @@
     "manual": "Parziale",
     "prs": "198;278;533;535;570;572;1287;1381;2266",
     "todo": "Nessuno nel perimetro software 1.0.0; vedere evidenze e verifiche residue, non equivale a collaudo.",
-    "tests": "Su Joomla con provider sintetico HTML5 riproduzione, pausa, ripresa dopo reload, velocità, salto e copertura parziale verificati. Restano chiusura improvvisa e browser mobili, provider distribuiti e matrice AC-27/44/91. Vimeo 5 s su Chrome completa e conserva il progresso dopo caricamento. Restano chiusura improvvisa, browser mobili e matrice provider. #2265: riproduzione .84 dopo pausa/reload fallita per 422 su campione posizione non numerico; verificare la candidata .85 su Safari reale, senza promozione integrale.",
+    "tests": "Su Joomla con provider sintetico HTML5 riproduzione, pausa, ripresa dopo reload, velocità, salto e copertura parziale verificati. Restano chiusura improvvisa e browser mobili, provider distribuiti e matrice AC-27/44/91. Vimeo 5 s su Chrome completa e conserva il progresso dopo caricamento. Restano chiusura improvvisa, browser mobili e matrice provider. Su .85 Stream reale Safari/macOS, ripresa 10/15 s dopo pausa e refresh, fine e stato Completed persistenti, #2265 chiusa. Restano chiusura improvvisa, browser mobili e matrice provider AC-27/44/91.",
     "criteria": "Tracking.  Gestire play, pausa, fine, ricerca di posizione, durata, errori e intervalli riprodotti. Salvare posizione e progresso periodicamente e nei punti di pausa/uscita per quanto consentito dal browser; un ultimo evento di chiusura può andare perso. La ripresa usa l'ultimo salvataggio confermato. Nessuna lezione viene completata solo perché il player segnala “fine”. Rientrano nei test iOS Safari, Android Chrome e browser desktop della matrice concordata"
   },
   {
@@ -183,7 +183,7 @@
     "manual": "Parziale",
     "prs": "198;1124;1267;1288;2178;2184",
     "todo": "Nessuno nel perimetro software 1.0.0: 2 criteri implementati con evidenze. I due criteri non verificabili dipendono da scansioni su browser, provider e hosting configurati.",
-    "tests": "Consentito separatamente Stream reale riprodotto e rimosso alla revoca, dopo reload zero iframe/script esterni in DOM; locale e Vimeo/YouTube coerenti. Restano tracciamento completo cache/log/traffico e poster discente. #2265: riproduzione .84 dopo pausa/reload fallita per 422 su campione posizione non numerico; verificare la candidata .85 su Safari reale, senza promozione integrale.",
+    "tests": "Consentito separatamente Stream reale riprodotto e rimosso alla revoca, dopo reload zero iframe/script esterni in DOM; locale e Vimeo/YouTube coerenti. Restano tracciamento completo cache/log/traffico e poster discente. Su .85 Safari reale, sospensione e diniego alla pausa/refresh 403; riattivazione con Completed invariato; aula no-store e origini Stream attese osservate. Restano tracciamento integrale cache/log/traffico e poster discente.",
     "criteria": "Token Cloudflare.  Per i video riservati verificare sul server identità, livello di accesso corrente, disponibilità del corso e ulteriori vincoli didattici prima di rilasciare un token. Richiedere signed URLs sul contenuto, impostare durata limitata e rinnovo autorizzato, non abilitare il download salvo scelta esplicita. Nessuna chiave API o chiave di firma nel browser, nei contenuti o nei log. La restrizione di dominio è complementare, non sostituisce il controllo utente. Anche poster e altre risorse esterne devono rispettare la configurazione di riservatezza e consenso"
   },
   {
@@ -370,7 +370,7 @@
     "manual": "Parziale",
     "prs": "258;276;1282;2266",
     "todo": "Nessuno nel perimetro approvato 1.0.0.",
-    "tests": "AC-91/93 parziali: Vimeo/Chrome precedente, Stream .81 in anteprima e HTML5 applicano velocità 1,5× effettiva; preferenza locale verificata, ripristinata. Restano discente, tracce effettive, YouTube, browser/account, storage negato e consenso. Segnalibri e appunti esclusi. #2265: riproduzione .84 dopo pausa/reload fallita per 422 su campione posizione non numerico; verificare la candidata .85 su Safari reale, senza promozione integrale.",
+    "tests": "AC-91/93 parziali: Vimeo/Chrome precedente, Stream .81 in anteprima e HTML5 applicano velocità 1,5× effettiva; preferenza locale verificata, ripristinata. Restano discente, tracce effettive, YouTube, browser/account, storage negato e consenso. Segnalibri e appunti esclusi. Su .85 Safari reale la ripresa/completamento del discente Stream funzionano. Restano riscontro effettivo delle preferenze velocità/lingua discente su tutti i provider/browser, storage negato e consenso.",
     "criteria": "Lingua e velocità quando supportate dai player."
   },
   {
@@ -733,7 +733,7 @@
     "manual": "Parziale",
     "prs": "177;198;1337;1592",
     "todo": "Nessuno nel perimetro software 1.0.0.",
-    "tests": "CMP Klaro reale su tst in anteprima, rifiuto/consenso/revoca effettivi e DOM verificato; restano CMP/CSP e traffico/cookie/storage completi con ruolo discente e browser mobili.",
+    "tests": "CMP Klaro reale su tst in anteprima, rifiuto/consenso/revoca effettivi e DOM verificato; restano CMP/CSP e traffico/cookie/storage completi con ruolo discente e browser mobili. Su .85 Safari reale discente, no-store aula e domini Joomla/Stream previsti in Resource Timing top-level. Restano traffico/cookie/storage integrali, CMP/CSP e browser mobili.",
     "criteria": "Provider video esterni caricati solo secondo la configurazione del sito e le scelte di consenso applicabili; prima del caricamento usare una schermata locale e indicare il provider. Il consenso per un embed non va confuso con la base del trattamento dei progressi. Nessuna telemetria esterna del componente attiva per default"
   },
   {
@@ -741,10 +741,10 @@
     "area": "ACC",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "190;530;1332;2095;2161",
     "todo": "Nessuno.",
-    "tests": "Collaudo manuale Joomla AC-16/90 e FE12-04/05, lettori schermo, tastiera, contrasto, zoom, override/dispositivi e media reali; verificare CI della candidata. Nessuna attestazione WCAG 2.2 AA.",
+    "tests": "Safari/macOS 200% zoom, tastiera e lettore VoiceOver su sei viste, iPhone corso/aula positiva; restano AC-16/90 estesi, quiz e timer, ulteriori form/ruoli, altri browser, media reali sottotitolati e contrasto/annunci completi. Nessuna certificazione WCAG.",
     "criteria": "Obiettivo progettuale WCAG 2.2 AA per le schermate realizzate: tastiera, focus visibile, etichette, errori comprensibili, contrasto, zoom, ridisposizione, alternative testuali, sottotitoli e trascrizioni dove pertinenti. Verifica automatica e manuale; il componente non può rendere accessibile da solo un PDF o un video caricato dall'autore"
   },
   {
@@ -763,10 +763,10 @@
     "area": "JOO",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "177;190;403;1258",
     "todo": "Nessuno nel perimetro implementativo JOO-02; eventuali difetti di collaudo saranno tracciati.",
-    "tests": "Matrice Chromium 320/768/1280 con due template superata su cinque viste. Restano zoom reale 200%, lettore di schermo e verifiche manuali FE-12 per lingue e ruoli.",
+    "tests": "Nessuna nel perimetro AC-21/32/34 di JOO-02: template/override e aggiornamento nativo cumulativi, variabili CSS, viewport e riscontro reale Safari VoiceOver/200% e iPhone. FE-12 complessivo e WCAG restano distinti.",
     "criteria": "Frontend con layout sovrascrivibili, ID pubblici stabili e CSS circoscritto al componente, come specificato in 17.3. Funzionamento verificato con template standard e template personalizzato; palette, tipografia, spaziature e presentazione configurabili senza alterare le regole didattiche. Nessuna dipendenza obbligatoria da un template o marchio"
   },
   {
@@ -1800,7 +1800,7 @@
     "manual": "Parziale",
     "prs": "198;1202;1203;1204;1205;1267",
     "todo": "Nessuno nel perimetro core approvato.",
-    "tests": "AC-28/29: Stream reale sul clone .81, iframe senza firma 401 e download con grant di visione 403, buffer 25 s prima della revoca. Restano buffer dopo revoca del discente, sorgente realmente senza signed URLs e risorse/poster protetti. #2265: riproduzione .84 dopo pausa/reload fallita per 422 su campione posizione non numerico; verificare la candidata .85 su Safari reale, senza promozione integrale.",
+    "tests": "AC-28/29: Stream reale sul clone .81, iframe senza firma 401 e download con grant di visione 403, buffer 25 s prima della revoca. Restano buffer dopo revoca del discente, sorgente realmente senza signed URLs e risorse/poster protetti. Su .85 Safari reale, buffer/video già autorizzato osservato ancora per pochi secondi dopo sospensione; successiva pausa rimuove player, refresh 403, dopo riattivazione Completed invariato. Restano durata residua esatta/token, sorgente realmente senza signed URLs e risorse/poster protetti.",
     "criteria": "Protezione provider.  Default Stream: token temporaneo 15 minuti, rinnovo anticipato con nuova verifica autorizzativa; durata configurabile e dichiarata in diagnostica. Non superare una scadenza didattica nota quando il modello di fruizione la rende vincolante. Token già emesso e buffer mantengono la validità residua; non promettere invalidazione immediata. Poster riservati non caricati da endpoint pubblici. Download disabilitato per default. Configurazione errata di dominio/privacy produce errore distinto, non ripiego a link pubblico o provider alternativo"
   },
   {
@@ -1987,7 +1987,7 @@
     "manual": "Parziale",
     "prs": "1;198;1335;2266",
     "todo": "Nessuno nel perimetro software 1.0.0.",
-    "tests": "Player Stream positivo, Vimeo/YouTube caricati dopo consenso; tutti rimossi alla revoca. Restano playback YouTube, progressi discente e matrice completa provider/browser. #2265: riproduzione .84 dopo pausa/reload fallita per 422 su campione posizione non numerico; verificare la candidata .85 su Safari reale, senza promozione integrale.",
+    "tests": "Player Stream positivo, Vimeo/YouTube caricati dopo consenso; tutti rimossi alla revoca. Restano playback YouTube, progressi discente e matrice completa provider/browser. Stream reale .85 Safari: progresso, ripresa e completamento persistenti. Restano playback YouTube e matrice discente/provider/browser completa.",
     "criteria": "Player uniforme.  Eventi player normalizzati e distruzione ordinata al cambio lezione/consenso. Il nucleo mantiene le regole di copertura, salvataggio e completamento. L'adapter dichiara le capacita effettive della sorgente; una regola non supportata non puo essere pubblicata. Nessuna chiamata remota a ogni evento di progresso"
   },
   {
@@ -2578,10 +2578,10 @@
     "area": "DOC",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "724;1154;1351;1549;1554;1874;1954;2154",
     "todo": "Nessuno per i tre criteri implementativi.",
-    "tests": "Restano altri form e opzioni, campi condizionali, ruoli delegati, viewport mobile e uso con lettore di schermo. Non equivale ad accettazione integrale.",
+    "tests": "Nessuno per i tre criteri DOC-06; le verifiche di accessibilità estesa, di ogni ruolo e viewport backend restano nel perimetro ACC-01 e del testbook.",
     "criteria": "Descrizioni e tooltip localizzati per campi e azioni non ovvie, con scopo, formato, limiti, effetti e avvertenze."
   },
   {
@@ -2669,7 +2669,7 @@
     "manual": "Parziale",
     "prs": "748;1343",
     "todo": "Nessuno nel perimetro software approvato; CI completa candidata obbligatoria.",
-    "tests": "Klaro temporaneo su tst, rifiuto/selezione/revoca effettivi per tre provider, HTML5 indipendente; restano traffico e cookie/storage integrali, CSP, browser mobili e prova discente.",
+    "tests": "Klaro temporaneo su tst, rifiuto/selezione/revoca effettivi per tre provider, HTML5 indipendente; restano traffico e cookie/storage integrali, CSP, browser mobili e prova discente. Su .85 Safari reale discente, no-store aula e tre domini attesi osservati in Resource Timing top-level. Restano traffico e cookie/storage integrali, CSP, CMP e browser mobili.",
     "criteria": "Inventario cookie/storage, integrazione CMP e video, scansioni browser e guida IT/EN per amministratori."
   },
   {
@@ -2952,10 +2952,10 @@
     "area": "UI",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "1322;1759",
     "todo": "Nessuno nel perimetro software approvato del candidato; CI richiesta prima del merge.",
-    "tests": "Matrice a 320 px su 18 layout per template, titolo lungo e focus provati. #1723: overflow dello switcher nel tema indipendente. Restano correzione e ricollaudo, zoom 200%, lettori di schermo e altre configurazioni esterne.",
+    "tests": "Nessuna per AC-154 nel perimetro UI-27: 18 layout/tre modalità, reflow e focus dei ruoli pertinenti, #1723 ricollaudata, Safari VoiceOver/200% e iPhone reali. Conformità WCAG e ogni configurazione esterna non dichiarate.",
     "criteria": "Responsive, accessibilità e regressioni. Layout adattivi al contenitore e viewport stretti senza overflow; contenuti lunghi e stati minimi. Focus, tastiera, semantica, contrasto e stati non affidati al solo colore. Compatibilità Cassiopeia, template indipendente, override e stile essenziale. Gate automatici di regressione UI e fixture per 17 viste e layout alternativo; manuale distinto."
   }
 ]
