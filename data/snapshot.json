@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-24T21:39:20.902516+00:00",
+  "generatedAt": "2026-12-24T22:13:16.152256+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "565d9bd4489be0b9b03ffc569bc8b803dbbfa486",
+  "sourceCommit": "470c6fabadf8cfe6e0d46a44a1056af53203df3b",
   "progress": 100,
   "developmentProgress": 100,
   "manualAcceptanceProgress": 94.87,
   "manualAcceptance": {
     "requirements_with_recorded_result": 222,
     "requirements_not_run": 12,
-    "requirements_partial": 13,
-    "requirements_passed": 209,
+    "requirements_partial": 12,
+    "requirements_passed": 210,
     "requirements_failed": 0,
     "coverage_percent": 94.87,
-    "fully_accepted_percent": 89.32
+    "fully_accepted_percent": 89.74
   },
   "macroareas": [
     {
@@ -43,7 +43,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 100,
-      "manual_fully_accepted_percent": 95,
+      "manual_fully_accepted_percent": 100,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -171,6 +171,26 @@
     "p1": 3
   },
   "prs": [
+    {
+      "number": 2273,
+      "title": "docs(qa): accettazione PRO-06 con dispositivi fisici e attestato unico",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2273",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-24T22:12:54Z",
+      "mergedAt": "2026-12-24T22:12:52Z",
+      "labels": [
+        "documentation",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "847bb487e2b6bab9a22a77f9c16905ee4e4c55a6",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51674197402"
+      }
+    },
     {
       "number": 2272,
       "title": "docs(qa): accettazioni VID-01 e STU-05 sui quattro provider reali",
@@ -366,9 +386,9 @@
       "milestone": "1.0.0",
       "headSha": "05040f7d1b2b1b0f00a3137e418be1e36b8403c0",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51548007624"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1729,26 +1749,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "9774a893a752cb117f1a76bb243fd4d32bb82dcd",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2175,
-      "title": "docs: ripristina Cloudflare Stream nella 1.0.0",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2175",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-20T19:35:06Z",
-      "mergedAt": "2026-12-20T19:35:03Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "2c1566f75d48b65ba0e572bd17bfce15d1b03799",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -29959,13 +29959,31 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-24_VID01_STU05_REAL_CAPABILITIES.md",
         "evidence_note": "Cumulativo su Joomla tst .85, Safari macOS, titolare: YouTube (discente QA Player, corso #10) selettore velocità 1,5×, pausa, refresh e ripresa, conferma complessiva 22:24:33; HTML5 #6 (preferenza 1,5×, passaggio 2×, refresh), Stream #7 (velocità effettivamente offerte e refresh), conferma 22:26:11; Vimeo autorizzato in anteprima nuova bozza, velocità e sottotitoli ove offerti con refresh, conferma 22:26:54. Le conferme sono complessive; non sono stati rilevati numericamente tutti i rate o le lingue per sorgente. Cumulativo con playback/ripresa reale dei quattro provider, Vimeo .69 con English effettivo e preferenza locale 0%, 1,25× e 0,5× effettivi, HTML5 .84 2× e Stream .81 1,5× effettivi in anteprima, consenso/adapter disabilitato senza credito, Safari macOS/iOS e Chrome Android fisici per normale tracking; contract dei quattro adapter e fallback storage/tracce assenti verificati nelle regressioni esistenti, non attribuiti a prova fisica. Preferenze non sincronizzate tra browser; disponibilità effettiva dipende dalla sorgente. Nessun nuovo test CI, nessuna modifica runtime."
+      },
+      {
+        "id": "QA-20261224-PRO06-PHYSICAL-DEVICES-FULL",
+        "requirement_ids": [
+          "PRO-06"
+        ],
+        "title": "PRO-06: concorrenza reale Mac/iPhone, ripresa e attestato unico",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-24",
+        "build": {
+          "version": "0.74.85-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51631404084/artifacts/17786009837",
+          "pr": 2266,
+          "commit": "c357e63bd562767235c9d4766a0fa73fe15e10df"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-24_PRO06_PHYSICAL_DEVICES.md",
+        "evidence_note": "Tst .85, stesso discente QA Player, corso #10 YouTube, Safari Mac e iPhone fisici: 22:35:08 entrambe sessioni inizialmente non completate; 22:36:17 il dispositivo già aperto parte dal punto precedente; 22:36:42 ricarica Mac inizialmente riferita alla posizione iPhone (nessuna traccia server o tempi precisi, non prova una regressione confermata). Dopo richiesta di ricontrollo il titolare riferisce 22:53:13 «tutto corretto, a posto». Richiesta prova completamento dai due dispositivi, corso 100%, unico attestato My Certificates con stesso seriale; conferma complessiva 22:56:10, non raccolti seriale/dati privati o sottosecondi. Cumulativo con prove precedenti su Joomla realmente installata: HTML5 concorrente .71, ACK resume_conflict=true con resume_ms 16025 invariato e copertura unita 24030 ms; .78 #2223 95/95 prove native con conflitto reale MariaDB ER_CHECKREAD, 3/3 primi salvataggi browser concorrenti e un solo attestato/riga course.completed per caso; Vimeo reale intervalli sovrapposti/disgiunti, quiz e testo a due schede, retry rete su dispositivi fisici STU-03. La conferma UI non sostituisce un trace server su Safari; nessuna misurazione di carico o matrice cartesiana su tutti i provider/browser."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.85-dev",
-    "createdAt": "2026-12-24T21:38:16Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51670269236/artifacts/17803257022"
+    "createdAt": "2026-12-24T22:04:59Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51674197402/artifacts/17805090005"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
