@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-24T19:17:59.244893+00:00",
+  "generatedAt": "2026-12-24T19:50:12.266561+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "6ef98cd08a5cd0a8b3652713594c0ae5bf1696f7",
+  "sourceCommit": "e5d021a7460c43753cc72318d2e994bf39782bc5",
   "progress": 100,
   "developmentProgress": 100,
   "manualAcceptanceProgress": 93.59,
   "manualAcceptance": {
     "requirements_with_recorded_result": 219,
     "requirements_not_run": 15,
-    "requirements_partial": 18,
-    "requirements_passed": 201,
+    "requirements_partial": 17,
+    "requirements_passed": 202,
     "requirements_failed": 0,
     "coverage_percent": 93.59,
-    "fully_accepted_percent": 85.9
+    "fully_accepted_percent": 86.32
   },
   "macroareas": [
     {
@@ -139,7 +139,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 80.39,
-      "manual_fully_accepted_percent": 70.59,
+      "manual_fully_accepted_percent": 72.55,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -171,6 +171,26 @@
     "p1": 3
   },
   "prs": [
+    {
+      "number": 2269,
+      "title": "docs(qa): accettazione EDGE-12 poster privato e signed URLs reali",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2269",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-24T19:49:52Z",
+      "mergedAt": "2026-12-24T19:49:50Z",
+      "labels": [
+        "documentation",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "9042ddc8d0124e5064b2cb7918d00d1a6cf72cd0",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51654569379"
+      }
+    },
     {
       "number": 2268,
       "title": "docs(qa): accettazione VID-03 tracking HTML5 e browser reali",
@@ -1729,26 +1749,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "f5e95d72c17835c166e760236ea79bcd80ca3009",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2171,
-      "title": "docs(qa): verbale parziale di recapito NOT-01",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2171",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-20T17:53:21Z",
-      "mergedAt": "2026-12-20T17:53:18Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "76a9315455375a19e0c774b375ca8f2f4f8f2e6f",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -29815,13 +29815,31 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-24_VID03_HTML5_TRACKING_FULL.md",
         "evidence_note": "Titolare su Safari macOS, Joomla 6.2.2/.85 tst, discente sintetico QA Player, corso HTML5 #6: chiusa scheda durante playback a 19 s, ripresa 12 s; pausa 21 s/refresh ripresa 21 s; seek diretto a fine senza Completed, poi visione 21 s→fine e lezione Completed. Prove cumulative Stream reale .85 (ripresa/ended), Vimeo reale .69 con seek senza credito, Safari Mac/iPhone e Chrome Android .69 ripresa su stesso account e retry di rete (STU-03). Coperti watched_intervals/resume/no_end_only/browser_matrix; non attesta ogni provider o ogni combinazione; YouTube non riprodotto, PVD-03 e gli altri perimetri restano distinti."
+      },
+      {
+        "id": "QA-20261224-EDGE12-CUMULATIVE-FULL",
+        "requirement_ids": [
+          "EDGE-12"
+        ],
+        "title": "EDGE-12: protezione Stream, poster privato e rifiuto sorgente non firmata",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-24",
+        "build": {
+          "version": "0.74.85-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51631404084/artifacts/17786009837",
+          "pr": 2266,
+          "commit": "c357e63bd562767235c9d4766a0fa73fe15e10df"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-24_EDGE12_REAL_POSTER_AND_SIGNED_URLS.md",
+        "evidence_note": "Prove reali del titolare su tst .85: poster PNG privato lezione #22 corso #10/V15, durante caricamento aula poi sostituito dal player; 200 image/png private,no-store,no-transform da discente, 401 senza credenziali/no-store. Copia video sintetico Cloudflare: con origine tst e signed URLs off metadati 5xx, con solo signed URLs on funzionano e anteprima riproduce; off di nuovo non avvia il player, protezione ripristinata confermata. Cumulativo con grant/TTL 898 s, rinnovo 60 s, expiry verificata 200 a -7/401 a +3 e residuo nominale 77 s dopo revoca/rinnovo 403; rewatch breve dopo revoca .85 e 403 al refresh, storico invariato; download 403. Deadline e codici distinti origin/privacy in prove native Joomla con trasporto controllato e suite esistente, non scadenza didattica live misurata o testo UI differenziato per ogni errore. Nove criteri EDGE-12 nel perimetro del componente; audit cache/log/CMP e altri provider distinti."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.85-dev",
-    "createdAt": "2026-12-24T19:15:06Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51649922476/artifacts/17792924850"
+    "createdAt": "2026-12-24T19:47:19Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51654569379/artifacts/17795469382"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

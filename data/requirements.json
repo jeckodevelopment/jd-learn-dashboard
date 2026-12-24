@@ -1797,10 +1797,10 @@
     "area": "EDGE",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "198;1202;1203;1204;1205;1267",
     "todo": "Nessuno nel perimetro core approvato.",
-    "tests": "AC-28/29: Stream reale sul clone .81, iframe senza firma 401 e download con grant di visione 403, buffer 25 s prima della revoca. Restano buffer dopo revoca del discente, sorgente realmente senza signed URLs e risorse/poster protetti. Su .85 Safari reale, buffer/video già autorizzato osservato ancora per pochi secondi dopo sospensione; successiva pausa rimuove player, refresh 403, dopo riattivazione Completed invariato. Restano durata residua esatta/token, sorgente realmente senza signed URLs e risorse/poster protetti.",
+    "tests": "Nessuna per i nove criteri EDGE-12 nel perimetro del componente: protezione, durata e confini reali più deadline nativa Joomla controllata; nessuna promessa di revoca immediata, cache/log/provider e messaggi estesi restano in VID-04/06, PRI-03 e SEC-P4.",
     "criteria": "Protezione provider.  Default Stream: token temporaneo 15 minuti, rinnovo anticipato con nuova verifica autorizzativa; durata configurabile e dichiarata in diagnostica. Non superare una scadenza didattica nota quando il modello di fruizione la rende vincolante. Token già emesso e buffer mantengono la validità residua; non promettere invalidazione immediata. Poster riservati non caricati da endpoint pubblici. Download disabilitato per default. Configurazione errata di dominio/privacy produce errore distinto, non ripiego a link pubblico o provider alternativo"
   },
   {
