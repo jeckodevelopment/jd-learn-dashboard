@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-24T22:44:51.092551+00:00",
+  "generatedAt": "2026-12-24T22:53:26.687107+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "83a6d1e9d7ff475c35d54603052029a1bb6f7fa5",
+  "sourceCommit": "a476fe96c1f4b7cceab958b5cf0f108839d40022",
   "progress": 100,
   "developmentProgress": 100,
   "manualAcceptanceProgress": 94.87,
@@ -165,7 +165,7 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 1,
+    "prOpen": 0,
     "issuesOpen": 5,
     "p0": 0,
     "p1": 4
@@ -175,10 +175,10 @@
       "number": 2276,
       "title": "Corregge il messaggio dell’anteprima HTML5 senza file",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/2276",
-      "status": "open",
+      "status": "merged",
       "draft": false,
-      "updated": "2026-12-24T22:43:31Z",
-      "mergedAt": null,
+      "updated": "2026-12-24T22:53:02Z",
+      "mergedAt": "2026-12-24T22:52:59Z",
       "labels": [
         "bug",
         "P1"
@@ -186,8 +186,8 @@
       "milestone": "1.0.0",
       "headSha": "40571d395c491d54557fd88e0b707de291f61c3a",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
+        "status": "completed",
+        "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51680435689"
       }
     },
@@ -1754,39 +1754,19 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 2179,
-      "title": "docs(qa): accetta DOC-04 dopo verifica del riferimento tecnico",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2179",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-20T20:43:02Z",
-      "mergedAt": "2026-12-20T20:42:59Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "78be523b45f0608cfbd731aba2f320b033fdb19c",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
     {
-      "number": 2275,
-      "title": "Anteprima HTML5 senza file: messaggio di accesso revocato anziché sorgente mancante",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2275",
+      "number": 2277,
+      "title": "Component Diagnostic | Cloudflare in warning",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2277",
       "priority": "P1",
       "labels": [
         "bug",
         "P1"
       ],
-      "updated": "2026-12-24T22:26:24Z",
+      "updated": "2026-12-24T22:51:30Z",
       "milestone": "1.0.0"
     },
     {
@@ -30045,13 +30025,49 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-24_PRIVACY_REAL_NETWORK_STORAGE.md",
         "evidence_note": "Tst .85, Safari Mac/QA Player e anteprima Vimeo: policy Site consent integration senza CMP attiva, Stream e YouTube aula e Vimeo anteprima dopo reload mostrano solo risorse same-origin tst e zero iframe esterni, HTML5 locale continua a funzionare; iPhone blocco confermato. Ripristinata Show player when the lesson opens; Resource Timing top-level: Stream dominio customer + embed.cloudflarestream.com, Vimeo player.vimeo.com, YouTube youtube-nocookie.com + youtube.com, oltre tst, nessun altro dominio osservato. Quattro localStorage same-origin invariati, solo jdlearn.video.language.v1 e .speed.v1 del componente, due chiavi TinyMCE; sessionStorage/IndexedDB/Cache Storage vuoti nel campione Vimeo e home. document.cookie zero, Inspector mostra cookie del dominio Joomla per Stream/YouTube, per Vimeo anche __cf_bm, __cf_ob, cf_clearance secondo titolare; nessun valore, durata/attributi effettivi non acquisiti, non si dimostra se preesistenti. Header CSP non presente sulla risposta tst riletta; configurazione hosting distinta. Cumulativo con Klaro reale .83 rifiuto/selezione/revoca separata per tre provider e HTML5 indipendente, poster privato .85, no-store, contratto/inventario e guide IT/EN. Non è HAR integrale dei frame o audit universale dei cookie/provider, né approvazione legale della policy; non attribuisce a JD Learn le tecnologie del sito o dei terzi."
+      },
+      {
+        "id": "QA-20261224-VID06-YOUTUBE-MISSING-REAL",
+        "requirement_ids": [
+          "VID-06"
+        ],
+        "title": "YouTube indisponibile: metadati e anteprima reali",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-24",
+        "build": {
+          "version": "0.74.85-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51631404084/artifacts/17786009837",
+          "pr": 2266,
+          "commit": "c357e63bd562767235c9d4766a0fa73fe15e10df"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-24_VID06_HTML5_PREVIEW_MISSING.md",
+        "evidence_note": "24/12 su tst Joomla 6.2.2/.85, sessione Super User, corso QA #10, V3 draft ID16. Aggiunta lezione video opzionale YouTube #29 con ID sintetico indisponibile: editor «This YouTube video is private, unavailable, or cannot be played as an embed.»; salva fallback 25 s e anteprima «Video provider unavailable.»; rimosso soltanto #29, due lezioni iniziali. HTML5 #30 opzionale senza MP4: bozza salvabile, readiness blocca pubblicazione; anteprima autorizzata mostra «Access is no longer available. Reload the lesson.» nonostante diritti validi. Rimossa #30, bozza torna a due lezioni; nessun contenuto pubblicato modificato. Issue #2275 per messaggio errato. Candidata .86 separa no-source autorizzato 422 COM_JLMS_VIDEO_FILE_MISSING e label esistente, mantiene 401/403/404. Nessun test manuale .86 ancora eseguito."
+      },
+      {
+        "id": "QA-20261224-VID06-HTML5-MISSING-PREVIEW-2275",
+        "requirement_ids": [
+          "VID-06"
+        ],
+        "title": "HTML5 senza MP4: messaggio improprio in anteprima autorizzata",
+        "result": "failed",
+        "scope": "partial",
+        "tested_at": "2026-12-24",
+        "build": {
+          "version": "0.74.85-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51631404084/artifacts/17786009837",
+          "pr": 2266,
+          "commit": "c357e63bd562767235c9d4766a0fa73fe15e10df"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-24_VID06_HTML5_PREVIEW_MISSING.md",
+        "evidence_note": "24/12 su tst Joomla 6.2.2/.85, sessione Super User, corso QA #10, V3 draft ID16. Aggiunta lezione video opzionale YouTube #29 con ID sintetico indisponibile: editor «This YouTube video is private, unavailable, or cannot be played as an embed.»; salva fallback 25 s e anteprima «Video provider unavailable.»; rimosso soltanto #29, due lezioni iniziali. HTML5 #30 opzionale senza MP4: bozza salvabile, readiness blocca pubblicazione; anteprima autorizzata mostra «Access is no longer available. Reload the lesson.» nonostante diritti validi. Rimossa #30, bozza torna a due lezioni; nessun contenuto pubblicato modificato. Issue #2275 per messaggio errato. Candidata .86 separa no-source autorizzato 422 COM_JLMS_VIDEO_FILE_MISSING e label esistente, mantiene 401/403/404. Nessun test manuale .86 ancora eseguito."
       }
     ]
   },
   "package": {
-    "name": "JD-Learn-0.74.85-dev",
-    "createdAt": "2026-12-24T22:29:40Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51677263007/artifacts/17805389711"
+    "name": "JD-Learn-0.74.86-dev",
+    "createdAt": "2026-12-24T22:52:29Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51680435689/artifacts/17806789474"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

@@ -203,9 +203,9 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Parziale",
-    "prs": "533;535;1125;1288;1385;1386",
+    "prs": "533;535;1125;1288;1385;1386;2276",
     "todo": "Nessuno nel perimetro software 1.0.0: consenso, errori provider e assenza di completamenti impliciti sono coperti da test. Due criteri restano non verificabili con SDK simulati: risposte live e CMP reale.",
-    "tests": "CMP Klaro reale su tst con tre provider distinti; Stream positivo, rifiuto e revoca tutte e tre, sorgente Stream invalida distinta. Restano matrice errori provider/rete, discente e traffico/log completi.",
+    "tests": "CMP reale e privacy browser documentate, YouTube indisponibile gestito. Su .85 anteprima HTML5 senza MP4 indica erroneamente revoca accesso (#2275); candidato .86 da ricollaudare su tst. Resta accettazione integrale distinta e matrice errori live/retake.",
     "criteria": "Privacy e disponibilità.  Non caricare iframe, SDK, poster remoti o richieste al provider prima delle condizioni di caricamento configurate dal sito. Gestire consenso non disponibile/rifiutato, video eliminato, embed disabilitato, errore rete e restrizione di dominio con messaggi distinti. Nessun errore attribuisce un completamento automatico. La compatibilità con il gestore consensi adottato dal sito e l'eventuale alternativa didattica sono da definire"
   },
   {
