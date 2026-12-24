@@ -907,7 +907,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Superata",
-    "prs": "60;65;93;104;169;183;192;266;378;1036;1069;1073;1086;1111;1157;1176;1180;1324;1697;1759;1861;1864;1876;1972;2087;2097;2156;2216",
+    "prs": "60;65;93;104;169;183;192;266;378;1036;1069;1073;1086;1111;1157;1176;1180;1324;1697;1759;1861;1864;1876;1972;2087;2097;2156;2216;2279",
     "todo": "Nessuno: nessun residuo software nel perimetro nativo CORE-10 1.0.0. La gestione dei valori usa i form/plugin/layout Joomla e rispetta permessi, lingua, livello di accesso e snapshot didattico. Restano solo verifiche sul sito reale; non si presume l’accettazione di ogni plugin di terze parti.",
     "tests": "Nessun residuo per i tipi e i layout Joomla nativi della 1.0.0; non certifica estensioni di campi di terzi.",
     "criteria": "Campi personalizzati / com_fields;  Campi e gruppi di campi nativi per corsi, lezioni e profili docente, con lingua, accesso, permessi e resa nei layout; categorie solo nei contesti pertinenti. La segreteria può configurare campi di presentazione, email pubblica, riferimenti e altri dati senza codice o schema proprietario. Docente e segreteria modificano i valori secondo le ACL Joomla; l’email dell’account non viene pubblicata automaticamente. Dalle aree backend di corsi e lezioni è disponibile l’accesso alla vista nativa com_fields del contesto corretto."
@@ -1501,7 +1501,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Superata",
-    "prs": "124;867;869;870;873;874;875;876;877;878;879;1308;1548",
+    "prs": "124;867;869;870;873;874;875;876;877;878;879;1308;1548;2279",
     "todo": "Nessuno nel perimetro core SCR-16; ogni ulteriore test con provider remoti e ambienti terzi appartiene alla verifica di installazione o al collaudo esplicito.",
     "tests": "Nessuna per i cinque criteri della diagnostica core. Playback esterno, SMTP, cron, proxy, hosting e AC-53/73/84 restano distinti; la stringa #1746 è tracciata separatamente.",
     "criteria": "Configurazione/diagnostica.  Parametri globali, valori ereditati, provider, template email, task, storage e controlli iniziali. Mostrare funzionalità non configurate con ragione e istruzioni; nessuna credenziale leggibile. Il controllo connessione non deve pubblicare video, alterare gruppi o inviare messaggi reali senza azione esplicita dell'operatore"
@@ -2590,7 +2590,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Superata",
-    "prs": "740;758;760;787;789;816;836;1173;1175;1308;1548;1958",
+    "prs": "740;758;760;787;789;816;836;1173;1175;1308;1548;1958;2279",
     "todo": "Nessuno nel perimetro implementativo: procedure sicure e diagnostica configurativa per Scheduler e provider video con rimedi localizzati e gate ACL/assenza side effect; collaudo reale e prove degradate esterne ancora da eseguire.",
     "tests": "Nessuna per i tre criteri DOC-07: procedure guidate, messaggi specifici e rispetto dei permessi nella diagnostica Joomla.",
     "criteria": "Procedure guidate, test di configurazione e messaggi attuabili per operazioni ad alto rischio."

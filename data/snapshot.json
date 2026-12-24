@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-24T23:07:14.279822+00:00",
+  "generatedAt": "2026-12-24T23:49:26.543198+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "4a2546c45ca8f68d1a659d23b0fb9454d07dde93",
+  "sourceCommit": "3ef9dd55161833d8d66b7f610d7c46d65719d326",
   "progress": 100,
   "developmentProgress": 100,
   "manualAcceptanceProgress": 94.87,
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 5,
+    "issuesOpen": 3,
     "p0": 0,
-    "p1": 4
+    "p1": 2
   },
   "prs": [
+    {
+      "number": 2279,
+      "title": "Corregge diagnostica Cloudflare e visibilità dei campi lezione",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2279",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-24T23:49:03Z",
+      "mergedAt": "2026-12-24T23:49:01Z",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "7e111154402639f731c936fd62b658007bb8a807",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51687805385"
+      }
+    },
     {
       "number": 2278,
       "title": "docs(qa): accettazione VID-06 dopo ricollaudo nativo .86",
@@ -366,9 +386,9 @@
       "milestone": "1.0.0",
       "headSha": "55345557a3e4617b774a8fd95671e66a771076e2",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51639450729"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -386,9 +406,9 @@
       "milestone": "1.0.0",
       "headSha": "562299f314c2c7c74005d1389f53430abc965392",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51631404095"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1735,29 +1755,20 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 2180,
-      "title": "docs(qa): accetta CORE-08 per l’integrazione nativa Privacy Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2180",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-20T21:06:04Z",
-      "mergedAt": "2026-12-20T21:06:01Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "1c2f5ea536cc0c363e80d6ce8378598f659e9a38",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 1575,
+      "title": "Collaudo 1.0.0: verificare feed e changelog nel gestore aggiornamenti Joomla",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1575",
+      "priority": "P2",
+      "labels": [
+        "P2"
+      ],
+      "updated": "2026-12-24T23:19:04Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 2277,
       "title": "Component Diagnostic | Cloudflare in warning",
@@ -1768,41 +1779,6 @@
         "P1"
       ],
       "updated": "2026-12-24T22:51:30Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1575,
-      "title": "Collaudo 1.0.0: verificare feed e changelog nel gestore aggiornamenti Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1575",
-      "priority": "P2",
-      "labels": [
-        "P2"
-      ],
-      "updated": "2026-12-23T13:21:25Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 2182,
-      "title": "HTML5: il primo salvataggio si interrompe entrando con «Enroll and start»",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2182",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-20T21:20:47Z",
-      "milestone": "1.0.0"
-    },
-    {
-      "number": 1763,
-      "title": "Prima pubblicazione: corso di sola consultazione bloccato nonostante il preflight verde",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/1763",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-20T02:35:49Z",
       "milestone": "1.0.0"
     },
     {
@@ -1820,7 +1796,7 @@
   ],
   "manualQa": {
     "schema": 1,
-    "updatedAt": "2026-12-24",
+    "updatedAt": "2026-12-25",
     "cases": [
       {
         "id": "QA-CERT-EXISTING-PDF-001",
@@ -30080,13 +30056,89 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-24_VID06_HTML5_PREVIEW_MISSING.md",
         "evidence_note": "24/12 su tst Joomla 6.2.2, upgrade ufficiale .86 da ZIP verificato, 13/13 estensioni 0.74.86 in Manage. Ripetizione #2275, nuova lezione facoltativa HTML5 #31 nel corso QA #10 V3 draft ID16 senza file: anteprima riporta correttamente «No video file is attached yet.»; rimosso solo #31, due lezioni originali #27/#28 e Published/Version3 Draft invariati. Corso #6 V1 pubblicato #7 in anteprima: durata 25s, readyState=4, riproduzione effettiva 6.392707s, nessun progresso da anteprima. Cumulativo con YouTube .85 ID sintetico indisponibile (metadati specifici e anteprima provider unavailable), Vimeo demo indisponibile e fonte autorizzata ripristina player, Stream invalid source/Read insufficiente e Edit funzionante, signed URL off/on, accesso/revoca distinti, errori di rete e recupero su Mac/iPhone/Android fisici STU-03 e 0% invariato su errori precedenti, Klaro reale .83 rifiuto/selezione/revoca per tre provider e HTML5 indipendente; privacy .85 prima/dopo senza domini remoti osservati, controlli specifici di mapping SDK/HTTP distinti nella CI. Nessuna credenziale, sorgente privata o HAR integrale. Non si attesta ogni errore possibile di ogni servizio né ogni incrocio browser/provider."
+      },
+      {
+        "id": "QA-20261225-AUT03-CONSULTATION-FIRST-PUBLISH-1763",
+        "requirement_ids": [
+          "AUT-03"
+        ],
+        "title": "Prima pubblicazione corso di sola consultazione su tst .86",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-25",
+        "build": {
+          "version": "0.74.86-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51680435689/artifacts/17806789474",
+          "pr": 2276,
+          "commit": "a476fe96c1f4b7cceab958b5cf0f108839d40022"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-25_QA_ISSUE_RETROSPECTIVE.md",
+        "evidence_note": "tst Joomla 6.2.2, nuovo QA #11 V17, un modulo due lezioni Text · Optional non vuote. Consultation only salvata e riletta. Preflight verde; Approve and publish produce V1 Published; corso subito Unpublished, accessi Super Users, nessuna iscrizione. #1763 non riproducibile; AUT-03 già accettato."
+      },
+      {
+        "id": "QA-20261225-HTML5-ENROLL-START-2182",
+        "requirement_ids": [
+          "SCR-07",
+          "VID-03"
+        ],
+        "title": "Primo salvataggio HTML5: Enroll and start con lezione implicita",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-25",
+        "build": {
+          "version": "0.74.86-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51680435689/artifacts/17806789474",
+          "pr": 2276,
+          "commit": "a476fe96c1f4b7cceab958b5cf0f108839d40022"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-25_2182_FIRST_SAVE.md",
+        "evidence_note": "Clone Joomla 6.2.1, PHP 8.4.28, MariaDB 11.8.9, pacchetto ufficiale .86 verificato. Due nuovi account Registered: Enroll and start lesson_id=0, riproduzione integrale e pausa/ripresa stesso URL a 16,005 s; 6/6 HTTP 200, entrambi 100%, DB 1/1 completed e covered_ms=resume_ms=25000. Nessuna modifica runtime o tst; #2182 non riproducibile."
+      },
+      {
+        "id": "QA-20261225-STREAM-DIAGNOSTICS-2277",
+        "requirement_ids": [
+          "SCR-16",
+          "DOC-07"
+        ],
+        "title": "Diagnostica Stream: configurazione locale e verifica remota distinte",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-25",
+        "build": {
+          "version": "0.74.87-dev",
+          "sha256": "39f78819f8b59467b2a8e6e19e5236c0611af703c72479cb6c2904fcebd12d00",
+          "artifact_url": null,
+          "pr": 2279,
+          "commit": "99bf729eda83c65729b64cea1946f72f22677aa1"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-25_2277_STREAM_DIAGNOSTICS.md",
+        "evidence_note": "Clone Joomla nativo, pacchetto costruito dall'esatto sorgente, 7/7 stati diagnostica. Token sintetico salvato/rimosso nei form nativi; configured verde, verifica remota non eseguita, no segreto o connessione provider. Nessun tst/produzione; build locale."
+      },
+      {
+        "id": "QA-20261225-LESSON-FIELD-VISIBILITY-1928",
+        "requirement_ids": [
+          "CORE-10"
+        ],
+        "title": "Visibilità corrente dei campi Joomla nelle lezioni pubblicate",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-25",
+        "build": {
+          "version": "0.74.87-dev",
+          "sha256": "39f78819f8b59467b2a8e6e19e5236c0611af703c72479cb6c2904fcebd12d00",
+          "artifact_url": null,
+          "pr": 2279,
+          "commit": "99bf729eda83c65729b64cea1946f72f22677aa1"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-25_QA_ISSUE_RETROSPECTIVE.md",
+        "evidence_note": "Clone Joomla nativo sintetico, .86 baseline riprodotta, upgrade nativo .87 e nuova pubblicazione. Due assegnazioni, 20/20 transizioni di restrizione/ripristino; valori storici, snapshot e progresso invariati. Dettaglio riservato al manutentore; build locale, non tst."
       }
     ]
   },
   "package": {
-    "name": "JD-Learn-0.74.86-dev",
-    "createdAt": "2026-12-24T23:04:49Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51682284447/artifacts/17808330112"
+    "name": "JD-Learn-0.74.87-dev",
+    "createdAt": "2026-12-24T23:48:30Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51687805385/artifacts/17810093071"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
