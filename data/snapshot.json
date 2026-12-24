@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-24T22:53:26.687107+00:00",
+  "generatedAt": "2026-12-24T23:07:14.279822+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "a476fe96c1f4b7cceab958b5cf0f108839d40022",
+  "sourceCommit": "4a2546c45ca8f68d1a659d23b0fb9454d07dde93",
   "progress": 100,
   "developmentProgress": 100,
   "manualAcceptanceProgress": 94.87,
   "manualAcceptance": {
     "requirements_with_recorded_result": 222,
     "requirements_not_run": 12,
-    "requirements_partial": 10,
-    "requirements_passed": 212,
+    "requirements_partial": 9,
+    "requirements_passed": 213,
     "requirements_failed": 0,
     "coverage_percent": 94.87,
-    "fully_accepted_percent": 90.6
+    "fully_accepted_percent": 91.03
   },
   "macroareas": [
     {
@@ -75,7 +75,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 9,
       "manual_acceptance_coverage_percent": 94.44,
-      "manual_fully_accepted_percent": 88.89,
+      "manual_fully_accepted_percent": 94.44,
       "missing_criteria": 0,
       "unverifiable_criteria": 9,
       "unassessed_criteria": 0
@@ -171,6 +171,26 @@
     "p1": 4
   },
   "prs": [
+    {
+      "number": 2278,
+      "title": "docs(qa): accettazione VID-06 dopo ricollaudo nativo .86",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2278",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-24T23:06:55Z",
+      "mergedAt": "2026-12-24T23:06:53Z",
+      "labels": [
+        "documentation",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "a9c2050133305608e53e8f81f1ad16d16475c90e",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51682284447"
+      }
+    },
     {
       "number": 2276,
       "title": "Corregge il messaggio dell’anteprima HTML5 senza file",
@@ -1730,25 +1750,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "1c2f5ea536cc0c363e80d6ce8378598f659e9a38",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2176,
-      "title": "Supporta video MP4 su hosting condiviso senza ffprobe obbligatorio",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2176",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-20T20:47:16Z",
-      "mergedAt": "2026-12-20T20:47:14Z",
-      "labels": [
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "00d963c35095f067b6635087daa7bfba82a15525",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -30061,13 +30062,31 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-24_VID06_HTML5_PREVIEW_MISSING.md",
         "evidence_note": "24/12 su tst Joomla 6.2.2/.85, sessione Super User, corso QA #10, V3 draft ID16. Aggiunta lezione video opzionale YouTube #29 con ID sintetico indisponibile: editor «This YouTube video is private, unavailable, or cannot be played as an embed.»; salva fallback 25 s e anteprima «Video provider unavailable.»; rimosso soltanto #29, due lezioni iniziali. HTML5 #30 opzionale senza MP4: bozza salvabile, readiness blocca pubblicazione; anteprima autorizzata mostra «Access is no longer available. Reload the lesson.» nonostante diritti validi. Rimossa #30, bozza torna a due lezioni; nessun contenuto pubblicato modificato. Issue #2275 per messaggio errato. Candidata .86 separa no-source autorizzato 422 COM_JLMS_VIDEO_FILE_MISSING e label esistente, mantiene 401/403/404. Nessun test manuale .86 ancora eseguito."
+      },
+      {
+        "id": "QA-20261224-VID06-REAL-ERRORS-CONSENT-FULL",
+        "requirement_ids": [
+          "VID-06"
+        ],
+        "title": "VID-06: ricollaudo file mancante ed errori reali, consenso e assenza di falso progresso",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-24",
+        "build": {
+          "version": "0.74.86-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51680435689/artifacts/17806789474",
+          "pr": 2276,
+          "commit": "a476fe96c1f4b7cceab958b5cf0f108839d40022"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-24_VID06_HTML5_PREVIEW_MISSING.md",
+        "evidence_note": "24/12 su tst Joomla 6.2.2, upgrade ufficiale .86 da ZIP verificato, 13/13 estensioni 0.74.86 in Manage. Ripetizione #2275, nuova lezione facoltativa HTML5 #31 nel corso QA #10 V3 draft ID16 senza file: anteprima riporta correttamente «No video file is attached yet.»; rimosso solo #31, due lezioni originali #27/#28 e Published/Version3 Draft invariati. Corso #6 V1 pubblicato #7 in anteprima: durata 25s, readyState=4, riproduzione effettiva 6.392707s, nessun progresso da anteprima. Cumulativo con YouTube .85 ID sintetico indisponibile (metadati specifici e anteprima provider unavailable), Vimeo demo indisponibile e fonte autorizzata ripristina player, Stream invalid source/Read insufficiente e Edit funzionante, signed URL off/on, accesso/revoca distinti, errori di rete e recupero su Mac/iPhone/Android fisici STU-03 e 0% invariato su errori precedenti, Klaro reale .83 rifiuto/selezione/revoca per tre provider e HTML5 indipendente; privacy .85 prima/dopo senza domini remoti osservati, controlli specifici di mapping SDK/HTTP distinti nella CI. Nessuna credenziale, sorgente privata o HAR integrale. Non si attesta ogni errore possibile di ogni servizio né ogni incrocio browser/provider."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.86-dev",
-    "createdAt": "2026-12-24T22:52:29Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51680435689/artifacts/17806789474"
+    "createdAt": "2026-12-24T23:04:49Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51682284447/artifacts/17808330112"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
