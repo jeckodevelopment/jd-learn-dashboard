@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-24T03:09:19.723897+00:00",
+  "generatedAt": "2026-12-24T08:53:21.302061+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "e792743f60279d9103daec1eb5e180a1622e26a3",
+  "sourceCommit": "9b7aebb6e0b5b541937324e0ff61aa10d09d056d",
   "progress": 100,
   "developmentProgress": 100,
-  "manualAcceptanceProgress": 92.31,
+  "manualAcceptanceProgress": 93.16,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 216,
-    "requirements_not_run": 18,
-    "requirements_partial": 19,
+    "requirements_with_recorded_result": 218,
+    "requirements_not_run": 16,
+    "requirements_partial": 21,
     "requirements_passed": 197,
     "requirements_failed": 0,
-    "coverage_percent": 92.31,
+    "coverage_percent": 93.16,
     "fully_accepted_percent": 84.19
   },
   "macroareas": [
@@ -138,7 +138,7 @@
       "software_missing_criteria": 0,
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
-      "manual_acceptance_coverage_percent": 74.51,
+      "manual_acceptance_coverage_percent": 78.43,
       "manual_fully_accepted_percent": 70.59,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
@@ -171,6 +171,26 @@
     "p1": 3
   },
   "prs": [
+    {
+      "number": 2261,
+      "title": "QA: prove privacy e consenso reale su tst (.83)",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2261",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-24T08:53:02Z",
+      "mergedAt": "2026-12-24T08:53:00Z",
+      "labels": [
+        "documentation",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "05040f7d1b2b1b0f00a3137e418be1e36b8403c0",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51548007624"
+      }
+    },
     {
       "number": 2260,
       "title": "QA: accettazione completa SECDEV-05 su tst (.83)",
@@ -387,9 +407,9 @@
       "milestone": "1.0.0",
       "headSha": "8f4b4c5c323ab087d69d4109bbc5ee66942e50cc",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51196725463"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1734,26 +1754,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 2163,
-      "title": "Documenta il collaudo EDGE-14 su fixture di laboratorio",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2163",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-20T04:09:41Z",
-      "mergedAt": "2026-12-20T04:09:40Z",
-      "labels": [
-        "documentation",
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "a2fac7e8e2d80409c2db10fd7dd3a272d06fe45d",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1807,7 +1807,7 @@
   ],
   "manualQa": {
     "schema": 1,
-    "updatedAt": "2026-12-23",
+    "updatedAt": "2026-12-24",
     "cases": [
       {
         "id": "QA-CERT-EXISTING-PDF-001",
@@ -29545,13 +29545,54 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-23_SECDEV05_TST_083.md",
         "evidence_note": "5/5 cumulativi AC-114: .83 su tst 13/13, Stream reale 25 s end, sorgente assente senza iframe/credito e ripresa 25 s, tre upload rifiutati e ZIP valido privato; bozza riportata a 3 lezioni e 0 materiali. Storage/accesso e limiti su Joomla reali già documentati; ClamAV reale e 214 verifiche per ciascuna matrice PHP 8.3 .83. Redirect/TLS controllati e logger Joomla realmente scritto con marker sintetico assente. Nessun audit indipendente o certificazione di ambienti terzi, SEC-P5 separato."
+      },
+      {
+        "id": "QA-20261224-TST-083-PRIVACY-RETENTION-EXPORT",
+        "requirement_ids": [
+          "SEC-P3"
+        ],
+        "title": "Export e retention nativi su hosting reale, rimozione e restore su clone",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-24",
+        "build": {
+          "version": "0.74.83-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51377245297/artifacts/17681724065",
+          "pr": 2259,
+          "commit": "405b938555afa8c3aa24236e8e13334a33ab8fb9"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-24_TST_PRIVACY_CMP.md",
+        "evidence_note": "Export account sintetico in 10 domini JD Learn byte-identico prima/dopo, review retention 5 intervalli e blocco rimozione per attestato, registro MAIL-11 separato dal registro Joomla; ripristinate le impostazioni. Prove isolate cumulative rimozione/restore/replay e ruoli; policy del titolare, backup del sito target e cookie/provider completi restano distinti."
+      },
+      {
+        "id": "QA-20261224-TST-083-KLARO-REAL-PROVIDERS",
+        "requirement_ids": [
+          "VID-02",
+          "VID-04",
+          "VID-06",
+          "PRI-03",
+          "SEC-P4",
+          "PVD-03"
+        ],
+        "title": "Klaro reale temporaneo su tst, anteprima e consenso selettivo dei provider",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-24",
+        "build": {
+          "version": "0.74.83-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51377245297/artifacts/17681724065",
+          "pr": 2259,
+          "commit": "405b938555afa8c3aa24236e8e13334a33ab8fb9"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-24_TST_PRIVACY_CMP.md",
+        "evidence_note": "Rifiuto/consenso individuale/revoca reale sui tre provider esterni; Stream video 25 s a 5,43 s effettivi e iframe rimosso, HTML5 indipendente; Vimeo e YouTube iframe/SDK reali. Metadati Stream 25 s e invalid source distinto; nuovo YouTube silenzioso 4 s rilevati ma playback fermo a 0. Fixture e configurazione ripristinati; nessuna variazione iscrizioni. Evidenze DOM, non cattura rete/cookie/log integrale, non prova discente. Stallo YouTube identico sul sito originale (0 s, readyState 0), senza Joomla; nessuna attribuzione di difetto del componente."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.83-dev",
-    "createdAt": "2026-12-23T17:37:17Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51394562266/artifacts/17688019631"
+    "createdAt": "2026-12-24T08:52:27Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51548007624/artifacts/17753116299"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

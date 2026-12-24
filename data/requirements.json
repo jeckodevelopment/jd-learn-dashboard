@@ -161,7 +161,7 @@
     "manual": "Parziale",
     "prs": "138;198;456;460;537;1287;1474;1843;2176;2216;2223",
     "todo": "Nessuno nel perimetro software 1.0.0; vedere evidenze e verifiche residue, non equivale a collaudo.",
-    "tests": "Su .82 tst: due trascrizioni salvate, pubblicazione V1 riservata e nuova bozza V2 con trascrizioni/riferimenti identici; durata automatica YouTube 597 s e ripiego Vimeo 62 s. Stream/HTML5 positivi .81; YouTube ancora a 0:00, Vimeo positivo non acquisito in questo contesto, anteprime/diagnosi reali complete non ancora attestate.",
+    "tests": "Metadati Stream 25 s e sorgente invalida distinta, YouTube 4 s rilevati ma non riprodotti; anteprima Vimeo reale, HTML5 disponibile; restano esiti playback e contesti/browser completi.",
     "criteria": "Editor.  Campi: provider, URL/ID video, titolo, poster locale, trascrizione, eventuali sottotitoli, regola e soglia di completamento. Anteprima e verifica della configurazione; durata letta dal player o dalle API quando disponibile, altrimenti inserita come valore dichiarato. Niente credenziali per singola lezione o codice embed arbitrario come modalità normale. L'importazione automatica di metadati è limitata agli endpoint ufficiali e non deve trasformarsi in un recupero server di URL arbitrari"
   },
   {
@@ -183,7 +183,7 @@
     "manual": "Parziale",
     "prs": "198;1124;1267;1288;2178;2184",
     "todo": "Nessuno nel perimetro software 1.0.0: 2 criteri implementati con evidenze. I due criteri non verificabili dipendono da scansioni su browser, provider e hosting configurati.",
-    "tests": "Stream reale .81 su tst, playback 25 s, iframe senza firma 401 e download con grant di visione 403; policy Blocked zero iframe. Restano assenza segreti in Network/cache/log e risorse remote prima/dopo consenso e revoca nell’intera matrice AC-28/29.",
+    "tests": "Consentito separatamente Stream reale riprodotto e rimosso alla revoca, dopo reload zero iframe/script esterni in DOM; locale e Vimeo/YouTube coerenti. Restano tracciamento completo cache/log/traffico e poster discente.",
     "criteria": "Token Cloudflare.  Per i video riservati verificare sul server identità, livello di accesso corrente, disponibilità del corso e ulteriori vincoli didattici prima di rilasciare un token. Richiedere signed URLs sul contenuto, impostare durata limitata e rinnovo autorizzato, non abilitare il download salvo scelta esplicita. Nessuna chiave API o chiave di firma nel browser, nei contenuti o nei log. La restrizione di dominio è complementare, non sostituisce il controllo utente. Anche poster e altre risorse esterne devono rispettare la configurazione di riservatezza e consenso"
   },
   {
@@ -205,7 +205,7 @@
     "manual": "Parziale",
     "prs": "533;535;1125;1288;1385;1386",
     "todo": "Nessuno nel perimetro software 1.0.0: consenso, errori provider e assenza di completamenti impliciti sono coperti da test. Due criteri restano non verificabili con SDK simulati: risposte live e CMP reale.",
-    "tests": "Tre anteprime esterne bloccate realmente su tst, HTML5 locale disponibile; Vimeo mostra indisponibilità e la fonte stessa errore di diritti. Restano CMP reale, traffico e SDK/poster, altre configurazioni e messaggi provider.",
+    "tests": "CMP Klaro reale su tst con tre provider distinti; Stream positivo, rifiuto e revoca tutte e tre, sorgente Stream invalida distinta. Restano matrice errori provider/rete, discente e traffico/log completi.",
     "criteria": "Privacy e disponibilità.  Non caricare iframe, SDK, poster remoti o richieste al provider prima delle condizioni di caricamento configurate dal sito. Gestire consenso non disponibile/rifiutato, video eliminato, embed disabilitato, errore rete e restrizione di dominio con messaggi distinti. Nessun errore attribuisce un completamento automatico. La compatibilità con il gestore consensi adottato dal sito e l'eventuale alternativa didattica sono da definire"
   },
   {
@@ -733,7 +733,7 @@
     "manual": "Parziale",
     "prs": "177;198;1337;1592",
     "todo": "Nessuno nel perimetro software 1.0.0.",
-    "tests": "Su Joomla provato YouTube con rifiuto, consenso e revoca nel DOM tramite integrazione simulata. Restano CMP reale, CSP, tracce di rete, browser e provider sul sito target.",
+    "tests": "CMP Klaro reale su tst in anteprima, rifiuto/consenso/revoca effettivi e DOM verificato; restano CMP/CSP e traffico/cookie/storage completi con ruolo discente e browser mobili.",
     "criteria": "Provider video esterni caricati solo secondo la configurazione del sito e le scelte di consenso applicabili; prima del caricamento usare una schermata locale e indicare il provider. Il consenso per un embed non va confuso con la base del trattamento dei progressi. Nessuna telemetria esterna del componente attiva per default"
   },
   {
@@ -1987,7 +1987,7 @@
     "manual": "Parziale",
     "prs": "1;198;1335",
     "todo": "Nessuno nel perimetro software 1.0.0.",
-    "tests": "AC-99: con YouTube verificati presenza del player, blocco senza iframe, e alternativa con 50% senza credito video. Restano riproduzione, salvataggi, ripresa, consenso, errori e copertura degli altri provider.",
+    "tests": "Player Stream positivo, Vimeo/YouTube caricati dopo consenso; tutti rimossi alla revoca. Restano playback YouTube, progressi discente e matrice completa provider/browser.",
     "criteria": "Player uniforme.  Eventi player normalizzati e distruzione ordinata al cambio lezione/consenso. Il nucleo mantiene le regole di copertura, salvataggio e completamento. L'adapter dichiara le capacita effettive della sorgente; una regola non supportata non puo essere pubblicata. Nessuna chiamata remota a ogni evento di progresso"
   },
   {
@@ -2655,10 +2655,10 @@
     "area": "SEC",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "822;824;850;852",
     "todo": "Nessuno sui due criteri SEC-P3 dopo PR #852 e verifiche CI; il titolare deve definire ed esercitare retention e backup.",
-    "tests": "Collaudi Joomla manuali con ruoli reali, export e rimozione con dati di prova, backup/restore e replay richieste, cookie/provider e approvazione della policy del titolare; CI non equivale all'accettazione.",
+    "tests": "Export reale, retention 5 intervalli, preview con veto, consensi nativi e rimozione/restore/replay su clone isolato; restano policy del titolare, cookie/provider e backup specifico sul target.",
     "criteria": "Privacy by design: dati e trattamenti, export/cancellazione Joomla, retention email/progressi/attestati, backup e diritti; verifiche con account di prova."
   },
   {
@@ -2666,10 +2666,10 @@
     "area": "SEC",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "748;1343",
     "todo": "Nessuno nel perimetro software approvato; CI completa candidata obbligatoria.",
-    "tests": "Scansioni Joomla e CMP effettive con provider reali, desktop/mobile, cookie e storage di terze parti, revoca, CSP e classificazione privacy. Gate finale e collaudo non eseguiti.",
+    "tests": "Klaro temporaneo su tst, rifiuto/selezione/revoca effettivi per tre provider, HTML5 indipendente; restano traffico e cookie/storage integrali, CSP, browser mobili e prova discente.",
     "criteria": "Inventario cookie/storage, integrazione CMP e video, scansioni browser e guida IT/EN per amministratori."
   },
   {
