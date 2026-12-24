@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-24T21:29:08.907033+00:00",
+  "generatedAt": "2026-12-24T21:39:20.902516+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "5761ccfb57b7ef6aba73e28501cc09d49d5329eb",
+  "sourceCommit": "565d9bd4489be0b9b03ffc569bc8b803dbbfa486",
   "progress": 100,
   "developmentProgress": 100,
-  "manualAcceptanceProgress": 94.44,
+  "manualAcceptanceProgress": 94.87,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 221,
-    "requirements_not_run": 13,
-    "requirements_partial": 14,
-    "requirements_passed": 207,
+    "requirements_with_recorded_result": 222,
+    "requirements_not_run": 12,
+    "requirements_partial": 13,
+    "requirements_passed": 209,
     "requirements_failed": 0,
-    "coverage_percent": 94.44,
-    "fully_accepted_percent": 88.46
+    "coverage_percent": 94.87,
+    "fully_accepted_percent": 89.32
   },
   "macroareas": [
     {
@@ -59,7 +59,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 4,
       "manual_acceptance_coverage_percent": 100,
-      "manual_fully_accepted_percent": 89.47,
+      "manual_fully_accepted_percent": 94.74,
       "missing_criteria": 0,
       "unverifiable_criteria": 4,
       "unassessed_criteria": 0
@@ -74,8 +74,8 @@
       "software_missing_criteria": 0,
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 9,
-      "manual_acceptance_coverage_percent": 88.89,
-      "manual_fully_accepted_percent": 83.33,
+      "manual_acceptance_coverage_percent": 94.44,
+      "manual_fully_accepted_percent": 88.89,
       "missing_criteria": 0,
       "unverifiable_criteria": 9,
       "unassessed_criteria": 0
@@ -171,6 +171,26 @@
     "p1": 3
   },
   "prs": [
+    {
+      "number": 2272,
+      "title": "docs(qa): accettazioni VID-01 e STU-05 sui quattro provider reali",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2272",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-24T21:38:57Z",
+      "mergedAt": "2026-12-24T21:38:55Z",
+      "labels": [
+        "documentation",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "fe4e12dadb54209a80eed2826d6d7d22b775a74f",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51670269236"
+      }
+    },
     {
       "number": 2271,
       "title": "docs(qa): accettazioni VID-07, VID-04 e SECDEV-06 dopo rotazione Stream reale",
@@ -1729,26 +1749,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "2c1566f75d48b65ba0e572bd17bfce15d1b03799",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2174,
-      "title": "docs(qa): accetta UI-16 dopo conferma e revoca del consenso",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2174",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-20T18:58:17Z",
-      "mergedAt": "2026-12-20T18:58:15Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "983ccefce185488edf211b63a167c4b87c6f51d1",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -29923,13 +29923,49 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-24_STREAM_CREDENTIALS_ROTATION_FULL.md",
         "evidence_note": "24/12 titolare su tst .85: nuovo token limitato a Account/Stream Read, nessun altro servizio; video non disponibile. Stesso token, solo modifica a Stream Edit, nessun nuovo valore: player presente; vecchio token di test revocato, video funziona dopo reload (22:17:29 CET). Console Safari 22:12:34: apiCredentialMarker=false, storageCredentialKeys=0, storageJwt=false, streamPlayer=true. Diagnostica mostra token memorizzato e campo vuoto (22:13:22). Il titolare conferma 22:15:53 ricerca locale del valore del nuovo token assente nei log hosting e Joomla, access_log ed error_log; nessun contenuto di log o valore acquisito. Cumulativo con grant/renew/expiry, signed URL A/B e poster protetto EDGE-12, CMP reale, export nativo, ruolo delegato negato, crypto e DB su Joomla installata con marker sintetico, cache/proxy, quiz e pacchetto. Nessun audit di ogni configurazione esterna, backup hosting o HAR integrale."
+      },
+      {
+        "id": "QA-20261224-VID01-REAL-CAPABILITIES-FULL",
+        "requirement_ids": [
+          "VID-01"
+        ],
+        "title": "VID-01: Capacità dei quattro provider reali",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-24",
+        "build": {
+          "version": "0.74.85-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51631404084/artifacts/17786009837",
+          "pr": 2266,
+          "commit": "c357e63bd562767235c9d4766a0fa73fe15e10df"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-24_VID01_STU05_REAL_CAPABILITIES.md",
+        "evidence_note": "Cumulativo su Joomla tst .85, Safari macOS, titolare: YouTube (discente QA Player, corso #10) selettore velocità 1,5×, pausa, refresh e ripresa, conferma complessiva 22:24:33; HTML5 #6 (preferenza 1,5×, passaggio 2×, refresh), Stream #7 (velocità effettivamente offerte e refresh), conferma 22:26:11; Vimeo autorizzato in anteprima nuova bozza, velocità e sottotitoli ove offerti con refresh, conferma 22:26:54. Le conferme sono complessive; non sono stati rilevati numericamente tutti i rate o le lingue per sorgente. Cumulativo con playback/ripresa reale dei quattro provider, Vimeo .69 con English effettivo e preferenza locale 0%, 1,25× e 0,5× effettivi, HTML5 .84 2× e Stream .81 1,5× effettivi in anteprima, consenso/adapter disabilitato senza credito, Safari macOS/iOS e Chrome Android fisici per normale tracking; contract dei quattro adapter e fallback storage/tracce assenti verificati nelle regressioni esistenti, non attribuiti a prova fisica. Preferenze non sincronizzate tra browser; disponibilità effettiva dipende dalla sorgente. Nessun nuovo test CI, nessuna modifica runtime."
+      },
+      {
+        "id": "QA-20261224-STU05-REAL-PREFERENCES-FULL",
+        "requirement_ids": [
+          "STU-05"
+        ],
+        "title": "STU-05: Velocità, lingua e preferenze locali sui provider reali",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-24",
+        "build": {
+          "version": "0.74.85-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51631404084/artifacts/17786009837",
+          "pr": 2266,
+          "commit": "c357e63bd562767235c9d4766a0fa73fe15e10df"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-24_VID01_STU05_REAL_CAPABILITIES.md",
+        "evidence_note": "Cumulativo su Joomla tst .85, Safari macOS, titolare: YouTube (discente QA Player, corso #10) selettore velocità 1,5×, pausa, refresh e ripresa, conferma complessiva 22:24:33; HTML5 #6 (preferenza 1,5×, passaggio 2×, refresh), Stream #7 (velocità effettivamente offerte e refresh), conferma 22:26:11; Vimeo autorizzato in anteprima nuova bozza, velocità e sottotitoli ove offerti con refresh, conferma 22:26:54. Le conferme sono complessive; non sono stati rilevati numericamente tutti i rate o le lingue per sorgente. Cumulativo con playback/ripresa reale dei quattro provider, Vimeo .69 con English effettivo e preferenza locale 0%, 1,25× e 0,5× effettivi, HTML5 .84 2× e Stream .81 1,5× effettivi in anteprima, consenso/adapter disabilitato senza credito, Safari macOS/iOS e Chrome Android fisici per normale tracking; contract dei quattro adapter e fallback storage/tracce assenti verificati nelle regressioni esistenti, non attribuiti a prova fisica. Preferenze non sincronizzate tra browser; disponibilità effettiva dipende dalla sorgente. Nessun nuovo test CI, nessuna modifica runtime."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.85-dev",
-    "createdAt": "2026-12-24T21:26:49Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51668897985/artifacts/17803030069"
+    "createdAt": "2026-12-24T21:38:16Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51670269236/artifacts/17803257022"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

@@ -147,10 +147,10 @@
     "area": "VID",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Superata",
     "prs": "198;456;460;533;535;539;541;543;570;572;1120;1287",
     "todo": "Nessuno nel perimetro software 1.0.0; vedere evidenze e verifiche residue, non equivale a collaudo.",
-    "tests": "Collaudo sui quattro provider reali, capacità opzionali, consenso e controlli/attribuzioni native.",
+    "tests": "Nessuna nel perimetro del requisito: controlli opzionali e preferenze locali cumulativamente verificati; non si attesta la presenza di ogni traccia su ogni sorgente né ogni incrocio browser/provider.",
     "criteria": "Astrazione comune.  Implementare adapter come plugin Joomla del gruppo dedicato jlmsvideo, secondo il contratto della sezione 37, con elenco esplicito delle capacità disponibili: durata, seek/ripresa, cambio velocità, sottotitoli, eventi e riproduzione protetta. SDK e differenze di provider non devono entrare nelle regole di calcolo del completamento. Ogni adapter applica le condizioni del proprio servizio; non altera o oscura arbitrariamente controlli, attribuzioni o elementi del player"
   },
   {
@@ -367,10 +367,10 @@
     "area": "STU",
     "state": "Completata",
     "scope": "Misto",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "258;276;1282;2266",
     "todo": "Nessuno nel perimetro approvato 1.0.0.",
-    "tests": "AC-91/93 parziali: Vimeo/Chrome precedente, Stream .81 in anteprima e HTML5 applicano velocità 1,5× effettiva; preferenza locale verificata, ripristinata. Restano discente, tracce effettive, YouTube, browser/account, storage negato e consenso. Segnalibri e appunti esclusi. Su .85 Safari reale la ripresa/completamento del discente Stream funzionano. Restano riscontro effettivo delle preferenze velocità/lingua discente su tutti i provider/browser, storage negato e consenso.",
+    "tests": "Nessuna nel perimetro del requisito: controlli opzionali e preferenze locali cumulativamente verificati; non si attesta la presenza di ogni traccia su ogni sorgente né ogni incrocio browser/provider.",
     "criteria": "Lingua e velocità quando supportate dai player."
   },
   {
