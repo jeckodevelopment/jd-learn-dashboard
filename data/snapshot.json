@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-24T08:53:21.302061+00:00",
+  "generatedAt": "2026-12-24T09:55:54.190647+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "9b7aebb6e0b5b541937324e0ff61aa10d09d056d",
+  "sourceCommit": "ba8de60f3346fda8aca688989baf33f8883424a7",
   "progress": 100,
   "developmentProgress": 100,
   "manualAcceptanceProgress": 93.16,
@@ -171,6 +171,26 @@
     "p1": 3
   },
   "prs": [
+    {
+      "number": 2263,
+      "title": "fix(video): errore 413 per upload MP4 oltre il limite PHP",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2263",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-24T09:55:31Z",
+      "mergedAt": "2026-12-24T09:55:29Z",
+      "labels": [
+        "bug",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "4bb2e77a0d1d4fd3d8e90cf9fcbb134015267897",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51558403604"
+      }
+    },
     {
       "number": 2261,
       "title": "QA: prove privacy e consenso reale su tst (.83)",
@@ -367,9 +387,9 @@
       "milestone": "1.0.0",
       "headSha": "33fb1601587627a1a03825b1e4d31c5548dc4827",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51202100208"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -387,9 +407,9 @@
       "milestone": "1.0.0",
       "headSha": "210dd232afe62bd14453d52c0f9ab540e2f14b4b",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51199639531"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1729,26 +1749,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "0f96d9a9572369438bb675917d0b0476182b16ce",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2165,
-      "title": "Record CORE-20 Joomla checks for delegated roles and filters",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2165",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-20T11:56:10Z",
-      "mergedAt": "2026-12-20T11:56:08Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "982e1fae2da2fb9328c471db4937560c7f2ef32a",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -29586,13 +29586,32 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-24_TST_PRIVACY_CMP.md",
         "evidence_note": "Rifiuto/consenso individuale/revoca reale sui tre provider esterni; Stream video 25 s a 5,43 s effettivi e iframe rimosso, HTML5 indipendente; Vimeo e YouTube iframe/SDK reali. Metadati Stream 25 s e invalid source distinto; nuovo YouTube silenzioso 4 s rilevati ma playback fermo a 0. Fixture e configurazione ripristinati; nessuna variazione iscrizioni. Evidenze DOM, non cattura rete/cookie/log integrale, non prova discente. Stallo YouTube identico sul sito originale (0 s, readyState 0), senza Joomla; nessuna attribuzione di difetto del componente."
+      },
+      {
+        "id": "QA-20261224-MP4-POST-LIMIT-2262",
+        "requirement_ids": [
+          "LES-04",
+          "HTTP-06"
+        ],
+        "title": "Upload MP4 oltre post_max_size con task mantenuto",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-24",
+        "build": {
+          "version": "0.74.83-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51377245297/artifacts/17681724065",
+          "pr": 2259,
+          "commit": "405b938555afa8c3aa24236e8e13334a33ab8fb9"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-24_MP4_POST_LIMIT.md",
+        "evidence_note": "Clone reale Joomla .83 installata, configurazione PHP 32M osservata su tst e riprodotta localmente. Prima: 31 MiB 303 e 33 MiB 200 dashboard senza errore. Dopo patch locale mirata del solo action, non artefatto .83 originale: 31 MiB 303, 33 MiB 413 localizzato con stato DB invariato, GET 405, POST senza CSRF 403. Candidata .84 e ricollaudo su tst ancora da verificare; nessuna accettazione integrale aggiunta."
       }
     ]
   },
   "package": {
-    "name": "JD-Learn-0.74.83-dev",
-    "createdAt": "2026-12-24T08:52:27Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51548007624/artifacts/17753116299"
+    "name": "JD-Learn-0.74.84-dev",
+    "createdAt": "2026-12-24T09:54:13Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51558403604/artifacts/17757081746"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
