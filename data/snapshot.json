@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-24T21:09:52.107238+00:00",
+  "generatedAt": "2026-12-24T21:29:08.907033+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "f803b8a6ab5c14cbd4af2b9e20164ea3d34aa967",
+  "sourceCommit": "5761ccfb57b7ef6aba73e28501cc09d49d5329eb",
   "progress": 100,
   "developmentProgress": 100,
-  "manualAcceptanceProgress": 93.59,
+  "manualAcceptanceProgress": 94.44,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 219,
-    "requirements_not_run": 15,
-    "requirements_partial": 15,
-    "requirements_passed": 204,
+    "requirements_with_recorded_result": 221,
+    "requirements_not_run": 13,
+    "requirements_partial": 14,
+    "requirements_passed": 207,
     "requirements_failed": 0,
-    "coverage_percent": 93.59,
-    "fully_accepted_percent": 87.18
+    "coverage_percent": 94.44,
+    "fully_accepted_percent": 88.46
   },
   "macroareas": [
     {
@@ -74,8 +74,8 @@
       "software_missing_criteria": 0,
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 9,
-      "manual_acceptance_coverage_percent": 83.33,
-      "manual_fully_accepted_percent": 72.22,
+      "manual_acceptance_coverage_percent": 88.89,
+      "manual_fully_accepted_percent": 83.33,
       "missing_criteria": 0,
       "unverifiable_criteria": 9,
       "unassessed_criteria": 0
@@ -138,8 +138,8 @@
       "software_missing_criteria": 0,
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
-      "manual_acceptance_coverage_percent": 80.39,
-      "manual_fully_accepted_percent": 72.55,
+      "manual_acceptance_coverage_percent": 82.35,
+      "manual_fully_accepted_percent": 74.51,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -171,6 +171,26 @@
     "p1": 3
   },
   "prs": [
+    {
+      "number": 2271,
+      "title": "docs(qa): accettazioni VID-07, VID-04 e SECDEV-06 dopo rotazione Stream reale",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2271",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-24T21:28:45Z",
+      "mergedAt": "2026-12-24T21:28:43Z",
+      "labels": [
+        "documentation",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "9d22e048dfed794e6aa535b3528d3da1b93ad42d",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51668897985"
+      }
+    },
     {
       "number": 2270,
       "title": "docs(qa): accettazioni VID-02 e PVD-03 sui quattro provider reali",
@@ -346,9 +366,9 @@
       "milestone": "1.0.0",
       "headSha": "e82ff19d5c076a0e90a9b92a24c0d5eb9870e98a",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51394562266"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1729,26 +1749,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "983ccefce185488edf211b63a167c4b87c6f51d1",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2173,
-      "title": "docs(release): rinvia Cloudflare Stream oltre la 1.0.0",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2173",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-20T18:58:05Z",
-      "mergedAt": "2026-12-20T18:58:03Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "e8cb67e18c4a0866160a3bc81cb1ffe57d42f30d",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -29869,13 +29869,67 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-24_VID02_PVD03_REAL_PROVIDERS.md",
         "evidence_note": "Titolare su Safari macOS, Joomla .85 su tst: 21:50 conferma YouTube reale da QA Player nel corso #10; Vimeo demo 76979871 non disponibile nell'aula, riproduce direttamente nel suo browser (causa non determinata); nella nuova bozza sostituito soltanto il riferimento con video Vimeo di prova autorizzato del titolare, anteprima/metadati funzionanti confermati 21:55. YouTube come QA Player nella versione pubblicata: pausa/refresh/ripresa dalla posizione confermata (esito positivo 21:57, secondi esatti non misurati). Non registrati riferimenti privati o token. Cumulativo con editor/trascrizioni/versioning .82, poster reale .85, Vimeo reale .69 discente, HTML5 .85, Stream .85, CMP reale e no progress/remoto per batch in Joomla controllata; nessuna attestazione di ogni fonte, browser, capacità opzionale o benchmark."
+      },
+      {
+        "id": "QA-20261224-VID07-STREAM-SCOPE-FULL",
+        "requirement_ids": [
+          "VID-07"
+        ],
+        "title": "VID-07: portale Stream e permessi minimi reali",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-24",
+        "build": {
+          "version": "0.74.85-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51631404084/artifacts/17786009837",
+          "pr": 2266,
+          "commit": "c357e63bd562767235c9d4766a0fa73fe15e10df"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-24_STREAM_CREDENTIALS_ROTATION_FULL.md",
+        "evidence_note": "24/12 titolare su tst .85: nuovo token limitato a Account/Stream Read, nessun altro servizio; video non disponibile. Stesso token, solo modifica a Stream Edit, nessun nuovo valore: player presente; vecchio token di test revocato, video funziona dopo reload (22:17:29 CET). Console Safari 22:12:34: apiCredentialMarker=false, storageCredentialKeys=0, storageJwt=false, streamPlayer=true. Diagnostica mostra token memorizzato e campo vuoto (22:13:22). Il titolare conferma 22:15:53 ricerca locale del valore del nuovo token assente nei log hosting e Joomla, access_log ed error_log; nessun contenuto di log o valore acquisito. Cumulativo con grant/renew/expiry, signed URL A/B e poster protetto EDGE-12, CMP reale, export nativo, ruolo delegato negato, crypto e DB su Joomla installata con marker sintetico, cache/proxy, quiz e pacchetto. Nessun audit di ogni configurazione esterna, backup hosting o HAR integrale."
+      },
+      {
+        "id": "QA-20261224-VID04-STREAM-PRIVACY-FULL",
+        "requirement_ids": [
+          "VID-04"
+        ],
+        "title": "VID-04: grant, poster, consenso e assenza credenziali su hosting",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-24",
+        "build": {
+          "version": "0.74.85-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51631404084/artifacts/17786009837",
+          "pr": 2266,
+          "commit": "c357e63bd562767235c9d4766a0fa73fe15e10df"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-24_STREAM_CREDENTIALS_ROTATION_FULL.md",
+        "evidence_note": "24/12 titolare su tst .85: nuovo token limitato a Account/Stream Read, nessun altro servizio; video non disponibile. Stesso token, solo modifica a Stream Edit, nessun nuovo valore: player presente; vecchio token di test revocato, video funziona dopo reload (22:17:29 CET). Console Safari 22:12:34: apiCredentialMarker=false, storageCredentialKeys=0, storageJwt=false, streamPlayer=true. Diagnostica mostra token memorizzato e campo vuoto (22:13:22). Il titolare conferma 22:15:53 ricerca locale del valore del nuovo token assente nei log hosting e Joomla, access_log ed error_log; nessun contenuto di log o valore acquisito. Cumulativo con grant/renew/expiry, signed URL A/B e poster protetto EDGE-12, CMP reale, export nativo, ruolo delegato negato, crypto e DB su Joomla installata con marker sintetico, cache/proxy, quiz e pacchetto. Nessun audit di ogni configurazione esterna, backup hosting o HAR integrale."
+      },
+      {
+        "id": "QA-20261224-SECDEV06-REAL-ROTATION-FULL",
+        "requirement_ids": [
+          "SECDEV-06"
+        ],
+        "title": "SECDEV-06: rotazione reale Stream, segreti e dati cumulativi",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-24",
+        "build": {
+          "version": "0.74.85-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51631404084/artifacts/17786009837",
+          "pr": 2266,
+          "commit": "c357e63bd562767235c9d4766a0fa73fe15e10df"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-24_STREAM_CREDENTIALS_ROTATION_FULL.md",
+        "evidence_note": "24/12 titolare su tst .85: nuovo token limitato a Account/Stream Read, nessun altro servizio; video non disponibile. Stesso token, solo modifica a Stream Edit, nessun nuovo valore: player presente; vecchio token di test revocato, video funziona dopo reload (22:17:29 CET). Console Safari 22:12:34: apiCredentialMarker=false, storageCredentialKeys=0, storageJwt=false, streamPlayer=true. Diagnostica mostra token memorizzato e campo vuoto (22:13:22). Il titolare conferma 22:15:53 ricerca locale del valore del nuovo token assente nei log hosting e Joomla, access_log ed error_log; nessun contenuto di log o valore acquisito. Cumulativo con grant/renew/expiry, signed URL A/B e poster protetto EDGE-12, CMP reale, export nativo, ruolo delegato negato, crypto e DB su Joomla installata con marker sintetico, cache/proxy, quiz e pacchetto. Nessun audit di ogni configurazione esterna, backup hosting o HAR integrale."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.85-dev",
-    "createdAt": "2026-12-24T21:06:57Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51666027471/artifacts/17801735388"
+    "createdAt": "2026-12-24T21:26:49Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51668897985/artifacts/17803030069"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

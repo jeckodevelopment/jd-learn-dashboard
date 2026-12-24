@@ -180,10 +180,10 @@
     "area": "VID",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "198;1124;1267;1288;2178;2184",
     "todo": "Nessuno nel perimetro software 1.0.0: 2 criteri implementati con evidenze. I due criteri non verificabili dipendono da scansioni su browser, provider e hosting configurati.",
-    "tests": "Consentito separatamente Stream reale riprodotto e rimosso alla revoca, dopo reload zero iframe/script esterni in DOM; locale e Vimeo/YouTube coerenti. Restano tracciamento completo cache/log/traffico e poster discente. Su .85 Safari reale, sospensione e diniego alla pausa/refresh 403; riattivazione con Completed invariato; aula no-store e origini Stream attese osservate. Restano tracciamento integrale cache/log/traffico e poster discente.",
+    "tests": "Nessuna per i quattro criteri del componente sul target di prova: grant/rinnovo, poster/consenso, dati tecnici e log verificati cumulativamente. Audit globale CMP/CSP e hosting terzi distinti.",
     "criteria": "Token Cloudflare.  Per i video riservati verificare sul server identità, livello di accesso corrente, disponibilità del corso e ulteriori vincoli didattici prima di rilasciare un token. Richiedere signed URLs sul contenuto, impostare durata limitata e rinnovo autorizzato, non abilitare il download salvo scelta esplicita. Nessuna chiave API o chiave di firma nel browser, nei contenuti o nei log. La restrizione di dominio è complementare, non sostituisce il controllo utente. Anche poster e altre risorse esterne devono rispettare la configurazione di riservatezza e consenso"
   },
   {
@@ -213,10 +213,10 @@
     "area": "VID",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Superata",
     "prs": "1289",
     "todo": "Nessuno nel software del rilascio 1; nessuna nuova API di upload, libreria remota o gestione portale è richiesta.",
-    "tests": "AC-27/93: creare e amministrare un video nel portale provider, collegare ID/URL consentito, validare metadati/pubblicazione/riproduzione; provare i permessi minimi Cloudflare con account reale. Vedere docs/QA_TESTBOOK.md.",
+    "tests": "Nessuna per i tre criteri 1.0.0: gestione portale e riferimento reale, scope Stream Edit dedicato necessario rispetto a Read, esclusioni documentate.",
     "criteria": "Gestione della libreria.  Nel primo rilascio caricare e amministrare i video nei portali dei provider, poi collegarli dal LMS. Upload diretto da Joomla, selettore remoto dell'intera libreria e sincronizzazione editoriale sono evoluzioni fuori dal rilascio 1, non implicite nel supporto del player. Gli accessi API necessari alla firma Cloudflare restano comunque nel primo rilascio"
   },
   {
@@ -2237,10 +2237,10 @@
     "area": "SECDEV",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Superata",
     "prs": "1;1342;2178",
     "todo": "Nessuno nel perimetro software approvato. Mantiene i gate; nuove lacune riproducibili richiedono correzioni.",
-    "tests": "AC-115: configurazione server e rotazione Stream reali; ispezione config, export, log, browser, ZIP, protezione backup e storage, proxy/cache e ruoli. Eventuali token letterali preesistenti richiedono sostituzione/rotazione e valutazione delle copie. Collaudo non eseguito.",
+    "tests": "Nessuna per i quattro criteri in perimetro del componente: rotazione, segreti, storage, cache e protezione degli endpoint verificati cumulativamente; backup dell'hosting, assessment indipendente e audit infrastrutturale esteso restano gate distinti.",
     "criteria": "Segreti e dati.  SecretProvider/configurazione server protetta, chiavi separate dal database ove necessarie, nessun segreto nei form lezione, DTO, export, log o pacchetti. Primitive crittografiche sicure mantenute, cache personale corretta, risposte quiz non anticipate e nessuna crittografia proprietaria improvvisata. Un normale campo password del form non viene considerato automaticamente cifratura a riposo"
   },
   {
