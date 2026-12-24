@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-24T17:19:02.700630+00:00",
+  "generatedAt": "2026-12-24T17:39:00.930341+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
   "sourceCommit": "c357e63bd562767235c9d4766a0fa73fe15e10df",
   "progress": 100,
@@ -165,12 +165,32 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 0,
-    "issuesOpen": 5,
+    "prOpen": 1,
+    "issuesOpen": 4,
     "p0": 0,
-    "p1": 4
+    "p1": 3
   },
   "prs": [
+    {
+      "number": 2267,
+      "title": "docs(qa): ricollaudo congiunto Stream 0.74.85 su Safari",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2267",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-12-24T17:37:25Z",
+      "mergedAt": null,
+      "labels": [
+        "documentation",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "c97942364a95fb11e16fa99a471152479be3b3b7",
+      "ci": {
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51635990223"
+      }
+    },
     {
       "number": 2266,
       "title": "fix(video): ripresa Stream su Safari senza campioni non validi (#2265)",
@@ -1757,18 +1777,6 @@
     }
   ],
   "issues": [
-    {
-      "number": 2265,
-      "title": "Cloudflare Stream: player del discente scompare dopo pausa e ricarica dell’aula",
-      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2265",
-      "priority": "P1",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "updated": "2026-12-24T16:56:42Z",
-      "milestone": "1.0.0"
-    },
     {
       "number": 1575,
       "title": "Collaudo 1.0.0: verificare feed e changelog nel gestore aggiornamenti Joomla",
