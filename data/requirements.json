@@ -170,9 +170,9 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Parziale",
-    "prs": "198;278;533;535;570;572;1287;1381",
+    "prs": "198;278;533;535;570;572;1287;1381;2266",
     "todo": "Nessuno nel perimetro software 1.0.0; vedere evidenze e verifiche residue, non equivale a collaudo.",
-    "tests": "Su Joomla con provider sintetico HTML5 riproduzione, pausa, ripresa dopo reload, velocità, salto e copertura parziale verificati. Restano chiusura improvvisa e browser mobili, provider distribuiti e matrice AC-27/44/91. Vimeo 5 s su Chrome completa e conserva il progresso dopo caricamento. Restano chiusura improvvisa, browser mobili e matrice provider.",
+    "tests": "Su Joomla con provider sintetico HTML5 riproduzione, pausa, ripresa dopo reload, velocità, salto e copertura parziale verificati. Restano chiusura improvvisa e browser mobili, provider distribuiti e matrice AC-27/44/91. Vimeo 5 s su Chrome completa e conserva il progresso dopo caricamento. Restano chiusura improvvisa, browser mobili e matrice provider. #2265: riproduzione .84 dopo pausa/reload fallita per 422 su campione posizione non numerico; verificare la candidata .85 su Safari reale, senza promozione integrale.",
     "criteria": "Tracking.  Gestire play, pausa, fine, ricerca di posizione, durata, errori e intervalli riprodotti. Salvare posizione e progresso periodicamente e nei punti di pausa/uscita per quanto consentito dal browser; un ultimo evento di chiusura può andare perso. La ripresa usa l'ultimo salvataggio confermato. Nessuna lezione viene completata solo perché il player segnala “fine”. Rientrano nei test iOS Safari, Android Chrome e browser desktop della matrice concordata"
   },
   {
@@ -183,7 +183,7 @@
     "manual": "Parziale",
     "prs": "198;1124;1267;1288;2178;2184",
     "todo": "Nessuno nel perimetro software 1.0.0: 2 criteri implementati con evidenze. I due criteri non verificabili dipendono da scansioni su browser, provider e hosting configurati.",
-    "tests": "Consentito separatamente Stream reale riprodotto e rimosso alla revoca, dopo reload zero iframe/script esterni in DOM; locale e Vimeo/YouTube coerenti. Restano tracciamento completo cache/log/traffico e poster discente.",
+    "tests": "Consentito separatamente Stream reale riprodotto e rimosso alla revoca, dopo reload zero iframe/script esterni in DOM; locale e Vimeo/YouTube coerenti. Restano tracciamento completo cache/log/traffico e poster discente. #2265: riproduzione .84 dopo pausa/reload fallita per 422 su campione posizione non numerico; verificare la candidata .85 su Safari reale, senza promozione integrale.",
     "criteria": "Token Cloudflare.  Per i video riservati verificare sul server identità, livello di accesso corrente, disponibilità del corso e ulteriori vincoli didattici prima di rilasciare un token. Richiedere signed URLs sul contenuto, impostare durata limitata e rinnovo autorizzato, non abilitare il download salvo scelta esplicita. Nessuna chiave API o chiave di firma nel browser, nei contenuti o nei log. La restrizione di dominio è complementare, non sostituisce il controllo utente. Anche poster e altre risorse esterne devono rispettare la configurazione di riservatezza e consenso"
   },
   {
@@ -368,9 +368,9 @@
     "state": "Completata",
     "scope": "Misto",
     "manual": "Parziale",
-    "prs": "258;276;1282",
+    "prs": "258;276;1282;2266",
     "todo": "Nessuno nel perimetro approvato 1.0.0.",
-    "tests": "AC-91/93 parziali: Vimeo/Chrome precedente, Stream .81 in anteprima e HTML5 applicano velocità 1,5× effettiva; preferenza locale verificata, ripristinata. Restano discente, tracce effettive, YouTube, browser/account, storage negato e consenso. Segnalibri e appunti esclusi.",
+    "tests": "AC-91/93 parziali: Vimeo/Chrome precedente, Stream .81 in anteprima e HTML5 applicano velocità 1,5× effettiva; preferenza locale verificata, ripristinata. Restano discente, tracce effettive, YouTube, browser/account, storage negato e consenso. Segnalibri e appunti esclusi. #2265: riproduzione .84 dopo pausa/reload fallita per 422 su campione posizione non numerico; verificare la candidata .85 su Safari reale, senza promozione integrale.",
     "criteria": "Lingua e velocità quando supportate dai player."
   },
   {
@@ -1800,7 +1800,7 @@
     "manual": "Parziale",
     "prs": "198;1202;1203;1204;1205;1267",
     "todo": "Nessuno nel perimetro core approvato.",
-    "tests": "AC-28/29: Stream reale sul clone .81, iframe senza firma 401 e download con grant di visione 403, buffer 25 s prima della revoca. Restano buffer dopo revoca del discente, sorgente realmente senza signed URLs e risorse/poster protetti.",
+    "tests": "AC-28/29: Stream reale sul clone .81, iframe senza firma 401 e download con grant di visione 403, buffer 25 s prima della revoca. Restano buffer dopo revoca del discente, sorgente realmente senza signed URLs e risorse/poster protetti. #2265: riproduzione .84 dopo pausa/reload fallita per 422 su campione posizione non numerico; verificare la candidata .85 su Safari reale, senza promozione integrale.",
     "criteria": "Protezione provider.  Default Stream: token temporaneo 15 minuti, rinnovo anticipato con nuova verifica autorizzativa; durata configurabile e dichiarata in diagnostica. Non superare una scadenza didattica nota quando il modello di fruizione la rende vincolante. Token già emesso e buffer mantengono la validità residua; non promettere invalidazione immediata. Poster riservati non caricati da endpoint pubblici. Download disabilitato per default. Configurazione errata di dominio/privacy produce errore distinto, non ripiego a link pubblico o provider alternativo"
   },
   {
@@ -1985,9 +1985,9 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Parziale",
-    "prs": "1;198;1335",
+    "prs": "1;198;1335;2266",
     "todo": "Nessuno nel perimetro software 1.0.0.",
-    "tests": "Player Stream positivo, Vimeo/YouTube caricati dopo consenso; tutti rimossi alla revoca. Restano playback YouTube, progressi discente e matrice completa provider/browser.",
+    "tests": "Player Stream positivo, Vimeo/YouTube caricati dopo consenso; tutti rimossi alla revoca. Restano playback YouTube, progressi discente e matrice completa provider/browser. #2265: riproduzione .84 dopo pausa/reload fallita per 422 su campione posizione non numerico; verificare la candidata .85 su Safari reale, senza promozione integrale.",
     "criteria": "Player uniforme.  Eventi player normalizzati e distruzione ordinata al cambio lezione/consenso. Il nucleo mantiene le regole di copertura, salvataggio e completamento. L'adapter dichiara le capacita effettive della sorgente; una regola non supportata non puo essere pubblicata. Nessuna chiamata remota a ogni evento di progresso"
   },
   {
