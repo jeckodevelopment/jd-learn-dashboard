@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-25T18:28:03.105333+00:00",
+  "generatedAt": "2026-12-25T18:38:30.501987+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "a3a1bec642d0c67be429324d21343a6d30dd00d4",
+  "sourceCommit": "154b0b244fa41b78d32978bfb5a81e3c924c1b3b",
   "progress": 100,
   "developmentProgress": 100,
-  "manualAcceptanceProgress": 99.15,
+  "manualAcceptanceProgress": 100,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 232,
-    "requirements_not_run": 2,
-    "requirements_partial": 5,
-    "requirements_passed": 227,
+    "requirements_with_recorded_result": 234,
+    "requirements_not_run": 0,
+    "requirements_partial": 6,
+    "requirements_passed": 228,
     "requirements_failed": 0,
-    "coverage_percent": 99.15,
-    "fully_accepted_percent": 97.01
+    "coverage_percent": 100,
+    "fully_accepted_percent": 97.44
   },
   "macroareas": [
     {
@@ -138,8 +138,8 @@
       "software_missing_criteria": 0,
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
-      "manual_acceptance_coverage_percent": 96.08,
-      "manual_fully_accepted_percent": 92.16,
+      "manual_acceptance_coverage_percent": 100,
+      "manual_fully_accepted_percent": 94.12,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -176,16 +176,38 @@
       "title": "QA: instrument the manual disposable PERF-01/10 profile",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/2294",
       "status": "open",
-      "draft": true,
-      "updated": "2026-12-25T18:26:46Z",
+      "draft": false,
+      "updated": "2026-12-25T18:35:13Z",
       "mergedAt": null,
-      "labels": [],
-      "milestone": null,
-      "headSha": "637336b1024dc4de8e5336990f96cba0086a7d19",
+      "labels": [
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "8cfe432804fa13ce59cb0e1b4a4c2e1042d19d90",
       "ci": {
         "status": "completed",
         "conclusion": "failure",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51829081955"
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51830123077"
+      }
+    },
+    {
+      "number": 2295,
+      "title": "docs(qa): SECDEV-07 AC-116, riesame SEC-P5 e guide",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2295",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-25T18:38:07Z",
+      "mergedAt": "2026-12-25T18:38:05Z",
+      "labels": [
+        "documentation",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "346a102cdac3ff9414fe8b29389783738cd3151e",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51829302284"
       }
     },
     {
@@ -403,9 +425,9 @@
       "milestone": "1.0.0",
       "headSha": "65fd15b4712cbb5512decf51941975cf51fbc60c",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51782039979"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -423,9 +445,9 @@
       "milestone": "1.0.0",
       "headSha": "8990608c719d658c8779b96e88c06c862e23419b",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51780331515"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1751,26 +1773,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "e4485c9f2f144e530568284d73695eefe11a8854",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2197,
-      "title": "docs(qa): verbali parziali CORE-18 e PERF-08",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2197",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-21T01:57:24Z",
-      "mergedAt": "2026-12-21T01:57:22Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "c4a08540c05be1b3f16fd33792ef54db622d83c8",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -30554,13 +30556,49 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-25_PERF05_FINAL_CADENCE.md",
         "evidence_note": "Cumulativo AC-37/52: 12/12 combinazioni provider/cadenza osservate: MP4 nativo .87, Stream, YouTube, Vimeo reali su tst Safari macOS a 15/20/30 s; cadenze esterne nei valori attesi con minimi scarti scheduling, invii aggiuntivi distinti. Stream sintetico 120 s; 20 s globali originali ripristinati e riletti. iPhone reale Stream già Completed riparte da zero, YouTube incompleto pausa/ripresa esatta 1:34. Cumulativo retry identico e HTTP200 MP4, quiz tre risposte raggruppate e retry, no invii immutati, recupero, revoca e scadenza, precedente campagna conclusa. Nessuna nuova campagna di carico, attestazione hosting o GO stabile."
+      },
+      {
+        "id": "QA-20261225-SECDEV07-AC116-PROCESS-FULL",
+        "requirement_ids": [
+          "SECDEV-07"
+        ],
+        "title": "SECDEV-07: riesame del report e del processo AC-116",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-25",
+        "build": {
+          "version": "1.0.0",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51817882327/artifacts/17859824279",
+          "commit": "9b110627c8f9c378e40008ba03234b415054e7be",
+          "sha256": "7dbf1d3576fef45d98d31a6c4b8591892761bef2bb5d5c64b9fdb3ac33abd557"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-25_SECDEV07_AC116_REVIEW.md",
+        "evidence_note": "AC-116 cumulativo: riesame interno del processo e delle evidenze reali .87 e candidata 1.0.0. 10 controlli/4 gap, threat model, 245 file di sintassi senza errori, Semgrep 0 finding nelle regole dichiarate, Ruff 1.357 storici/0 nuovi, 12 ZIP, 6.722 blob verificati senza firme note, ASVS 5.0.0 fissato; gate fail-closed, 7 finding (5 mitigati nel software, 2 esterni aperti). Preparazione candidata positiva, pubblicazione saltata. 5/5 processo prodotto; non certificazione, SCA piattaforma, verifica dell'hosting, assessment indipendente, debito e gate di distribuzione non sanati. Nessun GO."
+      },
+      {
+        "id": "QA-20261225-SECP5-CANDIDATE-INTERNAL-REVIEW",
+        "requirement_ids": [
+          "SEC-P5"
+        ],
+        "title": "SEC-P5: riesame interno e gate della candidata (parziale)",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-25",
+        "build": {
+          "version": "1.0.0",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51817882327/artifacts/17859824279",
+          "commit": "9b110627c8f9c378e40008ba03234b415054e7be",
+          "sha256": "7dbf1d3576fef45d98d31a6c4b8591892761bef2bb5d5c64b9fdb3ac33abd557"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-25_SECDEV07_AC116_REVIEW.md",
+        "evidence_note": "Evidenza cumulativa sul prodotto, riesame interno .87/candidata: 5 famiglie E2E eseguite nei quattro job PHP/MySQL/MariaDB, risk review interna e 7 finding (5 mitigati software, 2 esterni aperti), gate fail-closed e NO-GO storico. Nessuna nuova decisione umana finale né assessment indipendente o retest. SEC-P5 rimane parziale; gate deployment/IMP-10/REL-01 separati."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.87-dev",
-    "createdAt": "2026-12-25T18:25:17Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51827951154/artifacts/17864818579"
+    "createdAt": "2026-12-25T18:36:17Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51829302284/artifacts/17864979838"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

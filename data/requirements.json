@@ -2248,10 +2248,10 @@
     "area": "SECDEV",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Superata",
     "prs": "196;854;858;1362",
     "todo": "Nessuno per la raccolta e il blocco software. Segnalazioni Ruff residue di stile tracciate, senza nuove regressioni.",
-    "tests": "AC-116; advisory e patch dell’hosting reale, riesame delle segnalazioni e assessment indipendente sulla candidata. Nessun GO attribuito.",
+    "tests": "Nessuna per AC-116 sul processo del prodotto. Restano separati e vincolanti SCA piattaforma, segreti hosting, assessment indipendente, debito e rilascio.",
     "criteria": "Processo verificabile.  Modello delle minacce, revisione codice sensibile, lockfile/inventario dipendenze, lint/stile/analisi statica/scansione segreti e dipendenze, test positivi e negativi. OWASP ASVS come riferimento con versione fissata, senza certificazioni implicite. Vulnerabilita critiche/alte confermate e pertinenti non risolte bloccano la distribuzione; non applicabilita e falsi positivi motivati"
   },
   {
@@ -2548,7 +2548,7 @@
     "manual": "Parziale",
     "prs": "1082;2154",
     "todo": "Nessuno per i quattro criteri implementativi.",
-    "tests": "DOC-03/DOC-P5: svolgere i casi D1, D2, S1, S2, V1 con utenti non sviluppatori, confrontare con la UI installata, acquisire catture reali accessibili e registrare esiti.",
+    "tests": "DOC-03/DOC-P5: svolgere i casi D1, D2, S1, S2, V1 con utenti non sviluppatori, confrontare con la UI installata, acquisire catture reali accessibili e registrare esiti. Guide IT/EN allineate 25/12; 27/27 flussi documentati con evidenze funzionali, distinto dai walkthrough DOC-P5.",
     "criteria": "Manuale docente e studente con percorsi tipici, screenshot accessibili e prove eseguibili da utenti non sviluppatori."
   },
   {
@@ -2603,7 +2603,7 @@
     "manual": "Parziale",
     "prs": "818;1352",
     "todo": "Nessuno per i criteri implementativi.",
-    "tests": "Aperti sul package Joomla 29 file di guida IT e 29 EN; destinazioni valide nei due manuali, 39 ancore ciascuno, walkthrough parziali sul sito e apertura contestuale da tastiera. Restano gate pre-stabile, revisione indipendente dei rapporti e vincoli DOC-P5.",
+    "tests": "Aperti sul package Joomla 29 file di guida IT e 29 EN; destinazioni valide nei due manuali, 39 ancore ciascuno, walkthrough parziali sul sito e apertura contestuale da tastiera. Restano gate pre-stabile, revisione indipendente dei rapporti e vincoli DOC-P5. Guide IT/EN allineate 25/12; 27/27 flussi documentati con evidenze funzionali, distinto dai walkthrough DOC-P5.",
     "criteria": "Matrice di copertura documentale e gate prima della release: nessun flusso core senza guida e accettazione registrata."
   },
   {
@@ -2677,10 +2677,10 @@
     "area": "SEC",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "1076;1344",
     "todo": "Nessuno nel perimetro software approvato; CI completa candidata obbligatoria. Decisione NO-GO dello snapshot non autorizza la release finale.",
-    "tests": "Assessment indipendente e retest, audit storage legacy, patch hosting, privacy/restore, CMP, collaudo Joomla e IMP-10, decisione umana finale riferita alla candidata. Non eseguiti.",
+    "tests": "Assessment indipendente e retest, audit storage legacy, patch/advisory deployment, privacy/restore/CMP, IMP-10 e decisione umana finale rimangono non eseguiti. Riesame interno/evidenze E2E e gate disponibili.",
     "criteria": "Test negativi E2E, penetration/risk review della release candidate, riesame vulnerabilità e gate go/no-go documentato."
   },
   {
