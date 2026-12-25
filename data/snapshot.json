@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-25T17:22:03.734021+00:00",
+  "generatedAt": "2026-12-25T17:38:55.005223+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "9b110627c8f9c378e40008ba03234b415054e7be",
+  "sourceCommit": "43dfcc4b9b5c22b53ded250387ac4e0fbf661735",
   "progress": 100,
   "developmentProgress": 100,
   "manualAcceptanceProgress": 99.15,
   "manualAcceptance": {
     "requirements_with_recorded_result": 232,
     "requirements_not_run": 2,
-    "requirements_partial": 7,
-    "requirements_passed": 225,
+    "requirements_partial": 6,
+    "requirements_passed": 226,
     "requirements_failed": 0,
     "coverage_percent": 99.15,
-    "fully_accepted_percent": 96.15
+    "fully_accepted_percent": 96.58
   },
   "macroareas": [
     {
@@ -75,7 +75,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 9,
       "manual_acceptance_coverage_percent": 100,
-      "manual_fully_accepted_percent": 94.44,
+      "manual_fully_accepted_percent": 100,
       "missing_criteria": 0,
       "unverifiable_criteria": 9,
       "unassessed_criteria": 0
@@ -165,7 +165,7 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 1,
+    "prOpen": 0,
     "issuesOpen": 1,
     "p0": 0,
     "p1": 0
@@ -175,10 +175,10 @@
       "number": 2292,
       "title": "docs(qa): PBASE-04 accettato, 40/40 scenari provider",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/2292",
-      "status": "open",
+      "status": "merged",
       "draft": false,
-      "updated": "2026-12-25T17:18:05Z",
-      "mergedAt": null,
+      "updated": "2026-12-25T17:38:32Z",
+      "mergedAt": "2026-12-25T17:38:30Z",
       "labels": [
         "documentation",
         "P1"
@@ -186,8 +186,8 @@
       "milestone": "1.0.0",
       "headSha": "c397898deb7c67049705dc20b99dc7c8b2b33243",
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
+        "status": "completed",
+        "conclusion": "success",
         "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51820704319"
       }
     },
@@ -1754,26 +1754,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "24cadd44e31a7b3d8dea57aea8f2f830dccbcdf8",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2193,
-      "title": "QA: accept MAIL-03 notices and CORE-19 Scheduler",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2193",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-21T01:21:03Z",
-      "mergedAt": "2026-12-21T01:21:01Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "37b8469e9e91566156271fa44acd413975233f5a",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -30519,13 +30499,32 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-25_CFG06_CANDIDATE_SCHEMA.md",
         "evidence_note": "Candidata dry run 1.0.0 esatta, installata nativamente .87→1.0.0 su Joomla6.2.1/PHP8.4.28/MariaDB11.8.9: 48/48 tabelle, 530/530 colonne e 116/116 nomi indici attesi presenti (154 effettivi), 48/48 InnoDB/utf8mb4 e 13/13 estensioni. Cumulativo AC-93: CFG-05 otto tavole e ruoli, DOC-02 GUIDE IT/EN, UI-07, HTTP-06, JOO01/03, SEC-P1/P2/P3/P4 e test nativi privacy/ruoli, ACC-01 reali, PVD-03 quattro provider, PERF-03/04/07 e campagna 300/500. I sette ambiti tecnici del prodotto esercitati; assessment indipendente, deployment esterno, matrice PBASE04/PERF05 e misure/saturazione residue non attestati. Nessun GO."
+      },
+      {
+        "id": "QA-20261225-PBASE04-PROVIDERS-FULL",
+        "requirement_ids": [
+          "PBASE-04"
+        ],
+        "title": "PBASE-04 — 40/40 scenari provider e ciclo di vita",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-25",
+        "build": {
+          "version": "0.74.87-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51687805385/artifacts/17810093071",
+          "pr": 2279,
+          "commit": "7e111154402639f731c936fd62b658007bb8a807",
+          "sha256": "39f78819f8b59467b2a8e6e19e5236c0611af703c72479cb6c2904fcebd12d00"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-25_PBASE04_FINAL_PROVIDERS.md",
+        "evidence_note": "40/40 cumulativi: nuove prove reali del titolare QA Player Safari .87, YouTube salto e ripetizione 151599→152115ms non completato, disconnessione e cambio lezione con player unico e resume; child Cassiopeia Extended Fluid, player/branding, Vimeo tastiera e caption visibili, default originale e child Static ripristinati; Vimeo dominio e Stream origine escluse negate, permessi originali ripristinati. Nuova prova clone Joomla 6.2.1/PHP8.4.28/MariaDB11.8.9, 12 sessioni Stream attive, 24 batch e 0 chiamate API durante salvataggi su trasporto controllato, 4000ms ciascuno, cumulativo campagna AC-36 300 attori video con provider simulati (no altro carico). Cumulativo ciclo vita nativo, storage e log, preservazione configurazione/corsi/progressi/override/secret marker; nessuna cancellazione remota. 7 residui superati. Non si attesta capacità di hosting/provider, PERF-05 e gate indipendenti distinti."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.87-dev",
-    "createdAt": "2026-12-25T16:54:29Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51816661466/artifacts/17860138522"
+    "createdAt": "2026-12-25T17:27:53Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51820704319/artifacts/17862812466"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
