@@ -2677,11 +2677,11 @@
     "area": "SEC",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "1076;1344",
     "todo": "Nessuno nel perimetro software approvato; CI completa candidata obbligatoria. Decisione NO-GO dello snapshot non autorizza la release finale.",
-    "tests": "Assessment indipendente e retest, audit storage legacy, patch/advisory deployment, privacy/restore/CMP, IMP-10 e decisione umana finale rimangono non eseguiti. Riesame interno/evidenze E2E e gate disponibili.",
-    "criteria": "Test negativi E2E, penetration/risk review della release candidate, riesame vulnerabilità e gate go/no-go documentato."
+    "tests": "Nessuna nel perimetro assessment tecnico interno approvato. Assessment indipendente non eseguito; audit storage legacy, patch/advisory deployment, privacy/restore/CMP, IMP-10, build definitiva, verifiche del gate di pubblicazione e decisione umana finale restano separate e non attestate; REL-01 invariato.",
+    "criteria": "Test negativi E2E, penetration/risk review della release candidate, riesame vulnerabilità e gate go/no-go documentato. | Decisione esplicita 25/12/2026, 23:49 CET: accettazione prodotto riferita ad assessment tecnico interno automatizzato, risk review, risultati e limiti tracciati, senza attestazione di indipendenza. Gate sicurezza di pubblicazione separato e invariato; nessun GO attribuito."
   },
   {
     "id": "LCM-01",

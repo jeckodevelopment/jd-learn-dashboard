@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-25T22:47:52.011267+00:00",
+  "generatedAt": "2026-12-25T23:01:22.501000+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "3e4e168854045eb0185198888d77b7877f76285e",
+  "sourceCommit": "9b6c6c77e0f2c35f24fb67eb5653a3c9c23c1ba5",
   "progress": 100,
   "developmentProgress": 100,
   "manualAcceptanceProgress": 100,
   "manualAcceptance": {
     "requirements_with_recorded_result": 234,
     "requirements_not_run": 0,
-    "requirements_partial": 4,
-    "requirements_passed": 230,
+    "requirements_partial": 3,
+    "requirements_passed": 231,
     "requirements_failed": 0,
     "coverage_percent": 100,
-    "fully_accepted_percent": 98.29
+    "fully_accepted_percent": 98.72
   },
   "macroareas": [
     {
@@ -139,7 +139,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 100,
-      "manual_fully_accepted_percent": 98.04,
+      "manual_fully_accepted_percent": 100,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -171,6 +171,26 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 2299,
+      "title": "docs(qa): accettazione SEC-P5 come assessment interno automatizzato",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2299",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-25T23:01:00Z",
+      "mergedAt": "2026-12-25T23:00:58Z",
+      "labels": [
+        "documentation",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "5e53d6c00a0c62661671b187f1c376f80963287d",
+      "ci": {
+        "status": "completed",
+        "conclusion": "cancelled",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51860272994"
+      }
+    },
     {
       "number": 2298,
       "title": "docs(qa): accettazione PERF-01/10 nel perimetro software approvato",
@@ -405,9 +425,9 @@
       "milestone": "1.0.0",
       "headSha": "a2c5739ff30c9d5ea2964eef79fa709ff62fea7b",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51806920576"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1733,26 +1753,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "80a9e25ecc706a78a6e43ed4b4e8c9532160202a",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2204,
-      "title": "docs(qa): accetta PRO-04, HTTP-04 e LIFE-09 su Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2204",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-21T12:54:22Z",
-      "mergedAt": "2026-12-21T12:54:18Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "ccd606637198799bd71204142c106cdcf20175a8",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -30619,13 +30619,31 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-25_PERF_SOFTWARE_INFRASTRUCTURE_ACCEPTANCE.md",
         "evidence_note": "Riesame cumulativo su decisione del titolare 25/12 23:33 CET. Report #14/#16 conservati: stessa build, ambienti e limiti dichiarati, percentili/throughput/errori/integrità, #16 telemetria 383 campioni e cache PHP iniziale/ripetuta; cumulativo PERF-09/PVD-03 provider reali. Misure mancanti sidecar DB, FPM, I/O DB, cache integralmente fredda, drenaggio code, punto di saturazione e dimensionamento specifico rimangono verifiche operative non attestate. #16 esito outside_budgets e #2296 aperta; non dichiarato superamento delle due latenze."
+      },
+      {
+        "id": "QA-20261225-SECP5-AUTOMATED-INTERNAL-BOUNDARY-FULL",
+        "requirement_ids": [
+          "SEC-P5"
+        ],
+        "title": "SEC-P5: assessment tecnico interno automatizzato, perimetro approvato",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-25",
+        "build": {
+          "version": "1.0.0",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51817882327/artifacts/17859824279",
+          "commit": "9b110627c8f9c378e40008ba03234b415054e7be",
+          "sha256": "7dbf1d3576fef45d98d31a6c4b8591892761bef2bb5d5c64b9fdb3ac33abd557"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-25_SECP5_AUTOMATED_INTERNAL_ASSESSMENT.md",
+        "evidence_note": "Riesame interno esplicitamente approvato dal titolare 25/12 23:49 CET in assenza di terza parte. CI #2298 6/6 + CSV, artefatti ufficiali .87 e candidata 1.0.0 dry-run #4 SHA-256/CRC confrontati offline, 642/642 file corrispondenti, 628 identici e 14 soli campi versione; preflight Semgrep 0 finding nel set dichiarato, Ruff 0 introdotti, verifiche cumulative già registrate. Sette finding storici e due deployment aperti conservati. Non eseguito assessment indipendente, gate di pubblicazione e NO-GO storico invariati; nessun GO per candidata definitiva né modifica REL-01."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.87-dev",
-    "createdAt": "2026-12-25T22:45:25Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51858436074/artifacts/17876329938"
+    "createdAt": "2026-12-25T22:59:39Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51860272986/artifacts/17876814132"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
