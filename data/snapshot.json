@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-25T16:44:38.390769+00:00",
+  "generatedAt": "2026-12-25T16:55:18.163588+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "4e7fcfda0d79206c034052ffdad1576ebf19a834",
+  "sourceCommit": "9b110627c8f9c378e40008ba03234b415054e7be",
   "progress": 100,
   "developmentProgress": 100,
-  "manualAcceptanceProgress": 98.72,
+  "manualAcceptanceProgress": 99.15,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 231,
-    "requirements_not_run": 3,
+    "requirements_with_recorded_result": 232,
+    "requirements_not_run": 2,
     "requirements_partial": 7,
-    "requirements_passed": 224,
+    "requirements_passed": 225,
     "requirements_failed": 0,
-    "coverage_percent": 98.72,
-    "fully_accepted_percent": 95.73
+    "coverage_percent": 99.15,
+    "fully_accepted_percent": 96.15
   },
   "macroareas": [
     {
@@ -122,8 +122,8 @@
       "software_missing_criteria": 0,
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
-      "manual_acceptance_coverage_percent": 97.37,
-      "manual_fully_accepted_percent": 97.37,
+      "manual_acceptance_coverage_percent": 100,
+      "manual_fully_accepted_percent": 100,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -171,6 +171,26 @@
     "p1": 0
   },
   "prs": [
+    {
+      "number": 2291,
+      "title": "docs(qa): accettazione CFG-06 sullo schema candidato e sette ambiti tecnici",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2291",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-25T16:54:55Z",
+      "mergedAt": "2026-12-25T16:54:52Z",
+      "labels": [
+        "documentation",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "fea725163a9b0f15a13a904ec514e3d0f77ce0cd",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51816661466"
+      }
+    },
     {
       "number": 2290,
       "title": "fix(delivery): includere le guide offline di tutti i flussi core",
@@ -1734,25 +1754,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "37b8469e9e91566156271fa44acd413975233f5a",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2192,
-      "title": "Fix MAIL-03 lesson release and migration notices before SMTP",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2192",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-21T01:08:35Z",
-      "mergedAt": "2026-12-21T01:08:33Z",
-      "labels": [
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "41a8c73d1f89d631452bbcc35c538d48bdb7099e",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -30480,13 +30481,31 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-25_CANDIDATE_DELIVERY_HARDENING.md",
         "evidence_note": "Dry run 51813530311 publish=false, publish skipped. Artefatto consegnato al titolare; 4/4 digest, checksum piatto, 38/38 member digest, 39 file guide. Aggiornamento CLI Joomla 6.2.1/PHP8.4.28/MariaDB11.8.9 da .87 ufficiale a 1.0.0: 13/13, 8/8 hash registri identici (10 corsi, 10 versioni, 22 iscrizioni, 21 progressi, 2 allegati, 18 attestati, 27 audit, 16 outbox), guide IT/EN installate byte-identiche al bundle. Cumulativo staging .82 e recovery clone. Consegna della candidata prodotto, non consegna pubblica stabile; criterion_01 gate storico resta pendente e nessun GO."
+      },
+      {
+        "id": "QA-20261225-CFG06-AC93-CANDIDATE-SCHEMA-FULL",
+        "requirement_ids": [
+          "CFG-06"
+        ],
+        "title": "AC-93 — schema nativo candidato e sette ambiti tecnici",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-25",
+        "build": {
+          "version": "1.0.0",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51813530311/artifacts/17858707900",
+          "commit": "783934a34b623648ff7927342ac07a4a651ccf58",
+          "sha256": "7dbf1d3576fef45d98d31a6c4b8591892761bef2bb5d5c64b9fdb3ac33abd557"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-25_CFG06_CANDIDATE_SCHEMA.md",
+        "evidence_note": "Candidata dry run 1.0.0 esatta, installata nativamente .87→1.0.0 su Joomla6.2.1/PHP8.4.28/MariaDB11.8.9: 48/48 tabelle, 530/530 colonne e 116/116 nomi indici attesi presenti (154 effettivi), 48/48 InnoDB/utf8mb4 e 13/13 estensioni. Cumulativo AC-93: CFG-05 otto tavole e ruoli, DOC-02 GUIDE IT/EN, UI-07, HTTP-06, JOO01/03, SEC-P1/P2/P3/P4 e test nativi privacy/ruoli, ACC-01 reali, PVD-03 quattro provider, PERF-03/04/07 e campagna 300/500. I sette ambiti tecnici del prodotto esercitati; assessment indipendente, deployment esterno, matrice PBASE04/PERF05 e misure/saturazione residue non attestati. Nessun GO."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.87-dev",
-    "createdAt": "2026-12-25T16:42:20Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51815140866/artifacts/17861040225"
+    "createdAt": "2026-12-25T16:54:29Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51816661466/artifacts/17860138522"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
