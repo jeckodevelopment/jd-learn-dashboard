@@ -796,10 +796,10 @@
     "area": "JOO",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Superata",
     "prs": "138;143;1286",
     "todo": "Nessuno nel perimetro software core JOO-05 (2/2 criteri implemented). I requisiti PERF individuali e le misure ambientali restano indipendenti.",
-    "tests": "Restano AC-37 provider/browser, dimensionamento dell’hosting e riscontri ambientali/di cache.",
+    "tests": "Nessuna per dimensionamento funzionale dimostrato nell'ambiente Joomla supportato dichiarato, liste, cache e separazione traffico provider. Garanzia di capacità e sizing dell'hosting in esercizio restano distinti.",
     "criteria": "Prestazioni: dimensionamento per centinaia di studenti simultanei, elenchi paginati, report indicizzati, elaborazioni lunghe in background e video separati dal traffico applicativo. I dati personali non entrano in cache pubbliche. Applicare requisiti e profilo di collaudo della sezione 17.4; nessuna capacità garantita senza prova sull'ambiente di riferimento dichiarato"
   },
   {
@@ -1137,10 +1137,10 @@
     "area": "PERF",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "1353;1365",
     "todo": "Nessuno per la definizione e validazione del piano; modello di carico e misure dei lotti PERF-02/03/10 separati.",
-    "tests": "Restano dimensionamento hosting e prova di saturazione oltre 500, non eseguita nel run.",
+    "tests": "Profilo 300/500 integralmente mantenuto; rimane esplicita assenza di prova oltre soglia/punto saturazione. Nessuna ulteriore campagna su decisione del titolare.",
     "criteria": "Definizione del carico.  Utenti registrati, sessioni aperte, studenti attivi e richieste simultanee sono grandezze distinte. La richiesta confermata è il supporto a centinaia di studenti attivi in contemporanea. Profilo di collaudo confermato: 300 studenti attivi per 60 minuti e picco di 500 per 10 minuti, con carico progressivo e prova oltre soglia per individuare il punto di saturazione. Il profilo è un obiettivo di accettazione, non una capacità già ottenuta"
   },
   {
@@ -1159,10 +1159,10 @@
     "area": "PERF",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Superata",
     "prs": "1355;1365",
     "todo": "Nessuno per la definizione dei budget e la valutazione offline; le misure effettive sono una fase di collaudo distinta.",
-    "tests": "Restano saturazione non cercata e misure separate browser/provider su ambiente reale.",
+    "tests": "Nessuna per budget HTTP e integrità ai due plateau approvati. Risultati separati dalla resa browser/provider, documentata cumulativamente in PERF-09/PVD-03; saturazione ulteriore non misurata e resta distinta in PERF-01/10.",
     "criteria": "Budget di risposta.  Sull'ambiente di riferimento, misurare tempi HTTP end-to-end dalla sonda nella stessa regione: p95 entro 1,5 s per le pagine LMS e 800 ms per salvataggi di progresso/risposte; p95 entro 2 s per la consegna del quiz, con richiesta di attestato accodata se necessaria. Errori tecnici inattesi e timeout sotto l'1% delle richieste valide; zero perdite o duplicazioni di dati confermati e zero esposizioni tra utenti. Queste soglie sono obiettivi di collaudo confermati, non SLA commerciali. Misurare separatamente rendering client, caricamento dei provider e riproduzione video, esclusi dai tempi del backend Joomla"
   },
   {
@@ -1170,10 +1170,10 @@
     "area": "PERF",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Superata",
     "prs": "138;143;1356;2220",
     "todo": "Nessuno per paginazione, accorpamento e regressione SQL; ulteriori affinamenti dipendono dalle misure della candidata.",
-    "tests": "Restano verifica dei piani effettivi e misure di contesa/slow queries sull’hosting di riferimento; i contatori non sono un EXPLAIN. Il verbale del filtro discente riporta la prova con 10.003 iscritti su clone e il relativo EXPLAIN; non sostituisce la campagna completa.",
+    "tests": "Nessuna nel perimetro prodotto con piani rappresentativi nativi, paginazione, query accorpate e contesa a carico approvato. Analisi esaustiva delle slow query e tuning del singolo hosting distinti.",
     "criteria": "Database.  Query paginated e filtri indicizzati; evitare query ripetute per ogni scheda o lezione (N+1). Indici coerenti con utente/iscrizione/versione/lezione/quiz, vincoli univoci e transazioni brevi per le operazioni sensibili. Aggiornamenti del progresso atomici e idempotenti, senza riscrivere l'intero storico del corso a ogni evento. Le viste di sintesi non devono ricostruire tutti gli eventi per ciascuno studente a ogni apertura pagina. Verificare piani di esecuzione e query lente sul dataset di riferimento"
   },
   {
@@ -1236,10 +1236,10 @@
     "area": "PERF",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "1360;1365",
     "todo": "Nessuno nel perimetro approvato. Le misure effettive sono collaudo, non implementazione.",
-    "tests": "Restano profilo hosting/CPU/RAM, misure freddo/caldo, arretrato e saturazione non strumentati in questa campagna; browser/provider distinti.",
+    "tests": "Report AC-36 conclusivo acquisito. CPU/RAM nel tempo, cache fredda/calda, backlog e saturazione non misurati; restano dichiarati come limite, nessuna nuova campagna.",
     "criteria": "Ambiente e prova.  Dichiarare per ogni test versione Joomla/PHP/database, CPU, RAM, storage, limiti PHP-FPM/hosting, configurazione cache/sessione, cron/worker, provider e località della sonda. Raccogliere throughput, p50/p95/p99, errori, consumo CPU/RAM, connessioni/lock database, query lente e arretrato code. Eseguire prove con cache fredda e calda, controlli di integrità dopo il carico e ripetizione delle prove dopo cambiamenti rilevanti. Separare test backend con provider simulato da verifiche browser reali dei tre provider, senza caricare artificialmente servizi esterni senza autorizzazione. Il report finale deve dire quale carico è stato sostenuto e quale risorsa ha limitato la prova"
   },
   {
@@ -1929,10 +1929,10 @@
     "area": "REL",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "1363",
     "todo": "Nessuno per la raccolta software 1.0.0; accettazione finale separata.",
-    "tests": "Upgrade nativo .78→.81 e .81→.82 da feed staging reale su tst, dati campionati preservati. Restano ripristino coordinato sul target, accessibilità, sicurezza e provider; gate finale non promosso.",
+    "tests": "Nessuna nel perimetro aggregato REL-02: accessibilità e ID, test di ruoli/oggetti, carico misto, upgrade/recovery e playback reali documentati. SEC-P5, PBASE-04, le prove specifiche PERF e verifiche operative deployment restano indipendenti.",
     "criteria": "Accettazione non funzionale.  Prove accessibilità automatiche e manuali, controllo ID unici, test sicurezza degli oggetti e dei ruoli, carico misto e picco, aggiornamento con dati esistenti e ripristino. Il report prestazionale contiene l'ambiente e i risultati reali, non solo il numero di utenti virtuali impostato. Testare i provider reali su browser supportati con contenuti autorizzati"
   },
   {

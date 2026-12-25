@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-25T15:48:38.896434+00:00",
+  "generatedAt": "2026-12-25T16:05:52.021607+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "ff378d02a26c1f401c938f603b604dca3a32f992",
+  "sourceCommit": "783934a34b623648ff7927342ac07a4a651ccf58",
   "progress": 100,
   "developmentProgress": 100,
-  "manualAcceptanceProgress": 96.15,
+  "manualAcceptanceProgress": 98.29,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 225,
-    "requirements_not_run": 9,
-    "requirements_partial": 8,
-    "requirements_passed": 217,
+    "requirements_with_recorded_result": 230,
+    "requirements_not_run": 4,
+    "requirements_partial": 9,
+    "requirements_passed": 221,
     "requirements_failed": 0,
-    "coverage_percent": 96.15,
-    "fully_accepted_percent": 92.74
+    "coverage_percent": 98.29,
+    "fully_accepted_percent": 94.44
   },
   "macroareas": [
     {
@@ -122,8 +122,8 @@
       "software_missing_criteria": 0,
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
-      "manual_acceptance_coverage_percent": 94.74,
-      "manual_fully_accepted_percent": 94.74,
+      "manual_acceptance_coverage_percent": 97.37,
+      "manual_fully_accepted_percent": 97.37,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -138,8 +138,8 @@
       "software_missing_criteria": 0,
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
-      "manual_acceptance_coverage_percent": 86.27,
-      "manual_fully_accepted_percent": 82.35,
+      "manual_acceptance_coverage_percent": 94.12,
+      "manual_fully_accepted_percent": 86.27,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -155,7 +155,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 8,
       "manual_acceptance_coverage_percent": 100,
-      "manual_fully_accepted_percent": 66.67,
+      "manual_fully_accepted_percent": 73.33,
       "missing_criteria": 5,
       "unverifiable_criteria": 3,
       "unassessed_criteria": 0
@@ -171,6 +171,26 @@
     "p1": 0
   },
   "prs": [
+    {
+      "number": 2287,
+      "title": "docs(qa): campagna conclusiva AC-36 e quattro accettazioni cumulative",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2287",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-25T16:05:35Z",
+      "mergedAt": "2026-12-25T16:05:32Z",
+      "labels": [
+        "documentation",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "01f28eeba678b767940ac78bbd155731136073bc",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51810263800"
+      }
+    },
     {
       "number": 2286,
       "title": "docs(qa): accettazione software distinta dai vincoli del singolo hosting",
@@ -366,9 +386,9 @@
       "milestone": "1.0.0",
       "headSha": "40571d395c491d54557fd88e0b707de291f61c3a",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51680435689"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1730,26 +1750,6 @@
       "labels": [],
       "milestone": null,
       "headSha": "522810122a8d31dc589f3617db1e07495936045b",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2190,
-      "title": "QA: accept NOT-02 SMTP continuity and MAIL-02 notifications",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2190",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-21T00:27:22Z",
-      "mergedAt": "2026-12-21T00:27:20Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "e759f4f3bea1392b06b5d739437078c0317f0bde",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -30314,13 +30314,121 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-25_SOFTWARE_INFRASTRUCTURE_BOUNDARY.md",
         "evidence_note": "Riclassificazione cumulativa del 25/12. .83: export Joomla nativo di 10 domini, anteprima con veto attestato, cinque intervalli retention, ripristino configurazione e export byte-identico, consensi nativi; su clone isolato rimozione autorizzata, blocchi, conservazione storico, dissociazione e account distinto invariato, restore/replay verificato. Cumulativo PRI-01/02, LIFE-09 e SEC-P4. Policy legale del titolare, backup del provider e conformità del deployment restano operativi distinti; nessuna attestazione GDPR."
+      },
+      {
+        "id": "QA-20261225-PERF03-FINAL-CAMPAIGN-FULL",
+        "requirement_ids": [
+          "PERF-03"
+        ],
+        "title": "AC-36 budget HTTP e integrità del prodotto",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-25",
+        "build": {
+          "version": "0.74.87-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51796828317/artifacts/17855814787",
+          "commit": "5c0e40e8c7702e742eb8890053c825e4211ab377",
+          "sha256": "7419ec1828ade521ccb82443497e09ea53e0a2ef9875bceaee254e1d8f357658"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-25_PERFORMANCE_FINAL.md",
+        "evidence_note": "Run manuale #14 .87, Joomla isolato, 300×3600s e 500×600s. p95 page 67/96 ms, progress31/54, answer40/68, quiz42/76; 241005 richieste valide, 0 errori/timeout, nessun finding nei controlli 425 loss/25 duplicate/1 exposure. Rendering/provider separati, cumulativo PERF-09/PVD-03. Capacità massima e saturazione non cercate, distinte dal budget del prodotto; nessun SLA o specifico hosting certificato."
+      },
+      {
+        "id": "QA-20261225-PERF04-FINAL-DATABASE-FULL",
+        "requirement_ids": [
+          "PERF-04"
+        ],
+        "title": "Database: contesa, query e paginazione cumulativi",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-25",
+        "build": {
+          "version": "0.74.87-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51796828317/artifacts/17855814787",
+          "commit": "5c0e40e8c7702e742eb8890053c825e4211ab377",
+          "sha256": "7419ec1828ade521ccb82443497e09ea53e0a2ef9875bceaee254e1d8f357658"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-25_PERFORMANCE_FINAL.md",
+        "evidence_note": "Run manuale #14 .87, 100000 iscrizioni, 11266 consegne quiz, richieste backend 286745, 390 row lock waits, Max_used_connections 10, Slow_queries=0 a fine run e 0 finding nei controlli d'integrità. Cumulativo EXPLAIN nativo .76 su 10003 iscritti, lookup PRIMARY/ix_dashboard, pagine distinte e no-store; prove precedenti su dataset 100000 e query accorpate. Nessun EXPLAIN completo su ogni query né soglia di slow log strumentata, nessuna capacità del singolo hosting attestata."
+      },
+      {
+        "id": "QA-20261225-JOO05-FINAL-CAMPAIGN-FULL",
+        "requirement_ids": [
+          "JOO-05"
+        ],
+        "title": "JOO-05: capacità funzionale 300/500, liste e cache",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-25",
+        "build": {
+          "version": "0.74.87-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51796828317/artifacts/17855814787",
+          "commit": "5c0e40e8c7702e742eb8890053c825e4211ab377",
+          "sha256": "7419ec1828ade521ccb82443497e09ea53e0a2ef9875bceaee254e1d8f357658"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-25_PERFORMANCE_FINAL.md",
+        "evidence_note": "Run manuale .87 AC-36: 300 discenti per 60 min, 500 per 10 min, 10000 utenti, 500 corsi, 100000 iscrizioni, 241005 richieste valide e 0 errori. Cumulativo con registro nativo paginato/EXPLAIN .76, PERF-09/WAM, CORE-21 e PERF-06 isolamento cache, PVD-03 provider reali, Scheduler e code già accettati. Non si dichiara prestazione dello specifico piano hosting o completezza delle prove provider PBASE-04/PERF-05/07."
+      },
+      {
+        "id": "QA-20261225-REL02-CUMULATIVE-FINAL-FULL",
+        "requirement_ids": [
+          "REL-02"
+        ],
+        "title": "REL-02: accettazione non funzionale cumulativa del prodotto",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-25",
+        "build": {
+          "version": "0.74.87-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51796828317/artifacts/17855814787",
+          "commit": "5c0e40e8c7702e742eb8890053c825e4211ab377",
+          "sha256": "7419ec1828ade521ccb82443497e09ea53e0a2ef9875bceaee254e1d8f357658"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-25_PERFORMANCE_FINAL.md",
+        "evidence_note": "AC-36 run #14 .87 superato. AC-90 accessibilità reale/VoiceOver, ID unici e layout UI-27/PERF-09; ACL-DET-01/04 e SECDEV-03/04 prove oggetti/ruoli su Joomla reale; CORE-22/SECDEV-08 upgrade e ripristino coordinato .82, ciclo nativo .87; VID-02/PVD-03/PRO-06 e VID-06 provider reali autorizzati Safari/Chromium, HTML5 e Stream, esiti documentati. Dossier cumulativo, non GO stabile né assessment indipendente SEC-P5, WCAG o tutti scenari PBASE-04."
+      },
+      {
+        "id": "QA-20261225-PERF01-FINAL-PLATEAUS-PARTIAL",
+        "requirement_ids": [
+          "PERF-01"
+        ],
+        "title": "AC-36 profilo 300/500 completato, saturazione non cercata",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-25",
+        "build": {
+          "version": "0.74.87-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51796828317/artifacts/17855814787",
+          "commit": "5c0e40e8c7702e742eb8890053c825e4211ab377",
+          "sha256": "7419ec1828ade521ccb82443497e09ea53e0a2ef9875bceaee254e1d8f357658"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-25_PERFORMANCE_FINAL.md",
+        "evidence_note": "Run manuale .87, 300 attivi 3600s e 500 attivi 600s, rampa e recupero; 300/100/75/25 attori al picco. Oltre 500 e risorsa limitante non provati; Luca ha indicato di non effettuare altre campagne. Non certifica capacità specifica hosting."
+      },
+      {
+        "id": "QA-20261225-PERF10-FINAL-REPORT-PARTIAL",
+        "requirement_ids": [
+          "PERF-10"
+        ],
+        "title": "AC-36 report conclusivo misurato e riproducibile",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-25",
+        "build": {
+          "version": "0.74.87-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51796828317/artifacts/17855814787",
+          "commit": "5c0e40e8c7702e742eb8890053c825e4211ab377",
+          "sha256": "7419ec1828ade521ccb82443497e09ea53e0a2ef9875bceaee254e1d8f357658"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-25_PERFORMANCE_FINAL.md",
+        "evidence_note": "Run .87 sanitizzato e verificato: commit/ZIP, ambiente, 286745 campioni, p50/95/99, errori/integrità, contatori DB e durata. CPU/RAM effettive nel tempo, backlog, cache fredda/calda e saturazione non strumentati; provider/browser separati. Nessun SLA o capacità hosting attestati."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.87-dev",
-    "createdAt": "2026-12-25T15:47:25Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51808349446/artifacts/17858005774"
+    "createdAt": "2026-12-25T16:00:48Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51810263800/artifacts/17857064969"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
