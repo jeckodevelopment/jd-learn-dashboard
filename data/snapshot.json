@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-25T11:20:11.748539+00:00",
+  "generatedAt": "2026-12-25T11:59:55.944972+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "735d7dd99f319a978f3951a0e1117a57d72be651",
+  "sourceCommit": "ca4e25eb6c6b9e2f4c4b0cf9d8f5d5483e503572",
   "progress": 100,
   "developmentProgress": 100,
-  "manualAcceptanceProgress": 95.3,
+  "manualAcceptanceProgress": 95.73,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 223,
-    "requirements_not_run": 11,
-    "requirements_partial": 9,
+    "requirements_with_recorded_result": 224,
+    "requirements_not_run": 10,
+    "requirements_partial": 10,
     "requirements_passed": 214,
     "requirements_failed": 0,
-    "coverage_percent": 95.3,
+    "coverage_percent": 95.73,
     "fully_accepted_percent": 91.45
   },
   "macroareas": [
@@ -74,7 +74,7 @@
       "software_missing_criteria": 0,
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 9,
-      "manual_acceptance_coverage_percent": 94.44,
+      "manual_acceptance_coverage_percent": 100,
       "manual_fully_accepted_percent": 94.44,
       "missing_criteria": 0,
       "unverifiable_criteria": 9,
@@ -171,6 +171,26 @@
     "p1": 0
   },
   "prs": [
+    {
+      "number": 2281,
+      "title": "docs(qa): collaudo reale PBASE-04 e salvataggi quiz PERF-05",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2281",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-25T11:58:31Z",
+      "mergedAt": "2026-12-25T11:58:28Z",
+      "labels": [
+        "documentation",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "8990608c719d658c8779b96e88c06c862e23419b",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51780331515"
+      }
+    },
     {
       "number": 2280,
       "title": "Accetta ACC-01 dopo riscontro VoiceOver e prove native",
@@ -366,9 +386,9 @@
       "milestone": "1.0.0",
       "headSha": "9042ddc8d0124e5064b2cb7918d00d1a6cf72cd0",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51654569379"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1730,26 +1750,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "e3ceb54333a58712bf96768183458f0fd5cb4875",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2184,
-      "title": "fix(stream): ripristina il playback con scadenza e origine verificate",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2184",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-20T22:18:44Z",
-      "mergedAt": "2026-12-20T22:18:42Z",
-      "labels": [
-        "bug",
-        "P1"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "55744e25b99e7b3fe11cd7b47ae866059e1beebe",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -30146,13 +30146,51 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-25_ACC01_PERF05_NATIVE.md",
         "evidence_note": "Clone nativo .87, MP4 H.264 sintetico 70 s, 15/20/30 s: delta 16.356/15.789, 20.624/22.087, 29.035 s, tutti gli invii confermati HTTP 200; pausa a 63.064 s interrotta nel browser, retry stesso hash del corpo a 65.644 s con 200. Rivedi da 0 dopo completamento. Non provati cadenza degli altri tre provider reali, mobile e quiz multi-domanda con salvataggio aggregato/retry; esito parziale."
+      },
+      {
+        "id": "QA-20261225-PBASE04-NATIVE-LIFECYCLE",
+        "requirement_ids": [
+          "PBASE-04"
+        ],
+        "title": "PBASE-04: ciclo di vita Joomla e normalizzazione YouTube su tst",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-25",
+        "build": {
+          "version": "0.74.87-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51687805385/artifacts/17810093071",
+          "pr": 2279,
+          "commit": "7e111154402639f731c936fd62b658007bb8a807",
+          "sha256": "39f78819f8b59467b2a8e6e19e5236c0611af703c72479cb6c2904fcebd12d00"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-25_PBASE04_NATIVE_LIFECYCLE.md",
+        "evidence_note": "Clone nativo .86→.87, 13/13 estensioni, quattro provider con stati misti, nove tabelle e blob/override/marker esterno identici dopo upgrade, uninstall e reinstall; default sicuri, ripristino locale e ripresa 7.019/25 s fino a 100%. Range 206 esatto/416/guest 401. Tst .87 watch/short/embed normalizzati e URL estraneo rifiutato, 4/4; ripristinata bozza. 22/40 scenari superati, 15 parziali, 3 da eseguire cumulativi; PBASE-04 parziale."
+      },
+      {
+        "id": "QA-20261225-PERF05-QUIZ-REAL-RETRY",
+        "requirement_ids": [
+          "PERF-05"
+        ],
+        "title": "PERF-05: salvataggi quiz aggregati/retry, scadenza e revoca in Joomla .87",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-25",
+        "build": {
+          "version": "0.74.87-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51687805385/artifacts/17810093071",
+          "pr": 2279,
+          "commit": "7e111154402639f731c936fd62b658007bb8a807",
+          "sha256": "39f78819f8b59467b2a8e6e19e5236c0611af703c72479cb6c2904fcebd12d00"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-25_PERF05_QUIZ_AND_TST.md",
+        "evidence_note": "Tre modifiche raggruppate, auto-save 20.327 s, abort e retry identico 21.338 s, 200; nessun invio senza modifiche; 4 abort e retry identico, reload 3/3 e completamento. Revoca 403, ripristino confermati, scadenza 1/3 non conferiti i due non confermati. Restano cadenza 15/20/30 dei tre provider esterni con video sufficientemente lunghi e mobile fisico."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.87-dev",
-    "createdAt": "2026-12-25T11:13:21Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51774800979/artifacts/17844462185"
+    "createdAt": "2026-12-25T11:56:16Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51780331515/artifacts/17846484690"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

@@ -1184,7 +1184,7 @@
     "manual": "Parziale",
     "prs": "13;177;1357;1385",
     "todo": "Nessuno. La misura del budget su hosting/browser/provider reali è collaudo, non sviluppo residuo.",
-    "tests": "HTML5 .87: cadenza 15/20/30 s e retry identico superati su clone nativo. Restano AC-37/52: tre provider reali, mobile, quiz multi-domanda raggruppato e retry, scadenza/revoca.",
+    "tests": "HTML5 .87 15/20/30 s/retry e quiz multi-domanda aggregato, retry, revoca e scadenza: positivi. Restano AC-37/52: cadenza dei tre provider esterni con video sufficientemente lunghi e mobile fisico.",
     "criteria": "Frequenza dei salvataggi.  Normalizzare gli eventi dei player nel browser e aggregare il progresso; non inviare una richiesta al server per ogni `timeupdate`. Intervallo di 20 s, configurabile fra 15 e 30 s durante riproduzione, con salvataggi aggiuntivi limitati su pausa, cambio lezione e completamento. Quiz con salvataggio raggruppato su modifica e periodico secondo il budget concordato. Distribuire temporalmente i salvataggi per evitare picchi sincronizzati, limitare payload e batch e gestire ritentativi con backoff senza duplicare eventi. Con 500 video attivi e un intervallo di 20 s si attendono circa 25 richieste/s di solo progresso: navigazione, quiz e altri eventi sono carico aggiuntivo"
   },
   {
@@ -2303,10 +2303,10 @@
     "area": "PBASE",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "202;1261",
     "todo": "Nessuno nel perimetro implementativo PBASE-04; eventuali difetti di collaudo saranno tracciati separatamente.",
-    "tests": "Eseguire e registrare AC-109; AC-117; AC-118 e i 40 scenari secondo docs/PBASE04_COVERAGE.csv e docs/QA_TESTBOOK.md. Account, servizi remoti, CMP/CSP, browser, codec, override, backup e carico reale non certificati da CI.",
+    "tests": "Restano 15 scenari parziali e 3 da eseguire nella matrice dedicata: cleanup/rete, restrizioni provider, formati/asset e carico reale; AC-109/117/118 non integralmente accettati.",
     "criteria": "Collaudo completo.  La matrice dedicata Matrice_collaudo_plugin_video_1.0.csv copre contratto comune e quattro provider. Verificare incluso/attivo/configurato come stati diversi, dipendenze compatibili e update che preserva stato, segreti esterni, riferimenti, dati e override. Nessuna cancellazione remota di video all'installazione/disinstallazione"
   },
   {
