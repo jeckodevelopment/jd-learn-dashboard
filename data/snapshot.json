@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-25T13:53:32.464293+00:00",
+  "generatedAt": "2026-12-25T14:36:39.733308+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "5c0e40e8c7702e742eb8890053c825e4211ab377",
+  "sourceCommit": "b1bc166cc62011dcd272dae011ba6da3b09b6743",
   "progress": 100,
   "developmentProgress": 100,
   "manualAcceptanceProgress": 96.15,
@@ -171,6 +171,26 @@
     "p1": 0
   },
   "prs": [
+    {
+      "number": 2284,
+      "title": "docs(qa): CSP, referrer e revoca reale dei provider su tst",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2284",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-25T14:36:19Z",
+      "mergedAt": "2026-12-25T14:36:17Z",
+      "labels": [
+        "documentation",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "ad007ef651ac6597c2a6099a6a72bfd6df3ac1e6",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51796982827"
+      }
+    },
     {
       "number": 2283,
       "title": "docs(qa): streaming HTML5 concorrente e log Vimeo .87",
@@ -366,9 +386,9 @@
       "milestone": "1.0.0",
       "headSha": "fe4e12dadb54209a80eed2826d6d7d22b775a74f",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51670269236"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1730,26 +1750,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "b7df250e3cf160a9c80fbad12b0dffc6b64b8964",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2187,
-      "title": "QA: accept VID-05 real Cloudflare token expiry",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2187",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-20T23:44:09Z",
-      "mergedAt": "2026-12-20T23:44:07Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "44c3405e53a771ca057ed4115756c75be635bc07",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -30241,13 +30241,32 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-25_PBASE04_PARALLEL_HTML5_VIMEO_LOGS.md",
         "evidence_note": "Clone Joomla 6.2.1/PHP8.4.28/MariaDB11.8.9, 9 CPU visibili, 9.7 GiB, PHP development server 4 worker figli + parent, storage locale. MP4 5.78MB, 16 Range 206 byte-esatti su 4 concorrenti, 29.31 MiB/s, zero errori; aula stessa sessione 119.8ms durante stream lento. Esito parziale AC-28: non misura capacità hosting/occupazione PHP-FPM, distribuzione browser/provider e prove di saturazione target."
+      },
+      {
+        "id": "QA-20261225-PBASE04-TST-CSP-REFERRER-CMP",
+        "requirement_ids": [
+          "PBASE-04"
+        ],
+        "title": "PBASE-04: CSP, referrer, cleanup e consenso reali su tst",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-25",
+        "build": {
+          "version": "0.74.87-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51687805385/artifacts/17810093071",
+          "pr": 2279,
+          "commit": "7e111154402639f731c936fd62b658007bb8a807",
+          "sha256": "39f78819f8b59467b2a8e6e19e5236c0611af703c72479cb6c2904fcebd12d00"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-25_TST_VIMEO_CSP_REFERRER_CMP.md",
+        "evidence_note": "Tst .87 Joomla 6.2.2: reale CSP admin frame-src self blocca iframe Vimeo, timeout Video provider unavailable e 0 iframe, referrer nativo strict/no-referrer A/B effettivo e playback confermato, sola regola rimossa e policy originale verificata. Klaro originale fixture temporanea, due cicli reali Vimeo consent/revoke (1→0 iframe, primo in riproduzione), cambio lezione YouTube e ritorno zero iframe con consensi negati, fixture rimossa e originali ripristinati. Review timer/cleanup codice .87 e risultati osservabili, nessuna conta interna SDK. Riconciliazione Stream errori reali .85 e precedente proxy locale 503 un CONNECT/una grant ciascuno desktop/mobile, zero dopo revoca, storico conservato. 33/40 superati, 6 parziali, 1 da eseguire; nessun requisito integrale."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.87-dev",
-    "createdAt": "2026-12-25T13:50:24Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51793901025/artifacts/17852032686"
+    "createdAt": "2026-12-25T14:14:48Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51796982827/artifacts/17853685588"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
