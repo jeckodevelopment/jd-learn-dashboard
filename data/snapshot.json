@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-25T22:09:04.816893+00:00",
+  "generatedAt": "2026-12-25T22:47:52.011267+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "3b248f8d387795c83604968083c4b59a9a74fc26",
+  "sourceCommit": "3e4e168854045eb0185198888d77b7877f76285e",
   "progress": 100,
   "developmentProgress": 100,
   "manualAcceptanceProgress": 100,
   "manualAcceptance": {
     "requirements_with_recorded_result": 234,
     "requirements_not_run": 0,
-    "requirements_partial": 6,
-    "requirements_passed": 228,
+    "requirements_partial": 4,
+    "requirements_passed": 230,
     "requirements_failed": 0,
     "coverage_percent": 100,
-    "fully_accepted_percent": 97.44
+    "fully_accepted_percent": 98.29
   },
   "macroareas": [
     {
@@ -139,7 +139,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 100,
-      "manual_fully_accepted_percent": 94.12,
+      "manual_fully_accepted_percent": 98.04,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -171,6 +171,26 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 2298,
+      "title": "docs(qa): accettazione PERF-01/10 nel perimetro software approvato",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2298",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-25T22:47:32Z",
+      "mergedAt": "2026-12-25T22:47:30Z",
+      "labels": [
+        "documentation",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "7c929ceb0d73bf7f11adc084d053aec39a949f68",
+      "ci": {
+        "status": "completed",
+        "conclusion": "cancelled",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51858436375"
+      }
+    },
     {
       "number": 2297,
       "title": "QA: record instrumented PERF-01/10 campaign and discrepancy",
@@ -405,9 +425,9 @@
       "milestone": "1.0.0",
       "headSha": "ad007ef651ac6597c2a6099a6a72bfd6df3ac1e6",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51796982827"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1733,26 +1753,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "ccd606637198799bd71204142c106cdcf20175a8",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2201,
-      "title": "docs(qa): accetta EDGE-08 su sessioni Joomla concorrenti",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2201",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-21T11:32:29Z",
-      "mergedAt": "2026-12-21T11:32:26Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "1e41711ac45b41fd12604bf787fa1066b19e75d2",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -30583,13 +30583,49 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-25_SECDEV07_AC116_REVIEW.md",
         "evidence_note": "Evidenza cumulativa sul prodotto, riesame interno .87/candidata: 5 famiglie E2E eseguite nei quattro job PHP/MySQL/MariaDB, risk review interna e 7 finding (5 mitigati software, 2 esterni aperti), gate fail-closed e NO-GO storico. Nessuna nuova decisione umana finale né assessment indipendente o retest. SEC-P5 rimane parziale; gate deployment/IMP-10/REL-01 separati."
+      },
+      {
+        "id": "QA-20261225-PERF01-SOFTWARE-BOUNDARY-FULL",
+        "requirement_ids": [
+          "PERF-01"
+        ],
+        "title": "AC-36 profilo 300/500: accettazione software distinta dal dimensionamento",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-25",
+        "build": {
+          "version": "0.74.87-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51796828317/artifacts/17855814787",
+          "commit": "5c0e40e8c7702e742eb8890053c825e4211ab377",
+          "sha256": "7419ec1828ade521ccb82443497e09ea53e0a2ef9875bceaee254e1d8f357658"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-25_PERF_SOFTWARE_INFRASTRUCTURE_ACCEPTANCE.md",
+        "evidence_note": "Riesame cumulativo su decisione esplicita del titolare 25/12 23:33 CET, non nuova esecuzione. Run #14 positivo 300×3600s e 500×600s con budget rispettati, run #16 completato 300/500/600 stessa build ma p95 progress/answer 883/927 ms fuori soglia a 500, zero errori tecnici/timeout e nessun finding di integrità nei controlli. Capacità dello specifico hosting, punto di saturazione e risorsa limitante sono verifiche operative separate non attestate; #2296 aperta per discrepanza. Nessun budget alterato."
+      },
+      {
+        "id": "QA-20261225-PERF10-SOFTWARE-BOUNDARY-FULL",
+        "requirement_ids": [
+          "PERF-10"
+        ],
+        "title": "AC-36 rapporti misurati: accettazione software distinta dalle risorse hosting",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-25",
+        "build": {
+          "version": "0.74.87-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51796828317/artifacts/17855814787",
+          "commit": "5c0e40e8c7702e742eb8890053c825e4211ab377",
+          "sha256": "7419ec1828ade521ccb82443497e09ea53e0a2ef9875bceaee254e1d8f357658"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-25_PERF_SOFTWARE_INFRASTRUCTURE_ACCEPTANCE.md",
+        "evidence_note": "Riesame cumulativo su decisione del titolare 25/12 23:33 CET. Report #14/#16 conservati: stessa build, ambienti e limiti dichiarati, percentili/throughput/errori/integrità, #16 telemetria 383 campioni e cache PHP iniziale/ripetuta; cumulativo PERF-09/PVD-03 provider reali. Misure mancanti sidecar DB, FPM, I/O DB, cache integralmente fredda, drenaggio code, punto di saturazione e dimensionamento specifico rimangono verifiche operative non attestate. #16 esito outside_budgets e #2296 aperta; non dichiarato superamento delle due latenze."
       }
     ]
   },
   "package": {
-    "name": "JD-Learn-performance-instrumented-51833290097",
-    "createdAt": "2026-12-25T20:41:05Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51833290097/artifacts/17872060881"
+    "name": "JD-Learn-0.74.87-dev",
+    "createdAt": "2026-12-25T22:45:25Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51858436074/artifacts/17876329938"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",

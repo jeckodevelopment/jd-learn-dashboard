@@ -1137,11 +1137,11 @@
     "area": "PERF",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "1353;1365",
     "todo": "Nessuno per la definizione e validazione del piano; modello di carico e misure dei lotti PERF-02/03/10 separati.",
-    "tests": "Profilo 300/500 integralmente mantenuto; rimane esplicita assenza di prova oltre soglia/punto saturazione. Nessuna ulteriore campagna su decisione del titolare.",
-    "criteria": "Definizione del carico.  Utenti registrati, sessioni aperte, studenti attivi e richieste simultanee sono grandezze distinte. La richiesta confermata è il supporto a centinaia di studenti attivi in contemporanea. Profilo di collaudo confermato: 300 studenti attivi per 60 minuti e picco di 500 per 10 minuti, con carico progressivo e prova oltre soglia per individuare il punto di saturazione. Il profilo è un obiettivo di accettazione, non una capacità già ottenuta"
+    "tests": "Nessuna nel perimetro prodotto approvato; run #14 positivo e #16 con due budget p95 fuori soglia (discrepanza #2296 aperta). Oltre soglia esplorata a 600, saturazione e risorsa limitante non dimostrate: verifiche operative distinte.",
+    "criteria": "Definizione del carico.  Utenti registrati, sessioni aperte, studenti attivi e richieste simultanee sono grandezze distinte. La richiesta confermata è il supporto a centinaia di studenti attivi in contemporanea. Profilo di collaudo confermato: 300 studenti attivi per 60 minuti e picco di 500 per 10 minuti, con carico progressivo e prova oltre soglia per individuare il punto di saturazione. Il profilo è un obiettivo di accettazione, non una capacità già ottenuta | Confine di accettazione prodotto approvato 25/12/2026, 23:33 CET: profilo 300/500 invariato; ricerca del punto di saturazione, risorsa limitante e dimensionamento hosting sono verifiche operative distinte non attestate e non bloccanti per l'accettazione software."
   },
   {
     "id": "PERF-02",
@@ -1236,11 +1236,11 @@
     "area": "PERF",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "1360;1365",
     "todo": "Nessuno nel perimetro approvato. Le misure effettive sono collaudo, non implementazione.",
-    "tests": "Report AC-36 conclusivo acquisito. CPU/RAM nel tempo, cache fredda/calda, backlog e saturazione non misurati; restano dichiarati come limite, nessuna nuova campagna.",
-    "criteria": "Ambiente e prova.  Dichiarare per ogni test versione Joomla/PHP/database, CPU, RAM, storage, limiti PHP-FPM/hosting, configurazione cache/sessione, cron/worker, provider e località della sonda. Raccogliere throughput, p50/p95/p99, errori, consumo CPU/RAM, connessioni/lock database, query lente e arretrato code. Eseguire prove con cache fredda e calda, controlli di integrità dopo il carico e ripetizione delle prove dopo cambiamenti rilevanti. Separare test backend con provider simulato da verifiche browser reali dei tre provider, senza caricare artificialmente servizi esterni senza autorizzazione. Il report finale deve dire quale carico è stato sostenuto e quale risorsa ha limitato la prova"
+    "tests": "Nessuna nel perimetro prodotto approvato; misure #14/#16 documentate incluse due latenze fuori budget (#2296). Sidecar DB, FPM, storage DB, cache integralmente fredda, drenaggio effettivo code e risorsa limitante restano misure operative non attestate, da dimensionare per lo specifico ambiente.",
+    "criteria": "Ambiente e prova.  Dichiarare per ogni test versione Joomla/PHP/database, CPU, RAM, storage, limiti PHP-FPM/hosting, configurazione cache/sessione, cron/worker, provider e località della sonda. Raccogliere throughput, p50/p95/p99, errori, consumo CPU/RAM, connessioni/lock database, query lente e arretrato code. Eseguire prove con cache fredda e calda, controlli di integrità dopo il carico e ripetizione delle prove dopo cambiamenti rilevanti. Separare test backend con provider simulato da verifiche browser reali dei tre provider, senza caricare artificialmente servizi esterni senza autorizzazione. Il report finale deve dire quale carico è stato sostenuto e quale risorsa ha limitato la prova | Confine di accettazione prodotto approvato 25/12/2026, 23:33 CET: report riproducibili delle misure, limiti e discrepanze espliciti; telemetria specifica del deployment non acquisita, saturazione e risorsa limitante sono verifiche operative distinte non attestate e non bloccanti per l'accettazione software."
   },
   {
     "id": "PERF-11",
