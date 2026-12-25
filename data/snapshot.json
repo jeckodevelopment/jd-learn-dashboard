@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-25T18:50:25.563470+00:00",
+  "generatedAt": "2026-12-25T21:07:16.624527+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "53ec39d2e4499c8ef0944e99c166e26355377333",
+  "sourceCommit": "3b248f8d387795c83604968083c4b59a9a74fc26",
   "progress": 100,
   "developmentProgress": 100,
   "manualAcceptanceProgress": 100,
@@ -166,11 +166,31 @@
   "counts": {
     "requirements": 269,
     "prOpen": 0,
-    "issuesOpen": 1,
+    "issuesOpen": 2,
     "p0": 0,
-    "p1": 0
+    "p1": 1
   },
   "prs": [
+    {
+      "number": 2297,
+      "title": "QA: record instrumented PERF-01/10 campaign and discrepancy",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2297",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-25T21:06:58Z",
+      "mergedAt": "2026-12-25T21:06:56Z",
+      "labels": [
+        "documentation",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "0f5ed46274e9ee1176314a2511f4143b9892abc9",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51846747779"
+      }
+    },
     {
       "number": 2294,
       "title": "QA: instrument the manual disposable PERF-01/10 profile",
@@ -405,9 +425,9 @@
       "milestone": "1.0.0",
       "headSha": "d5743a25393e09c7bfa35915bfe0e74bbe0e0034",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51793901025"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1738,29 +1758,20 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 2200,
-      "title": "docs(qa): accettazioni CORE-03, PERF-11 e DOC-09",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2200",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-21T10:49:31Z",
-      "mergedAt": "2026-12-21T10:49:28Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "57336af566c56715066be38cba92d6798490487b",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 2296,
+      "title": "QA PERF-01/10: reconcile divergent p95 measurements between isolated runs #14 and #16",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2296",
+      "priority": "P1",
+      "labels": [
+        "P1"
+      ],
+      "updated": "2026-12-25T20:47:06Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1575,
       "title": "Collaudo 1.0.0: verificare feed e changelog nel gestore aggiornamenti Joomla",
@@ -30576,9 +30587,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.74.87-dev",
-    "createdAt": "2026-12-25T18:45:51Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51830548122/artifacts/17866228206"
+    "name": "JD-Learn-performance-instrumented-51833290097",
+    "createdAt": "2026-12-25T20:41:05Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51833290097/artifacts/17872060881"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
