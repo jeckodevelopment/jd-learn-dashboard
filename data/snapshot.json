@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-25T16:05:52.021607+00:00",
+  "generatedAt": "2026-12-25T16:44:18.407175+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "783934a34b623648ff7927342ac07a4a651ccf58",
+  "sourceCommit": "0ec6e32e97d32e8134676828e27cf984f6430b54",
   "progress": 100,
   "developmentProgress": 100,
-  "manualAcceptanceProgress": 98.29,
+  "manualAcceptanceProgress": 98.72,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 230,
-    "requirements_not_run": 4,
-    "requirements_partial": 9,
-    "requirements_passed": 221,
+    "requirements_with_recorded_result": 231,
+    "requirements_not_run": 3,
+    "requirements_partial": 7,
+    "requirements_passed": 224,
     "requirements_failed": 0,
-    "coverage_percent": 98.29,
-    "fully_accepted_percent": 94.44
+    "coverage_percent": 98.72,
+    "fully_accepted_percent": 95.73
   },
   "macroareas": [
     {
@@ -138,8 +138,8 @@
       "software_missing_criteria": 0,
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
-      "manual_acceptance_coverage_percent": 94.12,
-      "manual_fully_accepted_percent": 86.27,
+      "manual_acceptance_coverage_percent": 96.08,
+      "manual_fully_accepted_percent": 90.2,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -155,7 +155,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 8,
       "manual_acceptance_coverage_percent": 100,
-      "manual_fully_accepted_percent": 73.33,
+      "manual_fully_accepted_percent": 80,
       "missing_criteria": 5,
       "unverifiable_criteria": 3,
       "unassessed_criteria": 0
@@ -165,12 +165,52 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 0,
-    "issuesOpen": 1,
+    "prOpen": 1,
+    "issuesOpen": 2,
     "p0": 0,
-    "p1": 0
+    "p1": 1
   },
   "prs": [
+    {
+      "number": 2290,
+      "title": "fix(delivery): includere le guide offline di tutti i flussi core",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2290",
+      "status": "open",
+      "draft": false,
+      "updated": "2026-12-25T16:32:52Z",
+      "mergedAt": null,
+      "labels": [
+        "documentation",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "f317a5c6dac5b119790ae22575dc41c047b344fc",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51815156269"
+      }
+    },
+    {
+      "number": 2288,
+      "title": "docs(qa): consegna candidata 1.0.0, streaming e hardening prodotto",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2288",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-25T16:43:54Z",
+      "mergedAt": "2026-12-25T16:43:51Z",
+      "labels": [
+        "documentation",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "d63980b6ca2e4825aea63947056d1ec7047421ae",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51815140866"
+      }
+    },
     {
       "number": 2287,
       "title": "docs(qa): campagna conclusiva AC-36 e quattro accettazioni cumulative",
@@ -366,9 +406,9 @@
       "milestone": "1.0.0",
       "headSha": "a9c2050133305608e53e8f81f1ad16d16475c90e",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51682284447"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1738,26 +1778,21 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 2177,
-      "title": "Video locali senza ffprobe e storage esterno",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2177",
-      "status": "closed",
-      "draft": true,
-      "updated": "2026-12-21T00:42:40Z",
-      "mergedAt": null,
-      "labels": [],
-      "milestone": null,
-      "headSha": "522810122a8d31dc589f3617db1e07495936045b",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
+    {
+      "number": 2289,
+      "title": "Archivio documentale offline: mancano guide dei flussi core",
+      "url": "https://github.com/jeckodevelopment/jd_learn/issues/2289",
+      "priority": "P1",
+      "labels": [
+        "documentation",
+        "P1"
+      ],
+      "updated": "2026-12-25T16:37:32Z",
+      "milestone": "1.0.0"
+    },
     {
       "number": 1575,
       "title": "Collaudo 1.0.0: verificare feed e changelog nel gestore aggiornamenti Joomla",
@@ -30422,13 +30457,68 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-25_PERFORMANCE_FINAL.md",
         "evidence_note": "Run .87 sanitizzato e verificato: commit/ZIP, ambiente, 286745 campioni, p50/95/99, errori/integrità, contatori DB e durata. CPU/RAM effettive nel tempo, backlog, cache fredda/calda e saturazione non strumentati; provider/browser separati. Nessun SLA o capacità hosting attestati."
+      },
+      {
+        "id": "QA-20261225-PERF07-DELIVERY-CUMULATIVE-FULL",
+        "requirement_ids": [
+          "PERF-07"
+        ],
+        "title": "AC-28: streaming diretto e consegna locale su Joomla",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-25",
+        "build": {
+          "version": "0.74.87-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51687805385/artifacts/17810093071",
+          "pr": 2279,
+          "commit": "7e111154402639f731c936fd62b658007bb8a807",
+          "sha256": "39f78819f8b59467b2a8e6e19e5236c0611af703c72479cb6c2904fcebd12d00"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-25_CANDIDATE_DELIVERY_HARDENING.md",
+        "evidence_note": "Prove reali del titolare .85 su tst e player dei tre provider, HLS direttamente Stream, rinnovo/revoca/scadenza; trasporto controllato Joomla PVD-03 conteggio remoto invariato durante progressi; .87 clone 16 Range 206 esatti/4 concorrenti, 29,31 MiB/s, 0 errori; aula stessa sessione 200 119,8 ms durante trasferimento. LES-03 nativa su HTTPS reale e Windows/Unix. Baseline PHP a blocchi; worker PHP ancora occupato e capacità hosting/CDN non attestata; nessun nuovo carico."
+      },
+      {
+        "id": "QA-20261225-SECP2-PRODUCT-HARDENING-FULL",
+        "requirement_ids": [
+          "SEC-P2"
+        ],
+        "title": "Hardening software e riesame candidato",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-25",
+        "build": {
+          "version": "1.0.0",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51813530311/artifacts/17858707900",
+          "commit": "783934a34b623648ff7927342ac07a4a651ccf58",
+          "sha256": "7dbf1d3576fef45d98d31a6c4b8591892761bef2bb5d5c64b9fdb3ac33abd557"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-25_CANDIDATE_DELIVERY_HARDENING.md",
+        "evidence_note": "Cumulativo: .87 CI 12 costituenti, 641 file inventario, 654 entry ZIP, 6722 blob firme note 0, Semgrep locale 0, 7 finding registro con 0 high/critical sorgente irrisolti e 2 gate esterni. .85/.87 Joomla reale tst: CSP/referrer, consenso, provider, credenziali e log del titolare; storage protetto e upload .83 su tst. Nuovo dry run 1.0.0: 642 membri terminali identici nei nomi, 628 byte-identici e 14 solo metadati versione/data; installazione nativa 13/13. Gate storage legacy e core/patch hosting pendenti, nessun SCA indipendente o GO."
+      },
+      {
+        "id": "QA-20261225-REL03-CANDIDATE-DELIVERY-FULL",
+        "requirement_ids": [
+          "REL-03"
+        ],
+        "title": "Consegna della candidata al titolare e aggiornamento nativo",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-25",
+        "build": {
+          "version": "1.0.0",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51813530311/artifacts/17858707900",
+          "commit": "783934a34b623648ff7927342ac07a4a651ccf58",
+          "sha256": "7dbf1d3576fef45d98d31a6c4b8591892761bef2bb5d5c64b9fdb3ac33abd557"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-25_CANDIDATE_DELIVERY_HARDENING.md",
+        "evidence_note": "Dry run 51813530311 publish=false, publish skipped. Artefatto consegnato al titolare; 4/4 digest, checksum piatto, 38/38 member digest, 39 file guide. Aggiornamento CLI Joomla 6.2.1/PHP8.4.28/MariaDB11.8.9 da .87 ufficiale a 1.0.0: 13/13, 8/8 hash registri identici (10 corsi, 10 versioni, 22 iscrizioni, 21 progressi, 2 allegati, 18 attestati, 27 audit, 16 outbox), guide IT/EN installate byte-identiche al bundle. Cumulativo staging .82 e recovery clone. Consegna della candidata prodotto, non consegna pubblica stabile; criterion_01 gate storico resta pendente e nessun GO."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.87-dev",
-    "createdAt": "2026-12-25T16:00:48Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51810263800/artifacts/17857064969"
+    "createdAt": "2026-12-25T16:42:20Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51815140866/artifacts/17861040225"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
