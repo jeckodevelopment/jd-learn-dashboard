@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-25T14:36:39.733308+00:00",
+  "generatedAt": "2026-12-25T15:34:03.716214+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "b1bc166cc62011dcd272dae011ba6da3b09b6743",
+  "sourceCommit": "5a771ebaaabe6eeb0b6aebddce7fe3d23683d962",
   "progress": 100,
   "developmentProgress": 100,
   "manualAcceptanceProgress": 96.15,
@@ -165,12 +165,52 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 0,
+    "prOpen": 1,
     "issuesOpen": 1,
     "p0": 0,
     "p1": 0
   },
   "prs": [
+    {
+      "number": 2286,
+      "title": "docs(qa): accettazione software distinta dai vincoli del singolo hosting",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2286",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-25T15:32:59Z",
+      "mergedAt": null,
+      "labels": [
+        "documentation",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "d2f90b31b6cb6bec8f36f1ec124bf724d33d1309",
+      "ci": {
+        "status": "completed",
+        "conclusion": "cancelled",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51807738933"
+      }
+    },
+    {
+      "number": 2285,
+      "title": "docs(qa): riconcilia 27 flussi DOC-08 con i verbali esistenti",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2285",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-25T15:33:44Z",
+      "mergedAt": "2026-12-25T15:33:42Z",
+      "labels": [
+        "documentation",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "a2c5739ff30c9d5ea2964eef79fa709ff62fea7b",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51806920576"
+      }
+    },
     {
       "number": 2284,
       "title": "docs(qa): CSP, referrer e revoca reale dei provider su tst",
@@ -346,9 +386,9 @@
       "milestone": "1.0.0",
       "headSha": "0881050c78c588edd35e6bf8f35bffe09a4a9154",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51677263007"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -366,9 +406,9 @@
       "milestone": "1.0.0",
       "headSha": "847bb487e2b6bab9a22a77f9c16905ee4e4c55a6",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51674197402"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1730,26 +1770,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "eabd5eff23152b0b96fa72877d3597ccfefb0c5d",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2188,
-      "title": "QA: accept MAIL-04 course expiry reminders",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2188",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-21T00:09:02Z",
-      "mergedAt": "2026-12-21T00:09:00Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "b7df250e3cf160a9c80fbad12b0dffc6b64b8964",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -30264,9 +30284,9 @@
     ]
   },
   "package": {
-    "name": "JD-Learn-0.74.87-dev",
-    "createdAt": "2026-12-25T14:14:48Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51796982827/artifacts/17853685588"
+    "name": "JD-Learn-performance-campaign-51796828317",
+    "createdAt": "2026-12-25T15:33:17Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51796828317/artifacts/17855814787"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
