@@ -136,10 +136,10 @@
     "area": "LES",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "1268;1270;2263",
     "todo": "Nessuno nel perimetro software 1.0.0; vedere evidenze e verifiche residue, non equivale a collaudo.",
-    "tests": "AC-36; AC-91: confermati su tst .84 upload 31 MiB, rifiuto 413 a 33 MiB con sorgente conservata e riprodotta fino a 25 s. Restano quota/capacità storage e CDN/provider, dimensionamento effettivo e riscontri di carico; capacity_policy resta operativo e non verificato.",
+    "tests": "Nessuna nel comportamento software: limiti effettivi, rifiuto esplicito, conservazione risorsa, playback e confine storage/provider documentati. capacity_policy non misurato e mantenuto nell'audit operativo del deployment.",
     "criteria": "Il servizio LMS non include transcodifica o distribuzione video illimitata. Hosting video esterno o storage/CDN sono integrazioni da scegliere secondo volumi e riservatezza"
   },
   {
@@ -1038,10 +1038,10 @@
     "area": "CORE",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "1;110;128;203;236;243;249;1340",
     "todo": "Nessuno nel perimetro software approvato 1.0.0.",
-    "tests": "Upgrade e rifiuto del digest errato su tst, retry .82 con registri invariati; restore coordinato stessa .82 su clone locale. Resta backup/ripristino specifico sul target di hosting e gate stabile.",
+    "tests": "Nessuna lacuna nel comportamento del prodotto su stack Joomla supportato: install/update HTTPS/changelog e recovery coordinato su clone verificati. Rimangono operativi, non attestati, restore sul singolo hosting e pubblicazione stabile.",
     "criteria": "Installazione e aggiornamenti; Manifest, update server, gestione dipendenze e migrazioni supportate; messaggi post-installazione dove necessari; US-07: visualizzare il changelog della versione stabile proposta nella schermata nativa Aggiornamenti prima di installarla."
   },
   {
@@ -2655,10 +2655,10 @@
     "area": "SEC",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Parziale",
+    "manual": "Superata",
     "prs": "822;824;850;852",
     "todo": "Nessuno sui due criteri SEC-P3 dopo PR #852 e verifiche CI; il titolare deve definire ed esercitare retention e backup.",
-    "tests": "Export reale, retention 5 intervalli, preview con veto, consensi nativi e rimozione/restore/replay su clone isolato; restano policy del titolare, cookie/provider e backup specifico sul target.",
+    "tests": "Nessuna nel perimetro del prodotto per export/removal, retention e consensi su Joomla e clone sintetico. Valutazione legale, policy del titolare e backup specifico deployment non attestati e indipendenti.",
     "criteria": "Privacy by design: dati e trattamenti, export/cancellazione Joomla, retention email/progressi/attestati, backup e diritti; verifiche con account di prova."
   },
   {

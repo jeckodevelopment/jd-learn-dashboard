@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-25T15:34:03.716214+00:00",
+  "generatedAt": "2026-12-25T15:48:38.896434+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "5a771ebaaabe6eeb0b6aebddce7fe3d23683d962",
+  "sourceCommit": "ff378d02a26c1f401c938f603b604dca3a32f992",
   "progress": 100,
   "developmentProgress": 100,
   "manualAcceptanceProgress": 96.15,
   "manualAcceptance": {
     "requirements_with_recorded_result": 225,
     "requirements_not_run": 9,
-    "requirements_partial": 11,
-    "requirements_passed": 214,
+    "requirements_partial": 8,
+    "requirements_passed": 217,
     "requirements_failed": 0,
     "coverage_percent": 96.15,
-    "fully_accepted_percent": 91.45
+    "fully_accepted_percent": 92.74
   },
   "macroareas": [
     {
@@ -59,7 +59,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 4,
       "manual_acceptance_coverage_percent": 100,
-      "manual_fully_accepted_percent": 94.74,
+      "manual_fully_accepted_percent": 100,
       "missing_criteria": 0,
       "unverifiable_criteria": 4,
       "unassessed_criteria": 0
@@ -123,7 +123,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 94.74,
-      "manual_fully_accepted_percent": 92.11,
+      "manual_fully_accepted_percent": 94.74,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -139,7 +139,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 86.27,
-      "manual_fully_accepted_percent": 80.39,
+      "manual_fully_accepted_percent": 82.35,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -165,7 +165,7 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 1,
+    "prOpen": 0,
     "issuesOpen": 1,
     "p0": 0,
     "p1": 0
@@ -175,10 +175,10 @@
       "number": 2286,
       "title": "docs(qa): accettazione software distinta dai vincoli del singolo hosting",
       "url": "https://github.com/jeckodevelopment/jd_learn/pull/2286",
-      "status": "open",
-      "draft": true,
-      "updated": "2026-12-25T15:32:59Z",
-      "mergedAt": null,
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-25T15:48:21Z",
+      "mergedAt": "2026-12-25T15:48:19Z",
       "labels": [
         "documentation",
         "P1"
@@ -187,8 +187,8 @@
       "headSha": "d2f90b31b6cb6bec8f36f1ec124bf724d33d1309",
       "ci": {
         "status": "completed",
-        "conclusion": "cancelled",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51807738933"
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51808349446"
       }
     },
     {
@@ -1750,26 +1750,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "e759f4f3bea1392b06b5d739437078c0317f0bde",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2189,
-      "title": "QA: accept MAIL-09 SMTP recovery and MAIL-10 audit retention",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2189",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-21T00:18:10Z",
-      "mergedAt": "2026-12-21T00:18:08Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "eabd5eff23152b0b96fa72877d3597ccfefb0c5d",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -30280,13 +30260,67 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-25_TST_VIMEO_CSP_REFERRER_CMP.md",
         "evidence_note": "Tst .87 Joomla 6.2.2: reale CSP admin frame-src self blocca iframe Vimeo, timeout Video provider unavailable e 0 iframe, referrer nativo strict/no-referrer A/B effettivo e playback confermato, sola regola rimossa e policy originale verificata. Klaro originale fixture temporanea, due cicli reali Vimeo consent/revoke (1→0 iframe, primo in riproduzione), cambio lezione YouTube e ritorno zero iframe con consensi negati, fixture rimossa e originali ripristinati. Review timer/cleanup codice .87 e risultati osservabili, nessuna conta interna SDK. Riconciliazione Stream errori reali .85 e precedente proxy locale 503 un CONNECT/una grant ciascuno desktop/mobile, zero dopo revoca, storico conservato. 33/40 superati, 6 parziali, 1 da eseguire; nessun requisito integrale."
+      },
+      {
+        "id": "QA-20261225-CORE22-SOFTWARE-BOUNDARY-FULL",
+        "requirement_ids": [
+          "CORE-22"
+        ],
+        "title": "CORE-22: installazione, upgrade, changelog e recovery coordinato",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-25",
+        "build": {
+          "version": "0.74.82-dev",
+          "pr": 2254,
+          "commit": "788b5cf231d917bc54e8cd0d06d22d42fd5c9ea9",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51322880918/artifacts/17659535176"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-25_SOFTWARE_INFRASTRUCTURE_BOUNDARY.md",
+        "evidence_note": "Riclassificazione cumulativa del 25/12 su decisione del titolare. .82: feed HTTPS staging su Joomla reale, changelog prima dell'upgrade, checksum errato respinto e retry, 13/13 estensioni e registri preservati; backup/restore coordinato su clone isolato (DB, file, configurazione, storage e PDF). .87: ciclo nativo install/upgrade/reinstall su Joomla e dati invariati. Il restore specifico dell'hosting e la consegna pubblica restano gate operativi separati, non dichiarati eseguiti."
+      },
+      {
+        "id": "QA-20261225-LES04-SOFTWARE-BOUNDARY-FULL",
+        "requirement_ids": [
+          "LES-04"
+        ],
+        "title": "LES-04: limiti effettivi video e confine capacità esterna",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-25",
+        "build": {
+          "version": "0.74.84-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51558403604/artifacts/17757081746",
+          "pr": 2263,
+          "commit": "ba8de60f3346fda8aca688989baf33f8883424a7"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-25_SOFTWARE_INFRASTRUCTURE_BOUNDARY.md",
+        "evidence_note": "Riclassificazione del 25/12. .84 ufficiale su Joomla reale: MP4 31 MiB accettato, 33 MiB respinto con 413 senza perdere sorgente precedente, playback 25 s sino al termine. Diagnostica e guide dichiarano limiti, storage locale e provider; il LMS non eroga transcoding/CDN illimitata. capacity_policy resta operativo: quote reali, sizing e throughput provider non certificati e non imputati all'accettazione software."
+      },
+      {
+        "id": "QA-20261225-SECP3-SOFTWARE-BOUNDARY-FULL",
+        "requirement_ids": [
+          "SEC-P3"
+        ],
+        "title": "SEC-P3: privacy applicativa e account sintetici",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-25",
+        "build": {
+          "version": "0.74.83-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51377245297/artifacts/17681724065",
+          "pr": 2259,
+          "commit": "405b938555afa8c3aa24236e8e13334a33ab8fb9"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-25_SOFTWARE_INFRASTRUCTURE_BOUNDARY.md",
+        "evidence_note": "Riclassificazione cumulativa del 25/12. .83: export Joomla nativo di 10 domini, anteprima con veto attestato, cinque intervalli retention, ripristino configurazione e export byte-identico, consensi nativi; su clone isolato rimozione autorizzata, blocchi, conservazione storico, dissociazione e account distinto invariato, restore/replay verificato. Cumulativo PRI-01/02, LIFE-09 e SEC-P4. Policy legale del titolare, backup del provider e conformità del deployment restano operativi distinti; nessuna attestazione GDPR."
       }
     ]
   },
   "package": {
-    "name": "JD-Learn-performance-campaign-51796828317",
-    "createdAt": "2026-12-25T15:33:17Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51796828317/artifacts/17855814787"
+    "name": "JD-Learn-0.74.87-dev",
+    "createdAt": "2026-12-25T15:47:25Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51808349446/artifacts/17858005774"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
