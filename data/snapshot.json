@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-25T10:15:12.365065+00:00",
+  "generatedAt": "2026-12-25T11:20:11.748539+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "3ef9dd55161833d8d66b7f610d7c46d65719d326",
+  "sourceCommit": "735d7dd99f319a978f3951a0e1117a57d72be651",
   "progress": 100,
   "developmentProgress": 100,
-  "manualAcceptanceProgress": 94.87,
+  "manualAcceptanceProgress": 95.3,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 222,
-    "requirements_not_run": 12,
+    "requirements_with_recorded_result": 223,
+    "requirements_not_run": 11,
     "requirements_partial": 9,
-    "requirements_passed": 213,
+    "requirements_passed": 214,
     "requirements_failed": 0,
-    "coverage_percent": 94.87,
-    "fully_accepted_percent": 91.03
+    "coverage_percent": 95.3,
+    "fully_accepted_percent": 91.45
   },
   "macroareas": [
     {
@@ -138,8 +138,8 @@
       "software_missing_criteria": 0,
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
-      "manual_acceptance_coverage_percent": 82.35,
-      "manual_fully_accepted_percent": 78.43,
+      "manual_acceptance_coverage_percent": 84.31,
+      "manual_fully_accepted_percent": 80.39,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -171,6 +171,26 @@
     "p1": 0
   },
   "prs": [
+    {
+      "number": 2280,
+      "title": "Accetta ACC-01 dopo riscontro VoiceOver e prove native",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2280",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-25T11:19:54Z",
+      "mergedAt": "2026-12-25T11:19:52Z",
+      "labels": [
+        "documentation",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "2c1cbdd88580d2aa073ef7662914a49da455305d",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51774800979"
+      }
+    },
     {
       "number": 2279,
       "title": "Corregge diagnostica Cloudflare e visibilità dei campi lezione",
@@ -366,9 +386,9 @@
       "milestone": "1.0.0",
       "headSha": "5992133e36929ad0e46467d3214522259bbbc1ee",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51649922476"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1730,26 +1750,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "55744e25b99e7b3fe11cd7b47ae866059e1beebe",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2181,
-      "title": "docs(qa): accetta SCR-07 per il recupero dei salvataggi",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2181",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-20T21:31:36Z",
-      "mergedAt": "2026-12-20T21:31:35Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "e461a3e2cc4fb40485d283ef3792cbc5c66ed35b",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -30108,13 +30108,51 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-25_QA_ISSUE_RETROSPECTIVE.md",
         "evidence_note": "Clone Joomla nativo sintetico, .86 baseline riprodotta, upgrade nativo .87 e nuova pubblicazione. Due assegnazioni, 20/20 transizioni di restrizione/ripristino; valori storici, snapshot e progresso invariati. Dettaglio riservato al manutentore; build locale, non tst."
+      },
+      {
+        "id": "QA-20261225-ACC01-REAL-QUIZ-VOICEOVER-FULL",
+        "requirement_ids": [
+          "ACC-01"
+        ],
+        "title": "ACC-01: quiz con VoiceOver reale e accessibilità cumulativa inclusa traccia WebVTT",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-25",
+        "build": {
+          "version": "0.74.87-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51687805385/artifacts/17810093071",
+          "pr": 2279,
+          "commit": "7e111154402639f731c936fd62b658007bb8a807",
+          "sha256": "39f78819f8b59467b2a8e6e19e5236c0611af703c72479cb6c2904fcebd12d00"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-25_ACC01_PERF05_NATIVE.md",
+        "evidence_note": "Cumulativo: .85 reale Safari/macOS 200%, Tab, VoiceOver su sei viste e iPhone corso/aula, DOC-06 e UI-27; .87 ufficiale su clone Joomla 6.2.1/PHP 8.4.28/MariaDB 11.8.9/Chromium. Upload reale MP4 70 s con 2 cue WebVTT, traccia visualizzata e Off, trascrizione; quiz con tastiera, focus, timer, ACK, 1/1, corso 2/2; 5 minuti extra registrati in audit e durata nuovo tentativo 420 s, 640px senza overflow, contrasto 11.33–15.23:1. Il titolare conferma a 11:58:58 CET la specifica prova del quiz con VoiceOver su tst, lettura timer/domanda/risposte e pulsanti; ID, device e browser non precisati. Ultima .86 verificata su tst, .87 locale. Cumulativo con alt informativo/decorativo, provider con capacità opzionali, reflow e DOC-06; FE-12 esaustivo e attestazione WCAG distinti."
+      },
+      {
+        "id": "QA-20261225-PERF05-HTML5-REAL-CADENCE",
+        "requirement_ids": [
+          "PERF-05"
+        ],
+        "title": "Cadenza video HTML5 15/20/30 s con retry identico",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-25",
+        "build": {
+          "version": "0.74.87-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51687805385/artifacts/17810093071",
+          "pr": 2279,
+          "commit": "7e111154402639f731c936fd62b658007bb8a807",
+          "sha256": "39f78819f8b59467b2a8e6e19e5236c0611af703c72479cb6c2904fcebd12d00"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-25_ACC01_PERF05_NATIVE.md",
+        "evidence_note": "Clone nativo .87, MP4 H.264 sintetico 70 s, 15/20/30 s: delta 16.356/15.789, 20.624/22.087, 29.035 s, tutti gli invii confermati HTTP 200; pausa a 63.064 s interrotta nel browser, retry stesso hash del corpo a 65.644 s con 200. Rivedi da 0 dopo completamento. Non provati cadenza degli altri tre provider reali, mobile e quiz multi-domanda con salvataggio aggregato/retry; esito parziale."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.87-dev",
-    "createdAt": "2026-12-24T23:48:30Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51687805385/artifacts/17810093071"
+    "createdAt": "2026-12-25T11:13:21Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51774800979/artifacts/17844462185"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
