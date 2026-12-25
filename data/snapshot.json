@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-25T17:38:55.005223+00:00",
+  "generatedAt": "2026-12-25T18:28:03.105333+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "43dfcc4b9b5c22b53ded250387ac4e0fbf661735",
+  "sourceCommit": "a3a1bec642d0c67be429324d21343a6d30dd00d4",
   "progress": 100,
   "developmentProgress": 100,
   "manualAcceptanceProgress": 99.15,
   "manualAcceptance": {
     "requirements_with_recorded_result": 232,
     "requirements_not_run": 2,
-    "requirements_partial": 6,
-    "requirements_passed": 226,
+    "requirements_partial": 5,
+    "requirements_passed": 227,
     "requirements_failed": 0,
     "coverage_percent": 99.15,
-    "fully_accepted_percent": 96.58
+    "fully_accepted_percent": 97.01
   },
   "macroareas": [
     {
@@ -139,7 +139,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
       "manual_acceptance_coverage_percent": 96.08,
-      "manual_fully_accepted_percent": 90.2,
+      "manual_fully_accepted_percent": 92.16,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
       "unassessed_criteria": 0
@@ -165,12 +165,49 @@
   "progressBasis": "Equal-weight software criterion evidence floor per in-scope requirement; explicitly reviewed acceptance gates excluded, unresolved software criteria count as zero. Full audit and manual Joomla acceptance remain separate.",
   "counts": {
     "requirements": 269,
-    "prOpen": 0,
+    "prOpen": 1,
     "issuesOpen": 1,
     "p0": 0,
     "p1": 0
   },
   "prs": [
+    {
+      "number": 2294,
+      "title": "QA: instrument the manual disposable PERF-01/10 profile",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2294",
+      "status": "open",
+      "draft": true,
+      "updated": "2026-12-25T18:26:46Z",
+      "mergedAt": null,
+      "labels": [],
+      "milestone": null,
+      "headSha": "637336b1024dc4de8e5336990f96cba0086a7d19",
+      "ci": {
+        "status": "completed",
+        "conclusion": "failure",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51829081955"
+      }
+    },
+    {
+      "number": 2293,
+      "title": "docs(qa): PERF-05 accettato, cadenza video e quiz",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2293",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-25T18:27:34Z",
+      "mergedAt": "2026-12-25T18:27:32Z",
+      "labels": [
+        "documentation",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "16427f095e0e6d2ddfc2d55213fffe9c3e417056",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51827951154"
+      }
+    },
     {
       "number": 2292,
       "title": "docs(qa): PBASE-04 accettato, 40/40 scenari provider",
@@ -406,9 +443,9 @@
       "milestone": "1.0.0",
       "headSha": "2c1cbdd88580d2aa073ef7662914a49da455305d",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51774800979"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1734,26 +1771,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "c4a08540c05be1b3f16fd33792ef54db622d83c8",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2194,
-      "title": "docs(qa): accettazione integrale NOT-01",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2194",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-21T01:34:08Z",
-      "mergedAt": "2026-12-21T01:34:07Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "24cadd44e31a7b3d8dea57aea8f2f830dccbcdf8",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -30518,13 +30535,32 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-25_PBASE04_FINAL_PROVIDERS.md",
         "evidence_note": "40/40 cumulativi: nuove prove reali del titolare QA Player Safari .87, YouTube salto e ripetizione 151599→152115ms non completato, disconnessione e cambio lezione con player unico e resume; child Cassiopeia Extended Fluid, player/branding, Vimeo tastiera e caption visibili, default originale e child Static ripristinati; Vimeo dominio e Stream origine escluse negate, permessi originali ripristinati. Nuova prova clone Joomla 6.2.1/PHP8.4.28/MariaDB11.8.9, 12 sessioni Stream attive, 24 batch e 0 chiamate API durante salvataggi su trasporto controllato, 4000ms ciascuno, cumulativo campagna AC-36 300 attori video con provider simulati (no altro carico). Cumulativo ciclo vita nativo, storage e log, preservazione configurazione/corsi/progressi/override/secret marker; nessuna cancellazione remota. 7 residui superati. Non si attesta capacità di hosting/provider, PERF-05 e gate indipendenti distinti."
+      },
+      {
+        "id": "QA-20261225-PERF05-PROVIDERS-MOBILE-FULL",
+        "requirement_ids": [
+          "PERF-05"
+        ],
+        "title": "PERF-05 — cadenza video 12/12 e quiz con ripresa mobile",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-25",
+        "build": {
+          "version": "0.74.87-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51687805385/artifacts/17810093071",
+          "pr": 2279,
+          "commit": "7e111154402639f731c936fd62b658007bb8a807",
+          "sha256": "39f78819f8b59467b2a8e6e19e5236c0611af703c72479cb6c2904fcebd12d00"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-25_PERF05_FINAL_CADENCE.md",
+        "evidence_note": "Cumulativo AC-37/52: 12/12 combinazioni provider/cadenza osservate: MP4 nativo .87, Stream, YouTube, Vimeo reali su tst Safari macOS a 15/20/30 s; cadenze esterne nei valori attesi con minimi scarti scheduling, invii aggiuntivi distinti. Stream sintetico 120 s; 20 s globali originali ripristinati e riletti. iPhone reale Stream già Completed riparte da zero, YouTube incompleto pausa/ripresa esatta 1:34. Cumulativo retry identico e HTTP200 MP4, quiz tre risposte raggruppate e retry, no invii immutati, recupero, revoca e scadenza, precedente campagna conclusa. Nessuna nuova campagna di carico, attestazione hosting o GO stabile."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.87-dev",
-    "createdAt": "2026-12-25T17:27:53Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51820704319/artifacts/17862812466"
+    "createdAt": "2026-12-25T18:25:17Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51827951154/artifacts/17864818579"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
