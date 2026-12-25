@@ -1203,10 +1203,10 @@
     "area": "PERF",
     "state": "Completata",
     "scope": "1.0.0",
-    "manual": "Non eseguita",
+    "manual": "Parziale",
     "prs": "177;226;1358",
     "todo": "Nessuno per la baseline; configurazione reale e misurazioni restano collaudo.",
-    "tests": "Resta AC-28 con Stream reale e Range/MP4 locali, tempi di consegna e occupazione dei processi sull’hosting.",
+    "tests": "AC-28: Range e MP4 locali nativi concorrenti e sessione non bloccata positivi. Restano occupazione worker PHP-FPM, misure e dimensionamento hosting di riferimento e carico/provider reali.",
     "criteria": "Video e file.  YouTube, Vimeo e Cloudflare erogano il flusso direttamente al browser: PHP Joomla non fa da proxy ai segmenti video. Token Stream generati sul server senza interrogare l'API del provider a ogni evento di progresso; chiavi e configurazioni protette. I video locali necessitano di consegna efficiente da web server o storage autorizzato e relativo collaudo: non si assume che un normale hosting PHP possa distribuire centinaia di flussi. Per file grandi prevedere consegna autorizzata senza mantenere inutilmente occupato un processo PHP"
   },
   {
@@ -2306,7 +2306,7 @@
     "manual": "Parziale",
     "prs": "202;1261",
     "todo": "Nessuno nel perimetro implementativo PBASE-04; eventuali difetti di collaudo saranno tracciati separatamente.",
-    "tests": "Restano 10 scenari parziali e 3 da eseguire: cleanup/rete, restrizioni e template provider, origine/carico Stream, carico HTML5; AC-109/117/118 non integralmente accettati.",
+    "tests": "Restano 9 scenari parziali e 2 da eseguire: cleanup/rete, restrizioni e template provider, origine/carico Stream; AC-109/117/118 non integralmente accettati.",
     "criteria": "Collaudo completo.  La matrice dedicata Matrice_collaudo_plugin_video_1.0.csv copre contratto comune e quattro provider. Verificare incluso/attivo/configurato come stati diversi, dipendenze compatibili e update che preserva stato, segreti esterni, riferimenti, dati e override. Nessuna cancellazione remota di video all'installazione/disinstallazione"
   },
   {

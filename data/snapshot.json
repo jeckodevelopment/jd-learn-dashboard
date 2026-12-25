@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-25T13:15:04.210442+00:00",
+  "generatedAt": "2026-12-25T13:53:32.464293+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "fdc00cdc51e800f0d2d1aa876cced874187bbfd3",
+  "sourceCommit": "5c0e40e8c7702e742eb8890053c825e4211ab377",
   "progress": 100,
   "developmentProgress": 100,
-  "manualAcceptanceProgress": 95.73,
+  "manualAcceptanceProgress": 96.15,
   "manualAcceptance": {
-    "requirements_with_recorded_result": 224,
-    "requirements_not_run": 10,
-    "requirements_partial": 10,
+    "requirements_with_recorded_result": 225,
+    "requirements_not_run": 9,
+    "requirements_partial": 11,
     "requirements_passed": 214,
     "requirements_failed": 0,
-    "coverage_percent": 95.73,
+    "coverage_percent": 96.15,
     "fully_accepted_percent": 91.45
   },
   "macroareas": [
@@ -138,7 +138,7 @@
       "software_missing_criteria": 0,
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 0,
-      "manual_acceptance_coverage_percent": 84.31,
+      "manual_acceptance_coverage_percent": 86.27,
       "manual_fully_accepted_percent": 80.39,
       "missing_criteria": 0,
       "unverifiable_criteria": 0,
@@ -171,6 +171,26 @@
     "p1": 0
   },
   "prs": [
+    {
+      "number": 2283,
+      "title": "docs(qa): streaming HTML5 concorrente e log Vimeo .87",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2283",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-25T13:53:16Z",
+      "mergedAt": "2026-12-25T13:53:14Z",
+      "labels": [
+        "documentation",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "d5743a25393e09c7bfa35915bfe0e74bbe0e0034",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51793901025"
+      }
+    },
     {
       "number": 2282,
       "title": "docs(qa): cinque ulteriori scenari PBASE-04 HTML5 e Vimeo superati",
@@ -366,9 +386,9 @@
       "milestone": "1.0.0",
       "headSha": "9d22e048dfed794e6aa535b3528d3da1b93ad42d",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51668897985"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1730,26 +1750,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "44c3405e53a771ca057ed4115756c75be635bc07",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2186,
-      "title": "QA: accept MAIL-07 delegated notification delivery",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2186",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-20T23:28:42Z",
-      "mergedAt": "2026-12-20T23:28:38Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "28b6e3623017daa28442d39c0eb9942fd2332c3e",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -30203,13 +30203,51 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-25_PBASE04_HTML5_VIMEO.md",
         "evidence_note": "Nuova installazione nativa .87 su clone isolato; H264 25s realmente riprodotto, MP4 MPEG4 rifiutato 422; 3 ID traversal 400, 3 ID inesistenti 404, riferimento storage malformato 503; disabilitazione delivery 503 e zero player, ripristino 3.022s→100%. Rimozione V1 congelata negata, sostituzione V2 12s asset distinto, V1 25s e completata invariata, blob preservati; cumulativo VID08. Tst reale .87, lezione bozza temporanea #35: sorgente Vimeo autorizzata standard/player normalizzata con stesso ID/hash e iframe h corretto, Play/Pause/Replay; hash errato dà Video provider unavailable e zero iframe. Rimossa solo #35, bozza originaria ripristinata. 27/40 scenari superati, 10 parziali, 3 da eseguire; nessun requisito integrale incrementato."
+      },
+      {
+        "id": "QA-20261225-PBASE04-PARALLEL-HTML5-LOG-VIMEO",
+        "requirement_ids": [
+          "PBASE-04"
+        ],
+        "title": "PBASE-04: Range concorrente e log Vimeo nativi",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-25",
+        "build": {
+          "version": "0.74.87-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51687805385/artifacts/17810093071",
+          "pr": 2279,
+          "commit": "7e111154402639f731c936fd62b658007bb8a807",
+          "sha256": "39f78819f8b59467b2a8e6e19e5236c0611af703c72479cb6c2904fcebd12d00"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-25_PBASE04_PARALLEL_HTML5_VIMEO_LOGS.md",
+        "evidence_note": "Nativa .87: 16/16 Range 206 esatti, 4 concorrenti, 16 MiB in 0.546 s, 29.31 MiB/s, p50 112.4 ms, p95 conservativo 194.3 ms, zero errori. Stessa sessione aula 200 119.8 ms con socket lento aperto, distinto worker. Vimeo tst normalizzazione e playback .87 cumulativo, clone marker sintetico nel form, grant negato/zero iframe, nessuna occorrenza nei log PHP/Joomla disponibili. 29/40 superati, 9 parziali e 2 non eseguiti."
+      },
+      {
+        "id": "QA-20261225-PERF07-LOCAL-STREAM-RANGE-SESSION",
+        "requirement_ids": [
+          "PERF-07"
+        ],
+        "title": "PERF-07: streaming locale concorrente e sessione non bloccata",
+        "result": "passed",
+        "scope": "partial",
+        "tested_at": "2026-12-25",
+        "build": {
+          "version": "0.74.87-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51687805385/artifacts/17810093071",
+          "pr": 2279,
+          "commit": "7e111154402639f731c936fd62b658007bb8a807",
+          "sha256": "39f78819f8b59467b2a8e6e19e5236c0611af703c72479cb6c2904fcebd12d00"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-25_PBASE04_PARALLEL_HTML5_VIMEO_LOGS.md",
+        "evidence_note": "Clone Joomla 6.2.1/PHP8.4.28/MariaDB11.8.9, 9 CPU visibili, 9.7 GiB, PHP development server 4 worker figli + parent, storage locale. MP4 5.78MB, 16 Range 206 byte-esatti su 4 concorrenti, 29.31 MiB/s, zero errori; aula stessa sessione 119.8ms durante stream lento. Esito parziale AC-28: non misura capacità hosting/occupazione PHP-FPM, distribuzione browser/provider e prove di saturazione target."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.87-dev",
-    "createdAt": "2026-12-25T12:13:25Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51782039979/artifacts/17846663875"
+    "createdAt": "2026-12-25T13:50:24Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51793901025/artifacts/17852032686"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
