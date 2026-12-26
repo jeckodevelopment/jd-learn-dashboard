@@ -38,3 +38,7 @@ La dashboard mostra due percentuali indipendenti, entrambe derivate dalle eviden
 - `manualAcceptanceProgress`: requisiti del perimetro 1.0.0 con un esito di collaudo manuale registrato (anche parziale), sul totale dei requisiti in perimetro. La CI non incrementa questa copertura; un esito parziale non equivale ad accettazione completa.
 
 Lo snapshot mantiene `progress` come alias retrocompatibile di `developmentProgress`. Il conteggio dei requisiti con esito, non eseguiti, parziali e accettati è esposto in `manualAcceptance`. I collaudi Joomla possono essere registrati successivamente nella matrice e nel registro delle evidenze manuali.
+
+## Release readiness
+
+La vista usa i conteggi della matrice per sviluppo, accettazione e criticità P0. I riscontri non ricavabili dal conteggio provengono dal registro versionato `docs/RELEASE_READINESS_1.0.0.json` del progetto sorgente, letto sullo stesso commit dei dati di requisiti, e dal verbale della candidata in `MANUAL_QA_EVIDENCE.json`. Il riesame del piano è visualizzato come allineato solo se i conteggi registrati corrispondono ai dati correnti; l'assenza del registro non è un esito positivo. La chiusura del prodotto non attesta le verifiche di deployment o il GO. Il pacchetto è mostrato come pubblicato soltanto quando GitHub restituisce la release stabile pubblica esatta `v1.0.0`, distinta dall'artefatto candidato.
