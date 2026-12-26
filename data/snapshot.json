@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-26T16:12:53.748831+00:00",
+  "generatedAt": "2026-12-26T17:00:22.655395+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "11b9db1bf342024ff8a2e0569cea5dcf6c2bb77e",
+  "sourceCommit": "116667c5f391f8d85f9a14607c32073aa4d05ca4",
   "progress": 100,
   "developmentProgress": 100,
   "manualAcceptanceProgress": 100,
@@ -171,6 +171,26 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 2306,
+      "title": "Separate JD Learn 1.0.0 product distribution review from hosting operations",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2306",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-26T16:59:59Z",
+      "mergedAt": "2026-12-26T16:59:57Z",
+      "labels": [
+        "documentation",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "8368bdf8933e17bf3b8e19ece8c822e99fd120e0",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51978045516"
+      }
+    },
     {
       "number": 2305,
       "title": "docs: allinea il piano 1.0.0 alle accettazioni concluse",
@@ -405,9 +425,9 @@
       "milestone": "1.0.0",
       "headSha": "16427f095e0e6d2ddfc2d55213fffe9c3e417056",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51827951154"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1740,26 +1760,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 2215,
-      "title": "docs(qa): accetta MAT-02, SIC-02 e PERF-02 su Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2215",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-21T14:26:50Z",
-      "mergedAt": "2026-12-21T14:26:47Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "a14c65476cd0424bd4edd5e7a46e0872a1ab47ec",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1795,7 +1795,7 @@
     "plan": {
       "state": "reconciled",
       "reviewedOn": "2026-12-26",
-      "url": "https://github.com/jeckodevelopment/jd_learn/blob/11b9db1bf342024ff8a2e0569cea5dcf6c2bb77e/docs/STABLE_1.0.0_PR_PLAN.md"
+      "url": "https://github.com/jeckodevelopment/jd_learn/blob/116667c5f391f8d85f9a14607c32073aa4d05ca4/docs/STABLE_1.0.0_PR_PLAN.md"
     },
     "installation": {
       "state": "candidate_verified",
@@ -1810,8 +1810,8 @@
     },
     "security": {
       "state": "internal_product_accepted_release_review_pending",
-      "note": "Sicurezza, privacy e accessibilità accettate nel perimetro prodotto. Validazione interna 1.0.0 formalizzata; riesame della candidata finale, finding di deployment e GO separati.",
-      "url": "https://github.com/jeckodevelopment/jd_learn/blob/11b9db1bf342024ff8a2e0569cea5dcf6c2bb77e/docs/acceptance/RELEASE_INTERNAL_VALIDATION_POLICY_1.0.0_2026-12-26.md"
+      "note": "Sicurezza prodotto accettata nel perimetro interno; riesame candidato esatto, advisory e stack di riferimento obbligatori. Patch e dimensionamento del singolo hosting separati; nessuna attestazione di deployment.",
+      "url": "https://github.com/jeckodevelopment/jd_learn/blob/116667c5f391f8d85f9a14607c32073aa4d05ca4/docs/acceptance/RELEASE_INTERNAL_VALIDATION_POLICY_1.0.0_2026-12-26.md"
     }
   },
   "manualQa": {
@@ -30726,8 +30726,8 @@
   },
   "package": {
     "name": "JD-Learn-0.74.87-dev",
-    "createdAt": "2026-12-26T16:05:16Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51971592051/artifacts/17920878187"
+    "createdAt": "2026-12-26T16:58:57Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51978045516/artifacts/17923997098"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
