@@ -5,6 +5,9 @@ on:
       - 'web/**'
       - 'scripts/**'
       - '.github/workflows/validate-pr.yml'
+      - '.github/workflows/refresh.yml'
+      - 'data/release-1.1.0*.json'
+      - 'data/maintenance-1.0.x*.json'
 permissions:
   contents: read
 jobs:
@@ -20,7 +23,7 @@ jobs:
           node-version: '22'
       - name: Check Python and JavaScript syntax
         run: |
-          python -m py_compile scripts/sync.py
+          python -m py_compile scripts/sync.py scripts/sync_tracks.py
           node --check web/app.js
       - name: Test macroarea reconciliation and dashboard mapping
         run: |
@@ -32,3 +35,7 @@ jobs:
           assert 'macroCards+cardsByGroup' in js
           assert '"macroareas": macroareas' in sync
           PY
+      - name: Verify release selectors, plan, requirements, testing and isolated refresh in Chrome
+        run: |
+          npm install --no-save --ignore-scripts playwright-core@1.52.0
+          CHROME_PATH="$(command -v google-chrome || command -v chromium)" node scripts/test-dashboard-browser.cjs

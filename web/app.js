@@ -2,11 +2,11 @@
 /* Public read-only release dashboard. No GitHub credentials or writes. */
 const DATA_ROOT="https://raw.githubusercontent.com/jeckodevelopment/jd-learn-dashboard/main/data/";
 const SOURCE="https://github.com/jeckodevelopment/jd_learn";
-const model={page:"home",snapshot:null,history:null,requirements:[],query:"",filter:"all",area:"all",theme:localStorage.getItem("jdlearn-prototype-theme")||"light",loading:false,origin:""};
+const model={release:localStorage.getItem("jdlearn-release-track")==="1.1.x"?"1.1.x":"1.0.x",nextSnapshot:null,nextStatus:null,maintenance:null,maintenanceStatus:null,page:"home",snapshot:null,history:null,requirements:[],query:"",filter:"all",area:"all",priority:"all",theme:localStorage.getItem("jdlearn-prototype-theme")||"light",loading:false,origin:""};
 const $=id=>document.getElementById(id);
 const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const short=s=>String(s||"").trim().replace(/\s+/g," ").slice(0,180);
-const idLink=r=>SOURCE+"/blob/main/docs/REQUIREMENTS_STATUS.csv";
+const idLink=r=>model.snapshot?.links?.matrix||SOURCE+"/blob/v1.0.0/docs/REQUIREMENTS_STATUS.csv";
 const areaInfo={
  CAT:["Catalogo formativo","Ricerca, filtri e schede di corsi e percorsi.","Esperienza dello studente"],
  AUT:["Creazione e pubblicazione corsi","Editor, programmi, versioni e pubblicazione.","Gestione didattica"],
@@ -73,7 +73,7 @@ async function fetchJson(name){
   if(!r.ok)throw new Error("GitHub HTTP "+r.status);
   return r.json();
 }
-async function load(){
+async function loadLegacy(){
   model.loading=true;$("sync-indicator").textContent="Sincronizzazione…";
   try{
     const [s,rows,history]=await Promise.all([fetchJson("snapshot.json"),fetchJson("requirements.json"),fetchJson("history.json").catch(()=>null)]);
@@ -82,10 +82,12 @@ async function load(){
     model.snapshot=s;model.requirements=rows;model.history=history&&history.schema===1&&Array.isArray(history.events)?history:null;model.origin="GitHub";
     const age=(Date.now()-new Date(s.generatedAt).getTime())/60000;
     const stale=age>90;
+    if(model.release!=="1.0.x")return;
     $("sync-indicator").textContent=(stale?"⚠ Dati non aggiornati · ":"● Sincronizzato · ")+formatDate(s.generatedAt);
     $("side-sync").textContent=stale?"Dati non aggiornati":"Dati sincronizzati";
     render();
   }catch(error){
+    if(model.release!=="1.0.x")return;
     if(!model.snapshot){
       $("main").innerHTML='<div class="notice">Impossibile caricare i dati verificati: '+esc(error.message)+'. Nessuna informazione viene simulata. '+href(DATA_ROOT+"snapshot.json","Apri sorgente")+'</div>';
     }
@@ -94,7 +96,7 @@ async function load(){
   }finally{model.loading=false}
 }
 function pageHeader(title,subtitle,aside=""){
-return '<div class="page-head"><div><div class="eyebrow">JD LEARN · VERSIONE 1.0.0</div><h1>'+esc(title)+'</h1><p class="subtitle">'+esc(subtitle)+'</p></div>'+aside+'</div>';
+return '<div class="page-head"><div><div class="eyebrow">JD LEARN · '+esc(model.release==="1.1.x"?"VERSIONE 1.1.0":"VERSIONE 1.0.0")+'</div><h1>'+esc(title)+'</h1><p class="subtitle">'+esc(subtitle)+'</p></div>'+aside+'</div>';
 }
 function stat(value,label){return '<div class="card stat"><div class="number">'+esc(value)+'</div><div class="name">'+esc(label)+'</div></div>'}
 function section(title,aside=""){return '<div class="section-title"><h2>'+esc(title)+'</h2><span class="aside">'+esc(aside)+'</span></div>'}
@@ -295,6 +297,7 @@ function release(){
  '<p class="note" style="margin-top:13px">Gli stati riflettono dati documentati. Una candidata verificata non è una release pubblicata; le verifiche operative specifiche restano distinte.</p>';
 }
 function showDetail(id){
+ if(model.release==="1.1.x"){showNextDetail(id);return}
  const r=model.requirements.find(x=>x.id===id);if(!r)return;
  const block=(t,v)=>'<div class="detail-section"><h3>'+esc(t)+'</h3><p>'+esc(v||"Non documentato")+'</p></div>';
  $("detail-body").innerHTML='<div class="eyebrow">REQUISITO · '+esc(r.area)+'</div><h2>'+esc(r.id)+'</h2>'+chip(r.state,completed(r)?"ok":"")+ " "+chip(r.manual,accepted(r)?"ok":"")+
@@ -308,22 +311,108 @@ function showDetail(id){
 }
 function closeDetail(){$("detail-mask").hidden=true}
 function render(){
+ if(model.release==="1.1.x"){renderNext();return}
  if(!model.snapshot)return;
  $("breadcrumb").textContent=labels[model.page];
  document.querySelectorAll("[data-page]").forEach(b=>b.classList.toggle("active",b.dataset.page===model.page));
  const renderers={home,features,development,testing,release};
  $("main").innerHTML=renderers[model.page]();
+ if(model.page==="home"||model.page==="release")$("main").querySelector(".page-head")?.insertAdjacentHTML("afterend",maintenanceCard());
 }
-function changePage(page){model.page=page;model.filter="all";model.area="all";model.query="";render();window.scrollTo({top:0,behavior:"instant"})}
+function changePage(page){model.page=page;model.filter="all";model.area="all";model.query="";model.priority="all";render();window.scrollTo({top:0,behavior:"instant"})}
+/* Independent release views. The legacy 1.0 renderer and evidence remain intact. */
+function updateReleaseSelector(){
+ const next=model.release==="1.1.x";
+ $("brand-release").textContent=next?"Release 1.1.x":"Release 1.0.x";
+ document.querySelectorAll("[data-release]").forEach(b=>{const selected=b.dataset.release===model.release;b.classList.toggle("active",selected);b.setAttribute("aria-pressed",String(selected))});
+ const dev=document.querySelector('[data-page="development"]');if(dev)dev.lastChild.textContent=next?"Piano operativo":"Sviluppo";
+}
+function changeRelease(release){
+ if(!["1.0.x","1.1.x"].includes(release)||release===model.release)return;
+ closeDetail();model.release=release;model.page="home";model.query="";model.area="all";model.filter="all";model.priority="all";localStorage.setItem("jdlearn-release-track",release);
+ updateReleaseSelector();$("main").innerHTML='<section class="loading">Caricamento dei dati della release…</section>';load();
+}
+async function load(){
+ if(model.release==="1.1.x")return loadNext();
+ loadMaintenance();return loadLegacy();
+}
+async function loadMaintenance(){
+ const [snapshot,status]=await Promise.allSettled([fetchJson("maintenance-1.0.x.json"),fetchJson("maintenance-1.0.x-status.json")]);
+ if(snapshot.status==="fulfilled"&&snapshot.value?.schema===1&&snapshot.value.version==="1.0.x"&&Array.isArray(snapshot.value.prs)&&Array.isArray(snapshot.value.issues))model.maintenance=snapshot.value;
+ if(status.status==="fulfilled")model.maintenanceStatus=status.value;
+ if(model.release==="1.0.x"&&model.snapshot&&(["home","release"].includes(model.page)))render();
+}
+const staleTrack=(s,status)=>!s||status?.state==="failed"||!Number.isFinite(Date.parse(s.generatedAt))||(Date.now()-Date.parse(s.generatedAt))/60000>90;
+function maintenanceCard(){
+ const s=model.maintenance,st=model.maintenanceStatus;
+ if(!s)return section("Manutenzione 1.0.x")+'<div class="notice">Dati manutenzione non ancora disponibili; il risultato storico della 1.0.0 rimane separato.</div>';
+ const open=s.prs.filter(p=>p.status==="open"),issues=s.issues,latest=s.releases?.[0],none=!open.length&&!issues.length&&s.sourceCommit===s.baselineCommit;
+ const summary=none?"Nessuna patch in corso.":open.length+" PR di manutenzione aperte · "+issues.length+" issue aperte con milestone patch.";
+ return section("Manutenzione 1.0.x","Ramo release/1.0.x · separato dallo storico")+'<div class="card package-card track-panel"><div class="track-head"><div><strong>'+esc(summary)+'</strong><p>Ultimo snapshot: '+esc(formatDate(s.generatedAt))+' · commit '+esc(s.sourceCommit.slice(0,8))+'</p></div>'+chip(staleTrack(s,st)?"Da aggiornare":"Sincronizzato",staleTrack(s,st)?"p1":"ok")+'</div>'+(staleTrack(s,st)?'<p class="notice">Ultimo dato valido; la manutenzione non è stata aggiornata. Lo storico 1.0.0 resta consultabile.</p>':'')+'<p>'+href(SOURCE+"/tree/release/1.0.x","Ramo manutenzione ↗")+(latest?" · "+href(latest.url,"Ultima stabile 1.0.x: "+latest.version):"")+'</p>'+open.map(p=>'<div class="timeline-item"><strong>'+href(p.url,"#"+p.number+" · "+p.title)+'</strong>'+chip(p.draft?"Bozza":"Aperta","current")+'</div>').join("")+issues.map(i=>'<div class="timeline-item"><strong>'+href(i.url,"#"+i.number+" · "+i.title)+'</strong>'+chip(i.priority,i.priority.toLowerCase())+'</div>').join("")+'</div>';
+}
+async function loadNext(){
+ $("sync-indicator").textContent="Sincronizzazione 1.1…";
+ const [snapshot,status]=await Promise.allSettled([fetchJson("release-1.1.0.json"),fetchJson("release-1.1.0-status.json")]);
+ if(status.status==="fulfilled")model.nextStatus=status.value;
+ const s=snapshot.status==="fulfilled"?snapshot.value:null;
+ if(s&&s.schema===1&&s.version==="1.1.0"&&s.ref==="develop/1.1.x"&&/^[a-f0-9]{40}$/.test(s.sourceCommit)&&Array.isArray(s.requirements)&&Array.isArray(s.tests)&&Array.isArray(s.units)&&s.counts?.required&&s.counts?.optional&&typeof s.developmentAuthorized==="boolean")model.nextSnapshot=s;
+ else if(model.nextSnapshot)model.nextStatus={state:"failed"};
+ if(model.release!=="1.1.x")return;
+ const current=model.nextSnapshot;
+ if(!current){$("sync-indicator").textContent="⚠ Dati 1.1 non disponibili";$("side-sync").textContent="Aggiornamento 1.1 non riuscito";$("main").innerHTML='<div class="notice">Impossibile caricare il piano 1.1.0 verificato. I dati della 1.0.x restano disponibili. '+href(SOURCE+"/tree/develop/1.1.x/docs","Piano sorgente ↗")+'</div>';return}
+ const stale=staleTrack(current,model.nextStatus);
+ $("sync-indicator").textContent=(stale?"⚠ Dati 1.1 non aggiornati · ":"● Sincronizzato · ")+formatDate(current.generatedAt);
+ $("side-sync").textContent=stale?"Dati 1.1 non aggiornati":"Dati 1.1 sincronizzati";renderNext();
+}
+function nextNotice(s){
+ return (staleTrack(s,model.nextStatus)?'<div class="notice">⚠ Ultimo snapshot 1.1 valido: '+esc(formatDate(s.generatedAt))+'. Aggiornamento non riuscito o in ritardo; storico 1.0.x separato.</div>':'')+
+ '<div class="track-source"><span>develop/1.1.x · commit '+esc(s.sourceCommit.slice(0,8))+' · '+esc(formatDate(s.generatedAt))+'</span>'+href(SOURCE+"/tree/"+s.sourceCommit,"Sorgente verificata ↗")+'</div>';
+}
+const nextPriority=p=>chip(p,p==="P0"?"p0":"p1");
+const unitChip=s=>chip(s,s==="integrata"?"ok":s==="pianificata"?"":"current");
+function nextBlock(title,content){return '<div class="detail-section"><h3>'+esc(title)+'</h3><p>'+esc(content||"Non documentato")+'</p></div>'}
+function nextRow(id,title,desc,meta){return '<div class="data-row"><div><div class="id">'+esc(id)+'</div><strong>'+esc(title)+'</strong><p class="desc">'+esc(desc)+'</p></div><div class="row-meta">'+meta+'<button data-detail="'+esc(id)+'" aria-label="Dettaglio '+esc(id)+'">Dettaglio →</button></div></div>'}
+function nextEmpty(rows){return rows.length?'<div class="card data-list">'+rows.join("")+'</div>':'<div class="card empty">Nessun elemento corrispondente ai filtri.</div>'}
+function nextHome(s){
+ const c=s.counts,req=c.required,opt=c.optional,t=c.tests,next=s.units.filter(u=>u.observedStatus==="pianificata"&&u.deps.every(id=>s.units.some(d=>d.id===id&&d.observedStatus==="integrata"))).slice(0,3);
+ const phase=s.developmentAuthorized?"Sviluppo autorizzato":"Sviluppo non avviato";
+ return pageHeader("Control Center 1.1.0","Piano approvato · nuovi requisiti, unità operative e collaudi indipendenti dalla stabile.")+nextNotice(s)+
+ '<div class="notice"><strong>'+esc(phase)+'.</strong> '+esc(!s.developmentAuthorized?"Il piano è formalizzato; nessuna funzionalità è stata avviata. I conteggi mostrano la baseline di pianificazione, non percentuali ereditate.":"Avanzamento ed evidenze derivano dalla matrice corrente.")+'</div>'+
+ '<div class="stats">'+stat(req.total,"Requisiti P0")+stat(opt.total,"P1 facoltativi")+stat(c.units.total,"Unità PR previste")+stat(t.total,"Scenari di collaudo")+'</div>'+
+ '<div class="release-grid progress-pair"><div class="card progress-card"><h2>Sviluppo funzionale</h2><p>Requisiti P0 verificati come implementati</p><div class="value">'+esc(req.implemented+" / "+req.total)+'</div><p class="secondary">'+esc(req.unreconciled+" da riconciliare · "+req.notStarted+" non iniziati")+'</p></div><div class="card progress-card"><h2>Accettazione Joomla</h2><p>Requisiti P0 integralmente accettati</p><div class="value">'+esc(req.accepted+" / "+req.total)+'</div><p class="secondary">'+esc(t.notRun+" scenari non eseguiti; esiti CI distinti dai collaudi.")+'</p></div></div>'+
+ section("Macroaree","Solo requisiti P0 nel denominatore")+'<div class="areas">'+c.areas.map(a=>'<button class="card area-card" data-next-area="'+esc(a.name)+'"><h3>'+esc(a.name)+'</h3><div class="area-progress"><strong>'+esc(a.total)+'</strong><span>requisiti P0</span></div><p class="meta">'+esc(a.implemented+" implementati · "+a.accepted+" accettati")+'</p><p class="meta">'+esc(a.unreconciled+" da riconciliare"+(a.optionalTotal?" · "+a.optionalTotal+" P1":""))+'</p></button>').join("")+'</div>'+
+ section("Prossimi lotti",s.developmentAuthorized?"Dipendenze soddisfatte":"Da avviare solo dopo autorizzazione")+nextEmpty(next.map(u=>nextRow(u.id,u.title,u.deliverable,nextPriority(u.priority)+unitChip(u.observedStatus))))+
+ section("Piano approvato")+'<div class="card package-card">'+Object.entries(s.links).map(([k,v])=>href(v,({plan:"Piano prodotto",prPlan:"Piano PR",matrix:"Matrice requisiti",tests:"Catalogo collaudi",specification:"Specifica esecutiva",engineering:"Strategia qualità e rami",dashboard:"Progetto dashboard"})[k]||k)).map(x=>'<p class="track-link">'+x+'</p>').join("")+'</div>';
+}
+function nextToolbar(s,list,states){
+ const options=(xs,selected)=>xs.map(([v,label])=>'<option value="'+esc(v)+'"'+(selected===v?' selected':'')+'>'+esc(label)+'</option>').join("");
+ const fields='<input id="search" type="search" placeholder="Cerca ID, titolo, area…" aria-label="Cerca" value="'+esc(model.query)+'"><select id="filter" aria-label="Filtra stato">'+options([["all","Tutti gli stati"],...states.map(x=>[x,x])],model.filter)+'</select>';
+ const areas=model.page==="features"||model.page==="testing"?[...new Set(list.map(x=>x.area))]:["P0","P1"];
+ return '<div class="toolbar">'+fields+'<select id="area" aria-label="Filtra area o priorità">'+options([["all","Tutte le aree / priorità"],...areas.map(x=>[x,x])],model.area)+'</select>'+(["features","testing"].includes(model.page)?'<select id="next-priority" aria-label="Filtra priorità">'+options([["all","Tutte le priorità"],["P0","P0"],["P1","P1"]],model.priority)+'</select>':'')+'</div>';
+}
+function nextFiltered(list,state,search,area){const q=model.query.toLowerCase();return list.filter(x=>(model.filter==="all"||state(x)===model.filter)&&(model.area==="all"||area(x)===model.area)&&(model.priority==="all"||x.priority===model.priority)&&(!q||search(x).toLowerCase().includes(q)))}
+function nextFeatures(s){const list=s.requirements,rows=nextFiltered(list,r=>r.state,r=>[r.id,r.criterion,r.area,r.source].join(" "),r=>r.area);return pageHeader("Requisiti 1.1.0","Matrice verificabile, con priorità, criteri, fonti e prove collegate.",href(s.links.matrix,"Matrice originale ↗","outline-link"))+nextNotice(s)+nextToolbar(s,list,[...new Set(list.map(r=>r.state))])+section("Requisiti",rows.length+" / "+list.length)+nextEmpty(rows.map(r=>nextRow(r.id,r.area,r.criterion,nextPriority(r.priority)+chip(r.state,r.state==="Completata"?"ok":"")+chip(r.manual))));}
+function nextDevelopment(s){const list=s.units,rows=nextFiltered(list,u=>u.observedStatus,u=>[u.id,u.title,u.deliverable,u.requirements.join(" ")].join(" "),u=>u.priority);return pageHeader("Piano operativo 1.1.0","Unità ordinate e dipendenze verificate. Gli identificativi di lavoro non sono numeri di PR.",href(s.links.prPlan,"Piano PR ↗","outline-link"))+nextNotice(s)+nextToolbar(s,list,[...new Set(list.map(u=>u.observedStatus))])+section("Unità di lavoro",rows.length+" / "+list.length)+nextEmpty(rows.map(u=>nextRow(u.id,u.title,u.deliverable+(u.deps.length?" · Dopo: "+u.deps.join(", "):" · Nessun prerequisito"),nextPriority(u.priority)+unitChip(u.observedStatus)+(u.observedPr?href(u.observedPr.url,"PR #"+u.observedPr.number):""))))+section("PR e issue della milestone","Solo ramo 1.1 e milestone 1.1.0")+nextEmpty(s.prs.map(p=>'<div class="data-row"><div><strong>'+href(p.url,"#"+p.number+" · "+p.title)+'</strong></div>'+chip(p.status==="merged"?"Integrata":p.draft?"Bozza":p.status,"current")+'</div>').concat(s.issues.map(i=>'<div class="data-row"><div><strong>'+href(i.url,"Issue #"+i.number+" · "+i.title)+'</strong></div>'+nextPriority(i.priority)+'</div>')));}
+function nextTesting(s){const list=s.tests,rows=nextFiltered(list,t=>t.state,t=>[t.id,t.title,t.area,t.requirements.join(" ")].join(" "),t=>t.area);return pageHeader("Collaudi 1.1.0","Scenari pianificati, passi e risultati attesi. Nessun esito attribuito alla CI.",href(s.links.tests,"Catalogo originale ↗","outline-link"))+nextNotice(s)+nextToolbar(s,list,[...new Set(list.map(t=>t.state))])+section("Scenari",rows.length+" / "+list.length)+nextEmpty(rows.map(t=>nextRow(t.id,t.title,t.area+" · "+t.requirements.join(", "),nextPriority(t.priority)+chip(t.state))));}
+function nextRelease(s){return pageHeader("Release readiness 1.1.0","Preparazione della nuova versione separata collaudo e pubblicazione.")+nextNotice(s)+'<div class="notice"><strong>'+esc(s.developmentAuthorized?"Sviluppo autorizzato":"Sviluppo non avviato")+'.</strong> Nessuna candidata stabile dedotta dal piano. L’eventuale pubblicazione richiede la candidata verificata e GO esplicito.</div>'+section("Gate del piano")+'<div class="release-grid"><article class="card gate"><h3>Perimetro e specifiche</h3>'+chip(s.planStatus==="planning_approved"?"Approvato":s.planStatus,"ok")+'<p>Baseline distinta dalla 1.0.0, matrice e catalogo collaudo esistenti.</p>'+href(s.links.plan,"Piano approvato ↗")+'</article><article class="card gate"><h3>Requisiti P0 accettati</h3>'+chip(s.counts.required.accepted+" / "+s.counts.required.total,"current")+'<p>Non sono riportati come accettati i requisiti non provati.</p>'+href(s.links.matrix,"Matrice ↗")+'</article><article class="card gate"><h3>Preparazione release</h3>'+chip("Da avviare")+'<p>Controlli SET-01–03, documentazione, packaging, compatibilità, candidata e GO.</p>'+href(s.links.engineering,"Strategia di rilascio ↗")+'</article></div>'+section("Storico 1.1.x")+nextEmpty(s.history.map(e=>'<div class="data-row"><div><strong>'+esc(e.title)+'</strong><p class="desc">'+esc(e.detail||"")+'</p></div><span class="note">'+esc(formatDate(e.at))+' · '+esc(e.commit.slice(0,8))+'</span></div>'));}
+function renderNext(){const s=model.nextSnapshot;if(!s)return;const labels11={...labels,development:"Piano operativo"};$("breadcrumb").textContent=labels11[model.page];document.querySelectorAll("[data-page]").forEach(b=>b.classList.toggle("active",b.dataset.page===model.page));const f={home:nextHome,features:nextFeatures,development:nextDevelopment,testing:nextTesting,release:nextRelease};$("main").innerHTML=f[model.page](s);}
+function showNextDetail(id){const s=model.nextSnapshot;if(!s)return;const r=s.requirements.find(x=>x.id===id),t=s.tests.find(x=>x.id===id),u=s.units.find(x=>x.id===id);let body="";
+ if(r)body='<div class="eyebrow">REQUISITO · '+esc(r.area)+'</div><h2>'+esc(r.id)+'</h2>'+nextPriority(r.priority)+" "+chip(r.state)+" "+chip(r.manual)+nextBlock("Criterio",r.criterion)+nextBlock("Fonti",r.source)+nextBlock("Unità PR",r.units.join(", "))+nextBlock("Scenari",r.tests.join(", "))+nextBlock("Esiti attesi",r.expected)+nextBlock("Verifica ed evidenze",[r.automatic,r.manual,r.prs,r.commit,r.evidence].filter(Boolean).join("\n"))+href(s.links.matrix,"Matrice ↗");
+ if(t)body='<div class="eyebrow">SCENARIO · '+esc(t.area)+'</div><h2>'+esc(t.id)+" · "+esc(t.title)+'</h2>'+chip(t.state)+nextBlock("Requisiti",t.requirements.join(", "))+nextBlock("Prerequisiti e attori",t.setup)+nextBlock("Passi",t.steps)+nextBlock("Esito atteso",t.expected)+nextBlock("Build ed evidenze",[t.build,t.evidence].filter(Boolean).join("\n"))+href(s.links.tests,"Catalogo ↗");
+ if(u)body='<div class="eyebrow">UNITÀ PR</div><h2>'+esc(u.id)+" · "+esc(u.title)+'</h2>'+unitChip(u.observedStatus)+nextBlock("Deliverable",u.deliverable)+nextBlock("Prerequisiti",u.deps.join(", ")||"Nessuno")+nextBlock("Requisiti",u.requirements.join(", "))+nextBlock("Prove",u.scenarios.join(", "))+nextBlock("Condizione di accettazione",u.acceptance)+(u.observedPr?href(u.observedPr.url,"PR #"+u.observedPr.number):'')+' '+href(s.links.prPlan,"Piano operativo ↗");
+ if(!body)return;$("detail-body").innerHTML=body;$("detail-mask").hidden=false;$("detail-close").focus();}
+
 document.addEventListener("click",event=>{
+ const release=event.target.closest("[data-release]");if(release){changeRelease(release.dataset.release);return}
+ const na=event.target.closest("[data-next-area]");if(na){changePage("features");model.area=na.dataset.nextArea;render();return}
  const b=event.target.closest("[data-page]");if(b){changePage(b.dataset.page);return}
  const a=event.target.closest("[data-area]");if(a){model.area=a.dataset.area;model.filter="all";model.query="";render();document.querySelector("#area")?.scrollIntoView({block:"center",behavior:"smooth"});return}
  const d=event.target.closest("[data-detail]");if(d){showDetail(d.dataset.detail);return}
  if(event.target.closest("#detail-close,#mask-close")){closeDetail();return}
 });
 document.addEventListener("input",event=>{if(event.target.id==="search"){const start=event.target.selectionStart;model.query=event.target.value;render();const f=$("search");f?.focus();f?.setSelectionRange(start,start)}});
-document.addEventListener("change",event=>{if(event.target.id==="filter"){model.filter=event.target.value;render()}if(event.target.id==="area"){model.area=event.target.value;render()}});
+document.addEventListener("change",event=>{if(event.target.id==="filter"){model.filter=event.target.value;render()}if(event.target.id==="area"){model.area=event.target.value;render()}if(event.target.id==="next-priority"){model.priority=event.target.value;render()}});
 document.addEventListener("keydown",event=>{if(event.key==="Escape")closeDetail()});
 $("refresh").addEventListener("click",load);
 $("theme").addEventListener("click",()=>{model.theme=model.theme==="light"?"dark":"light";saveTheme()});
-load();
+updateReleaseSelector();load();
