@@ -259,28 +259,40 @@ function testing(){
  '<div class="card data-list">'+(rows.length?rows.slice(0,120).map(r=>'<article class="data-row"><div><div class="id">'+esc(r.id)+' · '+esc(areaNames[r.area]||r.area)+'</div><strong>'+excerpt(r.tests||r.criteria,220)+'</strong><p class="desc">Implementazione: '+esc(r.state)+' · Accettazione: '+esc(r.manual)+'</p><p class="desc">'+(qaCasesFor(r.id).length?qaCasesFor(r.id).map(c=>'Verifica '+esc(c.scope==='partial'?'parziale':'completa')+' · '+esc(c.build?.version||'build non nota')+' · '+esc(c.tested_at)).join(' | '):'Nessuna evidenza versionata registrata')+'</p></div><div class="row-meta">'+chip(r.manual,accepted(r)?"ok":"")+'<button data-detail="'+esc(r.id)+'">Apri →</button></div></article>').join(""):'<div class="empty">Nessuna verifica corrispondente.</div>')+'</div>';
 }
 function release(){
- const s=model.snapshot;
+ const s=model.snapshot, readiness=s.releaseReadiness||{};
  const core=model.requirements.filter(r=>r.scope==="1.0.0"),mixed=model.requirements.filter(r=>r.scope==="Misto");
- const missing=core.filter(incomplete),mixedMissing=mixed.filter(incomplete);
- const pending=core.filter(manualPending),mixedPending=mixed.filter(manualPending);
+ const missing=core.filter(incomplete),mixedMissing=mixed.filter(incomplete),developmentPending=missing.length+mixedMissing.length;
+ const pending=core.filter(manualPending),mixedPending=mixed.filter(manualPending),acceptancePending=pending.length+mixedPending.length;
  const issues=(s.issues||[]).filter(i=>i.priority==="P0");
+ const finished=!developmentPending&&!issues.length&&!acceptancePending;
+ const plan=readiness.plan||{},installation=readiness.installation||{},security=readiness.security||{},publication=readiness.publication||{};
+ const candidate=readiness.candidate||null;
+ const planOk=plan.state==="reconciled";
+ const installed=installation.state==="candidate_verified";
+ const securityAccepted=security.state==="internal_product_accepted_release_review_pending";
+ const published=publication.state==="published";
  const development=[
-  {title:"Funzionalità della versione 1.0.0",status:missing.length?"Sviluppo incompleto":"Verifica del perimetro",detail:missing.length+" requisiti esclusivamente 1.0.0 non completamente implementati. "+mixedMissing.length+" requisiti misti richiedono verifica della parte effettivamente obbligatoria.",link:s.links.matrix,label:"Apri matrice"},
-  {title:"Criticità bloccanti",status:issues.length?"Intervento richiesto":"Nessuna P0 aperta",detail:issues.length?issues.length+" issue con priorità P0 ancora aperte.":"Nessuna P0 aperta nel repository, senza presumere che tutti i problemi possibili siano stati rilevati.",link:SOURCE+"/issues?q=is%3Aissue+is%3Aopen+label%3AP0",label:"Apri issue"},
-  {title:"Coerenza del piano e documentazione",status:"Da verificare",detail:"Confrontare piano, matrice e stato del codice; gli aggiornamenti documentali seguono le integrazioni e non sostituiscono le funzionalità.",link:s.links.plan,label:"Apri piano"},
+  {title:"Funzionalità della versione 1.0.0",status:developmentPending?"Sviluppo incompleto":"Completato",tone:developmentPending?"p1":"ok",detail:developmentPending?missing.length+" requisiti esclusivamente 1.0.0 incompleti; "+mixedMissing.length+" requisiti misti da verificare.":(core.length+mixed.length)+" requisiti del perimetro implementati. Nessun residuo software.",link:s.links.matrix,label:"Apri matrice"},
+  {title:"Criticità bloccanti",status:issues.length?"Intervento richiesto":"Nessuna P0 aperta",tone:issues.length?"p1":"ok",detail:issues.length?issues.length+" issue con priorità P0 ancora aperte.":"Nessuna P0 aperta. "+(s.issues||[]).length+" altre issue da valutare separatamente: non sono automaticamente blocchi di rilascio.",link:SOURCE+"/issues?q=is%3Aissue+is%3Aopen+label%3AP0",label:"Apri issue"},
+  {title:"Coerenza del piano e documentazione",status:planOk?"Allineata":"Da verificare",tone:planOk?"ok":"",detail:planOk?"Riepilogo verificato il "+plan.reviewedOn+" e coerente con i conteggi della matrice. La cronologia precedente è conservata.":"Non è disponibile un riesame del piano coerente con i conteggi correnti.",link:plan.url||s.links.plan,label:"Apri piano"},
  ];
- const later=[
-  {title:"Accettazione manuale Joomla",status:"Fase successiva",detail:pending.length+" requisiti esclusivamente 1.0.0 senza accettazione completa, più "+mixedPending.length+" misti da valutare. Nessun collaudo viene richiesto ora.",link:s.links.testbook,label:"Testbook"},
-  {title:"Installazione, upgrade e ripristino",status:"Fase successiva",detail:"Prove finali sulla build candidata, preservando i dati. L'esito non viene dedotto dai controlli delle PR.",link:s.links.testbook,label:"Piano prove"},
-  {title:"Sicurezza, privacy e accessibilità",status:"Fase successiva",detail:"Accettare i gate di rilascio quando saranno disponibili le evidenze richieste.",link:s.links.securityGate,label:"Gate sicurezza"},
-  {title:"Pacchetto stabile",status:"Fase successiva",detail:"Ultimo artefatto di sviluppo: "+(s.package?.name||"non disponibile")+". Non è una release 1.0.0 accettata.",link:s.package?.url,label:"Artefatto disponibile"},
+ const checks=[
+  {title:"Accettazione manuale Joomla",status:acceptancePending?"Da completare":"Completata",tone:acceptancePending?"p1":"ok",detail:acceptancePending?pending.length+" requisiti esclusivamente 1.0.0 senza accettazione completa, più "+mixedPending.length+" misti da valutare.":(core.length+mixed.length)+"/"+(core.length+mixed.length)+" requisiti accettati nel perimetro prodotto.",link:s.links.testbook,label:"Testbook"},
+  {title:"Installazione, upgrade e ripristino",status:installed?"Candidata verificata":"Da verificare",tone:installed?"ok":"",detail:installed?installation.note:"Prove native e ripristino da documentare; nessun esito dedotto dalla CI.",link:installation.url||s.links.testbook,label:installed?"Verbale":"Piano prove"},
+  {title:"Sicurezza, privacy e accessibilità",status:securityAccepted?"Prodotto accettato":"Da verificare",tone:securityAccepted?"ok":"",detail:security.note||"Consultare i riscontri effettivi e i gate di pubblicazione. Nessuna approvazione implicita.",link:security.url||s.links.securityGate,label:"Riesame e vincoli"},
+  {title:"Pacchetto stabile",status:published?"Pubblicato":candidate?"Candidata verificata":"Non documentato",tone:published?"ok":"",detail:published?"GitHub Release 1.0.0 pubblicata il "+formatDate(publication.publishedAt)+".":candidate?"Candidata "+candidate.version+" verificata in data "+candidate.testedAt+". "+(publication.state==="not_published"?"Release stabile non pubblicata.":"Pubblicazione da verificare."):"Ultimo artefatto di sviluppo: "+(s.package?.name||"non disponibile")+". Nessuna candidata stabile accettata documentata nello snapshot.",link:published?publication.url:candidate?.evidence||s.package?.url,label:published?"GitHub Release":candidate?"Verbale candidata":"Artefatto disponibile"},
  ];
- const renderGates=items=>'<div class="release-grid">'+items.map(g=>'<article class="card gate"><div class="gate-top"><h3>'+esc(g.title)+'</h3>'+chip(g.status,g.status==="Intervento richiesto"||g.status==="Sviluppo incompleto"?"p1":"")+'</div><p>'+esc(g.detail)+'</p>'+(g.link?href(g.link,g.label+" ↗"):"")+'</article>').join("")+'</div>';
- return pageHeader("Release readiness","Separazione esplicita fra ciò che dobbiamo ancora sviluppare e le verifiche della fase conclusiva.")+
- '<div class="notice"><strong>Adesso: completamento funzionale e correzioni bloccanti.</strong> I collaudi e i gate di accettazione sono visibili per pianificazione, non come attività da eseguire ora.</div>'+
- section("Sviluppo ancora necessario","Interventi da considerare nel percorso 1.0.0")+renderGates(development)+
- section("Verifiche prima del rilascio","Fase successiva · nessun test richiesto adesso")+renderGates(later)+
- '<p class="note" style="margin-top:13px">Gli stati riflettono dati documentati. Nessun gate è dichiarato superato in assenza di conferma; i requisiti misti non sono considerati automaticamente blocchi della release.</p>';
+ if(!published){
+  checks.push({title:"Autorizzazione alla pubblicazione",status:"In attesa",tone:"",detail:"Riesame della candidata finale, controlli operativi pertinenti e GO esplicito. Il 100% di accettazione del prodotto non è un via libera alla pubblicazione.",link:security.url||s.links.securityGate,label:"Condizioni di rilascio"});
+ }
+ const renderGates=items=>'<div class="release-grid">'+items.map(g=>'<article class="card gate"><div class="gate-top"><h3>'+esc(g.title)+'</h3>'+chip(g.status,g.tone||"")+'</div><p>'+esc(g.detail)+'</p>'+(g.link?href(g.link,g.label+" ↗"):"")+'</article>').join("")+'</div>';
+ const phase=published?"Release stabile pubblicata":finished?"Sviluppo e accettazione prodotto conclusi":"Sviluppo e collaudi in corso";
+ const phaseNote=published?"Le verifiche operative restano distinte dal rilascio.":finished?"Restano soltanto le condizioni di pubblicazione e le verifiche operative documentate.":"Gli stati distinguono i requisiti software, i collaudi e le condizioni di pubblicazione.";
+ return pageHeader("Release readiness","Stato del prodotto, evidenze di accettazione e condizioni di pubblicazione.")+
+ '<div class="notice"><strong>'+esc(phase)+'.</strong> '+esc(phaseNote)+'</div>'+
+ section("Sviluppo del prodotto",developmentPending?"Interventi residui":"Nessun residuo software")+renderGates(development)+
+ section("Verifiche prima del rilascio",published?"Stato documentato":"Accettazione prodotto e pubblicazione distinte")+renderGates(checks)+
+ '<p class="note" style="margin-top:13px">Gli stati riflettono dati documentati. Una candidata verificata non è una release pubblicata; le verifiche operative specifiche restano distinte.</p>';
 }
 function showDetail(id){
  const r=model.requirements.find(x=>x.id===id);if(!r)return;
