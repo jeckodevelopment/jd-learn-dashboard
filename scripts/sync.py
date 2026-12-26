@@ -8,6 +8,7 @@ import math
 import os
 from pathlib import Path
 from urllib.parse import urlencode
+from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 
 BASE = "https://api.github.com/repos/jeckodevelopment/jd_learn"
@@ -171,6 +172,60 @@ def validate_manual_qa(requirements, qa, current_acceptance):
             raise RuntimeError(f"Invalid current full acceptance evidence for {requirement_id}")
 
 
+def release_readiness(record, requirements, qa, progress, manual_acceptance, releases, source_commit):
+    """Report reconciled evidence, never turn product acceptance into publication."""
+    if not isinstance(releases, list):
+        raise RuntimeError("Unexpected GitHub Releases response")
+    public = next((r for r in releases if r.get("tag_name") == "v1.0.0"
+                   and not r.get("draft") and not r.get("prerelease")
+                   and r.get("published_at")), None)
+    result = {
+        "publication": {
+            "state": "published" if public else "not_published",
+            "url": public.get("html_url") if public else None,
+            "publishedAt": public.get("published_at") if public else None,
+        }
+    }
+    if record is None:
+        return result
+    if record.get("schema") != 1 or record.get("version") != "1.0.0":
+        raise RuntimeError("Unknown release readiness record")
+    source = "https://github.com/jeckodevelopment/jd_learn/blob/" + source_commit + "/"
+    def evidence(path):
+        if not isinstance(path, str) or not path.startswith("docs/") or ".." in path.split("/"):
+            raise RuntimeError("Invalid readiness evidence path")
+        return source + path
+    plan = record["plan_review"]
+    total = sum(row["scope"] in {"1.0.0", "Misto"} for row in requirements)
+    aligned = (plan.get("state") == "reconciled"
+               and plan.get("total_requirements") == total
+               and plan.get("accepted_requirements") == manual_acceptance.get("requirements_passed")
+               and plan.get("development_percent") == progress)
+    result["plan"] = {"state": "reconciled" if aligned else "review_required",
+                      "reviewedOn": record.get("reviewed_on"), "url": evidence(plan["evidence"])}
+    install = record["installation"]
+    case = next((c for c in qa["cases"] if c.get("id") == install.get("evidence_case")
+                 and c.get("result") == "passed" and c.get("scope") == "full"
+                 and "REL-01" in c.get("requirement_ids", [])
+                 and c.get("build", {}).get("version") == "1.0.0"), None)
+    if install.get("state") == "candidate_verified" and case:
+        result["installation"] = {"state": "candidate_verified", "note": install["note"],
+                                  "url": case["evidence_url"]}
+        result["candidate"] = {"version": case["build"]["version"], "testedAt": case["tested_at"],
+                               "url": case["build"].get("artifact_url"), "evidence": case["evidence_url"]}
+    security = record["security"]
+    security_rows = [r for r in requirements if r["scope"] in {"1.0.0", "Misto"}
+                     and r["area"] in {"SEC", "SECDEV", "PRI", "ACC", "SIC", "ACL"}]
+    accepted = bool(security_rows) and all(r["manual"].strip().lower() in
+              {"superata", "accettata", "completata", "verificata"} for r in security_rows)
+    result["security"] = {
+        "state": security["state"] if accepted else "review_required",
+        "note": security["note"] if accepted else "Accettazione prodotto da verificare nella matrice.",
+        "url": evidence(security["evidence"])
+    }
+    return result
+
+
 def main():
     source_commit = api("/commits/main").get("sha")
     if not isinstance(source_commit, str) or len(source_commit) != 40:
@@ -248,6 +303,14 @@ def main():
         raise RuntimeError("Implementation evidence disagrees with canonical reconciliation")
     if not isinstance(manual_acceptance, dict):
         raise RuntimeError("Missing manual acceptance summary")
+    try:
+        readiness_record = json.loads(get(raw + "/docs/RELEASE_READINESS_1.0.0.json"))
+    except HTTPError as error:
+        if error.code != 404:
+            raise
+        readiness_record = None
+    readiness = release_readiness(readiness_record, requirements, qa, progress, manual_acceptance,
+                                  paged("/releases"), source_commit)
     snapshot = {
         "schema": 2,
         "generatedAt": dt.datetime.now(dt.timezone.utc).isoformat(),
@@ -268,6 +331,7 @@ def main():
             "p1": sum(i["priority"] == "P1" for i in issues),
         },
         "prs": prs, "issues": issues,
+        "releaseReadiness": readiness,
         "manualQa": {"schema": 1, "updatedAt": qa.get("updated_at"), "cases": qa["cases"]},
         "package": ({
             "name": latest["name"],
