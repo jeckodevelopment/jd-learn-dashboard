@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-26T14:37:41.411946+00:00",
+  "generatedAt": "2026-12-26T15:17:10.743174+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "03d6758b5d06656c666b69f3294c87bfab92fd96",
+  "sourceCommit": "40b4164f97097e5aba552f9a6ccc924ed48f6d1d",
   "progress": 100,
   "developmentProgress": 100,
   "manualAcceptanceProgress": 100,
   "manualAcceptance": {
     "requirements_with_recorded_result": 234,
     "requirements_not_run": 0,
-    "requirements_partial": 1,
-    "requirements_passed": 233,
+    "requirements_partial": 0,
+    "requirements_passed": 234,
     "requirements_failed": 0,
     "coverage_percent": 100,
-    "fully_accepted_percent": 99.57
+    "fully_accepted_percent": 100
   },
   "macroareas": [
     {
@@ -155,7 +155,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 8,
       "manual_acceptance_coverage_percent": 100,
-      "manual_fully_accepted_percent": 93.33,
+      "manual_fully_accepted_percent": 100,
       "missing_criteria": 5,
       "unverifiable_criteria": 3,
       "unassessed_criteria": 0
@@ -171,6 +171,26 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 2302,
+      "title": "docs(qa): accettazione funzionale cumulativa REL-01",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2302",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-26T15:16:48Z",
+      "mergedAt": "2026-12-26T15:16:46Z",
+      "labels": [
+        "documentation",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "c5364badf0b82936f0cffa3cc413cfc6bc1f08bd",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51965151511"
+      }
+    },
     {
       "number": 2301,
       "title": "docs(qa): accettazione documentale interna DOC-03 e DOC-08",
@@ -385,9 +405,9 @@
       "milestone": "1.0.0",
       "headSha": "f317a5c6dac5b119790ae22575dc41c047b344fc",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51815156269"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -405,9 +425,9 @@
       "milestone": "1.0.0",
       "headSha": "d63980b6ca2e4825aea63947056d1ec7047421ae",
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51815140866"
+        "status": "unknown",
+        "conclusion": null,
+        "url": null
       }
     },
     {
@@ -1738,26 +1758,6 @@
         "conclusion": null,
         "url": null
       }
-    },
-    {
-      "number": 2209,
-      "title": "docs(qa): accetta HTTP-02, REL-04, PRO-05 e CFG-03 su Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2209",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-21T13:42:07Z",
-      "mergedAt": "2026-12-21T13:42:03Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "a3932e5ff535e1c93022fe2b4d7076e810d5c963",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
     }
   ],
   "issues": [
@@ -1786,7 +1786,7 @@
   ],
   "manualQa": {
     "schema": 1,
-    "updatedAt": "2026-12-25",
+    "updatedAt": "2026-12-26",
     "cases": [
       {
         "id": "QA-CERT-EXISTING-PDF-001",
@@ -30673,13 +30673,31 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/acceptance/DOC03_DOC08_INTERNAL_ACCEPTANCE_2026-12-26.md",
         "evidence_note": "Decisione esplicita del titolare 26/12 15:19 CET. 27/27 flussi con un record funzionale integrale pregresso nel registro, 25 guide primarie riesaminate, 6 riferimenti corretti, 58/58 file contestuali e capitoli IT/EN riscontrati; #2300 7/7 verde. Quattro catture reali rappresentative e revisione del contenuto senza ripetere i test funzionali; gate CORE_FLOW_DOCUMENTATION e approvazione pre-release invariati/pending, nessun nuovo walkthrough indipendente o GO."
+      },
+      {
+        "id": "QA-20261226-REL01-CUMULATIVE-CANDIDATE-ACCEPTANCE-FULL",
+        "requirement_ids": [
+          "REL-01"
+        ],
+        "title": "REL-01: accettazione funzionale cumulativa della candidata 1.0.0",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-26",
+        "build": {
+          "version": "1.0.0",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51963364925/artifacts/17917941802",
+          "commit": "03d6758b5d06656c666b69f3294c87bfab92fd96",
+          "sha256": "d0e2166e9c3d335bbec798e99f48a937bf35498ccdfd401341dc9dd1ab85284d"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/acceptance/REL01_CUMULATIVE_ACCEPTANCE_2026-12-26.md",
+        "evidence_note": "Riesame congiunto approvato 26/12 15:45 e 15:56 CET, opzioni disattivate: B completato dal titolare e verificato da amministratore/aula Active, Completed 100%, nessun certificato B, unico attestato storico A; upgrade reale 13/13 su tst. Candidata 1.0.0 verificata, runtime invariato rispetto a precedente candidata (623 file uguali, 13 sole date, 7 variazioni documentali), 56/56 digest bundle; 233/233 record integrali per requisito, matrice con raccordo a scenario previsto ed esiti e build originari; 141 raccordi letterali e 92 semantici, non riesecuzione esaustiva. CI candidata 51963553800 e CSV 51962271533 positivi. Due issue aperte e gate indipendenti/operativi invariati, nessuna autorizzazione alla pubblicazione."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.87-dev",
-    "createdAt": "2026-12-26T14:36:47Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51961142505/artifacts/17917213261"
+    "createdAt": "2026-12-26T15:11:33Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51965151511/artifacts/17919270741"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
