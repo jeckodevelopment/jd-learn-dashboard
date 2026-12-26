@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-26T16:11:57.374700+00:00",
+  "generatedAt": "2026-12-26T16:12:53.748831+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
   "sourceCommit": "11b9db1bf342024ff8a2e0569cea5dcf6c2bb77e",
   "progress": 100,
@@ -1786,6 +1786,34 @@
       "milestone": "1.0.0"
     }
   ],
+  "releaseReadiness": {
+    "publication": {
+      "state": "not_published",
+      "url": null,
+      "publishedAt": null
+    },
+    "plan": {
+      "state": "reconciled",
+      "reviewedOn": "2026-12-26",
+      "url": "https://github.com/jeckodevelopment/jd_learn/blob/11b9db1bf342024ff8a2e0569cea5dcf6c2bb77e/docs/STABLE_1.0.0_PR_PLAN.md"
+    },
+    "installation": {
+      "state": "candidate_verified",
+      "note": "Installazione e upgrade su tst verificati; dati preservati. Restore di laboratorio verificato; ripristino del target specifico separato (#1575).",
+      "url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/acceptance/REL01_CUMULATIVE_ACCEPTANCE_2026-12-26.md"
+    },
+    "candidate": {
+      "version": "1.0.0",
+      "testedAt": "2026-12-26",
+      "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51963364925/artifacts/17917941802",
+      "evidence": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/acceptance/REL01_CUMULATIVE_ACCEPTANCE_2026-12-26.md"
+    },
+    "security": {
+      "state": "internal_product_accepted_release_review_pending",
+      "note": "Sicurezza, privacy e accessibilità accettate nel perimetro prodotto. Validazione interna 1.0.0 formalizzata; riesame della candidata finale, finding di deployment e GO separati.",
+      "url": "https://github.com/jeckodevelopment/jd_learn/blob/11b9db1bf342024ff8a2e0569cea5dcf6c2bb77e/docs/acceptance/RELEASE_INTERNAL_VALIDATION_POLICY_1.0.0_2026-12-26.md"
+    }
+  },
   "manualQa": {
     "schema": 1,
     "updatedAt": "2026-12-26",
