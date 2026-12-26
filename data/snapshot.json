@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-26T14:19:49.448425+00:00",
+  "generatedAt": "2026-12-26T14:37:41.411946+00:00",
   "source": "https://github.com/jeckodevelopment/jd_learn",
-  "sourceCommit": "e509b73714c8121469dd3002ea64eb7b63df8d03",
+  "sourceCommit": "03d6758b5d06656c666b69f3294c87bfab92fd96",
   "progress": 100,
   "developmentProgress": 100,
   "manualAcceptanceProgress": 100,
   "manualAcceptance": {
     "requirements_with_recorded_result": 234,
     "requirements_not_run": 0,
-    "requirements_partial": 3,
-    "requirements_passed": 231,
+    "requirements_partial": 1,
+    "requirements_passed": 233,
     "requirements_failed": 0,
     "coverage_percent": 100,
-    "fully_accepted_percent": 98.72
+    "fully_accepted_percent": 99.57
   },
   "macroareas": [
     {
@@ -155,7 +155,7 @@
       "software_unknown_criteria": 0,
       "acceptance_pending_criteria": 8,
       "manual_acceptance_coverage_percent": 100,
-      "manual_fully_accepted_percent": 80,
+      "manual_fully_accepted_percent": 93.33,
       "missing_criteria": 5,
       "unverifiable_criteria": 3,
       "unassessed_criteria": 0
@@ -171,6 +171,26 @@
     "p1": 1
   },
   "prs": [
+    {
+      "number": 2301,
+      "title": "docs(qa): accettazione documentale interna DOC-03 e DOC-08",
+      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2301",
+      "status": "merged",
+      "draft": false,
+      "updated": "2026-12-26T14:37:21Z",
+      "mergedAt": "2026-12-26T14:37:19Z",
+      "labels": [
+        "documentation",
+        "P1"
+      ],
+      "milestone": "1.0.0",
+      "headSha": "a866887369689557758ba2845a226d462fbc1ada",
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51961142505"
+      }
+    },
     {
       "number": 2300,
       "title": "docs(qa): align learner guides and record DOC-03/08 walkthrough",
@@ -1733,26 +1753,6 @@
       ],
       "milestone": "1.0.0",
       "headSha": "a3932e5ff535e1c93022fe2b4d7076e810d5c963",
-      "ci": {
-        "status": "unknown",
-        "conclusion": null,
-        "url": null
-      }
-    },
-    {
-      "number": 2206,
-      "title": "docs(qa): accetta CORE-21 su Joomla",
-      "url": "https://github.com/jeckodevelopment/jd_learn/pull/2206",
-      "status": "merged",
-      "draft": false,
-      "updated": "2026-12-21T13:31:03Z",
-      "mergedAt": "2026-12-21T13:30:59Z",
-      "labels": [
-        "documentation",
-        "P2"
-      ],
-      "milestone": "1.0.0",
-      "headSha": "f2c2f3556ddf4271e5addce8390fd0140f27aee8",
       "ci": {
         "status": "unknown",
         "conclusion": null,
@@ -30637,13 +30637,49 @@
         },
         "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_EVIDENCE_2026-12-25_SECP5_AUTOMATED_INTERNAL_ASSESSMENT.md",
         "evidence_note": "Riesame interno esplicitamente approvato dal titolare 25/12 23:49 CET in assenza di terza parte. CI #2298 6/6 + CSV, artefatti ufficiali .87 e candidata 1.0.0 dry-run #4 SHA-256/CRC confrontati offline, 642/642 file corrispondenti, 628 identici e 14 soli campi versione; preflight Semgrep 0 finding nel set dichiarato, Ruff 0 introdotti, verifiche cumulative già registrate. Sette finding storici e due deployment aperti conservati. Non eseguito assessment indipendente, gate di pubblicazione e NO-GO storico invariati; nessun GO per candidata definitiva né modifica REL-01."
+      },
+      {
+        "id": "QA-20261226-DOC03-INTERNAL-DOCUMENTATION-ACCEPTANCE-FULL",
+        "requirement_ids": [
+          "DOC-03"
+        ],
+        "title": "DOC-03: manuali docente/discente, riesame interno approvato",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-26",
+        "build": {
+          "version": "0.74.87-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51687805385/artifacts/17810093071",
+          "commit": "7e111154402639f731c936fd62b658007bb8a807",
+          "sha256": "39f78819f8b59467b2a8e6e19e5236c0611af703c72479cb6c2904fcebd12d00"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/acceptance/DOC03_DOC08_INTERNAL_ACCEPTANCE_2026-12-26.md",
+        "evidence_note": "Decisione esplicita del titolare 26/12 15:19 CET: accettazione documentale interna con guide IT/EN corrette (#2300), riscontri cumulativi D1/D2 e S1/S2, nuova sessione interna S1/S2 su tst, quattro catture desktop EN Cassiopeia con descrizioni e precedenti evidenze IT/mobile/VoiceOver. Nessuna nuova prova completa su tutte le combinazioni né utente indipendente attestato; gate di pubblicazione e REL-01 invariati."
+      },
+      {
+        "id": "QA-20261226-DOC08-INTERNAL-DOCUMENTATION-ACCEPTANCE-FULL",
+        "requirement_ids": [
+          "DOC-08"
+        ],
+        "title": "DOC-08: matrice documentale, riesame interno approvato",
+        "result": "passed",
+        "scope": "full",
+        "tested_at": "2026-12-26",
+        "build": {
+          "version": "0.74.87-dev",
+          "artifact_url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51687805385/artifacts/17810093071",
+          "commit": "7e111154402639f731c936fd62b658007bb8a807",
+          "sha256": "39f78819f8b59467b2a8e6e19e5236c0611af703c72479cb6c2904fcebd12d00"
+        },
+        "evidence_url": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/acceptance/DOC03_DOC08_INTERNAL_ACCEPTANCE_2026-12-26.md",
+        "evidence_note": "Decisione esplicita del titolare 26/12 15:19 CET. 27/27 flussi con un record funzionale integrale pregresso nel registro, 25 guide primarie riesaminate, 6 riferimenti corretti, 58/58 file contestuali e capitoli IT/EN riscontrati; #2300 7/7 verde. Quattro catture reali rappresentative e revisione del contenuto senza ripetere i test funzionali; gate CORE_FLOW_DOCUMENTATION e approvazione pre-release invariati/pending, nessun nuovo walkthrough indipendente o GO."
       }
     ]
   },
   "package": {
     "name": "JD-Learn-0.74.87-dev",
-    "createdAt": "2026-12-26T14:16:11Z",
-    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51958947373/artifacts/17915924685"
+    "createdAt": "2026-12-26T14:36:47Z",
+    "url": "https://github.com/jeckodevelopment/jd_learn/actions/runs/51961142505/artifacts/17917213261"
   },
   "links": {
     "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
