@@ -4,6 +4,7 @@ on:
     branches: [main]
     paths:
       - 'scripts/sync.py'
+      - 'scripts/sync_tracks.py'
       - '.github/workflows/refresh.yml'
   schedule:
     - cron: '7,37 * * * *'
@@ -81,6 +82,30 @@ jobs:
             git push
             echo "Dashboard data committed to main" >> "$GITHUB_STEP_SUMMARY"
           fi
+      - name: Refresh independent maintenance and 1.1 development tracks
+        if: always()
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          result=0
+          for track in maintenance-1.0.x release-1.1.0; do
+            if ! python scripts/sync_tracks.py --track "$track"; then
+              sleep 5
+              if ! python scripts/sync_tracks.py --track "$track"; then result=1; fi
+            fi
+          done
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for path in data/maintenance-1.0.x.json data/maintenance-1.0.x-status.json data/release-1.1.0.json data/release-1.1.0-status.json; do
+            if [ -f "$path" ]; then python -m json.tool "$path" >/dev/null; git add "$path"; fi
+          done
+          if ! git diff --cached --quiet; then
+            git commit -m "data: refresh JD Learn release tracks independently"
+            git push
+          fi
+          exit "$result"
       - name: Record failure in workflow summary
         if: failure()
         shell: bash

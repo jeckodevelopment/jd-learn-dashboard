@@ -1,6 +1,6 @@
 # JD Learn · Release dashboard
 
-Dashboard pubblica di monitoraggio del rilascio JD Learn 1.0.0.
+Dashboard pubblica di monitoraggio separato di JD Learn 1.0.x e 1.1.x. La 1.0.0 resta una fotografia storica dal tag: la manutenzione e il piano 1.1 sono tracciati separatamente.
 
 - **Sorgente**: [jeckodevelopment/jd_learn](https://github.com/jeckodevelopment/jd_learn)
 - **Dati**: `data/snapshot.json` e `data/requirements.json`, generati da GitHub Actions ogni 30 minuti e manualmente
@@ -42,3 +42,9 @@ Lo snapshot mantiene `progress` come alias retrocompatibile di `developmentProgr
 ## Release readiness
 
 La vista usa i conteggi della matrice per sviluppo, accettazione e criticità P0. I riscontri non ricavabili dal conteggio provengono dal registro versionato `docs/RELEASE_READINESS_1.0.0.json` del progetto sorgente, letto sullo stesso commit dei dati di requisiti, e dal verbale della candidata in `MANUAL_QA_EVIDENCE.json`. Il riesame del piano è visualizzato come allineato solo se i conteggi registrati corrispondono ai dati correnti; l'assenza del registro non è un esito positivo. La chiusura del prodotto non attesta le verifiche di deployment o il GO. Il pacchetto è mostrato come pubblicato soltanto quando GitHub restituisce la release stabile pubblica esatta `v1.0.0`, distinta dall'artefatto candidato.
+
+## Separazione 1.0.x / 1.1.x
+
+La vista stabile legge la matrice storica dal tag **v1.0.0**, non da main destinato ai rilasci futuri. Le PR legacy sono filtrate per milestone 1.0.0; la manutenzione (ramo release/1.0.x) ha un riepilogo distinto. Nessun dato di sviluppo 1.1 entra nelle metriche di accettazione stabili.
+
+La vista 1.1.x legge `data/release-1.1.0.json`, sincronizzato da `scripts/sync_tracks.py` da un singolo SHA del ramo `develop/1.1.x` (piano JSON, requisiti e catalogo collaudi). Mostra stato autorizzazione, piano ordinato, requisiti P0 e P1, non riconciliati, scenari, PR realmente collegate e storico. Nessuna percentuale di accettazione è derivata dal merge di una PR. `data/maintenance-1.0.x.json` proviene dal ramo manutenzione con il rispettivo commit, PR e release pubbliche. Il refresh pubblica i dataset indipendentemente: un errore 1.1 conserva il precedente snapshot e aggiorna uno stato specifico. È possibile verificare localmente con `python scripts/sync_tracks.py` e `python -m unittest discover -s scripts -p 'test_*.py'`. Il test browser usa gli snapshot verificati e prova entrambe le versioni, i filtri, le viste e il fallimento isolato.

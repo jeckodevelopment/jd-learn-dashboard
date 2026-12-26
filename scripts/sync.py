@@ -227,7 +227,7 @@ def release_readiness(record, requirements, qa, progress, manual_acceptance, rel
 
 
 def main():
-    source_commit = api("/commits/main").get("sha")
+    source_commit = api("/git/ref/tags/v1.0.0").get("object", {}).get("sha")
     if not isinstance(source_commit, str) or len(source_commit) != 40:
         raise RuntimeError("Missing canonical source commit")
     raw = RAW + "/" + source_commit
@@ -250,13 +250,14 @@ def main():
         raise RuntimeError("Empty requirement ID")
     qa = json.loads(get(raw + "/docs/MANUAL_QA_EVIDENCE.json"))
     validate_manual_qa(requirements, qa, evidence.get("full_requirement_acceptance"))
-    pulls = paged("/pulls", {"state": "open", "sort": "updated", "direction": "desc"})
+    pulls = paged("/pulls", {"state": "open", "base": "main", "sort": "updated", "direction": "desc"})
+    pulls = [p for p in pulls if (p.get("milestone") or {}).get("title") == "1.0.0"]
     # The dashboard displays only the 80 most recently updated closed PRs.
     # Ask GitHub for exactly that window instead of enumerating all history.
-    closed = api("/pulls", {"state": "closed", "sort": "updated", "direction": "desc", "per_page": 80, "page": 1})
+    closed = api("/pulls", {"state": "closed", "base": "main", "sort": "updated", "direction": "desc", "per_page": 80, "page": 1})
     if not isinstance(closed, list) or len(closed) > 80:
         raise RuntimeError("Unexpected recent closed pull requests response")
-    pull_items = pulls + closed
+    pull_items = pulls + [p for p in closed if (p.get("milestone") or {}).get("title") == "1.0.0"]
     prs = [{
         "number": p["number"], "title": p["title"], "url": p["html_url"],
         "status": "merged" if p.get("merged_at") else ("closed" if p["state"] == "closed" else "open"),
@@ -272,7 +273,7 @@ def main():
         "labels": [v["name"] for v in i.get("labels", [])],
         "updated": i.get("updated_at"),
         "milestone": (i.get("milestone") or {}).get("title"),
-    } for i in issues_raw if "pull_request" not in i]
+    } for i in issues_raw if "pull_request" not in i and (i.get("milestone") or {}).get("title") == "1.0.0"]
     runs = api("/actions/runs", {"per_page": 100}).get("workflow_runs", [])
     by_sha = {}
     for run in runs:
@@ -285,7 +286,8 @@ def main():
     for pr in prs:
         pr["ci"] = by_sha.get(pr["headSha"], {"status": "unknown", "conclusion": None, "url": None})
     artifacts = api("/actions/artifacts", {"per_page": 100}).get("artifacts", [])
-    packages = [a for a in artifacts if a.get("name", "").startswith("JD-Learn-") and not a.get("expired")]
+    packages = [a for a in artifacts if a.get("name", "").startswith("JD-Learn-") and not a.get("expired")
+                and (a.get("workflow_run") or {}).get("head_sha") == source_commit]
     packages.sort(key=lambda a: a.get("created_at", ""), reverse=True)
     latest = packages[0] if packages else None
     reconciliation = json.loads(get(raw + "/docs/REQUIREMENTS_RECONCILIATION.json"))
@@ -340,18 +342,23 @@ def main():
                 str((latest.get("workflow_run") or {}).get("id")) + "/artifacts/" + str(latest["id"])
         } if latest else None),
         "links": {
-            "plan": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/STABLE_1.0.0_PR_PLAN.md",
-            "matrix": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/REQUIREMENTS_STATUS.csv",
-            "evidence": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/IMPLEMENTATION_EVIDENCE.json",
-            "testbook": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/QA_TESTBOOK.md",
-            "securityGate": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/SECURITY_PRIVACY_RELEASE_GATE_1.0.0.md",
-            "qaRegistry": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/MANUAL_QA_EVIDENCE.json",
-            "qaGuide": "https://github.com/jeckodevelopment/jd_learn/blob/main/docs/MANUAL_QA_EVIDENCE.md",
+            "plan": "https://github.com/jeckodevelopment/jd_learn/blob/" + source_commit + "/docs/STABLE_1.0.0_PR_PLAN.md",
+            "matrix": "https://github.com/jeckodevelopment/jd_learn/blob/" + source_commit + "/docs/REQUIREMENTS_STATUS.csv",
+            "evidence": "https://github.com/jeckodevelopment/jd_learn/blob/" + source_commit + "/docs/IMPLEMENTATION_EVIDENCE.json",
+            "testbook": "https://github.com/jeckodevelopment/jd_learn/blob/" + source_commit + "/docs/QA_TESTBOOK.md",
+            "securityGate": "https://github.com/jeckodevelopment/jd_learn/blob/" + source_commit + "/docs/SECURITY_PRIVACY_RELEASE_GATE_1.0.0.md",
+            "qaRegistry": "https://github.com/jeckodevelopment/jd_learn/blob/" + source_commit + "/docs/MANUAL_QA_EVIDENCE.json",
+            "qaGuide": "https://github.com/jeckodevelopment/jd_learn/blob/" + source_commit + "/docs/MANUAL_QA_EVIDENCE.md",
         }
     }
     OUT.mkdir(exist_ok=True)
     prior_snapshot = load_previous(OUT / "snapshot.json")
     prior_rows = load_previous(OUT / "requirements.json")
+    if isinstance(prior_snapshot, dict):
+        known = {p["number"] for p in snapshot["prs"]}
+        archived = [p for p in prior_snapshot.get("prs", [])
+                    if p.get("milestone") == "1.0.0" and p.get("status") in {"merged","closed"} and p["number"] not in known]
+        snapshot["prs"] += archived[:max(0, 80 - sum(p["status"] != "open" for p in snapshot["prs"]))]
     prior_history = load_previous(OUT / "history.json") or {"schema": 1, "events": []}
     if prior_history.get("schema") != 1 or not isinstance(prior_history.get("events"), list):
         raise RuntimeError("Invalid dashboard history format")

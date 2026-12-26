@@ -10,7 +10,11 @@
 <body>
 <div class="app-shell">
 <aside class="sidebar" aria-label="Navigazione principale">
-  <div class="brand"><div class="symbol">JD</div><div><strong>JD Learn</strong><small>Release 1.0.0</small></div></div>
+  <div class="brand"><div class="symbol">JD</div><div><strong>JD Learn</strong><small id="brand-release">Release 1.0.x</small></div></div>
+  <div class="release-switch" role="group" aria-label="Versione JD Learn">
+    <button class="release-option active" data-release="1.0.x" aria-pressed="true"><strong>1.0.x</strong><small>Stabile</small></button>
+    <button class="release-option" data-release="1.1.x" aria-pressed="false"><strong>1.1.x</strong><small>Sviluppo</small></button>
+  </div>
   <div class="nav-heading">WORKSPACE</div>
   <nav id="navigation">
     <button class="nav-item active" data-page="home"><span class="ico">◫</span>Control Center</button>

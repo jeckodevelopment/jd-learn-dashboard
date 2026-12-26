@@ -48,3 +48,10 @@
 .progress-pair{margin:0 0 14px}
 .progress-pair .progress-card{min-width:0}
 @media(max-width:760px){.progress-pair{grid-template-columns:1fr}}
+
+/* Multirelease navigation keeps the established dashboard design and views. */
+.release-switch{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;margin:6px 0 17px;padding:4px;background:var(--panel);border:1px solid var(--border);border-radius:11px}
+.release-option{display:flex;flex-direction:column;align-items:flex-start;gap:3px;padding:8px 10px;border:1px solid transparent;border-radius:8px;background:transparent;color:var(--muted);cursor:pointer;text-align:left}
+.release-option strong{font-size:13px;font-weight:750}.release-option small{font-size:10px}.release-option.active{background:var(--surface);color:var(--accent);border-color:var(--border);box-shadow:0 2px 6px rgba(0,0,0,.05)}
+.release-option:focus-visible{outline:2px solid var(--accent);outline-offset:1px}.track-source{font-size:11px;color:var(--muted);display:flex;gap:10px;justify-content:space-between;align-items:center;flex-wrap:wrap;margin:-4px 0 15px}.track-panel{margin-bottom:20px}.track-head{display:flex;justify-content:space-between;align-items:center;gap:12px}.track-link{margin:8px 0!important}.data-row .row-meta{flex-wrap:wrap}.data-row .desc{overflow-wrap:anywhere}.area-card{color:var(--ink)}
+@media(max-width:760px){.release-switch{margin:4px 3px 8px;max-width:380px}.track-head{align-items:flex-start;flex-direction:column}.track-source{margin-top:0}}
