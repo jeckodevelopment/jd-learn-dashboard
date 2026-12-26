@@ -753,7 +753,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Superata",
-    "prs": "1;110;128;203;236;243;249;734;1286",
+    "prs": "1;110;128;203;236;243;249;734;1286;2308",
     "todo": "Nessuno nel perimetro approvato (3/3 criteri implemented).",
     "tests": "Nessuna per JOO-01 (package, integrazione nativa, aggiornamento Joomla e processo governato prepubblicazione). Distribuzione stabile/restore del target e gate IMP-10 restano distinti in CORE-22, REL e SECDEV-08.",
     "criteria": "Pacchetto installabile contenente componente principale, estensioni necessarie e moduli di visualizzazione opzionali. Usare utenti, ACL, editor, lingue, menu, routing e aggiornamenti Joomla; nessuna modifica al core. Nome tecnico e marchio da definire"
@@ -1039,7 +1039,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Superata",
-    "prs": "1;110;128;203;236;243;249;1340",
+    "prs": "1;110;128;203;236;243;249;1340;2308",
     "todo": "Nessuno nel perimetro software approvato 1.0.0.",
     "tests": "Nessuna lacuna nel comportamento del prodotto su stack Joomla supportato: install/update HTTPS/changelog e recovery coordinato su clone verificati. Rimangono operativi, non attestati, restore sul singolo hosting e pubblicazione stabile.",
     "criteria": "Installazione e aggiornamenti; Manifest, update server, gestione dipendenze e migrazioni supportate; messaggi post-installazione dove necessari; US-07: visualizzare il changelog della versione stabile proposta nella schermata nativa Aggiornamenti prima di installarla."
@@ -2260,7 +2260,7 @@
     "state": "Completata",
     "scope": "1.0.0",
     "manual": "Superata",
-    "prs": "1;110;128;203;236;243;249;1345",
+    "prs": "1;110;128;203;236;243;249;1345;2308",
     "todo": "Nessuno nel perimetro software approvato. CI candidata obbligatoria; nessuna autorizzazione alla pubblicazione.",
     "tests": "Nessuna per AC-117/SECDEV-08 nel perimetro di manutenzione, installazione nativa, staging HTTPS con errore e recupero coordinato stessa .82 su clone isolato. Restore specifico del provider e gate CORE-22/REL/SEC-P5/IMP-10 restano separati.",
     "criteria": "Rilascio e manutenzione.  Build riproducibile, pacchetto senza segreti/file dev, checksum, changelog e aggiornamenti Joomla su HTTPS. Collaudare installazione, aggiornamenti con dati/configurazioni esistenti e recupero; ripetere le verifiche pertinenti per modifiche sensibili. Nessuna checklist viene dichiarata superata prima dell'esecuzione"
