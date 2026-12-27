@@ -16,6 +16,15 @@ const root = path.resolve(__dirname, '..');
   });
   await page.goto(pathToFileURL(path.join(root,'web','index.html')).href);
   await page.waitForFunction(()=>document.getElementById('main').innerText.includes('100%'));
+  // The actual product mark, local font declarations and theme tokens are shared with the documentation and landing.
+  assert(await page.locator('.brand .symbol').evaluate(mark=>mark.complete && mark.naturalWidth>0),'JD Learn mark missing');
+  assert(await page.evaluate(()=>getComputedStyle(document.body).fontFamily.includes('JD Open Sans')),'product typeface missing');
+  assert(await page.evaluate(()=>getComputedStyle(document.documentElement).getPropertyValue('--accent').trim()==='#5737cb'),'light palette drift');
+  await page.locator('#theme').click();
+  assert.equal(await page.locator('html').getAttribute('data-theme'),'dark');
+  assert(await page.evaluate(()=>getComputedStyle(document.documentElement).getPropertyValue('--accent').trim()==='#c5afff'),'dark palette drift');
+  await page.locator('#theme').click();
+  assert.equal(await page.locator('html').getAttribute('data-theme'),'light');
   await page.locator('[data-release="1.1.x"]').click();
   await page.waitForSelector('h1:has-text("Control Center 1.1.0")');
   const data=JSON.parse(fs.readFileSync(path.join(root,'data/release-1.1.0.json'),'utf8'));
