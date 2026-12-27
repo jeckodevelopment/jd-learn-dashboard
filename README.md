@@ -4,7 +4,7 @@ Dashboard pubblica di monitoraggio separato di JD Learn 1.0.x e 1.1.x. La 1.0.0 
 
 - **Sorgente**: [jeckodevelopment/jd_learn](https://github.com/jeckodevelopment/jd_learn)
 - **Dati**: `data/snapshot.json` e `data/requirements.json`, generati da GitHub Actions ogni 30 minuti e manualmente
-- **Frontend**: `web/`, statico e senza credenziali
+- **Frontend**: `web/`, statico e senza credenziali (identità JD Learn: marchio e palette della landing ufficiale, Open Sans per la lettura, Manrope per titoli e indicatori come nella documentazione PDF; font locali e relative licenze in `web/fonts/`).
 - **Pubblicazione SFTP**: esclusivamente da `jeckodevelopment/jeckodevsite`, su `https://jeckodevelopment.com/dev/jdlearn/`.
 
 Il browser carica i JSON direttamente da `raw.githubusercontent.com`, con query anti-cache; il sito dispone anche di una copia dei JSON come fallback. Timestamp, stato della sincronizzazione e fonte sono esposti nella UI. Nessuna credenziale o dato privato viene pubblicato.
